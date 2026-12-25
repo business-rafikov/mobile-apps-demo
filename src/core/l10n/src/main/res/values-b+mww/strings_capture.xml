@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Nyeem QR</string>
+    <string name="capture_qr_tips_body">Lub cuab yeej no nyeem QR los ntawm koj daim duab. Kom tau zoo tshaj:\n• Thaij ib lub QR xwb. Yog daim duab muaj ntau lub QR txawv, yuav tsis nyeem ib lub li.\n• Muab tag nrho lub QR tso rau hauv daim duab, nrog rau ntug dawb ncig nws.\n• Xyuas kom lub QR meej, txaus teeb, tsis me dhau thiab thaij ntawm sab xub ntiag.\n• Zam kev ci rov qab, quav thiab tej sab nkhaus.\nMuaj tej lub QR uas nyeem tsis tau: cov puas lossis muaj kho kom zoo nkauj ntau (logo loj, xim tsis sib txawv), hom me xws li Micro QR thiab QR plaub fab ntev, QR uas muab faib ua ntau lub code sib txuas, thiab lwm hom barcode.</string>
+    <string name="capture_barcode_tips_title">Nyeem barcode</string>
+    <string name="capture_barcode_tips_body">Lub cuab yeej no nyeem barcode los ntawm koj daim duab. Kom tau zoo tshaj:\n• Thaij ib lub barcode xwb. Yog daim duab muaj ntau lub barcode txawv, yuav tsis nyeem ib lub li.\n• Muab tag nrho lub barcode tso rau hauv daim duab, nrog rau ntug dawb ntawm ob sab kawg.\n• Tuav lub koob yees duab ncaj thiab ze txaus kom cov kab puv feem ntau ntawm qhov dav ntawm daim duab, thiab xyuas kom lawv meej.\n• Zam kev ci rov qab thiab tej sab nkhaus.\nMuaj tej lub barcode uas nyeem tsis tau: cov puas, txiav lossis me heev, barcode uas tso sib tshooj, thiab 2D code xws li QR.</string>
+    <string name="capture_action_save">Khaws</string>
+    <string name="capture_saved">Tau khaws cov ntaub ntawv lawm</string>
+    <string name="capture_save_failed">Khaws tsis tau cov ntaub ntawv. Sim dua.</string>
+    <string name="capture_unsaved_title">Muab pov tseg cov uas sau?</string>
+    <string name="capture_unsaved_body">Cov ntaub ntawv no tseem tsis tau khaws. Yog koj tawm tam sim no, cov uas koj sau yuav ploj.</string>
+    <string name="capture_unsaved_discard">Pov tseg</string>
+    <string name="capture_unsaved_keep">Kho ntxiv</string>
+    <string name="capture_draft_resume_text">Koj muaj cov ntaub ntawv tsis tau khaws txij li %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Koj muaj cov kev hloov tsis tau khaws txij li %1$s.</string>
+    <string name="capture_draft_resume">Ua ntxiv</string>
+    <string name="capture_draft_discard">Pov tseg nws</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d ntawm %2$d daim duab</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Ntxiv tsawg kawg %d daim duab.</item>
+    </plurals>
+    <string name="capture_photo_take">Thaij duab</string>
+    <string name="capture_photo_choose">Xaiv duab</string>
+    <string name="capture_photo_description">Duab %1$d</string>
+    <string name="capture_attachment_earlier">Ua ntej</string>
+    <string name="capture_attachment_later">Tom qab</string>
+    <string name="capture_attachment_remove">Tshem</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d ntawm %2$d lub suab</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Ntxiv tsawg kawg %d lub suab.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Txog %1$s ib lub</string>
+    <string name="capture_audio_clip">Suab %1$d, %2$s</string>
+    <string name="capture_audio_play">Mloog</string>
+    <string name="capture_audio_stop_playback">Nres</string>
+    <string name="capture_audio_record">Kaw suab</string>
+    <string name="capture_audio_choose">Xaiv ntaub ntawv suab</string>
+    <string name="capture_audio_recording">Tab tom kaw %1$s</string>
+    <string name="capture_audio_stop_recording">Nres</string>
+    <string name="capture_media_processing">Tab tom ua…</string>
+    <string name="capture_microphone_title">Lub mic</string>
+    <string name="capture_microphone_explanation">Txhawm rau kaw suab, daim app no xav tau kev nkag mus rau lub mic. Nws kaw tsuas yog thaum koj kaw suab, thiab khaws cov suab rau hauv lub cuab yeej no.</string>
+    <string name="capture_microphone_continue">Mus ntxiv</string>
+    <string name="capture_microphone_off">Kev nkag mus rau lub mic raug kaw rau daim app no, yog li nws kaw tsis tau. Koj qhib tau hauv cov chaw teeb tsa ntawm daim app, lossis ntxiv ntaub ntawv suab hloov.</string>
+    <string name="capture_microphone_settings">Qhib chaw teeb tsa</string>
+    <string name="capture_scan_take_picture">Thaij duab</string>
+    <string name="capture_scan_choose_picture">Xaiv duab</string>
+    <string name="capture_scan_not_found">Tsis pom code hauv daim duab. Saib cov lus qhia thiab sim dua.</string>
+    <string name="capture_scan_several">Daim duab muaj ntau lub code. Thaij ib lub code xwb.</string>
+    <string name="capture_scan_unreadable">Daim duab no nyeem tsis tau.</string>
+    <string name="capture_photo_limit">Cov ntaub ntawv twb muaj duab ntau tshaj uas tso cai lawm.</string>
+    <string name="capture_photo_unreadable">Daim duab no siv tsis tau.</string>
+    <string name="capture_audio_limit">Cov ntaub ntawv twb muaj suab ntau tshaj uas tso cai lawm.</string>
+    <string name="capture_audio_too_long">Lub suab no ntev dhau.</string>
+    <string name="capture_audio_unreadable">Cov ntaub ntawv suab no siv tsis tau.</string>
+    <string name="capture_audio_recording_failed">Pib kaw suab tsis tau. Sim dua.</string>
+    <string name="capture_audio_playback_failed">Lub suab no mloog tsis tau.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">एखन धरि कोनो स्थान नहि</string>
+    <string name="locations_no_match">अहाँक फ़िल्टर सँ कोनो स्थान नहि मिलल।</string>
+    <string name="locations_new_title">नव स्थान</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक लिअ</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">देशांतर</string>
+    <string name="locations_accuracy">सटीकता</string>
+    <string name="locations_accuracy_meters">सटीकता (m)</string>
+    <string name="locations_measured">नापबाक समय</string>
+    <string name="locations_coordinates_explanation">ऐप एहि डिवाइसक स्थान 30 सेकंड धरि पढ़ैत अछि आ सभसँ सटीक परिणाम रखैत अछि।</string>
+    <string name="locations_precise">सटीक</string>
+    <string name="locations_approximate">अनुमानित</string>
+    <string name="locations_failed">स्थानक पता नहि चलि सकल।</string>
+    <string name="locations_off">एहि डिवाइस पर लोकेशन बंद अछि।</string>
+    <string name="locations_permission_off">ऐप एहि डिवाइसक लोकेशन प्रयोग नहि कऽ सकैत अछि। अहाँ सेटिंगमे अनुमति दऽ सकैत छी।</string>
+    <string name="locations_item_choose">स्थान चुनू</string>
+</resources>

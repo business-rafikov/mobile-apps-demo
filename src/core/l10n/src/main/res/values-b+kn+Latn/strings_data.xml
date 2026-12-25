@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup rachisi</string>
+    <string name="data_backup_content">Backupnalli nimma ellaa daakhalegalu, photogalu mattu audio clipgalive, aadare settingsgalu illa.</string>
+    <string name="data_operation_running">Innondu kelasa innoo nadeyuttide. Adu mugiyuvavarege kaayiri.</string>
+    <string name="data_restore">Backupninda marusthaapisi</string>
+    <string name="data_restore_choose">Backup file aayke maadi</string>
+    <string name="data_restore_wrong_password">Password tappaagide</string>
+    <string name="data_restore_not_backup">Ee file haalaagide athavaa ee appna backup alla.</string>
+    <string name="data_restore_newer">Ee backup appna hosa aavruttiyalli rachisalaagide. Modalu app update maadi.</string>
+    <string name="data_restore_merge">Eegiruva datage serisi</string>
+    <string name="data_restore_merge_text">Daakhale eradaralloo iddare, koneyadaagi badalaada aavruttiyannu ulisalaaguttade.</string>
+    <string name="data_restore_replace">Eegiruva data badalisi</string>
+    <string name="data_restore_replace_text">Appnalli eegiruva ellaa datavannu modalu alisalaaguttade.</string>
+    <string name="data_restore_done">Backup marusthaapisalaagide.</string>
+    <string name="data_restore_links">Phone samparkadondige eega jodaneyillada samparkagalu: %1$d</string>
+    <string name="data_retention_keep">Daakhalegalannu idabekaada avadhi</string>
+    <string name="data_retention_forever">Shaashwatavaagi</string>
+    <string name="data_retention_custom">Nimma dinagala sankhye</string>
+    <string name="data_retention_interval">Avadhi mugida daakhalegalannu alisi</string>
+    <string name="data_interval_daily">Pratidina</string>
+    <string name="data_interval_weekly">Prativaara</string>
+    <string name="data_interval_biweekly">Prati 2 vaarakke</string>
+    <string name="data_interval_monthly">Pratitingalu (30 dina)</string>
+    <string name="data_retention_tasks">Avadhi mugida kelasagalannu alisi</string>
+    <string name="data_retention_count">Eega alisuva daakhalegalu: %1$s</string>
+    <string name="data_retention_count_tasks">Eega alisuva kelasagalu: %1$s</string>
+    <string name="data_retention_notice">Aneka deshagalalli terige mattu lekkapatra kaanoonugala prakaara vyavahaarada daakhalegalannu halavu varsha idabeku. Avugalannu paalisuvudu nimma javaabdaari.</string>
+    <string name="data_reminder">Backup jnaapane</string>
+    <string name="data_reminder_off">Off</string>
+    <string name="data_reminder_text">Swalpa samayadinda backup maadilla. Ee saadhana kaledare athavaa haalaadare, nimma data kooda kaledu hoguttade.</string>
+    <string name="data_delete_all">Ellaa datavannu alisi</string>
+    <string name="data_delete_all_text">Ee appina ellaa data mattu settingsannu ee saadhanadinda alisalaaguttade. Neevu ulisida athavaa kaluhisida filegalu uliyuttave.</string>
+    <string name="data_storage_alert">Storage bahutek tumbide: %1$s khaali. Ee vegadalli idu shighrave mugiyabahudu. Jaaga khaali maadi, athavaa backup maadi haleya daakhalegalannu alisi athavaa “%2$s” kadime maadi.</string>
+    <string name="data_storage_settings">Storage settingsgalu</string>
+    <string name="data_settings_open">Data settingsgalu</string>
+    <string name="data_storage_close">Muchchi</string>
+    <string name="data_damaged">Ee appina data haalaagide. Yaavudannoo alisalaagilla.</string>
+</resources>

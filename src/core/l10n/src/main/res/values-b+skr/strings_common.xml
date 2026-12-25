@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">پچھاں</string>
+    <string name="common_busy">کم تھیندا پئے…</string>
+    <string name="common_busy_still_working">اڄݨ کم چلدا پئے۔ ایں وچ تھوڑا ویلا لڳ سڳدا ہے۔</string>
+    <string name="common_action_ok">ٹھیک</string>
+    <string name="common_action_cancel">منسوخ کرو</string>
+    <string name="common_search_label">ڳولو</string>
+    <string name="common_search_nothing_found">کجھ نہیں لبھیا</string>
+    <string name="common_action_retry">ولا کوشش کرو</string>
+    <string name="common_action_home">گھر</string>
+    <string name="common_action_filter">فلٹر</string>
+    <string name="common_action_add_new">نواں شامل کرو</string>
+    <string name="common_action_delete">مٹاؤ</string>
+    <string name="common_action_done">تھی ڳیا</string>
+    <string name="common_action_export">برآمد</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">منسوخ تھیندا پئے…</string>
+    <string name="common_progress_cancel_title">ہݨے روکوں؟</string>
+    <string name="common_progress_cancel_body">ہُݨ تائیں کیتا کم سٹ ݙتا ویسی۔</string>
+    <string name="common_progress_cancel_confirm">روکو</string>
+    <string name="common_progress_cancel_keep">جاری رکھو</string>
+</resources>

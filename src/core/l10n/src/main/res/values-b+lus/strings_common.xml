@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kir leh</string>
+    <string name="common_busy">Thawk mek…</string>
+    <string name="common_busy_still_working">La thawk mek. Hun rei lo te a duh mai thei.</string>
+    <string name="common_action_ok">Ok</string>
+    <string name="common_action_cancel">Sut rawh</string>
+    <string name="common_search_label">Zawng rawh</string>
+    <string name="common_search_nothing_found">Engmah hmuh a ni lo</string>
+    <string name="common_action_retry">Tum leh rawh</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Thlitfim</string>
+    <string name="common_action_add_new">Thar belh rawh</string>
+    <string name="common_action_delete">Paih rawh</string>
+    <string name="common_action_done">Zo</string>
+    <string name="common_action_export">Export</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Sut mek a ni…</string>
+    <string name="common_progress_cancel_title">Tunah tihtawp dawn em ni?</string>
+    <string name="common_progress_cancel_body">Tih tawh zawng zawng paih a ni ang.</string>
+    <string name="common_progress_cancel_confirm">Titawp</string>
+    <string name="common_progress_cancel_keep">Chhunzawm</string>
+</resources>

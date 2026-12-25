@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ಫಾರ್ಮ್ಯಾಟ್</string>
+    <string name="export_file_summary">ಸಾರಾಂಶ</string>
+    <string name="export_file_created">ರಚಿಸಿದ್ದು</string>
+    <string name="export_count">ದಾಖಲೆಗಳು: %1$d</string>
+    <string name="export_format_xlsx">ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ (XLSX)</string>
+    <string name="export_format_csv">ಸರಳ ಕೋಷ್ಟಕ (CSV)</string>
+    <string name="export_format_txt">ಓದಬಹುದಾದ ಪಠ್ಯ (TXT)</string>
+    <string name="export_include_photos">ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="export_include_audio">ಆಡಿಯೊ ಕ್ಲಿಪ್‌ಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="export_state_protected">ಫೈಲ್‌ಗಳು ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ರಕ್ಷಿತವಾಗಿರುತ್ತವೆ.</string>
+    <string name="export_state_unprotected">ಫೈಲ್‌ಗಳು ರಕ್ಷಿತವಾಗಿರುವುದಿಲ್ಲ. ಫೈಲ್ ಪಡೆದ ಯಾರಾದರೂ ಅದನ್ನು ಓದಬಹುದು, ಸಂದೇಶ ಅಥವಾ ಇಮೇಲ್ ಸೇವೆ ಕೂಡ.</string>
+    <string name="export_password_label">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="export_password_show">ಪಾಸ್‌ವರ್ಡ್ ತೋರಿಸಿ</string>
+    <string name="export_password_hide">ಪಾಸ್‌ವರ್ಡ್ ಮರೆಮಾಡಿ</string>
+    <string name="export_password_generate">ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ</string>
+    <string name="export_password_too_short">ಕನಿಷ್ಠ %1$d ಅಕ್ಷರಗಳನ್ನು ಬಳಸಿ.</string>
+    <string name="export_password_weak">ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="export_password_medium">ಮಧ್ಯಮ ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="export_password_strong">ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="export_password_guidance">ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಫೈಲ್‌ಗಿಂತ ಬೇರೆ ಮಾರ್ಗದಲ್ಲಿ ಕಳುಹಿಸಿ. ಸ್ವೀಕರಿಸುವವರಿಗೆ AES ನಿಂದ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ZIP ಫೈಲ್‌ಗಳನ್ನು ತೆರೆಯುವ ಪ್ರೋಗ್ರಾಂ ಬೇಕು, ಉದಾಹರಣೆಗೆ 7-Zip, WinRAR ಅಥವಾ Keka.</string>
+    <string name="export_notice_title">ರಫ್ತು ಮಾಡುವ ಮುನ್ನ</string>
+    <string name="export_notice_body">• ಫೈಲ್ ಈ ಆ್ಯಪ್‌ನ ರಕ್ಷಣೆಯಿಂದ ಹೊರಗೆ ಹೋಗುತ್ತದೆ.\n• ಅದನ್ನು ಯಾರು ಪಡೆಯುತ್ತಾರೆ ಮತ್ತು ನೀವು ಹೇಗೆ ಕಳುಹಿಸುತ್ತೀರಿ ಎಂಬುದಕ್ಕೆ ನೀವೇ ಜವಾಬ್ದಾರರು.\n• ಮೆಸೆಂಜರ್ ಅಥವಾ ಇಮೇಲ್ ಮೂಲಕ ಕಳುಹಿಸಿದ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಗೆ ಡೇಟಾ ರಕ್ಷಣಾ ಕಾನೂನು ಅನ್ವಯಿಸಬಹುದು.</string>
+    <string name="export_notice_hide">ಮತ್ತೆ ತೋರಿಸಬೇಡಿ</string>
+    <string name="export_create">ಫೈಲ್ ರಚಿಸಿ</string>
+    <string name="export_phase_preparing">ಸಿದ್ಧವಾಗುತ್ತಿದೆ…</string>
+    <string name="export_phase_records">ದಾಖಲೆಗಳನ್ನು ಬರೆಯಲಾಗುತ್ತಿದೆ…</string>
+    <string name="export_phase_attachments">ಫೋಟೋ ಮತ್ತು ಆಡಿಯೊ ಕ್ಲಿಪ್ ಸೇರಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="export_phase_finishing">ಪೂರ್ಣಗೊಳ್ಳುತ್ತಿದೆ…</string>
+    <string name="export_failed">ಫೈಲ್ ರಚಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="export_storage_full">ಸಾಕಷ್ಟು ಜಾಗ ಇಲ್ಲ. ಕನಿಷ್ಠ %1$s ಖಾಲಿ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="export_ready">ಫೈಲ್ ಸಿದ್ಧವಾಗಿದೆ.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

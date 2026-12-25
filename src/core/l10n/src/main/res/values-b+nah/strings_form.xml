@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Inin teléfono tlapohualli amo cualli. Xicyectili, noso xicpepena ialtepeuh ihuan xiquixtili tlapohualli tlen mopanahuia.</string>
+    <string name="form_phone_country_choose">Xicpepena altepetl</string>
+    <string name="form_phone_country_title">Ialtepeuh tlapohualli</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yancuic motequipano</string>
+    <string name="form_phone_country_all">Nochi altepetl</string>
+    <string name="form_error_required">Monequi</string>
+    <string name="form_error_not_a_number">Xictlali ce tlapohualli.</string>
+    <string name="form_error_ambiguous_number">Inin tlapohualli amo nesi cualli. Xictequipano %1$s inic decimal ihuan amo xictlali separador de miles.</string>
+    <string name="form_error_format">Formato amo cualli.</string>
+    <string name="form_error_below_min">Monequi achi %1$s.</string>
+    <string name="form_error_above_max">Monequi amo mopanahuis %1$s.</string>
+    <string name="form_error_phone_characters">Xictequipano zan tlapohualli, +, cahualli, guion ihuan paréntesis.</string>
+    <string name="form_error_email">Xictlali ce email quen name@example.com.</string>
+    <string name="form_error_no_currency">Amo tlen tomin pepentoc. Xicpepena ipan Ajustes.</string>
+    <string name="form_error_scan">Amo hueli motequipanoz inin código. Occeppa xicpohua.</string>
+    <string name="form_error_value">Amo hueli motequipanoz inin tlen. Occeppa xictlali.</string>
+    <string name="form_error_messenger_no_phone">Inin servicio amo quintemohua tlacah ica teléfono tlapohualli. Xictlali itoca usuario.</string>
+    <string name="form_error_messenger_username">Inin itoca usuario noso ID amo cualli inic inin servicio.</string>
+    <string name="form_error_messenger_link">Inin enlace amo ica perfil enlace tlen inin servicio.</string>
+    <string name="form_error_messenger_workspace">Xictlali itoca workspace tlen ichan (itoca.slack.com).</string>
+    <string name="form_error_messenger_name">Xictlali itoca mensajería (hasta 50 tlahcuilolli).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Xictlali achi %d tlahcuilolli.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Amo xicpanahui %d tlahcuilolli.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Amo xicpanahui %d decimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Xicpepena achi %d tlen.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Amo xicpepena achi %d tlen.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Amo motlalijtoc</string>
+    <string name="form_boolean_yes">Quema</string>
+    <string name="form_boolean_no">Amo</string>
+    <string name="form_action_clear">Xicchipahua</string>
+    <string name="form_time_title">Xicpepena hora</string>
+    <string name="form_currency_title">Tomin</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Teléfono tlapohualli</string>
+    <string name="form_messenger_kind_username">Itoca usuario</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mensajería</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Miembro ID</string>
+    <string name="form_scan_none">Ayamo tlen mopohua</string>
+    <string name="form_scan_read">Xicpohua itech foto</string>
+    <string name="form_scan_read_again">Occeppa xicpohua</string>
+    <string name="form_scan_format">Formato: %1$s</string>
+    <string name="form_photos_label">Ixcopincayotl</string>
+    <string name="form_clips_label">Audio</string>
+</resources>

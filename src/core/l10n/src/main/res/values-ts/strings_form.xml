@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Leyi a hi nomboro ya riqingho leyi faneleke. Yi lulamise, kumbe u hlawula tiko ra yona u susa tinomboro to engetela.</string>
+    <string name="form_phone_country_choose">Hlawula tiko</string>
+    <string name="form_phone_country_title">Tiko ra nomboro</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Leswi tirhisiweke sweswinyana</string>
+    <string name="form_phone_country_all">Matiko ni swifundza hinkwaswo</string>
+    <string name="form_error_required">Swa laveka</string>
+    <string name="form_error_not_a_number">Nghenisa nomboro.</string>
+    <string name="form_error_ambiguous_number">Nomboro leyi a yi twisisiseki. Tirhisa %1$s eka tidesimali u nga tirhisi swihambanisi swa magidi.</string>
+    <string name="form_error_format">Xivumbeko a xi lulamanga.</string>
+    <string name="form_error_below_min">Yi fanele ku va %1$s kumbe ku tlula.</string>
+    <string name="form_error_above_max">Yi fanele ku va %1$s kumbe ehansi.</string>
+    <string name="form_error_phone_characters">Tirhisa tinomboro, +, swivandla, tidexi ni mabulakete ntsena.</string>
+    <string name="form_error_email">Nghenisa adirese ya imeyili ku fana na vito@example.com.</string>
+    <string name="form_error_no_currency">A ku vekiwanga mali. Hlawula yin\'we eka Swiyimiso.</string>
+    <string name="form_error_scan">Khodi leyi a yi tirhiseki. Yi hlaye nakambe.</string>
+    <string name="form_error_value">Ntikelo lowu a wu tirhiseki. Wu nghenisa nakambe.</string>
+    <string name="form_error_messenger_no_phone">Vukorhokeri lebyi a byi kumi vanhu hi nomboro ya riqingho. Nghenisa vito ra mutirhisi.</string>
+    <string name="form_error_messenger_username">Vito leri ra mutirhisi kumbe ID a swi lulamanga eka vukorhokeri lebyi.</string>
+    <string name="form_error_messenger_link">Linki leyi a hi linki ya phurofayili ya vukorhokeri lebyi.</string>
+    <string name="form_error_messenger_workspace">Nghenisa vito ra workspace ku suka eka adirese ya yona (vito.slack.com).</string>
+    <string name="form_error_messenger_name">Nghenisa vito ra messenger (ku fika eka maletere ya 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Nghenisa letere %d kumbe ku tlula.</item>
+        <item quantity="other">Nghenisa maletere %d kumbe ku tlula.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Tirhisa letere %d kumbe ehansi.</item>
+        <item quantity="other">Tirhisa maletere %d kumbe ehansi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Tirhisa ndhawu ya desimali %d kumbe ehansi.</item>
+        <item quantity="other">Tirhisa tindhawu ta desimali %d kumbe ehansi.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Hlawula nhlawulo %d kumbe ku tlula.</item>
+        <item quantity="other">Hlawula tinhlawulo %d kumbe ku tlula.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Hlawula nhlawulo %d kumbe ehansi.</item>
+        <item quantity="other">Hlawula tinhlawulo %d kumbe ehansi.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">A swi vekiwanga</string>
+    <string name="form_boolean_yes">Ina</string>
+    <string name="form_boolean_no">E-e</string>
+    <string name="form_action_clear">Sula</string>
+    <string name="form_time_title">Hlawula nkarhi</string>
+    <string name="form_currency_title">Mali</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomboro ya riqingho</string>
+    <string name="form_messenger_kind_username">Vito ra mutirhisi</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya xirho</string>
+    <string name="form_scan_none">A ku si hlayiwa nchumu</string>
+    <string name="form_scan_read">Hlaya eka xifaniso</string>
+    <string name="form_scan_read_again">Hlaya nakambe</string>
+    <string name="form_scan_format">Xivumbeko: %1$s</string>
+    <string name="form_photos_label">Swifaniso</string>
+    <string name="form_clips_label">Tikhilipi ta mpfumawulo</string>
+</resources>

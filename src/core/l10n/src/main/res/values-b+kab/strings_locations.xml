@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Mazal ulac imukan</string>
+    <string name="locations_no_match">Ulac amkan yemṣadan d yimsizdeg-ik.</string>
+    <string name="locations_new_title">Amkan amaynut</string>
+    <string name="locations_coordinates_label">Timsidag</string>
+    <string name="locations_coordinates_get">Awi-d timsidag</string>
+    <string name="locations_latitude">Tarrut</string>
+    <string name="locations_longitude">Tehri</string>
+    <string name="locations_accuracy">Taseddi</string>
+    <string name="locations_accuracy_meters">Taseddi (m)</string>
+    <string name="locations_measured">Akud n ukat</string>
+    <string name="locations_coordinates_explanation">Asnas iqqar adig n yibenk-a arma d 30 n tasinin, iḥerrez agmuḍ yesseddin akk.</string>
+    <string name="locations_precise">S tseddi</string>
+    <string name="locations_approximate">S umata</string>
+    <string name="locations_failed">Ur yettwaf ara wadig.</string>
+    <string name="locations_off">Adig yensa deg yibenk-a.</string>
+    <string name="locations_permission_off">Asnas ur izmir ara ad iseqdec adig n yibenk-a. Tzemreḍ ad tsirgeḍ deg yiɣewwaren.</string>
+    <string name="locations_item_choose">Fren imukan</string>
+</resources>

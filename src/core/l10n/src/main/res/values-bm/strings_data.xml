@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Marali filanan dilan</string>
+    <string name="data_backup_content">I ka sɛbɛnw, jaw ani kumakanw bɛɛ bɛ marali filanan kɔnɔ, nka labɛnw tɛ a la.</string>
+    <string name="data_operation_running">Baara wɛrɛ bɛ ka kɛ hali bi. I ka a laban makɔnɔ.</string>
+    <string name="data_restore">Segin marali filanan na</string>
+    <string name="data_restore_choose">Marali filanan fili sugandi</string>
+    <string name="data_restore_wrong_password">Gundo daɲɛ man ɲi</string>
+    <string name="data_restore_not_backup">Nin fili tiɲɛna walima app in ka marali filanan tɛ.</string>
+    <string name="data_restore_newer">Nin marali filanan dilala ni app sugu kura ye. Fɔlɔ ka app kuraya.</string>
+    <string name="data_restore_merge">A fara kunnafoni sigilenw kan</string>
+    <string name="data_restore_merge_text">Ni sɛbɛn dɔ bɛ u fila bɛɛ la, min yɛlɛmana laban na, o bɛ mara.</string>
+    <string name="data_restore_replace">Kunnafoni sigilenw falen</string>
+    <string name="data_restore_replace_text">Kunnafoni minnu bɛ app kɔnɔ sisan, u bɛɛ bɛ jɔsi fɔlɔ.</string>
+    <string name="data_restore_done">Marali filanan seginna.</string>
+    <string name="data_restore_links">Kontakiw minnu ni telefɔni jɛɲɔgɔn cɛ tigɛra: %1$d</string>
+    <string name="data_retention_keep">Sɛbɛnw mara waati</string>
+    <string name="data_retention_forever">Badaa</string>
+    <string name="data_retention_custom">I yɛrɛ ka tile hakɛ</string>
+    <string name="data_retention_interval">Sɛbɛn waati tɛmɛnenw jɔsi</string>
+    <string name="data_interval_daily">Don o don</string>
+    <string name="data_interval_weekly">Dɔgɔkun o dɔgɔkun</string>
+    <string name="data_interval_biweekly">Dɔgɔkun 2 o 2</string>
+    <string name="data_interval_monthly">Kalo o kalo (tile 30)</string>
+    <string name="data_retention_tasks">Baarakɛta waati tɛmɛnenw jɔsi</string>
+    <string name="data_retention_count">Sɛbɛn minnu bɛ jɔsi sisan: %1$s</string>
+    <string name="data_retention_count_tasks">Baarakɛta minnu bɛ jɔsi sisan: %1$s</string>
+    <string name="data_retention_notice">Jamana caman na, takasi ni jatebɔ sariyaw b\'a ɲini jago sɛbɛnw ka mara san damadɔ kɔnɔ. I yɛrɛ de ka kan k\'u labato.</string>
+    <string name="data_reminder">Marali filanan hakilijigin</string>
+    <string name="data_reminder_off">A fagalen don</string>
+    <string name="data_reminder_text">A mɛɛnna marali filanan ma kɛ. Ni minɛn in tununna walima a tiɲɛna, i ka kunnafoniw fana bɛ tunun.</string>
+    <string name="data_delete_all">Kunnafoniw bɛɛ jɔsi</string>
+    <string name="data_delete_all_text">App in ka kunnafoniw ni a labɛnw bɛɛ bɛna jɔsi minɛn in kan. I ye dosiye minnu mara walima ka ci, olu bɛ to yen.</string>
+    <string name="data_storage_alert">Maralikɛyɔrɔ bɛ ka fa: %1$s lankolon tora. Ni a taara ten, a bɛ se ka ban sɔɔni. Yɔrɔ lankolonya, walima marali filanan kɛ ka sɛbɛn kɔrɔw jɔsi walima ka “%2$s” dɔgɔya.</string>
+    <string name="data_storage_settings">Maralikɛyɔrɔ labɛnw</string>
+    <string name="data_settings_open">Kunnafoniw labɛnw</string>
+    <string name="data_storage_close">Datugu</string>
+    <string name="data_damaged">App in ka kunnafoniw tiɲɛna. Foyi ma jɔsi.</string>
+</resources>

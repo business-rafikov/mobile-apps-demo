@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Chưa có công việc</string>
+    <string name="tasks_empty_body">Các công việc bạn thêm sẽ hiển thị ở đây.</string>
+    <string name="tasks_no_match">Không có công việc nào khớp với bộ lọc.</string>
+    <string name="tasks_new_title">Công việc mới</string>
+    <string name="tasks_show_done">Hiện công việc đã xong</string>
+    <string name="tasks_description_label">Mô tả</string>
+    <string name="tasks_details_label">Chi tiết</string>
+    <string name="tasks_severity_label">Mức độ quan trọng</string>
+    <string name="tasks_severity_standard">Bình thường</string>
+    <string name="tasks_severity_important">Quan trọng</string>
+    <string name="tasks_severity_critical">Nghiêm trọng</string>
+    <string name="tasks_type_task">Công việc</string>
+    <string name="tasks_type_issue">Sự cố</string>
+    <string name="tasks_deadline_label">Hạn chót</string>
+    <string name="tasks_cost_label">Chi phí</string>
+    <string name="tasks_done_label">Đã xong</string>
+    <string name="tasks_assignee_label">Người phụ trách</string>
+    <string name="tasks_assignee_choose">Chọn người phụ trách</string>
+    <string name="tasks_item_choose">Chọn công việc</string>
+</resources>

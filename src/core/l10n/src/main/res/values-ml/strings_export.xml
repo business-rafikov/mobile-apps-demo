@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ഫോർമാറ്റ്</string>
+    <string name="export_file_summary">സംഗ്രഹം</string>
+    <string name="export_file_created">സൃഷ്ടിച്ചത്</string>
+    <string name="export_count">റെക്കോർഡുകൾ: %1$d</string>
+    <string name="export_format_xlsx">സ്പ്രെഡ്ഷീറ്റ് (XLSX)</string>
+    <string name="export_format_csv">ലളിതമായ പട്ടിക (CSV)</string>
+    <string name="export_format_txt">വായിക്കാവുന്ന വാചകം (TXT)</string>
+    <string name="export_include_photos">ഫോട്ടോകൾ ഉൾപ്പെടുത്തുക</string>
+    <string name="export_include_audio">ഓഡിയോ ക്ലിപ്പുകൾ ഉൾപ്പെടുത്തുക</string>
+    <string name="export_state_protected">ഫയലുകൾ പാസ്‌വേഡ് കൊണ്ട് സംരക്ഷിക്കും.</string>
+    <string name="export_state_unprotected">ഫയലുകൾ സംരക്ഷിക്കില്ല. ഫയൽ ലഭിക്കുന്ന ആർക്കും അത് വായിക്കാം, സന്ദേശ അല്ലെങ്കിൽ ഇമെയിൽ സേവനത്തിനും.</string>
+    <string name="export_password_label">പാസ്‌വേഡ്</string>
+    <string name="export_password_show">പാസ്‌വേഡ് കാണിക്കുക</string>
+    <string name="export_password_hide">പാസ്‌വേഡ് മറയ്ക്കുക</string>
+    <string name="export_password_generate">പാസ്‌വേഡ് സൃഷ്ടിക്കുക</string>
+    <string name="export_password_too_short">കുറഞ്ഞത് %1$d അക്ഷരങ്ങൾ ഉപയോഗിക്കുക.</string>
+    <string name="export_password_weak">ദുർബലമായ പാസ്‌വേഡ്</string>
+    <string name="export_password_medium">ഇടത്തരം പാസ്‌വേഡ്</string>
+    <string name="export_password_strong">ശക്തമായ പാസ്‌വേഡ്</string>
+    <string name="export_password_guidance">പാസ്‌വേഡ് ഫയലിൽ നിന്ന് വ്യത്യസ്തമായ മാർഗത്തിൽ അയയ്ക്കുക. സ്വീകരിക്കുന്നയാൾക്ക് AES എൻക്രിപ്റ്റ് ചെയ്ത ZIP ഫയലുകൾ തുറക്കുന്ന പ്രോഗ്രാം വേണം, ഉദാഹരണത്തിന് 7-Zip, WinRAR അല്ലെങ്കിൽ Keka.</string>
+    <string name="export_notice_title">കയറ്റുമതിക്ക് മുമ്പ്</string>
+    <string name="export_notice_body">• ഫയൽ ഈ ആപ്പിന്റെ സംരക്ഷണത്തിൽ നിന്ന് പുറത്തുപോകുന്നു.\n• അത് ആർക്ക് ലഭിക്കുന്നു, എങ്ങനെ അയയ്ക്കുന്നു എന്നതിന് ഉത്തരവാദി നിങ്ങളാണ്.\n• മെസഞ്ചർ അല്ലെങ്കിൽ ഇമെയിൽ വഴി അയയ്ക്കുന്ന വ്യക്തിഗത വിവരങ്ങൾക്ക് ഡാറ്റാ സംരക്ഷണ നിയമം ബാധകമാകാം.</string>
+    <string name="export_notice_hide">വീണ്ടും കാണിക്കരുത്</string>
+    <string name="export_create">ഫയൽ സൃഷ്ടിക്കുക</string>
+    <string name="export_phase_preparing">തയ്യാറാകുന്നു…</string>
+    <string name="export_phase_records">റെക്കോർഡുകൾ എഴുതുന്നു…</string>
+    <string name="export_phase_attachments">ഫോട്ടോകളും ഓഡിയോ ക്ലിപ്പുകളും ചേർക്കുന്നു…</string>
+    <string name="export_phase_finishing">പൂർത്തിയാക്കുന്നു…</string>
+    <string name="export_failed">ഫയൽ സൃഷ്ടിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="export_storage_full">ആവശ്യത്തിന് ഇടമില്ല. കുറഞ്ഞത് %1$s ഒഴിവാക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="export_ready">ഫയൽ തയ്യാറാണ്.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

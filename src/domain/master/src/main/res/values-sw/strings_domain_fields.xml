@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Kichwa</string>
+    <string name="domain_fields_description_label">Maelezo</string>
+    <string name="domain_fields_rate_label">Kiwango</string>
+    <string name="domain_fields_enabled_label">Imewashwa</string>
+    <string name="domain_fields_phone_label">Simu</string>
+    <string name="domain_fields_photos_label">Picha</string>
+    <string name="domain_fields_voice_notes_label">Ujumbe wa sauti</string>
+    <string name="domain_fields_reference_qr_label">QR ya marejeleo</string>
+    <string name="domain_fields_barcode_label">Msimbopau</string>
+</resources>

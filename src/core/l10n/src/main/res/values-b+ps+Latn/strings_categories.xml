@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">La hits kategorai nishta</string>
+    <string name="categories_empty_body">Hagha kategorai che taso yey zyatawai, dalta ba skaari. Har kategorai kawalay shi warukay kategorai wolari.</string>
+    <string name="categories_no_match">Hits kategorai staso la latawan sara samoon na khuri.</string>
+    <string name="categories_new_title">Nawe kategorai</string>
+    <string name="categories_name_label">Num</string>
+    <string name="categories_parent_label">Mor kategorai</string>
+    <string name="categories_parent_none">Hits (pora kacha)</string>
+    <string name="categories_parent_locked">Da kategorai warukay kategorai lari, nu ka pora kacha ke patey kezhi.</string>
+    <string name="categories_unsaved_body">Pa de kategorai ke staso badlunona la save shawi na di. Ka os lar shai, dagha ba wraka shi.</string>
+    <string name="categories_save_failed">Kategorai save na shwa. Bya hatsa wakrai.</string>
+    <string name="categories_missing">Daa kategorai nor nishta.</string>
+    <string name="categories_delete_title">Daa kategorai rangawalai?</string>
+    <string name="categories_delete_body">Da de warukay kategorai ba hum rang shi. Recorduna ba patey shi; yawazey ba daa kategorai la laase warkri. Da kar berta na ragarzi.</string>
+    <string name="categories_delete_subcategories">Warukay kategorai: %1$d</string>
+    <string name="categories_delete_items">Tarli shawi recorduna: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Hits kategorai nishta</string>
+    <string name="categories_item_choose">Kategorai wotakai</string>
+</resources>

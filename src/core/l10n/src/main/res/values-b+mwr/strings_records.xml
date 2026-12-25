@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">हाल कोई रिकॉर्ड कोनी</string>
+    <string name="records_empty_body_add">थे जोड़्योड़ा रिकॉर्ड अठै दीखैला।</string>
+    <string name="records_load_failed">रिकॉर्ड लोड नीं हो सक्या।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कोई भी</string>
+    <string name="records_no_match">थांरी सोध या फिल्टर सूं कोई रिकॉर्ड मेळ नीं खावै।</string>
+    <string name="records_clear_search_and_filters">सोध अर फिल्टर मिटावो</string>
+    <string name="records_delete_title">ओ रिकॉर्ड मिटावणो है?</string>
+    <string name="records_delete_body">इणरा फोटू, ऑडियो क्लिप, लिंक अर बिना सहेज्या बदळाव ई मिट जासी। इणनै पाछो नीं करीज सकै।</string>
+    <string name="records_delete_photos">फोटू: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">चुण्योड़ा रिकॉर्ड मिटावणा है?</string>
+    <string name="records_delete_many_body">वांरा फोटू, ऑडियो क्लिप, लिंक अर बिना सहेज्या बदळाव ई मिट जासी। इणनै पाछो नीं करीज सकै।</string>
+    <string name="records_selected_count">चुण्योड़ा: %1$d</string>
+    <string name="records_select_all">सगळा चुणो</string>
+    <string name="records_delete_failed">मिटा नीं सक्या। पाछो कोसिस करो।</string>
+    <string name="records_missing">ओ रिकॉर्ड अबै कोनी।</string>
+    <string name="records_item_none">कोई रिकॉर्ड कोनी</string>
+    <string name="records_item_choose">रिकॉर्ड चुणो</string>
+    <string name="records_filter_more">और फ़िल्टर</string>
+    <string name="records_filter_form_body">थारै काम लियोड़ा हर समूह में कम सूं कम एक चुण्योड़ै सूं मिलता रिकॉर्ड दिखावै। श्रेणी में उणरी उपश्रेणियां भी सामल है।</string>
+    <string name="records_filter_task_types">काम रा प्रकार</string>
+    <string name="records_filter_apply">रिकॉर्ड दिखावो</string>
+</resources>

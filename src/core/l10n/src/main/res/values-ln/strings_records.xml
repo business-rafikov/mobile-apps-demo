@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Mokanda moko te naino</string>
+    <string name="records_empty_body_add">Mikanda oyo obakisi ekomonana awa.</string>
+    <string name="records_load_failed">Mikanda ekoki koya te.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Molongo: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nyonso</string>
+    <string name="records_no_match">Mokanda moko te ekokani na boluki to ba-filtre na bino.</string>
+    <string name="records_clear_search_and_filters">Longola boluki mpe ba-filtre</string>
+    <string name="records_delete_title">Kolongola mokanda oyo?</string>
+    <string name="records_delete_body">Bafoto na yango, mingongo, bokangami mpe mbongwana oyo ebombami te ekolongolama mpe. Likambo oyo ekoki kozongisama te.</string>
+    <string name="records_delete_photos">Bafoto: %1$d</string>
+    <string name="records_delete_clips">Mingongo: %1$d</string>
+    <string name="records_delete_many_title">Kolongola mikanda oyo boponi?</string>
+    <string name="records_delete_many_body">Bafoto na yango, mingongo, bokangami mpe mbongwana oyo ebombami te ekolongolama mpe. Likambo oyo ekoki kozongisama te.</string>
+    <string name="records_selected_count">Eponami: %1$d</string>
+    <string name="records_select_all">Kopona nyonso</string>
+    <string name="records_delete_failed">Kolongola ekokaki te. Bómeka lisusu.</string>
+    <string name="records_missing">Mokanda oyo ezali lisusu te.</string>
+    <string name="records_item_none">Mikanda ezali te</string>
+    <string name="records_item_choose">Pona mikanda</string>
+    <string name="records_filter_more">Bafiltre mosusu</string>
+    <string name="records_filter_form_body">Elakisaka mikanda oyo ekokani na ata eloko moko oyo oponi na etuluku nyonso oyo osaleli. Lolenge moko ezalaka na balolenge na yango ya mike.</string>
+    <string name="records_filter_task_types">Balolenge ya misala</string>
+    <string name="records_filter_apply">Lakisa mikanda</string>
+</resources>

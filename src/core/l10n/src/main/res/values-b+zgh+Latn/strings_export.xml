@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Tamsilt</string>
+    <string name="export_file_summary">Agzul</string>
+    <string name="export_file_created">Ittuskar</string>
+    <string name="export_count">Iseklasen: %1$d</string>
+    <string name="export_format_xlsx">Tawriqt n usiḍen (XLSX)</string>
+    <string name="export_format_csv">Taflwit tafrart (CSV)</string>
+    <string name="export_format_txt">Aḍris i tɣuri (TXT)</string>
+    <string name="export_include_photos">Sseddu tiwlafin</string>
+    <string name="export_include_audio">Sseddu igezmen n imesli</string>
+    <string name="export_state_protected">Ifayluten ad ttuḥerzen s tguri n uzray.</string>
+    <string name="export_state_unprotected">Ifayluten ur rad ttuḥerzen. Winna yumẓen afaylu izmer ad t iɣer, ula tanafut n tuzinin neɣ n imayl.</string>
+    <string name="export_password_label">Taguri n uzray</string>
+    <string name="export_password_show">Sken taguri n uzray</string>
+    <string name="export_password_hide">Ssentel taguri n uzray</string>
+    <string name="export_password_generate">Snulfu taguri n uzray</string>
+    <string name="export_password_too_short">Ssemres ma drus %1$d n isekkilen.</string>
+    <string name="export_password_weak">Taguri n uzray tafessast</string>
+    <string name="export_password_medium">Taguri n uzray tanammast</string>
+    <string name="export_password_strong">Taguri n uzray idusen</string>
+    <string name="export_password_guidance">Azen taguri n uzray s ubrid yaḍen mačči win ufaylu. Amermas ira aɣawas nna irezmen ifayluten ZIP ittuwgelhen s AES, zund 7-Zip, WinRAR neɣ Keka.</string>
+    <string name="export_notice_title">Dat ussufeɣ</string>
+    <string name="export_notice_body">• Afaylu iffeɣ seg uḥraz n tesnsi ad.\n• Kyyin ad igan amasay xef winna rad t yameẓ d mamenk rad t tazned.\n• Isefka inimanen ittuznen s tesnsi n tuzinin neɣ imayl zemren ad ilin ddaw usaḍuf n uḥraz n isefka.</string>
+    <string name="export_notice_hide">Ad ur teskent daɣ</string>
+    <string name="export_create">Snulfu afaylu</string>
+    <string name="export_phase_preparing">Asujed…</string>
+    <string name="export_phase_records">Tirra n iseklasen…</string>
+    <string name="export_phase_attachments">Tirni n tewlafin d igezmen n imesli…</string>
+    <string name="export_phase_finishing">Asmed…</string>
+    <string name="export_failed">Ur izmir ad ittusnulfu ufaylu. Ɛreḍ daɣ.</string>
+    <string name="export_storage_full">Ur teqddi tallunt. Sali ma drus %1$s syin ɛreḍ daɣ.</string>
+    <string name="export_ready">Afaylu yujed.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

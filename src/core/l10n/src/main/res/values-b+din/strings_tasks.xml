@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Acïn luɔi</string>
+    <string name="tasks_empty_body">Luɔi cï juak abï tïŋ tɛ̈n.</string>
+    <string name="tasks_no_match">Acïn luɔi thöŋ kek kän wïc.</string>
+    <string name="tasks_new_title">Luɔi yam</string>
+    <string name="tasks_show_done">Nyuɔth luɔi cï thök</string>
+    <string name="tasks_description_label">Tëtë</string>
+    <string name="tasks_details_label">Wɛ̈t kɔ̈k</string>
+    <string name="tasks_severity_label">Thiekic</string>
+    <string name="tasks_severity_standard">Ee yic</string>
+    <string name="tasks_severity_important">Apuɔth</string>
+    <string name="tasks_severity_critical">Athiek apɛi</string>
+    <string name="tasks_type_task">Luɔi</string>
+    <string name="tasks_type_issue">Kë rac</string>
+    <string name="tasks_deadline_label">Köl thök</string>
+    <string name="tasks_cost_label">Wëu</string>
+    <string name="tasks_done_label">Acï thök</string>
+    <string name="tasks_assignee_label">Raan luui</string>
+    <string name="tasks_assignee_choose">Lɔc raan luui</string>
+    <string name="tasks_item_choose">Lɔc luɔi</string>
+</resources>

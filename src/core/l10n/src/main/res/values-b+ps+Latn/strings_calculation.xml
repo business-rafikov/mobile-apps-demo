@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pa sifar wesh</string>
+    <string name="calculation_error_overflow">Shmera dera loya da</string>
+    <string name="calculation_error_invalid_input">Nasam maloomaat</string>
+    <string name="calculation_verify_results">Tar rasmi karowane wrande paayle wugorai.</string>
+</resources>

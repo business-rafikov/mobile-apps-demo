@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Tiukila</string>
+    <string name="common_busy">Ci lingiwa…</string>
+    <string name="common_busy_still_working">Ci lingiwa handi. Ci pondola oku pita otembo yitito.</string>
+    <string name="common_action_ok">Ciwa</string>
+    <string name="common_action_cancel">Ecela</string>
+    <string name="common_search_label">Sanda</string>
+    <string name="common_search_nothing_found">Ka ku sangiwile cimue</string>
+    <string name="common_action_retry">Eca vali</string>
+    <string name="common_action_home">Konjo</string>
+    <string name="common_action_filter">Sola</string>
+    <string name="common_action_add_new">Wezelapo cimue</string>
+    <string name="common_action_delete">Sukula</string>
+    <string name="common_action_done">Ca pua</string>
+    <string name="common_action_export">Tundisa</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Oku liwekapo…</string>
+    <string name="common_progress_cancel_title">Oku kekamisa cilo?</string>
+    <string name="common_progress_cancel_body">Evi via lingiwa toke cilo vi ka imbiwa.</string>
+    <string name="common_progress_cancel_confirm">Kekamisa</string>
+    <string name="common_progress_cancel_keep">Amamako</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Summary</string>
+    <string name="export_file_created">Time wey dem create am</string>
+    <string name="export_count">Records: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Simple table (CSV)</string>
+    <string name="export_format_txt">Text wey person fit read (TXT)</string>
+    <string name="export_include_photos">Put foto join</string>
+    <string name="export_include_audio">Put audio clips join</string>
+    <string name="export_state_protected">Password go protect the files.</string>
+    <string name="export_state_unprotected">Nothing go protect the files. Anybody wey get the file fit read am, even the message or email service.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Show password</string>
+    <string name="export_password_hide">Hide password</string>
+    <string name="export_password_generate">Make password</string>
+    <string name="export_password_too_short">Use at least %1$d characters.</string>
+    <string name="export_password_weak">Weak password</string>
+    <string name="export_password_medium">Middle password</string>
+    <string name="export_password_strong">Strong password</string>
+    <string name="export_password_guidance">Send the password for another way, no be the same way with the file. The person wey go get am need program wey fit open ZIP files wey AES lock, like 7-Zip, WinRAR or Keka.</string>
+    <string name="export_notice_title">Before you export</string>
+    <string name="export_notice_body">• The file dey comot from the protection of this app.\n• Na you get responsibility for who go get am and how you send am.\n• Person data wey you send with messenger or email fit dey under data protection law.</string>
+    <string name="export_notice_hide">No show am again</string>
+    <string name="export_create">Make file</string>
+    <string name="export_phase_preparing">E dey prepare…</string>
+    <string name="export_phase_records">E dey write records…</string>
+    <string name="export_phase_attachments">E dey add foto and audio clips…</string>
+    <string name="export_phase_finishing">E dey finish…</string>
+    <string name="export_failed">The file no fit make. Try again.</string>
+    <string name="export_storage_full">Space no reach. Free at least %1$s and try again.</string>
+    <string name="export_ready">The file don ready.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Yan èdè rẹ</string>
+    <string name="onboarding_continue">Tẹ̀síwájú</string>
+    <string name="onboarding_adult_title">Ṣé o ti pé ọmọ ọdún 18?</string>
+    <string name="onboarding_adult_body">Ìṣàfilọ́lẹ̀ yìí wà fún àwọn àgbàlagbà nìkan. Jọ̀wọ́ fìdí rẹ̀ múlẹ̀ pé o ti pé ọmọ ọdún 18 tàbí jù bẹ́ẹ̀ lọ.</string>
+    <string name="onboarding_adult_yes">Bẹ́ẹ̀ ni, mo ti pé 18</string>
+    <string name="onboarding_adult_no">Bẹ́ẹ̀ kọ́</string>
+    <string name="onboarding_not_adult_title">Àgbàlagbà nìkan</string>
+    <string name="onboarding_not_adult_body">O gbọ́dọ̀ ti pé ọmọ ọdún 18 tàbí jù bẹ́ẹ̀ lọ láti lo ìṣàfilọ́lẹ̀ yìí.</string>
+    <string name="onboarding_close_app">Pa ìṣàfilọ́lẹ̀</string>
+    <string name="onboarding_terms_title">Òfin àti àṣírí</string>
+    <string name="onboarding_terms_body">Jọ̀wọ́ ṣí kí o sì ka ìwé kọ̀ọ̀kan nísàlẹ̀. Nípa títẹ Gbà, o fara mọ́ Àwọn Òfin Lílò o sì fìdí rẹ̀ múlẹ̀ pé o ti ka Ìlànà Àṣírí.</string>
+    <string name="onboarding_terms_updated_title">Òfin tuntun</string>
+    <string name="onboarding_terms_updated_body">Àwọn ìwé òfin wa ti yípadà. Jọ̀wọ́ ṣí kí o sì ka ìwé kọ̀ọ̀kan nísàlẹ̀, lẹ́yìn náà tẹ Gbà láti máa lo ìṣàfilọ́lẹ̀ náà lọ.</string>
+    <string name="onboarding_terms_opened">A ti ṣí i</string>
+    <string name="onboarding_terms_not_opened">A kò tíì ṣí i</string>
+    <string name="onboarding_terms_open_hint">Ṣí ìwé kọ̀ọ̀kan láti mú Gbà ṣiṣẹ́.</string>
+    <string name="onboarding_terms_accept">Gbà</string>
+    <string name="onboarding_encryption_title">Dátà rẹ àti ìfipamọ́ àṣírí</string>
+    <string name="onboarding_encryption_body">Ní àtilẹ̀wá, a ń fi dátà rẹ pamọ́ láìsí ìfipamọ́ àṣírí sórí ẹ̀rọ yìí. Bí o bá fẹ́ ìfipamọ́ àṣírí, tàn án kí o tó tẹ dátà tó ṣe pàtàkì: dátà tí a ti fi pamọ́ láìsí ìfipamọ́ àṣírí lẹ́ẹ̀kan kò ṣeé pa rẹ́ pátápátá kúrò nínú ibi ìpamọ́ ẹ̀rọ lẹ́yìn náà.</string>
+    <string name="onboarding_encryption_turn_on">Tan ìfipamọ́ àṣírí</string>
+    <string name="onboarding_encryption_not_now">Kì í ṣe báyìí</string>
+    <string name="onboarding_region_title">Orílẹ̀-èdè àti owó</string>
+    <string name="onboarding_region_body">Orílẹ̀-èdè rẹ ló ń pinnu bí nọ́ńbà, ọjọ́ àti nọ́ńbà fóònù ṣe máa hàn. Owó náà ni a ń lò fún gbogbo iye owó nínú áàpù náà.</string>
+    <string name="onboarding_region_country_label">Orílẹ̀-èdè tàbí agbègbè</string>
+    <string name="onboarding_region_currency_choose">Yan owó</string>
+</resources>

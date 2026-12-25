@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Los backup</string>
+    <string name="data_backup_content">Backup nigi ndiko, picha gi twak mag dwol mari duto, to oonge gi settings.</string>
+    <string name="data_operation_running">Tich machielo podi dhi nyime. Rit nyaka otieki.</string>
+    <string name="data_restore">Duogi koa e backup</string>
+    <string name="data_restore_choose">Yier fail mar backup</string>
+    <string name="data_restore_wrong_password">Password ok en kare</string>
+    <string name="data_restore_not_backup">Failni okethore kata ok en backup mar app-ni.</string>
+    <string name="data_restore_newer">Backup-ni olos gi version manyien mar app. Kuong iket app obed manyien.</string>
+    <string name="data_restore_merge">Med kuom data mantie</string>
+    <string name="data_restore_merge_text">Ka ndiko nitie e ariyogo, version ma olok mogik ema ikano.</string>
+    <string name="data_restore_replace">Kaw kar data mantie</string>
+    <string name="data_restore_replace_text">Data duto mantie e app sani ikuongo iruch.</string>
+    <string name="data_restore_done">Backup oseduogi.</string>
+    <string name="data_restore_links">Jo ma ok chak otudore gi ng\'at manie simu: %1$d</string>
+    <string name="data_retention_keep">Kan ndiko kuom</string>
+    <string name="data_retention_forever">Nyaka chieng\'</string>
+    <string name="data_retention_custom">Kwan ndalo miyiero</string>
+    <string name="data_retention_interval">Ruch ndiko ma kindegi orumo</string>
+    <string name="data_interval_daily">Pile</string>
+    <string name="data_interval_weekly">Juma ka juma</string>
+    <string name="data_interval_biweekly">Bang\' jumbe 2</string>
+    <string name="data_interval_monthly">Dwe ka dwe (ndalo 30)</string>
+    <string name="data_retention_tasks">Ruch tije ma kindegi orumo</string>
+    <string name="data_retention_count">Ndiko miruch sani: %1$s</string>
+    <string name="data_retention_count_tasks">Tije miruch sani: %1$s</string>
+    <string name="data_retention_notice">E pinje mang\'eny, chike mag osuru gi akaunti dwaro ni okan ndiko mag ohala kuom higni mang\'eny. En tingi mar luwogi.</string>
+    <string name="data_reminder">Paro mar backup</string>
+    <string name="data_reminder_off">Oloro</string>
+    <string name="data_reminder_text">Osekawo kinde ka backup ok olos. Ka gir tich ni olal kata okethore, data ni bende biro lal.</string>
+    <string name="data_delete_all">Ruch data duto</string>
+    <string name="data_delete_all_text">Data duto gi settings mag app ni ibiro ruchi e gir tich ni. Faende ma isekano kata ioro biro dong\'.</string>
+    <string name="data_storage_alert">Kar keno chiegni pong\': %1$s odong\'. Ka odhi kamae, onyalo rumo machiegni. Wit moko, kata los backup kendo iruch ndiko machon kata idok “%2$s” chien.</string>
+    <string name="data_storage_settings">Settings mag kar keno</string>
+    <string name="data_settings_open">Settings mag data</string>
+    <string name="data_storage_close">Lor</string>
+    <string name="data_damaged">Data mar app ni osekethore. Onge gima oseruchi.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">項目</string>
+    <string name="home_section_tasks">任務</string>
+    <string name="home_section_contacts">聯絡人</string>
+    <string name="home_section_groups">群組</string>
+    <string name="home_section_categories">類別</string>
+    <string name="home_section_locations">地點</string>
+    <string name="home_section_settings">設定</string>
+    <string name="home_action_new_item">新項目</string>
+</resources>

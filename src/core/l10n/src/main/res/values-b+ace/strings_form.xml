@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nomor telepon h\'an sah. Peugot, atawa piléh nanggroe jih ngon sampôh angka nyang leubèh.</string>
+    <string name="form_phone_country_choose">Piléh nanggroe</string>
+    <string name="form_phone_country_title">Nanggroe nomor</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Barô geungui</string>
+    <string name="form_phone_country_all">Mandum nanggroe ngon wilayah</string>
+    <string name="form_error_required">Wajéb</string>
+    <string name="form_error_not_a_number">Peutamong angka.</string>
+    <string name="form_error_ambiguous_number">Angka nyoe h\'an jeulaih. Ngui %1$s keu desimal ngon bek ngui peumisah ribèe.</string>
+    <string name="form_error_format">Format jih h\'an sah.</string>
+    <string name="form_error_below_min">Paléng siteuk %1$s.</string>
+    <string name="form_error_above_max">Paléng lé %1$s.</string>
+    <string name="form_error_phone_characters">Ngui angka, +, spasi, tanda hubông ngon kurông mantong.</string>
+    <string name="form_error_email">Peutamong alamat email lagée name@example.com.</string>
+    <string name="form_error_no_currency">Goh lom na mata péng nyang geuatô. Piléh bak Pengaturan.</string>
+    <string name="form_error_scan">Code nyoe h\'an jeuet geungui. Beuet lom.</string>
+    <string name="form_error_value">Nilai nyoe h\'an jeuet geungui. Peutamong lom.</string>
+    <string name="form_error_messenger_no_phone">Layanan nyoe h\'an mita ureueng ngon nomor telepon. Peutamong nan ureueng ngui.</string>
+    <string name="form_error_messenger_username">Nan ureueng ngui atawa ID nyoe h\'an sah keu layanan nyoe.</string>
+    <string name="form_error_messenger_link">Tautan nyoe kon tautan profil layanan nyoe.</string>
+    <string name="form_error_messenger_workspace">Peutamong nan workspace nibak alamat jih (name.slack.com).</string>
+    <string name="form_error_messenger_name">Peutamong nan messenger (paléng lé 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Peutamong paléng siteuk %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Ngui paléng lé %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ngui paléng lé %d angka desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Piléh paléng siteuk %d piléhan.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Piléh paléng lé %d piléhan.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Goh lom geuatô</string>
+    <string name="form_boolean_yes">Nyo</string>
+    <string name="form_boolean_no">Kon</string>
+    <string name="form_action_clear">Sampôh</string>
+    <string name="form_time_title">Piléh watèe</string>
+    <string name="form_currency_title">Mata péng</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomor telepon</string>
+    <string name="form_messenger_kind_username">Nan ureueng ngui</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID anggota</string>
+    <string name="form_scan_none">Goh lom na nyang geubeuet</string>
+    <string name="form_scan_read">Beuet nibak gamba</string>
+    <string name="form_scan_read_again">Beuet lom</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip audio</string>
+</resources>

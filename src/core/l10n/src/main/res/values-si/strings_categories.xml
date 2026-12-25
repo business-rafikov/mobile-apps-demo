@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">තවම ප්‍රවර්ග නැත</string>
+    <string name="categories_empty_body">ඔබ එකතු කරන ප්‍රවර්ග මෙහි පෙන්වයි. සෑම ප්‍රවර්ගයකටම උප ප්‍රවර්ග තිබිය හැකිය.</string>
+    <string name="categories_no_match">ඔබේ සෙවුමට ගැළපෙන ප්‍රවර්ගයක් නැත.</string>
+    <string name="categories_new_title">නව ප්‍රවර්ගය</string>
+    <string name="categories_name_label">නම</string>
+    <string name="categories_parent_label">මව් ප්‍රවර්ගය</string>
+    <string name="categories_parent_none">කිසිවක් නැත (ඉහළම මට්ටම)</string>
+    <string name="categories_parent_locked">මෙම ප්‍රවර්ගයට උප ප්‍රවර්ග ඇති නිසා එය ඉහළම මට්ටමේ රැඳේ.</string>
+    <string name="categories_unsaved_body">මෙම ප්‍රවර්ගයට ඔබ කළ වෙනස්කම් තවම සුරැකී නැත. දැන් පිටවුවහොත් ඒවා නැති වේ.</string>
+    <string name="categories_save_failed">ප්‍රවර්ගය සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="categories_missing">මෙම ප්‍රවර්ගය තවදුරටත් නොමැත.</string>
+    <string name="categories_delete_title">මෙම ප්‍රවර්ගය මකන්නද?</string>
+    <string name="categories_delete_body">එහි උප ප්‍රවර්ග ද මැකී යයි. වාර්තා ඉතිරි වේ; ඒවාට අහිමි වන්නේ මෙම ප්‍රවර්ග පමණි. මෙය අහෝසි කළ නොහැක.</string>
+    <string name="categories_delete_subcategories">උප ප්‍රවර්ග: %1$d</string>
+    <string name="categories_delete_items">සම්බන්ධිත වාර්තා: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ප්‍රවර්ග නැත</string>
+    <string name="categories_item_choose">ප්‍රවර්ග තෝරන්න</string>
+</resources>

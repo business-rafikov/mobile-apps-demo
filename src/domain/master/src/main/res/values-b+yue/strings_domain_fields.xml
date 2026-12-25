@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">標題</string>
+    <string name="domain_fields_description_label">描述</string>
+    <string name="domain_fields_rate_label">比率</string>
+    <string name="domain_fields_enabled_label">已啟用</string>
+    <string name="domain_fields_phone_label">電話</string>
+    <string name="domain_fields_photos_label">相片</string>
+    <string name="domain_fields_voice_notes_label">語音筆記</string>
+    <string name="domain_fields_reference_qr_label">參考 QR</string>
+    <string name="domain_fields_barcode_label">barcode</string>
+</resources>

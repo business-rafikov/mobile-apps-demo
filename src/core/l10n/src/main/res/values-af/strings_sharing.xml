@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">E-pos</string>
+    <string name="sharing_target_more">Meer…</string>
+    <string name="sharing_target_save">Stoor op toestel</string>
+    <string name="sharing_subject">%1$s – data-uitvoer, %2$s</string>
+    <string name="sharing_body">Aangehegte lêer: %2$s, rekords: %1$d</string>
+    <string name="sharing_large_file">Hierdie lêer is groot (%1$s). Baie e-posdienste weier aanhegsels van meer as 20 MB.</string>
+    <string name="sharing_app_missing">Hierdie app kon nie oopmaak nie. Kies \'n ander een.</string>
+    <string name="sharing_file_expired">Die lêer is nie meer beskikbaar nie. Skep dit weer.</string>
+    <string name="sharing_saved">Lêer gestoor</string>
+    <string name="sharing_save_failed">Die lêer kon nie gestoor word nie. Probeer weer.</string>
+    <string name="sharing_history_title">Uitgevoerde en gedeelde lêers</string>
+    <string name="sharing_history_empty">Nog geen lêers nie</string>
+    <string name="sharing_history_note">Hierdie lys wys nie of \'n lêer aangekom het nie.</string>
+    <string name="sharing_history_other_app">\'n Ander app</string>
+    <string name="sharing_history_encrypted">Geënkripteer</string>
+</resources>

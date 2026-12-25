@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">আপনার ভাষা বেছে নিন</string>
+    <string name="onboarding_continue">চালিয়ে যান</string>
+    <string name="onboarding_adult_title">আপনার বয়স কি 18 বা তার বেশি?</string>
+    <string name="onboarding_adult_body">এই অ্যাপ শুধু প্রাপ্তবয়স্কদের জন্য। অনুগ্রহ করে নিশ্চিত করুন যে আপনার বয়স 18 বছর বা তার বেশি।</string>
+    <string name="onboarding_adult_yes">হ্যাঁ, আমার বয়স 18+</string>
+    <string name="onboarding_adult_no">না</string>
+    <string name="onboarding_not_adult_title">শুধু প্রাপ্তবয়স্কদের জন্য</string>
+    <string name="onboarding_not_adult_body">এই অ্যাপ ব্যবহার করতে আপনার বয়স 18 বা তার বেশি হতে হবে।</string>
+    <string name="onboarding_close_app">অ্যাপ বন্ধ করুন</string>
+    <string name="onboarding_terms_title">শর্তাবলি ও গোপনীয়তা</string>
+    <string name="onboarding_terms_body">অনুগ্রহ করে নিচের প্রতিটি নথি খুলে পড়ুন। গ্রহণ করুন-এ ট্যাপ করে আপনি ব্যবহারের শর্তাবলিতে সম্মতি দিচ্ছেন এবং নিশ্চিত করছেন যে আপনি গোপনীয়তা নীতি পড়েছেন।</string>
+    <string name="onboarding_terms_updated_title">হালনাগাদ শর্তাবলি</string>
+    <string name="onboarding_terms_updated_body">আমাদের আইনি নথি বদলেছে। অনুগ্রহ করে নিচের প্রতিটি নথি খুলে পড়ুন, তারপর অ্যাপ ব্যবহার চালিয়ে যেতে গ্রহণ করুন-এ ট্যাপ করুন।</string>
+    <string name="onboarding_terms_opened">খোলা হয়েছে</string>
+    <string name="onboarding_terms_not_opened">এখনো খোলা হয়নি</string>
+    <string name="onboarding_terms_open_hint">গ্রহণ করুন চালু করতে প্রতিটি নথি খুলুন।</string>
+    <string name="onboarding_terms_accept">গ্রহণ করুন</string>
+    <string name="onboarding_encryption_title">আপনার ডেটা ও এনক্রিপশন</string>
+    <string name="onboarding_encryption_body">ডিফল্টভাবে আপনার ডেটা এই ডিভাইসে এনক্রিপশন ছাড়া রাখা হয়। এনক্রিপশন চাইলে সংবেদনশীল ডেটা দেওয়ার আগেই এটি চালু করুন: একবার এনক্রিপশন ছাড়া রাখা ডেটা পরে ডিভাইসের স্টোরেজ থেকে নির্ভরযোগ্যভাবে মোছা যায় না।</string>
+    <string name="onboarding_encryption_turn_on">এনক্রিপশন চালু করুন</string>
+    <string name="onboarding_encryption_not_now">এখন নয়</string>
+    <string name="onboarding_region_title">দেশ ও মুদ্রা</string>
+    <string name="onboarding_region_body">সংখ্যা, তারিখ ও ফোন নম্বর কীভাবে দেখানো হবে তা আপনার দেশ ঠিক করে। অ্যাপের সব টাকার পরিমাণে এই মুদ্রা ব্যবহৃত হয়।</string>
+    <string name="onboarding_region_country_label">দেশ বা অঞ্চল</string>
+    <string name="onboarding_region_currency_choose">মুদ্রা বেছে নিন</string>
+</resources>

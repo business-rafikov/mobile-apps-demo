@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ka kuli ovikasi</string>
+    <string name="categories_empty_body">Ovikasi wa kuatisa vi limbuka apa. Ocikasi cimue lacimue ci pondola okukala lovikasi vitito.</string>
+    <string name="categories_no_match">Ka kuli ocikasi ci likuata leci o sanda.</string>
+    <string name="categories_new_title">Ocikasi cokaliye</string>
+    <string name="categories_name_label">Onduko</string>
+    <string name="categories_parent_label">Ocikasi cinene</string>
+    <string name="categories_parent_none">Ka kuli (konano)</string>
+    <string name="categories_parent_locked">Ocikasi eci ci kuete ovikasi vitito, omo liaco ci kala konano.</string>
+    <string name="categories_unsaved_body">Apongoloko wa linga kocikasi eci ka a lundiwile. Nda wa tunda cilo, a pandiwa.</string>
+    <string name="categories_save_failed">Ocikasi ka ca lundiwile. Eca vali.</string>
+    <string name="categories_missing">Ocikasi eci ka ci kuli vali.</string>
+    <string name="categories_delete_title">Sukula ocikasi eci?</string>
+    <string name="categories_delete_body">Ovikasi viaco vitito vi sukuliwa vio. Ovisonehua vi kala; vi pandiwa ovikasi evi lika. Eci ka ci tiukiswa.</string>
+    <string name="categories_delete_subcategories">Ovikasi vitito: %1$d</string>
+    <string name="categories_delete_items">Ovisonehua vi likuata: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ka kuli ovikasi</string>
+    <string name="categories_item_choose">Nola ovikasi</string>
+</resources>

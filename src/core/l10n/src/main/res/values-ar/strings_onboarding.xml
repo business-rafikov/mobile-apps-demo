@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">اختر لغتك</string>
+    <string name="onboarding_continue">متابعة</string>
+    <string name="onboarding_adult_title">هل عمرك 18 سنة أو أكثر؟</string>
+    <string name="onboarding_adult_body">هذا التطبيق مخصص للبالغين فقط. يرجى تأكيد أن عمرك 18 سنة أو أكثر.</string>
+    <string name="onboarding_adult_yes">نعم، عمري 18 سنة أو أكثر</string>
+    <string name="onboarding_adult_no">لا</string>
+    <string name="onboarding_not_adult_title">للبالغين فقط</string>
+    <string name="onboarding_not_adult_body">يجب أن يكون عمرك 18 سنة أو أكثر لاستخدام هذا التطبيق.</string>
+    <string name="onboarding_close_app">إغلاق التطبيق</string>
+    <string name="onboarding_terms_title">الشروط والخصوصية</string>
+    <string name="onboarding_terms_body">يرجى فتح كل مستند أدناه وقراءته. بالنقر على قبول، فإنك توافق على شروط الاستخدام وتؤكد أنك قرأت سياسة الخصوصية.</string>
+    <string name="onboarding_terms_updated_title">شروط محدّثة</string>
+    <string name="onboarding_terms_updated_body">تغيرت مستنداتنا القانونية. يرجى فتح كل مستند أدناه وقراءته، ثم انقر على قبول لمواصلة استخدام التطبيق.</string>
+    <string name="onboarding_terms_opened">تم الفتح</string>
+    <string name="onboarding_terms_not_opened">لم يُفتح بعد</string>
+    <string name="onboarding_terms_open_hint">افتح كل مستند لتفعيل زر قبول.</string>
+    <string name="onboarding_terms_accept">قبول</string>
+    <string name="onboarding_encryption_title">بياناتك والتشفير</string>
+    <string name="onboarding_encryption_body">تُخزَّن بياناتك افتراضيًا دون تشفير على هذا الجهاز. إذا كنت تريد التشفير، ففعّله قبل إدخال بيانات حساسة: البيانات التي خُزنت مرة دون تشفير لا يمكن محوها بشكل موثوق من ذاكرة الجهاز لاحقًا.</string>
+    <string name="onboarding_encryption_turn_on">تفعيل التشفير</string>
+    <string name="onboarding_encryption_not_now">ليس الآن</string>
+    <string name="onboarding_region_title">البلد والعملة</string>
+    <string name="onboarding_region_body">يحدد بلدك طريقة عرض الأرقام والتواريخ وأرقام الهواتف. وتُستخدم العملة لجميع المبالغ في التطبيق.</string>
+    <string name="onboarding_region_country_label">البلد أو المنطقة</string>
+    <string name="onboarding_region_currency_choose">اختيار العملة</string>
+</resources>

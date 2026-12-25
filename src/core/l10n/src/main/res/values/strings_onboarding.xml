@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- All onboarding texts are legally relevant (claude/main/privacy-legal.md, *In-app notices*): always fully localized; TODO(legal-review) final wording. -->
+    <!-- Title of the first onboarding screen, where the user picks the app language. Max 40 characters. -->
+    <string name="onboarding_language_title">Choose your language</string>
+    <!-- Button that confirms an onboarding screen and goes to the next one. Max 20 characters. -->
+    <string name="onboarding_continue">Continue</string>
+    <!-- Title of the second onboarding screen, where the user picks the country and the currency. Max 40 characters. -->
+    <string name="onboarding_region_title">Country and currency</string>
+    <!-- Body of that screen: what the two choices do. Max 250 characters. -->
+    <string name="onboarding_region_body">Your country sets how numbers, dates and phone numbers are shown. The currency is used for all amounts in the app.</string>
+    <!-- Label of the chosen country and title of the country list. Max 40 characters. -->
+    <string name="onboarding_region_country_label">Country or region</string>
+    <!-- Button that opens the currency list. Max 30 characters. -->
+    <string name="onboarding_region_currency_choose">Choose currency</string>
+    <!-- Title of the 18+ confirmation screen. Max 40 characters. -->
+    <string name="onboarding_adult_title">Are you 18 or older?</string>
+    <!-- Body of the 18+ confirmation screen. No date of birth is asked. Max 200 characters. -->
+    <string name="onboarding_adult_body">This app is for adults only. Please confirm that you are 18 years of age or older.</string>
+    <!-- Button: the user confirms being 18 or older. Max 30 characters. -->
+    <string name="onboarding_adult_yes">Yes, I am 18 or older</string>
+    <!-- Button: the user is younger than 18. Max 20 characters. -->
+    <string name="onboarding_adult_no">No</string>
+    <!-- Title of the screen shown when the user is younger than 18. Max 40 characters. -->
+    <string name="onboarding_not_adult_title">Adults only</string>
+    <!-- Body of the screen shown when the user is younger than 18. Max 200 characters. -->
+    <string name="onboarding_not_adult_body">You must be 18 or older to use this app.</string>
+    <!-- Button that closes the app. Max 20 characters. -->
+    <string name="onboarding_close_app">Close app</string>
+    <!-- Title of the screen with the Terms of Use and the Privacy Policy on first launch. Max 40 characters. -->
+    <string name="onboarding_terms_title">Terms and privacy</string>
+    <!-- Body of the terms screen on first launch. Max 250 characters. -->
+    <string name="onboarding_terms_body">Please open and read each document below. By tapping Accept, you agree to the Terms of Use and confirm that you have read the Privacy Policy.</string>
+    <!-- Title of the terms screen when the legal documents were updated since the user last accepted them. Max 40 characters. -->
+    <string name="onboarding_terms_updated_title">Updated terms</string>
+    <!-- Body of the terms screen when the legal documents were updated. Max 250 characters. -->
+    <string name="onboarding_terms_updated_body">Our legal documents have changed. Please open and read each document below, then tap Accept to continue using the app.</string>
+    <!-- Status line under a legal document that the user has opened. Max 30 characters. -->
+    <string name="onboarding_terms_opened">Opened</string>
+    <!-- Status line under a legal document that the user has not opened yet. Max 30 characters. -->
+    <string name="onboarding_terms_not_opened">Not opened yet</string>
+    <!-- Hint shown while the Accept button is disabled. Max 100 characters. -->
+    <string name="onboarding_terms_open_hint">Open each document to enable Accept.</string>
+    <!-- Button that accepts the legal documents. Max 20 characters. -->
+    <string name="onboarding_terms_accept">Accept</string>
+    <!-- Title of the storage-encryption notice after the terms. Max 40 characters. -->
+    <string name="onboarding_encryption_title">Your data and encryption</string>
+    <!-- Body of the storage-encryption notice: data is unencrypted by default; turn on encryption before entering sensitive data, because deleting unencrypted data from storage is not a guaranteed secure wipe. Max 400 characters. -->
+    <string name="onboarding_encryption_body">Your data is stored unencrypted on this device by default. If you want encryption, turn it on before you enter sensitive data: data that was once stored unencrypted cannot be reliably wiped from the device\'s storage later.</string>
+    <!-- Button that opens the "Allow encryption" confirmation dialog. Max 30 characters. -->
+    <string name="onboarding_encryption_turn_on">Turn on encryption</string>
+    <!-- Button that skips the encryption notice; encryption can be turned on later in Settings → Security. Max 20 characters. -->
+    <string name="onboarding_encryption_not_now">Not now</string>
+</resources>

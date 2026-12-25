@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Önce en yeni</string>
+    <string name="domain_list_sort_oldest">Önce en eski</string>
+    <string name="domain_list_sort_title">Başlık A–Z</string>
+</resources>

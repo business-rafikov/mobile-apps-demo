@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ចំណងជើង</string>
+    <string name="domain_fields_description_label">ការពិពណ៌នា</string>
+    <string name="domain_fields_rate_label">អត្រា</string>
+    <string name="domain_fields_enabled_label">បានបើក</string>
+    <string name="domain_fields_phone_label">ទូរស័ព្ទ</string>
+    <string name="domain_fields_photos_label">រូបថត</string>
+    <string name="domain_fields_voice_notes_label">កំណត់ចំណាំសំឡេង</string>
+    <string name="domain_fields_reference_qr_label">QR យោង</string>
+    <string name="domain_fields_barcode_label">បាកូដ</string>
+</resources>

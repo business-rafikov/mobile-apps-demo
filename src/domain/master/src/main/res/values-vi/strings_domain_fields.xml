@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Tiêu đề</string>
+    <string name="domain_fields_description_label">Mô tả</string>
+    <string name="domain_fields_rate_label">Tỷ lệ</string>
+    <string name="domain_fields_enabled_label">Đang bật</string>
+    <string name="domain_fields_phone_label">Điện thoại</string>
+    <string name="domain_fields_photos_label">Ảnh</string>
+    <string name="domain_fields_voice_notes_label">Ghi chú giọng nói</string>
+    <string name="domain_fields_reference_qr_label">QR tham chiếu</string>
+    <string name="domain_fields_barcode_label">Mã vạch</string>
+</resources>

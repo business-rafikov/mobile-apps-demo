@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Akukabikho ndidi</string>
+    <string name="categories_empty_body">Iindidi ozongezayo ziya kuvela apha. Udidi ngalunye lunokuba neendidana.</string>
+    <string name="categories_no_match">Akukho didi lufanayo nento oyikhangelayo.</string>
+    <string name="categories_new_title">Udidi olutsha</string>
+    <string name="categories_name_label">Igama</string>
+    <string name="categories_parent_label">Udidi olukhulu</string>
+    <string name="categories_parent_none">Akukho (phezulu)</string>
+    <string name="categories_parent_locked">Olu didi luneendidana, ngoko luhlala phezulu.</string>
+    <string name="categories_unsaved_body">Utshintsho lwakho kolu didi alukagcinwa. Ukuba uyaphuma ngoku, luya kulahleka.</string>
+    <string name="categories_save_failed">Udidi aluzange lugcinwe. Zama kwakhona.</string>
+    <string name="categories_missing">Olu didi alusekho.</string>
+    <string name="categories_delete_title">Cima olu didi?</string>
+    <string name="categories_delete_body">Iindidana zalo nazo ziya kucinywa. Iirekhodi ziya kuhlala; ziya kulahlekelwa zezi ndidi kuphela. Oku akunakurhoxiswa.</string>
+    <string name="categories_delete_subcategories">Iindidana: %1$d</string>
+    <string name="categories_delete_items">Iirekhodi ezinxulumeneyo: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Akukho ndidi</string>
+    <string name="categories_item_choose">Khetha iindidi</string>
+</resources>

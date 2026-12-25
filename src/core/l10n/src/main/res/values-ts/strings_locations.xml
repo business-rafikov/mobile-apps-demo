@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">A ku si va na tindhawu</string>
+    <string name="locations_no_match">A ku na ndhawu leyi fambelanaka na sefo ya wena.</string>
+    <string name="locations_new_title">Ndhawu leyintshwa</string>
+    <string name="locations_coordinates_label">Tikhodineti</string>
+    <string name="locations_coordinates_get">Kuma tikhodineti</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ku pakanisa</string>
+    <string name="locations_accuracy_meters">Ku pakanisa (m)</string>
+    <string name="locations_measured">Nkarhi wo pima</string>
+    <string name="locations_coordinates_explanation">App yi hlaya ndhawu ya xitirhisiwa lexi ku fikela eka tisekondi ta 30 kutani yi hlayisa mbuyelo lowu pakanisaka swinene.</string>
+    <string name="locations_precise">Leyi pakanisaka</string>
+    <string name="locations_approximate">Leyi ringanyetiwaka</string>
+    <string name="locations_failed">Ndhawu a yi kumekanga.</string>
+    <string name="locations_off">Ndhawu yi timiwile eka xitirhisiwa lexi.</string>
+    <string name="locations_permission_off">App a yi nge tirhisi ndhawu ya xitirhisiwa lexi. U nga yi pfumelela eka swiletelo.</string>
+    <string name="locations_item_choose">Hlawula tindhawu</string>
+</resources>

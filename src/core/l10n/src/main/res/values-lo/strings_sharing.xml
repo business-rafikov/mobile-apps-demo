@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ອີເມວ</string>
+    <string name="sharing_target_more">ເພີ່ມເຕີມ…</string>
+    <string name="sharing_target_save">ບັນທຶກໄວ້ໃນອຸປະກອນ</string>
+    <string name="sharing_subject">%1$s – ການສົ່ງອອກຂໍ້ມູນ, %2$s</string>
+    <string name="sharing_body">ໄຟລ໌ແນບ: %2$s, ລາຍການ: %1$d</string>
+    <string name="sharing_large_file">ໄຟລ໌ນີ້ໃຫຍ່ (%1$s). ຫຼາຍບໍລິການອີເມວບໍ່ຮັບໄຟລ໌ແນບທີ່ເກີນ 20 MB.</string>
+    <string name="sharing_app_missing">ເປີດແອັບນີ້ບໍ່ໄດ້. ກະລຸນາເລືອກແອັບອື່ນ.</string>
+    <string name="sharing_file_expired">ບໍ່ມີໄຟລ໌ນີ້ແລ້ວ. ກະລຸນາສ້າງໃໝ່.</string>
+    <string name="sharing_saved">ບັນທຶກໄຟລ໌ແລ້ວ</string>
+    <string name="sharing_save_failed">ບັນທຶກໄຟລ໌ບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="sharing_history_title">ໄຟລ໌ທີ່ສົ່ງອອກ ແລະ ແບ່ງປັນ</string>
+    <string name="sharing_history_empty">ຍັງບໍ່ມີໄຟລ໌</string>
+    <string name="sharing_history_note">ລາຍການນີ້ບໍ່ໄດ້ສະແດງວ່າໄຟລ໌ໄປຮອດຫຼືບໍ່.</string>
+    <string name="sharing_history_other_app">ແອັບອື່ນ</string>
+    <string name="sharing_history_encrypted">ເຂົ້າລະຫັດແລ້ວ</string>
+</resources>

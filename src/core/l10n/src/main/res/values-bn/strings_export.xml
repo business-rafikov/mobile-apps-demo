@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ফরম্যাট</string>
+    <string name="export_file_summary">সারাংশ</string>
+    <string name="export_file_created">তৈরির সময়</string>
+    <string name="export_count">রেকর্ড: %1$d</string>
+    <string name="export_format_xlsx">স্প্রেডশিট (XLSX)</string>
+    <string name="export_format_csv">সাধারণ টেবিল (CSV)</string>
+    <string name="export_format_txt">পড়ার উপযোগী লেখা (TXT)</string>
+    <string name="export_include_photos">ছবি যোগ করুন</string>
+    <string name="export_include_audio">অডিও ক্লিপ যোগ করুন</string>
+    <string name="export_state_protected">ফাইল পাসওয়ার্ড দিয়ে সুরক্ষিত থাকবে।</string>
+    <string name="export_state_unprotected">ফাইল সুরক্ষিত থাকবে না। যে ফাইলটি পাবে সে-ই পড়তে পারবে, বার্তা বা ইমেইল পরিষেবাও।</string>
+    <string name="export_password_label">পাসওয়ার্ড</string>
+    <string name="export_password_show">পাসওয়ার্ড দেখান</string>
+    <string name="export_password_hide">পাসওয়ার্ড লুকান</string>
+    <string name="export_password_generate">পাসওয়ার্ড তৈরি করুন</string>
+    <string name="export_password_too_short">অন্তত %1$dটি অক্ষর ব্যবহার করুন।</string>
+    <string name="export_password_weak">দুর্বল পাসওয়ার্ড</string>
+    <string name="export_password_medium">মাঝারি পাসওয়ার্ড</string>
+    <string name="export_password_strong">শক্তিশালী পাসওয়ার্ড</string>
+    <string name="export_password_guidance">পাসওয়ার্ডটি ফাইলের চেয়ে আলাদা মাধ্যমে পাঠান। প্রাপকের এমন একটি প্রোগ্রাম দরকার যা AES-এনক্রিপ্ট করা ZIP ফাইল খোলে, যেমন 7-Zip, WinRAR বা Keka।</string>
+    <string name="export_notice_title">রপ্তানির আগে</string>
+    <string name="export_notice_body">• ফাইলটি এই অ্যাপের সুরক্ষার বাইরে চলে যায়।\n• কে এটি পাবে এবং কীভাবে পাঠাবেন, তার দায়িত্ব আপনার।\n• মেসেঞ্জার বা ইমেইলে পাঠানো ব্যক্তিগত তথ্য তথ্য সুরক্ষা আইনের আওতায় পড়তে পারে।</string>
+    <string name="export_notice_hide">আর দেখাবেন না</string>
+    <string name="export_create">ফাইল তৈরি করুন</string>
+    <string name="export_phase_preparing">প্রস্তুত হচ্ছে…</string>
+    <string name="export_phase_records">রেকর্ড লেখা হচ্ছে…</string>
+    <string name="export_phase_attachments">ছবি ও অডিও ক্লিপ যোগ হচ্ছে…</string>
+    <string name="export_phase_finishing">শেষ হচ্ছে…</string>
+    <string name="export_failed">ফাইল তৈরি করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="export_storage_full">যথেষ্ট জায়গা নেই। অন্তত %1$s খালি করে আবার চেষ্টা করুন।</string>
+    <string name="export_ready">ফাইল তৈরি।</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

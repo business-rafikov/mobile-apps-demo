@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Go bala QR</string>
+    <string name="capture_qr_tips_body">QR e balwa sedirišweng se seswantšhong sa gago. Go hwetša dipoelo tše kaone:\n• Tšea seswantšho sa QR e tee feela. Ge seswantšho se bontšha di-QR tše ntši tše di fapanego, ga go e balwago.\n• Tsenya QR ka moka seswantšhong, le mollwane o mosweu wo o e dikologilego.\n• QR e bonagale gabotse, e na le seetša se se lekanego, e se nnyane kudu, e tšerwe ka pele.\n• Phema go phadima, mesotho le mafelo a a kobegilego.\nDi-QR tše dingwe ga di balege: tše di senyegilego goba tše di kgabišitšwego kudu (dilogo tše kgolo, mebala ye e sa fapanego), mehuta ye menyenyane go swana le Micro QR le QR ya khutlonne, di-QR tše di arogantšwego ka dikarolo, le mehuta ye mengwe ya barekhoutu.</string>
+    <string name="capture_barcode_tips_title">Go bala barekhoutu</string>
+    <string name="capture_barcode_tips_body">Barekhoutu e balwa sedirišweng se go tšwa seswantšhong sa gago. Go hwetša dipoelo tše kaone:\n• Tšea seswantšho sa barekhoutu e tee feela. Ge seswantšho se bontšha dibarekhoutu tše ntši tše di fapanego, ga go e balwago.\n• Tsenya barekhoutu ka moka seswantšhong, go akaretšwa le mellwane ye mesweu mafelelong ka bobedi.\n• Swara khamera e lokile e bile e le kgauswi gore methaladi e tlatše karolo ye kgolo ya bophara bja seswantšho, e bile e bonagale gabotse.\n• Phema go phadima le mafelo a a kobegilego.\nDibarekhoutu tše dingwe ga di balege: tše di senyegilego, tše di kgaotšwego goba tše nnyane kudu, dibarekhoutu tše di bewago godimo ga tše dingwe, le dikhoutu tša 2D go swana le QR.</string>
+    <string name="capture_action_save">Boloka</string>
+    <string name="capture_saved">Rekhoto e bolokilwe</string>
+    <string name="capture_save_failed">Rekhoto ga e a kgona go bolokwa. Leka gape.</string>
+    <string name="capture_unsaved_title">Lahla tše o di tsentšego?</string>
+    <string name="capture_unsaved_body">Rekhoto ye ga se ya bolokwa. Ge o ka tšwa bjale, tše o di tsentšego di tla lahlega.</string>
+    <string name="capture_unsaved_discard">Lahla</string>
+    <string name="capture_unsaved_keep">Tšwela pele o fetola</string>
+    <string name="capture_draft_resume_text">O na le rekhoto ye e sa bolokwago ya %1$s.</string>
+    <string name="capture_draft_resume_changes_text">O na le diphetogo tše di sa bolokwago tša %1$s.</string>
+    <string name="capture_draft_resume">Tšwela pele</string>
+    <string name="capture_draft_discard">E lahle</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Seswantšho sa %1$d go %2$d</item>
+        <item quantity="other">Diswantšho tše %1$d go %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Oketša bonyane seswantšho se %d.</item>
+        <item quantity="other">Oketša bonyane diswantšho tše %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Tšea seswantšho</string>
+    <string name="capture_photo_choose">Kgetha diswantšho</string>
+    <string name="capture_photo_description">Seswantšho %1$d</string>
+    <string name="capture_attachment_earlier">Pele</string>
+    <string name="capture_attachment_later">Morago</string>
+    <string name="capture_attachment_remove">Tloša</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Modumo wa %1$d go %2$d</item>
+        <item quantity="other">Medumo ye %1$d go %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Oketša bonyane modumo o %d.</item>
+        <item quantity="other">Oketša bonyane medumo ye %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Go fihla go %1$s modumo o mongwe le o mongwe</string>
+    <string name="capture_audio_clip">Modumo %1$d, %2$s</string>
+    <string name="capture_audio_play">Raloka</string>
+    <string name="capture_audio_stop_playback">Emiša</string>
+    <string name="capture_audio_record">Gatiša</string>
+    <string name="capture_audio_choose">Kgetha difaele tša modumo</string>
+    <string name="capture_audio_recording">E a gatiša %1$s</string>
+    <string name="capture_audio_stop_recording">Emiša</string>
+    <string name="capture_media_processing">E a šoma…</string>
+    <string name="capture_microphone_title">Maekrofouno</string>
+    <string name="capture_microphone_explanation">Go gatiša medumo, app ye e nyaka go šomiša maekrofouno. E gatiša feela ge o gatiša modumo, gomme e boloka medumo sedirišweng se.</string>
+    <string name="capture_microphone_continue">Tšwela pele</string>
+    <string name="capture_microphone_off">Tumelelo ya maekrofouno e tswaletšwe go app ye, ka fao ga e kgone go gatiša. O ka e bula dipeakanyong tša app, goba wa oketša difaele tša modumo.</string>
+    <string name="capture_microphone_settings">Bula dipeakanyo</string>
+    <string name="capture_scan_take_picture">Tšea seswantšho</string>
+    <string name="capture_scan_choose_picture">Kgetha seswantšho</string>
+    <string name="capture_scan_not_found">Ga go khoutu ye e hweditšwego seswantšhong. Lebelela maele o leke gape.</string>
+    <string name="capture_scan_several">Seswantšho se bontšha dikhoutu tše ntši. Tšea seswantšho sa khoutu e tee feela.</string>
+    <string name="capture_scan_unreadable">Seswantšho se ga se balege.</string>
+    <string name="capture_photo_limit">Rekhoto e šetše e na le diswantšho ka moka tše di dumeletšwego.</string>
+    <string name="capture_photo_unreadable">Seswantšho se ga se šomišege.</string>
+    <string name="capture_audio_limit">Rekhoto e šetše e na le medumo ka moka ye e dumeletšwego.</string>
+    <string name="capture_audio_too_long">Modumo wo o telele kudu.</string>
+    <string name="capture_audio_unreadable">Faele ye ya modumo ga e šomišege.</string>
+    <string name="capture_audio_recording_failed">Go gatiša ga go a kgona go thoma. Leka gape.</string>
+    <string name="capture_audio_playback_failed">Modumo wo ga o kgone go ralokwa.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Sepedi</string>
+    <string name="languages_group_africa_european">Afrika – maleme a Yuropa</string>
+    <string name="languages_group_europe">Yuropa</string>
+    <string name="languages_group_africa_indigenous">Afrika – maleme a setšo</string>
+    <string name="languages_group_central_asia">Asia ya Bogare</string>
+    <string name="languages_group_east_asia">Asia ya Bohlabela</string>
+    <string name="languages_group_south_asia">India, Pakistan le dinaga tša boagišani</string>
+    <string name="languages_group_latin_america">Amerika ya Selatine</string>
+    <string name="languages_group_middle_east">Bohlabela bja Bogare</string>
+    <string name="languages_group_southeast_asia">Asia ya Borwa-bohlabela</string>
+    <string name="languages_country_section">Maleme a %1$s</string>
+    <string name="languages_country_section_unknown">Maleme ao a šišinywago</string>
+</resources>

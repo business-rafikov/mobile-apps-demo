@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Xitsonga</string>
+    <string name="languages_group_africa_european">Afrika – tindzimi ta Yuropa</string>
+    <string name="languages_group_europe">Yuropa</string>
+    <string name="languages_group_africa_indigenous">Afrika – tindzimi ta ximfumo</string>
+    <string name="languages_group_central_asia">Asiya ya le Xikarhi</string>
+    <string name="languages_group_east_asia">Asiya ya le Vuxeni</string>
+    <string name="languages_group_south_asia">India, Pakistan ni matiko ya kusuhi</string>
+    <string name="languages_group_latin_america">Amerika ya Latini</string>
+    <string name="languages_group_middle_east">Vuxeni bya le Xikarhi</string>
+    <string name="languages_group_southeast_asia">Asiya ya Dzonga-Vuxeni</string>
+    <string name="languages_country_section">Tindzimi ta %1$s</string>
+    <string name="languages_country_section_unknown">Tindzimi leti bumabumeriweke</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">chiShona</string>
+    <string name="languages_group_africa_european">Africa – mitauro yeEurope</string>
+    <string name="languages_group_europe">Europe</string>
+    <string name="languages_group_africa_indigenous">Africa – mitauro yechivanhu</string>
+    <string name="languages_group_central_asia">Asia yepakati</string>
+    <string name="languages_group_east_asia">Asia yekumabvazuva</string>
+    <string name="languages_group_south_asia">India, Pakistan nenyika dzakavakidzana</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Mabvazuva epakati</string>
+    <string name="languages_group_southeast_asia">Asia yekumaodzanyemba-mabvazuva</string>
+    <string name="languages_country_section">Mitauro ye%1$s</string>
+    <string name="languages_country_section_unknown">Mitauro inokurudzirwa</string>
+</resources>

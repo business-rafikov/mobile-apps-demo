@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Aklas n yibenk yeččur. Silem kra n tallunt u ɛreḍ tikkelt-nniḍen.</string>
+    <string name="errors_save_failed">Asekles ur yeddi ara. Ɛreḍ tikkelt-nniḍen.</string>
+    <string name="errors_settings_unreadable">Iɣewwaren ur zmiren ara ad ttwaɣren. Ɛreḍ tikkelt-nniḍen.</string>
+    <string name="errors_settings_reset">Iɣewwaren xesren, ttwawennzen i tikkelt-nniḍen. Senqed-iten.</string>
+</resources>

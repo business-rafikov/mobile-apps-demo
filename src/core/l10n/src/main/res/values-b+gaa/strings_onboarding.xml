@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Hala o wiemɔ</string>
+    <string name="onboarding_continue">Ya nɔ</string>
+    <string name="onboarding_adult_title">Ani oye afii 18 loo fe nakai?</string>
+    <string name="onboarding_adult_body">App nɛɛ kɛha onukpai pɛ. Ofainɛ ma nɔ mi akɛ oye afii 18 loo fe nakai.</string>
+    <string name="onboarding_adult_yes">Hɛɛ, miye afii 18 loo fe nakai</string>
+    <string name="onboarding_adult_no">Dabi</string>
+    <string name="onboarding_not_adult_title">Onukpai pɛ</string>
+    <string name="onboarding_not_adult_body">Esa akɛ oye afii 18 loo fe nakai dani okɛ app nɛɛ atsu nii.</string>
+    <string name="onboarding_close_app">Ŋmɛ app lɛ naa</string>
+    <string name="onboarding_terms_title">Mlai kɛ teemɔŋ saji</string>
+    <string name="onboarding_terms_body">Ofainɛ gbele ni okane wolo fɛɛ wolo ni yɔɔ shishi. Kɛ́ ofɔ Kpɛlɛ lɛ, okpɛlɛ Mlai ni Akɛtsuɔ Nii lɛ nɔ ni oma nɔ mi akɛ okane Mla ni Kɔɔ Teemɔŋ Saji He lɛ.</string>
+    <string name="onboarding_terms_updated_title">Mlai ni atsake</string>
+    <string name="onboarding_terms_updated_body">Wɔ mla woji lɛ etsake. Ofainɛ gbele ni okane wolo fɛɛ wolo ni yɔɔ shishi, ni ofɔ Kpɛlɛ koni oya nɔ okɛ app lɛ atsu nii.</string>
+    <string name="onboarding_terms_opened">Agbele</string>
+    <string name="onboarding_terms_not_opened">Agbeleko kɛbɛ</string>
+    <string name="onboarding_terms_open_hint">Gbele wolo fɛɛ wolo koni Kpɛlɛ atsu nii.</string>
+    <string name="onboarding_terms_accept">Kpɛlɛ</string>
+    <string name="onboarding_encryption_title">O saji kɛ teemɔ</string>
+    <string name="onboarding_encryption_body">Yɛ shishijee mli lɛ, atoɔ o saji lɛ ni ateeee yɛ nɔ nɛɛ nɔ. Kɛ́ otaoɔ teemɔ lɛ, gbele dani okɛ saji ni he hiaa babaoo awo mli: saji ni ato dã ni ateeee lɛ, anyɛŋ ajie fɛɛ kɛjɛ nɔ lɛ nɔ yɛ sɛɛ.</string>
+    <string name="onboarding_encryption_turn_on">Gbele teemɔ</string>
+    <string name="onboarding_encryption_not_now">Jeee amrɔ nɛɛ</string>
+    <string name="onboarding_region_title">Maŋ kɛ shika</string>
+    <string name="onboarding_region_body">Omaŋ lɛ tsɔɔ bɔ ni abaajie namba, gbi kɛ tɛlifoŋ namba kpo. Shika lɛ akɛtsuɔ nii kɛhaa shika fɛɛ yɛ app lɛ mli.</string>
+    <string name="onboarding_region_country_label">Maŋ loo kpokpaa</string>
+    <string name="onboarding_region_currency_choose">Hala shika</string>
+</resources>

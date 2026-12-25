@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Muundo</string>
+    <string name="export_file_summary">Muhtasari</string>
+    <string name="export_file_created">Imeundwa</string>
+    <string name="export_count">Rekodi: %1$d</string>
+    <string name="export_format_xlsx">Lahajedwali (XLSX)</string>
+    <string name="export_format_csv">Jedwali rahisi (CSV)</string>
+    <string name="export_format_txt">Maandishi ya kusomeka (TXT)</string>
+    <string name="export_include_photos">Jumuisha picha</string>
+    <string name="export_include_audio">Jumuisha klipu za sauti</string>
+    <string name="export_state_protected">Faili zitalindwa kwa nenosiri.</string>
+    <string name="export_state_unprotected">Faili hazitalindwa. Yeyote atakayepata faili anaweza kuisoma, ikiwemo huduma ya ujumbe au barua pepe.</string>
+    <string name="export_password_label">Nenosiri</string>
+    <string name="export_password_show">Onyesha nenosiri</string>
+    <string name="export_password_hide">Ficha nenosiri</string>
+    <string name="export_password_generate">Tengeneza nenosiri</string>
+    <string name="export_password_too_short">Tumia angalau herufi %1$d.</string>
+    <string name="export_password_weak">Nenosiri dhaifu</string>
+    <string name="export_password_medium">Nenosiri la wastani</string>
+    <string name="export_password_strong">Nenosiri imara</string>
+    <string name="export_password_guidance">Tuma nenosiri kwa njia tofauti na ya faili. Mpokeaji anahitaji programu inayofungua faili za ZIP zilizosimbwa kwa AES, kama vile 7-Zip, WinRAR au Keka.</string>
+    <string name="export_notice_title">Kabla ya kuhamisha</string>
+    <string name="export_notice_body">• Faili inatoka kwenye ulinzi wa programu hii.\n• Wewe unawajibika kwa anayeipokea na jinsi unavyoituma.\n• Data binafsi inayotumwa kwa programu ya ujumbe au barua pepe inaweza kuwa chini ya sheria ya ulinzi wa data.</string>
+    <string name="export_notice_hide">Usionyeshe tena</string>
+    <string name="export_create">Unda faili</string>
+    <string name="export_phase_preparing">Inaandaa…</string>
+    <string name="export_phase_records">Inaandika rekodi…</string>
+    <string name="export_phase_attachments">Inaongeza picha na klipu za sauti…</string>
+    <string name="export_phase_finishing">Inakamilisha…</string>
+    <string name="export_failed">Faili haikuweza kuundwa. Jaribu tena.</string>
+    <string name="export_storage_full">Nafasi haitoshi. Ondoa angalau %1$s kisha ujaribu tena.</string>
+    <string name="export_ready">Faili iko tayari.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

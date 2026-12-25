@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">अहिलेसम्म कुनै स्थान छैन</string>
+    <string name="locations_no_match">तपाईंको फिल्टरसँग कुनै स्थान मिलेन।</string>
+    <string name="locations_new_title">नयाँ स्थान</string>
+    <string name="locations_coordinates_label">निर्देशाङ्क</string>
+    <string name="locations_coordinates_get">निर्देशाङ्क लिनुहोस्</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">देशान्तर</string>
+    <string name="locations_accuracy">शुद्धता</string>
+    <string name="locations_accuracy_meters">शुद्धता (m)</string>
+    <string name="locations_measured">नापेको समय</string>
+    <string name="locations_coordinates_explanation">एपले यो यन्त्रको स्थान ३० सेकेन्डसम्म पढ्छ र सबैभन्दा सही नतिजा राख्छ।</string>
+    <string name="locations_precise">सही</string>
+    <string name="locations_approximate">अनुमानित</string>
+    <string name="locations_failed">स्थान पत्ता लगाउन सकिएन।</string>
+    <string name="locations_off">यो यन्त्रमा लोकेसन बन्द छ।</string>
+    <string name="locations_permission_off">एपले यो यन्त्रको लोकेसन प्रयोग गर्न सक्दैन। तपाईं सेटिङमा अनुमति दिन सक्नुहुन्छ।</string>
+    <string name="locations_item_choose">स्थान छान्नुहोस्</string>
+</resources>

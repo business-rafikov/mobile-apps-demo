@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">មិនទាន់មានទីតាំងទេ</string>
+    <string name="locations_no_match">គ្មានទីតាំងត្រូវនឹងតម្រងរបស់អ្នកទេ។</string>
+    <string name="locations_new_title">ទីតាំងថ្មី</string>
+    <string name="locations_coordinates_label">កូអរដោនេ</string>
+    <string name="locations_coordinates_get">យកកូអរដោនេ</string>
+    <string name="locations_latitude">រយៈទទឹង</string>
+    <string name="locations_longitude">រយៈបណ្តោយ</string>
+    <string name="locations_accuracy">ភាពត្រឹមត្រូវ</string>
+    <string name="locations_accuracy_meters">ភាពត្រឹមត្រូវ (m)</string>
+    <string name="locations_measured">ពេលវេលាវាស់</string>
+    <string name="locations_coordinates_explanation">កម្មវិធីអានទីតាំងឧបករណ៍នេះរហូតដល់ 30 វិនាទី ហើយរក្សាទុកលទ្ធផលត្រឹមត្រូវបំផុត។</string>
+    <string name="locations_precise">ជាក់លាក់</string>
+    <string name="locations_approximate">ប្រហាក់ប្រហែល</string>
+    <string name="locations_failed">មិនអាចកំណត់ទីតាំងបានទេ។</string>
+    <string name="locations_off">ទីតាំងត្រូវបានបិទនៅលើឧបករណ៍នេះ។</string>
+    <string name="locations_permission_off">កម្មវិធីមិនអាចប្រើទីតាំងឧបករណ៍នេះបានទេ។ អ្នកអាចអនុញ្ញាតនៅក្នុងការកំណត់។</string>
+    <string name="locations_item_choose">ជ្រើសរើសទីតាំង</string>
+</resources>

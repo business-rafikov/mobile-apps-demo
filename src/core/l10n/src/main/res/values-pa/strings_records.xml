@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ਹਾਲੇ ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ</string>
+    <string name="records_empty_body_add">ਤੁਹਾਡੇ ਜੋੜੇ ਰਿਕਾਰਡ ਇੱਥੇ ਦਿਸਦੇ ਹਨ।</string>
+    <string name="records_load_failed">ਰਿਕਾਰਡ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੇ।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ਕ੍ਰਮ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ਕੋਈ ਵੀ</string>
+    <string name="records_no_match">ਤੁਹਾਡੀ ਖੋਜ ਜਾਂ ਫ਼ਿਲਟਰਾਂ ਨਾਲ ਕੋਈ ਰਿਕਾਰਡ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।</string>
+    <string name="records_clear_search_and_filters">ਖੋਜ ਅਤੇ ਫ਼ਿਲਟਰ ਹਟਾਓ</string>
+    <string name="records_delete_title">ਕੀ ਇਹ ਰਿਕਾਰਡ ਮਿਟਾਉਣਾ ਹੈ?</string>
+    <string name="records_delete_body">ਇਸ ਦੀਆਂ ਫ਼ੋਟੋਆਂ, ਆਡੀਓ ਕਲਿੱਪਾਂ, ਲਿੰਕ ਅਤੇ ਬਿਨਾਂ ਸੇਵ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਵੀ ਮਿਟ ਜਾਣਗੀਆਂ। ਇਹ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।</string>
+    <string name="records_delete_photos">ਫ਼ੋਟੋਆਂ: %1$d</string>
+    <string name="records_delete_clips">ਆਡੀਓ ਕਲਿੱਪਾਂ: %1$d</string>
+    <string name="records_delete_many_title">ਕੀ ਚੁਣੇ ਰਿਕਾਰਡ ਮਿਟਾਉਣੇ ਹਨ?</string>
+    <string name="records_delete_many_body">ਉਨ੍ਹਾਂ ਦੀਆਂ ਫ਼ੋਟੋਆਂ, ਆਡੀਓ ਕਲਿੱਪਾਂ, ਲਿੰਕ ਅਤੇ ਬਿਨਾਂ ਸੇਵ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਵੀ ਮਿਟ ਜਾਣਗੀਆਂ। ਇਹ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।</string>
+    <string name="records_selected_count">ਚੁਣੇ ਗਏ: %1$d</string>
+    <string name="records_select_all">ਸਭ ਚੁਣੋ</string>
+    <string name="records_delete_failed">ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="records_missing">ਇਹ ਰਿਕਾਰਡ ਹੁਣ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।</string>
+    <string name="records_item_none">ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ</string>
+    <string name="records_item_choose">ਰਿਕਾਰਡ ਚੁਣੋ</string>
+    <string name="records_filter_more">ਹੋਰ ਫਿਲਟਰ</string>
+    <string name="records_filter_form_body">ਤੁਹਾਡੇ ਵਰਤੇ ਹਰ ਸਮੂਹ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਚੋਣ ਨਾਲ ਮਿਲਦੇ ਰਿਕਾਰਡ ਦਿਖਾਉਂਦਾ ਹੈ। ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਉਸ ਦੀਆਂ ਉਪ-ਸ਼੍ਰੇਣੀਆਂ ਵੀ ਸ਼ਾਮਲ ਹਨ।</string>
+    <string name="records_filter_task_types">ਕੰਮ ਦੀਆਂ ਕਿਸਮਾਂ</string>
+    <string name="records_filter_apply">ਰਿਕਾਰਡ ਦਿਖਾਓ</string>
+</resources>

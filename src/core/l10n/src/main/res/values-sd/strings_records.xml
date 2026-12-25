@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">اڃا ڪو رڪارڊ ناهي</string>
+    <string name="records_empty_body_add">اوهان جا شامل ڪيل رڪارڊ هتي نظر ايندا.</string>
+    <string name="records_load_failed">رڪارڊ لوڊ نه ٿي سگهيا.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتيب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ڪوبه</string>
+    <string name="records_no_match">اوهان جي ڳولا يا فلٽرن سان ڪوبه رڪارڊ نٿو ملي.</string>
+    <string name="records_clear_search_and_filters">ڳولا ۽ فلٽر هٽايو</string>
+    <string name="records_delete_title">هي رڪارڊ ڊاهيو؟</string>
+    <string name="records_delete_body">هن جا فوٽو، آڊيو ڪلپ، لنڪ ۽ غير محفوظ تبديليون به ڊهي وينديون. اهو واپس نٿو ٿي سگهي.</string>
+    <string name="records_delete_photos">فوٽو: %1$d</string>
+    <string name="records_delete_clips">آڊيو ڪلپ: %1$d</string>
+    <string name="records_delete_many_title">چونڊيل رڪارڊ ڊاهيو؟</string>
+    <string name="records_delete_many_body">انهن جا فوٽو، آڊيو ڪلپ، لنڪ ۽ غير محفوظ تبديليون به ڊهي وينديون. اهو واپس نٿو ٿي سگهي.</string>
+    <string name="records_selected_count">چونڊيل: %1$d</string>
+    <string name="records_select_all">سڀ چونڊيو</string>
+    <string name="records_delete_failed">ڊاهي نه سگهيو. ٻيهر ڪوشش ڪريو.</string>
+    <string name="records_missing">هي رڪارڊ هاڻي موجود ناهي.</string>
+    <string name="records_item_none">ڪو رڪارڊ ناهي</string>
+    <string name="records_item_choose">رڪارڊ چونڊيو</string>
+    <string name="records_filter_more">وڌيڪ فلٽر</string>
+    <string name="records_filter_form_body">اوهان جي استعمال ڪيل هر گروپ ۾ گهٽ ۾ گهٽ هڪ چونڊ سان ملندڙ رڪارڊ ڏيکاري ٿو. درجي ۾ ان جا ذيلي درجا به شامل آهن.</string>
+    <string name="records_filter_task_types">ڪم جا قسم</string>
+    <string name="records_filter_apply">رڪارڊ ڏيکاريو</string>
+</resources>

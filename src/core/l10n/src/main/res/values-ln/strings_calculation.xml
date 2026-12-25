@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kokabola na zero</string>
+    <string name="calculation_error_overflow">Nimero eleki monene</string>
+    <string name="calculation_error_invalid_input">Makambo okotisi ezali malamu te</string>
+    <string name="calculation_verify_results">Tala malamu mbano liboso ya kosalela yango na mosala ya leta.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ye DENSO WAVE INCORPORATED ka jago taamasiyɛn sɛbɛnnen ye.</string>
+    <string name="about_legal_terms">Baarakɛcogo sariyaw</string>
+    <string name="about_legal_privacy">Gundo politiki</string>
+    <string name="about_legal_addendum">Sariya farankanw</string>
+    <string name="about_title">App kan</string>
+    <string name="about_contacts">App dilabaga ka kumaɲɔgɔnyaw</string>
+    <string name="about_contacts_subject">Ɲininkali %1$s kan</string>
+    <string name="about_contacts_hint">Bataakiw bɛ ci ni i ka app sugandilen ye, wa o ka gundo sariyaw bɛ baara kɛ. Kana mɔgɔ wɛrɛw ka kunnafoniw ci.</string>
+    <string name="about_open_failed">App si tɛ se ka nin da wuli.</string>
+    <string name="about_copy">Kopi</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Josariyaw bɛɛ maralen don.</string>
+    <string name="about_licences">Open-source yamaruyaw</string>
+    <string name="about_diagnostics_send">Diagnostik ci</string>
+    <string name="about_diagnostics_clear">Diagnostik log jɔsi</string>
+    <string name="about_diagnostics_preview">Nin yɛrɛ de bɛna ci.</string>
+    <string name="about_diagnostics_empty">Log lankolon don.</string>
+</resources>

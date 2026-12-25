@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR وانگ</string>
+    <string name="capture_qr_tips_body">QR شمئے پوٹوءَ چہ ہمے ڈیوائسءَ سرا وانگ بیت. گہتریں نتیجہءِ واستہ:\n• تہنا یک QR ءِ پوٹو بگرئیت. اگاں پوٹوءَ باز جتا جتائیں QR ہست، ہچ یکے وانگ نہ بیت.\n• سجّیں QR ءَ گوں چپ و چاگردءِ روشنیں لمبءَ پوٹوءَ بداریت.\n• دلجمی بکنیت کہ QR ساپ، شریں روژناییءَ، باز کسانک نہ و دیمءَ چہ گپتگ بہ بیت.\n• چمکّ، گنڈگ و ٹیڑھیں سطحاں چہ پرہیز بکنیت.\nلہتیں QR وانگ نہ بنت: هرابیں یا باز سینگار کتگیں (مزنیں لوگو، کمیں کنٹراسٹ)، Micro QR و چارکنڈیں QR پیمیں کسانیں رنگ، باز گوں یکدومیءَ بندوکیں کوڈاں بہرکتگیں QR، و بارکوڈءِ دگہ رنگ.</string>
+    <string name="capture_barcode_tips_title">بارکوڈ وانگ</string>
+    <string name="capture_barcode_tips_body">بارکوڈ شمئے پوٹوءَ چہ ہمے ڈیوائسءَ سرا وانگ بیت. گہتریں نتیجہءِ واستہ:\n• تہنا یک بارکوڈءِ پوٹو بگرئیت. اگاں پوٹوءَ باز جتا جتائیں بارکوڈ ہست، ہچ یکے وانگ نہ بیت.\n• سجّیں بارکوڈءَ گوں دوئیں نیمگانی روشنیں بہراں پوٹوءَ بداریت.\n• کیمراءَ راست و انچو نزیک بداریت کہ لکیر پوٹوءِ پراہیءِ گیشتریں بہرءَ پُر بکننت، و دلجمی بکنیت کہ آ ساپ اَنت.\n• چمکّ و ٹیڑھیں سطحاں چہ پرہیز بکنیت.\nلہتیں بارکوڈ وانگ نہ بنت: هرابیں، بُرّتگیں یا باز کسانیں، یکے دومیءِ سرا ایرکتگیں بارکوڈ، و QR پیمیں 2D کوڈ.</string>
+    <string name="capture_action_save">سیو بکنیت</string>
+    <string name="capture_saved">ریکارڈ سیو بوت</string>
+    <string name="capture_save_failed">ریکارڈ سیو کنگ نہ بوت. پدا جہد بکنیت.</string>
+    <string name="capture_unsaved_title">پُرکتگیں اِتلاہاں درکنیت؟</string>
+    <string name="capture_unsaved_body">اے ریکارڈ انگت سیو نہ بوتگ. اگاں نوں در بئیت، شمئے پُرکتگیں اِتلاہ گار بنت.</string>
+    <string name="capture_unsaved_discard">درکنیت</string>
+    <string name="capture_unsaved_keep">ٹیک بداریت</string>
+    <string name="capture_draft_resume_text">شمئے کرّا %1$s ءِ یک سیو نکتگیں ریکارڈ ہست.</string>
+    <string name="capture_draft_resume_changes_text">شمئے کرّا %1$s ءِ سیو نکتگیں بدلی ہست.</string>
+    <string name="capture_draft_resume">ٹیک بداریت</string>
+    <string name="capture_draft_discard">اِشیءَ درکنیت</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d ءَ چہ %1$d پوٹو</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">کم چہ کم %d پوٹو گیش بکنیت.</item>
+    </plurals>
+    <string name="capture_photo_take">پوٹو بگرئیت</string>
+    <string name="capture_photo_choose">پوٹو گچین بکنیت</string>
+    <string name="capture_photo_description">پوٹو %1$d</string>
+    <string name="capture_attachment_earlier">پیسر</string>
+    <string name="capture_attachment_later">رند</string>
+    <string name="capture_attachment_remove">درکنیت</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d ءَ چہ %1$d آڈیو کلپ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">کم چہ کم %d آڈیو کلپ گیش بکنیت.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ہر کلپ گیش چہ گیش %1$s</string>
+    <string name="capture_audio_clip">کلپ %1$d، %2$s</string>
+    <string name="capture_audio_play">چلائیت</string>
+    <string name="capture_audio_stop_playback">بداریت</string>
+    <string name="capture_audio_record">ریکارڈ بکنیت</string>
+    <string name="capture_audio_choose">آڈیو پائل گچین بکنیت</string>
+    <string name="capture_audio_recording">ریکارڈ بوھگءَ اِنت %1$s</string>
+    <string name="capture_audio_stop_recording">بداریت</string>
+    <string name="capture_media_processing">پروسیس بوھگءَ اِنت…</string>
+    <string name="capture_microphone_title">مائیکروفون</string>
+    <string name="capture_microphone_explanation">آڈیو کلپ ریکارڈ کنگءِ واستہ اے ایپءَ مائیکروفونءِ زلورت اِنت. اے تہنا ہما وہدا ریکارڈ کنت کہ شما کلپ ریکارڈ کنگءَ اِت، و کلپاں ہمے ڈیوائسءَ سرا داریت.</string>
+    <string name="capture_microphone_continue">ٹیک بداریت</string>
+    <string name="capture_microphone_off">اے ایپءِ واستہ مائیکروفونءِ اجازت بند اِنت، پمیشکا اے ریکارڈ کرت نہ کنت. شما اِشیءَ ایپءِ سیٹنگءَ چالو کرت کنیت، یا اِشیءِ بدلءَ آڈیو پائل گیش کرت کنیت.</string>
+    <string name="capture_microphone_settings">سیٹنگ پچ بکنیت</string>
+    <string name="capture_scan_take_picture">پوٹو بگرئیت</string>
+    <string name="capture_scan_choose_picture">پوٹو گچین بکنیت</string>
+    <string name="capture_scan_not_found">پوٹوءَ ہچ کوڈ دست نہ کپت. سوج بچاریت و پدا جہد بکنیت.</string>
+    <string name="capture_scan_several">پوٹوءَ باز کوڈ ہست. تہنا یک کوڈءِ پوٹو بگرئیت.</string>
+    <string name="capture_scan_unreadable">اے پوٹو وانگ نہ بیت.</string>
+    <string name="capture_photo_limit">ریکارڈءَ پیسرا گیش چہ گیش پوٹو ہست.</string>
+    <string name="capture_photo_unreadable">اے پوٹو کارمرز کنگ نہ بیت.</string>
+    <string name="capture_audio_limit">ریکارڈءَ پیسرا گیش چہ گیش آڈیو کلپ ہست.</string>
+    <string name="capture_audio_too_long">اے آڈیو کلپ باز دراج اِنت.</string>
+    <string name="capture_audio_unreadable">اے آڈیو پائل کارمرز کنگ نہ بیت.</string>
+    <string name="capture_audio_recording_failed">ریکارڈنگ بنا نہ بوت. پدا جہد بکنیت.</string>
+    <string name="capture_audio_playback_failed">اے آڈیو کلپ چلائینگ نہ بیت.</string>
+</resources>

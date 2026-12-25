@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ಶೀರ್ಷಿಕೆ</string>
+    <string name="domain_fields_description_label">ವಿವರಣೆ</string>
+    <string name="domain_fields_rate_label">ದರ</string>
+    <string name="domain_fields_enabled_label">ಆನ್ ಆಗಿದೆ</string>
+    <string name="domain_fields_phone_label">ಫೋನ್</string>
+    <string name="domain_fields_photos_label">ಫೋಟೋಗಳು</string>
+    <string name="domain_fields_voice_notes_label">ಧ್ವನಿ ಟಿಪ್ಪಣಿಗಳು</string>
+    <string name="domain_fields_reference_qr_label">ಉಲ್ಲೇಖ QR</string>
+    <string name="domain_fields_barcode_label">ಬಾರ್‌ಕೋಡ್</string>
+</resources>

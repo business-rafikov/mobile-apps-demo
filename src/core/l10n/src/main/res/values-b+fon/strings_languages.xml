@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Fɔ̀ngbè</string>
+    <string name="languages_group_africa_european">Afliki – Ewlópu gbè lɛ</string>
+    <string name="languages_group_europe">Ewlópu</string>
+    <string name="languages_group_africa_indigenous">Afliki – to mɛ gbè lɛ</string>
+    <string name="languages_group_central_asia">Azi tɛntin</string>
+    <string name="languages_group_east_asia">Azi hwezivɔ</string>
+    <string name="languages_group_south_asia">Indi, Pakistan kpo to e sɛ́kpɔ́ lɛ é kpo</string>
+    <string name="languages_group_latin_america">Amerika Latin</string>
+    <string name="languages_group_middle_east">Hwezivɔ tɛntin</string>
+    <string name="languages_group_southeast_asia">Azi hwezivɔ-sǔdu</string>
+    <string name="languages_country_section">%1$s sín gbè lɛ</string>
+    <string name="languages_country_section_unknown">Gbè e è xlɛ́ lɛ</string>
+</resources>

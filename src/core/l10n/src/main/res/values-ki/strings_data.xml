@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Thondeka backup</string>
+    <string name="data_backup_content">Backup ĩrĩ na rekodi ciaku ciothe, mbica na mĩgambo, no ti mabataro.</string>
+    <string name="data_operation_running">Wĩra ũngĩ no ũrathiĩ na mbere. Eterera nginya ũthire.</string>
+    <string name="data_restore">Cookia kuuma backup</string>
+    <string name="data_restore_choose">Thuura faili ya backup</string>
+    <string name="data_restore_wrong_password">Password ti njega</string>
+    <string name="data_restore_not_backup">Faili ĩno nĩthũku kana ti backup ya app ĩno.</string>
+    <string name="data_restore_newer">Backup ĩno yathondekirwo na version njerũ ya app. Amba werũhie app.</string>
+    <string name="data_restore_merge">Ongerera data ĩrĩa ĩrĩ ho</string>
+    <string name="data_restore_merge_text">Rekodi ĩngĩkorwo cierĩ-inĩ, version ĩrĩa yagarũrirwo thutha nĩyo ĩigagwo.</string>
+    <string name="data_restore_replace">Cookereria data ĩrĩa ĩrĩ ho</string>
+    <string name="data_restore_replace_text">Data yothe ĩrĩ thĩinĩ wa app rĩu nĩyambaga kũeherio.</string>
+    <string name="data_restore_done">Backup nĩyacookio.</string>
+    <string name="data_restore_links">Andũ a kũheana matarĩ nĩmanyitithanĩtio na wa thimũ rĩngĩ: %1$d</string>
+    <string name="data_retention_keep">Iga rekodi ihinda rĩa</string>
+    <string name="data_retention_forever">Tene na tene</string>
+    <string name="data_retention_custom">Mũigana wa mĩthenya ũrĩa ũkwenda</string>
+    <string name="data_retention_interval">Heria rekodi iria ihĩtũkĩtwo nĩ ihinda</string>
+    <string name="data_interval_daily">O mũthenya</string>
+    <string name="data_interval_weekly">O kiumia</string>
+    <string name="data_interval_biweekly">O ciumia 2</string>
+    <string name="data_interval_monthly">O mweri (mĩthenya 30)</string>
+    <string name="data_retention_tasks">Heria mawĩra marĩa mahĩtũkĩtwo nĩ ihinda</string>
+    <string name="data_retention_count">Rekodi cia kũherio rĩu: %1$s</string>
+    <string name="data_retention_count_tasks">Mawĩra ma kũherio rĩu: %1$s</string>
+    <string name="data_retention_notice">Mabũrũri-inĩ maingĩ, mawatho ma magooti na ma mathabu metagia rekodi cia biacara ciigwo mĩaka mĩingĩ. Nĩ wĩra waku kũmarũmĩrĩra.</string>
+    <string name="data_reminder">Kĩririkania kĩa backup</string>
+    <string name="data_reminder_off">Nĩkĩhore</string>
+    <string name="data_reminder_text">Nĩ ihinda rĩhĩtũkĩte gũtarĩ backup ĩthondeketwo. Mũtambo ũyũ ũngĩũra kana ũthũke, data yaku o nayo nĩĩkũũra.</string>
+    <string name="data_delete_all">Heria data yothe</string>
+    <string name="data_delete_all_text">Data yothe na mabataro ma app ĩno nĩikũherio mũtambo-inĩ ũyũ. Faili iria ũigĩte kana ũtũmĩte nĩigũtigara.</string>
+    <string name="data_storage_alert">Handũ ha kũiga he hakuhĩ kũiyũra: hatigaire %1$s. Na ihenya rĩrĩ, no hathire o narua. Ruta indo, kana ũthondeke backup na ũherie rekodi cia tene kana ũnyihie “%2$s”.</string>
+    <string name="data_storage_settings">Mabataro ma handũ ha kũiga</string>
+    <string name="data_settings_open">Mabataro ma data</string>
+    <string name="data_storage_close">Hinga</string>
+    <string name="data_damaged">Data ya app ĩno nĩĩthũkĩte. Gũtirĩ kĩndũ kĩehererio.</string>
+</resources>

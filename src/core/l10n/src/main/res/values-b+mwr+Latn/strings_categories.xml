@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Haal koi shreni koni</string>
+    <string name="categories_empty_body">Thaan jodi shreniyaan athai deeksi. Harek shreni ri up-shreniyaan ho sakai.</string>
+    <string name="categories_no_match">Thaanri khoj soon koi shreni koni mili.</string>
+    <string name="categories_new_title">Noonvi shreni</string>
+    <string name="categories_name_label">Naanv</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Koi koni (saglaan soon oopar)</string>
+    <string name="categories_parent_locked">In shreni ri up-shreniyaan hai, in vaastai aa saglaan soon oopar raivai.</string>
+    <string name="categories_unsaved_body">In shreni mein thaanra badlaav haal sahejya koni. Je the abaar jaavo, to ai gam jaasi.</string>
+    <string name="categories_save_failed">Shreni neen saheej saki. Paachho koshish karo.</string>
+    <string name="categories_missing">Aa shreni abai koni.</string>
+    <string name="categories_delete_title">Aa shreni mitaavni hai?</string>
+    <string name="categories_delete_body">Inri up-shreniyaan ee mit jaasi. Record banya raisi; vaansoon bas ai shreniyaan hat jaasi. Innai paachho neen kareej sakai.</string>
+    <string name="categories_delete_subcategories">Up-shreniyaan: %1$d</string>
+    <string name="categories_delete_items">Judya record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Koi shreni koni</string>
+    <string name="categories_item_choose">Shreniyaan chuno</string>
+</resources>

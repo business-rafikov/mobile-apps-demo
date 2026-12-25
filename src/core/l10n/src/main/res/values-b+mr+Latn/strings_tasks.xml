@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ajoon konatehee kaam naahee</string>
+    <string name="tasks_empty_body">Tumhee jodalelee kaame ithe distil.</string>
+    <string name="tasks_no_match">Tumachyaa filterashee julanaare kaam naahee.</string>
+    <string name="tasks_new_title">Naveen kaam</string>
+    <string name="tasks_show_done">Poorna jhaalelee kaame daakhavaa</string>
+    <string name="tasks_description_label">Varnan</string>
+    <string name="tasks_details_label">Tapasheel</string>
+    <string name="tasks_severity_label">Gambheerataa</string>
+    <string name="tasks_severity_standard">Saamaanya</string>
+    <string name="tasks_severity_important">Mahattvaache</string>
+    <string name="tasks_severity_critical">Atyant gambheer</string>
+    <string name="tasks_type_task">Kaam</string>
+    <string name="tasks_type_issue">Samasyaa</string>
+    <string name="tasks_deadline_label">Antim mudat</string>
+    <string name="tasks_cost_label">Kharch</string>
+    <string name="tasks_done_label">Poorna</string>
+    <string name="tasks_assignee_label">Jabaabadaar</string>
+    <string name="tasks_assignee_choose">Jabaabadaar nivadaa</string>
+    <string name="tasks_item_choose">Kaame nivadaa</string>
+</resources>

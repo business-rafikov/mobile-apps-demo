@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Genel</string>
+    <string name="settings_section_data">Veriler</string>
+    <string name="settings_language">Uygulama dili</string>
+    <string name="settings_system_default">Sistem varsayılanı</string>
+    <string name="settings_region">Bölge biçimi</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+    <string name="settings_currency_change">Girilmiş tutarların sayıları aynı kalır, yalnızca yeni para biriminde gösterilir.</string>
+    <string name="settings_icon_style">Simge stili</string>
+    <string name="settings_icon_multicolored">Çok renkli</string>
+    <string name="settings_icon_black_white">Siyah beyaz</string>
+    <string name="settings_export_format">Varsayılan biçim</string>
+    <string name="settings_export_delimiter">CSV ayırıcısı</string>
+    <string name="settings_delimiter_region">Bölgeye göre</string>
+    <string name="settings_delimiter_comma">Virgül (,)</string>
+    <string name="settings_delimiter_semicolon">Noktalı virgül (;)</string>
+    <string name="settings_delimiter_tab">Sekme</string>
+    <string name="settings_export_language">Dışa aktarma dili</string>
+    <string name="settings_same_as_app">Uygulamayla aynı</string>
+    <string name="settings_export_region">Dışa aktarma bölge biçimi</string>
+    <string name="settings_export_machine">Bilgisayarlar için (ISO)</string>
+    <string name="settings_export_value_keys">Değer kodlarını ekle</string>
+    <string name="settings_export_recipient">Varsayılan e-posta alıcısı</string>
+    <string name="settings_export_subject">E-posta konusu</string>
+    <string name="settings_export_notice">Dışa aktarmadan önce gizlilik bildirimini göster</string>
+    <string name="settings_search_accents">Arama aksanları yok sayar</string>
+</resources>

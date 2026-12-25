@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">بيڪ اپ ٺاهيو</string>
+    <string name="data_backup_content">بيڪ اپ ۾ اوهان جا سڀ رڪارڊ، فوٽو ۽ آڊيو ڪلپ هوندا آهن، پر سيٽنگون نه.</string>
+    <string name="data_operation_running">ٻيو ڪم اڃا هلي رهيو آهي. ان جي پوري ٿيڻ تائين انتظار ڪريو.</string>
+    <string name="data_restore">بيڪ اپ مان بحال ڪريو</string>
+    <string name="data_restore_choose">بيڪ اپ فائل چونڊيو</string>
+    <string name="data_restore_wrong_password">پاسورڊ غلط آهي</string>
+    <string name="data_restore_not_backup">هي فائل خراب آهي يا هن ايپ جو بيڪ اپ ناهي.</string>
+    <string name="data_restore_newer">هي بيڪ اپ ايپ جي نئين ورزن سان ٺهيل آهي. پهرين ايپ اپڊيٽ ڪريو.</string>
+    <string name="data_restore_merge">موجوده ڊيٽا ۾ شامل ڪريو</string>
+    <string name="data_restore_merge_text">جيڪڏهن رڪارڊ ٻنهي ۾ هجي ته آخري ڀيرو بدليل ورزن رکيو ويندو.</string>
+    <string name="data_restore_replace">موجوده ڊيٽا بدلايو</string>
+    <string name="data_restore_replace_text">ايپ ۾ هاڻي موجود سموري ڊيٽا پهرين ڊاٺي ويندي.</string>
+    <string name="data_restore_done">بيڪ اپ بحال ٿي ويو.</string>
+    <string name="data_restore_links">فون جي رابطي سان هاڻي نه ڳنڍيل رابطا: %1$d</string>
+    <string name="data_retention_keep">رڪارڊ رکڻ جو مدو</string>
+    <string name="data_retention_forever">هميشه</string>
+    <string name="data_retention_custom">پنهنجن ڏينهن جو تعداد</string>
+    <string name="data_retention_interval">مدو پورا ٿيل رڪارڊ ڊاهيو</string>
+    <string name="data_interval_daily">روزانو</string>
+    <string name="data_interval_weekly">هر هفتي</string>
+    <string name="data_interval_biweekly">هر 2 هفتي</string>
+    <string name="data_interval_monthly">هر مهيني (30 ڏينهن)</string>
+    <string name="data_retention_tasks">مدو پورا ٿيل ڪم ڊاهيو</string>
+    <string name="data_retention_count">هاڻي ڊهندڙ رڪارڊ: %1$s</string>
+    <string name="data_retention_count_tasks">هاڻي ڊهندڙ ڪم: %1$s</string>
+    <string name="data_retention_notice">ڪيترن ئي ملڪن ۾ ٽيڪس ۽ حساب ڪتاب جا قانون ڪاروباري رڪارڊ ڪيترائي سال رکڻ جو تقاضو ڪن ٿا. انهن تي عمل ڪرڻ اوهان جي ذميواري آهي.</string>
+    <string name="data_reminder">بيڪ اپ جي ياد ڏياري</string>
+    <string name="data_reminder_off">بند</string>
+    <string name="data_reminder_text">ڪجهه وقت کان بيڪ اپ نه ٺاهيو ويو آهي. جيڪڏهن هي ڊوائيس گم يا خراب ٿي وڃي ته اوهان جو ڊيٽا به گم ٿي ويندو.</string>
+    <string name="data_delete_all">سمورو ڊيٽا ڊاهيو</string>
+    <string name="data_delete_all_text">هن ايپ جو سمورو ڊيٽا ۽ سيٽنگون هن ڊوائيس تان ڊاٿيون وينديون. اوهان جون محفوظ ڪيل يا موڪليل فائلون رهنديون.</string>
+    <string name="data_storage_alert">اسٽوريج لڳ ڀڳ ڀرجي وئي آهي: %1$s خالي. هن رفتار سان اها جلد ختم ٿي سگهي ٿي. جاءِ خالي ڪريو، يا بيڪ اپ ٺاهي پراڻا رڪارڊ ڊاهيو يا ”%2$s“ گهٽايو.</string>
+    <string name="data_storage_settings">اسٽوريج سيٽنگون</string>
+    <string name="data_settings_open">ڊيٽا سيٽنگون</string>
+    <string name="data_storage_close">بند ڪريو</string>
+    <string name="data_damaged">هن ايپ جو ڊيٽا خراب ٿي ويو آهي. ڪجهه به ڊاٿو نه ويو آهي.</string>
+</resources>

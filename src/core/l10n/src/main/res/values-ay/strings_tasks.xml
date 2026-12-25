@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Janiw lurawinakax utjkiti</string>
+    <string name="tasks_empty_body">Lurawinak yapxatkta ukanakax akan uñstani.</string>
+    <string name="tasks_no_match">Janiw kuna lurawis thaqatamampix chikañchaskiti.</string>
+    <string name="tasks_new_title">Machaq lurawi</string>
+    <string name="tasks_show_done">Tukuyat lurawinak uñachayaña</string>
+    <string name="tasks_description_label">Qhanañchawi</string>
+    <string name="tasks_details_label">Juk\'amp yatiyawi</string>
+    <string name="tasks_severity_label">Wakiskirïña</string>
+    <string name="tasks_severity_standard">Sapürunkiri</string>
+    <string name="tasks_severity_important">Wakiskiri</string>
+    <string name="tasks_severity_critical">Wali wakiskiri</string>
+    <string name="tasks_type_task">Lurawi</string>
+    <string name="tasks_type_issue">Jan walt\'awi</string>
+    <string name="tasks_deadline_label">Tukuyañ uru</string>
+    <string name="tasks_cost_label">Chani</string>
+    <string name="tasks_done_label">Tukuyata</string>
+    <string name="tasks_assignee_label">Luriri</string>
+    <string name="tasks_assignee_choose">Luriri ajlliña</string>
+    <string name="tasks_item_choose">Lurawinak ajlliña</string>
+</resources>

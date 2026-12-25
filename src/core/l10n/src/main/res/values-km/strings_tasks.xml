@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">មិនទាន់មានកិច្ចការទេ</string>
+    <string name="tasks_empty_body">កិច្ចការដែលអ្នកបន្ថែមនឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="tasks_no_match">គ្មានកិច្ចការត្រូវនឹងតម្រងរបស់អ្នកទេ។</string>
+    <string name="tasks_new_title">កិច្ចការថ្មី</string>
+    <string name="tasks_show_done">បង្ហាញកិច្ចការដែលបានបញ្ចប់</string>
+    <string name="tasks_description_label">ការពិពណ៌នា</string>
+    <string name="tasks_details_label">ព័ត៌មានលម្អិត</string>
+    <string name="tasks_severity_label">កម្រិតសំខាន់</string>
+    <string name="tasks_severity_standard">ធម្មតា</string>
+    <string name="tasks_severity_important">សំខាន់</string>
+    <string name="tasks_severity_critical">សំខាន់បំផុត</string>
+    <string name="tasks_type_task">កិច្ចការ</string>
+    <string name="tasks_type_issue">បញ្ហា</string>
+    <string name="tasks_deadline_label">ថ្ងៃផុតកំណត់</string>
+    <string name="tasks_cost_label">ថ្លៃដើម</string>
+    <string name="tasks_done_label">បានបញ្ចប់</string>
+    <string name="tasks_assignee_label">អ្នកទទួលខុសត្រូវ</string>
+    <string name="tasks_assignee_choose">ជ្រើសរើសអ្នកទទួលខុសត្រូវ</string>
+    <string name="tasks_item_choose">ជ្រើសរើសកិច្ចការ</string>
+</resources>

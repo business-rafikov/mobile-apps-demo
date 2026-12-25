@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Рақами телефон нодуруст аст. Онро ислоҳ кунед ё кишвари онро интихоб карда, рақамҳои зиёдатиро нест кунед.</string>
+    <string name="form_phone_country_choose">Интихоби кишвар</string>
+    <string name="form_phone_country_title">Кишвари рақам</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ба наздикӣ истифодашуда</string>
+    <string name="form_phone_country_all">Ҳамаи кишварҳо ва минтақаҳо</string>
+    <string name="form_error_required">Ҳатмӣ</string>
+    <string name="form_error_not_a_number">Рақам ворид кунед.</string>
+    <string name="form_error_ambiguous_number">Ин рақам норавшан аст. Барои касрҳо %1$s истифода баред ва ҷудокунандаи ҳазорҳоро нагузоред.</string>
+    <string name="form_error_format">Формат нодуруст аст.</string>
+    <string name="form_error_below_min">Бояд ақаллан %1$s бошад.</string>
+    <string name="form_error_above_max">Бояд на зиёда аз %1$s бошад.</string>
+    <string name="form_error_phone_characters">Танҳо рақамҳо, +, фосила, тире ва қавсҳоро истифода баред.</string>
+    <string name="form_error_email">Суроғаи email ба монанди name@example.com ворид кунед.</string>
+    <string name="form_error_no_currency">Асъор муқаррар нашудааст. Онро дар Танзимот интихоб кунед.</string>
+    <string name="form_error_scan">Ин кодро истифода бурдан ғайриимкон аст. Аз нав хонед.</string>
+    <string name="form_error_value">Ин қиматро истифода бурдан ғайриимкон аст. Аз нав ворид кунед.</string>
+    <string name="form_error_messenger_no_phone">Ин хидмат одамонро аз рӯи рақами телефон ҷустуҷӯ намекунад. Номи корбарро ворид кунед.</string>
+    <string name="form_error_messenger_username">Ин номи корбар ё ID барои ин хидмат нодуруст аст.</string>
+    <string name="form_error_messenger_link">Ин пайванд пайванди профили ин хидмат нест.</string>
+    <string name="form_error_messenger_workspace">Номи workspace-ро аз суроғаи он ворид кунед (name.slack.com).</string>
+    <string name="form_error_messenger_name">Номи мессенҷерро ворид кунед (то 50 аломат).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ақаллан %d аломат ворид кунед.</item>
+        <item quantity="other">Ақаллан %d аломат ворид кунед.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">На зиёда аз %d аломат истифода баред.</item>
+        <item quantity="other">На зиёда аз %d аломат истифода баред.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">На зиёда аз %d рақам пас аз вергул.</item>
+        <item quantity="other">На зиёда аз %d рақам пас аз вергул.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Ақаллан %d вариант интихоб кунед.</item>
+        <item quantity="other">Ақаллан %d вариант интихоб кунед.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">На зиёда аз %d вариант интихоб кунед.</item>
+        <item quantity="other">На зиёда аз %d вариант интихоб кунед.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Муқаррар нашудааст</string>
+    <string name="form_boolean_yes">Ҳа</string>
+    <string name="form_boolean_no">Не</string>
+    <string name="form_action_clear">Тоза кардан</string>
+    <string name="form_time_title">Интихоби вақт</string>
+    <string name="form_currency_title">Асъор</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Рақами телефон</string>
+    <string name="form_messenger_kind_username">Номи корбар</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Мессенҷер</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID-и аъзо</string>
+    <string name="form_scan_none">Ҳанӯз чизе хонда нашудааст</string>
+    <string name="form_scan_read">Хондан аз расм</string>
+    <string name="form_scan_read_again">Аз нав хондан</string>
+    <string name="form_scan_format">Формат: %1$s</string>
+    <string name="form_photos_label">Аксҳо</string>
+    <string name="form_clips_label">Аудиоклипҳо</string>
+</resources>

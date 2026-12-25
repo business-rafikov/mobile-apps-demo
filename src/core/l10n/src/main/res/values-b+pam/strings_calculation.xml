@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pamagdibidi king zero</string>
+    <string name="calculation_error_overflow">Masyadung maragul ing numero</string>
+    <string name="calculation_error_invalid_input">E tamang laman</string>
+    <string name="calculation_verify_results">Tsekan la reng resulta bayu gamitan king opisyal.</string>
+</resources>

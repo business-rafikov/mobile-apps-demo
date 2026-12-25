@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">讀取 QR</string>
+    <string name="capture_qr_tips_body">QR 會喺呢部裝置上面由你張相度讀取。想效果好啲：\n• 淨係影一個 QR。如果相入面有幾個唔同嘅 QR，就一個都唔會讀到。\n• 將成個 QR 影入相，包埋佢周圍嘅淺色邊。\n• 確保 QR 清晰、夠光、唔好太細，同埋由正面影。\n• 避免反光、摺痕同彎曲嘅表面。\n有啲 QR 讀唔到：損壞或者設計太花巧嘅（大標誌、對比度低）、細款例如 Micro QR 同長方形 QR、分開成幾個相連 code 嘅 QR，同埋其他類型嘅 barcode。</string>
+    <string name="capture_barcode_tips_title">讀取 barcode</string>
+    <string name="capture_barcode_tips_body">barcode 會喺呢部裝置上面由你張相度讀取。想效果好啲：\n• 淨係影一個 barcode。如果相入面有幾個唔同嘅 barcode，就一個都唔會讀到。\n• 將成個 barcode 影入相，包埋兩頭嘅淺色邊。\n• 部相機要拎直，同埋行近啲，等啲線條佔相片闊度嘅大部分，仲要確保佢哋清晰。\n• 避免反光同彎曲嘅表面。\n有啲 barcode 讀唔到：損壞、切咗一截或者太細嘅、疊埋一齊嘅 barcode，同埋 QR 呢類 2D code。</string>
+    <string name="capture_action_save">儲存</string>
+    <string name="capture_saved">已經儲存記錄</string>
+    <string name="capture_save_failed">儲存唔到記錄。請再試一次。</string>
+    <string name="capture_unsaved_title">放棄輸入咗嘅內容？</string>
+    <string name="capture_unsaved_body">呢個記錄仲未儲存。如果你而家離開，輸入咗嘅內容會冇咗。</string>
+    <string name="capture_unsaved_discard">放棄</string>
+    <string name="capture_unsaved_keep">繼續編輯</string>
+    <string name="capture_draft_resume_text">你有一個 %1$s 未儲存嘅記錄。</string>
+    <string name="capture_draft_resume_changes_text">你有 %1$s 未儲存嘅修改。</string>
+    <string name="capture_draft_resume">繼續</string>
+    <string name="capture_draft_discard">放棄佢</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d／%2$d 張相</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">最少加 %d 張相。</item>
+    </plurals>
+    <string name="capture_photo_take">影相</string>
+    <string name="capture_photo_choose">揀相</string>
+    <string name="capture_photo_description">相 %1$d</string>
+    <string name="capture_attachment_earlier">前啲</string>
+    <string name="capture_attachment_later">後啲</string>
+    <string name="capture_attachment_remove">移除</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d／%2$d 段錄音</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">最少加 %d 段錄音。</item>
+    </plurals>
+    <string name="capture_audio_max_duration">每段最長 %1$s</string>
+    <string name="capture_audio_clip">第 %1$d 段，%2$s</string>
+    <string name="capture_audio_play">播放</string>
+    <string name="capture_audio_stop_playback">停止</string>
+    <string name="capture_audio_record">錄音</string>
+    <string name="capture_audio_choose">揀音訊檔案</string>
+    <string name="capture_audio_recording">錄緊音 %1$s</string>
+    <string name="capture_audio_stop_recording">停止</string>
+    <string name="capture_media_processing">處理緊…</string>
+    <string name="capture_microphone_title">咪高峰</string>
+    <string name="capture_microphone_explanation">要錄音，呢個 app 需要用咪高峰嘅權限。佢淨係會喺你錄音嘅時候錄，錄音會留喺呢部裝置上面。</string>
+    <string name="capture_microphone_continue">繼續</string>
+    <string name="capture_microphone_off">呢個 app 嘅咪高峰權限已經關咗，所以錄唔到音。你可以喺 app 設定度開返，或者改為加音訊檔案。</string>
+    <string name="capture_microphone_settings">打開設定</string>
+    <string name="capture_scan_take_picture">影相</string>
+    <string name="capture_scan_choose_picture">揀相</string>
+    <string name="capture_scan_not_found">相入面搵唔到 code。睇下提示再試一次。</string>
+    <string name="capture_scan_several">相入面有幾個 code。淨係影一個 code。</string>
+    <string name="capture_scan_unreadable">呢張相讀唔到。</string>
+    <string name="capture_photo_limit">呢個記錄已經有最多可以加嘅相。</string>
+    <string name="capture_photo_unreadable">呢張相用唔到。</string>
+    <string name="capture_audio_limit">呢個記錄已經有最多可以加嘅錄音。</string>
+    <string name="capture_audio_too_long">呢段錄音太長。</string>
+    <string name="capture_audio_unreadable">呢個音訊檔案用唔到。</string>
+    <string name="capture_audio_recording_failed">開始唔到錄音。請再試一次。</string>
+    <string name="capture_audio_playback_failed">呢段錄音播唔到。</string>
+</resources>

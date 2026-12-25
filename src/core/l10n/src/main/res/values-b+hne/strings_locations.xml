@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">अभी कोनो जगा नइ हे</string>
+    <string name="locations_no_match">तुंहर फ़िल्टर ले कोनो जगा नइ मिलिस।</string>
+    <string name="locations_new_title">नवा जगा</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक लेव</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">देशांतर</string>
+    <string name="locations_accuracy">सटीकता</string>
+    <string name="locations_accuracy_meters">सटीकता (m)</string>
+    <string name="locations_measured">नापे के बेरा</string>
+    <string name="locations_coordinates_explanation">ऐप ए डिवाइस के जगा ल 30 सेकंड तक पढ़थे अउ सबले सटीक नतीजा ल राखथे।</string>
+    <string name="locations_precise">सटीक</string>
+    <string name="locations_approximate">अंदाजन</string>
+    <string name="locations_failed">जगा के पता नइ चलिस।</string>
+    <string name="locations_off">ए डिवाइस म लोकेशन बंद हे।</string>
+    <string name="locations_permission_off">ऐप ए डिवाइस के लोकेशन नइ बउर सकय। तुमन सेटिंग म अनुमति दे सकथव।</string>
+    <string name="locations_item_choose">जगा चुनव</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Kĩongo</string>
+    <string name="domain_fields_description_label">Ũtaarĩrio</string>
+    <string name="domain_fields_rate_label">Gĩcunjĩ kĩa igana</string>
+    <string name="domain_fields_enabled_label">Nĩ ĩhingũre</string>
+    <string name="domain_fields_phone_label">Thimu</string>
+    <string name="domain_fields_photos_label">Mbica</string>
+    <string name="domain_fields_voice_notes_label">Ndũmĩrĩri cia mũgambo</string>
+    <string name="domain_fields_reference_qr_label">QR ya kũrũmĩrĩra</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

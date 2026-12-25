@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Manaraq rakiykuna kanchu</string>
+    <string name="categories_empty_body">Yapasqayki rakiykuna kaypi rikhurinqa. Sapa rakiyqa uchuy rakiykunayuq kanman.</string>
+    <string name="categories_no_match">Manam ima rakiypas maskasqaykiman tupanchu.</string>
+    <string name="categories_new_title">Musuq rakiy</string>
+    <string name="categories_name_label">Suti</string>
+    <string name="categories_parent_label">Hatun rakiy</string>
+    <string name="categories_parent_none">Mana imapas (patapi)</string>
+    <string name="categories_parent_locked">Kay rakiyqa uchuy rakiykunayuqmi, chaymi patapi qhepakun.</string>
+    <string name="categories_unsaved_body">Kay rakiypi tikraykunaykiqa manaraq waqaychasqachu. Kunan lluqsispaykiqa chinkanqa.</string>
+    <string name="categories_save_failed">Manam rakiyta waqaychayta atikurqanchu. Watiqmanta ruway.</string>
+    <string name="categories_missing">Kay rakiyqa manañam kanchu.</string>
+    <string name="categories_delete_title">¿Kay rakiyta pichanaychu?</string>
+    <string name="categories_delete_body">Uchuy rakiykunanpas pichasqa kanqa. Qillqakunaqa qhepanqa; kay rakiykunallatam chinkachinqa. Kayqa manam kutichikunmanchu.</string>
+    <string name="categories_delete_subcategories">Uchuy rakiykuna: %1$d</string>
+    <string name="categories_delete_items">Tinkisqa qillqakuna: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Mana rakiykunachu</string>
+    <string name="categories_item_choose">Rakiykunata akllay</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ડિવાઇસનું સ્ટોરેજ ભરાઈ ગયું છે. થોડી જગ્યા ખાલી કરો અને ફરી પ્રયાસ કરો.</string>
+    <string name="errors_save_failed">સેવ થઈ શક્યું નહીં. ફરી પ્રયાસ કરો.</string>
+    <string name="errors_settings_unreadable">સેટિંગ્સ વાંચી શકાતી નથી. ફરી પ્રયાસ કરો.</string>
+    <string name="errors_settings_reset">સેટિંગ્સ બગડી ગઈ હતી અને રીસેટ કરવામાં આવી છે. તે તપાસો.</string>
+</resources>

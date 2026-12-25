@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ହେଉଛି DENSO WAVE INCORPORATED ର ପଞ୍ଜୀକୃତ ଟ୍ରେଡମାର୍କ।</string>
+    <string name="about_legal_terms">ବ୍ୟବହାର ସର୍ତ୍ତାବଳୀ</string>
+    <string name="about_legal_privacy">ଗୋପନୀୟତା ନୀତି</string>
+    <string name="about_legal_addendum">ଅତିରିକ୍ତ ସର୍ତ୍ତାବଳୀ</string>
+    <string name="about_title">ଆପ୍ ବିଷୟରେ</string>
+    <string name="about_contacts">ଡେଭଲପରଙ୍କ ସମ୍ପର୍କ</string>
+    <string name="about_contacts_subject">%1$s ବିଷୟରେ ପ୍ରଶ୍ନ</string>
+    <string name="about_contacts_hint">ଆପଣ ବାଛିଥିବା ଆପ୍ ମାଧ୍ୟମରେ ବାର୍ତ୍ତା ପଠାଯାଏ ଏବଂ ସେହି ଆପ୍‌ର ଗୋପନୀୟତା ନୀତି ଲାଗୁ ହୁଏ। ଅନ୍ୟ ଲୋକଙ୍କ ବ୍ୟକ୍ତିଗତ ଡାଟା ପଠାନ୍ତୁ ନାହିଁ।</string>
+    <string name="about_open_failed">କୌଣସି ଆପ୍ ଏହାକୁ ଖୋଲିପାରିବ ନାହିଁ।</string>
+    <string name="about_copy">କପି କରନ୍ତୁ</string>
+    <string name="about_version">ଆପ୍‌ର ସଂସ୍କରଣ</string>
+    <string name="about_copyright">© %1$s %2$s. ସର୍ବସ୍ୱତ୍ୱ ସଂରକ୍ଷିତ।</string>
+    <string name="about_licences">ଓପନ୍ ସୋର୍ସ ଲାଇସେନ୍ସ</string>
+    <string name="about_diagnostics_send">ଡାଇଗ୍ନୋଷ୍ଟିକ୍ ପଠାନ୍ତୁ</string>
+    <string name="about_diagnostics_clear">ଡାଇଗ୍ନୋଷ୍ଟିକ୍ ଲଗ୍ ସଫା କରନ୍ତୁ</string>
+    <string name="about_diagnostics_preview">ଠିକ୍ ଏହା ହିଁ ପଠାଯିବ।</string>
+    <string name="about_diagnostics_empty">ଲଗ୍ ଖାଲି ଅଛି।</string>
+</resources>

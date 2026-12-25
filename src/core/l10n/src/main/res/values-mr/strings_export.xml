@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">फॉरमॅट</string>
+    <string name="export_file_summary">सारांश</string>
+    <string name="export_file_created">तयार केले</string>
+    <string name="export_count">रेकॉर्ड: %1$d</string>
+    <string name="export_format_xlsx">स्प्रेडशीट (XLSX)</string>
+    <string name="export_format_csv">साधा तक्ता (CSV)</string>
+    <string name="export_format_txt">वाचता येणारा मजकूर (TXT)</string>
+    <string name="export_include_photos">फोटो समाविष्ट करा</string>
+    <string name="export_include_audio">ऑडिओ क्लिप समाविष्ट करा</string>
+    <string name="export_state_protected">फाइल पासवर्डने सुरक्षित असतील.</string>
+    <string name="export_state_unprotected">फाइल सुरक्षित नसतील. ज्याला फाइल मिळेल तो ती वाचू शकतो, संदेश किंवा ईमेल सेवाही.</string>
+    <string name="export_password_label">पासवर्ड</string>
+    <string name="export_password_show">पासवर्ड दाखवा</string>
+    <string name="export_password_hide">पासवर्ड लपवा</string>
+    <string name="export_password_generate">पासवर्ड तयार करा</string>
+    <string name="export_password_too_short">किमान %1$d अक्षरे वापरा.</string>
+    <string name="export_password_weak">कमकुवत पासवर्ड</string>
+    <string name="export_password_medium">मध्यम पासवर्ड</string>
+    <string name="export_password_strong">मजबूत पासवर्ड</string>
+    <string name="export_password_guidance">पासवर्ड फाइलपेक्षा वेगळ्या मार्गाने पाठवा. प्राप्तकर्त्याला AES ने एन्क्रिप्ट केलेल्या ZIP फाइल उघडणारा प्रोग्राम लागतो, जसे 7-Zip, WinRAR किंवा Keka.</string>
+    <string name="export_notice_title">निर्यात करण्यापूर्वी</string>
+    <string name="export_notice_body">• फाइल या ॲपच्या संरक्षणातून बाहेर जाते.\n• ती कोणाला मिळते आणि तुम्ही कशी पाठवता याची जबाबदारी तुमची आहे.\n• मेसेंजर किंवा ईमेलने पाठवलेल्या वैयक्तिक माहितीला डेटा संरक्षण कायदा लागू होऊ शकतो.</string>
+    <string name="export_notice_hide">पुन्हा दाखवू नका</string>
+    <string name="export_create">फाइल तयार करा</string>
+    <string name="export_phase_preparing">तयारी सुरू आहे…</string>
+    <string name="export_phase_records">रेकॉर्ड लिहिले जात आहेत…</string>
+    <string name="export_phase_attachments">फोटो आणि ऑडिओ क्लिप जोडले जात आहेत…</string>
+    <string name="export_phase_finishing">पूर्ण होत आहे…</string>
+    <string name="export_failed">फाइल तयार करता आली नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="export_storage_full">पुरेशी जागा नाही. किमान %1$s मोकळी करा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="export_ready">फाइल तयार आहे.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

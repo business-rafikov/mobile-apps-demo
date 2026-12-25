@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Seidauk iha kategoria</string>
+    <string name="categories_empty_body">Kategoria sira ne\'ebé ita aumenta sei mosu iha ne\'e. Kategoria ida-idak bele iha subkategoria.</string>
+    <string name="categories_no_match">La iha kategoria ne\'ebé tuir ita-nia buka.</string>
+    <string name="categories_new_title">Kategoria foun</string>
+    <string name="categories_name_label">Naran</string>
+    <string name="categories_parent_label">Kategoria inan</string>
+    <string name="categories_parent_none">Laiha (nivel leten)</string>
+    <string name="categories_parent_locked">Kategoria ida-ne\'e iha subkategoria, tan ne\'e nia hela iha nivel leten.</string>
+    <string name="categories_unsaved_body">Ita-nia mudansa iha kategoria ida-ne\'e seidauk rai. Se ita sai agora, sei lakon.</string>
+    <string name="categories_save_failed">La bele rai kategoria. Koko fali.</string>
+    <string name="categories_missing">Kategoria ida-ne\'e la iha ona.</string>
+    <string name="categories_delete_title">Hamoos kategoria ida-ne\'e?</string>
+    <string name="categories_delete_body">Ninia subkategoria sira mós sei hamoos. Rejistu sira hela; sira lakon de\'it kategoria sira-ne\'e. Ida-ne\'e labele fila fali.</string>
+    <string name="categories_delete_subcategories">Subkategoria: %1$d</string>
+    <string name="categories_delete_items">Rejistu ne\'ebé liga: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">La iha kategoria</string>
+    <string name="categories_item_choose">Hili kategoria</string>
+</resources>

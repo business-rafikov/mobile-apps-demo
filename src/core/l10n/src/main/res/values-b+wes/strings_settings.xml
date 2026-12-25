@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_system_default">Wetin system set</string>
+    <string name="settings_region">Region format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Bright</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_currency_change">Money wey you don put before go keep di same number, dem go only show for di new currency.</string>
+    <string name="settings_icon_style">Icon style</string>
+    <string name="settings_icon_multicolored">Plenty color</string>
+    <string name="settings_icon_black_white">Black and white</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">Wetin dey separate CSV</string>
+    <string name="settings_delimiter_region">As di region be</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Export language</string>
+    <string name="settings_same_as_app">Same as di app</string>
+    <string name="settings_export_region">Export region format</string>
+    <string name="settings_export_machine">For computer dem (ISO)</string>
+    <string name="settings_export_value_keys">Put value code dem</string>
+    <string name="settings_export_recipient">Person wey dey get email by default</string>
+    <string name="settings_export_subject">Email subject</string>
+    <string name="settings_export_notice">Show privacy notice before export</string>
+    <string name="settings_search_accents">Search no dey mind accent</string>
+</resources>

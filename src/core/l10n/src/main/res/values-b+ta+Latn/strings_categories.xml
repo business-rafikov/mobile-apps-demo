@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Innum vagaigal illai</string>
+    <string name="categories_empty_body">Neengal serkkum vagaigal inge thondrum. Ovvoru vagaikkum thunai vagaigal irukkalaam.</string>
+    <string name="categories_no_match">Ungal thedalukku porundhum vagai edhuvum illai.</string>
+    <string name="categories_new_title">Pudhiya vagai</string>
+    <string name="categories_name_label">Peyar</string>
+    <string name="categories_parent_label">Thaai vagai</string>
+    <string name="categories_parent_none">Edhuvum illai (mel nilai)</string>
+    <string name="categories_parent_locked">Indha vagaikku thunai vagaigal ulladhaal, idhu mel nilaiyileye irukkum.</string>
+    <string name="categories_unsaved_body">Indha vagaiyil ungal maatrangal innum semikkappadavillai. Ippodhu veliyerinaal avai izhakkappadum.</string>
+    <string name="categories_save_failed">Vagaiyai semikka mudiyavillai. Meendum muyalungal.</string>
+    <string name="categories_missing">Indha vagai ini illai.</string>
+    <string name="categories_delete_title">Indha vagaiyai neekkavaa?</string>
+    <string name="categories_delete_body">Idhan thunai vagaigalum neekkappadum. Padhivugal irukkum; avai indha vagaigalai mattum izhakkum. Idhais seyaldhavirkka mudiyaadhu.</string>
+    <string name="categories_delete_subcategories">Thunai vagaigal: %1$d</string>
+    <string name="categories_delete_items">Inaikkappatta padhivugal: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Vagaigal illai</string>
+    <string name="categories_item_choose">Vagaigalaith thervusei</string>
+</resources>

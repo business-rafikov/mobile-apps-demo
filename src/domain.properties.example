@@ -1,0 +1,27 @@
+# domain.properties.example (master-owned template for domain.properties)
+# Documentation: claude/main/branches.md → "Domain properties files" and "Key reference".
+
+# --- Identity ----------------------------------------------------------------------
+domainId=acme
+applicationId=com.example.dataapp.acme
+appShortName=AcmeData
+
+# --- Domain ------------------------------------------------------------------------
+domainModule=:domain:acme
+
+# --- Versioning --------------------------------------------------------------------
+domainRevision=0
+
+# --- Localization ------------------------------------------------------------------
+#supportedLanguages=en,fr,ar,sw
+
+# --- Support & legal ---------------------------------------------------------------
+#supportEmail=support@acme.example
+#legalCompanyName=ACME Trading Ltd.
+#legalCompanyAddress=Street, City, Country
+#legalEffectiveDate=2026-10-01
+#legalGoverningLaw=<country/state>
+#legalCourts=<city, country>
+#legalLiabilityCap=<amount and currency>
+#developerWhatsapp=acme.support
+#developerTelegram=acme_support

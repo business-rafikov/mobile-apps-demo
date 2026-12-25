@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Saaraansh</string>
+    <string name="export_file_created">Banaavyun</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadun koshtak (CSV)</string>
+    <string name="export_format_txt">Vaanchee shakaay tevun lakhaan (TXT)</string>
+    <string name="export_include_photos">Photaa umero</string>
+    <string name="export_include_audio">Audio clip umero</string>
+    <string name="export_state_protected">Filo passwordthee surakshit raheshe.</string>
+    <string name="export_state_unprotected">Filo surakshit raheshe naheen. File melavanaar koee pan te vaanchee shake chhe, sandesh ke email sevaa pan.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password bataavo</string>
+    <string name="export_password_hide">Password chhupaavo</string>
+    <string name="export_password_generate">Password banaavo</string>
+    <string name="export_password_too_short">Ochhaamaan ochhaa %1$d akshar vaaparo.</string>
+    <string name="export_password_weak">Nabalo password</string>
+    <string name="export_password_medium">Madhyam password</string>
+    <string name="export_password_strong">Majaboot password</string>
+    <string name="export_password_guidance">Password filethee alag maadhyam dvaaraa mokalo. Melavanaarane AES-encrypted ZIP file kholato program joeee, jem ke 7-Zip, WinRAR ke Keka.</string>
+    <string name="export_notice_title">Nikaas karataan pahelaan</string>
+    <string name="export_notice_body">• File aa appnee surakshaanee bahaar jaay chhe.\n• Te kone male chhe ane tame kevee reete mokalo chho tenee javaabadaaree tamaaree chhe.\n• Messenger ke emailthee mokalelee vyaktigat maahitee par data surakshaa kaayado laagu padee shake chhe.</string>
+    <string name="export_notice_hide">Pharee bataavasho naheen</string>
+    <string name="export_create">File banaavo</string>
+    <string name="export_phase_preparing">Taiyaaree thaee rahee chhe…</string>
+    <string name="export_phase_records">Record lakhaaee rahyaa chhe…</string>
+    <string name="export_phase_attachments">Photaa ane audio clip umeraaee rahyaan chhe…</string>
+    <string name="export_phase_finishing">Poorun thaee rahyun chhe…</string>
+    <string name="export_failed">File banaavee shakaaee naheen. Pharee prayaas karo.</string>
+    <string name="export_storage_full">Pooratee jagyaa nathee. Ochhaamaan ochhee %1$s khaalee karo ane pharee prayaas karo.</string>
+    <string name="export_ready">File taiyaar chhe.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

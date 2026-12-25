@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Abhi koi maqaam nahin</string>
+    <string name="locations_no_match">Aap ke filter se koi maqaam mutaabiq nahin.</string>
+    <string name="locations_new_title">Naya maqaam</string>
+    <string name="locations_coordinates_label">Coordinates</string>
+    <string name="locations_coordinates_get">Coordinates haasil karein</string>
+    <string name="locations_latitude">Arz balad</string>
+    <string name="locations_longitude">Tool balad</string>
+    <string name="locations_accuracy">Durustagi</string>
+    <string name="locations_accuracy_meters">Durustagi (m)</string>
+    <string name="locations_measured">Paimaish ka waqt</string>
+    <string name="locations_coordinates_explanation">App is device ka maqaam 30 second tak parhti hai aur sab se durust nateeja rakhti hai.</string>
+    <string name="locations_precise">Durust</string>
+    <string name="locations_approximate">Andaazan</string>
+    <string name="locations_failed">Maqaam maloom nahin ho saka.</string>
+    <string name="locations_off">Is device par location band hai.</string>
+    <string name="locations_permission_off">App is device ki location istemaal nahin kar sakti. Aap settings mein ijaazat de sakte hain.</string>
+    <string name="locations_item_choose">Maqamaat muntakhab karein</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Retourn</string>
+    <string name="common_busy">Pe travay…</string>
+    <string name="common_busy_still_working">Toujour pe travay. Sa i kapab pran en pe letan.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Anile</string>
+    <string name="common_search_label">Rod</string>
+    <string name="common_search_nothing_found">Pa\'n trouv nanryen</string>
+    <string name="common_action_retry">Esey ankor</string>
+    <string name="common_action_home">Lakaz</string>
+    <string name="common_action_filter">Filtre</string>
+    <string name="common_action_add_new">Azout nouvo</string>
+    <string name="common_action_delete">Efase</string>
+    <string name="common_action_done">Fini</string>
+    <string name="common_action_export">Eksporte</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Pe anile…</string>
+    <string name="common_progress_cancel_title">Arete aprezan?</string>
+    <string name="common_progress_cancel_body">Sa ki\'n fini fer ziska aprezan pou ganny zete.</string>
+    <string name="common_progress_cancel_confirm">Arete</string>
+    <string name="common_progress_cancel_keep">Kontinyen</string>
+</resources>

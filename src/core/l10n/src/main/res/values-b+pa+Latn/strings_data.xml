@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup banao</string>
+    <string name="data_backup_content">Backup vich tuhade saare records, photoan ate audio clip hunde han, par settings nahin.</string>
+    <string name="data_operation_running">Dooja kamm haale chall riha hai. Usde poora hon takk udeek karo.</string>
+    <string name="data_restore">Backup ton bahaal karo</string>
+    <string name="data_restore_choose">Backup file chuno</string>
+    <string name="data_restore_wrong_password">Password galat hai</string>
+    <string name="data_restore_not_backup">Eh file kharab hai jaan is app da backup nahin hai.</string>
+    <string name="data_restore_newer">Eh backup app de naven version naal banya hai. Pehlan app update karo.</string>
+    <string name="data_restore_merge">Maujooda data vich jorho</string>
+    <string name="data_restore_merge_text">Je koi record dovan vich hai, taan aakhri vaar badlya version rakhya janda hai.</string>
+    <string name="data_restore_replace">Maujooda data badlo</string>
+    <string name="data_restore_replace_text">App vich hun maujood saara data pehlan mitaia janda hai.</string>
+    <string name="data_restore_done">Backup bahaal ho gaya.</string>
+    <string name="data_restore_links">Phone de sampark naal hun na jurhe sampark: %1$d</string>
+    <string name="data_retention_keep">Record rakhan da samaan</string>
+    <string name="data_retention_forever">Hamesha</string>
+    <string name="data_retention_custom">Apne dinan di ginti</string>
+    <string name="data_retention_interval">Miyaad langhe record mitao</string>
+    <string name="data_interval_daily">Rozana</string>
+    <string name="data_interval_weekly">Har hafte</string>
+    <string name="data_interval_biweekly">Har 2 hafte</string>
+    <string name="data_interval_monthly">Har mahine (30 din)</string>
+    <string name="data_retention_tasks">Miyaad langhe kamm mitao</string>
+    <string name="data_retention_count">Hun mitae jaan wale record: %1$s</string>
+    <string name="data_retention_count_tasks">Hun mitae jaan wale kamm: %1$s</string>
+    <string name="data_retention_notice">Bahut desan vich tax ate lekha kanoon karobari record kai saal rakhan di mang karde han. Ihna di palna karna tuhadi zimmevari hai.</string>
+    <string name="data_reminder">Backup di yaad</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Kujh samen ton backup nahin banaia gia. Je ih device guach jave jan kharab ho jave, tan tuhada data vi guach javega.</string>
+    <string name="data_delete_all">Saara data mitao</string>
+    <string name="data_delete_all_text">Is app da saara data ate settings is device ton mita ditian jaangian. Tuhadian save kitian jan bhejian files rahingian.</string>
+    <string name="data_storage_alert">Storage lagbhag bhar gai hai: %1$s khaali. Is raftaar naal ih chheti mukk sakdi hai. Thaan khaali karo, jan backup bana ke purane record mitao jan “%2$s” ghatao.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Band karo</string>
+    <string name="data_damaged">Is app da data kharab ho gia hai. Kujh vi mitaia nahin gia.</string>
+</resources>

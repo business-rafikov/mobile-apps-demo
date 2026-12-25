@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Okusoma QR</string>
+    <string name="capture_qr_tips_body">QR esomebwa ku kyuma kino okuva mu kifaananyi kyo. Okufuna ebivaamu ebisinga obulungi:\n• Kuba ekifaananyi kya QR emu yokka. Singa ekifaananyi kirimu QR nnyingi ez\'enjawulo, tewali n\'emu esomebwa.\n• Teeka QR yonna mu kifaananyi, nga mw\'otwalidde ensalo eyakaayakana egyetoolodde.\n• Kakasa nti QR erabika bulungi, erina ekitangaala ekimala, si ntono nnyo, era ekubiddwa okuva mu maaso.\n• Weewale ekitangaala ekikomawo, okuzingibwa n\'ebifo ebikyamye.\nQR ezimu tezisobola kusomebwa: ezoonoonese oba eziyooyooteddwa ennyo (logo ennene, langi ezitali za njawulo nnyo), ebika ebitono nga Micro QR ne QR ey\'enjuyi ennya empanvu, QR ezigabanyiziddwamu ebitundu bingi ebigattiddwa, n\'ebika bya barcode ebirala.</string>
+    <string name="capture_barcode_tips_title">Okusoma barcode</string>
+    <string name="capture_barcode_tips_body">Barcode esomebwa ku kyuma kino okuva mu kifaananyi kyo. Okufuna ebivaamu ebisinga obulungi:\n• Kuba ekifaananyi kya barcode emu yokka. Singa ekifaananyi kirimu barcode nnyingi ez\'enjawulo, tewali n\'emu esomebwa.\n• Teeka barcode yonna mu kifaananyi, nga mw\'otwalidde ebifo ebyakaayakana ku nkomerero zombi.\n• Kwata kamera nga nnungi era kumpi ekimala layini zijjuze obugazi bw\'ekifaananyi obusinga, era kakasa nti zirabika bulungi.\n• Weewale ekitangaala ekikomawo n\'ebifo ebikyamye.\nBarcode ezimu tezisobola kusomebwa: ezoonoonese, ezisaliddwako oba entono ennyo, barcode ezitumbiddwa ku ndala, ne koodi za 2D nga QR.</string>
+    <string name="capture_action_save">Tereka</string>
+    <string name="capture_saved">Ekiwandiiko kiterekeddwa</string>
+    <string name="capture_save_failed">Ekiwandiiko tekisobodde kuterekebwa. Ddamu ogezeeko.</string>
+    <string name="capture_unsaved_title">Sazaamu by\'oyingizza?</string>
+    <string name="capture_unsaved_body">Ekiwandiiko kino tekinnaterekebwa. Bw\'ofuluma kati, by\'oyingizza bijja kubula.</string>
+    <string name="capture_unsaved_discard">Sazaamu</string>
+    <string name="capture_unsaved_keep">Weeyongere okukyusa</string>
+    <string name="capture_draft_resume_text">Olina ekiwandiiko ekitaterekeddwa okuva %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Olina enkyukakyuka ezitaterekeddwa okuva %1$s.</string>
+    <string name="capture_draft_resume">Weeyongereyo</string>
+    <string name="capture_draft_discard">Kisazeemu</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Ekifaananyi %1$d ku %2$d</item>
+        <item quantity="other">Ebifaananyi %1$d ku %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Yongerako waakiri ekifaananyi %d.</item>
+        <item quantity="other">Yongerako waakiri ebifaananyi %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Kuba ekifaananyi</string>
+    <string name="capture_photo_choose">Londa ebifaananyi</string>
+    <string name="capture_photo_description">Ekifaananyi %1$d</string>
+    <string name="capture_attachment_earlier">Mu maaso</string>
+    <string name="capture_attachment_later">Emabega</string>
+    <string name="capture_attachment_remove">Ggyawo</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Eddoboozi %1$d ku %2$d</item>
+        <item quantity="other">Amaloboozi %1$d ku %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Yongerako waakiri eddoboozi %d.</item>
+        <item quantity="other">Yongerako waakiri amaloboozi %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Okutuuka ku %1$s buli ddoboozi</string>
+    <string name="capture_audio_clip">Eddoboozi %1$d, %2$s</string>
+    <string name="capture_audio_play">Zannya</string>
+    <string name="capture_audio_stop_playback">Yimiriza</string>
+    <string name="capture_audio_record">Kwata eddoboozi</string>
+    <string name="capture_audio_choose">Londa fayiro z\'amaloboozi</string>
+    <string name="capture_audio_recording">Kikwata %1$s</string>
+    <string name="capture_audio_stop_recording">Yimiriza</string>
+    <string name="capture_media_processing">Kikola…</string>
+    <string name="capture_microphone_title">Akazindaalo</string>
+    <string name="capture_microphone_explanation">Okukwata amaloboozi, app eno yeetaaga okukozesa akazindaalo. Kikwata nga okwata eddoboozi kyokka, era kitereka amaloboozi ku kyuma kino.</string>
+    <string name="capture_microphone_continue">Weeyongereyo</string>
+    <string name="capture_microphone_off">Okukozesa akazindaalo kuggaddwa ku app eno, n\'olwekyo tesobola kukwata. Osobola okukuggulawo mu nteekateeka za app, oba okwongerako fayiro z\'amaloboozi.</string>
+    <string name="capture_microphone_settings">Ggulawo enteekateeka</string>
+    <string name="capture_scan_take_picture">Kuba ekifaananyi</string>
+    <string name="capture_scan_choose_picture">Londa ekifaananyi</string>
+    <string name="capture_scan_not_found">Tewali koodi esangiddwa mu kifaananyi. Laba amagezi oddemu ogezeeko.</string>
+    <string name="capture_scan_several">Ekifaananyi kirimu koodi nnyingi. Kuba ekifaananyi kya koodi emu yokka.</string>
+    <string name="capture_scan_unreadable">Ekifaananyi kino tekisobola kusomebwa.</string>
+    <string name="capture_photo_limit">Ekiwandiiko kirina ebifaananyi ebisinga obungi ebikkirizibwa.</string>
+    <string name="capture_photo_unreadable">Ekifaananyi kino tekisobola kukozesebwa.</string>
+    <string name="capture_audio_limit">Ekiwandiiko kirina amaloboozi agasinga obungi agakkirizibwa.</string>
+    <string name="capture_audio_too_long">Eddoboozi lino ddene nnyo.</string>
+    <string name="capture_audio_unreadable">Fayiro y\'eddoboozi eno tesobola kukozesebwa.</string>
+    <string name="capture_audio_recording_failed">Okukwata tekusobodde kutandika. Ddamu ogezeeko.</string>
+    <string name="capture_audio_playback_failed">Eddoboozi lino terisobola kuzannyibwa.</string>
+</resources>

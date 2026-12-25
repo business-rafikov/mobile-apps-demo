@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">नव पहिने</string>
+    <string name="domain_list_sort_oldest">पुरान पहिने</string>
+    <string name="domain_list_sort_title">शीर्षक अ–ज्ञ</string>
+</resources>

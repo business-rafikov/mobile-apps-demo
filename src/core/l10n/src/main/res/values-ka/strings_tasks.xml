@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ჯერ დავალებები არ არის</string>
+    <string name="tasks_empty_body">თქვენ მიერ დამატებული დავალებები აქ გამოჩნდება.</string>
+    <string name="tasks_no_match">თქვენს ფილტრს არცერთი დავალება არ ემთხვევა.</string>
+    <string name="tasks_new_title">ახალი დავალება</string>
+    <string name="tasks_show_done">შესრულებული დავალებების ჩვენება</string>
+    <string name="tasks_description_label">აღწერა</string>
+    <string name="tasks_details_label">დეტალები</string>
+    <string name="tasks_severity_label">მნიშვნელობა</string>
+    <string name="tasks_severity_standard">ჩვეულებრივი</string>
+    <string name="tasks_severity_important">მნიშვნელოვანი</string>
+    <string name="tasks_severity_critical">კრიტიკული</string>
+    <string name="tasks_type_task">დავალება</string>
+    <string name="tasks_type_issue">პრობლემა</string>
+    <string name="tasks_deadline_label">ბოლო ვადა</string>
+    <string name="tasks_cost_label">ხარჯი</string>
+    <string name="tasks_done_label">შესრულებულია</string>
+    <string name="tasks_assignee_label">პასუხისმგებელი</string>
+    <string name="tasks_assignee_choose">პასუხისმგებლის არჩევა</string>
+    <string name="tasks_item_choose">დავალებების არჩევა</string>
+</resources>

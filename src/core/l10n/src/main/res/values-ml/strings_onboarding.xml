@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="onboarding_continue">തുടരുക</string>
+    <string name="onboarding_adult_title">നിങ്ങൾക്ക് 18 വയസ്സോ അതിൽ കൂടുതലോ ഉണ്ടോ?</string>
+    <string name="onboarding_adult_body">ഈ ആപ്പ് മുതിർന്നവർക്ക് മാത്രമാണ്. നിങ്ങൾക്ക് 18 വയസ്സോ അതിൽ കൂടുതലോ ഉണ്ടെന്ന് സ്ഥിരീകരിക്കുക.</string>
+    <string name="onboarding_adult_yes">അതെ, എനിക്ക് 18+ വയസ്സുണ്ട്</string>
+    <string name="onboarding_adult_no">ഇല്ല</string>
+    <string name="onboarding_not_adult_title">മുതിർന്നവർക്ക് മാത്രം</string>
+    <string name="onboarding_not_adult_body">ഈ ആപ്പ് ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് 18 വയസ്സോ അതിൽ കൂടുതലോ വേണം.</string>
+    <string name="onboarding_close_app">ആപ്പ് അടയ്ക്കുക</string>
+    <string name="onboarding_terms_title">നിബന്ധനകളും സ്വകാര്യതയും</string>
+    <string name="onboarding_terms_body">താഴെയുള്ള ഓരോ രേഖയും തുറന്ന് വായിക്കുക. അംഗീകരിക്കുക ടാപ്പ് ചെയ്യുന്നതിലൂടെ നിങ്ങൾ ഉപയോഗ നിബന്ധനകൾ അംഗീകരിക്കുകയും സ്വകാര്യതാ നയം വായിച്ചുവെന്ന് സ്ഥിരീകരിക്കുകയും ചെയ്യുന്നു.</string>
+    <string name="onboarding_terms_updated_title">പുതുക്കിയ നിബന്ധനകൾ</string>
+    <string name="onboarding_terms_updated_body">ഞങ്ങളുടെ നിയമ രേഖകൾ മാറി. താഴെയുള്ള ഓരോ രേഖയും തുറന്ന് വായിക്കുക, തുടർന്ന് ആപ്പ് ഉപയോഗിക്കുന്നത് തുടരാൻ അംഗീകരിക്കുക ടാപ്പ് ചെയ്യുക.</string>
+    <string name="onboarding_terms_opened">തുറന്നു</string>
+    <string name="onboarding_terms_not_opened">ഇതുവരെ തുറന്നിട്ടില്ല</string>
+    <string name="onboarding_terms_open_hint">അംഗീകരിക്കുക സജീവമാക്കാൻ ഓരോ രേഖയും തുറക്കുക.</string>
+    <string name="onboarding_terms_accept">അംഗീകരിക്കുക</string>
+    <string name="onboarding_encryption_title">നിങ്ങളുടെ ഡാറ്റയും എൻക്രിപ്ഷനും</string>
+    <string name="onboarding_encryption_body">ഡിഫോൾട്ടായി നിങ്ങളുടെ ഡാറ്റ ഈ ഉപകരണത്തിൽ എൻക്രിപ്ഷൻ ഇല്ലാതെ സൂക്ഷിക്കുന്നു. എൻക്രിപ്ഷൻ വേണമെങ്കിൽ, സെൻസിറ്റീവ് ഡാറ്റ നൽകുന്നതിന് മുമ്പ് അത് ഓണാക്കുക: ഒരിക്കൽ എൻക്രിപ്ഷൻ ഇല്ലാതെ സൂക്ഷിച്ച ഡാറ്റ പിന്നീട് ഉപകരണ സ്റ്റോറേജിൽ നിന്ന് വിശ്വസനീയമായി മായ്ക്കാനാകില്ല.</string>
+    <string name="onboarding_encryption_turn_on">എൻക്രിപ്ഷൻ ഓണാക്കുക</string>
+    <string name="onboarding_encryption_not_now">ഇപ്പോൾ വേണ്ട</string>
+    <string name="onboarding_region_title">രാജ്യവും കറൻസിയും</string>
+    <string name="onboarding_region_body">സംഖ്യകളും തീയതികളും ഫോൺ നമ്പറുകളും എങ്ങനെ കാണിക്കണമെന്ന് നിങ്ങളുടെ രാജ്യം നിശ്ചയിക്കുന്നു. ആപ്പിലെ എല്ലാ തുകകൾക്കും ഈ കറൻസി ഉപയോഗിക്കുന്നു.</string>
+    <string name="onboarding_region_country_label">രാജ്യം അല്ലെങ്കിൽ പ്രദേശം</string>
+    <string name="onboarding_region_currency_choose">കറൻസി തിരഞ്ഞെടുക്കുക</string>
+</resources>

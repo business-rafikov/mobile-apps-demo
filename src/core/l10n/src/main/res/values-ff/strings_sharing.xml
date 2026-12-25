@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeel</string>
+    <string name="sharing_target_more">Goɗɗum…</string>
+    <string name="sharing_target_save">Danndu e kaɓirgol</string>
+    <string name="sharing_subject">%1$s – jaltingol humpitooji, %2$s</string>
+    <string name="sharing_body">Fiilde jokkaande: %2$s, binndanɗe: %1$d</string>
+    <string name="sharing_large_file">Ndee fiilde ina mawni (%1$s). Sarwiisaaji imeel keewɗi njaɓataa ko ɓuri 20 MB.</string>
+    <string name="sharing_app_missing">Ndee jaaɓnirgal udditaaki. Suɓo ngoɗngal.</string>
+    <string name="sharing_file_expired">Fiilde ndee woodaani kadi. Sosu nde kadi.</string>
+    <string name="sharing_saved">Fiilde danndaama</string>
+    <string name="sharing_save_failed">Fiilde ndee waawaa danndeede. Fuɗɗito.</string>
+    <string name="sharing_history_title">Piile jaltinaaɗe e lollinaaɗe</string>
+    <string name="sharing_history_empty">Alaa piilol tawo</string>
+    <string name="sharing_history_note">Doggol ngol hollataa so fiilol ngol yettiima.</string>
+    <string name="sharing_history_other_app">Jaaɓnirgal goɗngal</string>
+    <string name="sharing_history_encrypted">Suuɗaama</string>
+</resources>

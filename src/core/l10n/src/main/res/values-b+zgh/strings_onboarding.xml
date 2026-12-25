@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ⵙⵜⵉ ⵜⵓⵜⵍⴰⵢⵜ ⵏⵏⴽ</string>
+    <string name="onboarding_continue">ⴽⵎⵎⵍ</string>
+    <string name="onboarding_adult_title">ⵜⵙⵄⵉⴹ 18 ⵏ ⵉⵙⴳⴳⴰⵙⵏ ⵏⵖ ⵓⴳⴰⵔ?</string>
+    <string name="onboarding_adult_body">ⴰⵙⵏⴰⵙ-ⴰ ⵉ ⵉⵎⵇⵇⵔⴰⵏⵏ ⴽⴰⵏ. ⵜⵜⵅⵉⵍ ⵙⵏⵜⵎ ⴱⵍⵍⵉ ⵜⵙⵄⵉⴹ 18 ⵏ ⵉⵙⴳⴳⴰⵙⵏ ⵏⵖ ⵓⴳⴰⵔ.</string>
+    <string name="onboarding_adult_yes">ⵉⵀ, ⵙⵄⵉⵖ 18 ⵏⵖ ⵓⴳⴰⵔ</string>
+    <string name="onboarding_adult_no">ⵓⵀⵓ</string>
+    <string name="onboarding_not_adult_title">ⵉ ⵉⵎⵇⵇⵔⴰⵏⵏ ⴽⴰⵏ</string>
+    <string name="onboarding_not_adult_body">ⵉⵍⴰⵇ ⴰⴷ ⵜⵙⵄⵓⴹ 18 ⵏ ⵉⵙⴳⴳⴰⵙⵏ ⵏⵖ ⵓⴳⴰⵔ ⴰⴽⴽⵏ ⴰⴷ ⵜⵙⵇⴷⵛⴹ ⴰⵙⵏⴰⵙ-ⴰ.</string>
+    <string name="onboarding_close_app">ⵎⴷⵍ ⴰⵙⵏⴰⵙ</string>
+    <string name="onboarding_terms_title">ⵜⵉⵡⵜⵉⵍⵉⵏ ⴷ ⵜⴱⴰⴹⵏⵉⵜ</string>
+    <string name="onboarding_terms_body">ⵜⵜⵅⵉⵍ ⵍⴷⵉ ⵙⵢⵉⵏ ⵖⵔ ⵢⴰⵍ ⴰⵔⵔⴰ ⵢⵍⵍⴰⵏ ⴷⴷⴰⵡ-ⴰ. ⵎⵉ ⴰⵔⴰ ⵜⵙⵉⵜⵙⴹ ⵖⴼ ⵇⴱⵍ, ⴰⴷ ⵜⵇⴱⵍⴹ ⵜⵉⵡⵜⵉⵍⵉⵏ ⵏ ⵓⵙⵇⴷⵛ, ⵢⵔⵏⴰ ⴰⴷ ⵜⵙⵏⵜⵎⴹ ⴱⵍⵍⵉ ⵜⵖⵔⵉⴹ ⵜⴰⵙⵔⵜⵉⵜ ⵏ ⵜⴱⴰⴹⵏⵉⵜ.</string>
+    <string name="onboarding_terms_updated_title">ⵜⵉⵡⵜⵉⵍⵉⵏ ⵢⵜⵜⵡⴰⵍⵇⵎⵏ</string>
+    <string name="onboarding_terms_updated_body">ⵉⵔⵔⴰ ⵏⵏⵖ ⵏ ⵓⵣⵔⴼ ⴱⴷⴷⵍⵏ. ⵜⵜⵅⵉⵍ ⵍⴷⵉ ⵙⵢⵉⵏ ⵖⵔ ⵢⴰⵍ ⴰⵔⵔⴰ ⵢⵍⵍⴰⵏ ⴷⴷⴰⵡ-ⴰ, ⵙⵢⵉⵏ ⵙⵉⵜ ⵖⴼ ⵇⴱⵍ ⴰⴽⴽⵏ ⴰⴷ ⵜⴽⵎⵎⵍⴹ ⴰⵙⵇⴷⵛ ⵏ ⵓⵙⵏⴰⵙ.</string>
+    <string name="onboarding_terms_opened">ⵢⵜⵜⵡⴰⵍⴷⵉ</string>
+    <string name="onboarding_terms_not_opened">ⵓⵔ ⵢⵜⵜⵡⴰⵍⴷⵉ ⴰⵔⴰ ⵢⴰⴽⴰⵏ</string>
+    <string name="onboarding_terms_open_hint">ⵍⴷⵉ ⵢⴰⵍ ⴰⵔⵔⴰ ⴰⴽⴽⵏ ⴰⴷ ⵢⴷⴷⵓ ⵇⴱⵍ.</string>
+    <string name="onboarding_terms_accept">ⵇⴱⵍ</string>
+    <string name="onboarding_encryption_title">ⵉⵙⴼⴽⴰ ⵏⵏⴽ ⴷ ⵓⵡⴳⵍⵀⵏ</string>
+    <string name="onboarding_encryption_body">ⵙ ⵍⵅⵚⴰⵙ, ⵉⵙⴼⴽⴰ ⵏⵏⴽ ⵜⵜⵡⴰⵃⴹⴰⵏ ⵖⴼ ⵡⴰⵍⵍⴰⵍ-ⴰ ⵡⴰⵔ ⴰⵡⴳⵍⵀⵏ. ⵎⴰ ⵜⴱⵖⵉⴹ ⴰⵡⴳⵍⵀⵏ, ⵙⵔⵎⴷ-ⵉⵜ ⵓⵇⴱⵍ ⴰⴷ ⵜⵙⴽⵛⵎⴹ ⵉⵙⴼⴽⴰ ⵓⵣⵣⵉⴳⵏ: ⵉⵙⴼⴽⴰ ⵉ ⵢⵜⵜⵡⴰⵃⴹⴰⵏ ⵢⴰⵜ ⵜⵉⴽⴽⵍⵜ ⵡⴰⵔ ⴰⵡⴳⵍⵀⵏ ⵓⵔ ⵣⵎⵉⵔⵏ ⴰⴷ ⵜⵜⵡⴰⴽⴽⵙⵏ ⵙ ⵜⵉⴷⵜ ⵙⴳ ⵓⵃⵔⴰⵣ ⵏ ⵡⴰⵍⵍⴰⵍ ⵎⴱⵄⴷ.</string>
+    <string name="onboarding_encryption_turn_on">ⵙⵔⵎⴷ ⴰⵡⴳⵍⵀⵏ</string>
+    <string name="onboarding_encryption_not_now">ⵎⴰⵛⵛⵉ ⵜⵓⵔⴰ</string>
+    <string name="onboarding_region_title">ⵜⴰⵎⵓⵔⵜ ⴷ ⵜⴷⵔⵉⵎⵜ</string>
+    <string name="onboarding_region_body">ⵜⴰⵎⵓⵔⵜ ⵏⵏⴽ ⴰⴷ ⵉⵙⵜⵜⵉⵏ ⵎⴰⵎⴽ ⴷ ⵜⵜⴱⴰⵢⴰⵏⵏ ⵉⵎⴹⴰⵏⵏ, ⵉⵙⴰⴽⵓⴷⵏ ⴷ ⵡⵓⵟⵟⵓⵏⵏ ⵏ ⵜⵍⵉⴼⵓⵏ. ⵜⴰⴷⵔⵉⵎⵜ ⵜⵙⵎⵔⴰⵙ ⵉ ⴰⴽⴽⵯ ⴰⵜⵉⴳⵏ ⴷⴳ ⵜⵙⵏⵙⵉ.</string>
+    <string name="onboarding_region_country_label">ⵜⴰⵎⵓⵔⵜ ⵏⵖ ⵜⴰⵎⵏⴰⴹⵜ</string>
+    <string name="onboarding_region_currency_choose">ⵙⵜⵉ ⵜⴰⴷⵔⵉⵎⵜ</string>
+</resources>

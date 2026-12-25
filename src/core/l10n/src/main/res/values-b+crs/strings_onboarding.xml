@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Swazir ou lang</string>
+    <string name="onboarding_continue">Kontinyen</string>
+    <string name="onboarding_adult_title">Eski ou annan 18 an oubyen plis?</string>
+    <string name="onboarding_adult_body">Sa aplikasyon i zis pour adilt. Silvouple konfirmen ki ou annan 18 an oubyen plis.</string>
+    <string name="onboarding_adult_yes">Wi, mon annan 18 an oubyen plis</string>
+    <string name="onboarding_adult_no">Non</string>
+    <string name="onboarding_not_adult_title">Zis pour adilt</string>
+    <string name="onboarding_not_adult_body">Ou bezwen annan 18 an oubyen plis pour servi sa aplikasyon.</string>
+    <string name="onboarding_close_app">Fermen aplikasyon</string>
+    <string name="onboarding_terms_title">Kondisyon ek konfidansyalite</string>
+    <string name="onboarding_terms_body">Silvouple ouver e lir sak dokiman anba. Kan ou tous Aksepte, ou dakor avek Kondisyon Itilizasyon e ou konfirmen ki ou\'n lir Polisi Konfidansyalite.</string>
+    <string name="onboarding_terms_updated_title">Kondisyon mizazour</string>
+    <string name="onboarding_terms_updated_body">Nou bann dokiman legal in sanze. Silvouple ouver e lir sak dokiman anba, apre tous Aksepte pour kontinyen servi aplikasyon.</string>
+    <string name="onboarding_terms_opened">Ouver</string>
+    <string name="onboarding_terms_not_opened">Pa ankor ouver</string>
+    <string name="onboarding_terms_open_hint">Ouver sak dokiman pour aktiv Aksepte.</string>
+    <string name="onboarding_terms_accept">Aksepte</string>
+    <string name="onboarding_encryption_title">Ou done ek ankriptaz</string>
+    <string name="onboarding_encryption_body">Par defo, ou done i ganny gardé san ankriptaz lo sa aparey. Si ou anvi ankriptaz, ouver li avan ou antre done sansib: done ki\'n ganny gardé san ankriptaz pa kapab ganny efase an sekirite depi memwar aparey pli tar.</string>
+    <string name="onboarding_encryption_turn_on">Ouver ankriptaz</string>
+    <string name="onboarding_encryption_not_now">Pa aprezan</string>
+    <string name="onboarding_region_title">Pei ek monnen</string>
+    <string name="onboarding_region_body">Ou pei i deside ki mannyer bann nimero, dat ek nimero telefonn i ganny montre. Monnen i servi pour tou montan dan aplikasyon.</string>
+    <string name="onboarding_region_country_label">Pei oubyen rezyon</string>
+    <string name="onboarding_region_currency_choose">Swazir monnen</string>
+</resources>

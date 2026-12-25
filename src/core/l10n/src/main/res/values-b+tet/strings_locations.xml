@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Seidauk iha fatin</string>
+    <string name="locations_no_match">La iha fatin ne\'ebé tuir ita-nia filtru.</string>
+    <string name="locations_new_title">Fatin foun</string>
+    <string name="locations_coordinates_label">Koordenada sira</string>
+    <string name="locations_coordinates_get">Foti koordenada</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Lonjitude</string>
+    <string name="locations_accuracy">Presizaun</string>
+    <string name="locations_accuracy_meters">Presizaun (m)</string>
+    <string name="locations_measured">Oras sukat</string>
+    <string name="locations_coordinates_explanation">Aplikasaun lee aparellu ne\'e nia fatin to\'o segundu 30 no rai rezultadu ne\'ebé loos liu.</string>
+    <string name="locations_precise">Loos</string>
+    <string name="locations_approximate">Besik</string>
+    <string name="locations_failed">La konsege hatene fatin.</string>
+    <string name="locations_off">Lokalizasaun mate iha aparellu ne\'e.</string>
+    <string name="locations_permission_off">Aplikasaun la bele uza aparellu ne\'e nia lokalizasaun. Ita bele fó lisensa iha konfigurasaun.</string>
+    <string name="locations_item_choose">Hili fatin</string>
+</resources>

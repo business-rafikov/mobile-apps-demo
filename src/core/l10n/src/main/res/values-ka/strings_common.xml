@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">უკან</string>
+    <string name="common_busy">მიმდინარეობს…</string>
+    <string name="common_busy_still_working">ჯერ კიდევ მიმდინარეობს. ამას შეიძლება ცოტა დრო დასჭირდეს.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">გაუქმება</string>
+    <string name="common_search_label">ძიება</string>
+    <string name="common_search_nothing_found">ვერაფერი მოიძებნა</string>
+    <string name="common_action_retry">ხელახლა ცდა</string>
+    <string name="common_action_home">მთავარი</string>
+    <string name="common_action_filter">ფილტრი</string>
+    <string name="common_action_add_new">ახლის დამატება</string>
+    <string name="common_action_delete">წაშლა</string>
+    <string name="common_action_done">მზადაა</string>
+    <string name="common_action_export">ექსპორტი</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">უქმდება…</string>
+    <string name="common_progress_cancel_title">შევაჩეროთ ახლა?</string>
+    <string name="common_progress_cancel_body">აქამდე გაკეთებული წაიშლება.</string>
+    <string name="common_progress_cancel_confirm">შეჩერება</string>
+    <string name="common_progress_cancel_keep">გაგრძელება</string>
+</resources>

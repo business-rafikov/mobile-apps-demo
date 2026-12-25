@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Бозгашт</string>
+    <string name="common_busy">Иҷро шуда истодааст…</string>
+    <string name="common_busy_still_working">Ҳанӯз иҷро шуда истодааст. Ин метавонад каме вақт гирад.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Бекор кардан</string>
+    <string name="common_search_label">Ҷустуҷӯ</string>
+    <string name="common_search_nothing_found">Ҳеҷ чиз ёфт нашуд</string>
+    <string name="common_action_retry">Аз нав</string>
+    <string name="common_action_home">Асосӣ</string>
+    <string name="common_action_filter">Филтр</string>
+    <string name="common_action_add_new">Илова кардани нав</string>
+    <string name="common_action_delete">Нест кардан</string>
+    <string name="common_action_done">Тайёр</string>
+    <string name="common_action_export">Содирот</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Бекор мешавад…</string>
+    <string name="common_progress_cancel_title">Ҳоло қатъ карда шавад?</string>
+    <string name="common_progress_cancel_body">Он чи то ҳол иҷро шуд, нест мешавад.</string>
+    <string name="common_progress_cancel_confirm">Қатъ кардан</string>
+    <string name="common_progress_cancel_keep">Идома додан</string>
+</resources>

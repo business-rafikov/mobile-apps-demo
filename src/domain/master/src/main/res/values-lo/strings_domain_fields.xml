@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ຫົວຂໍ້</string>
+    <string name="domain_fields_description_label">ລາຍລະອຽດ</string>
+    <string name="domain_fields_rate_label">ອັດຕາ</string>
+    <string name="domain_fields_enabled_label">ເປີດໃຊ້</string>
+    <string name="domain_fields_phone_label">ໂທລະສັບ</string>
+    <string name="domain_fields_photos_label">ຮູບ</string>
+    <string name="domain_fields_voice_notes_label">ບັນທຶກສຽງ</string>
+    <string name="domain_fields_reference_qr_label">QR ອ້າງອີງ</string>
+    <string name="domain_fields_barcode_label">ບາໂຄດ</string>
+</resources>

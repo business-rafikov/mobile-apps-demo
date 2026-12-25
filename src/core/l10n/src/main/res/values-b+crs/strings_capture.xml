@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Lir en QR</string>
+    <string name="capture_qr_tips_body">Sa aparey i lir QR depi ou foto. Pour ganny bon rezilta:\n• Pran foto en sel QR. Si foto i montre plizyer QR diferan, okenn pa ganny lir.\n• Met tou QR dan foto, ansanm avek bordir kler otour li.\n• Asire ki QR i kler, i annan ase lalimyer, i pa tro pti e ou\'n pran li depi divan.\n• Evit refle, pli ek sirfas ki koube.\nIn annan QR ki pa kapab ganny lir: bann ki abime oubyen ki annan tro dekorasyon (gro logo, pti kontras), bann pti tip parey Micro QR ek QR rektangiler, QR ki\'n ganny divize an plizyer code ki konekte, ek lezot tip barcode.</string>
+    <string name="capture_barcode_tips_title">Lir en barcode</string>
+    <string name="capture_barcode_tips_body">Sa aparey i lir barcode depi ou foto. Pour ganny bon rezilta:\n• Pran foto en sel barcode. Si foto i montre plizyer barcode diferan, okenn pa ganny lir.\n• Met tou barcode dan foto, ansanm avek bordir kler lo toulede bout.\n• Tyonbo kamera drwat e pre ase pour ki bann bar i ranpli en gran parti larzer foto, e asire ki zot kler.\n• Evit refle ek sirfas ki koube.\nIn annan barcode ki pa kapab ganny lir: bann ki abime, koupe oubyen tro pti, barcode anpile, ek code 2D parey QR.</string>
+    <string name="capture_action_save">Sov</string>
+    <string name="capture_saved">Rezistr in ganny sove</string>
+    <string name="capture_save_failed">Pa\'n kapab sov rezistr. Esey ankor.</string>
+    <string name="capture_unsaved_title">Zet sa ki ou\'n antre?</string>
+    <string name="capture_unsaved_body">Sa rezistr pa ankor sove. Si ou ale aprezan, sa ki ou\'n antre pou perdi.</string>
+    <string name="capture_unsaved_discard">Zet</string>
+    <string name="capture_unsaved_keep">Kontinyen edite</string>
+    <string name="capture_draft_resume_text">Ou annan en rezistr ki pa sove depi %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ou annan bann sanzman ki pa sove depi %1$s.</string>
+    <string name="capture_draft_resume">Kontinyen</string>
+    <string name="capture_draft_discard">Zet li</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d lo %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Azout omwen %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Pran foto</string>
+    <string name="capture_photo_choose">Swazir foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Pli boner</string>
+    <string name="capture_attachment_later">Pli tar</string>
+    <string name="capture_attachment_remove">Tire</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d lo %2$d klip odyo</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Azout omwen %d klip odyo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ziska %1$s par klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Zwe</string>
+    <string name="capture_audio_stop_playback">Arete</string>
+    <string name="capture_audio_record">Anrezistre</string>
+    <string name="capture_audio_choose">Swazir fiye odyo</string>
+    <string name="capture_audio_recording">Pe anrezistre %1$s</string>
+    <string name="capture_audio_stop_recording">Arete</string>
+    <string name="capture_media_processing">Pe tret…</string>
+    <string name="capture_microphone_title">Mikro</string>
+    <string name="capture_microphone_explanation">Pour anrezistre klip odyo, sa aplikasyon i bezwen akse avek mikro. I anrezistre zis kan ou pe anrezistre en klip, e i gard bann klip lo sa aparey.</string>
+    <string name="capture_microphone_continue">Kontinyen</string>
+    <string name="capture_microphone_off">Akse avek mikro i fermen pour sa aplikasyon, alor i pa kapab anrezistre. Ou kapab ouver li dan paramet aplikasyon, oubyen azout fiye odyo.</string>
+    <string name="capture_microphone_settings">Ouver paramet</string>
+    <string name="capture_scan_take_picture">Pran foto</string>
+    <string name="capture_scan_choose_picture">Swazir foto</string>
+    <string name="capture_scan_not_found">Pa\'n trouv okenn code dan foto. Get bann konsey e esey ankor.</string>
+    <string name="capture_scan_several">Foto i montre plizyer code. Pran foto en sel code.</string>
+    <string name="capture_scan_unreadable">Sa foto pa kapab ganny lir.</string>
+    <string name="capture_photo_limit">Rezistr i deza annan maksimonm foto ki permet.</string>
+    <string name="capture_photo_unreadable">Sa foto pa kapab ganny servi.</string>
+    <string name="capture_audio_limit">Rezistr i deza annan maksimonm klip odyo ki permet.</string>
+    <string name="capture_audio_too_long">Sa klip odyo i tro long.</string>
+    <string name="capture_audio_unreadable">Sa fiye odyo pa kapab ganny servi.</string>
+    <string name="capture_audio_recording_failed">Lanrezistreman pa\'n kapab konmanse. Esey ankor.</string>
+    <string name="capture_audio_playback_failed">Sa klip odyo pa kapab ganny zwe.</string>
+</resources>

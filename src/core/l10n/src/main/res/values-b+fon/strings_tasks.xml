@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Azɔ̌ ɖě ko ɖè ǎ</string>
+    <string name="tasks_empty_body">Azɔ̌ e a na sɔ́ gɔ́ lɛ é na byɔ́ fí.</string>
+    <string name="tasks_no_match">Azɔ̌ ɖě sɔgbe xá nǔ e ba wɛ a ɖe é ǎ.</string>
+    <string name="tasks_new_title">Azɔ̌ yɔyɔ</string>
+    <string name="tasks_show_done">Xlɛ́ azɔ̌ e è ko fó lɛ</string>
+    <string name="tasks_description_label">Tinmɛ</string>
+    <string name="tasks_details_label">Gbeta lɛ</string>
+    <string name="tasks_severity_label">Taɖuɖu</string>
+    <string name="tasks_severity_standard">Kpaà</string>
+    <string name="tasks_severity_important">Taji</string>
+    <string name="tasks_severity_critical">Taji bǐ</string>
+    <string name="tasks_type_task">Azɔ̌</string>
+    <string name="tasks_type_issue">Tagba</string>
+    <string name="tasks_deadline_label">Hwenu e è na fó é</string>
+    <string name="tasks_cost_label">Akwɛ́</string>
+    <string name="tasks_done_label">É ko fó</string>
+    <string name="tasks_assignee_label">Azɔ̌watɔ́</string>
+    <string name="tasks_assignee_choose">Sɔ́ azɔ̌watɔ́</string>
+    <string name="tasks_item_choose">Sɔ́ azɔ̌ lɛ</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code là nhãn hiệu đã đăng ký của DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Điều khoản sử dụng</string>
+    <string name="about_legal_privacy">Chính sách quyền riêng tư</string>
+    <string name="about_legal_addendum">Điều khoản bổ sung</string>
+    <string name="about_title">Giới thiệu</string>
+    <string name="about_contacts">Liên hệ nhà phát triển</string>
+    <string name="about_contacts_subject">Câu hỏi về %1$s</string>
+    <string name="about_contacts_hint">Tin nhắn được gửi qua ứng dụng bạn chọn và chính sách quyền riêng tư của ứng dụng đó được áp dụng. Không gửi dữ liệu cá nhân của người khác.</string>
+    <string name="about_open_failed">Không có ứng dụng nào mở được mục này.</string>
+    <string name="about_copy">Sao chép</string>
+    <string name="about_version">Phiên bản ứng dụng</string>
+    <string name="about_copyright">© %1$s %2$s. Bảo lưu mọi quyền.</string>
+    <string name="about_licences">Giấy phép nguồn mở</string>
+    <string name="about_diagnostics_send">Gửi thông tin chẩn đoán</string>
+    <string name="about_diagnostics_clear">Xóa nhật ký chẩn đoán</string>
+    <string name="about_diagnostics_preview">Đây chính xác là nội dung sẽ được gửi.</string>
+    <string name="about_diagnostics_empty">Nhật ký trống.</string>
+</resources>

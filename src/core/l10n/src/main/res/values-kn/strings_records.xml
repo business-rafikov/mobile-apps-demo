@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ಇನ್ನೂ ದಾಖಲೆಗಳಿಲ್ಲ</string>
+    <string name="records_empty_body_add">ನೀವು ಸೇರಿಸಿದ ದಾಖಲೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.</string>
+    <string name="records_load_failed">ದಾಖಲೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ಕ್ರಮ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ಯಾವುದಾದರೂ</string>
+    <string name="records_no_match">ನಿಮ್ಮ ಹುಡುಕಾಟ ಅಥವಾ ಫಿಲ್ಟರ್‌ಗಳಿಗೆ ಹೊಂದುವ ದಾಖಲೆ ಇಲ್ಲ.</string>
+    <string name="records_clear_search_and_filters">ಹುಡುಕಾಟ, ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="records_delete_title">ಈ ದಾಖಲೆಯನ್ನು ಅಳಿಸುವಿರೇ?</string>
+    <string name="records_delete_body">ಇದರ ಫೋಟೋಗಳು, ಆಡಿಯೋ ಕ್ಲಿಪ್‌ಗಳು, ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಉಳಿಸದ ಬದಲಾವಣೆಗಳು ಕೂಡ ಅಳಿಸಲ್ಪಡುತ್ತವೆ. ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗದು.</string>
+    <string name="records_delete_photos">ಫೋಟೋಗಳು: %1$d</string>
+    <string name="records_delete_clips">ಆಡಿಯೋ ಕ್ಲಿಪ್‌ಗಳು: %1$d</string>
+    <string name="records_delete_many_title">ಆಯ್ದ ದಾಖಲೆಗಳನ್ನು ಅಳಿಸುವಿರೇ?</string>
+    <string name="records_delete_many_body">ಅವುಗಳ ಫೋಟೋಗಳು, ಆಡಿಯೋ ಕ್ಲಿಪ್‌ಗಳು, ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಉಳಿಸದ ಬದಲಾವಣೆಗಳು ಕೂಡ ಅಳಿಸಲ್ಪಡುತ್ತವೆ. ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗದು.</string>
+    <string name="records_selected_count">ಆಯ್ಕೆಯಾಗಿರುವುವು: %1$d</string>
+    <string name="records_select_all">ಎಲ್ಲವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="records_delete_failed">ಅಳಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="records_missing">ಈ ದಾಖಲೆ ಇನ್ನು ಇಲ್ಲ.</string>
+    <string name="records_item_none">ಯಾವುದೇ ದಾಖಲೆಗಳಿಲ್ಲ</string>
+    <string name="records_item_choose">ದಾಖಲೆಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="records_filter_more">ಇನ್ನಷ್ಟು ಫಿಲ್ಟರ್‌ಗಳು</string>
+    <string name="records_filter_form_body">ನೀವು ಬಳಸುವ ಪ್ರತಿಯೊಂದು ಗುಂಪಿನಲ್ಲಿ ಕನಿಷ್ಠ ಒಂದು ಆಯ್ಕೆಗೆ ಹೊಂದುವ ದಾಖಲೆಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. ವರ್ಗವು ಅದರ ಉಪವರ್ಗಗಳನ್ನೂ ಒಳಗೊಂಡಿದೆ.</string>
+    <string name="records_filter_task_types">ಕಾರ್ಯದ ವಿಧಗಳು</string>
+    <string name="records_filter_apply">ದಾಖಲೆಗಳನ್ನು ತೋರಿಸಿ</string>
+</resources>

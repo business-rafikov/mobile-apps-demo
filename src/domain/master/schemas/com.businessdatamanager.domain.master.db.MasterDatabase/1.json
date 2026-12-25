@@ -1,0 +1,157 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "85690f03f81de079acfb10a13dae1fea",
+    "entities": [
+      {
+        "tableName": "items",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `created_at` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL, `title` TEXT NOT NULL, `description` TEXT, `rate` TEXT, `enabled` INTEGER, `phone` TEXT, `reference_qr` TEXT, `barcode` TEXT, `title_collation` BLOB NOT NULL, `title_collation_locale` TEXT NOT NULL, `title_search` TEXT NOT NULL, `title_search_plain` TEXT NOT NULL, `description_search` TEXT, `description_search_plain` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "created_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "description",
+            "columnName": "description",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "rate",
+            "columnName": "rate",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "enabled",
+            "columnName": "enabled",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "phone",
+            "columnName": "phone",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "referenceQr",
+            "columnName": "reference_qr",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "barcode",
+            "columnName": "barcode",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "titleCollation",
+            "columnName": "title_collation",
+            "affinity": "BLOB",
+            "notNull": true
+          },
+          {
+            "fieldPath": "titleCollationLocale",
+            "columnName": "title_collation_locale",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "titleSearch",
+            "columnName": "title_search",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "titleSearchPlain",
+            "columnName": "title_search_plain",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "descriptionSearch",
+            "columnName": "description_search",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "descriptionSearchPlain",
+            "columnName": "description_search_plain",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_items_created_at_id",
+            "unique": false,
+            "columnNames": [
+              "created_at",
+              "id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_items_created_at_id` ON `${TABLE_NAME}` (`created_at`, `id`)"
+          },
+          {
+            "name": "index_items_title_collation_id",
+            "unique": false,
+            "columnNames": [
+              "title_collation",
+              "id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_items_title_collation_id` ON `${TABLE_NAME}` (`title_collation`, `id`)"
+          },
+          {
+            "name": "index_items_enabled_created_at_id",
+            "unique": false,
+            "columnNames": [
+              "enabled",
+              "created_at",
+              "id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_items_enabled_created_at_id` ON `${TABLE_NAME}` (`enabled`, `created_at`, `id`)"
+          },
+          {
+            "name": "index_items_enabled_title_collation_id",
+            "unique": false,
+            "columnNames": [
+              "enabled",
+              "title_collation",
+              "id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_items_enabled_title_collation_id` ON `${TABLE_NAME}` (`enabled`, `title_collation`, `id`)"
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '85690f03f81de079acfb10a13dae1fea')"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अबहीं कउनौ रिकॉर्ड नाहीं</string>
+    <string name="records_empty_body_add">जउन रिकॉर्ड तू जोड़त हौ ऊ इहाँ देखइहैं।</string>
+    <string name="records_load_failed">रिकॉर्ड लोड नाहीं होइ पाए।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कउनौ</string>
+    <string name="records_no_match">तोहरी खोज या फिल्टर से कउनौ रिकॉर्ड नाहीं मेल खात।</string>
+    <string name="records_clear_search_and_filters">खोज अउर फिल्टर मिटावौ</string>
+    <string name="records_delete_title">ई रिकॉर्ड मिटावा जाइ?</string>
+    <string name="records_delete_body">एकरे फोटो, ऑडियो क्लिप, लिंक अउर बिना सहेजे बदलाव भी मिट जइहैं। एका वापस नाहीं कीन जाइ सकत।</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">चुने भए रिकॉर्ड मिटावा जाइँ?</string>
+    <string name="records_delete_many_body">ओनके फोटो, ऑडियो क्लिप, लिंक अउर बिना सहेजे बदलाव भी मिट जइहैं। एका वापस नाहीं कीन जाइ सकत।</string>
+    <string name="records_selected_count">चुने भए: %1$d</string>
+    <string name="records_select_all">सब चुनौ</string>
+    <string name="records_delete_failed">मिटावा नाहीं जाइ सका। फिर से कोसिस करौ।</string>
+    <string name="records_missing">ई रिकॉर्ड अब नाहीं है।</string>
+    <string name="records_item_none">कउनौ रिकॉर्ड नाहीं</string>
+    <string name="records_item_choose">रिकॉर्ड चुनौ</string>
+    <string name="records_filter_more">अउर फ़िल्टर</string>
+    <string name="records_filter_form_body">हर समूह मा तोहरे चुने मा से कम से कम एक से मेल खाए वाला रिकॉर्ड देखावत है। श्रेणी मा ओकर उपश्रेणी भी शामिल हैं।</string>
+    <string name="records_filter_task_types">काम कै प्रकार</string>
+    <string name="records_filter_apply">रिकॉर्ड देखावा</string>
+</resources>

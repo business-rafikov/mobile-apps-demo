@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Sane pinih anyar riin</string>
+    <string name="domain_list_sort_oldest">Sane pinih lawas riin</string>
+    <string name="domain_list_sort_title">Murda A–Z</string>
+</resources>

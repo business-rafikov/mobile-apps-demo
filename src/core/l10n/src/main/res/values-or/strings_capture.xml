@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ପଢ଼ିବା</string>
+    <string name="capture_qr_tips_body">QR ଆପଣଙ୍କ ଫଟୋରୁ ଏହି ଡିଭାଇସରେ ହିଁ ପଢ଼ାଯାଏ। ଭଲ ଫଳାଫଳ ପାଇଁ:\n• କେବଳ ଗୋଟିଏ QR ର ଫଟୋ ନିଅନ୍ତୁ। ଫଟୋରେ ଅନେକ ଭିନ୍ନ QR ଥିଲେ, କୌଣସିଟି ପଢ଼ାଯାଏ ନାହିଁ।\n• ଚାରିପଟର ହାଲୁକା ଧାର ସହିତ ସମ୍ପୂର୍ଣ୍ଣ QR କୁ ଫଟୋରେ ରଖନ୍ତୁ।\n• QR ସ୍ପଷ୍ଟ, ଭଲ ଆଲୋକରେ, ବହୁତ ଛୋଟ ନୁହେଁ ଏବଂ ସାମ୍ନାରୁ ନିଆଯାଇଥିବା ନିଶ୍ଚିତ କରନ୍ତୁ।\n• ଚମକ, ଭାଙ୍ଗ ଓ ବଙ୍କା ପୃଷ୍ଠରୁ ଦୂରେଇ ରୁହନ୍ତୁ।\nକିଛି QR ପଢ଼ାଯାଇପାରେ ନାହିଁ: ଖରାପ ବା ବହୁତ ସଜା ଯାଇଥିବା (ବଡ଼ ଲୋଗୋ, କମ୍ କଣ୍ଟ୍ରାଷ୍ଟ), Micro QR ଓ ଆୟତାକାର QR ଭଳି ଛୋଟ ପ୍ରକାର, ଅନେକ ଯୋଡ଼ା କୋଡ୍‌ରେ ବିଭକ୍ତ QR, ଏବଂ ଅନ୍ୟ ପ୍ରକାରର ବାରକୋଡ୍।</string>
+    <string name="capture_barcode_tips_title">ବାରକୋଡ୍ ପଢ଼ିବା</string>
+    <string name="capture_barcode_tips_body">ବାରକୋଡ୍ ଆପଣଙ୍କ ଫଟୋରୁ ଏହି ଡିଭାଇସରେ ହିଁ ପଢ଼ାଯାଏ। ଭଲ ଫଳାଫଳ ପାଇଁ:\n• କେବଳ ଗୋଟିଏ ବାରକୋଡ୍‌ର ଫଟୋ ନିଅନ୍ତୁ। ଫଟୋରେ ଅନେକ ଭିନ୍ନ ବାରକୋଡ୍ ଥିଲେ, କୌଣସିଟି ପଢ଼ାଯାଏ ନାହିଁ।\n• ଦୁଇ ମୁଣ୍ଡର ହାଲୁକା ଅଂଶ ସହିତ ସମ୍ପୂର୍ଣ୍ଣ ବାରକୋଡ୍‌କୁ ଫଟୋରେ ରଖନ୍ତୁ।\n• କ୍ୟାମେରାକୁ ସିଧା ଏବଂ ଏତେ ପାଖରେ ଧରନ୍ତୁ ଯେ ରେଖାଗୁଡ଼ିକ ଫଟୋର ଅଧିକାଂଶ ଓସାରକୁ ଭରିଦେବ, ଏବଂ ସେଗୁଡ଼ିକ ସ୍ପଷ୍ଟ ଥିବା ନିଶ୍ଚିତ କରନ୍ତୁ।\n• ଚମକ ଓ ବଙ୍କା ପୃଷ୍ଠରୁ ଦୂରେଇ ରୁହନ୍ତୁ।\nକିଛି ବାରକୋଡ୍ ପଢ଼ାଯାଇପାରେ ନାହିଁ: ଖରାପ, କଟା ବା ବହୁତ ଛୋଟ, ଗୋଟିଏ ଉପରେ ଆଉ ଗୋଟିଏ ସଜା ବାରକୋଡ୍, ଏବଂ QR ଭଳି 2D କୋଡ୍।</string>
+    <string name="capture_action_save">ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="capture_saved">ରେକର୍ଡ ସେଭ୍ ହେଲା</string>
+    <string name="capture_save_failed">ରେକର୍ଡ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="capture_unsaved_title">ଦିଆଯାଇଥିବା ତଥ୍ୟ ବାଦ୍ ଦେବେ?</string>
+    <string name="capture_unsaved_body">ଏହି ରେକର୍ଡ ଏପର୍ଯ୍ୟନ୍ତ ସେଭ୍ ହୋଇନାହିଁ। ଏବେ ବାହାରିଗଲେ ଆପଣ ଦେଇଥିବା ତଥ୍ୟ ହଜିଯିବ।</string>
+    <string name="capture_unsaved_discard">ବାଦ୍ ଦିଅନ୍ତୁ</string>
+    <string name="capture_unsaved_keep">ସମ୍ପାଦନା ଜାରି ରଖନ୍ତୁ</string>
+    <string name="capture_draft_resume_text">%1$s ର ଗୋଟିଏ ସେଭ୍ ହୋଇନଥିବା ରେକର୍ଡ ଆପଣଙ୍କ ପାଖରେ ଅଛି।</string>
+    <string name="capture_draft_resume_changes_text">%1$s ର ସେଭ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ ଆପଣଙ୍କ ପାଖରେ ଅଛି।</string>
+    <string name="capture_draft_resume">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="capture_draft_discard">ଏହାକୁ ହଟାନ୍ତୁ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d ରୁ %1$d ଫଟୋ</item>
+        <item quantity="other">%2$d ରୁ %1$d ଫଟୋ</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">ଅତି କମରେ %d ଫଟୋ ଯୋଡ଼ନ୍ତୁ।</item>
+        <item quantity="other">ଅତି କମରେ %d ଫଟୋ ଯୋଡ଼ନ୍ତୁ।</item>
+    </plurals>
+    <string name="capture_photo_take">ଫଟୋ ନିଅନ୍ତୁ</string>
+    <string name="capture_photo_choose">ଫଟୋ ବାଛନ୍ତୁ</string>
+    <string name="capture_photo_description">ଫଟୋ %1$d</string>
+    <string name="capture_attachment_earlier">ଆଗକୁ</string>
+    <string name="capture_attachment_later">ପଛକୁ</string>
+    <string name="capture_attachment_remove">ହଟାନ୍ତୁ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d ରୁ %1$d ଅଡିଓ କ୍ଲିପ୍</item>
+        <item quantity="other">%2$d ରୁ %1$d ଅଡିଓ କ୍ଲିପ୍</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">ଅତି କମରେ %d ଅଡିଓ କ୍ଲିପ୍ ଯୋଡ଼ନ୍ତୁ।</item>
+        <item quantity="other">ଅତି କମରେ %d ଅଡିଓ କ୍ଲିପ୍ ଯୋଡ଼ନ୍ତୁ।</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ପ୍ରତି କ୍ଲିପ୍ ସର୍ବାଧିକ %1$s</string>
+    <string name="capture_audio_clip">କ୍ଲିପ୍ %1$d, %2$s</string>
+    <string name="capture_audio_play">ଚଲାନ୍ତୁ</string>
+    <string name="capture_audio_stop_playback">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="capture_audio_record">ରେକର୍ଡ କରନ୍ତୁ</string>
+    <string name="capture_audio_choose">ଅଡିଓ ଫାଇଲ୍ ବାଛନ୍ତୁ</string>
+    <string name="capture_audio_recording">ରେକର୍ଡ ହେଉଛି %1$s</string>
+    <string name="capture_audio_stop_recording">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="capture_media_processing">ପ୍ରକ୍ରିୟା ଚାଲିଛି…</string>
+    <string name="capture_microphone_title">ମାଇକ୍ରୋଫୋନ୍</string>
+    <string name="capture_microphone_explanation">ଅଡିଓ କ୍ଲିପ୍ ରେକର୍ଡ କରିବା ପାଇଁ ଏହି ଆପ୍‌କୁ ମାଇକ୍ରୋଫୋନ୍ ଦରକାର। ଆପଣ କ୍ଲିପ୍ ରେକର୍ଡ କରୁଥିବା ବେଳେ ହିଁ ଏହା ରେକର୍ଡ କରେ, ଏବଂ କ୍ଲିପ୍‌ଗୁଡ଼ିକୁ ଏହି ଡିଭାଇସରେ ହିଁ ରଖେ।</string>
+    <string name="capture_microphone_continue">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="capture_microphone_off">ଏହି ଆପ୍ ପାଇଁ ମାଇକ୍ରୋଫୋନ୍ ଅନୁମତି ବନ୍ଦ ଅଛି, ତେଣୁ ଏହା ରେକର୍ଡ କରିପାରିବ ନାହିଁ। ଆପଣ ଏହାକୁ ଆପ୍ ସେଟିଂସରେ ଚାଲୁ କରିପାରିବେ, କିମ୍ବା ତା\' ବଦଳରେ ଅଡିଓ ଫାଇଲ୍ ଯୋଡ଼ିପାରିବେ।</string>
+    <string name="capture_microphone_settings">ସେଟିଂସ ଖୋଲନ୍ତୁ</string>
+    <string name="capture_scan_take_picture">ଫଟୋ ନିଅନ୍ତୁ</string>
+    <string name="capture_scan_choose_picture">ଫଟୋ ବାଛନ୍ତୁ</string>
+    <string name="capture_scan_not_found">ଫଟୋରେ କୌଣସି କୋଡ୍ ମିଳିଲା ନାହିଁ। ପରାମର୍ଶ ଦେଖି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="capture_scan_several">ଫଟୋରେ ଅନେକ କୋଡ୍ ଅଛି। କେବଳ ଗୋଟିଏ କୋଡ୍‌ର ଫଟୋ ନିଅନ୍ତୁ।</string>
+    <string name="capture_scan_unreadable">ଏହି ଫଟୋ ପଢ଼ାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="capture_photo_limit">ରେକର୍ଡରେ ପୂର୍ବରୁ ସର୍ବାଧିକ ଫଟୋ ଅଛି।</string>
+    <string name="capture_photo_unreadable">ଏହି ଫଟୋ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="capture_audio_limit">ରେକର୍ଡରେ ପୂର୍ବରୁ ସର୍ବାଧିକ ଅଡିଓ କ୍ଲିପ୍ ଅଛି।</string>
+    <string name="capture_audio_too_long">ଏହି ଅଡିଓ କ୍ଲିପ୍ ବହୁତ ଲମ୍ବା।</string>
+    <string name="capture_audio_unreadable">ଏହି ଅଡିଓ ଫାଇଲ୍ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="capture_audio_recording_failed">ରେକର୍ଡିଂ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="capture_audio_playback_failed">ଏହି ଅଡିଓ କ୍ଲିପ୍ ଚଲାଯାଇପାରିବ ନାହିଁ।</string>
+</resources>

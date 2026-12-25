@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Back navigation: button label and the content description of the back arrow. Max 20 characters. -->
+    <string name="common_back">Back</string>
+    <!-- Screen reader description of the spinning busy indicator shown while an action runs (e.g., saving). Max 40 characters. -->
+    <string name="common_busy">Working…</string>
+    <!-- Shown under the busy indicator when an action takes unusually long (more than about 10 seconds). Reassures that the app has not frozen. Max 80 characters. -->
+    <string name="common_busy_still_working">Still working. This can take a moment.</string>
+    <!-- Button that confirms a choice in a dialog. Max 20 characters. -->
+    <string name="common_action_ok">OK</string>
+    <!-- Button that closes a dialog or stops an action without changing anything. Max 20 characters. -->
+    <string name="common_action_cancel">Cancel</string>
+    <!-- Label of the search field at the top of a selection list (e.g., the country list of a phone number). Max 30 characters. -->
+    <string name="common_search_label">Search</string>
+    <!-- Shown in a selection list when nothing matches the search text. Max 60 characters. -->
+    <string name="common_search_nothing_found">Nothing found</string>
+    <!-- Button that tries a failed action again, e.g. loading a list. Max 20 characters. -->
+    <string name="common_action_retry">Retry</string>
+    <!-- Screen reader description of the house icon in the top bar that returns to the main page. Max 20 characters. -->
+    <string name="common_action_home">Home</string>
+    <!-- Button above a list that shows or hides its search and filter controls. Max 20 characters. -->
+    <string name="common_action_filter">Filter</string>
+    <!-- Button above a list that opens an empty form for a new entry of that list. Max 20 characters. -->
+    <string name="common_action_add_new">Add new</string>
+    <!-- Button that deletes a record, or the selected records, after a confirmation. Max 20 characters. -->
+    <string name="common_action_delete">Delete</string>
+    <!-- Button that closes a list of several choices and keeps the checked entries. Max 20 characters. -->
+    <string name="common_action_done">Done</string>
+    <!-- Button above a list and title of the screen that writes the listed records to a file. Max 20 characters. -->
+    <string name="common_action_export">Export</string>
+    <!-- Below a progress bar: %1$s = finished records, %2$s = all records, both already formatted numbers. Keep as it is unless the language writes fractions differently. -->
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <!-- Label of the progress bar while a cancelled operation is cleaned up. Max 40 characters. -->
+    <string name="common_progress_cancelling">Cancelling…</string>
+    <!-- Title of the question before a running operation (e.g. an export) is cancelled. Max 40 characters. -->
+    <string name="common_progress_cancel_title">Stop now?</string>
+    <!-- Text of the question before a running operation (e.g. an export) is cancelled. Max 100 characters. -->
+    <string name="common_progress_cancel_body">What has been done so far will be discarded.</string>
+    <!-- Button that cancels the running operation. Max 20 characters. -->
+    <string name="common_progress_cancel_confirm">Stop</string>
+    <!-- Button that closes the question and lets the operation go on. Max 20 characters. -->
+    <string name="common_progress_cancel_keep">Keep going</string>
+</resources>

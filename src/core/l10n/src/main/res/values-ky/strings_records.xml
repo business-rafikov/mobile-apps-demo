@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Азырынча жазуу жок</string>
+    <string name="records_empty_body_add">Кошкон жазууларыңыз ушул жерде көрүнөт.</string>
+    <string name="records_load_failed">Жазууларды жүктөө мүмкүн болгон жок.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Иреттөө: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Баары</string>
+    <string name="records_no_match">Издөөгө же чыпкаларга дал келген жазуу жок.</string>
+    <string name="records_clear_search_and_filters">Издөөнү жана чыпкаларды тазалоо</string>
+    <string name="records_delete_title">Бул жазуу өчүрүлсүнбү?</string>
+    <string name="records_delete_body">Анын сүрөттөрү, аудиоклиптери, байланыштары жана сакталбаган өзгөртүүлөрү да өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес.</string>
+    <string name="records_delete_photos">Сүрөттөр: %1$d</string>
+    <string name="records_delete_clips">Аудиоклиптер: %1$d</string>
+    <string name="records_delete_many_title">Тандалган жазуулар өчүрүлсүнбү?</string>
+    <string name="records_delete_many_body">Алардын сүрөттөрү, аудиоклиптери, байланыштары жана сакталбаган өзгөртүүлөрү да өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес.</string>
+    <string name="records_selected_count">Тандалды: %1$d</string>
+    <string name="records_select_all">Баарын тандоо</string>
+    <string name="records_delete_failed">Өчүрүү мүмкүн болгон жок. Кайра аракет кылыңыз.</string>
+    <string name="records_missing">Бул жазуу мындан ары жок.</string>
+    <string name="records_item_none">Жазуу жок</string>
+    <string name="records_item_choose">Жазууларды тандоо</string>
+    <string name="records_filter_more">Башка чыпкалар</string>
+    <string name="records_filter_form_body">Сиз колдонгон ар бир топто жок дегенде бир тандоого дал келген жазууларды көрсөтөт. Категория өзүнүн ички категорияларын камтыйт.</string>
+    <string name="records_filter_task_types">Тапшырма түрлөрү</string>
+    <string name="records_filter_apply">Жазууларды көрсөтүү</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ɛnyɛ fon nɔma a ɛfata. Siesie, anaa yi ne man na yi nɔma a ɛboro so no.</string>
+    <string name="form_phone_country_choose">Yi man</string>
+    <string name="form_phone_country_title">Nɔma no man</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Deɛ wode dii dwuma nnansa yi</string>
+    <string name="form_phone_country_all">Aman ne mantam nyinaa</string>
+    <string name="form_error_required">Ɛhia</string>
+    <string name="form_error_not_a_number">Hyɛ nɔma.</string>
+    <string name="form_error_ambiguous_number">Saa nɔma yi nna hɔ pefee. Fa %1$s di dwuma ma desimal na mfa apem mpaapaemu nhyɛ mu.</string>
+    <string name="form_error_format">Ɛhyehyɛ no nyɛ papa.</string>
+    <string name="form_error_below_min">Ɛsɛ sɛ ɛyɛ %1$s kakra koraa.</string>
+    <string name="form_error_above_max">Ɛnsɛ sɛ ɛboro %1$s.</string>
+    <string name="form_error_phone_characters">Fa nɔma, +, ntam kwan, nsensaneɛ ne nkyerɛnneɛ nko ara di dwuma.</string>
+    <string name="form_error_email">Hyɛ email address te sɛ din@example.com.</string>
+    <string name="form_error_no_currency">Wɔnhyehyɛɛ sika biara. Yi baako wɔ Nhyehyɛe mu.</string>
+    <string name="form_error_scan">Wɔntumi mfa saa code yi nni dwuma. San kenkan.</string>
+    <string name="form_error_value">Wɔntumi mfa saa botaeɛ yi nni dwuma. San hyɛ mu.</string>
+    <string name="form_error_messenger_no_phone">Saa dwumadie yi nhwehwɛ nnipa wɔ fon nɔma so. Hyɛ dwumadini din.</string>
+    <string name="form_error_messenger_username">Saa dwumadini din anaa ID yi mfata saa dwumadie yi.</string>
+    <string name="form_error_messenger_link">Saa link yi nyɛ saa dwumadie yi profile link.</string>
+    <string name="form_error_messenger_workspace">Hyɛ workspace din fi n\'address mu (din.slack.com).</string>
+    <string name="form_error_messenger_name">Hyɛ nkra app din (kɔsi nkyerɛwde 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Hyɛ nkyerɛwde %d kakra koraa.</item>
+        <item quantity="other">Hyɛ nkyerɛwde %d kakra koraa.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Mfa nkyerɛwde boro %d.</item>
+        <item quantity="other">Mfa nkyerɛwde boro %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Mfa desimal boro %d.</item>
+        <item quantity="other">Mfa desimal boro %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Yi deɛ wobɛpɛ %d kakra koraa.</item>
+        <item quantity="other">Yi deɛ wobɛpɛ %d kakra koraa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Nyi deɛ wobɛpɛ boro %d.</item>
+        <item quantity="other">Nyi deɛ wobɛpɛ boro %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Wɔnhyehyɛɛ</string>
+    <string name="form_boolean_yes">Aane</string>
+    <string name="form_boolean_no">Daabi</string>
+    <string name="form_action_clear">Popa</string>
+    <string name="form_time_title">Yi berɛ</string>
+    <string name="form_currency_title">Sika</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Fon nɔma</string>
+    <string name="form_messenger_kind_username">Dwumadini din</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Nkra app</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Wɔnkenkanee hwee</string>
+    <string name="form_scan_read">Kenkan fi mfonini mu</string>
+    <string name="form_scan_read_again">San kenkan</string>
+    <string name="form_scan_format">Ɛhyehyɛ: %1$s</string>
+    <string name="form_photos_label">Mfonini</string>
+    <string name="form_clips_label">Nne</string>
+</resources>

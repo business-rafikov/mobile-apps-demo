@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR okuma</string>
+    <string name="capture_qr_tips_body">QR, fotoğrafınızdan bu cihazda okunur. En iyi sonuç için:\n• Yalnızca bir QR\'ın fotoğrafını çekin. Fotoğrafta birden çok farklı QR varsa hiçbiri okunmaz.\n• Etrafındaki açık renkli kenar dahil QR\'ın tamamını fotoğrafta tutun.\n• QR\'ın net, iyi aydınlatılmış, çok küçük olmadığından ve önden çekildiğinden emin olun.\n• Yansımalardan, kırışıklıklardan ve kavisli yüzeylerden kaçının.\nBazı QR\'lar okunamaz: hasarlı veya çok süslenmiş olanlar (büyük logolar, düşük kontrast), Micro QR ve dikdörtgen QR gibi küçük türler, birden çok bağlantılı koda bölünmüş QR\'lar ve diğer barkod türleri.</string>
+    <string name="capture_barcode_tips_title">Barkod okuma</string>
+    <string name="capture_barcode_tips_body">Barkod, fotoğrafınızdan bu cihazda okunur. En iyi sonuç için:\n• Yalnızca bir barkodun fotoğrafını çekin. Fotoğrafta birden çok farklı barkod varsa hiçbiri okunmaz.\n• İki uçtaki açık renkli boşluklar dahil barkodun tamamını fotoğrafta tutun.\n• Kamerayı düz ve çizgiler fotoğraf genişliğinin büyük kısmını dolduracak kadar yakın tutun, çizgilerin net olduğundan emin olun.\n• Yansımalardan ve kavisli yüzeylerden kaçının.\nBazı barkodlar okunamaz: hasarlı, kesik veya çok küçük olanlar, yığılmış barkodlar ve QR gibi 2D kodlar.</string>
+    <string name="capture_action_save">Kaydet</string>
+    <string name="capture_saved">Kayıt kaydedildi</string>
+    <string name="capture_save_failed">Kayıt kaydedilemedi. Tekrar deneyin.</string>
+    <string name="capture_unsaved_title">Girişler silinsin mi?</string>
+    <string name="capture_unsaved_body">Bu kayıt henüz kaydedilmedi. Şimdi çıkarsanız girdikleriniz kaybolur.</string>
+    <string name="capture_unsaved_discard">Sil</string>
+    <string name="capture_unsaved_keep">Düzenlemeye devam et</string>
+    <string name="capture_draft_resume_text">%1$s tarihli kaydedilmemiş bir kaydınız var.</string>
+    <string name="capture_draft_resume_changes_text">%1$s tarihli kaydedilmemiş değişiklikleriniz var.</string>
+    <string name="capture_draft_resume">Devam et</string>
+    <string name="capture_draft_discard">Sil</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d fotoğraftan %1$d</item>
+        <item quantity="other">%2$d fotoğraftan %1$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">En az %d fotoğraf ekleyin.</item>
+        <item quantity="other">En az %d fotoğraf ekleyin.</item>
+    </plurals>
+    <string name="capture_photo_take">Fotoğraf çek</string>
+    <string name="capture_photo_choose">Fotoğraf seç</string>
+    <string name="capture_photo_description">Fotoğraf %1$d</string>
+    <string name="capture_attachment_earlier">Öne al</string>
+    <string name="capture_attachment_later">Sona al</string>
+    <string name="capture_attachment_remove">Kaldır</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d ses kaydından %1$d</item>
+        <item quantity="other">%2$d ses kaydından %1$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">En az %d ses kaydı ekleyin.</item>
+        <item quantity="other">En az %d ses kaydı ekleyin.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kayıt başına en fazla %1$s</string>
+    <string name="capture_audio_clip">Kayıt %1$d, %2$s</string>
+    <string name="capture_audio_play">Oynat</string>
+    <string name="capture_audio_stop_playback">Durdur</string>
+    <string name="capture_audio_record">Kaydet</string>
+    <string name="capture_audio_choose">Ses dosyası seç</string>
+    <string name="capture_audio_recording">Kaydediliyor %1$s</string>
+    <string name="capture_audio_stop_recording">Durdur</string>
+    <string name="capture_media_processing">İşleniyor…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Ses kaydetmek için bu uygulamanın mikrofona erişmesi gerekir. Yalnızca siz kayıt yaparken kaydeder ve kayıtları bu cihazda saklar.</string>
+    <string name="capture_microphone_continue">Devam et</string>
+    <string name="capture_microphone_off">Bu uygulama için mikrofon erişimi kapalı, bu nedenle kayıt yapamaz. Erişimi uygulama ayarlarından açabilir veya bunun yerine ses dosyası ekleyebilirsiniz.</string>
+    <string name="capture_microphone_settings">Ayarları aç</string>
+    <string name="capture_scan_take_picture">Fotoğraf çek</string>
+    <string name="capture_scan_choose_picture">Fotoğraf seç</string>
+    <string name="capture_scan_not_found">Fotoğrafta kod bulunamadı. İpuçlarına bakıp tekrar deneyin.</string>
+    <string name="capture_scan_several">Fotoğrafta birden çok kod var. Yalnızca bir kodun fotoğrafını çekin.</string>
+    <string name="capture_scan_unreadable">Bu fotoğraf okunamıyor.</string>
+    <string name="capture_photo_limit">Kayıtta izin verilen en fazla fotoğraf zaten var.</string>
+    <string name="capture_photo_unreadable">Bu fotoğraf kullanılamıyor.</string>
+    <string name="capture_audio_limit">Kayıtta izin verilen en fazla ses kaydı zaten var.</string>
+    <string name="capture_audio_too_long">Bu ses kaydı çok uzun.</string>
+    <string name="capture_audio_unreadable">Bu ses dosyası kullanılamıyor.</string>
+    <string name="capture_audio_recording_failed">Kayıt başlatılamadı. Tekrar deneyin.</string>
+    <string name="capture_audio_playback_failed">Bu ses kaydı oynatılamıyor.</string>
+</resources>

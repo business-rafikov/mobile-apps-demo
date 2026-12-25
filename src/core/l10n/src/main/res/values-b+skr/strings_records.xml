@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">اڄݨ کوئی ریکارڈ کائنی</string>
+    <string name="records_empty_body_add">تساں دے شامل کیتے ریکارڈ ایتھاں ݙسسن۔</string>
+    <string name="records_load_failed">ریکارڈ لوڈ نہیں تھی سڳے۔</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتیب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">کوئی وی</string>
+    <string name="records_no_match">تہاݙی ڳول یا فلٹراں نال کوئی ریکارڈ میل نہیں کھاندا۔</string>
+    <string name="records_clear_search_and_filters">ڳول تے فلٹر مٹاؤ</string>
+    <string name="records_delete_title">ایہ ریکارڈ مٹاوݨے؟</string>
+    <string name="records_delete_body">ایندے فوٹو، آڈیو کلپ، لنک تے غیر محفوظ تبدیلیاں وی مٹ ویسن۔ ایکوں واپس نہیں کیتا ونڄ سڳدا۔</string>
+    <string name="records_delete_photos">فوٹو: %1$d</string>
+    <string name="records_delete_clips">آڈیو کلپ: %1$d</string>
+    <string name="records_delete_many_title">چݨے ہوئے ریکارڈ مٹاوݨے؟</string>
+    <string name="records_delete_many_body">اُنہاں دے فوٹو، آڈیو کلپ، لنک تے غیر محفوظ تبدیلیاں وی مٹ ویسن۔ ایکوں واپس نہیں کیتا ونڄ سڳدا۔</string>
+    <string name="records_selected_count">چݨے ہوئے: %1$d</string>
+    <string name="records_select_all">سارے چݨو</string>
+    <string name="records_delete_failed">مٹا نہیں سڳے۔ ولا کوشش کرو۔</string>
+    <string name="records_missing">ایہ ریکارڈ ہُݨ کائنی۔</string>
+    <string name="records_item_none">کوئی ریکارڈ کائنی</string>
+    <string name="records_item_choose">ریکارڈ چݨو</string>
+    <string name="records_filter_more">ٻئے فلٹر</string>
+    <string name="records_filter_form_body">تہاݙے ورتے ہر گروپ وچ گھٹ کنوں گھٹ ہک چݨ نال ملدے ریکارڈ ݙکھیندے۔ زمرے وچ اوندے ذیلی زمرے وی شامل ہن۔</string>
+    <string name="records_filter_task_types">کم دیاں قسماں</string>
+    <string name="records_filter_apply">ریکارڈ ݙکھاؤ</string>
+</resources>

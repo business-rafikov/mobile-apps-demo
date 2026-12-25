@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Weli bagoota mali</string>
+    <string name="locations_no_match">Ku baritto luk bagoota mali.</string>
+    <string name="locations_new_title">Qusba boota</string>
+    <string name="locations_coordinates_label">Koordinaatitte</string>
+    <string name="locations_coordinates_get">Koordinaatitte ruubus</string>
+    <string name="locations_latitude">Laatituud</string>
+    <string name="locations_longitude">Loonjituud</string>
+    <string name="locations_accuracy">Asmatiyya</string>
+    <string name="locations_accuracy_meters">Asmatiyya (m)</string>
+    <string name="locations_measured">Tan miidiyya</string>
+    <string name="locations_coordinates_explanation">Aplikeeshin 30 sekondih fanah tama maqarrad boota kawtaah, asmatiyya le mudduh dacayrissa.</string>
+    <string name="locations_precise">Asmatta</string>
+    <string name="locations_approximate">Xayyosa</string>
+    <string name="locations_failed">Boota geytam ma duudinna.</string>
+    <string name="locations_off">Tama maqarrad boota alifimteh.</string>
+    <string name="locations_permission_off">Aplikeeshin tama maqarrad boota kawtam ma duuda. Kassisoola addat idini taceem duddah.</string>
+    <string name="locations_item_choose">Bagoota door</string>
+</resources>

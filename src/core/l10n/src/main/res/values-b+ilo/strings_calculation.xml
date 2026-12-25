@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pannakabingay iti sero</string>
+    <string name="calculation_error_overflow">Dakkel unay ti numero</string>
+    <string name="calculation_error_invalid_input">Saan nga umiso ti naikabil</string>
+    <string name="calculation_verify_results">Kitaenyo dagiti resulta sakbay nga usaren nga opisial.</string>
+</resources>

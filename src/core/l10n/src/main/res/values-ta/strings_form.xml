@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">இது சரியான தொலைபேசி எண் அல்ல. அதைத் திருத்துங்கள், அல்லது அதன் நாட்டைத் தேர்வுசெய்து கூடுதல் இலக்கங்களை அகற்றுங்கள்.</string>
+    <string name="form_phone_country_choose">நாட்டைத் தேர்வுசெய்</string>
+    <string name="form_phone_country_title">எண்ணின் நாடு</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">சமீபத்தில் பயன்படுத்தியவை</string>
+    <string name="form_phone_country_all">எல்லா நாடுகளும் பகுதிகளும்</string>
+    <string name="form_error_required">தேவை</string>
+    <string name="form_error_not_a_number">ஒரு எண்ணை உள்ளிடுங்கள்.</string>
+    <string name="form_error_ambiguous_number">இந்த எண் தெளிவாக இல்லை. தசமத்திற்கு %1$s பயன்படுத்துங்கள், ஆயிரப் பிரிப்பான்களைத் தவிருங்கள்.</string>
+    <string name="form_error_format">வடிவம் சரியில்லை.</string>
+    <string name="form_error_below_min">குறைந்தது %1$s ஆக இருக்க வேண்டும்.</string>
+    <string name="form_error_above_max">அதிகபட்சம் %1$s ஆக இருக்க வேண்டும்.</string>
+    <string name="form_error_phone_characters">இலக்கங்கள், +, இடைவெளிகள், கோடுகள், அடைப்புக்குறிகளை மட்டும் பயன்படுத்துங்கள்.</string>
+    <string name="form_error_email">name@example.com போன்ற மின்னஞ்சல் முகவரியை உள்ளிடுங்கள்.</string>
+    <string name="form_error_no_currency">நாணயம் அமைக்கப்படவில்லை. அமைப்புகளில் ஒன்றைத் தேர்வுசெய்யுங்கள்.</string>
+    <string name="form_error_scan">இந்தக் கோடைப் பயன்படுத்த முடியாது. அதை மீண்டும் படியுங்கள்.</string>
+    <string name="form_error_value">இந்த மதிப்பைப் பயன்படுத்த முடியாது. அதை மீண்டும் உள்ளிடுங்கள்.</string>
+    <string name="form_error_messenger_no_phone">இந்தச் சேவை தொலைபேசி எண் மூலம் நபர்களைக் கண்டறியாது. பயனர்பெயரை உள்ளிடுங்கள்.</string>
+    <string name="form_error_messenger_username">இந்தப் பயனர்பெயர் அல்லது ID இந்தச் சேவைக்குச் சரியானதல்ல.</string>
+    <string name="form_error_messenger_link">இந்த இணைப்பு இந்தச் சேவையின் சுயவிவர இணைப்பு அல்ல.</string>
+    <string name="form_error_messenger_workspace">பணியிடப் பெயரை அதன் முகவரியிலிருந்து உள்ளிடுங்கள் (name.slack.com).</string>
+    <string name="form_error_messenger_name">மெசஞ்சரின் பெயரை உள்ளிடுங்கள் (அதிகபட்சம் 50 எழுத்துகள்).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">குறைந்தது %d எழுத்தை உள்ளிடுங்கள்.</item>
+        <item quantity="other">குறைந்தது %d எழுத்துகளை உள்ளிடுங்கள்.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">அதிகபட்சம் %d எழுத்தைப் பயன்படுத்துங்கள்.</item>
+        <item quantity="other">அதிகபட்சம் %d எழுத்துகளைப் பயன்படுத்துங்கள்.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">தசமத்திற்குப் பின் அதிகபட்சம் %d இலக்கம் பயன்படுத்துங்கள்.</item>
+        <item quantity="other">தசமத்திற்குப் பின் அதிகபட்சம் %d இலக்கங்கள் பயன்படுத்துங்கள்.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">குறைந்தது %d விருப்பத்தைத் தேர்வுசெய்யுங்கள்.</item>
+        <item quantity="other">குறைந்தது %d விருப்பங்களைத் தேர்வுசெய்யுங்கள்.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">அதிகபட்சம் %d விருப்பத்தைத் தேர்வுசெய்யுங்கள்.</item>
+        <item quantity="other">அதிகபட்சம் %d விருப்பங்களைத் தேர்வுசெய்யுங்கள்.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">அமைக்கப்படவில்லை</string>
+    <string name="form_boolean_yes">ஆம்</string>
+    <string name="form_boolean_no">இல்லை</string>
+    <string name="form_action_clear">அழி</string>
+    <string name="form_time_title">நேரத்தைத் தேர்வுசெய்யுங்கள்</string>
+    <string name="form_currency_title">நாணயம்</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">தொலைபேசி எண்</string>
+    <string name="form_messenger_kind_username">பயனர்பெயர்</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">மெசஞ்சர்</string>
+    <string name="form_messenger_workspace_label">பணியிடம்</string>
+    <string name="form_messenger_member_id_label">உறுப்பினர் ID</string>
+    <string name="form_scan_none">இன்னும் எதுவும் படிக்கப்படவில்லை</string>
+    <string name="form_scan_read">படத்திலிருந்து படி</string>
+    <string name="form_scan_read_again">மீண்டும் படி</string>
+    <string name="form_scan_format">வடிவம்: %1$s</string>
+    <string name="form_photos_label">படங்கள்</string>
+    <string name="form_clips_label">ஆடியோ கிளிப்கள்</string>
+</resources>

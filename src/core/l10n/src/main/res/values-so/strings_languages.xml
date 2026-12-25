@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Soomaali</string>
+    <string name="languages_group_africa_european">Afrika – Luuqadaha Yurub</string>
+    <string name="languages_group_europe">Yurub</string>
+    <string name="languages_group_africa_indigenous">Afrika – Luuqadaha asalka ah</string>
+    <string name="languages_group_central_asia">Bartamaha Aasiya</string>
+    <string name="languages_group_east_asia">Bariga Aasiya</string>
+    <string name="languages_group_south_asia">Hindiya, Pakistan iyo waddamada deriska ah</string>
+    <string name="languages_group_latin_america">Laatiin Ameerika</string>
+    <string name="languages_group_middle_east">Bariga Dhexe</string>
+    <string name="languages_group_southeast_asia">Koonfur-bari Aasiya</string>
+    <string name="languages_country_section">Luuqadaha %1$s</string>
+    <string name="languages_country_section_unknown">Luuqadaha la soo jeediyay</string>
+</resources>

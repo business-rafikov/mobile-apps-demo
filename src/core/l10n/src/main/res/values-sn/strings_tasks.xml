@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Hapana mabasa parizvino</string>
+    <string name="tasks_empty_body">Mabasa aunowedzera achaonekwa pano.</string>
+    <string name="tasks_no_match">Hapana basa rinoenderana nesefa yako.</string>
+    <string name="tasks_new_title">Basa idzva</string>
+    <string name="tasks_show_done">Ratidza mabasa apera</string>
+    <string name="tasks_description_label">Tsananguro</string>
+    <string name="tasks_details_label">Zvakadzama</string>
+    <string name="tasks_severity_label">Kukosha</string>
+    <string name="tasks_severity_standard">Rakajairika</string>
+    <string name="tasks_severity_important">Rakakosha</string>
+    <string name="tasks_severity_critical">Rakakosha zvikuru</string>
+    <string name="tasks_type_task">Basa</string>
+    <string name="tasks_type_issue">Dambudziko</string>
+    <string name="tasks_deadline_label">Nguva yekupedzisira</string>
+    <string name="tasks_cost_label">Mutengo</string>
+    <string name="tasks_done_label">Rapera</string>
+    <string name="tasks_assignee_label">Anoriita</string>
+    <string name="tasks_assignee_choose">Sarudza anoriita</string>
+    <string name="tasks_item_choose">Sarudza mabasa</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Khpala zhaba ghwara krai</string>
+    <string name="onboarding_continue">Dawam</string>
+    <string name="onboarding_adult_title">Aya staso umar 18 kala ya ziyat dey?</string>
+    <string name="onboarding_adult_body">Da app yawazi da loyano lpara dey. Mehrabani wakrai tayid krai che staso umar 18 kala ya ziyat dey.</string>
+    <string name="onboarding_adult_yes">Ho, za 18 kalan ya ziyat yam</string>
+    <string name="onboarding_adult_no">Na</string>
+    <string name="onboarding_not_adult_title">Yawazi loyano lpara</string>
+    <string name="onboarding_not_adult_body">Da de app da karawalo lpara bayad staso umar 18 kala ya ziyat wi.</string>
+    <string name="onboarding_close_app">App bandawal</string>
+    <string name="onboarding_terms_title">Sharayet aw mahramiyat</string>
+    <string name="onboarding_terms_body">Mehrabani wakrai lande har sanad pranizai aw wlwalai. Pa \"Manal\" click sara taso da karawalo sharayet manai aw tayid kawai che da mahramiyat tagalara mo lwasti da.</string>
+    <string name="onboarding_terms_updated_title">Taza sharayet</string>
+    <string name="onboarding_terms_updated_body">Zmuz huquqi asnad badal shawi di. Mehrabani wakrai lande har sanad pranizai aw wlwalai, bya da app karawalo ta da dawam lpara \"Manal\" click krai.</string>
+    <string name="onboarding_terms_opened">Pranistal shu</string>
+    <string name="onboarding_terms_not_opened">La na dey pranistal shawey</string>
+    <string name="onboarding_terms_open_hint">Da \"Manal\" da faalawalo lpara har sanad pranizai.</string>
+    <string name="onboarding_terms_accept">Manal</string>
+    <string name="onboarding_encryption_title">Staso maloomat aw encryption</string>
+    <string name="onboarding_encryption_body">Staso maloomat pa default dawl prata la encryption pa de wasila satal kegi. Ka encryption ghwarai, da hasaso maloomato la dakhilawalo makhke ye faal krai: hagha maloomat che yaw zal prata la encryption satal shawi, wrusta da wasile la storage pa bawari dawl na shi pakedai.</string>
+    <string name="onboarding_encryption_turn_on">Encryption faalawal</string>
+    <string name="onboarding_encryption_not_now">Os na</string>
+    <string name="onboarding_region_title">Hewad aw currency</string>
+    <string name="onboarding_region_body">Staaso hewad takal kawi che shmere, netey aw da telefon shmere sanga wukhodal shi. Currency pa app ke da tolo paiso lapaara kaaregi.</string>
+    <string name="onboarding_region_country_label">Hewad ya sima</string>
+    <string name="onboarding_region_currency_choose">Currency ghwara kawal</string>
+</resources>

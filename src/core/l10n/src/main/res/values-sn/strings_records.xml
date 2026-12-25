@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Hapana marekodhi parizvino</string>
+    <string name="records_empty_body_add">Marekodhi aunowedzera achaonekwa pano.</string>
+    <string name="records_load_failed">Marekodhi haana kugona kuvhurwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ronga: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Chero</string>
+    <string name="records_no_match">Hapana marekodhi anoenderana nekutsvaga kwako kana mafirita.</string>
+    <string name="records_clear_search_and_filters">Dzima kutsvaga nemafirita</string>
+    <string name="records_delete_title">Bvisa rekodhi iyi?</string>
+    <string name="records_delete_body">Mifananidzo yayo, manzwi, zvinongedzo neshanduko dzisina kuchengetedzwa zvichabviswawo. Izvi hazvigone kudzoserwa.</string>
+    <string name="records_delete_photos">Mifananidzo: %1$d</string>
+    <string name="records_delete_clips">Manzwi: %1$d</string>
+    <string name="records_delete_many_title">Bvisa marekodhi akasarudzwa?</string>
+    <string name="records_delete_many_body">Mifananidzo yawo, manzwi, zvinongedzo neshanduko dzisina kuchengetedzwa zvichabviswawo. Izvi hazvigone kudzoserwa.</string>
+    <string name="records_selected_count">Akasarudzwa: %1$d</string>
+    <string name="records_select_all">Sarudza zvese</string>
+    <string name="records_delete_failed">Kubvisa hakuna kubudirira. Edza zvakare.</string>
+    <string name="records_missing">Rekodhi iyi haichipo.</string>
+    <string name="records_item_none">Hapana marekodhi</string>
+    <string name="records_item_choose">Sarudza marekodhi</string>
+    <string name="records_filter_more">Mamwe masefa</string>
+    <string name="records_filter_form_body">Inoratidza marekodhi anoenderana nechinhu chimwe chete kana kupfuura chawasarudza muboka rega rega raunoshandisa. Chikamu chinosanganisira zvikamu zvacho zvidiki.</string>
+    <string name="records_filter_task_types">Mhando dzemabasa</string>
+    <string name="records_filter_apply">Ratidza marekodhi</string>
+</resources>

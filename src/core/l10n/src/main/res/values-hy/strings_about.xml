@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code-ը DENSO WAVE INCORPORATED-ի գրանցված ապրանքային նշանն է։</string>
+    <string name="about_legal_terms">Օգտագործման պայմաններ</string>
+    <string name="about_legal_privacy">Գաղտնիության քաղաքականություն</string>
+    <string name="about_legal_addendum">Լրացուցիչ պայմաններ</string>
+    <string name="about_title">Հավելվածի մասին</string>
+    <string name="about_contacts">Մշակողի կոնտակտները</string>
+    <string name="about_contacts_subject">Հարց %1$s-ի մասին</string>
+    <string name="about_contacts_hint">Հաղորդագրություններն ուղարկվում են Ձեր ընտրած հավելվածով, և գործում է դրա գաղտնիության քաղաքականությունը։ Մի ուղարկեք այլ մարդկանց անձնական տվյալներ։</string>
+    <string name="about_open_failed">Ոչ մի հավելված չի կարող սա բացել։</string>
+    <string name="about_copy">Պատճենել</string>
+    <string name="about_version">Հավելվածի տարբերակը</string>
+    <string name="about_copyright">© %1$s %2$s. Բոլոր իրավունքները պաշտպանված են։</string>
+    <string name="about_licences">Բաց կոդի լիցենզիաներ</string>
+    <string name="about_diagnostics_send">Ուղարկել ախտորոշումը</string>
+    <string name="about_diagnostics_clear">Մաքրել ախտորոշման մատյանը</string>
+    <string name="about_diagnostics_preview">Կուղարկվի հենց սա։</string>
+    <string name="about_diagnostics_empty">Մատյանը դատարկ է։</string>
+</resources>

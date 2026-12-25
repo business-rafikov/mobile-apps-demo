@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Biçim</string>
+    <string name="export_file_summary">Özet</string>
+    <string name="export_file_created">Oluşturulma</string>
+    <string name="export_count">Kayıtlar: %1$d</string>
+    <string name="export_format_xlsx">Elektronik tablo (XLSX)</string>
+    <string name="export_format_csv">Basit tablo (CSV)</string>
+    <string name="export_format_txt">Okunabilir metin (TXT)</string>
+    <string name="export_include_photos">Fotoğrafları ekle</string>
+    <string name="export_include_audio">Ses kayıtlarını ekle</string>
+    <string name="export_state_protected">Dosyalar parolayla korunacak.</string>
+    <string name="export_state_unprotected">Dosyalar korunmayacak. Mesajlaşma veya e-posta hizmeti dahil, dosyayı alan herkes onu okuyabilir.</string>
+    <string name="export_password_label">Parola</string>
+    <string name="export_password_show">Parolayı göster</string>
+    <string name="export_password_hide">Parolayı gizle</string>
+    <string name="export_password_generate">Parola oluştur</string>
+    <string name="export_password_too_short">En az %1$d karakter kullanın.</string>
+    <string name="export_password_weak">Zayıf parola</string>
+    <string name="export_password_medium">Orta parola</string>
+    <string name="export_password_strong">Güçlü parola</string>
+    <string name="export_password_guidance">Parolayı dosyadan farklı bir kanaldan gönderin. Alıcının AES ile şifrelenmiş ZIP dosyalarını açan 7-Zip, WinRAR veya Keka gibi bir programa ihtiyacı vardır.</string>
+    <string name="export_notice_title">Dışa aktarmadan önce</string>
+    <string name="export_notice_body">• Dosya bu uygulamanın korumasından çıkar.\n• Dosyayı kimin aldığından ve nasıl gönderdiğinizden siz sorumlusunuz.\n• Mesajlaşma uygulaması veya e-posta ile gönderilen kişisel veriler veri koruma yasasına tabi olabilir.</string>
+    <string name="export_notice_hide">Bir daha gösterme</string>
+    <string name="export_create">Dosya oluştur</string>
+    <string name="export_phase_preparing">Hazırlanıyor…</string>
+    <string name="export_phase_records">Kayıtlar yazılıyor…</string>
+    <string name="export_phase_attachments">Fotoğraflar ve ses kayıtları ekleniyor…</string>
+    <string name="export_phase_finishing">Tamamlanıyor…</string>
+    <string name="export_failed">Dosya oluşturulamadı. Tekrar deneyin.</string>
+    <string name="export_storage_full">Yeterli boş alan yok. En az %1$s yer açıp tekrar deneyin.</string>
+    <string name="export_ready">Dosya hazır.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

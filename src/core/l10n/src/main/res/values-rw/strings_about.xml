@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ni ikirango cyanditswe cya DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Amabwiriza y\'ikoreshwa</string>
+    <string name="about_legal_privacy">Politiki y\'ibanga</string>
+    <string name="about_legal_addendum">Amabwiriza y\'inyongera</string>
+    <string name="about_title">Ibyerekeye</string>
+    <string name="about_contacts">Kuvugisha uwakoze porogaramu</string>
+    <string name="about_contacts_subject">Ikibazo kuri %1$s</string>
+    <string name="about_contacts_hint">Ubutumwa bwoherezwa na porogaramu wahisemo, kandi politiki yayo y\'ibanga ni yo ikurikizwa. Ntukohereze amakuru bwite y\'abandi bantu.</string>
+    <string name="about_open_failed">Nta porogaramu ishobora gufungura ibi.</string>
+    <string name="about_copy">Koporora</string>
+    <string name="about_version">Verisiyo ya porogaramu</string>
+    <string name="about_copyright">© %1$s %2$s. Uburenganzira bwose burabitswe.</string>
+    <string name="about_licences">Impushya za open-source</string>
+    <string name="about_diagnostics_send">Ohereza isuzuma</string>
+    <string name="about_diagnostics_clear">Siba inyandiko y\'isuzuma</string>
+    <string name="about_diagnostics_preview">Ibi ni byo bizoherezwa neza neza.</string>
+    <string name="about_diagnostics_empty">Inyandiko irimo ubusa.</string>
+</resources>

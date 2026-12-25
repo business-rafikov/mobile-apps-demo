@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">ទូទៅ</string>
+    <string name="settings_section_data">ទិន្នន័យ</string>
+    <string name="settings_language">ភាសាកម្មវិធី</string>
+    <string name="settings_system_default">លំនាំដើមប្រព័ន្ធ</string>
+    <string name="settings_region">ទម្រង់តំបន់</string>
+    <string name="settings_theme">រូបរាង</string>
+    <string name="settings_theme_light">ភ្លឺ</string>
+    <string name="settings_theme_dark">ងងឹត</string>
+    <string name="settings_currency_change">ចំនួនទឹកប្រាក់ដែលបានបញ្ចូលរួចនៅលេខដដែល ហើយគ្រាន់តែបង្ហាញជារូបិយប័ណ្ណថ្មី។</string>
+    <string name="settings_icon_style">រចនាប័ទ្មរូបតំណាង</string>
+    <string name="settings_icon_multicolored">ពហុពណ៌</string>
+    <string name="settings_icon_black_white">ស និងខ្មៅ</string>
+    <string name="settings_export_format">ទម្រង់លំនាំដើម</string>
+    <string name="settings_export_delimiter">សញ្ញាបំបែក CSV</string>
+    <string name="settings_delimiter_region">តាមតំបន់</string>
+    <string name="settings_delimiter_comma">សញ្ញាក្បៀស (,)</string>
+    <string name="settings_delimiter_semicolon">ចំណុចក្បៀស (;)</string>
+    <string name="settings_delimiter_tab">ថេប</string>
+    <string name="settings_export_language">ភាសានាំចេញ</string>
+    <string name="settings_same_as_app">ដូចកម្មវិធី</string>
+    <string name="settings_export_region">ទម្រង់តំបន់នាំចេញ</string>
+    <string name="settings_export_machine">សម្រាប់កុំព្យូទ័រ (ISO)</string>
+    <string name="settings_export_value_keys">រួមបញ្ចូលកូដតម្លៃ</string>
+    <string name="settings_export_recipient">អ្នកទទួលអ៊ីមែលលំនាំដើម</string>
+    <string name="settings_export_subject">ប្រធានបទអ៊ីមែល</string>
+    <string name="settings_export_notice">បង្ហាញការជូនដំណឹងឯកជនភាពមុននាំចេញ</string>
+    <string name="settings_search_accents">ការស្វែងរកមិនគិតសញ្ញាសំឡេង</string>
+</resources>

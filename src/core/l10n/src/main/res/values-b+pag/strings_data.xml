@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Mangawa na backup</string>
+    <string name="data_backup_content">Walad backup so amin a rekord, litrato tan audio clip mo, balet andi iray settings.</string>
+    <string name="data_operation_running">Wala ni so arum a gawa ya onaandar. Alagaren ya asumpal.</string>
+    <string name="data_restore">Ipawil manlapud backup</string>
+    <string name="data_restore_choose">Mamili na backup file</string>
+    <string name="data_restore_wrong_password">Lingo so password</string>
+    <string name="data_restore_not_backup">Aderal iyan file odino aliwan backup na sayan app.</string>
+    <string name="data_restore_newer">Ginawa iyan backup ed mas balon bersyon na app. I-update nin unona so app.</string>
+    <string name="data_restore_merge">Iyarum ed wala lan data</string>
+    <string name="data_restore_merge_text">No walad duara so rekord, say unor ya anguman a bersyon so nasimpen.</string>
+    <string name="data_restore_replace">Salatan so wala lan data</string>
+    <string name="data_restore_replace_text">Napukas nin unona so amin a data ya wala natan ed app.</string>
+    <string name="data_restore_done">Apawil la so backup.</string>
+    <string name="data_restore_links">Saray kontak ya agla akakonekta ed kontak na telepono: %1$d</string>
+    <string name="data_retention_keep">Isipen so saray rekord ed loob na</string>
+    <string name="data_retention_forever">Anggad angga</string>
+    <string name="data_retention_custom">Sarilin bilang na agew</string>
+    <string name="data_retention_interval">Pukasen so saray nalampas lan rekord</string>
+    <string name="data_interval_daily">Inagew-agew</string>
+    <string name="data_interval_weekly">Sinimba-simba</string>
+    <string name="data_interval_biweekly">Kada 2 simba</string>
+    <string name="data_interval_monthly">Binulan-bulan (30 agew)</string>
+    <string name="data_retention_tasks">Pukasen so saray nalampas lan kimey</string>
+    <string name="data_retention_count">Saray rekord ya napukas natan: %1$s</string>
+    <string name="data_retention_count_tasks">Saray kimey ya napukas natan: %1$s</string>
+    <string name="data_retention_notice">Ed dakel a bansa, kaukolan na saray ganggan ed buis tan accounting a isipen so saray rekord na negosyo ed loob na pigaran taon. Sika so walaan na ebat ya onunor ed saraya.</string>
+    <string name="data_reminder">Panagpanonot ed backup</string>
+    <string name="data_reminder_off">Akaoff</string>
+    <string name="data_reminder_text">Abayag lan anggapoy ginawan backup. No naandi odino naderal iyan device, naandi met so data mo.</string>
+    <string name="data_delete_all">Pukasen so amin a data</string>
+    <string name="data_delete_all_text">Napukas ed sayan device so amin a data tan settings na sayan app. Mansiansia so saray file ya insimpen odino impawit mo.</string>
+    <string name="data_storage_alert">Ngalngali la napno so storage: %1$s so bakante. Ed satan a kaperes, nayarin naupot ed maples. Mangiter na puesto, odino manggawa na backup tan pukasen so daan a rekord odino paanteken so “%2$s”.</string>
+    <string name="data_storage_settings">Settings na storage</string>
+    <string name="data_settings_open">Settings na data</string>
+    <string name="data_storage_close">Isara</string>
+    <string name="data_damaged">Aderal so data na sayan app. Anggapoy anapukas.</string>
+</resources>

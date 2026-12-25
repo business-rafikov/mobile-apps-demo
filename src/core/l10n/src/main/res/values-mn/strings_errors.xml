@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Төхөөрөмжийн санах ой дүүрсэн байна. Зай чөлөөлөөд дахин оролдоно уу.</string>
+    <string name="errors_save_failed">Хадгалж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="errors_settings_unreadable">Тохиргоог унших боломжгүй байна. Дахин оролдоно уу.</string>
+    <string name="errors_settings_reset">Тохиргоо гэмтсэн тул анхны байдалд нь оруулсан. Тохиргоогоо шалгана уу.</string>
+</resources>

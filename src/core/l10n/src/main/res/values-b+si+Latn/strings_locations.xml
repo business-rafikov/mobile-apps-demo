@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Thawama sthaana naetha</string>
+    <string name="locations_no_match">Obage perahanata gaelapena sthaana naetha.</string>
+    <string name="locations_new_title">Nava sthaanaya</string>
+    <string name="locations_coordinates_label">Khandaanka</string>
+    <string name="locations_coordinates_get">Khandaanka gannna</string>
+    <string name="locations_latitude">Akshaamshaya</string>
+    <string name="locations_longitude">Deshaamshaya</string>
+    <string name="locations_accuracy">Nirawadyathawa</string>
+    <string name="locations_accuracy_meters">Nirawadyathawa (m)</string>
+    <string name="locations_measured">Manina lada welawa</string>
+    <string name="locations_coordinates_explanation">Yedhuma thathpara 30k dakwaa mema upaangaye sthaanaya kiyawaa wadaathma nirawadya prathipalaya thabaa ganee.</string>
+    <string name="locations_precise">Nirawadya</string>
+    <string name="locations_approximate">Aasanna</string>
+    <string name="locations_failed">Sthaanaya hadunaagatha nohaeki wiya.</string>
+    <string name="locations_off">Mema upaangaye sthaanaya kriyaawirahithai.</string>
+    <string name="locations_permission_off">Yedhumata mema upaangaye sthaanaya bhaavitha kala nohaeka. Obata saekasum walin awasara diya haeka.</string>
+    <string name="locations_item_choose">Sthaana thoranna</string>
+</resources>

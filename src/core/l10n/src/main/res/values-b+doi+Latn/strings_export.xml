@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Saar</string>
+    <string name="export_file_created">Banaaya gea</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadi saarni (CSV)</string>
+    <string name="export_format_txt">Padhne jog paath (TXT)</string>
+    <string name="export_include_photos">Photo shaamal karo</string>
+    <string name="export_include_audio">Audio clip shaamal karo</string>
+    <string name="export_state_protected">Filaan password kannai surakshat rauhngan.</string>
+    <string name="export_state_unprotected">Filaan surakshat nei rauhngan. Jisgi bi file milai oh usi padhi sakda ai, message jaan email seva bi.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dasso</string>
+    <string name="export_password_hide">Password chhapailo</string>
+    <string name="export_password_generate">Password banaao</string>
+    <string name="export_password_too_short">Ghattoghatt %1$d akkhar rakkho.</string>
+    <string name="export_password_weak">Kamjor password</string>
+    <string name="export_password_medium">Darmyaana password</string>
+    <string name="export_password_strong">Majboot password</string>
+    <string name="export_password_guidance">Password file sha bakkhre raste bhejo. Laine aahle gi AES kannai encrypt ZIP filaan khohlne aahla program chaahida, jiyaan 7-Zip, WinRAR jaan Keka.</string>
+    <string name="export_notice_title">Niryaat sha paihle</string>
+    <string name="export_notice_body">• File is app di suraksha sha baahr uthi jandi ai.\n• Eh kusgi mildi ai te tus kiyaan bhejde o, isdi jimmevaari tundi ai.\n• Messenger jaan email raahen bheje gede niji data par data suraksha kanoon laagu hoi sakda ai.</string>
+    <string name="export_notice_hide">Phi nei dasso</string>
+    <string name="export_create">File banaao</string>
+    <string name="export_phase_preparing">Tyaari hoa kardi ai…</string>
+    <string name="export_phase_records">Record lakhoa karde na…</string>
+    <string name="export_phase_attachments">Photo te audio clip juda karde na…</string>
+    <string name="export_phase_finishing">Poora hoa karda ai…</string>
+    <string name="export_failed">File nei bani saki. Phi koshish karo.</string>
+    <string name="export_storage_full">Thaahr ghatt ai. Ghattoghatt %1$s khaalli karo te phi koshish karo.</string>
+    <string name="export_ready">File tyaar ai.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

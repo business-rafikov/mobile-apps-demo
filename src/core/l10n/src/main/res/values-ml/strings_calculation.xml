@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">പൂജ്യം കൊണ്ടുള്ള ഹരണം</string>
+    <string name="calculation_error_overflow">സംഖ്യ വളരെ വലുതാണ്</string>
+    <string name="calculation_error_invalid_input">അസാധുവായ വിവരം</string>
+    <string name="calculation_verify_results">ഔദ്യോഗിക ഉപയോഗത്തിന് മുമ്പ് ഫലങ്ങൾ പരിശോധിക്കുക.</string>
+</resources>

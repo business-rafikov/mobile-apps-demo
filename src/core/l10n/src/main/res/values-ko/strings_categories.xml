@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">아직 카테고리가 없습니다</string>
+    <string name="categories_empty_body">추가한 카테고리가 여기에 표시됩니다. 각 카테고리에는 하위 카테고리를 둘 수 있습니다.</string>
+    <string name="categories_no_match">검색과 일치하는 카테고리가 없습니다.</string>
+    <string name="categories_new_title">새 카테고리</string>
+    <string name="categories_name_label">이름</string>
+    <string name="categories_parent_label">상위 카테고리</string>
+    <string name="categories_parent_none">없음(최상위)</string>
+    <string name="categories_parent_locked">이 카테고리에는 하위 카테고리가 있어 최상위에 남습니다.</string>
+    <string name="categories_unsaved_body">이 카테고리의 변경사항이 아직 저장되지 않았습니다. 지금 나가면 변경사항이 사라집니다.</string>
+    <string name="categories_save_failed">카테고리를 저장하지 못했습니다. 다시 시도하세요.</string>
+    <string name="categories_missing">이 카테고리는 더 이상 존재하지 않습니다.</string>
+    <string name="categories_delete_title">이 카테고리를 삭제하시겠습니까?</string>
+    <string name="categories_delete_body">하위 카테고리도 함께 삭제됩니다. 기록은 남고 이 카테고리만 빠집니다. 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="categories_delete_subcategories">하위 카테고리: %1$d</string>
+    <string name="categories_delete_items">연결된 기록: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">카테고리 없음</string>
+    <string name="categories_item_choose">카테고리 선택</string>
+</resources>

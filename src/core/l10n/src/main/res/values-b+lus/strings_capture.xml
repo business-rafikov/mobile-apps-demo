@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR chhiar</string>
+    <string name="capture_qr_tips_body">QR hi he device-ah hian i thlalak atangin chhiar a ni. Result tha i neih theih nan:\n• QR pakhat chauh thlalak rawh. Thlalakah QR hrang hrang tam tak a lan chuan pakhat mah chhiar a ni lovang.\n• QR pum puiin thlalakah dah rawh, a vel a chhak lam ngaw nen.\n• QR chu a fiah, eng a tawk, a te lutuk lo leh hmalam atanga lak a nih ngei rawh.\n• Eng thlenna, a tlanchhiatna leh a kawm hmun pumpelh rawh.\nQR thenkhat chu chhiar theih a ni lo: a chhe tawh emaw chei lutuk (logo lian, rawng danglamna tlem), a te zawng Micro QR leh QR sei ang chi, code inzawm tam takah then darh QR, leh barcode chi dang.</string>
+    <string name="capture_barcode_tips_title">Barcode chhiar</string>
+    <string name="capture_barcode_tips_body">Barcode hi he device-ah hian i thlalak atangin chhiar a ni. Result tha i neih theih nan:\n• Barcode pakhat chauh thlalak rawh. Thlalakah barcode hrang hrang tam tak a lan chuan pakhat mah chhiar a ni lovang.\n• Barcode pum puiin thlalakah dah rawh, a tawp lehlam pahnih chhak lam ngaw nen.\n• Camera chu a dik takin chelh la, a hnai tawk takin dah rawh, chutiang chuan rin chuan thlalak zau zawng tam zawk a khat ang, an fiah ngei rawh.\n• Eng thlenna leh a kawm hmun pumpelh rawh.\nBarcode thenkhat chu chhiar theih a ni lo: a chhe tawh, a tlan emaw a te lutuk, barcode inchung inrem, leh 2D code QR ang chi.</string>
+    <string name="capture_action_save">Vawng</string>
+    <string name="capture_saved">Record vawn a ni</string>
+    <string name="capture_save_failed">Record vawn theih a ni lo. Tum leh rawh.</string>
+    <string name="capture_unsaved_title">I dah luh paih ang em?</string>
+    <string name="capture_unsaved_body">He record hi vawn a la ni lo. Tunah i chhuah chuan i dah luh chu a bo ang.</string>
+    <string name="capture_unsaved_discard">Paih rawh</string>
+    <string name="capture_unsaved_keep">Siamthat zawm zel</string>
+    <string name="capture_draft_resume_text">%1$s atangin record vawn loh i nei.</string>
+    <string name="capture_draft_resume_changes_text">%1$s atangin thlak danglamna vawn loh i nei.</string>
+    <string name="capture_draft_resume">Zawm zel</string>
+    <string name="capture_draft_discard">Paih rawh</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d zinga %1$d thlalak</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">A tlem berah thlalak %d dah belh rawh.</item>
+    </plurals>
+    <string name="capture_photo_take">Thlalak rawh</string>
+    <string name="capture_photo_choose">Thlalak thlang rawh</string>
+    <string name="capture_photo_description">Thlalak %1$d</string>
+    <string name="capture_attachment_earlier">Hmalam</string>
+    <string name="capture_attachment_later">Hnulam</string>
+    <string name="capture_attachment_remove">Paih rawh</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d zinga %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">A tlem berah audio clip %d dah belh rawh.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Clip tinah %1$s thleng</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Tichhuak rawh</string>
+    <string name="capture_audio_stop_playback">Titawp rawh</string>
+    <string name="capture_audio_record">Record rawh</string>
+    <string name="capture_audio_choose">Audio file thlang rawh</string>
+    <string name="capture_audio_recording">Record mek %1$s</string>
+    <string name="capture_audio_stop_recording">Titawp rawh</string>
+    <string name="capture_media_processing">Siam mek…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record nan he app hian microphone hman phalna a mamawh. Clip i record laiin chauh a record a, clip te chu he device-ah hian a vawng thin.</string>
+    <string name="capture_microphone_continue">Zawm zel</string>
+    <string name="capture_microphone_off">He app tan microphone hman phalna tihtawp a ni a, chuvangin record thei lo. App settings-ah i tivul thei a, a nih loh pawhin audio file i dah belh thei.</string>
+    <string name="capture_microphone_settings">Settings hawng rawh</string>
+    <string name="capture_scan_take_picture">Thlalak rawh</string>
+    <string name="capture_scan_choose_picture">Thlalak thlang rawh</string>
+    <string name="capture_scan_not_found">Thlalakah code hmuh a ni lo. Kaihhruaina en la tum leh rawh.</string>
+    <string name="capture_scan_several">Thlalakah code tam tak a awm. Code pakhat chauh thlalak rawh.</string>
+    <string name="capture_scan_unreadable">He thlalak hi chhiar theih a ni lo.</string>
+    <string name="capture_photo_limit">Record hian thlalak phal tam ber a nei tawh.</string>
+    <string name="capture_photo_unreadable">He thlalak hi hman theih a ni lo.</string>
+    <string name="capture_audio_limit">Record hian audio clip phal tam ber a nei tawh.</string>
+    <string name="capture_audio_too_long">He audio clip hi a sei lutuk.</string>
+    <string name="capture_audio_unreadable">He audio file hi hman theih a ni lo.</string>
+    <string name="capture_audio_recording_failed">Record tan theih a ni lo. Tum leh rawh.</string>
+    <string name="capture_audio_playback_failed">He audio clip hi tichhuah theih a ni lo.</string>
+</resources>

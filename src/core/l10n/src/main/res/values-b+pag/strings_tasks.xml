@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Anggapo ni so kimey</string>
+    <string name="tasks_empty_body">Ompatnag diya so saray kimey ya iniletneg mo.</string>
+    <string name="tasks_no_match">Anggapoy kimey ya mitunosan ed filter mo.</string>
+    <string name="tasks_new_title">Balon kimey</string>
+    <string name="tasks_show_done">Ipanengneng iray asumpal lan kimey</string>
+    <string name="tasks_description_label">Deskripsion</string>
+    <string name="tasks_details_label">Saray detalye</string>
+    <string name="tasks_severity_label">Kaimportantian</string>
+    <string name="tasks_severity_standard">Ordinaryo</string>
+    <string name="tasks_severity_important">Importante</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Kimey</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Kaunoran ya agew</string>
+    <string name="tasks_cost_label">Gastos</string>
+    <string name="tasks_done_label">Asumpal la</string>
+    <string name="tasks_assignee_label">Manangimey</string>
+    <string name="tasks_assignee_choose">Mamili na manangimey</string>
+    <string name="tasks_item_choose">Mamili na saray kimey</string>
+</resources>

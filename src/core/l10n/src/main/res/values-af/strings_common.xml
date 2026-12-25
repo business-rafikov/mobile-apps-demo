@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Terug</string>
+    <string name="common_busy">Besig…</string>
+    <string name="common_busy_still_working">Steeds besig. Dit kan \'n rukkie duur.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kanselleer</string>
+    <string name="common_search_label">Soek</string>
+    <string name="common_search_nothing_found">Niks gevind nie</string>
+    <string name="common_action_retry">Probeer weer</string>
+    <string name="common_action_home">Tuis</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Voeg nuwe by</string>
+    <string name="common_action_delete">Vee uit</string>
+    <string name="common_action_done">Klaar</string>
+    <string name="common_action_export">Voer uit</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kanselleer tans…</string>
+    <string name="common_progress_cancel_title">Stop nou?</string>
+    <string name="common_progress_cancel_body">Wat tot dusver gedoen is, word weggegooi.</string>
+    <string name="common_progress_cancel_confirm">Stop</string>
+    <string name="common_progress_cancel_keep">Gaan voort</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">وتی زبانءَ گچین بکنیت</string>
+    <string name="onboarding_continue">ٹیک بداریت</string>
+    <string name="onboarding_adult_title">شمئے امر 18 سال یا گیش اِنت؟</string>
+    <string name="onboarding_adult_body">اے ایپ تہنا مزنینانی واستہ اِنت. مہربانی کنیت تصدیق بکنیت کہ شمئے امر 18 سال یا چہ اِشیءَ گیش اِنت.</string>
+    <string name="onboarding_adult_yes">ہو، منی امر 18+ اِنت</string>
+    <string name="onboarding_adult_no">نہ</string>
+    <string name="onboarding_not_adult_title">تہنا مزنینانی واستہ</string>
+    <string name="onboarding_not_adult_body">اے ایپءِ کارمرز کنگءِ واستہ شمئے امر 18 سال یا چہ اِشیءَ گیش بہ بیت.</string>
+    <string name="onboarding_close_app">ایپ بند بکنیت</string>
+    <string name="onboarding_terms_title">شرط و رازداری</string>
+    <string name="onboarding_terms_body">مہربانی کنیت جہلءِ ہر دستاویزءَ پچ بکنیت و بوانیت. «منّگ» ءِ سرا ٹیپ کنگءَ گوں شما کارمرزءِ شرطاں منّیت و تصدیق کنیت کہ شما رازداریءِ پالیسی وانتگ.</string>
+    <string name="onboarding_terms_updated_title">نوکیں شرط</string>
+    <string name="onboarding_terms_updated_body">مئے کانونی دستاویز بدل بوتگ اَنت. مہربانی کنیت جہلءِ ہر دستاویزءَ پچ بکنیت و بوانیت، رندا ایپءِ کارمرزءِ ٹیک داشتگءِ واستہ «منّگ» ءِ سرا ٹیپ بکنیت.</string>
+    <string name="onboarding_terms_opened">پچ بوت</string>
+    <string name="onboarding_terms_not_opened">انگت پچ نہ بوتگ</string>
+    <string name="onboarding_terms_open_hint">«منّگ» ءِ چالو کنگءِ واستہ ہر دستاویزءَ پچ بکنیت.</string>
+    <string name="onboarding_terms_accept">منّگ</string>
+    <string name="onboarding_encryption_title">شمئے ڈیٹا و انکرپشن</string>
+    <string name="onboarding_encryption_body">ڈیفالٹءَ شمئے ڈیٹا اے ڈیوائسءَ سرا بے انکرپشنءَ داشتگ بیت. اگاں شما انکرپشن لوٹیت، ہساسیں ڈیٹا نبشتہ کنگءَ چہ پیسر اِشیءَ چالو بکنیت: ہما ڈیٹا کہ یک برے بے انکرپشنءَ داشتگ بوتگ، رندا ڈیوائسءِ اسٹوریجءَ چہ باوری پیمءَ گار کنگ نہ بیت.</string>
+    <string name="onboarding_encryption_turn_on">انکرپشن چالو بکنیت</string>
+    <string name="onboarding_encryption_not_now">نوں نہ</string>
+    <string name="onboarding_region_title">ملک و زرّ</string>
+    <string name="onboarding_region_body">شمئے ملک گیشین اِیت کہ نمبر، تاریخ و فون نمبر چون پیش دارگ بنت. زرّ اپلیکیشن ءِ سجّیں زرّانی واستہ کارمرز بیت.</string>
+    <string name="onboarding_region_country_label">ملک یا دمگ</string>
+    <string name="onboarding_region_currency_choose">زرّ گچین بکنیت</string>
+</resources>

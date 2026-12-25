@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ჯერ კატეგორიები არ არის</string>
+    <string name="categories_empty_body">თქვენ მიერ დამატებული კატეგორიები აქ გამოჩნდება. თითოეულ კატეგორიას შეიძლება ჰქონდეს ქვეკატეგორიები.</string>
+    <string name="categories_no_match">თქვენს ძიებას არცერთი კატეგორია არ ემთხვევა.</string>
+    <string name="categories_new_title">ახალი კატეგორია</string>
+    <string name="categories_name_label">სახელი</string>
+    <string name="categories_parent_label">მშობელი კატეგორია</string>
+    <string name="categories_parent_none">არცერთი (ზედა დონე)</string>
+    <string name="categories_parent_locked">ამ კატეგორიას აქვს ქვეკატეგორიები, ამიტომ ის ზედა დონეზე რჩება.</string>
+    <string name="categories_unsaved_body">ამ კატეგორიაში თქვენი ცვლილებები ჯერ არ არის შენახული. თუ ახლა გახვალთ, ისინი დაიკარგება.</string>
+    <string name="categories_save_failed">კატეგორიის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="categories_missing">ეს კატეგორია აღარ არსებობს.</string>
+    <string name="categories_delete_title">წაიშალოს ეს კატეგორია?</string>
+    <string name="categories_delete_body">მისი ქვეკატეგორიებიც წაიშლება. ჩანაწერები დარჩება; ისინი მხოლოდ ამ კატეგორიებს დაკარგავენ. ამის გაუქმება შეუძლებელია.</string>
+    <string name="categories_delete_subcategories">ქვეკატეგორიები: %1$d</string>
+    <string name="categories_delete_items">დაკავშირებული ჩანაწერები: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">კატეგორიები არ არის</string>
+    <string name="categories_item_choose">კატეგორიების არჩევა</string>
+</resources>

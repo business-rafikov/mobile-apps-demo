@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kembali</string>
+    <string name="common_busy">Sedang diproses…</string>
+    <string name="common_busy_still_working">Masih diproses. Ini mungkin mengambil sedikit masa.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Batal</string>
+    <string name="common_search_label">Cari</string>
+    <string name="common_search_nothing_found">Tiada apa-apa ditemui</string>
+    <string name="common_action_retry">Cuba lagi</string>
+    <string name="common_action_home">Laman utama</string>
+    <string name="common_action_filter">Tapis</string>
+    <string name="common_action_add_new">Tambah baharu</string>
+    <string name="common_action_delete">Padam</string>
+    <string name="common_action_done">Selesai</string>
+    <string name="common_action_export">Eksport</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Sedang membatalkan…</string>
+    <string name="common_progress_cancel_title">Hentikan sekarang?</string>
+    <string name="common_progress_cancel_body">Apa yang telah dibuat akan dibuang.</string>
+    <string name="common_progress_cancel_confirm">Hentikan</string>
+    <string name="common_progress_cancel_keep">Teruskan</string>
+</resources>

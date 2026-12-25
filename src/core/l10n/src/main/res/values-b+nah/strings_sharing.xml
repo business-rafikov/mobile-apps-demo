@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Ocachi…</string>
+    <string name="sharing_target_save">Xicpiya ipan aparato</string>
+    <string name="sharing_subject">%1$s – tlamatiliz quixtilli, %2$s</string>
+    <string name="sharing_body">Amatl tlatzicolli: %2$s, tlahcuilolli: %1$d</string>
+    <string name="sharing_large_file">Inin amatl huey (%1$s). Miac email tequitiliztli amo quiselia amameh ocachi 20 MB.</string>
+    <string name="sharing_app_missing">Amo huelic motlapo inin aplicación. Xicpehpena occe.</string>
+    <string name="sharing_file_expired">Amatl aocmo oncah. Occeppa xicchihua.</string>
+    <string name="sharing_saved">Amatl yomopix</string>
+    <string name="sharing_save_failed">Amo huelic mopiyaz amatl. Occeppa xicchihua.</string>
+    <string name="sharing_history_title">Amatl tlen motitlan ihuan momoyahua</string>
+    <string name="sharing_history_empty">Ayamo onca amatl</string>
+    <string name="sharing_history_note">Inin tlahcuilolli amo quinextia tla amatl oahcic.</string>
+    <string name="sharing_history_other_app">Occe aplicación</string>
+    <string name="sharing_history_encrypted">Cifrado</string>
+</resources>

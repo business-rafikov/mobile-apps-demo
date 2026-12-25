@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ithuvare sthalangalilla</string>
+    <string name="locations_no_match">Ningalude filterinu yojicha sthalangalilla.</string>
+    <string name="locations_new_title">Puthiya sthalam</string>
+    <string name="locations_coordinates_label">Koordinettukal</string>
+    <string name="locations_coordinates_get">Koordinettukal edukkuka</string>
+    <string name="locations_latitude">Akshamsham</string>
+    <string name="locations_longitude">Rekhamsham</string>
+    <string name="locations_accuracy">Kruthyatha</string>
+    <string name="locations_accuracy_meters">Kruthyatha (m)</string>
+    <string name="locations_measured">Alanna samayam</string>
+    <string name="locations_coordinates_explanation">App ee upakaranathinte sthaanam 30 second vare vaayichu ettavum kruthyamaaya phalam sookshikkunnu.</string>
+    <string name="locations_precise">Kruthyam</string>
+    <string name="locations_approximate">Ekadesham</string>
+    <string name="locations_failed">Sthaanam kandethaanaayilla.</string>
+    <string name="locations_off">Ee upakaranathil location off aanu.</string>
+    <string name="locations_permission_off">Appinu ee upakaranathinte location upayogikkaanaavilla. Ningalkku settingsil anuvadikkaam.</string>
+    <string name="locations_item_choose">Sthalangal thiranjedukkuka</string>
+</resources>

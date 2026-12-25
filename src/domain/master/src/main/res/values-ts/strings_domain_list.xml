@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Leswintshwa ku sungula</string>
+    <string name="domain_list_sort_oldest">Leswa khale ku sungula</string>
+    <string name="domain_list_sort_title">Nhloko-mhaka A–Z</string>
+</resources>

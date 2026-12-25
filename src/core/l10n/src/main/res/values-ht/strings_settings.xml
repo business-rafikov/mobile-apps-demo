@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Jeneral</string>
+    <string name="settings_section_data">Done</string>
+    <string name="settings_language">Lang aplikasyon an</string>
+    <string name="settings_system_default">Jan sistèm nan ye</string>
+    <string name="settings_region">Fòma rejyon</string>
+    <string name="settings_theme">Tèm</string>
+    <string name="settings_theme_light">Klè</string>
+    <string name="settings_theme_dark">Fonse</string>
+    <string name="settings_currency_change">Montan ki deja antre yo kenbe menm chif yo, se sèlman nan nouvo lajan an yo parèt.</string>
+    <string name="settings_icon_style">Stil ikòn</string>
+    <string name="settings_icon_multicolored">Plizyè koulè</string>
+    <string name="settings_icon_black_white">Nwa ak blan</string>
+    <string name="settings_export_format">Fòma pa defo</string>
+    <string name="settings_export_delimiter">Separatè CSV</string>
+    <string name="settings_delimiter_region">Dapre rejyon</string>
+    <string name="settings_delimiter_comma">Vigil (,)</string>
+    <string name="settings_delimiter_semicolon">Pwen-vigil (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Lang ekspòtasyon</string>
+    <string name="settings_same_as_app">Menm ak aplikasyon an</string>
+    <string name="settings_export_region">Fòma rejyon ekspòtasyon</string>
+    <string name="settings_export_machine">Pou òdinatè (ISO)</string>
+    <string name="settings_export_value_keys">Mete kòd valè yo</string>
+    <string name="settings_export_recipient">Moun k ap resevwa imel pa defo</string>
+    <string name="settings_export_subject">Sijè imel la</string>
+    <string name="settings_export_notice">Montre avi konfidansyalite anvan ekspòtasyon</string>
+    <string name="settings_search_accents">Rechèch la inyore aksan yo</string>
+</resources>

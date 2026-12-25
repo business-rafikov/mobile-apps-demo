@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Inkih tan</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App-ih afa</string>
+    <string name="settings_system_default">Sistem-ih caalat</string>
+    <string name="settings_region">Rakaakayih format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Diffuse</string>
+    <string name="settings_theme_dark">Dite</string>
+    <string name="settings_currency_change">Culussen lakqooca isi loowol raqta, qusba lakqoh addal dibuk tambulle.</string>
+    <string name="settings_icon_style">Icon-ih weelo</string>
+    <string name="settings_icon_multicolored">Maggo bisuuwa</string>
+    <string name="settings_icon_black_white">Data kee qado</string>
+    <string name="settings_export_format">Caddo le format</string>
+    <string name="settings_export_delimiter">CSV baxsiyya</string>
+    <string name="settings_delimiter_region">Rakaakayih</string>
+    <string name="settings_delimiter_comma">Komma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Yayyaqenih afa</string>
+    <string name="settings_same_as_app">App-lih inkitto</string>
+    <string name="settings_export_region">Yayyaqenih rakaakayih format</string>
+    <string name="settings_export_machine">Kombiyuteritte (ISO)</string>
+    <string name="settings_export_value_keys">Qimmat koodit edde has</string>
+    <string name="settings_export_recipient">Caddo le email garaytole</string>
+    <string name="settings_export_subject">Email arda</string>
+    <string name="settings_export_notice">Yayyaqenik naharal sirri waarisiyya tasbullu</string>
+    <string name="settings_search_accents">Wagitto accent cabta</string>
+</resources>

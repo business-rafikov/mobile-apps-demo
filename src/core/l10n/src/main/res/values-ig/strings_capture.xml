@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ịgụ QR</string>
+    <string name="capture_qr_tips_body">A na-agụ QR na ngwaọrụ a site na foto gị. Maka nsonaazụ kacha mma:\n• See foto otu QR naanị. Ọ bụrụ na foto nwere ọtụtụ QR dị iche iche, a gaghị agụ nke ọ bụla.\n• Tinye QR niile na foto, gụnyere oghere ọcha gbara ya gburugburu.\n• Hụ na QR doro anya, nwee ìhè zuru oke, adịghị obere nke ukwuu, ma a sere ya site n\'ihu.\n• Zere ìhè na-amụgharị, mpịakọ na elu gbagọrọ agbagọ.\nỤfọdụ QR enweghị ike ịgụ: ndị mebiri emebi ma ọ bụ e chọọrọ mma nke ukwuu (nnukwu logo, ọdịiche agba dị ala), ụdị obere dịka Micro QR na QR akụkụ anọ ogologo, QR e kewara n\'ọtụtụ akụkụ jikọtara ọnụ, na ụdị barcode ndị ọzọ.</string>
+    <string name="capture_barcode_tips_title">Ịgụ barcode</string>
+    <string name="capture_barcode_tips_body">A na-agụ barcode na ngwaọrụ a site na foto gị. Maka nsonaazụ kacha mma:\n• See foto otu barcode naanị. Ọ bụrụ na foto nwere ọtụtụ barcode dị iche iche, a gaghị agụ nke ọ bụla.\n• Tinye barcode niile na foto, gụnyere oghere ọcha n\'akụkụ abụọ ya.\n• Jide igwefoto ahụ kwụ ọtọ ma bịaruo nso nke ọma ka ahịrị ndị ahụ jupụta ọtụtụ obosara foto, ma hụ na ha doro anya.\n• Zere ìhè na-amụgharị na elu gbagọrọ agbagọ.\nỤfọdụ barcode enweghị ike ịgụ: ndị mebiri emebi, e bipụrụ ma ọ bụ dị obere nke ukwuu, barcode a tụkọtara n\'elu ibe ha, na koodu 2D dịka QR.</string>
+    <string name="capture_action_save">Chekwaa</string>
+    <string name="capture_saved">Echekwara ndekọ</string>
+    <string name="capture_save_failed">Enweghị ike ichekwa ndekọ ahụ. Nwaa ọzọ.</string>
+    <string name="capture_unsaved_title">Tufuo ihe i tinyere?</string>
+    <string name="capture_unsaved_body">Echekwabeghị ndekọ a. Ọ bụrụ na ị pụọ ugbu a, ihe i tinyere ga-efu.</string>
+    <string name="capture_unsaved_discard">Tufuo</string>
+    <string name="capture_unsaved_keep">Gaa n\'ihu idezi</string>
+    <string name="capture_draft_resume_text">I nwere ndekọ echekwabeghị site na %1$s.</string>
+    <string name="capture_draft_resume_changes_text">I nwere mgbanwe echekwabeghị site na %1$s.</string>
+    <string name="capture_draft_resume">Gaa n\'ihu</string>
+    <string name="capture_draft_discard">Tufuo ya</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Foto %1$d n\'ime %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tinye opekata mpe foto %d.</item>
+    </plurals>
+    <string name="capture_photo_take">See foto</string>
+    <string name="capture_photo_choose">Họrọ foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Tupu</string>
+    <string name="capture_attachment_later">Mgbe e mesịrị</string>
+    <string name="capture_attachment_remove">Wepụ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Ụda %1$d n\'ime %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tinye opekata mpe ụda %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ruo %1$s n\'otu ụda</string>
+    <string name="capture_audio_clip">Ụda %1$d, %2$s</string>
+    <string name="capture_audio_play">Kpọọ</string>
+    <string name="capture_audio_stop_playback">Kwụsị</string>
+    <string name="capture_audio_record">Dekọọ</string>
+    <string name="capture_audio_choose">Họrọ faịlụ ụda</string>
+    <string name="capture_audio_recording">Na-edekọ %1$s</string>
+    <string name="capture_audio_stop_recording">Kwụsị</string>
+    <string name="capture_media_processing">Na-arụ ọrụ…</string>
+    <string name="capture_microphone_title">Igwe okwu</string>
+    <string name="capture_microphone_explanation">Iji dekọọ ụda, ngwa a chọrọ ohere igwe okwu. Ọ na-edekọ naanị mgbe ị na-edekọ ụda, ma na-echekwa ụda ndị ahụ na ngwaọrụ a.</string>
+    <string name="capture_microphone_continue">Gaa n\'ihu</string>
+    <string name="capture_microphone_off">Agbanyụọla ohere igwe okwu maka ngwa a, ya mere ọ pụghị idekọ. Ị nwere ike ịgbanye ya na ntọala ngwa ahụ, ma ọ bụ tinye faịlụ ụda kama.</string>
+    <string name="capture_microphone_settings">Mepee ntọala</string>
+    <string name="capture_scan_take_picture">See foto</string>
+    <string name="capture_scan_choose_picture">Họrọ foto</string>
+    <string name="capture_scan_not_found">Ahụghị koodu ọ bụla na foto. Lee ndụmọdụ ma nwaa ọzọ.</string>
+    <string name="capture_scan_several">Foto nwere ọtụtụ koodu. See foto otu koodu naanị.</string>
+    <string name="capture_scan_unreadable">Enweghị ike ịgụ foto a.</string>
+    <string name="capture_photo_limit">Ndekọ ahụ enweelarị foto kachasị.</string>
+    <string name="capture_photo_unreadable">Enweghị ike iji foto a.</string>
+    <string name="capture_audio_limit">Ndekọ ahụ enweelarị ụda kachasị.</string>
+    <string name="capture_audio_too_long">Ụda a dị ogologo nke ukwuu.</string>
+    <string name="capture_audio_unreadable">Enweghị ike iji faịlụ ụda a.</string>
+    <string name="capture_audio_recording_failed">Ndekọ enweghị ike ịmalite. Nwaa ọzọ.</string>
+    <string name="capture_audio_playback_failed">Enweghị ike ịkpọ ụda a.</string>
+</resources>

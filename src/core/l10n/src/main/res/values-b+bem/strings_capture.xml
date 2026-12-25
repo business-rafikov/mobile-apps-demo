@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ukubelenga QR</string>
+    <string name="capture_qr_tips_body">QR ilabelengwa pa cipangilwa ici ukufuma ku cikope cenu. Pa kuti mukwate ifyafumamo ifisuma:\n• Kopeni QR imo fye. Nga icikope cakwata ama-QR ayengi ayapusana, takuli iyo ikabelengwa.\n• Ingisheni QR yonse mu cikope, pamo no mupaka uwabuuta uwaishinguluka.\n• Mumone ukuti QR ilemoneka bwino, ilikwata ulubuuto ulwakumanina, taili inono sana kabili ikopwa ukufuma ku ntanshi.\n• Taleni ulubuuto ulubwela, ifipeto ne fifulo ifyakomboloka.\nAma-QR yamo tayabelengwa: ayonaika nangu ayayemfiwa sana (logo ikalamba, imibala iishapusana sana), imisango iinono nga Micro QR na QR iya mbali shine iitali, ama-QR ayakanwa mu fipande ifingi ifyalundana, ne misango imbi iya barcode.</string>
+    <string name="capture_barcode_tips_title">Ukubelenga barcode</string>
+    <string name="capture_barcode_tips_body">Barcode ilabelengwa pa cipangilwa ici ukufuma ku cikope cenu. Pa kuti mukwate ifyafumamo ifisuma:\n• Kopeni barcode imo fye. Nga icikope cakwata ama-barcode ayengi ayapusana, takuli iyo ikabelengwa.\n• Ingisheni barcode yonse mu cikope, pamo ne mipaka iyabuuta ku mbali shibili.\n• Ikateni kamera iyalungama kabili iipalamine pa kuti imilalo yesushe icipande cikalamba ica bulepa bwa cikope, kabili imoneke bwino.\n• Taleni ulubuuto ulubwela ne fifulo ifyakomboloka.\nAma-barcode yamo tayabelengwa: ayonaika, ayaputulwa nangu ayanono sana, ama-barcode ayabikwa pa mulu wa yambi, na ma-code ya 2D nga QR.</string>
+    <string name="capture_action_save">Sunga</string>
+    <string name="capture_saved">Icilembwa casungwa</string>
+    <string name="capture_save_failed">Icilembwa tacasungilwe. Esheni na kabili.</string>
+    <string name="capture_unsaved_title">Posa ifyo mwaingisha?</string>
+    <string name="capture_unsaved_body">Ici cilembwa tacilasungwa. Nga mwafuma nomba, ifyo mwaingisha fikalufya.</string>
+    <string name="capture_unsaved_discard">Posa</string>
+    <string name="capture_unsaved_keep">Konkanyeni ukwaluka</string>
+    <string name="capture_draft_resume_text">Mwalikwata icilembwa icishasungilwe ukufuma %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Mwalikwata ukwaluka ukushasungilwe ukufuma %1$s.</string>
+    <string name="capture_draft_resume">Konkanyeni</string>
+    <string name="capture_draft_discard">Cipose</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Icikope %1$d pa %2$d</item>
+        <item quantity="other">Ifikope %1$d pa %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Lundeniko icikope %d panono.</item>
+        <item quantity="other">Lundeniko ifikope %d panono.</item>
+    </plurals>
+    <string name="capture_photo_take">Kopa icikope</string>
+    <string name="capture_photo_choose">Saleni ifikope</string>
+    <string name="capture_photo_description">Icikope %1$d</string>
+    <string name="capture_attachment_earlier">Ku ntanshi</string>
+    <string name="capture_attachment_later">Ku numa</string>
+    <string name="capture_attachment_remove">Fumyapo</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Ishiwi %1$d pa %2$d</item>
+        <item quantity="other">Amashiwi %1$d pa %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Lundeniko ishiwi %d panono.</item>
+        <item quantity="other">Lundeniko amashiwi %d panono.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ukufika ku %1$s ishiwi limo limo</string>
+    <string name="capture_audio_clip">Ishiwi %1$d, %2$s</string>
+    <string name="capture_audio_play">Lisha</string>
+    <string name="capture_audio_stop_playback">Leka</string>
+    <string name="capture_audio_record">Kopa ishiwi</string>
+    <string name="capture_audio_choose">Saleni amafaelo ya shiwi</string>
+    <string name="capture_audio_recording">Ilekopa %1$s</string>
+    <string name="capture_audio_stop_recording">Leka</string>
+    <string name="capture_media_processing">Ilebomba…</string>
+    <string name="capture_microphone_title">Maikrofoni</string>
+    <string name="capture_microphone_explanation">Pa kukopa amashiwi, iyi app ilefwaya ukubomfya maikrofoni. Ilekopa fye ilyo muleekopa ishiwi, kabili isunga amashiwi pa cipangilwa ici.</string>
+    <string name="capture_microphone_continue">Konkanyeni</string>
+    <string name="capture_microphone_off">Maikrofoni yaisalwa kuli iyi app, e ico tailekopa. Kuti mwaiswila mu fyakupanga fya app, nangu mulundeko amafaelo ya shiwi.</string>
+    <string name="capture_microphone_settings">Iswilenipo ifyakupanga</string>
+    <string name="capture_scan_take_picture">Kopa icikope</string>
+    <string name="capture_scan_choose_picture">Saleni icikope</string>
+    <string name="capture_scan_not_found">Takuli code yasangwa mu cikope. Moneni amano kabili esheni na kabili.</string>
+    <string name="capture_scan_several">Icikope cakwata ama-code ayengi. Kopeni code imo fye.</string>
+    <string name="capture_scan_unreadable">Ici cikope tacibelengwa.</string>
+    <string name="capture_photo_limit">Icilembwa calikwata kale ifikope ifingi ifyasuminishiwa.</string>
+    <string name="capture_photo_unreadable">Ici cikope tacibomfiwa.</string>
+    <string name="capture_audio_limit">Icilembwa calikwata kale amashiwi ayengi ayasuminishiwa.</string>
+    <string name="capture_audio_too_long">Ili shiwi lyalitali sana.</string>
+    <string name="capture_audio_unreadable">Ili faelo lya shiwi talibomfiwa.</string>
+    <string name="capture_audio_recording_failed">Ukukopa takwatendeke. Esheni na kabili.</string>
+    <string name="capture_audio_playback_failed">Ili shiwi talilishiwa.</string>
+</resources>

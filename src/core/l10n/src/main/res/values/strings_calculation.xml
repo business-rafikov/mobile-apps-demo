@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Instead of a calculation result, in the item form and in a cell of an exported file: the formula divides by zero. Max 40 characters. -->
+    <string name="calculation_error_division_by_zero">Division by zero</string>
+    <!-- Instead of a calculation result, in the item form and in a cell of an exported file: the result has too many digits. Max 40 characters. -->
+    <string name="calculation_error_overflow">Number too large</string>
+    <!-- Instead of a calculation result, in the item form and in a cell of an exported file: the entered values cannot be calculated. Max 40 characters. -->
+    <string name="calculation_error_invalid_input">Invalid input</string>
+    <!-- Note below the calculation results in the item form and at the end of every export file. Legally relevant. Max 80 characters. -->
+    <string name="calculation_verify_results">Verify results before official use.</string>
+</resources>

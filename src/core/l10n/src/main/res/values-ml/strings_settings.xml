@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">പൊതുവായവ</string>
+    <string name="settings_section_data">ഡാറ്റ</string>
+    <string name="settings_language">ആപ്പ് ഭാഷ</string>
+    <string name="settings_system_default">സിസ്റ്റം ഡിഫോൾട്ട്</string>
+    <string name="settings_region">മേഖലാ ഫോർമാറ്റ്</string>
+    <string name="settings_theme">തീം</string>
+    <string name="settings_theme_light">ഇളം</string>
+    <string name="settings_theme_dark">ഇരുണ്ട</string>
+    <string name="settings_currency_change">നേരത്തെ ചേർത്ത തുകകളുടെ സംഖ്യ മാറില്ല, പുതിയ കറൻസിയിൽ കാണിക്കുക മാത്രം ചെയ്യും.</string>
+    <string name="settings_icon_style">ഐക്കൺ ശൈലി</string>
+    <string name="settings_icon_multicolored">പല നിറങ്ങൾ</string>
+    <string name="settings_icon_black_white">കറുപ്പും വെളുപ്പും</string>
+    <string name="settings_export_format">ഡിഫോൾട്ട് ഫോർമാറ്റ്</string>
+    <string name="settings_export_delimiter">CSV വിഭജകം</string>
+    <string name="settings_delimiter_region">മേഖലയനുസരിച്ച്</string>
+    <string name="settings_delimiter_comma">അൽപവിരാമം (,)</string>
+    <string name="settings_delimiter_semicolon">അർധവിരാമം (;)</string>
+    <string name="settings_delimiter_tab">ടാബ്</string>
+    <string name="settings_export_language">കയറ്റുമതി ഭാഷ</string>
+    <string name="settings_same_as_app">ആപ്പിലേതുപോലെ</string>
+    <string name="settings_export_region">കയറ്റുമതി മേഖലാ ഫോർമാറ്റ്</string>
+    <string name="settings_export_machine">കമ്പ്യൂട്ടറുകൾക്ക് (ISO)</string>
+    <string name="settings_export_value_keys">മൂല്യ കോഡുകൾ ചേർക്കുക</string>
+    <string name="settings_export_recipient">ഡിഫോൾട്ട് ഇമെയിൽ സ്വീകർത്താവ്</string>
+    <string name="settings_export_subject">ഇമെയിൽ വിഷയം</string>
+    <string name="settings_export_notice">കയറ്റുമതിക്ക് മുമ്പ് സ്വകാര്യതാ അറിയിപ്പ് കാണിക്കുക</string>
+    <string name="settings_search_accents">തിരയൽ സ്വരചിഹ്നങ്ങൾ അവഗണിക്കും</string>
+</resources>

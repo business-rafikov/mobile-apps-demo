@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Imakuna</string>
+    <string name="home_section_tasks">Llamk\'aykuna</string>
+    <string name="home_section_contacts">Willanakuykuna</string>
+    <string name="home_section_groups">Huñukuna</string>
+    <string name="home_section_categories">Rakiykuna</string>
+    <string name="home_section_locations">Kitikuna</string>
+    <string name="home_section_settings">Ajustes</string>
+    <string name="home_action_new_item">Musuq ima</string>
+</resources>

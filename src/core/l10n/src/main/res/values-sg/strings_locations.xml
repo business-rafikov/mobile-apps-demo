@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ando ayeke ape</string>
+    <string name="locations_no_match">Ando oko ague oko na gingo ti mo ape.</string>
+    <string name="locations_new_title">Fini ndo</string>
+    <string name="locations_coordinates_label">Akoordone</string>
+    <string name="locations_coordinates_get">Mu akoordone</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Mbilimbili</string>
+    <string name="locations_accuracy_meters">Mbilimbili (m)</string>
+    <string name="locations_measured">Ngoi ti hakango ni</string>
+    <string name="locations_coordinates_explanation">Application ni ayeke diko ndo ti masini so juska na asegonde 30 na a bata ye so ayeke mbilimbili ahon.</string>
+    <string name="locations_precise">Mbilimbili</string>
+    <string name="locations_approximate">Ndulu</string>
+    <string name="locations_failed">A lingbi ti hinga ndo ni ape.</string>
+    <string name="locations_off">Localisation akanga na ndo ti masini so.</string>
+    <string name="locations_permission_off">Application ni alingbi ti sara kua na ndo ti masini so ape. Mo lingbi ti yeda na yâ ti lekengo ye.</string>
+    <string name="locations_item_choose">Soro ando</string>
+</resources>

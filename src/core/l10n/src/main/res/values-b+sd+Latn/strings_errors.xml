@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device ji storage bharji wai aahe. Kujh jai khali karyo ain biyhar koshish karyo.</string>
+    <string name="errors_save_failed">Save na thi saghyo. Biyhar koshish karyo.</string>
+    <string name="errors_settings_unreadable">Settings parhi natho saghjan. Biyhar koshish karyo.</string>
+    <string name="errors_settings_reset">Settings kharab thi wayun huyun ain reset kayun wayun aahin. Unhan khe jaanchyo.</string>
+</resources>

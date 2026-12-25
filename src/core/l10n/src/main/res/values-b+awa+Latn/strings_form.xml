@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">I sahi phone number naahin aay. Eka sudhaarau, ya ekar des chunau aur phaaltu ank hataavau.</string>
+    <string name="form_phone_country_choose">Des chunau</string>
+    <string name="form_phone_country_title">Number kai des</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Haal ma istemaal bhae</string>
+    <string name="form_phone_country_all">Sab des aur ilaaka</string>
+    <string name="form_error_required">Jaroori</string>
+    <string name="form_error_not_a_number">Number daarau.</string>
+    <string name="form_error_ambiguous_number">I number saaf naahin hai. Dashamlav ke liye %1$s lagaavau aur hajaar kai vibhaajak na lagaavau.</string>
+    <string name="form_error_format">Format sahi naahin hai.</string>
+    <string name="form_error_below_min">Kam se kam %1$s hoy ka chaahi.</string>
+    <string name="form_error_above_max">Jaada se jaada %1$s hoy ka chaahi.</string>
+    <string name="form_error_phone_characters">Bas ank, +, khaali jagah, dash aur bracket lagaavau.</string>
+    <string name="form_error_email">name@example.com jaisan email pata daarau.</string>
+    <string name="form_error_no_currency">Kaunau mudra tay naahin hai. Setting ma ek chunau.</string>
+    <string name="form_error_scan">I code kaam ma naahin aai sakat. Phir se padhau.</string>
+    <string name="form_error_value">I maan kaam ma naahin aai sakat. Phir se daarau.</string>
+    <string name="form_error_messenger_no_phone">I seva phone number se logan ka naahin khojat. Username daarau.</string>
+    <string name="form_error_messenger_username">I username ya ID i seva ke liye sahi naahin hai.</string>
+    <string name="form_error_messenger_link">I link i seva kai profile link naahin aay.</string>
+    <string name="form_error_messenger_workspace">Workspace kai naam okre pata se daarau (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger kai naam daarau (50 achchhar tak).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Kam se kam %d achchhar daarau.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Jaada se jaada %d achchhar lagaavau.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Jaada se jaada %d dashamlav ank lagaavau.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Kam se kam %d vikalp chunau.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Jaada se jaada %d vikalp chunau.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Tay naahin</string>
+    <string name="form_boolean_yes">Haan</string>
+    <string name="form_boolean_no">Naahin</string>
+    <string name="form_action_clear">Mitaavau</string>
+    <string name="form_time_title">Time chunau</string>
+    <string name="form_currency_title">Mudra</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Sadasya ID</string>
+    <string name="form_scan_none">Abahin kuchhu naahin padha ga</string>
+    <string name="form_scan_read">Photo se padhau</string>
+    <string name="form_scan_read_again">Phir se padhau</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

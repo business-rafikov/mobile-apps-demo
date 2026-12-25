@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kugawanya kwa sifuri</string>
+    <string name="calculation_error_overflow">Namba ni kubwa mno</string>
+    <string name="calculation_error_invalid_input">Taarifa si sahihi</string>
+    <string name="calculation_verify_results">Hakiki matokeo kabla ya matumizi rasmi.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Item</string>
+    <string name="home_section_tasks">Kaam</string>
+    <string name="home_section_contacts">Sampark</string>
+    <string name="home_section_groups">Jootho</string>
+    <string name="home_section_categories">Shreni</string>
+    <string name="home_section_locations">Sthal</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Navee item</string>
+</resources>

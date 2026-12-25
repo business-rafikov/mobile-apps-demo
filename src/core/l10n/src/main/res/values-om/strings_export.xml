@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Bifa</string>
+    <string name="export_file_summary">Cuunfaa</string>
+    <string name="export_file_created">Kan uumame</string>
+    <string name="export_count">Galmeewwan: %1$d</string>
+    <string name="export_format_xlsx">Waraqaa herregaa (XLSX)</string>
+    <string name="export_format_csv">Gabatee salphaa (CSV)</string>
+    <string name="export_format_txt">Barreeffama dubbifamu (TXT)</string>
+    <string name="export_include_photos">Suuraalee dabali</string>
+    <string name="export_include_audio">Kutaalee sagalee dabali</string>
+    <string name="export_state_protected">Faayiloonni jecha darbiitiin ni eegamu.</string>
+    <string name="export_state_unprotected">Faayiloonni hin eegaman. Namni faayilicha argate kamiyyuu dubbisuu danda\'a, tajaajila ergaa ykn imeelii dabalatee.</string>
+    <string name="export_password_label">Jecha darbii</string>
+    <string name="export_password_show">Jecha darbii agarsiisi</string>
+    <string name="export_password_hide">Jecha darbii dhoksi</string>
+    <string name="export_password_generate">Jecha darbii uumi</string>
+    <string name="export_password_too_short">Yoo xiqqaate qubee %1$d fayyadamaa.</string>
+    <string name="export_password_weak">Jecha darbii laafaa</string>
+    <string name="export_password_medium">Jecha darbii giddugaleessa</string>
+    <string name="export_password_strong">Jecha darbii cimaa</string>
+    <string name="export_password_guidance">Jecha darbii karaa faayilichaa irraa adda ta\'een ergaa. Namni fudhatu sagantaa faayiloota ZIP AESn icciteeffaman banu barbaada, kan akka 7-Zip, WinRAR ykn Keka.</string>
+    <string name="export_notice_title">Osoo hin baasin dura</string>
+    <string name="export_notice_body">• Faaylichi eegumsa appii kanaa keessaa ni ba\'a.\n• Eenyu akka fudhatuu fi akkamitti akka ergitan itti gaafatamummaan keessan.\n• Odeeffannoon dhuunfaa appii ergaa ykn imeeliin ergamu seera eegumsa odeeffannoo jala galuu danda\'a.</string>
+    <string name="export_notice_hide">Lammata hin agarsiisin</string>
+    <string name="export_create">Faayilii uumi</string>
+    <string name="export_phase_preparing">Qophaa\'aa jira…</string>
+    <string name="export_phase_records">Galmeewwan barreessaa jira…</string>
+    <string name="export_phase_attachments">Suuraa fi sagalee dabalaa jira…</string>
+    <string name="export_phase_finishing">Xumuraa jira…</string>
+    <string name="export_failed">Faaylichi uumamuu hin dandeenye. Irra deebi\'aa yaalaa.</string>
+    <string name="export_storage_full">Bakki gahaan hin jiru. Yoo xiqqaate %1$s duwwaa godhaatii irra deebi\'aa yaalaa.</string>
+    <string name="export_ready">Faaylichi qophaa\'eera.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

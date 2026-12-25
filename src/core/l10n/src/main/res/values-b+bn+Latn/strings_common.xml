@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Phire yaan</string>
+    <string name="common_busy">Kaaj chalachhe…</string>
+    <string name="common_busy_still_working">Ekhano kaaj chalachhe. Ete kichhutaa samay laagate paare.</string>
+    <string name="common_action_ok">Thik aachhe</string>
+    <string name="common_action_cancel">Baatil</string>
+    <string name="common_search_label">Khunjun</string>
+    <string name="common_search_nothing_found">Kichhu paaoyaa yaayani</string>
+    <string name="common_action_retry">Aabaar cheshtaa</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Natun jog korun</string>
+    <string name="common_action_delete">Muchhun</string>
+    <string name="common_action_done">Samaapta</string>
+    <string name="common_action_export">Raptaani</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Baatil hachchhe…</string>
+    <string name="common_progress_cancel_title">Ekhon thaamaben?</string>
+    <string name="common_progress_cancel_body">E parjanta jaa hayechhe taa baad jaabe.</string>
+    <string name="common_progress_cancel_confirm">Thaamaan</string>
+    <string name="common_progress_cancel_keep">Chaaliye jaan</string>
+</resources>

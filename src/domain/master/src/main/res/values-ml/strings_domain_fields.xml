@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">തലക്കെട്ട്</string>
+    <string name="domain_fields_description_label">വിവരണം</string>
+    <string name="domain_fields_rate_label">നിരക്ക്</string>
+    <string name="domain_fields_enabled_label">ഓണാണ്</string>
+    <string name="domain_fields_phone_label">ഫോൺ</string>
+    <string name="domain_fields_photos_label">ഫോട്ടോകൾ</string>
+    <string name="domain_fields_voice_notes_label">വോയ്സ് നോട്ടുകൾ</string>
+    <string name="domain_fields_reference_qr_label">റഫറൻസ് QR</string>
+    <string name="domain_fields_barcode_label">ബാർകോഡ്</string>
+</resources>

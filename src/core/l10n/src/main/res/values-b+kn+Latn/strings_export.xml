@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Phaarmyaat</string>
+    <string name="export_file_summary">Saaraansha</string>
+    <string name="export_file_created">Rachisiddu</string>
+    <string name="export_count">Daakhalegalu: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Sarala koshtaka (CSV)</string>
+    <string name="export_format_txt">Odabahudaada pathya (TXT)</string>
+    <string name="export_include_photos">Photogalannu serisi</string>
+    <string name="export_include_audio">Audio clipgalannu serisi</string>
+    <string name="export_state_protected">Filegalu passwordninda rakshitavaagiruttave.</string>
+    <string name="export_state_unprotected">Filegalu rakshitavaagiruvudilla. File padeda yaaraadaroo adannu odabahudu, sandesha athavaa email seve kooda.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password torisi</string>
+    <string name="export_password_hide">Password maremaadi</string>
+    <string name="export_password_generate">Password rachisi</string>
+    <string name="export_password_too_short">Kanishtha %1$d aksharagalannu balasi.</string>
+    <string name="export_password_weak">Durbala password</string>
+    <string name="export_password_medium">Madhyama password</string>
+    <string name="export_password_strong">Balavaada password</string>
+    <string name="export_password_guidance">Passwordannu filegintha bere maargadalli kaluhisi. Sveekarisuvavarige AESninda encrypt maadida ZIP filegalannu tereyuva program beku, udaaharanege 7-Zip, WinRAR athavaa Keka.</string>
+    <string name="export_notice_title">Raphtu maaduva munche</string>
+    <string name="export_notice_body">• File ee appna rakshaneyinda horage hoguttade.\n• Adannu yaaru padeyuttaare mattu neevu hege kaluhisutteeri embudakke neeve javaabdaararu.\n• Messenger athavaa email moolaka kaluhisida vaiyaktika maahitige data rakshanaa kaanoonu anvayisabahudu.</string>
+    <string name="export_notice_hide">Matte torisabedi</string>
+    <string name="export_create">File rachisi</string>
+    <string name="export_phase_preparing">Siddhavaaguttide…</string>
+    <string name="export_phase_records">Daakhalegalannu bareyalaaguttide…</string>
+    <string name="export_phase_attachments">Photo mattu audio clip serisalaaguttide…</string>
+    <string name="export_phase_finishing">Poornagolluttide…</string>
+    <string name="export_failed">File rachisalaagalilla. Matte prayatnisi.</string>
+    <string name="export_storage_full">Saakashtu jaaga illa. Kanishtha %1$s khaali maadi matte prayatnisi.</string>
+    <string name="export_ready">File siddhavaagide.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

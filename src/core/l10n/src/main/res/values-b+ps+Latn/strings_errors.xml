@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Da wasile storage daka da. Lag zay khali krai aw bya hatsa wakrai.</string>
+    <string name="errors_save_failed">Save na shu. Bya hatsa wakrai.</string>
+    <string name="errors_settings_unreadable">Settings na shi lwastal kedai. Bya hatsa wakrai.</string>
+    <string name="errors_settings_reset">Settings kharab shawi wu aw bya tanzim shwal. Wai gorai.</string>
+</resources>

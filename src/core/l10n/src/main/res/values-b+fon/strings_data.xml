@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Bló backup</string>
+    <string name="data_backup_content">Nǔ wiwlán, foto kpo gbe towe lɛ kpo bǐ ɖò backup ɔ mɛ, amɔ̌ paramɛtri ɖè ǎ.</string>
+    <string name="data_operation_running">Azɔ̌ ɖevo kpo ɖò yiyi wɛ. Nɔte kaka é ni fó.</string>
+    <string name="data_restore">Lɛ́ zé sín backup mɛ</string>
+    <string name="data_restore_choose">Sɔ́ backup sín failu</string>
+    <string name="data_restore_wrong_password">Password ɔ sɔgbe ǎ</string>
+    <string name="data_restore_not_backup">Failu elɔ gblé alǒ é nyí app elɔ sín backup ǎ.</string>
+    <string name="data_restore_newer">App ɔ sín version yɔyɔ̌ wɛ è zán dó bló backup elɔ. Jlǎ app ɔ ɖó jɛ nukɔn.</string>
+    <string name="data_restore_merge">Sɔ́ gɔ́ nǔ e ɖè lɛ é</string>
+    <string name="data_restore_merge_text">Enyi nǔ wiwlán ɖé ɖò we lɛ bǐ mɛ ɔ, è nɔ hɛn ee è ɖyɔ gudo ɔ é.</string>
+    <string name="data_restore_replace">Ɖyɔ nǔ e ɖè lɛ é</string>
+    <string name="data_restore_replace_text">È nɔ sú nǔ e ɖò app ɔ mɛ dìn lɛ é bǐ jɛ nukɔn.</string>
+    <string name="data_restore_done">È ko lɛ́ zé backup ɔ wá.</string>
+    <string name="data_restore_links">Mɛ e ma sɔ́ ɖò kancica xá telefɔnu mɛ tɔn ǎ lɛ é: %1$d</string>
+    <string name="data_retention_keep">Hɛn nǔ wiwlán lɛ nú</string>
+    <string name="data_retention_forever">Kaka sɔyi</string>
+    <string name="data_retention_custom">Azǎn nabí e a jló é</string>
+    <string name="data_retention_interval">Sú nǔ wiwlán e hwenu tɔn wá yi lɛ é</string>
+    <string name="data_interval_daily">Ayihɔngbe ayihɔngbe</string>
+    <string name="data_interval_weekly">Azǎn tɛnwe tɛnwe</string>
+    <string name="data_interval_biweekly">Aklunɔzángbla 2 2</string>
+    <string name="data_interval_monthly">Sun sun (azǎn 30)</string>
+    <string name="data_retention_tasks">Sú azɔ̌ e hwenu tɔn wá yi lɛ é</string>
+    <string name="data_retention_count">Nǔ wiwlán e è na sú dìn lɛ: %1$s</string>
+    <string name="data_retention_count_tasks">Azɔ̌ e è na sú dìn lɛ: %1$s</string>
+    <string name="data_retention_notice">Ðò tò gègě mɛ ɔ, takwɛ kpo akwɛ́lílɛ́n kpo sín sɛ́n lɛ byɔ ɖɔ è ni hɛn ajɔ̌ sín nǔ wiwlán lɛ nú xwè gègě. Hwi wɛ ɖó na xwedó ye.</string>
+    <string name="data_reminder">Backup sín flínflín</string>
+    <string name="data_reminder_off">È súɖó</string>
+    <string name="data_reminder_text">È ko bló backup ǎ sín hwenu ɖé ɖíe. Enyi mɔ̌ enɛ bú abǐ gblé ɔ, nǔ towe lɛ lɔ na bú.</string>
+    <string name="data_delete_all">Sú nǔ lɛ bǐ</string>
+    <string name="data_delete_all_text">È na sú nǔ e ɖò app elɔ mɛ lɛ bǐ kpo paramɛtri tɔn lɛ kpo sín mɔ̌ enɛ jí. Wema e a hɛn abǐ sɛ́dó lɛ na kpò.</string>
+    <string name="data_storage_alert">Nǔ hɛn fí ɔ́ ko ɖò gbigba jí: %1$s wɛ kpò. Enyi é nɔ yì mɔ̌ ɔ, é sixu vɔ zaan ɖé. Ɖe fí, alǒ bló backup bo sú nǔ wiwlán xóxó lɛ alǒ ɖe “%2$s” kpò.</string>
+    <string name="data_storage_settings">Nǔ hɛn fí sín paramɛtri</string>
+    <string name="data_settings_open">Nǔ lɛ sín paramɛtri</string>
+    <string name="data_storage_close">Sú</string>
+    <string name="data_damaged">Nǔ e ɖò app elɔ mɛ lɛ gblé. È sú nǔ ɖě ǎ.</string>
+</resources>

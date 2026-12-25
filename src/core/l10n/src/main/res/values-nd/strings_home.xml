@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Izinto</string>
+    <string name="home_section_tasks">Imisebenzi</string>
+    <string name="home_section_contacts">Abaxhumana labo</string>
+    <string name="home_section_groups">Amaqembu</string>
+    <string name="home_section_categories">Imihlobo</string>
+    <string name="home_section_locations">Izindawo</string>
+    <string name="home_section_settings">Amasethingi</string>
+    <string name="home_action_new_item">Into entsha</string>
+</resources>

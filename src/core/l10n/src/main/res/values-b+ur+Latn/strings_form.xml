@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Yeh durust phone number nahin hai. Ise theek karein, ya iska mulk chunein aur faltu hindse hata dein.</string>
+    <string name="form_phone_country_choose">Mulk chunein</string>
+    <string name="form_phone_country_title">Number ka mulk</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Haal hi mein istemal kiye gaye</string>
+    <string name="form_phone_country_all">Tamam mumalik aur ilaqe</string>
+    <string name="form_error_required">Zaroori</string>
+    <string name="form_error_not_a_number">Koi adad darj karein.</string>
+    <string name="form_error_ambiguous_number">Yeh adad saaf nahin hai. Aashariya ke liye %1$s istemal karein aur hazaar ke separator na lagayein.</string>
+    <string name="form_error_format">Format durust nahin hai.</string>
+    <string name="form_error_below_min">Kam az kam %1$s hona chahiye.</string>
+    <string name="form_error_above_max">Zyada se zyada %1$s hona chahiye.</string>
+    <string name="form_error_phone_characters">Sirf hindse, +, space, dash aur bracket istemal karein.</string>
+    <string name="form_error_email">name@example.com jaisa email pata darj karein.</string>
+    <string name="form_error_no_currency">Koi currency set nahin hai. Settings mein ek currency chunein.</string>
+    <string name="form_error_scan">Yeh code istemal nahin kiya ja sakta. Ise phir se padhein.</string>
+    <string name="form_error_value">Yeh qadar istemal nahin kiya ja sakta. Ise phir se darj karein.</string>
+    <string name="form_error_messenger_no_phone">Yeh service logon ko phone number se nahin dhoondti. Username darj karein.</string>
+    <string name="form_error_messenger_username">Yeh username ya ID is service ke liye durust nahin hai.</string>
+    <string name="form_error_messenger_link">Yeh link is service ki profile ka link nahin hai.</string>
+    <string name="form_error_messenger_workspace">Workspace ka naam uske pate se darj karein (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger ka naam darj karein (zyada se zyada 50 huroof).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kam az kam %d huroof darj karein.</item>
+        <item quantity="other">Kam az kam %d huroof darj karein.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Zyada se zyada %d huroof istemal karein.</item>
+        <item quantity="other">Zyada se zyada %d huroof istemal karein.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Aashariya ke baad zyada se zyada %d hindse istemal karein.</item>
+        <item quantity="other">Aashariya ke baad zyada se zyada %d hindse istemal karein.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kam az kam %d option chunein.</item>
+        <item quantity="other">Kam az kam %d option chunein.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Zyada se zyada %d option chunein.</item>
+        <item quantity="other">Zyada se zyada %d option chunein.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set nahin</string>
+    <string name="form_boolean_yes">Haan</string>
+    <string name="form_boolean_no">Nahin</string>
+    <string name="form_action_clear">Saaf karein</string>
+    <string name="form_time_title">Waqt chunein</string>
+    <string name="form_currency_title">Currency</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Abhi kuchh nahin padha gaya</string>
+    <string name="form_scan_read">Photo se padhein</string>
+    <string name="form_scan_read_again">Phir se padhein</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photos</string>
+    <string name="form_clips_label">Audio clips</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">இன்னும் பணிகள் இல்லை</string>
+    <string name="tasks_empty_body">நீங்கள் சேர்க்கும் பணிகள் இங்கே தோன்றும்.</string>
+    <string name="tasks_no_match">உங்கள் வடிகட்டிக்குப் பொருந்தும் பணிகள் இல்லை.</string>
+    <string name="tasks_new_title">புதிய பணி</string>
+    <string name="tasks_show_done">முடிந்த பணிகளைக் காட்டு</string>
+    <string name="tasks_description_label">விளக்கம்</string>
+    <string name="tasks_details_label">விவரங்கள்</string>
+    <string name="tasks_severity_label">தீவிரம்</string>
+    <string name="tasks_severity_standard">சாதாரணம்</string>
+    <string name="tasks_severity_important">முக்கியம்</string>
+    <string name="tasks_severity_critical">மிக முக்கியம்</string>
+    <string name="tasks_type_task">பணி</string>
+    <string name="tasks_type_issue">சிக்கல்</string>
+    <string name="tasks_deadline_label">காலக்கெடு</string>
+    <string name="tasks_cost_label">செலவு</string>
+    <string name="tasks_done_label">முடிந்தது</string>
+    <string name="tasks_assignee_label">பொறுப்பாளர்</string>
+    <string name="tasks_assignee_choose">பொறுப்பாளரைத் தேர்வுசெய்</string>
+    <string name="tasks_item_choose">பணிகளைத் தேர்வுசெய்</string>
+</resources>

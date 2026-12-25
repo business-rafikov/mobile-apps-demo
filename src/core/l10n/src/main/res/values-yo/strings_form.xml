@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nọ́mbà fóònù kò tọ́. Ṣàtúnṣe rẹ̀, tàbí yan orílẹ̀-èdè rẹ̀ kí o sì yọ àwọn nọ́mbà tó pọ̀ jù kúrò.</string>
+    <string name="form_phone_country_choose">Yan orílẹ̀-èdè</string>
+    <string name="form_phone_country_title">Orílẹ̀-èdè nọ́mbà náà</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Tí a lò láìpẹ́</string>
+    <string name="form_phone_country_all">Gbogbo orílẹ̀-èdè àti agbègbè</string>
+    <string name="form_error_required">Ó pọndandan</string>
+    <string name="form_error_not_a_number">Tẹ nọ́mbà kan.</string>
+    <string name="form_error_ambiguous_number">Nọ́mbà yìí kò ṣe kedere. Lo %1$s fún ìdá, má sì lo àmì ìpínyà ẹgbẹ̀rún.</string>
+    <string name="form_error_format">Ìlànà kò tọ́.</string>
+    <string name="form_error_below_min">Ó gbọ́dọ̀ jẹ́ %1$s ó kéré tán.</string>
+    <string name="form_error_above_max">Ó gbọ́dọ̀ jẹ́ %1$s ó pọ̀ jù.</string>
+    <string name="form_error_phone_characters">Lo nọ́mbà, +, àlàfo, àmì ìdákọ àti àkámọ́ nìkan.</string>
+    <string name="form_error_email">Tẹ àdírẹ́sì ímeèlì bíi oruko@example.com.</string>
+    <string name="form_error_no_currency">A kò tíì ṣètò owó kankan. Yan ọ̀kan nínú Ètò.</string>
+    <string name="form_error_scan">A kò lè lo kóòdù yìí. Tún un kà.</string>
+    <string name="form_error_value">A kò lè lo iye yìí. Tún un tẹ̀.</string>
+    <string name="form_error_messenger_no_phone">Iṣẹ́ yìí kì í wá ènìyàn pẹ̀lú nọ́mbà fóònù. Tẹ orúkọ olùmúlò.</string>
+    <string name="form_error_messenger_username">Orúkọ olùmúlò tàbí ID yìí kò tọ́ fún iṣẹ́ yìí.</string>
+    <string name="form_error_messenger_link">Ìjápọ̀ yìí kì í ṣe ìjápọ̀ profaili iṣẹ́ yìí.</string>
+    <string name="form_error_messenger_workspace">Tẹ orúkọ workspace láti inú àdírẹ́sì rẹ̀ (oruko.slack.com).</string>
+    <string name="form_error_messenger_name">Tẹ orúkọ ohun èlò ìfiránṣẹ́ (títí dé lẹ́tà 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Tẹ lẹ́tà %d ó kéré tán.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Lo lẹ́tà %d ó pọ̀ jù.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Lo nọ́mbà %d ó pọ̀ jù lẹ́yìn àmì ìdá.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Yan àṣàyàn %d ó kéré tán.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Yan àṣàyàn %d ó pọ̀ jù.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">A kò ṣètò rẹ̀</string>
+    <string name="form_boolean_yes">Bẹ́ẹ̀ ni</string>
+    <string name="form_boolean_no">Bẹ́ẹ̀ kọ́</string>
+    <string name="form_action_clear">Pa rẹ́</string>
+    <string name="form_time_title">Yan àkókò</string>
+    <string name="form_currency_title">Owó</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nọ́mbà fóònù</string>
+    <string name="form_messenger_kind_username">Orúkọ olùmúlò</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Ohun èlò ìfiránṣẹ́</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ọmọ ẹgbẹ́</string>
+    <string name="form_scan_none">A kò tíì ka nǹkan kan</string>
+    <string name="form_scan_read">Kà láti inú àwòrán</string>
+    <string name="form_scan_read_again">Tún kà</string>
+    <string name="form_scan_format">Ìlànà: %1$s</string>
+    <string name="form_photos_label">Fọ́tò</string>
+    <string name="form_clips_label">Ohùn</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Xicpepena motlahtol</string>
+    <string name="onboarding_continue">Xictoqui</string>
+    <string name="onboarding_adult_title">¿Ticpia 18 xihuitl noso achi?</string>
+    <string name="onboarding_adult_body">Inin aplicación zan inic huehuetque. Xiquito tla ticpia 18 xihuitl noso achi.</string>
+    <string name="onboarding_adult_yes">Quema, nicpia 18 noso achi</string>
+    <string name="onboarding_adult_no">Amo</string>
+    <string name="onboarding_not_adult_title">Zan inic huehuetque</string>
+    <string name="onboarding_not_adult_body">Monequi ticpias 18 xihuitl noso achi inic tictequipanoz inin aplicación.</string>
+    <string name="onboarding_close_app">Xictzaqua aplicación</string>
+    <string name="onboarding_terms_title">Tlanahuatilli ihuan ichtacayotl</string>
+    <string name="onboarding_terms_body">Xictlapo ihuan xicpohua cecen amatl tlen tlatzintlan. Ihcuac tiquitzinilia Xicseli, ticceliz Tlanahuatilli tlen tlatequipanolistli ihuan tiquihtoz otiquipouh Tlanahuatilli tlen ichtacayotl.</string>
+    <string name="onboarding_terms_updated_title">Yancuic tlanahuatilli</string>
+    <string name="onboarding_terms_updated_body">Toamauh tlen tlanahuatilli omopatlac. Xictlapo ihuan xicpohua cecen amatl tlen tlatzintlan, satepan xiquitzinilia Xicseli inic tictoquis tictequipanoz aplicación.</string>
+    <string name="onboarding_terms_opened">Motlapo</string>
+    <string name="onboarding_terms_not_opened">Ayamo motlapo</string>
+    <string name="onboarding_terms_open_hint">Xictlapo cecen amatl inic hueli Xicseli.</string>
+    <string name="onboarding_terms_accept">Xicseli</string>
+    <string name="onboarding_encryption_title">Motlamachiliz ihuan cifrado</string>
+    <string name="onboarding_encryption_body">Ipan peuhcayotl, motlamachiliz mopia amo cifrado ipan inin aparato. Tla tiquinequi cifrado, xictlapo achtopa ticalaquis tlamachilli tlen ichtacatl: tlamachilli tlen ce hueltlen mopix amo cifrado amo hueli moixpolos cualli itech itlapialoyan aparato satepan.</string>
+    <string name="onboarding_encryption_turn_on">Xictlapo cifrado</string>
+    <string name="onboarding_encryption_not_now">Amo axcan</string>
+    <string name="onboarding_region_title">Altepetl ihuan tomin</string>
+    <string name="onboarding_region_body">Moaltepeuh quinextia quenin mottazqueh tlapohualli, tonalli ihuan telefono tlapohualli. In tomin motequiuhtia ipan nochi tlaxtlahuilli ipan app.</string>
+    <string name="onboarding_region_country_label">Altepetl</string>
+    <string name="onboarding_region_currency_choose">Xicpepena tomin</string>
+</resources>

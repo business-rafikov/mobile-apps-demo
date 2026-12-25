@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Morago</string>
+    <string name="common_busy">E a šoma…</string>
+    <string name="common_busy_still_working">E sa šoma. Se se ka tšea nakwana.</string>
+    <string name="common_action_ok">Go lokile</string>
+    <string name="common_action_cancel">Khansela</string>
+    <string name="common_search_label">Nyaka</string>
+    <string name="common_search_nothing_found">Ga go selo se se hweditšwego</string>
+    <string name="common_action_retry">Leka gape</string>
+    <string name="common_action_home">Gae</string>
+    <string name="common_action_filter">Sefa</string>
+    <string name="common_action_add_new">Oketša se seswa</string>
+    <string name="common_action_delete">Phumola</string>
+    <string name="common_action_done">Go felile</string>
+    <string name="common_action_export">Ntšha</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">E a khansela…</string>
+    <string name="common_progress_cancel_title">E emišwe bjale?</string>
+    <string name="common_progress_cancel_body">Tšeo di šetšego di dirilwe di tla lahlwa.</string>
+    <string name="common_progress_cancel_confirm">Emiša</string>
+    <string name="common_progress_cancel_keep">Tšwela pele</string>
+</resources>

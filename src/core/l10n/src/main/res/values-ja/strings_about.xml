@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code は DENSO WAVE INCORPORATED の登録商標です。</string>
+    <string name="about_legal_terms">利用規約</string>
+    <string name="about_legal_privacy">プライバシーポリシー</string>
+    <string name="about_legal_addendum">追加規約</string>
+    <string name="about_title">アプリについて</string>
+    <string name="about_contacts">開発者の連絡先</string>
+    <string name="about_contacts_subject">%1$sに関する質問</string>
+    <string name="about_contacts_hint">メッセージは選択したアプリで送信され、そのアプリのプライバシーポリシーが適用されます。他の人の個人データは送信しないでください。</string>
+    <string name="about_open_failed">これを開けるアプリがありません。</string>
+    <string name="about_copy">コピー</string>
+    <string name="about_version">アプリのバージョン</string>
+    <string name="about_copyright">© %1$s %2$s. 無断転載を禁じます。</string>
+    <string name="about_licences">オープンソース ライセンス</string>
+    <string name="about_diagnostics_send">診断情報を送信</string>
+    <string name="about_diagnostics_clear">診断ログを消去</string>
+    <string name="about_diagnostics_preview">送信される内容はこれがすべてです。</string>
+    <string name="about_diagnostics_empty">ログは空です。</string>
+</resources>

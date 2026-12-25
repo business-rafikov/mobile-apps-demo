@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">انگت ہچ کیٹیگری نیست</string>
+    <string name="categories_empty_body">شمئے گیش کتگیں کیٹیگری اِدا پیش داریت. ہر کیٹیگریا گوں کسانیں کیٹیگری بوت کنت.</string>
+    <string name="categories_no_match">شمئے شوہاز ءَ گوں ہچ کیٹیگری ہمگرنچ نہ انت.</string>
+    <string name="categories_new_title">نوکیں کیٹیگری</string>
+    <string name="categories_name_label">نام</string>
+    <string name="categories_parent_label">مستریں کیٹیگری</string>
+    <string name="categories_parent_none">ہچ (برزی دَرجہ)</string>
+    <string name="categories_parent_locked">اے کیٹیگریا کسانیں کیٹیگری ہست، پمیشکا برزی دَرجہ ءَ مانیت.</string>
+    <string name="categories_unsaved_body">اے کیٹیگری ءِ تہا شمئے بدلی انگت سیو نہ بوتگ انت. اگاں نوں در بئیت، گار بنت.</string>
+    <string name="categories_save_failed">کیٹیگری سیو کنگ نہ بوت. پدا جہد بکنیت.</string>
+    <string name="categories_missing">اے کیٹیگری نوں نیست.</string>
+    <string name="categories_delete_title">اے کیٹیگری گار بہ بیت؟</string>
+    <string name="categories_delete_body">آئی ءِ کسانیں کیٹیگری ہم گار بنت. ریکارڈ مانیت؛ آ بس اے کیٹیگریاں بیگار کننت. اے پدا گردینگ نہ بیت.</string>
+    <string name="categories_delete_subcategories">کسانیں کیٹیگری: %1$d</string>
+    <string name="categories_delete_items">لنک بوتگیں ریکارڈ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ہچ کیٹیگری نیست</string>
+    <string name="categories_item_choose">کیٹیگری گچین بکنیت</string>
+</resources>

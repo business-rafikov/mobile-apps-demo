@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">སྤྱིར་བཏང་།</string>
+    <string name="settings_section_data">གཞི་གྲངས།</string>
+    <string name="settings_language">ཉེར་སྤྱོད་ཀྱི་སྐད་ཡིག</string>
+    <string name="settings_system_default">མ་ལག་གི་སྔོན་སྒྲིག</string>
+    <string name="settings_region">ས་ཁུལ་གྱི་རྣམ་གཞག</string>
+    <string name="settings_theme">བརྗོད་གཞི།</string>
+    <string name="settings_theme_light">དཀར་པོ།</string>
+    <string name="settings_theme_dark">ནག་པོ།</string>
+    <string name="settings_currency_change">བླུགས་ཟིན་པའི་དངུལ་གྲངས་མི་འགྱུར། དངུལ་ལོར་གསར་པའི་ནང་མངོན་པ་ཙམ་ཡིན།</string>
+    <string name="settings_icon_style">རིས་རྟགས་ཀྱི་བཟོ་ལྟ།</string>
+    <string name="settings_icon_multicolored">ཚོན་མདོག་སྣ་མང་།</string>
+    <string name="settings_icon_black_white">དཀར་ནག</string>
+    <string name="settings_export_format">སྔོན་སྒྲིག་རྣམ་གཞག</string>
+    <string name="settings_export_delimiter">CSV བར་རྟགས།</string>
+    <string name="settings_delimiter_region">ས་ཁུལ་ལྟར།</string>
+    <string name="settings_delimiter_comma">བར་རྟགས། (,)</string>
+    <string name="settings_delimiter_semicolon">ཕྱེད་རྟགས། (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">ཕྱིར་འདོན་སྐད་ཡིག</string>
+    <string name="settings_same_as_app">ཉེར་སྤྱོད་དང་གཅིག་པ།</string>
+    <string name="settings_export_region">ཕྱིར་འདོན་ས་ཁུལ་རྣམ་གཞག</string>
+    <string name="settings_export_machine">གློག་ཀླད་ཀྱི་ཆེད། (ISO)</string>
+    <string name="settings_export_value_keys">རིན་ཐང་ཨང་རྟགས་ཚུད་པ།</string>
+    <string name="settings_export_recipient">གློག་འཕྲིན་སྔོན་སྒྲིག་ལེན་མཁན།</string>
+    <string name="settings_export_subject">གློག་འཕྲིན་བརྗོད་གཞི།</string>
+    <string name="settings_export_notice">ཕྱིར་འདོན་མ་བྱས་གོང་སྒེར་གསང་བརྡ་ཐོ་སྟོན།</string>
+    <string name="settings_search_accents">འཚོལ་སྐབས་སྒྲ་རྟགས་སྣང་མེད་གཏོང་།</string>
+</resources>

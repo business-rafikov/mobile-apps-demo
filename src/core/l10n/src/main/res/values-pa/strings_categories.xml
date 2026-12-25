@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ਹਾਲੇ ਕੋਈ ਸ਼੍ਰੇਣੀ ਨਹੀਂ</string>
+    <string name="categories_empty_body">ਤੁਹਾਡੀਆਂ ਜੋੜੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਇੱਥੇ ਦਿਖਣਗੀਆਂ। ਹਰ ਸ਼੍ਰੇਣੀ ਦੀਆਂ ਉਪ-ਸ਼੍ਰੇਣੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।</string>
+    <string name="categories_no_match">ਤੁਹਾਡੀ ਖੋਜ ਨਾਲ ਕੋਈ ਸ਼੍ਰੇਣੀ ਨਹੀਂ ਮਿਲਦੀ।</string>
+    <string name="categories_new_title">ਨਵੀਂ ਸ਼੍ਰੇਣੀ</string>
+    <string name="categories_name_label">ਨਾਮ</string>
+    <string name="categories_parent_label">ਮੂਲ ਸ਼੍ਰੇਣੀ</string>
+    <string name="categories_parent_none">ਕੋਈ ਨਹੀਂ (ਸਭ ਤੋਂ ਉੱਪਰ)</string>
+    <string name="categories_parent_locked">ਇਸ ਸ਼੍ਰੇਣੀ ਦੀਆਂ ਉਪ-ਸ਼੍ਰੇਣੀਆਂ ਹਨ, ਇਸ ਲਈ ਇਹ ਸਭ ਤੋਂ ਉੱਪਰ ਰਹਿੰਦੀ ਹੈ।</string>
+    <string name="categories_unsaved_body">ਇਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਤੁਹਾਡੀਆਂ ਤਬਦੀਲੀਆਂ ਹਾਲੇ ਸੇਵ ਨਹੀਂ ਹੋਈਆਂ। ਜੇ ਤੁਸੀਂ ਹੁਣੇ ਚਲੇ ਗਏ, ਤਾਂ ਇਹ ਗੁੰਮ ਜਾਣਗੀਆਂ।</string>
+    <string name="categories_save_failed">ਸ਼੍ਰੇਣੀ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="categories_missing">ਇਹ ਸ਼੍ਰੇਣੀ ਹੁਣ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।</string>
+    <string name="categories_delete_title">ਕੀ ਇਹ ਸ਼੍ਰੇਣੀ ਮਿਟਾਉਣੀ ਹੈ?</string>
+    <string name="categories_delete_body">ਇਸ ਦੀਆਂ ਉਪ-ਸ਼੍ਰੇਣੀਆਂ ਵੀ ਮਿਟ ਜਾਣਗੀਆਂ। ਰਿਕਾਰਡ ਬਣੇ ਰਹਿਣਗੇ; ਉਨ੍ਹਾਂ ਤੋਂ ਬੱਸ ਇਹ ਸ਼੍ਰੇਣੀਆਂ ਹਟ ਜਾਣਗੀਆਂ। ਇਹ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।</string>
+    <string name="categories_delete_subcategories">ਉਪ-ਸ਼੍ਰੇਣੀਆਂ: %1$d</string>
+    <string name="categories_delete_items">ਜੁੜੇ ਰਿਕਾਰਡ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ਕੋਈ ਸ਼੍ਰੇਣੀ ਨਹੀਂ</string>
+    <string name="categories_item_choose">ਸ਼੍ਰੇਣੀਆਂ ਚੁਣੋ</string>
+</resources>

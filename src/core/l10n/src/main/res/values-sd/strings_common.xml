@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">واپس</string>
+    <string name="common_busy">ڪم ٿي رهيو آهي…</string>
+    <string name="common_busy_still_working">اڃا ڪم ٿي رهيو آهي. هن ۾ ٿورو وقت لڳي سگهي ٿو.</string>
+    <string name="common_action_ok">ٺيڪ آهي</string>
+    <string name="common_action_cancel">منسوخ ڪريو</string>
+    <string name="common_search_label">ڳوليو</string>
+    <string name="common_search_nothing_found">ڪجهه به نه مليو</string>
+    <string name="common_action_retry">ٻيهر ڪوشش ڪريو</string>
+    <string name="common_action_home">گهر</string>
+    <string name="common_action_filter">فلٽر</string>
+    <string name="common_action_add_new">نئون شامل ڪريو</string>
+    <string name="common_action_delete">ڊاهيو</string>
+    <string name="common_action_done">ٿي ويو</string>
+    <string name="common_action_export">برآمد</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">منسوخ ٿي رهيو آهي…</string>
+    <string name="common_progress_cancel_title">هاڻي روڪجي؟</string>
+    <string name="common_progress_cancel_body">هاڻي تائين ڪيل ڪم هٽايو ويندو.</string>
+    <string name="common_progress_cancel_confirm">روڪيو</string>
+    <string name="common_progress_cancel_keep">جاري رکو</string>
+</resources>

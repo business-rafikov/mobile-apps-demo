@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">设备存储空间已满。请释放一些空间后重试。</string>
+    <string name="errors_save_failed">保存失败。请重试。</string>
+    <string name="errors_settings_unreadable">无法读取设置。请重试。</string>
+    <string name="errors_settings_reset">设置已损坏并已重置。请检查设置。</string>
+</resources>

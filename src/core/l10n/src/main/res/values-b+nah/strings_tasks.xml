@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ayamo onca tequitl</string>
+    <string name="tasks_empty_body">Nican nesiz tequitl tlen ticcentiliz.</string>
+    <string name="tasks_no_match">Amo onca tequitl tlen quinamiqui motlatemoliz.</string>
+    <string name="tasks_new_title">Yancuic tequitl</string>
+    <string name="tasks_show_done">Xicnexti tequitl tlen yotlanqui</string>
+    <string name="tasks_description_label">Tlanextiliztli</string>
+    <string name="tasks_details_label">Occequi tlahtolli</string>
+    <string name="tasks_severity_label">Ipatiuh</string>
+    <string name="tasks_severity_standard">Mochipa</string>
+    <string name="tasks_severity_important">Ipatiuhtic</string>
+    <string name="tasks_severity_critical">Huel ipatiuhtic</string>
+    <string name="tasks_type_task">Tequitl</string>
+    <string name="tasks_type_issue">Cuezolli</string>
+    <string name="tasks_deadline_label">Tlamiliztonalli</string>
+    <string name="tasks_cost_label">Tlaxtlahuilli</string>
+    <string name="tasks_done_label">Yotlanqui</string>
+    <string name="tasks_assignee_label">Tequitini</string>
+    <string name="tasks_assignee_choose">Xicpehpena tequitini</string>
+    <string name="tasks_item_choose">Xiquinpepena tequitl</string>
+</resources>

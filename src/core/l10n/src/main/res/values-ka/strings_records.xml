@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ჯერ ჩანაწერები არ არის</string>
+    <string name="records_empty_body_add">თქვენ მიერ დამატებული ჩანაწერები აქ გამოჩნდება.</string>
+    <string name="records_load_failed">ჩანაწერების ჩატვირთვა ვერ მოხერხდა.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">დალაგება: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ნებისმიერი</string>
+    <string name="records_no_match">თქვენს ძიებას ან ფილტრებს არცერთი ჩანაწერი არ შეესაბამება.</string>
+    <string name="records_clear_search_and_filters">ძიების და ფილტრების გასუფთავება</string>
+    <string name="records_delete_title">წაიშალოს ეს ჩანაწერი?</string>
+    <string name="records_delete_body">წაიშლება მისი ფოტოები, აუდიოჩანაწერები, კავშირები და შეუნახავი ცვლილებებიც. ამის გაუქმება შეუძლებელია.</string>
+    <string name="records_delete_photos">ფოტოები: %1$d</string>
+    <string name="records_delete_clips">აუდიოჩანაწერები: %1$d</string>
+    <string name="records_delete_many_title">წაიშალოს არჩეული ჩანაწერები?</string>
+    <string name="records_delete_many_body">წაიშლება მათი ფოტოები, აუდიოჩანაწერები, კავშირები და შეუნახავი ცვლილებებიც. ამის გაუქმება შეუძლებელია.</string>
+    <string name="records_selected_count">არჩეული: %1$d</string>
+    <string name="records_select_all">ყველას არჩევა</string>
+    <string name="records_delete_failed">წაშლა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="records_missing">ეს ჩანაწერი აღარ არსებობს.</string>
+    <string name="records_item_none">ჩანაწერები არ არის</string>
+    <string name="records_item_choose">ჩანაწერების არჩევა</string>
+    <string name="records_filter_more">სხვა ფილტრები</string>
+    <string name="records_filter_form_body">აჩვენებს ჩანაწერებს, რომლებიც ემთხვევა მინიმუმ ერთ არჩევანს თქვენ მიერ გამოყენებულ თითოეულ ჯგუფში. კატეგორია მოიცავს თავის ქვეკატეგორიებს.</string>
+    <string name="records_filter_task_types">დავალების ტიპები</string>
+    <string name="records_filter_apply">ჩანაწერების ჩვენება</string>
+</resources>

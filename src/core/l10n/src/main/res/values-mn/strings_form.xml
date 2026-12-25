@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Утасны дугаар буруу байна. Засна уу, эсвэл улсаа сонгоод илүү цифрийг хасна уу.</string>
+    <string name="form_phone_country_choose">Улс сонгох</string>
+    <string name="form_phone_country_title">Дугаарын улс</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Саяхан ашигласан</string>
+    <string name="form_phone_country_all">Бүх улс, бүс нутаг</string>
+    <string name="form_error_required">Заавал</string>
+    <string name="form_error_not_a_number">Тоо оруулна уу.</string>
+    <string name="form_error_ambiguous_number">Энэ тоо тодорхойгүй байна. Аравтын бутархайд %1$s ашиглаж, мянгатын тусгаарлагч бүү хэрэглэ.</string>
+    <string name="form_error_format">Формат буруу байна.</string>
+    <string name="form_error_below_min">Хамгийн багадаа %1$s байх ёстой.</string>
+    <string name="form_error_above_max">Хамгийн ихдээ %1$s байх ёстой.</string>
+    <string name="form_error_phone_characters">Зөвхөн цифр, +, зай, зураас, хаалт ашиглана уу.</string>
+    <string name="form_error_email">name@example.com гэх мэт имэйл хаяг оруулна уу.</string>
+    <string name="form_error_no_currency">Валют тохируулаагүй байна. Тохиргоонд нэгийг сонгоно уу.</string>
+    <string name="form_error_scan">Энэ кодыг ашиглах боломжгүй. Дахин уншина уу.</string>
+    <string name="form_error_value">Энэ утгыг ашиглах боломжгүй. Дахин оруулна уу.</string>
+    <string name="form_error_messenger_no_phone">Энэ үйлчилгээ хүмүүсийг утасны дугаараар хайдаггүй. Хэрэглэгчийн нэр оруулна уу.</string>
+    <string name="form_error_messenger_username">Энэ хэрэглэгчийн нэр эсвэл ID энэ үйлчилгээнд хүчингүй.</string>
+    <string name="form_error_messenger_link">Энэ холбоос энэ үйлчилгээний профайлын холбоос биш.</string>
+    <string name="form_error_messenger_workspace">Ажлын орчны нэрийг хаягаас нь оруулна уу (name.slack.com).</string>
+    <string name="form_error_messenger_name">Мессенжерийн нэрийг оруулна уу (50 тэмдэгт хүртэл).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Дор хаяж %d тэмдэгт оруулна уу.</item>
+        <item quantity="other">Дор хаяж %d тэмдэгт оруулна уу.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Хамгийн ихдээ %d тэмдэгт ашиглана уу.</item>
+        <item quantity="other">Хамгийн ихдээ %d тэмдэгт ашиглана уу.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Аравтын бутархайн хойно хамгийн ихдээ %d орон ашиглана уу.</item>
+        <item quantity="other">Аравтын бутархайн хойно хамгийн ихдээ %d орон ашиглана уу.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Дор хаяж %d сонголт хийнэ үү.</item>
+        <item quantity="other">Дор хаяж %d сонголт хийнэ үү.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Хамгийн ихдээ %d сонголт хийнэ үү.</item>
+        <item quantity="other">Хамгийн ихдээ %d сонголт хийнэ үү.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Тохируулаагүй</string>
+    <string name="form_boolean_yes">Тийм</string>
+    <string name="form_boolean_no">Үгүй</string>
+    <string name="form_action_clear">Арилгах</string>
+    <string name="form_time_title">Цаг сонгох</string>
+    <string name="form_currency_title">Валют</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Утасны дугаар</string>
+    <string name="form_messenger_kind_username">Хэрэглэгчийн нэр</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Мессенжер</string>
+    <string name="form_messenger_workspace_label">Ажлын орчин</string>
+    <string name="form_messenger_member_id_label">Гишүүний ID</string>
+    <string name="form_scan_none">Одоогоор юу ч уншаагүй</string>
+    <string name="form_scan_read">Зургаас унших</string>
+    <string name="form_scan_read_again">Дахин унших</string>
+    <string name="form_scan_format">Формат: %1$s</string>
+    <string name="form_photos_label">Зураг</string>
+    <string name="form_clips_label">Аудио клип</string>
+</resources>

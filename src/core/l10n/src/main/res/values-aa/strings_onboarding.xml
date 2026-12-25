@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Ku af dooris</string>
+    <string name="onboarding_continue">Sugtam</string>
+    <string name="onboarding_adult_title">18 liggida liyo wee tayyib?</string>
+    <string name="onboarding_adult_body">Ta app nabsitteh bicta. 18 liggida wee tayyib litoom nabbax.</string>
+    <string name="onboarding_adult_yes">Yeey, 18 liggida liyo</string>
+    <string name="onboarding_adult_no">Maleey</string>
+    <string name="onboarding_not_adult_title">Nabsitte bicta</string>
+    <string name="onboarding_not_adult_body">Ta app taamitam 18 liggida wee tayyib litam faxximta.</string>
+    <string name="onboarding_close_app">App cuf</string>
+    <string name="onboarding_terms_title">Sharci kee qellisso</string>
+    <string name="onboarding_terms_body">Garbal tan maktaba inkih fak kaadu akri. Oggol yaxcem waqdi, Xoqoyuh Sharci oggolta kaadu Qellisso Siyaasa akritem nabbaxta.</string>
+    <string name="onboarding_terms_updated_title">Qusba sharci</string>
+    <string name="onboarding_terms_updated_body">Ni sharci maktabooca tasgalle. Garbal tan maktaba inkih fak kaadu akri, tohuk lakal app taamitam sugtamkeh Oggol yaxcen.</string>
+    <string name="onboarding_terms_opened">Fakime</string>
+    <string name="onboarding_terms_not_opened">Fakimem mali</string>
+    <string name="onboarding_terms_open_hint">Oggol taamitaanamkeh maktaba inkih fak.</string>
+    <string name="onboarding_terms_accept">Oggol</string>
+    <string name="onboarding_encryption_title">Ku xagaa kee qellisso</string>
+    <string name="onboarding_encryption_body">Qimbol, ku xagaa qellisso sinnih ta qalat dirbime. Qellisso faxxeh, qellissa xagaa culsuk duma fak: inki adda qellisso sinnih dirbime xagaa gubal qalat dirbisso buxak meqeh baxxisimettam.</string>
+    <string name="onboarding_encryption_turn_on">Qellisso fak</string>
+    <string name="onboarding_encryption_not_now">Away hinna</string>
+    <string name="onboarding_region_title">Baaxoo kee lacag</string>
+    <string name="onboarding_region_body">Ku baaxo loowo, ayrooroo kee silki loowowa elle taybullee innah kalta. Lacag, aplikeeshinil tan maaliyyah inkih takkeh.</string>
+    <string name="onboarding_region_country_label">Baaxo hinnay rakaakay</string>
+    <string name="onboarding_region_currency_choose">Lacag dooris</string>
+</resources>

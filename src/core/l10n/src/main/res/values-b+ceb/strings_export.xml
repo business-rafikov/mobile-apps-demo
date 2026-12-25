@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Summaryo</string>
+    <string name="export_file_created">Gihimo</string>
+    <string name="export_count">Mga rekord: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Yanong talaan (CSV)</string>
+    <string name="export_format_txt">Mabasang teksto (TXT)</string>
+    <string name="export_include_photos">Iapil ang mga litrato</string>
+    <string name="export_include_audio">Iapil ang mga audio clip</string>
+    <string name="export_state_protected">Panalipdan og password ang mga file.</string>
+    <string name="export_state_unprotected">Dili panalipdan ang mga file. Bisan kinsa nga makadawat sa file makabasa niini, lakip ang serbisyo sa mensahe o email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ipakita ang password</string>
+    <string name="export_password_hide">Itago ang password</string>
+    <string name="export_password_generate">Paghimo og password</string>
+    <string name="export_password_too_short">Gamit og labing menos %1$d ka karakter.</string>
+    <string name="export_password_weak">Huyang nga password</string>
+    <string name="export_password_medium">Kasarangang password</string>
+    <string name="export_password_strong">Kusgan nga password</string>
+    <string name="export_password_guidance">Ipadala ang password sa laing agianan kay sa file. Ang modawat nagkinahanglan og programa nga moabli og ZIP file nga gi-encrypt sa AES, sama sa 7-Zip, WinRAR o Keka.</string>
+    <string name="export_notice_title">Sa dili pa mag-export</string>
+    <string name="export_notice_body">• Mogawas ang file sa panalipod niini nga app.\n• Ikaw ang responsable kung kinsa ang modawat niini ug giunsa nimo pagpadala.\n• Ang personal nga datos nga gipadala pinaagi sa messenger o email mahimong sakop sa balaod sa proteksyon sa datos.</string>
+    <string name="export_notice_hide">Ayaw na ipakita pag-usab</string>
+    <string name="export_create">Himoa ang file</string>
+    <string name="export_phase_preparing">Nangandam…</string>
+    <string name="export_phase_records">Gisulat ang mga rekord…</string>
+    <string name="export_phase_attachments">Gidugang ang mga litrato ug audio clip…</string>
+    <string name="export_phase_finishing">Gitapos…</string>
+    <string name="export_failed">Wala mahimo ang file. Sulayi pag-usab.</string>
+    <string name="export_storage_full">Kulang ang luna. Paghawan og labing menos %1$s ug sulayi pag-usab.</string>
+    <string name="export_ready">Andam na ang file.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code علامة تجارية مسجلة لشركة DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">شروط الاستخدام</string>
+    <string name="about_legal_privacy">سياسة الخصوصية</string>
+    <string name="about_legal_addendum">شروط إضافية</string>
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_contacts">جهات اتصال المطوّر</string>
+    <string name="about_contacts_subject">سؤال حول %1$s</string>
+    <string name="about_contacts_hint">تُرسل الرسائل عبر التطبيق الذي تختاره، وتسري عليها سياسة خصوصيته. لا ترسل بيانات شخصية عن أشخاص آخرين.</string>
+    <string name="about_open_failed">لا يوجد تطبيق يمكنه فتح هذا.</string>
+    <string name="about_copy">نسخ</string>
+    <string name="about_version">إصدار التطبيق</string>
+    <string name="about_copyright">© %1$s %2$s. جميع الحقوق محفوظة.</string>
+    <string name="about_licences">تراخيص المصادر المفتوحة</string>
+    <string name="about_diagnostics_send">إرسال بيانات التشخيص</string>
+    <string name="about_diagnostics_clear">مسح سجل التشخيص</string>
+    <string name="about_diagnostics_preview">هذا هو ما سيُرسل بالضبط.</string>
+    <string name="about_diagnostics_empty">السجل فارغ.</string>
+</resources>

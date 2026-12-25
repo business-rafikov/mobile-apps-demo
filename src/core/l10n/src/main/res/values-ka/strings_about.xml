@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code არის DENSO WAVE INCORPORATED-ის რეგისტრირებული სავაჭრო ნიშანი.</string>
+    <string name="about_legal_terms">გამოყენების პირობები</string>
+    <string name="about_legal_privacy">კონფიდენციალურობის პოლიტიკა</string>
+    <string name="about_legal_addendum">დამატებითი პირობები</string>
+    <string name="about_title">აპის შესახებ</string>
+    <string name="about_contacts">დეველოპერის კონტაქტები</string>
+    <string name="about_contacts_subject">კითხვა %1$s-ის შესახებ</string>
+    <string name="about_contacts_hint">შეტყობინებები იგზავნება თქვენ მიერ არჩეული აპით და მოქმედებს მისი კონფიდენციალურობის პოლიტიკა. ნუ გაგზავნით სხვა ადამიანების პერსონალურ მონაცემებს.</string>
+    <string name="about_open_failed">ამის გახსნა ვერცერთ აპს არ შეუძლია.</string>
+    <string name="about_copy">კოპირება</string>
+    <string name="about_version">აპის ვერსია</string>
+    <string name="about_copyright">© %1$s %2$s. ყველა უფლება დაცულია.</string>
+    <string name="about_licences">ღია კოდის ლიცენზიები</string>
+    <string name="about_diagnostics_send">დიაგნოსტიკის გაგზავნა</string>
+    <string name="about_diagnostics_clear">დიაგნოსტიკის ჟურნალის გასუფთავება</string>
+    <string name="about_diagnostics_preview">გაიგზავნება ზუსტად ეს.</string>
+    <string name="about_diagnostics_empty">ჟურნალი ცარიელია.</string>
+</resources>

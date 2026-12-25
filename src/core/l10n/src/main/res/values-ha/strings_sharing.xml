@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imel</string>
+    <string name="sharing_target_more">Ƙari…</string>
+    <string name="sharing_target_save">Ajiye a na\'ura</string>
+    <string name="sharing_subject">%1$s – fitar da bayanai, %2$s</string>
+    <string name="sharing_body">Fayil da aka haɗa: %2$s, rikodi: %1$d</string>
+    <string name="sharing_large_file">Wannan fayil babba ne (%1$s). Kamfanonin imel da yawa ba sa karɓar abin da ya wuce MB 20.</string>
+    <string name="sharing_app_missing">Ba a iya buɗe wannan manhaja ba. Zaɓi wata.</string>
+    <string name="sharing_file_expired">Fayil ɗin ba ya nan yanzu. Ka sake ƙirƙirar sa.</string>
+    <string name="sharing_saved">An ajiye fayil</string>
+    <string name="sharing_save_failed">Ba a iya ajiye fayil ɗin ba. Ka sake gwadawa.</string>
+    <string name="sharing_history_title">Fayilolin da aka fitar da waɗanda aka raba</string>
+    <string name="sharing_history_empty">Babu fayil tukuna</string>
+    <string name="sharing_history_note">Wannan jerin ba ya nuna ko fayil ya isa.</string>
+    <string name="sharing_history_other_app">Wata manhaja</string>
+    <string name="sharing_history_encrypted">An ɓoye</string>
+</resources>

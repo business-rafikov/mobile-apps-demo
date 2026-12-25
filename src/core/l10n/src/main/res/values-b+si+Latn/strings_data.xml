@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Upasthayak saadanna</string>
+    <string name="data_backup_content">Upasthaye obagee siyalu waarthaa, chhaayaaroopa saha audio clip aetha, namuth saekaseem naetha.</string>
+    <string name="data_operation_running">Thawath kaaryayak thawamath sidu we. Eya awasan wana thek raendee sitinna.</string>
+    <string name="data_restore">Upasthayen prathisaadhanaya</string>
+    <string name="data_restore_choose">Upastha gonuwa thoranna</string>
+    <string name="data_restore_wrong_password">Murapadaya waeradiyi</string>
+    <string name="data_restore_not_backup">Mema gonuwa haani wee aetha, naethahoth mema app eke upasthayak nowe.</string>
+    <string name="data_restore_newer">Mema upasthaya app eke nawa anuwaadayakin saadaa aetha. Palamuwa app eka update karanna.</string>
+    <string name="data_restore_merge">Pawathina datthawalata ekathu karanna</string>
+    <string name="data_restore_merge_text">Waarthaawak dekehima thibe nam, awasan warata wenas kala anuwaadaya thabaa gaene.</string>
+    <string name="data_restore_replace">Pawathina dattha maaru karanna</string>
+    <string name="data_restore_replace_text">Daenata app eke aethi siyalu dattha palamuwa makanu laebe.</string>
+    <string name="data_restore_done">Upasthaya prathisaadhanaya karana ladee.</string>
+    <string name="data_restore_links">Durakathana sambandhathaawakata thawath sambandha naethi sambandhatha: %1$d</string>
+    <string name="data_retention_keep">Waarthaa thabaagannaa kaalaya</string>
+    <string name="data_retention_forever">Hamadaamath</string>
+    <string name="data_retention_custom">Thamange dina ganana</string>
+    <string name="data_retention_interval">Kal ikuth wu waarthaa makanna</string>
+    <string name="data_interval_daily">Dinapathaa</string>
+    <string name="data_interval_weekly">Sathipathaa</string>
+    <string name="data_interval_biweekly">Sathi 2kata warak</string>
+    <string name="data_interval_monthly">Maasikawa (dina 30)</string>
+    <string name="data_retention_tasks">Kal ikuth wu kaarya makanna</string>
+    <string name="data_retention_count">Dan makana waarthaa: %1$s</string>
+    <string name="data_retention_count_tasks">Dan makana kaarya: %1$s</string>
+    <string name="data_retention_notice">Bohoo ratawala badu saha ginumkarana neethi anuwa wyaapaara waarthaa awurudu kihipayak thabaagatha yuthuya. Ewaa pilipaedeema obagee wagakeemaki.</string>
+    <string name="data_reminder">Upastha sihikaweema</string>
+    <string name="data_reminder_off">Akriyayi</string>
+    <string name="data_reminder_text">Tika kaalayak upasthayak saadaa naetha. Mema upaangaya naethi wuwoth ho kaeduwoth obagee datthada naethi wee.</string>
+    <string name="data_delete_all">Siyalu dattha makanna</string>
+    <string name="data_delete_all_text">Mema app eke siyalu dattha saha saekaseem mema upaangayen makanu laebe. Oba surakina lada ho yawana lada gonu ithiri wee.</string>
+    <string name="data_storage_alert">Storage paahe pirilaa: %1$sk nidahas. Me weegayen eya ikmanin awasan wiya haeka. Ida nidahas karanna, naethnam upasthayak saadaa parana waarthaa makanna ho “%2$s” adu karanna.</string>
+    <string name="data_storage_settings">Storage saekaseem</string>
+    <string name="data_settings_open">Dattha saekaseem</string>
+    <string name="data_storage_close">Wasanna</string>
+    <string name="data_damaged">Mema app eke dattha haani wee aetha. Kisiwak makaa naetha.</string>
+</resources>

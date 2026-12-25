@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ਈਮੇਲ</string>
+    <string name="sharing_target_more">ਹੋਰ…</string>
+    <string name="sharing_target_save">ਡਿਵਾਈਸ \'ਤੇ ਸੇਵ ਕਰੋ</string>
+    <string name="sharing_subject">%1$s – ਡਾਟਾ ਨਿਰਯਾਤ, %2$s</string>
+    <string name="sharing_body">ਨੱਥੀ ਫਾਈਲ: %2$s, ਰਿਕਾਰਡ: %1$d</string>
+    <string name="sharing_large_file">ਇਹ ਫਾਈਲ ਵੱਡੀ ਹੈ (%1$s)। ਕਈ ਈਮੇਲ ਸੇਵਾਵਾਂ 20 MB ਤੋਂ ਵੱਡੀਆਂ ਅਟੈਚਮੈਂਟਾਂ ਨਹੀਂ ਲੈਂਦੀਆਂ।</string>
+    <string name="sharing_app_missing">ਇਹ ਐਪ ਨਹੀਂ ਖੁੱਲ੍ਹ ਸਕੀ। ਕੋਈ ਹੋਰ ਚੁਣੋ।</string>
+    <string name="sharing_file_expired">ਫਾਈਲ ਹੁਣ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਦੁਬਾਰਾ ਬਣਾਓ।</string>
+    <string name="sharing_saved">ਫਾਈਲ ਸੇਵ ਹੋ ਗਈ</string>
+    <string name="sharing_save_failed">ਫਾਈਲ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="sharing_history_title">ਐਕਸਪੋਰਟ ਅਤੇ ਸਾਂਝੀਆਂ ਫ਼ਾਈਲਾਂ</string>
+    <string name="sharing_history_empty">ਹਾਲੇ ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ</string>
+    <string name="sharing_history_note">ਫ਼ਾਈਲ ਪਹੁੰਚੀ ਜਾਂ ਨਹੀਂ, ਇਹ ਸੂਚੀ ਨਹੀਂ ਦੱਸਦੀ।</string>
+    <string name="sharing_history_other_app">ਕੋਈ ਹੋਰ ਐਪ</string>
+    <string name="sharing_history_encrypted">ਇਨਕ੍ਰਿਪਟਡ</string>
+</resources>

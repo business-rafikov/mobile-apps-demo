@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Kabuverdianu</string>
+    <string name="languages_group_africa_european">Áfrika – língua europeu</string>
+    <string name="languages_group_europe">Europa</string>
+    <string name="languages_group_africa_indigenous">Áfrika – língua nativu</string>
+    <string name="languages_group_central_asia">Ázia Sentral</string>
+    <string name="languages_group_east_asia">Ázia Oriental</string>
+    <string name="languages_group_south_asia">Índia, Pakistan y país vizinhu</string>
+    <string name="languages_group_latin_america">Amérika Latina</string>
+    <string name="languages_group_middle_east">Médiu Orienti</string>
+    <string name="languages_group_southeast_asia">Sudesti Aziátiku</string>
+    <string name="languages_country_section">Língua di %1$s</string>
+    <string name="languages_country_section_unknown">Língua sujeridu</string>
+</resources>

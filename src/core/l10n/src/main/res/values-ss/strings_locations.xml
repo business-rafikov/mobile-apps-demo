@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Kute tindzawo okwanyalo</string>
+    <string name="locations_no_match">Kute indzawo lehambelana nesihlungi sakho.</string>
+    <string name="locations_new_title">Indzawo lensha</string>
+    <string name="locations_coordinates_label">Emakhodinethi</string>
+    <string name="locations_coordinates_get">Tfola emakhodinethi</string>
+    <string name="locations_latitude">I-latitude</string>
+    <string name="locations_longitude">I-longitude</string>
+    <string name="locations_accuracy">Kunemba</string>
+    <string name="locations_accuracy_meters">Kunemba (m)</string>
+    <string name="locations_measured">Sikhatsi sekukala</string>
+    <string name="locations_coordinates_explanation">I-app ifundza indzawo yalesisetjentiswa imizuzwana lefika ku-30 bese igcina umphumela lonembe kakhulu.</string>
+    <string name="locations_precise">Lenembile</string>
+    <string name="locations_approximate">Lelinganisiwe</string>
+    <string name="locations_failed">Indzawo ayikatfolakali.</string>
+    <string name="locations_off">Indzawo icishiwe kulesisetjentiswa.</string>
+    <string name="locations_permission_off">I-app ayikavunyelwa kusebentisa indzawo yalesisetjentiswa. Ungayivumela kutilungiselelo.</string>
+    <string name="locations_item_choose">Khetsa tindzawo</string>
+</resources>

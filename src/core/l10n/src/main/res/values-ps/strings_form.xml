@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">دا سم د تلیفون شمېره نه ده. سمه یې کړئ، یا یې هېواد غوره کړئ او اضافي عددونه لرې کړئ.</string>
+    <string name="form_phone_country_choose">هېواد غوره کول</string>
+    <string name="form_phone_country_title">د شمېرې هېواد</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">وروستي کارول شوي</string>
+    <string name="form_phone_country_all">ټول هېوادونه او سیمې</string>
+    <string name="form_error_required">اړین</string>
+    <string name="form_error_not_a_number">یوه شمېره ولیکئ.</string>
+    <string name="form_error_ambiguous_number">دا شمېره روښانه نه ده. د اعشاریې لپاره %1$s وکاروئ او د زرګونو بېلوونکي مه کاروئ.</string>
+    <string name="form_error_format">بڼه سمه نه ده.</string>
+    <string name="form_error_below_min">باید لږ تر لږه %1$s وي.</string>
+    <string name="form_error_above_max">باید تر %1$s زیات نه وي.</string>
+    <string name="form_error_phone_characters">یوازې عددونه، +، تشې، ډشونه او قوسونه وکاروئ.</string>
+    <string name="form_error_email">د name@example.com په څېر بریښنالیک پته ولیکئ.</string>
+    <string name="form_error_no_currency">هېڅ اسعار نه دي ټاکل شوي. په ترتیباتو کې یو غوره کړئ.</string>
+    <string name="form_error_scan">دا کوډ نشي کارول کېدای. بیا یې ولولئ.</string>
+    <string name="form_error_value">دا ارزښت نشي کارول کېدای. بیا یې ولیکئ.</string>
+    <string name="form_error_messenger_no_phone">دا خدمت خلک د تلیفون شمېرې له لارې نه پیدا کوي. کارن نوم ولیکئ.</string>
+    <string name="form_error_messenger_username">دا کارن نوم یا ID د دې خدمت لپاره سم نه دی.</string>
+    <string name="form_error_messenger_link">دا لینک د دې خدمت د پروفایل لینک نه دی.</string>
+    <string name="form_error_messenger_workspace">د کاري ځای نوم د هغه له پتې ولیکئ (name.slack.com).</string>
+    <string name="form_error_messenger_name">د پیغام رسوونکي نوم ولیکئ (تر 50 تورو پورې).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">لږ تر لږه %d توری ولیکئ.</item>
+        <item quantity="other">لږ تر لږه %d توري ولیکئ.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">تر %d تورو زیات مه کاروئ.</item>
+        <item quantity="other">تر %d تورو زیات مه کاروئ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">تر %d اعشاري عدد زیات مه کاروئ.</item>
+        <item quantity="other">تر %d اعشاري عددونو زیات مه کاروئ.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">لږ تر لږه %d انتخاب وکړئ.</item>
+        <item quantity="other">لږ تر لږه %d انتخابونه وکړئ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">تر %d انتخاب زیات مه کوئ.</item>
+        <item quantity="other">تر %d انتخابونو زیات مه کوئ.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">نه دی ټاکل شوی</string>
+    <string name="form_boolean_yes">هو</string>
+    <string name="form_boolean_no">نه</string>
+    <string name="form_action_clear">پاکول</string>
+    <string name="form_time_title">وخت غوره کړئ</string>
+    <string name="form_currency_title">اسعار</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">د تلیفون شمېره</string>
+    <string name="form_messenger_kind_username">کارن نوم</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">پیغام رسوونکی</string>
+    <string name="form_messenger_workspace_label">کاري ځای</string>
+    <string name="form_messenger_member_id_label">د غړي ID</string>
+    <string name="form_scan_none">لا هېڅ نه دي لوستل شوي</string>
+    <string name="form_scan_read">له انځور لوستل</string>
+    <string name="form_scan_read_again">بیا لوستل</string>
+    <string name="form_scan_format">بڼه: %1$s</string>
+    <string name="form_photos_label">انځورونه</string>
+    <string name="form_clips_label">غږیز کلیپونه</string>
+</resources>

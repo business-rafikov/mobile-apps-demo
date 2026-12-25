@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">د وسیلې حافظه ډکه ده. لږ ځای خالي کړئ او بیا هڅه وکړئ.</string>
+    <string name="errors_save_failed">ساتل ونه شول. بیا هڅه وکړئ.</string>
+    <string name="errors_settings_unreadable">ترتیبات نه شي لوستل کېدای. بیا هڅه وکړئ.</string>
+    <string name="errors_settings_reset">ترتیبات خراب شوي وو او بېرته لومړني حالت ته وګرځول شول. ویې ګورئ.</string>
+</resources>

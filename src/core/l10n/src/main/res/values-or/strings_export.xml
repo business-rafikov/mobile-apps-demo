@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ଫର୍ମାଟ୍</string>
+    <string name="export_file_summary">ସାରାଂଶ</string>
+    <string name="export_file_created">ତିଆରି ସମୟ</string>
+    <string name="export_count">ରେକର୍ଡ: %1$d</string>
+    <string name="export_format_xlsx">ସ୍ପ୍ରେଡସିଟ୍ (XLSX)</string>
+    <string name="export_format_csv">ସାଧାରଣ ସାରଣୀ (CSV)</string>
+    <string name="export_format_txt">ପଢ଼ିହେବା ଭଳି ଲେଖା (TXT)</string>
+    <string name="export_include_photos">ଫଟୋ ସାମିଲ କରନ୍ତୁ</string>
+    <string name="export_include_audio">ଅଡିଓ କ୍ଲିପ୍ ସାମିଲ କରନ୍ତୁ</string>
+    <string name="export_state_protected">ଫାଇଲ୍ ପାସୱାର୍ଡରେ ସୁରକ୍ଷିତ ରହିବ।</string>
+    <string name="export_state_unprotected">ଫାଇଲ୍ ସୁରକ୍ଷିତ ରହିବ ନାହିଁ। ଯିଏ ଫାଇଲ୍ ପାଇବ ସେ ପଢ଼ିପାରିବ, ବାର୍ତ୍ତା କିମ୍ବା ଇମେଲ୍ ସେବା ମଧ୍ୟ।</string>
+    <string name="export_password_label">ପାସୱାର୍ଡ</string>
+    <string name="export_password_show">ପାସୱାର୍ଡ ଦେଖାନ୍ତୁ</string>
+    <string name="export_password_hide">ପାସୱାର୍ଡ ଲୁଚାନ୍ତୁ</string>
+    <string name="export_password_generate">ପାସୱାର୍ଡ ତିଆରି କରନ୍ତୁ</string>
+    <string name="export_password_too_short">ଅତିକମରେ %1$dଟି ଅକ୍ଷର ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="export_password_weak">ଦୁର୍ବଳ ପାସୱାର୍ଡ</string>
+    <string name="export_password_medium">ମଧ୍ୟମ ପାସୱାର୍ଡ</string>
+    <string name="export_password_strong">ମଜବୁତ ପାସୱାର୍ଡ</string>
+    <string name="export_password_guidance">ପାସୱାର୍ଡ ଫାଇଲଠାରୁ ଅଲଗା ମାଧ୍ୟମରେ ପଠାନ୍ତୁ। ପାଇବା ଲୋକଙ୍କୁ AESରେ ଏନକ୍ରିପ୍ଟ ହୋଇଥିବା ZIP ଫାଇଲ୍ ଖୋଲୁଥିବା ପ୍ରୋଗ୍ରାମ୍ ଦରକାର, ଯେମିତି 7-Zip, WinRAR କିମ୍ବା Keka।</string>
+    <string name="export_notice_title">ରପ୍ତାନି ପୂର୍ବରୁ</string>
+    <string name="export_notice_body">• ଫାଇଲ୍ ଏହି ଆପର ସୁରକ୍ଷାରୁ ବାହାରକୁ ଚାଲିଯାଏ।\n• ଏହା କିଏ ପାଏ ଓ ଆପଣ କିପରି ପଠାନ୍ତି, ତାହାର ଦାୟିତ୍ୱ ଆପଣଙ୍କର।\n• ମେସେଞ୍ଜର କିମ୍ବା ଇମେଲରେ ପଠାଯାଇଥିବା ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଉପରେ ଡାଟା ସୁରକ୍ଷା ଆଇନ ଲାଗୁ ହୋଇପାରେ।</string>
+    <string name="export_notice_hide">ଆଉ ଦେଖାନ୍ତୁ ନାହିଁ</string>
+    <string name="export_create">ଫାଇଲ୍ ତିଆରି କରନ୍ତୁ</string>
+    <string name="export_phase_preparing">ପ୍ରସ୍ତୁତ ହେଉଛି…</string>
+    <string name="export_phase_records">ରେକର୍ଡ ଲେଖାଯାଉଛି…</string>
+    <string name="export_phase_attachments">ଫଟୋ ଓ ଅଡିଓ କ୍ଲିପ୍ ଯୋଡ଼ାଯାଉଛି…</string>
+    <string name="export_phase_finishing">ଶେଷ ହେଉଛି…</string>
+    <string name="export_failed">ଫାଇଲ୍ ତିଆରି ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="export_storage_full">ଯଥେଷ୍ଟ ସ୍ଥାନ ନାହିଁ। ଅତିକମରେ %1$s ଖାଲି କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="export_ready">ଫାଇଲ୍ ପ୍ରସ୍ତୁତ।</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

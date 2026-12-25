@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code, DENSO WAVE INCORPORATED ker panjeekrut trademark achhi.</string>
+    <string name="about_legal_terms">Upayogak shart sabh</string>
+    <string name="about_legal_privacy">Gopaneeyataa neeti</string>
+    <string name="about_legal_addendum">Atirikt shart sabh</string>
+    <string name="about_title">App-ak baareme</string>
+    <string name="about_contacts">Developersan sampark</string>
+    <string name="about_contacts_subject">%1$s ke baareme prashn</string>
+    <string name="about_contacts_hint">Sandesh ahaank chunal appasan pathaaol jaait achhi aa ohi app-ak gopaniyata neeti laagoo hoit achhi. Aan lokak niji data nahi pathaau.</string>
+    <string name="about_open_failed">Kono app ekraa nahi kholi sakait achhi.</string>
+    <string name="about_copy">Copy karoo</string>
+    <string name="about_version">App-ak version</string>
+    <string name="about_copyright">© %1$s %2$s. Sarvaadhikaar surakshit.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics pathaau</string>
+    <string name="about_diagnostics_clear">Diagnostics log metaau</string>
+    <string name="about_diagnostics_preview">Theek ieh pathaaol jaaet.</string>
+    <string name="about_diagnostics_empty">Log khaalee achhi.</string>
+</resources>

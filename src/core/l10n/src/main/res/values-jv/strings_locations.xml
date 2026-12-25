@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Durung ana lokasi</string>
+    <string name="locations_no_match">Ora ana lokasi sing cocog karo filter sampeyan.</string>
+    <string name="locations_new_title">Lokasi anyar</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Jupuk koordinat</string>
+    <string name="locations_latitude">Garis lintang</string>
+    <string name="locations_longitude">Garis bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Wektu ngukur</string>
+    <string name="locations_coordinates_explanation">Aplikasi maca posisi piranti iki nganti 30 detik lan nyimpen asil sing paling akurat.</string>
+    <string name="locations_precise">Akurat</string>
+    <string name="locations_approximate">Kira-kira</string>
+    <string name="locations_failed">Posisi ora bisa ditemtokake.</string>
+    <string name="locations_off">Lokasi dipateni ing piranti iki.</string>
+    <string name="locations_permission_off">Aplikasi ora oleh nggunakake lokasi piranti iki. Sampeyan bisa ngidinake ing setelan.</string>
+    <string name="locations_item_choose">Pilih lokasi</string>
+</resources>

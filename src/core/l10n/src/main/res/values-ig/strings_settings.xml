@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Izugbe</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Asụsụ ngwa</string>
+    <string name="settings_system_default">Nke sistemụ</string>
+    <string name="settings_region">Usoro mpaghara</string>
+    <string name="settings_theme">Ụdị ngosi</string>
+    <string name="settings_theme_light">Ìhè</string>
+    <string name="settings_theme_dark">Ọchịchịrị</string>
+    <string name="settings_currency_change">Ego etinyelarị na-anọgide n\'otu ọnụọgụ ahụ, a na-egosi ya naanị na ego ọhụrụ.</string>
+    <string name="settings_icon_style">Ụdị akara ngosi</string>
+    <string name="settings_icon_multicolored">Ọtụtụ agba</string>
+    <string name="settings_icon_black_white">Oji na ọcha</string>
+    <string name="settings_export_format">Ụdị e ji eme ihe</string>
+    <string name="settings_export_delimiter">Ihe nkewa CSV</string>
+    <string name="settings_delimiter_region">Dị ka mpaghara</string>
+    <string name="settings_delimiter_comma">Rikom (,)</string>
+    <string name="settings_delimiter_semicolon">Rikom ntụpọ (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Asụsụ mbupụ</string>
+    <string name="settings_same_as_app">Otu ihe na ngwa</string>
+    <string name="settings_export_region">Usoro mpaghara mbupụ</string>
+    <string name="settings_export_machine">Maka kọmputa (ISO)</string>
+    <string name="settings_export_value_keys">Tinye koodu uru</string>
+    <string name="settings_export_recipient">Onye nnata email ndabara</string>
+    <string name="settings_export_subject">Isiokwu email</string>
+    <string name="settings_export_notice">Gosi ọkwa nzuzo tupu mbupụ</string>
+    <string name="settings_search_accents">Ọchụchọ anaghị eleba anya n\'akara ụda</string>
+</resources>

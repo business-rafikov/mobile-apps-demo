@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">仲未有地點</string>
+    <string name="locations_no_match">冇地點符合你嘅篩選條件。</string>
+    <string name="locations_new_title">新地點</string>
+    <string name="locations_coordinates_label">座標</string>
+    <string name="locations_coordinates_get">攞座標</string>
+    <string name="locations_latitude">緯度</string>
+    <string name="locations_longitude">經度</string>
+    <string name="locations_accuracy">準確度</string>
+    <string name="locations_accuracy_meters">準確度 (m)</string>
+    <string name="locations_measured">測量時間</string>
+    <string name="locations_coordinates_explanation">App 會讀取呢部裝置嘅位置最多 30 秒，並保留最準確嘅結果。</string>
+    <string name="locations_precise">準確</string>
+    <string name="locations_approximate">大概</string>
+    <string name="locations_failed">搵唔到位置。</string>
+    <string name="locations_off">呢部裝置嘅定位已關閉。</string>
+    <string name="locations_permission_off">App 唔可以使用呢部裝置嘅位置。你可以喺設定度允許。</string>
+    <string name="locations_item_choose">揀地點</string>
+</resources>

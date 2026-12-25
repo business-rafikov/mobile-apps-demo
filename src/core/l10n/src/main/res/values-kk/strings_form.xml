@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Телефон нөмірі жарамсыз. Оны түзетіңіз немесе елін таңдап, артық сандарды өшіріңіз.</string>
+    <string name="form_phone_country_choose">Елді таңдау</string>
+    <string name="form_phone_country_title">Нөмірдің елі</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Жақында пайдаланылған</string>
+    <string name="form_phone_country_all">Барлық елдер мен аймақтар</string>
+    <string name="form_error_required">Міндетті</string>
+    <string name="form_error_not_a_number">Сан енгізіңіз.</string>
+    <string name="form_error_ambiguous_number">Бұл сан түсініксіз. Бөлшек үшін %1$s пайдаланыңыз және мыңдық бөлгіштерді қоймаңыз.</string>
+    <string name="form_error_format">Пішім жарамсыз.</string>
+    <string name="form_error_below_min">Кемінде %1$s болуы керек.</string>
+    <string name="form_error_above_max">Ең көбі %1$s болуы керек.</string>
+    <string name="form_error_phone_characters">Тек сандарды, +, бос орын, сызықша және жақшаларды пайдаланыңыз.</string>
+    <string name="form_error_email">name@example.com сияқты email мекенжайын енгізіңіз.</string>
+    <string name="form_error_no_currency">Валюта орнатылмаған. Оны Параметрлерде таңдаңыз.</string>
+    <string name="form_error_scan">Бұл кодты пайдалану мүмкін емес. Қайта оқыңыз.</string>
+    <string name="form_error_value">Бұл мәнді пайдалану мүмкін емес. Қайта енгізіңіз.</string>
+    <string name="form_error_messenger_no_phone">Бұл қызмет адамдарды телефон нөмірі бойынша іздемейді. Пайдаланушы атын енгізіңіз.</string>
+    <string name="form_error_messenger_username">Бұл пайдаланушы аты немесе ID осы қызмет үшін жарамсыз.</string>
+    <string name="form_error_messenger_link">Бұл сілтеме осы қызметтің профиль сілтемесі емес.</string>
+    <string name="form_error_messenger_workspace">Workspace атауын оның мекенжайынан енгізіңіз (name.slack.com).</string>
+    <string name="form_error_messenger_name">Мессенджер атауын енгізіңіз (50 таңбаға дейін).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Кемінде %d таңба енгізіңіз.</item>
+        <item quantity="other">Кемінде %d таңба енгізіңіз.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Ең көбі %d таңба пайдаланыңыз.</item>
+        <item quantity="other">Ең көбі %d таңба пайдаланыңыз.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Үтірден кейін ең көбі %d таңба.</item>
+        <item quantity="other">Үтірден кейін ең көбі %d таңба.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Кемінде %d нұсқа таңдаңыз.</item>
+        <item quantity="other">Кемінде %d нұсқа таңдаңыз.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Ең көбі %d нұсқа таңдаңыз.</item>
+        <item quantity="other">Ең көбі %d нұсқа таңдаңыз.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Белгіленбеген</string>
+    <string name="form_boolean_yes">Иә</string>
+    <string name="form_boolean_no">Жоқ</string>
+    <string name="form_action_clear">Тазалау</string>
+    <string name="form_time_title">Уақытты таңдау</string>
+    <string name="form_currency_title">Валюта</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Телефон нөмірі</string>
+    <string name="form_messenger_kind_username">Пайдаланушы аты</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Мессенджер</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Мүше ID</string>
+    <string name="form_scan_none">Әлі ештеңе оқылмады</string>
+    <string name="form_scan_read">Суреттен оқу</string>
+    <string name="form_scan_read_again">Қайта оқу</string>
+    <string name="form_scan_format">Пішім: %1$s</string>
+    <string name="form_photos_label">Фото</string>
+    <string name="form_clips_label">Аудиоклип</string>
+</resources>

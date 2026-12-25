@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Durung ana cathetan</string>
+    <string name="records_empty_body_add">Cathetan sing sampeyan tambahake bakal katon ing kene.</string>
+    <string name="records_load_failed">Cathetan ora bisa dimuat.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Apa wae</string>
+    <string name="records_no_match">Ora ana cathetan sing cocog karo panggolekan utawa saringan sampeyan.</string>
+    <string name="records_clear_search_and_filters">Kosongna panggolekan lan saringan</string>
+    <string name="records_delete_title">Busak cathetan iki?</string>
+    <string name="records_delete_body">Foto, klip swara, tautan lan owahan sing durung disimpen uga bakal dibusak. Iki ora bisa dibatalake.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip swara: %1$d</string>
+    <string name="records_delete_many_title">Busak cathetan sing dipilih?</string>
+    <string name="records_delete_many_body">Foto, klip swara, tautan lan owahan sing durung disimpen uga bakal dibusak. Iki ora bisa dibatalake.</string>
+    <string name="records_selected_count">Dipilih: %1$d</string>
+    <string name="records_select_all">Pilih kabeh</string>
+    <string name="records_delete_failed">Gagal mbusak. Jajal maneh.</string>
+    <string name="records_missing">Cathetan iki wis ora ana.</string>
+    <string name="records_item_none">Ora ana cathetan</string>
+    <string name="records_item_choose">Pilih cathetan</string>
+    <string name="records_filter_more">Filter liyane</string>
+    <string name="records_filter_form_body">Nuduhake cathetan sing cocog karo paling ora siji pilihan ing saben klompok sing sampeyan gunakake. Kategori kalebu subkategorine.</string>
+    <string name="records_filter_task_types">Jinis tugas</string>
+    <string name="records_filter_apply">Tuduhake cathetan</string>
+</resources>

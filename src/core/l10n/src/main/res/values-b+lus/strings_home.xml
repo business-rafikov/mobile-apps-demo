@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Thil</string>
+    <string name="home_section_tasks">Hna</string>
+    <string name="home_section_contacts">Inbiakpawhna</string>
+    <string name="home_section_groups">Pawl</string>
+    <string name="home_section_categories">Chi hrang</string>
+    <string name="home_section_locations">Hmun</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Thil thar</string>
+</resources>

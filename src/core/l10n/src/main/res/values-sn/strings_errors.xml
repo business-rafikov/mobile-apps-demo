@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Nzvimbo yekuchengetera yechishandiso yazara. Sunungura nzvimbo wozoedza zvakare.</string>
+    <string name="errors_save_failed">Kuchengeta hakuna kubudirira. Edza zvakare.</string>
+    <string name="errors_settings_unreadable">Zvirongwa hazvigoni kuverengwa. Edza zvakare.</string>
+    <string name="errors_settings_reset">Zvirongwa zvakanga zvakanganisika uye zvadzorerwa pakutanga. Zviongorore.</string>
+</resources>

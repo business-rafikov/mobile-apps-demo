@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Thawama pravarga naetha</string>
+    <string name="categories_empty_body">Oba ekathu karana pravarga mehi pennum karayi. Saema pravargayakatama upa-pravarga thibiya haekiya.</string>
+    <string name="categories_no_match">Obe sevuma haa gaelapena pravargayak naetha.</string>
+    <string name="categories_new_title">Nava pravargaya</string>
+    <string name="categories_name_label">Nama</string>
+    <string name="categories_parent_label">Mawu pravargaya</string>
+    <string name="categories_parent_none">Kisivak naetha (ihalama mattama)</string>
+    <string name="categories_parent_locked">Mema pravargayata upa-pravarga aethi nisaa eya ihalama mattame rae dhei.</string>
+    <string name="categories_unsaved_body">Mema pravargayata oba kala wenaskam thawama suraekee naetha. Dhaen pitathwuwahoth eewaa naethi wei.</string>
+    <string name="categories_save_failed">Pravargaya suraekeemata nohaeki wiya. Naewatha uthsaaha karanna.</string>
+    <string name="categories_missing">Mema pravargaya thawadhuratath nomaetha.</string>
+    <string name="categories_delete_title">Mema pravargaya makannadha?</string>
+    <string name="categories_delete_body">Ehi upa-pravarga dha makaa dhaemae. Waarthaa ithiri wei; eewaata ahimi wanne mema pravarga pamanayi. Meya ahoosi kala nohaeka.</string>
+    <string name="categories_delete_subcategories">Upa-pravarga: %1$d</string>
+    <string name="categories_delete_items">Sambandhitha waarthaa: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Pravarga naetha</string>
+    <string name="categories_item_choose">Pravarga thoranna</string>
+</resources>

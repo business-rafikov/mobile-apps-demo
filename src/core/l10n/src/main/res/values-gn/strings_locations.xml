@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ndaipóri gueteri tenda</string>
+    <string name="locations_no_match">Ndaipóri tenda ojojáva nde mboguápe.</string>
+    <string name="locations_new_title">Tenda pyahu</string>
+    <string name="locations_coordinates_label">Koordenáda</string>
+    <string name="locations_coordinates_get">Ejapyhy koordenáda</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Hekopete</string>
+    <string name="locations_accuracy_meters">Hekopete (m)</string>
+    <string name="locations_measured">Ñembojojaha aravo</string>
+    <string name="locations_coordinates_explanation">Tembipuru\'i omoñe\'ẽ mba\'e\'oka renda 30 aravo\'ive peve ha oñongatu pe hekopetevéva.</string>
+    <string name="locations_precise">Hekopete</string>
+    <string name="locations_approximate">Haimete</string>
+    <string name="locations_failed">Ndaikatúi ojekuaa tenda.</string>
+    <string name="locations_off">Tenda jekuaa oñemboty ko mba\'e\'okápe.</string>
+    <string name="locations_permission_off">Tembipuru\'i ndaikatúi oipuru ko mba\'e\'oka renda. Ikatu eheja ñembohekópe.</string>
+    <string name="locations_item_choose">Eiporavo tenda</string>
+</resources>

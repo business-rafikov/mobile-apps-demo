@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Àkọlé</string>
+    <string name="domain_fields_description_label">Àpèjúwe</string>
+    <string name="domain_fields_rate_label">Ìdá ọgọ́rùn-ún</string>
+    <string name="domain_fields_enabled_label">Ó ń ṣiṣẹ́</string>
+    <string name="domain_fields_phone_label">Fóònù</string>
+    <string name="domain_fields_photos_label">Fọ́tò</string>
+    <string name="domain_fields_voice_notes_label">Àkọsílẹ̀ ohùn</string>
+    <string name="domain_fields_reference_qr_label">QR ìtọ́kasí</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Panhinji boli chundyo</string>
+    <string name="onboarding_continue">Jari rakho</string>
+    <string name="onboarding_adult_title">Chha awhan ji umar 18 ya wadhik aahe?</string>
+    <string name="onboarding_adult_body">Hee app rugo balighan lai aahe. Meharbani kare tasdeeq karyo ta awhan ji umar 18 saal ya un khaan wadhik aahe.</string>
+    <string name="onboarding_adult_yes">Haa, munhinji umar 18+ aahe</string>
+    <string name="onboarding_adult_no">Na</string>
+    <string name="onboarding_not_adult_title">Rugo balighan lai</string>
+    <string name="onboarding_not_adult_body">Hee app istemal karan lai awhan ji umar 18 saal ya un khaan wadhik hujan ghurje.</string>
+    <string name="onboarding_close_app">App band karyo</string>
+    <string name="onboarding_terms_title">Shartoon ain razdari</string>
+    <string name="onboarding_terms_body">Meharbani kare hethan dinal har dastawez kholi parho. Qubool karyo te tap kare awhan istemal ji shartan saan muttafiq thiyo tha ain tasdeeq karyo tha ta awhan razdari policy parhi aahe.</string>
+    <string name="onboarding_terms_updated_title">Taza kayal shartoon</string>
+    <string name="onboarding_terms_updated_body">Asaan ja qanooni dastawez badlji wiya aahin. Meharbani kare hethan dinal har dastawez kholi parho, poi app istemal jari rakhan lai Qubool karyo te tap karyo.</string>
+    <string name="onboarding_terms_opened">Kholiyo wiyo</string>
+    <string name="onboarding_terms_not_opened">Ajan na kholiyo wiyo</string>
+    <string name="onboarding_terms_open_hint">Qubool karyo khe chalu karan lai har dastawez kholyo.</string>
+    <string name="onboarding_terms_accept">Qubool karyo</string>
+    <string name="onboarding_encryption_title">Awhan jo data ain encryption</string>
+    <string name="onboarding_encryption_body">Default taur awhan jo data hin device te encryption khaan sawa rakhiyo windo aahe. Jekadahin awhan encryption chahyo tha, ta hassas data dakhil karan khaan agg un khe chalu karyo: hik bhero encryption khaan sawa rakhiyal data poi device ji storage maan bharose saan meti natho saghjey.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chalu karyo</string>
+    <string name="onboarding_encryption_not_now">Hane na</string>
+    <string name="onboarding_region_title">Mulk ain currency</string>
+    <string name="onboarding_region_body">Awhan jo mulk tay kare tho ta adad, taareekhoon ain phone number keean dekhaarya weenda. Currency app jee sabhinee raqman laai aahe.</string>
+    <string name="onboarding_region_country_label">Mulk ya ilaiqo</string>
+    <string name="onboarding_region_currency_choose">Currency chundyo</string>
+</resources>

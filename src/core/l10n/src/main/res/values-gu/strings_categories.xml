@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">હજી કોઈ શ્રેણી નથી</string>
+    <string name="categories_empty_body">તમે ઉમેરેલી શ્રેણીઓ અહીં દેખાશે. દરેક શ્રેણીમાં પેટા-શ્રેણીઓ હોઈ શકે છે.</string>
+    <string name="categories_no_match">તમારી શોધ સાથે કોઈ શ્રેણી મળતી નથી.</string>
+    <string name="categories_new_title">નવી શ્રેણી</string>
+    <string name="categories_name_label">નામ</string>
+    <string name="categories_parent_label">મુખ્ય શ્રેણી</string>
+    <string name="categories_parent_none">કોઈ નહીં (ટોચનું સ્તર)</string>
+    <string name="categories_parent_locked">આ શ્રેણીમાં પેટા-શ્રેણીઓ છે, તેથી તે ટોચના સ્તર પર રહે છે.</string>
+    <string name="categories_unsaved_body">આ શ્રેણીમાં તમારા ફેરફારો હજી સેવ થયા નથી. હમણાં બહાર જશો તો તે ખોવાઈ જશે.</string>
+    <string name="categories_save_failed">શ્રેણી સેવ થઈ શકી નહીં. ફરી પ્રયાસ કરો.</string>
+    <string name="categories_missing">આ શ્રેણી હવે અસ્તિત્વમાં નથી.</string>
+    <string name="categories_delete_title">આ શ્રેણી ડિલીટ કરવી છે?</string>
+    <string name="categories_delete_body">તેની પેટા-શ્રેણીઓ પણ ડિલીટ થશે. રેકોર્ડ રહેશે; તે માત્ર આ શ્રેણીઓ ગુમાવશે. આ પાછું ફેરવી શકાતું નથી.</string>
+    <string name="categories_delete_subcategories">પેટા-શ્રેણીઓ: %1$d</string>
+    <string name="categories_delete_items">જોડાયેલા રેકોર્ડ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">કોઈ શ્રેણી નથી</string>
+    <string name="categories_item_choose">શ્રેણીઓ પસંદ કરો</string>
+</resources>

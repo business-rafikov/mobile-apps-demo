@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ތިޔަބޭފުޅާގެ ބަސް ހޮއްވަވާ</string>
+    <string name="onboarding_continue">ކުރިއަށް</string>
+    <string name="onboarding_adult_title">ތިޔަބޭފުޅާގެ އުމުރު 18 އަހަރު ނުވަތަ އެއަށްވުރެ މަތިތޯ؟</string>
+    <string name="onboarding_adult_body">މި އެޕަކީ ހަމައެކަނި ބޮޑެތި މީހުންނަށްޓަކައި ހަދާފައިވާ އެޕެކެވެ. ތިޔަބޭފުޅާގެ އުމުރު 18 އަހަރު ނުވަތަ އެއަށްވުރެ މަތިކަން ކަށަވަރުކޮށްދެއްވާ.</string>
+    <string name="onboarding_adult_yes">އާނ، އަހަރެންގެ އުމުރު 18 ނުވަތަ މަތި</string>
+    <string name="onboarding_adult_no">ނޫން</string>
+    <string name="onboarding_not_adult_title">ބޮޑެތި މީހުންނަށް އެކަނި</string>
+    <string name="onboarding_not_adult_body">މި އެޕް ބޭނުންކުރުމަށް ތިޔަބޭފުޅާގެ އުމުރު 18 އަހަރު ނުވަތަ އެއަށްވުރެ މަތިވާން ޖެހޭނެއެވެ.</string>
+    <string name="onboarding_close_app">އެޕް ބަންދުކުރައްވާ</string>
+    <string name="onboarding_terms_title">ޝަރުތުތަކާއި ޕްރައިވެސީ</string>
+    <string name="onboarding_terms_body">ތިރީގައިވާ ކޮންމެ ލިޔުމެއް ހުޅުއްވައި ކިޔުއްވާ. ގަބޫލުކުރަން އަށް ފިއްތެވުމުން، ބޭނުންކުރުމުގެ ޝަރުތުތަކަށް ތިޔަބޭފުޅާ އެއްބަސްވެ، ޕްރައިވެސީ ސިޔާސަތު ކިޔުއްވިކަން ކަށަވަރުކޮށްދެއްވައެވެ.</string>
+    <string name="onboarding_terms_updated_title">ބަދަލުވެފައިވާ ޝަރުތުތައް</string>
+    <string name="onboarding_terms_updated_body">އަހަރެމެންގެ ޤާނޫނީ ލިޔުންތައް ބަދަލުވެއްޖެއެވެ. ތިރީގައިވާ ކޮންމެ ލިޔުމެއް ހުޅުއްވައި ކިޔުއްވާ، ދެން އެޕް ބޭނުންކުރުން ކުރިއަށް ގެންދެވުމަށް ގަބޫލުކުރަން އަށް ފިއްތަވާ.</string>
+    <string name="onboarding_terms_opened">ހުޅުވިއްޖެ</string>
+    <string name="onboarding_terms_not_opened">އަދި ނުހުޅުވޭ</string>
+    <string name="onboarding_terms_open_hint">ގަބޫލުކުރަން ބޭނުންކުރެވޭނީ ކޮންމެ ލިޔުމެއް ހުޅުއްވުމުންނެވެ.</string>
+    <string name="onboarding_terms_accept">ގަބޫލުކުރަން</string>
+    <string name="onboarding_encryption_title">ތިޔަބޭފުޅާގެ ޑޭޓާ އާއި އެންކްރިޕްޝަން</string>
+    <string name="onboarding_encryption_body">ފެށުމުގައި، ތިޔަބޭފުޅާގެ ޑޭޓާ މި ޑިވައިސްގައި ރައްކާކުރަނީ އެންކްރިޕްޝަން ނެތިއެވެ. އެންކްރިޕްޝަން ބޭނުންފުޅުނަމަ، ޙައްސާސް ޑޭޓާ ލިޔުއްވުމުގެ ކުރިން އެ ހުޅުއްވާ: އެންކްރިޕްޝަން ނެތި ރައްކާކުރެވިފައިވާ ޑޭޓާ، ފަހުން ޑިވައިސްގެ ސްޓޯރޭޖުން ޔަޤީންކަމާއެކު ފުހެލެވޭކަށް ނެތެވެ.</string>
+    <string name="onboarding_encryption_turn_on">އެންކްރިޕްޝަން ހުޅުވާ</string>
+    <string name="onboarding_encryption_not_now">މިހާރު ނޫން</string>
+    <string name="onboarding_region_title">ޤައުމާއި ފައިސާ</string>
+    <string name="onboarding_region_body">ނަންބަރުތަކާއި ތާރީޚުތަކާއި ފޯނު ނަންބަރުތައް ދައްކާނެ ގޮތް ކަނޑައަޅަނީ ތިޔަބޭފުޅާގެ ޤައުމުންނެވެ. މި ފައިސާ ބޭނުންކުރެވޭނީ އެޕްގެ ހުރިހާ އަދަދުތަކަކަށެވެ.</string>
+    <string name="onboarding_region_country_label">ޤައުމު ނުވަތަ ސަރަޙައްދު</string>
+    <string name="onboarding_region_currency_choose">ފައިސާ ހޮވާ</string>
+</resources>

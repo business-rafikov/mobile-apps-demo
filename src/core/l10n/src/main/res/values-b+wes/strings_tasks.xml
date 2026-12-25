@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">No wok dey yet</string>
+    <string name="tasks_empty_body">Di wok dem weh you add go show here.</string>
+    <string name="tasks_no_match">No wok match your filter.</string>
+    <string name="tasks_new_title">New wok</string>
+    <string name="tasks_show_done">Show wok dem weh don finish</string>
+    <string name="tasks_description_label">Description</string>
+    <string name="tasks_details_label">Detail dem</string>
+    <string name="tasks_severity_label">How e serious</string>
+    <string name="tasks_severity_standard">Normal</string>
+    <string name="tasks_severity_important">Important</string>
+    <string name="tasks_severity_critical">Serious pass</string>
+    <string name="tasks_type_task">Wok</string>
+    <string name="tasks_type_issue">Wahala</string>
+    <string name="tasks_deadline_label">Last time</string>
+    <string name="tasks_cost_label">Cost</string>
+    <string name="tasks_done_label">Don finish</string>
+    <string name="tasks_assignee_label">Person weh di do am</string>
+    <string name="tasks_assignee_choose">Choose person weh go do am</string>
+    <string name="tasks_item_choose">Choose wok dem</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR paditthal</string>
+    <string name="capture_qr_tips_body">QR ungal padatthilirundhu indhas saadhanatthileye padikkappadugiradhu. Sirandha mudivukku:\n• Ore oru QR-ai mattum padam edungal. Padatthil pala vevveru QR-kal irundhaal, edhuvum padikkappadaadhu.\n• Sutriyulla velir oram udpada muzhu QR-aiyum padatthil vaiyungal.\n• QR thelivaaga, nalla velichatthil, migas siriyadhaaga illaamal, neraaga edukkappattadhaaga iruppadhai urudhiseyyungal.\n• Palapalappu, madippugal, valaindha parappugalaidh thavirungal.\nSila QR-kalaip padikka mudiyaadhu: Sedhamadaindhavai alladhu adhigam alangarikkappattavai (periya logos, kuraindha contrast), Micro QR, sevvaga QR pondra siriya vagaigal, pala inaikkappatta kodugalaagap pirikkappatta QR-kal, pira vagai paargodugal.</string>
+    <string name="capture_barcode_tips_title">Paargodu paditthal</string>
+    <string name="capture_barcode_tips_body">Paargodu ungal padatthilirundhu indhas saadhanatthileye padikkappadugiradhu. Sirandha mudivukku:\n• Ore oru paargodai mattum padam edungal. Padatthil pala vevveru paargodugal irundhaal, edhuvum padikkappadaadhu.\n• Iru munaigalilum ulla velir idaiveligal udpada muzhu paargodaiyum padatthil vaiyungal.\n• Cameravai neraagavum, kodugal padatthin agalatthil perumbagudhiyai nirappum alavu arugilum pidiyungal; avai thelivaaga iruppadhai urudhiseyyungal.\n• Palapalappu, valaindha parappugalaidh thavirungal.\nSila paargodugalaip padikka mudiyaadhu: Sedhamadaindhavai, vettappattavai alladhu migas siriyavai, ondranmel ondraaga adukkappatta paargodugal, QR pondra 2D kodugal.</string>
+    <string name="capture_action_save">Semi</string>
+    <string name="capture_saved">Padhivu semikkappattadhu</string>
+    <string name="capture_save_failed">Padhivais semikka mudiyavillai. Meendum muyalungal.</string>
+    <string name="capture_unsaved_title">Ullittavatrai neekkavaa?</string>
+    <string name="capture_unsaved_body">Indhap padhivu innum semikkappadavillai. Ippodhu veliyerinaal, neengal ullittavai izhakkappadum.</string>
+    <string name="capture_unsaved_discard">Neekku</string>
+    <string name="capture_unsaved_keep">Thodarndhu thirutthu</string>
+    <string name="capture_draft_resume_text">%1$s andru semikkappadaadha oru padhivu ungalidam ulladhu.</string>
+    <string name="capture_draft_resume_changes_text">%1$s andru semikkappadaadha maatrangal ungalidam ulladhu.</string>
+    <string name="capture_draft_resume">Thodar</string>
+    <string name="capture_draft_discard">Adhai neekku</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d il %1$d padam</item>
+        <item quantity="other">%2$d il %1$d padangal</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kuraindhadhu %d padatthais serungal.</item>
+        <item quantity="other">Kuraindhadhu %d padangalais serungal.</item>
+    </plurals>
+    <string name="capture_photo_take">Padam edu</string>
+    <string name="capture_photo_choose">Padangalaidh thervusey</string>
+    <string name="capture_photo_description">Padam %1$d</string>
+    <string name="capture_attachment_earlier">Munne</string>
+    <string name="capture_attachment_later">Pinne</string>
+    <string name="capture_attachment_remove">Agatru</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d il %1$d audio clip</item>
+        <item quantity="other">%2$d il %1$d audio clipkal</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kuraindhadhu %d audio clippais serungal.</item>
+        <item quantity="other">Kuraindhadhu %d audio clipkalais serungal.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ovvoru clippum adhigapadsam %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Iyakku</string>
+    <string name="capture_audio_stop_playback">Nirutthu</string>
+    <string name="capture_audio_record">Record sey</string>
+    <string name="capture_audio_choose">Audio koppugal thervu</string>
+    <string name="capture_audio_recording">Record aagiradhu %1$s</string>
+    <string name="capture_audio_stop_recording">Nirutthu</string>
+    <string name="capture_media_processing">Seyalaakkappadugiradhu…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clipkalai record seyya indha appirku microphone thevai. Neengal clip record seyyumbodhu mattume idhu record seyyum, clipkalai indhas saadhanatthileye vaitthirukkum.</string>
+    <string name="capture_microphone_continue">Thodar</string>
+    <string name="capture_microphone_off">Indha appirku microphone anumadhi mudakkappattulladhu, enave idhanaal record seyya mudiyaadhu. App amaippugalil adhai iyakkalaam, alladhu adharkup padhilaaga audio koppugalais serkkalaam.</string>
+    <string name="capture_microphone_settings">Amaippugalaidh thira</string>
+    <string name="capture_scan_take_picture">Padam edu</string>
+    <string name="capture_scan_choose_picture">Padatthaidh thervusey</string>
+    <string name="capture_scan_not_found">Padatthil kodu kidaikkavillai. Kurippugalaip paartthu meendum muyalungal.</string>
+    <string name="capture_scan_several">Padatthil pala kodugal ullana. Ore oru kodai mattum padam edungal.</string>
+    <string name="capture_scan_unreadable">Indhap padatthaip padikka mudiyaadhu.</string>
+    <string name="capture_photo_limit">Padhivil erkanave adhigapadsa padangal ullana.</string>
+    <string name="capture_photo_unreadable">Indhap padatthaip payanpaduttha mudiyaadhu.</string>
+    <string name="capture_audio_limit">Padhivil erkanave adhigapadsa audio clipkal ullana.</string>
+    <string name="capture_audio_too_long">Indha audio clip miga neelamaanadhu.</string>
+    <string name="capture_audio_unreadable">Indha audio koppaip payanpaduttha mudiyaadhu.</string>
+    <string name="capture_audio_recording_failed">Recordingaidh thodanga mudiyavillai. Meendum muyalungal.</string>
+    <string name="capture_audio_playback_failed">Indha audio clippai iyakka mudiyaadhu.</string>
+</resources>

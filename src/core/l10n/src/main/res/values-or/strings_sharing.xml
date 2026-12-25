@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ଇମେଲ୍</string>
+    <string name="sharing_target_more">ଅଧିକ…</string>
+    <string name="sharing_target_save">ଡିଭାଇସରେ ସେଭ୍ କରନ୍ତୁ</string>
+    <string name="sharing_subject">%1$s – ଡାଟା ରପ୍ତାନି, %2$s</string>
+    <string name="sharing_body">ସଂଲଗ୍ନ ଫାଇଲ୍: %2$s, ରେକର୍ଡ: %1$d</string>
+    <string name="sharing_large_file">ଏହି ଫାଇଲ୍ ବଡ଼ (%1$s)। ଅନେକ ଇମେଲ୍ ସେବା 20 MBରୁ ବଡ଼ ଆଟାଚମେଣ୍ଟ ନିଅନ୍ତି ନାହିଁ।</string>
+    <string name="sharing_app_missing">ଏହି ଆପ୍ ଖୋଲିପାରିଲା ନାହିଁ। ଅନ୍ୟ ଏକ ବାଛନ୍ତୁ।</string>
+    <string name="sharing_file_expired">ଫାଇଲ୍ ଆଉ ଉପଲବ୍ଧ ନାହିଁ। ପୁଣି ତିଆରି କରନ୍ତୁ।</string>
+    <string name="sharing_saved">ଫାଇଲ୍ ସେଭ୍ ହେଲା</string>
+    <string name="sharing_save_failed">ଫାଇଲ୍ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="sharing_history_title">ଏକ୍ସପୋର୍ଟ ଓ ସେୟାର ହୋଇଥିବା ଫାଇଲ୍</string>
+    <string name="sharing_history_empty">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫାଇଲ୍ ନାହିଁ</string>
+    <string name="sharing_history_note">ଫାଇଲ୍ ପହଞ୍ଚିଲା କି ନାହିଁ, ଏହି ତାଲିକା ଦେଖାଏ ନାହିଁ।</string>
+    <string name="sharing_history_other_app">ଅନ୍ୟ ଆପ୍</string>
+    <string name="sharing_history_encrypted">ଏନକ୍ରିପ୍ଟ ହୋଇଛି</string>
+</resources>

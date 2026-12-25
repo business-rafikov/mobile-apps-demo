@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Хотираи дастгоҳ пур аст. Ҷой холӣ кунед ва аз нав кӯшиш кунед.</string>
+    <string name="errors_save_failed">Нигоҳ дошта нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="errors_settings_unreadable">Танзимотро хондан имконнопазир аст. Аз нав кӯшиш кунед.</string>
+    <string name="errors_settings_reset">Танзимот вайрон шуда буд ва аз нав барқарор карда шуд. Онро санҷед.</string>
+</resources>

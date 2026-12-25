@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kuusaa duubaa uumi</string>
+    <string name="data_backup_content">Kuusaan duubaa galmeewwan, suuraawwan fi kutaawwan sagalee keessan hunda qaba, qindaa\'ina garuu hin qabu.</string>
+    <string name="data_operation_running">Hojiin biraa ammallee hojjechaa jira. Hanga xumuramutti eegaa.</string>
+    <string name="data_restore">Kuusaa duubaa irraa deebisi</string>
+    <string name="data_restore_choose">Faayilii kuusaa duubaa fili</string>
+    <string name="data_restore_wrong_password">Jechi darbii dogoggora</string>
+    <string name="data_restore_not_backup">Faayiliin kun miidhameera yookaan kuusaa duubaa appii kanaa miti.</string>
+    <string name="data_restore_newer">Kuusaan duubaa kun gosa appii haaraa irratti hojjetame. Dura appii haaromsaa.</string>
+    <string name="data_restore_merge">Daataa jirutti dabali</string>
+    <string name="data_restore_merge_text">Galmeen lamaan keessa yoo jiraate, gosti dhuma irratti jijjiirame ni kuufama.</string>
+    <string name="data_restore_replace">Daataa jiru bakka buusi</string>
+    <string name="data_restore_replace_text">Daataan amma appii keessa jiru hundi dura ni haqama.</string>
+    <string name="data_restore_done">Kuusaan duubaa deebi\'eera.</string>
+    <string name="data_restore_links">Quunnamtiiwwan kana booda quunnamtii bilbilaatti hin hidhamne: %1$d</string>
+    <string name="data_retention_keep">Galmeewwan hanga</string>
+    <string name="data_retention_forever">Bara baraan</string>
+    <string name="data_retention_custom">Lakkoofsa guyyaa ofii</string>
+    <string name="data_retention_interval">Galmeewwan yeroon irra darbe haqi</string>
+    <string name="data_interval_daily">Guyyaa guyyaan</string>
+    <string name="data_interval_weekly">Torban torbaniin</string>
+    <string name="data_interval_biweekly">Torban 2 2n</string>
+    <string name="data_interval_monthly">Ji\'a ji\'aan (guyyaa 30)</string>
+    <string name="data_retention_tasks">Hojiiwwan yeroon irra darbe haqi</string>
+    <string name="data_retention_count">Galmeewwan amma haqaman: %1$s</string>
+    <string name="data_retention_count_tasks">Hojiiwwan amma haqaman: %1$s</string>
+    <string name="data_retention_notice">Biyyoota baay\'ee keessatti, seerri gibiraa fi herregaa galmeewwan daldalaa waggoota hedduuf akka kuufaman gaafata. Isaan kabajuun itti gaafatamummaa keessan.</string>
+    <string name="data_reminder">Yaadachiisa kuusaa duubaa</string>
+    <string name="data_reminder_off">Cufaa</string>
+    <string name="data_reminder_text">Yeroo muraasaaf kuusaan duubaa hin uumamne. Meeshaan kun yoo bade yookaan cabe, daataan keessanis ni bada.</string>
+    <string name="data_delete_all">Daataa hunda haqi</string>
+    <string name="data_delete_all_text">Daataa fi qindaa\'inni appii kanaa hundi meeshaa kana irraa ni haqama. Faayiloonni isin kuuftan yookaan ergitan ni hafu.</string>
+    <string name="data_storage_alert">Kuusaan guutuuf jedha: %1$s duwwaa dha. Saffisa kanaan dhiyootti dhumuu danda\'a. Bakka duwwaa godhaa, yookaan kuusaa duubaa uumaatii galmeewwan moofaa haqaa yookaan “%2$s” gabaabsaa.</string>
+    <string name="data_storage_settings">Qindaa\'ina kuusaa</string>
+    <string name="data_settings_open">Qindaa\'ina daataa</string>
+    <string name="data_storage_close">Cufi</string>
+    <string name="data_damaged">Daataan appii kanaa miidhameera. Wanti haqame hin jiru.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">لا هېڅ ریکارډ نشته</string>
+    <string name="records_empty_body_add">هغه ریکارډونه چې تاسې یې اضافه کوئ، دلته ښکاري.</string>
+    <string name="records_load_failed">ریکارډونه پورته نه شول.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتیب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">هر یو</string>
+    <string name="records_no_match">هېڅ ریکارډ ستاسو له لټون یا فلټرونو سره سمون نه خوري.</string>
+    <string name="records_clear_search_and_filters">لټون او فلټرونه پاکول</string>
+    <string name="records_delete_title">دا ریکارډ ړنګ کړئ؟</string>
+    <string name="records_delete_body">د دې انځورونه، غږیز کلیپونه، اړیکې او نه ساتل شوي بدلونونه به هم ړنګ شي. دا کار بېرته نه راګرځي.</string>
+    <string name="records_delete_photos">انځورونه: %1$d</string>
+    <string name="records_delete_clips">غږیز کلیپونه: %1$d</string>
+    <string name="records_delete_many_title">ټاکل شوي ریکارډونه ړنګ کړئ؟</string>
+    <string name="records_delete_many_body">د دوی انځورونه، غږیز کلیپونه، اړیکې او نه ساتل شوي بدلونونه به هم ړنګ شي. دا کار بېرته نه راګرځي.</string>
+    <string name="records_selected_count">ټاکل شوي: %1$d</string>
+    <string name="records_select_all">ټول وټاکئ</string>
+    <string name="records_delete_failed">ړنګول ونه شول. بیا هڅه وکړئ.</string>
+    <string name="records_missing">دا ریکارډ نور نشته.</string>
+    <string name="records_item_none">هېڅ ریکارډ نشته</string>
+    <string name="records_item_choose">ریکارډونه وټاکئ</string>
+    <string name="records_filter_more">نور فلټرونه</string>
+    <string name="records_filter_form_body">هغه ریکارډونه ښیي چې په هره ډله کې چې تاسو یې کاروئ، لږ تر لږه له یوه انتخاب سره سمون خوري. کټګوري خپلې فرعي کټګورۍ هم لري.</string>
+    <string name="records_filter_task_types">د دندو ډولونه</string>
+    <string name="records_filter_apply">ریکارډونه وښایئ</string>
+</resources>

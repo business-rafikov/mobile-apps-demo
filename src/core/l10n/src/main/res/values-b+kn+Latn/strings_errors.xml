@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Saadhanada sangraha tunbide. Svalpa jaaga khaali maadi matte prayatnisi.</string>
+    <string name="errors_save_failed">Ulisalaagalilla. Matte prayatnisi.</string>
+    <string name="errors_settings_unreadable">Settingsgalannu odalu aaguttilla. Matte prayatnisi.</string>
+    <string name="errors_settings_reset">Settingsgalu haalaagiddavu mattu reset maadalaagide. Avugalannu parisheelisi.</string>
+</resources>

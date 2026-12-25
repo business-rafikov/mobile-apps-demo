@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Pharmet</string>
+    <string name="export_file_summary">Xaaraangxa</string>
+    <string name="export_file_created">Srishtir xamay</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadhaaran taalikaa (CSV)</string>
+    <string name="export_format_txt">Pahrib paraa paath (TXT)</string>
+    <string name="export_include_photos">Photo antarbhukta karak</string>
+    <string name="export_include_audio">Audio clip antarbhukta karak</string>
+    <string name="export_state_protected">Filebor passwordere xurakshit hoba.</string>
+    <string name="export_state_unprotected">Filebor xurakshit nahoba. Jiye fileto paay xiyei pahrib paare, message baa email xewaaio.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dekhuwaok</string>
+    <string name="export_password_hide">Password lukuwaok</string>
+    <string name="export_password_generate">Password srishti karak</string>
+    <string name="export_password_too_short">Antatah %1$dtaa aakhar byawahaar karak.</string>
+    <string name="export_password_weak">Durbal password</string>
+    <string name="export_password_medium">Madhyam password</string>
+    <string name="export_password_strong">Xaktixaalee password</string>
+    <string name="export_password_guidance">Passwordto filetkoi beleg maadhyamere pathaaok. Praapakak AES-encrypt karaa ZIP file kholaa program laagiba, jene 7-Zip, WinRAR baa Keka.</string>
+    <string name="export_notice_title">Raptaanir aagate</string>
+    <string name="export_notice_body">• Fileto ei appar xurakshaar baahirlai jaay.\n• Kone paay aaru kenekoi pathaay, taar daayitwa aaponaar.\n• Messenger baa emailere pathowaa byaktigat tathya tathya xurakshaa aainar adheen hoba paare.</string>
+    <string name="export_notice_hide">Punar nedekhuwaab</string>
+    <string name="export_create">File srishti karak</string>
+    <string name="export_phase_preparing">Prastut hoi aase…</string>
+    <string name="export_phase_records">Record likhi aase…</string>
+    <string name="export_phase_attachments">Photo aaru audio clip jog kari aase…</string>
+    <string name="export_phase_finishing">Xex kari aase…</string>
+    <string name="export_failed">File srishti karib paraa nagol. Punar sextaa karak.</string>
+    <string name="export_storage_full">Jathesta thaai naai. Antatah %1$s khaalee kari punar sextaa karak.</string>
+    <string name="export_ready">File xaaju.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

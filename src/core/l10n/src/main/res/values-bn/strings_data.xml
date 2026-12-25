@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ব্যাকআপ তৈরি করুন</string>
+    <string name="data_backup_content">ব্যাকআপে আপনার সব রেকর্ড, ছবি ও অডিও ক্লিপ থাকে, কিন্তু সেটিংস থাকে না।</string>
+    <string name="data_operation_running">অন্য একটি কাজ এখনও চলছে। শেষ হওয়া পর্যন্ত অপেক্ষা করুন।</string>
+    <string name="data_restore">ব্যাকআপ থেকে পুনরুদ্ধার</string>
+    <string name="data_restore_choose">ব্যাকআপ ফাইল বাছুন</string>
+    <string name="data_restore_wrong_password">পাসওয়ার্ড ভুল</string>
+    <string name="data_restore_not_backup">এই ফাইলটি নষ্ট অথবা এই অ্যাপের ব্যাকআপ নয়।</string>
+    <string name="data_restore_newer">এই ব্যাকআপটি অ্যাপের নতুন সংস্করণে তৈরি। আগে অ্যাপ আপডেট করুন।</string>
+    <string name="data_restore_merge">বর্তমান ডেটায় যোগ করুন</string>
+    <string name="data_restore_merge_text">কোনো রেকর্ড দুটিতেই থাকলে শেষবার পরিবর্তিত সংস্করণটি রাখা হয়।</string>
+    <string name="data_restore_replace">বর্তমান ডেটা প্রতিস্থাপন করুন</string>
+    <string name="data_restore_replace_text">অ্যাপে এখন থাকা সব ডেটা আগে মুছে ফেলা হয়।</string>
+    <string name="data_restore_done">ব্যাকআপ পুনরুদ্ধার করা হয়েছে।</string>
+    <string name="data_restore_links">ফোনের পরিচিতির সঙ্গে আর যুক্ত নেই এমন পরিচিতি: %1$d</string>
+    <string name="data_retention_keep">রেকর্ড রাখার মেয়াদ</string>
+    <string name="data_retention_forever">চিরকাল</string>
+    <string name="data_retention_custom">নিজের দিনের সংখ্যা</string>
+    <string name="data_retention_interval">মেয়াদোত্তীর্ণ রেকর্ড মুছুন</string>
+    <string name="data_interval_daily">প্রতিদিন</string>
+    <string name="data_interval_weekly">প্রতি সপ্তাহে</string>
+    <string name="data_interval_biweekly">প্রতি 2 সপ্তাহে</string>
+    <string name="data_interval_monthly">প্রতি মাসে (30 দিন)</string>
+    <string name="data_retention_tasks">মেয়াদোত্তীর্ণ কাজ মুছুন</string>
+    <string name="data_retention_count">এখন মোছা হবে এমন রেকর্ড: %1$s</string>
+    <string name="data_retention_count_tasks">এখন মোছা হবে এমন কাজ: %1$s</string>
+    <string name="data_retention_notice">অনেক দেশে কর ও হিসাবরক্ষণ আইনে ব্যবসার রেকর্ড কয়েক বছর রাখতে হয়। সেগুলো মেনে চলার দায়িত্ব আপনার।</string>
+    <string name="data_reminder">ব্যাকআপের অনুস্মারক</string>
+    <string name="data_reminder_off">বন্ধ</string>
+    <string name="data_reminder_text">কিছুদিন ধরে ব্যাকআপ করা হয়নি। এই ডিভাইস হারিয়ে গেলে বা নষ্ট হলে আপনার ডেটাও হারিয়ে যাবে।</string>
+    <string name="data_delete_all">সব ডেটা মুছুন</string>
+    <string name="data_delete_all_text">এই অ্যাপের সব ডেটা ও সেটিংস এই ডিভাইস থেকে মুছে ফেলা হবে। আপনার সেভ করা বা পাঠানো ফাইল থেকে যাবে।</string>
+    <string name="data_storage_alert">স্টোরেজ প্রায় ভর্তি: %1$s খালি। এই গতিতে শীঘ্রই শেষ হতে পারে। জায়গা খালি করুন, অথবা ব্যাকআপ তৈরি করে পুরোনো রেকর্ড মুছুন বা “%2$s” কমান।</string>
+    <string name="data_storage_settings">স্টোরেজ সেটিংস</string>
+    <string name="data_settings_open">ডেটা সেটিংস</string>
+    <string name="data_storage_close">বন্ধ করুন</string>
+    <string name="data_damaged">এই অ্যাপের ডেটা নষ্ট হয়ে গেছে। কিছুই মুছে ফেলা হয়নি।</string>
+</resources>

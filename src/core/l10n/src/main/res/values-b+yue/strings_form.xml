@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">呢個唔係有效嘅電話號碼。請改正，或者揀佢嘅國家再刪走多出嚟嘅數字。</string>
+    <string name="form_phone_country_choose">揀國家</string>
+    <string name="form_phone_country_title">號碼嘅國家</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">最近用過</string>
+    <string name="form_phone_country_all">所有國家同地區</string>
+    <string name="form_error_required">必填</string>
+    <string name="form_error_not_a_number">請輸入數字。</string>
+    <string name="form_error_ambiguous_number">呢個數字唔清楚。小數請用 %1$s，唔好加千位分隔符。</string>
+    <string name="form_error_format">格式唔啱。</string>
+    <string name="form_error_below_min">最少要係 %1$s。</string>
+    <string name="form_error_above_max">最多只可以係 %1$s。</string>
+    <string name="form_error_phone_characters">淨係可以用數字、+、空格、連字號同括號。</string>
+    <string name="form_error_email">請輸入好似 name@example.com 咁嘅電郵地址。</string>
+    <string name="form_error_no_currency">未設定貨幣。請喺設定度揀一個。</string>
+    <string name="form_error_scan">呢個 code 用唔到。請再讀一次。</string>
+    <string name="form_error_value">呢個值用唔到。請再輸入一次。</string>
+    <string name="form_error_messenger_no_phone">呢個服務唔可以用電話號碼搵人。請輸入用戶名。</string>
+    <string name="form_error_messenger_username">呢個用戶名或者 ID 喺呢個服務度唔有效。</string>
+    <string name="form_error_messenger_link">呢條連結唔係呢個服務嘅個人檔案連結。</string>
+    <string name="form_error_messenger_workspace">請輸入地址入面嘅 workspace 名（name.slack.com）。</string>
+    <string name="form_error_messenger_name">請輸入通訊軟件嘅名（最多 50 個字元）。</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">最少輸入 %d 個字元。</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">最多用 %d 個字元。</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">最多用 %d 個小數位。</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">最少揀 %d 個選項。</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">最多揀 %d 個選項。</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">未設定</string>
+    <string name="form_boolean_yes">係</string>
+    <string name="form_boolean_no">唔係</string>
+    <string name="form_action_clear">清除</string>
+    <string name="form_time_title">揀時間</string>
+    <string name="form_currency_title">貨幣</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">電話號碼</string>
+    <string name="form_messenger_kind_username">用戶名</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">通訊軟件</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">成員 ID</string>
+    <string name="form_scan_none">仲未讀到嘢</string>
+    <string name="form_scan_read">由相度讀取</string>
+    <string name="form_scan_read_again">再讀一次</string>
+    <string name="form_scan_format">格式：%1$s</string>
+    <string name="form_photos_label">相</string>
+    <string name="form_clips_label">錄音</string>
+</resources>

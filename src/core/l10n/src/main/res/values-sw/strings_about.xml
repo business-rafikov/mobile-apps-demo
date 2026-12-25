@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ni alama ya biashara iliyosajiliwa ya DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Masharti ya Matumizi</string>
+    <string name="about_legal_privacy">Sera ya Faragha</string>
+    <string name="about_legal_addendum">Masharti ya ziada</string>
+    <string name="about_title">Kuhusu</string>
+    <string name="about_contacts">Mawasiliano ya msanidi</string>
+    <string name="about_contacts_subject">Swali kuhusu %1$s</string>
+    <string name="about_contacts_hint">Ujumbe hutumwa kupitia programu unayochagua, na sera yake ya faragha inatumika. Usitume data ya kibinafsi ya watu wengine.</string>
+    <string name="about_open_failed">Hakuna programu inayoweza kufungua hii.</string>
+    <string name="about_copy">Nakili</string>
+    <string name="about_version">Toleo la programu</string>
+    <string name="about_copyright">© %1$s %2$s. Haki zote zimehifadhiwa.</string>
+    <string name="about_licences">Leseni za programu huria</string>
+    <string name="about_diagnostics_send">Tuma uchunguzi</string>
+    <string name="about_diagnostics_clear">Futa kumbukumbu ya uchunguzi</string>
+    <string name="about_diagnostics_preview">Hiki ndicho hasa kitakachotumwa.</string>
+    <string name="about_diagnostics_empty">Kumbukumbu ni tupu.</string>
+</resources>

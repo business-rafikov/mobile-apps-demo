@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup thahyo</string>
+    <string name="data_backup_content">Backup mein awhan ja sabh record, photo ain audio clip hoonda aahin, par settings na.</string>
+    <string name="data_operation_running">Biyo kam anya hali rahyo aahe. Un je pooray thiyan taeen intezar karyo.</string>
+    <string name="data_restore">Backup maan bahal karyo</string>
+    <string name="data_restore_choose">Backup file chundyo</string>
+    <string name="data_restore_wrong_password">Password ghalat aahe</string>
+    <string name="data_restore_not_backup">Hee file kharab aahe ya hin app jo backup naahe.</string>
+    <string name="data_restore_newer">Hee backup app je naeen version saan thahyal aahe. Pahreen app update karyo.</string>
+    <string name="data_restore_merge">Maujooda data mein shaamil karyo</string>
+    <string name="data_restore_merge_text">Jekadahin record binhi mein hujay ta aakhri bhero badliyal version rakhyo weendo.</string>
+    <string name="data_restore_replace">Maujooda data badlayo</string>
+    <string name="data_restore_replace_text">App mein haane maujood samoori data pahreen dahi weendi.</string>
+    <string name="data_restore_done">Backup bahal thee wayo.</string>
+    <string name="data_restore_links">Phone je rabte saan haane na gandhyal rabta: %1$d</string>
+    <string name="data_retention_keep">Record rakhan jo muddo</string>
+    <string name="data_retention_forever">Hamesha</string>
+    <string name="data_retention_custom">Pahinjan deenhan jo tadad</string>
+    <string name="data_retention_interval">Muddo purain record dahyo</string>
+    <string name="data_interval_daily">Rozano</string>
+    <string name="data_interval_weekly">Har hafte</string>
+    <string name="data_interval_biweekly">Har 2 hafte</string>
+    <string name="data_interval_monthly">Har mahine (30 deenhan)</string>
+    <string name="data_retention_tasks">Muddo purain kam dahyo</string>
+    <string name="data_retention_count">Haane dahjandar record: %1$s</string>
+    <string name="data_retention_count_tasks">Haane dahjandar kam: %1$s</string>
+    <string name="data_retention_notice">Ghanan mulkan mein tax ain hisab kitab ja qanoon karobari record kei saal rakhan jo hukum dian tha. Unhan te amal karan awhan ji zimmewari aahe.</string>
+    <string name="data_reminder">Backup ji yaad dahani</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Kujh waqt khan backup na thahyo wayo aahe. Jekadahen hi device gum thi wanje ya kharab thi wanje ta awhan jo data ba gum thi weendo.</string>
+    <string name="data_delete_all">Samoori data dahyo</string>
+    <string name="data_delete_all_text">Hin app ji samoori data ain settings hin device tan dahi weendi. Awhan jon save kayal ya mokalyal filoon rahandiyoon.</string>
+    <string name="data_storage_alert">Storage lagbhag bharji wayi aahe: %1$s khali. Hin raftaar san jaldi khatam thi saghe thi. Jai khali karyo, ya backup thahe purana record dahyo ya “%2$s” ghatayo.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Band karyo</string>
+    <string name="data_damaged">Hin app jo data kharab thi wayo aahe. Kujh bi daatho na wayo aahe.</string>
+</resources>

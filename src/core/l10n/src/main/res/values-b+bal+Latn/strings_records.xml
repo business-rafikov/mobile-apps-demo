@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Angat hich record nest</string>
+    <string name="records_empty_body_add">Shomay izaafa kutageen record idha gindag bant.</string>
+    <string name="records_load_failed">Record load na butant.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tarteeb: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Har yak</string>
+    <string name="records_no_match">Shumay shohaaz ya filteran gon hich record na horit.</string>
+    <string name="records_clear_search_and_filters">Shohaaz o filter dar kanit</string>
+    <string name="records_delete_title">Ay record gaar bebit?</string>
+    <string name="records_delete_body">Aiye photo, audio clip, link o save nakutageen badli ham gaar bant. Ay padha gardaing na bit.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Gachin kutageen record gaar bebant?</string>
+    <string name="records_delete_many_body">Aayaani photo, audio clip, link o save nakutageen badli ham gaar bant. Ay padha gardaing na bit.</string>
+    <string name="records_selected_count">Gachin kutag: %1$d</string>
+    <string name="records_select_all">Sajja a gachin bikanit</string>
+    <string name="records_delete_failed">Gaar kanag na but. Padha jahd bikanit.</string>
+    <string name="records_missing">Ay record nun nest.</string>
+    <string name="records_item_none">Hich record nest</string>
+    <string name="records_item_choose">Record gachin bikanit</string>
+    <string name="records_filter_more">Dega filter</string>
+    <string name="records_filter_form_body">Hama record pesh daarag bant ki har toli e yak gachine a gon hamdap ant. Dasta wati cher dastagaan ham hawaar kant.</string>
+    <string name="records_filter_task_types">Kaar e tahar</string>
+    <string name="records_filter_apply">Record pesh bidaar</string>
+</resources>

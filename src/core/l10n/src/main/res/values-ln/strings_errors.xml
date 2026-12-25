@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Esika ya kobomba na esaleli etondi. Bósala esika mpe bómeka lisusu.</string>
+    <string name="errors_save_failed">Kobomba ekokaki te. Bómeka lisusu.</string>
+    <string name="errors_settings_unreadable">Mibongiseli ekoki kotángama te. Bómeka lisusu.</string>
+    <string name="errors_settings_reset">Mibongiseli ebebaki mpe ezongisami na ebandeli. Talá yango.</string>
+</resources>

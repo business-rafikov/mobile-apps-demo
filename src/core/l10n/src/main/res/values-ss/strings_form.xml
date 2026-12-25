@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Akusiyo inombolo yelucingo levumelekile. Yilungise, noma ukhetse live layo bese ususa tinombolo letengetiwe.</string>
+    <string name="form_phone_country_choose">Khetsa live</string>
+    <string name="form_phone_country_title">Live lenombolo</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Lasetjentiswe nyalo nje</string>
+    <string name="form_phone_country_all">Onkhe emave netifundza</string>
+    <string name="form_error_required">Kuyadzingeka</string>
+    <string name="form_error_not_a_number">Faka inombolo.</string>
+    <string name="form_error_ambiguous_number">Lenombolo ayicacile. Sebentisa %1$s kumadesimali futsi ungafaki tehlukanisi tetinkhulungwane.</string>
+    <string name="form_error_format">Ifomethi ayivumelekile.</string>
+    <string name="form_error_below_min">Kufanele kube lokungenani %1$s.</string>
+    <string name="form_error_above_max">Akufanele kwendlule %1$s.</string>
+    <string name="form_error_phone_characters">Sebentisa tinombolo, +, tikhala, emadeshi nebakaki kuphela.</string>
+    <string name="form_error_email">Faka likheli le-imeyili njenge-libito@example.com.</string>
+    <string name="form_error_no_currency">Kute imali lesetiwe. Khetsa yinye ku-Emasethingi.</string>
+    <string name="form_error_scan">Lekhodi ayikhoni kusetjentiswa. Yifundze futsi.</string>
+    <string name="form_error_value">Leli nani alikhoni kusetjentiswa. Lifake futsi.</string>
+    <string name="form_error_messenger_no_phone">Lesevisi ayibatfoli bantfu ngenombolo yelucingo. Faka libito lemsebentisi.</string>
+    <string name="form_error_messenger_username">Leli libito lemsebentisi noma i-ID alivumelekile kulesevisi.</string>
+    <string name="form_error_messenger_link">Lesi sixhumanisi akusiso sixhumanisi sephrofayela yalesevisi.</string>
+    <string name="form_error_messenger_workspace">Faka libito le-workspace elikhelini layo (libito.slack.com).</string>
+    <string name="form_error_messenger_name">Faka libito leluhlelo lwemilayeto (kufika etinhlavwini letingu-50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Faka lokungenani luhlavu lolungu-%d.</item>
+        <item quantity="other">Faka lokungenani tinhlavu letingu-%d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Sebentisa luhlavu lolungu-%d kuphela.</item>
+        <item quantity="other">Sebentisa tinhlavu letingu-%d kuphela.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Sebentisa lidesimali lelingu-%d kuphela.</item>
+        <item quantity="other">Sebentisa emadesimali langu-%d kuphela.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Khetsa lokungenani lokukhetfwa lokungu-%d.</item>
+        <item quantity="other">Khetsa lokungenani lokukhetfwa lokungu-%d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Khetsa lokukhetfwa lokungu-%d kuphela.</item>
+        <item quantity="other">Khetsa lokukhetfwa lokungu-%d kuphela.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Akusetiwe</string>
+    <string name="form_boolean_yes">Yebo</string>
+    <string name="form_boolean_no">Cha</string>
+    <string name="form_action_clear">Sula</string>
+    <string name="form_time_title">Khetsa sikhatsi</string>
+    <string name="form_currency_title">Imali</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Inombolo yelucingo</string>
+    <string name="form_messenger_kind_username">Libito lemsebentisi</string>
+    <string name="form_messenger_kind_id">I-ID</string>
+    <string name="form_messenger_name_label">Luhlelo lwemilayeto</string>
+    <string name="form_messenger_workspace_label">I-Workspace</string>
+    <string name="form_messenger_member_id_label">I-ID yelilunga</string>
+    <string name="form_scan_none">Akukafundvwa lutfo</string>
+    <string name="form_scan_read">Fundza esitfombeni</string>
+    <string name="form_scan_read_again">Fundza futsi</string>
+    <string name="form_scan_format">Ifomethi: %1$s</string>
+    <string name="form_photos_label">Titfombe</string>
+    <string name="form_clips_label">Imisindvo</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Sadharon</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App-er bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Oncholer format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Halka</string>
+    <string name="settings_theme_dark">Garho</string>
+    <string name="settings_currency_change">Age theke lekha porimaner shongkha eki thake, shudhu notun mudray dekhano hoy.</string>
+    <string name="settings_icon_style">Icon-er dhoron</string>
+    <string name="settings_icon_multicolored">Bohurongi</string>
+    <string name="settings_icon_black_white">Shada-kalo</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV bibhajok</string>
+    <string name="settings_delimiter_region">Onchol onujayi</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Export-er bhasha</string>
+    <string name="settings_same_as_app">App-er motoi</string>
+    <string name="settings_export_region">Export-er oncholer format</string>
+    <string name="settings_export_machine">Computer-er jonno (ISO)</string>
+    <string name="settings_export_value_keys">Maner code jog korun</string>
+    <string name="settings_export_recipient">Default email prapok</string>
+    <string name="settings_export_subject">Email-er bishoy</string>
+    <string name="settings_export_notice">Export-er age gopaniyotar notice dekhan</string>
+    <string name="settings_search_accents">Khonjar shomoy accent bad dey</string>
+</resources>

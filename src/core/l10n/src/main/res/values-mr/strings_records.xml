@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अजून कोणतेही रेकॉर्ड नाही</string>
+    <string name="records_empty_body_add">तुम्ही जोडलेले रेकॉर्ड येथे दिसतात.</string>
+    <string name="records_load_failed">रेकॉर्ड लोड होऊ शकले नाहीत.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कोणतेही</string>
+    <string name="records_no_match">तुमच्या शोध किंवा फिल्टरशी जुळणारे रेकॉर्ड नाही.</string>
+    <string name="records_clear_search_and_filters">शोध आणि फिल्टर काढा</string>
+    <string name="records_delete_title">हे रेकॉर्ड हटवायचे?</string>
+    <string name="records_delete_body">त्याचे फोटो, ऑडिओ क्लिप, लिंक आणि सेव्ह न केलेले बदलही हटवले जातील. हे पूर्ववत करता येत नाही.</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडिओ क्लिप: %1$d</string>
+    <string name="records_delete_many_title">निवडलेले रेकॉर्ड हटवायचे?</string>
+    <string name="records_delete_many_body">त्यांचे फोटो, ऑडिओ क्लिप, लिंक आणि सेव्ह न केलेले बदलही हटवले जातील. हे पूर्ववत करता येत नाही.</string>
+    <string name="records_selected_count">निवडलेले: %1$d</string>
+    <string name="records_select_all">सर्व निवडा</string>
+    <string name="records_delete_failed">हटवता आले नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="records_missing">हे रेकॉर्ड आता अस्तित्वात नाही.</string>
+    <string name="records_item_none">कोणतेही रेकॉर्ड नाही</string>
+    <string name="records_item_choose">रेकॉर्ड निवडा</string>
+    <string name="records_filter_more">आणखी फिल्टर</string>
+    <string name="records_filter_form_body">तुम्ही वापरलेल्या प्रत्येक गटातील किमान एका निवडीशी जुळणारे रेकॉर्ड दाखवते. वर्गात त्याचे उपवर्ग समाविष्ट असतात.</string>
+    <string name="records_filter_task_types">कार्याचे प्रकार</string>
+    <string name="records_filter_apply">रेकॉर्ड दाखवा</string>
+</resources>

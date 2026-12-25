@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Agaramid iti backup</string>
+    <string name="data_backup_content">Adda iti backup dagiti amin a rekord, ladawan ken audio clip-mo, ngem saan a karaman dagiti setting.</string>
+    <string name="data_operation_running">Adda pay sabali nga aramid nga agtartaray. Urayen a malpas.</string>
+    <string name="data_restore">Isubli manipud iti backup</string>
+    <string name="data_restore_choose">Pilien ti backup file</string>
+    <string name="data_restore_wrong_password">Saan nga umiso a password</string>
+    <string name="data_restore_not_backup">Nadadael daytoy a file wenno saan a backup daytoy nga app.</string>
+    <string name="data_restore_newer">Naaramid daytoy a backup iti baro a bersion ti app. I-update nga umuna ti app.</string>
+    <string name="data_restore_merge">Inayon iti adda a data</string>
+    <string name="data_restore_merge_text">No adda ti rekord iti agpada, ti naudi a nabaliwan a bersion ti maidulin.</string>
+    <string name="data_restore_replace">Sukatan ti adda a data</string>
+    <string name="data_restore_replace_text">Maikkat nga umuna ti amin a data nga adda ita iti app.</string>
+    <string name="data_restore_done">Naisublin ti backup.</string>
+    <string name="data_restore_links">Dagiti kontak a saanen a naisilpo iti kontak ti telepono: %1$d</string>
+    <string name="data_retention_keep">Idulin dagiti rekord iti uneg ti</string>
+    <string name="data_retention_forever">Agnanayon</string>
+    <string name="data_retention_custom">Bukod a bilang ti aldaw</string>
+    <string name="data_retention_interval">Ikkaten dagiti naglabas a rekord</string>
+    <string name="data_interval_daily">Inaldaw</string>
+    <string name="data_interval_weekly">Linawas</string>
+    <string name="data_interval_biweekly">Tunggal 2 a lawas</string>
+    <string name="data_interval_monthly">Binulan (30 nga aldaw)</string>
+    <string name="data_retention_tasks">Ikkaten dagiti naglabas a trabaho</string>
+    <string name="data_retention_count">Dagiti rekord a maikkat ita: %1$s</string>
+    <string name="data_retention_count_tasks">Dagiti trabaho a maikkat ita: %1$s</string>
+    <string name="data_retention_notice">Iti adu a pagilian, kalikaguman dagiti linteg ti buis ken accounting a maidulin dagiti rekord ti negosio iti sumagmamano a tawen. Rebbengem ti agtulnog kadagitoy.</string>
+    <string name="data_reminder">Palagip ti backup</string>
+    <string name="data_reminder_off">Iddep</string>
+    <string name="data_reminder_text">Nabayagen nga awan ti naaramid a backup. No mapukaw wenno madadael daytoy a device, mapukaw met ti datam.</string>
+    <string name="data_delete_all">Ikkaten amin a data</string>
+    <string name="data_delete_all_text">Maikkat iti daytoy a device ti amin a data ken setting daytoy nga app. Agtalinaed dagiti file nga indulin wenno impatulodmo.</string>
+    <string name="data_storage_alert">Dandanin mapunno ti storage: %1$s ti nawaya. Iti agdama a kapartak, mabalin a maibus iti mabiit. Mangwaya iti lugar, wenno mangaramid iti backup ket ikkaten dagiti daan a rekord wenno paababaen ti “%2$s”.</string>
+    <string name="data_storage_settings">Settings ti storage</string>
+    <string name="data_settings_open">Settings ti data</string>
+    <string name="data_storage_close">Irikep</string>
+    <string name="data_damaged">Nadadael ti data daytoy nga app. Awan ti naikkat.</string>
+</resources>

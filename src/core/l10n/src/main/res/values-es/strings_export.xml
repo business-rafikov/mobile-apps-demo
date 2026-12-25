@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formato</string>
+    <string name="export_file_summary">Resumen</string>
+    <string name="export_file_created">Creado</string>
+    <string name="export_count">Registros: %1$d</string>
+    <string name="export_format_xlsx">Hoja de cálculo (XLSX)</string>
+    <string name="export_format_csv">Tabla simple (CSV)</string>
+    <string name="export_format_txt">Texto legible (TXT)</string>
+    <string name="export_include_photos">Incluir fotos</string>
+    <string name="export_include_audio">Incluir clips de audio</string>
+    <string name="export_state_protected">Los archivos estarán protegidos con contraseña.</string>
+    <string name="export_state_unprotected">Los archivos no estarán protegidos. Cualquiera que reciba el archivo puede leerlo, incluido el servicio de mensajería o correo.</string>
+    <string name="export_password_label">Contraseña</string>
+    <string name="export_password_show">Mostrar contraseña</string>
+    <string name="export_password_hide">Ocultar contraseña</string>
+    <string name="export_password_generate">Generar contraseña</string>
+    <string name="export_password_too_short">Use al menos %1$d caracteres.</string>
+    <string name="export_password_weak">Contraseña débil</string>
+    <string name="export_password_medium">Contraseña media</string>
+    <string name="export_password_strong">Contraseña segura</string>
+    <string name="export_password_guidance">Envíe la contraseña por un canal distinto al del archivo. El destinatario necesita un programa que abra archivos ZIP cifrados con AES, como 7-Zip, WinRAR o Keka.</string>
+    <string name="export_notice_title">Antes de exportar</string>
+    <string name="export_notice_body">• El archivo sale de la protección de esta aplicación.\n• Usted es responsable de quién lo recibe y de cómo lo envía.\n• Los datos personales enviados por mensajería o correo pueden estar sujetos a la ley de protección de datos.</string>
+    <string name="export_notice_hide">No volver a mostrar</string>
+    <string name="export_create">Crear archivo</string>
+    <string name="export_phase_preparing">Preparando…</string>
+    <string name="export_phase_records">Escribiendo registros…</string>
+    <string name="export_phase_attachments">Añadiendo fotos y clips de audio…</string>
+    <string name="export_phase_finishing">Finalizando…</string>
+    <string name="export_failed">No se pudo crear el archivo. Inténtelo de nuevo.</string>
+    <string name="export_storage_full">No hay espacio suficiente. Libere al menos %1$s e inténtelo de nuevo.</string>
+    <string name="export_ready">El archivo está listo.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

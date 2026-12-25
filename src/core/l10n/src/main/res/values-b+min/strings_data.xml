@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Buek cadangan</string>
+    <string name="data_backup_content">Cadangan barisi sadonyo catatan, foto jo klip audio Sanak, tapi indak tamasuak pangaturan.</string>
+    <string name="data_operation_running">Karajo lain masih bajalan. Tunggu sampai salasai.</string>
+    <string name="data_restore">Pulihan dari cadangan</string>
+    <string name="data_restore_choose">Piliah berkas cadangan</string>
+    <string name="data_restore_wrong_password">Kato sandi salah</string>
+    <string name="data_restore_not_backup">Berkas iko rusak atau bukan cadangan aplikasi iko.</string>
+    <string name="data_restore_newer">Cadangan iko dibuek jo versi aplikasi nan labiah baru. Pabarui aplikasi dulu.</string>
+    <string name="data_restore_merge">Tambahan ka data nan ado</string>
+    <string name="data_restore_merge_text">Kok catatan ado di kaduonyo, versi nan tarakhir diubah nan disimpan.</string>
+    <string name="data_restore_replace">Ganti data nan ado</string>
+    <string name="data_restore_replace_text">Sadonyo data nan kini ado di aplikasi dihapuih dulu.</string>
+    <string name="data_restore_done">Cadangan alah dipulihan.</string>
+    <string name="data_restore_links">Kontak nan indak tahubuang lai jo kontak telepon: %1$d</string>
+    <string name="data_retention_keep">Simpan catatan salamo</string>
+    <string name="data_retention_forever">Salamonyo</string>
+    <string name="data_retention_custom">Jumlah hari surang</string>
+    <string name="data_retention_interval">Hapuih catatan nan kadaluarsa</string>
+    <string name="data_interval_daily">Tiok hari</string>
+    <string name="data_interval_weekly">Tiok minggu</string>
+    <string name="data_interval_biweekly">Tiok 2 minggu</string>
+    <string name="data_interval_monthly">Tiok bulan (30 hari)</string>
+    <string name="data_retention_tasks">Hapuih karajo nan kadaluarsa</string>
+    <string name="data_retention_count">Catatan nan dihapuih kini: %1$s</string>
+    <string name="data_retention_count_tasks">Karajo nan dihapuih kini: %1$s</string>
+    <string name="data_retention_notice">Di banyak nagara, hukum pajak jo akuntansi mawajibkan catatan usaho disimpan babarapo taun. Sanak nan batangguang jawab untuak mamatuahinyo.</string>
+    <string name="data_reminder">Paingek cadangan</string>
+    <string name="data_reminder_off">Mati</string>
+    <string name="data_reminder_text">Alah lamo indak ado cadangan. Kok perangkat ko hilang atau rusak, data Sanak hilang pulo.</string>
+    <string name="data_delete_all">Hapuih sadonyo data</string>
+    <string name="data_delete_all_text">Sadonyo data jo pangaturan aplikasi ko ka dihapuih dari perangkat ko. Berkas nan alah Sanak simpan atau kirim tatap ado.</string>
+    <string name="data_storage_alert">Panyimpanan ampia panuah: %1$s kosong. Jo kacapatan kini, bisa habih sabanta lai. Kosongkan tampek, atau buek cadangan jo hapuih catatan lamo atau pendekkan “%2$s”.</string>
+    <string name="data_storage_settings">Pangaturan panyimpanan</string>
+    <string name="data_settings_open">Pangaturan data</string>
+    <string name="data_storage_close">Tutuik</string>
+    <string name="data_damaged">Data aplikasi ko rusak. Indak ado nan dihapuih.</string>
+</resources>

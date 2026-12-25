@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ithu shariyaaya phone nampar alla. Athu thirutthuka, allenkil athinte raajyam thirannedutthu adhika akkangal neekkuka.</string>
+    <string name="form_phone_country_choose">Raajyam thirannedukkuka</string>
+    <string name="form_phone_country_title">Namparinte raajyam</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Adutthide upayogichchava</string>
+    <string name="form_phone_country_all">Ellaa raajyangalum pradeshangalum</string>
+    <string name="form_error_required">Aavashyamaanu</string>
+    <string name="form_error_not_a_number">Oru samkhya nalkuka.</string>
+    <string name="form_error_ambiguous_number">Ee samkhya vyakthamalla. Dashaamshatthinu %1$s upayogikkuka, aayiram verthirikkalukal ozhivaakkuka.</string>
+    <string name="form_error_format">Formattu shariyalla.</string>
+    <string name="form_error_below_min">Kurannathu %1$s aayirikkanam.</string>
+    <string name="form_error_above_max">Paramaavadhi %1$s aayirikkanam.</string>
+    <string name="form_error_phone_characters">Akkangal, +, spesukal, daashukal, braakkattukal enniva maathram upayogikkuka.</string>
+    <string name="form_error_email">Name@example.com polulla imeyil vilaasam nalkuka.</string>
+    <string name="form_error_no_currency">Karansi sajjeekarichchittilla. Krameekaranangalil onnu thirannedukkuka.</string>
+    <string name="form_error_scan">Ee kodu upayogikkaanaakilla. Athu veentum vaayikkuka.</string>
+    <string name="form_error_value">Ee moolyam upayogikkaanaakilla. Athu veentum nalkuka.</string>
+    <string name="form_error_messenger_no_phone">Ee sevanam phone nampar vazhi aalukale kantetthunnilla. Upayokthrunaamam nalkuka.</string>
+    <string name="form_error_messenger_username">Ee upayokthrunaamam allenkil ID ee sevanatthinu shariyalla.</string>
+    <string name="form_error_messenger_link">Ee linku ee sevanatthinte prophail linku alla.</string>
+    <string name="form_error_messenger_workspace">Varkkuspesinte peru athinte vilaasatthil ninnu nalkuka (name.slack.com).</string>
+    <string name="form_error_messenger_name">Mesancharinte peru nalkuka (paramaavadhi 50 aksharangal).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kurannathu %d aksharam nalkuka.</item>
+        <item quantity="other">Kurannathu %d aksharangal nalkuka.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Paramaavadhi %d aksharam upayogikkuka.</item>
+        <item quantity="other">Paramaavadhi %d aksharangal upayogikkuka.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashaamshatthinu shesham paramaavadhi %d akkam upayogikkuka.</item>
+        <item quantity="other">Dashaamshatthinu shesham paramaavadhi %d akkangal upayogikkuka.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kurannathu %d opshan thirannedukkuka.</item>
+        <item quantity="other">Kurannathu %d opshanukal thirannedukkuka.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Paramaavadhi %d opshan thirannedukkuka.</item>
+        <item quantity="other">Paramaavadhi %d opshanukal thirannedukkuka.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Sajjamaakkiyittilla</string>
+    <string name="form_boolean_yes">Athe</string>
+    <string name="form_boolean_no">Illa</string>
+    <string name="form_action_clear">Maaykkuka</string>
+    <string name="form_time_title">Samayam thirannedukkuka</string>
+    <string name="form_currency_title">Karansi</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone nampar</string>
+    <string name="form_messenger_kind_username">Upayokthrunaamam</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mesanchar</string>
+    <string name="form_messenger_workspace_label">Varkkuspesu</string>
+    <string name="form_messenger_member_id_label">Amga ID</string>
+    <string name="form_scan_none">Ithuvare onnum vaayichchittilla</string>
+    <string name="form_scan_read">Photoyil ninnu vaayikkuka</string>
+    <string name="form_scan_read_again">Veentum vaayikkuka</string>
+    <string name="form_scan_format">Formattu: %1$s</string>
+    <string name="form_photos_label">Photokal</string>
+    <string name="form_clips_label">Audio clippukal</string>
+</resources>

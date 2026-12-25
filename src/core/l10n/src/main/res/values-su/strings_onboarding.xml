@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilih basa anjeun</string>
+    <string name="onboarding_continue">Teraskeun</string>
+    <string name="onboarding_adult_title">Naha umur anjeun 18 atawa leuwih?</string>
+    <string name="onboarding_adult_body">Aplikasi ieu ngan pikeun jalma déwasa. Mangga konfirmasi yén umur anjeun 18 taun atawa leuwih.</string>
+    <string name="onboarding_adult_yes">Enya, umur abdi 18 ka luhur</string>
+    <string name="onboarding_adult_no">Henteu</string>
+    <string name="onboarding_not_adult_title">Ngan pikeun déwasa</string>
+    <string name="onboarding_not_adult_body">Anjeun kudu umur 18 atawa leuwih pikeun ngagunakeun aplikasi ieu.</string>
+    <string name="onboarding_close_app">Tutup aplikasi</string>
+    <string name="onboarding_terms_title">Katangtuan jeung privasi</string>
+    <string name="onboarding_terms_body">Mangga buka sarta baca unggal dokumén di handap. Ku ngetok Tampi, anjeun satuju kana Katangtuan Pamakéan sarta ngonfirmasi yén anjeun geus maca Kawijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Katangtuan anu dianyarkeun</string>
+    <string name="onboarding_terms_updated_body">Dokumén hukum urang geus robah. Mangga buka sarta baca unggal dokumén di handap, tuluy ketok Tampi pikeun neraskeun ngagunakeun aplikasi.</string>
+    <string name="onboarding_terms_opened">Geus dibuka</string>
+    <string name="onboarding_terms_not_opened">Can dibuka</string>
+    <string name="onboarding_terms_open_hint">Buka unggal dokumén supaya Tampi bisa dipaké.</string>
+    <string name="onboarding_terms_accept">Tampi</string>
+    <string name="onboarding_encryption_title">Data anjeun jeung énkripsi</string>
+    <string name="onboarding_encryption_body">Sacara standar, data anjeun disimpen tanpa énkripsi dina alat ieu. Lamun anjeun hayang énkripsi, hurungkeun saméméh ngasupkeun data sénsitif: data anu kungsi disimpen tanpa énkripsi teu bisa dihapus tuntas tina panyimpenan alat engké.</string>
+    <string name="onboarding_encryption_turn_on">Hurungkeun énkripsi</string>
+    <string name="onboarding_encryption_not_now">Lain ayeuna</string>
+    <string name="onboarding_region_title">Nagara jeung mata uang</string>
+    <string name="onboarding_region_body">Nagara anjeun nangtukeun kumaha angka, tanggal, jeung nomer telepon ditémbongkeun. Mata uang dipaké pikeun sakabéh jumlah dina aplikasi.</string>
+    <string name="onboarding_region_country_label">Nagara atawa wilayah</string>
+    <string name="onboarding_region_currency_choose">Pilih mata uang</string>
+</resources>

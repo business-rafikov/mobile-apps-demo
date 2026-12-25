@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ovina</string>
+    <string name="home_section_tasks">Upange</string>
+    <string name="home_section_contacts">Omanu vokulivangela</string>
+    <string name="home_section_groups">Olohuasi</string>
+    <string name="home_section_categories">Ovikasi</string>
+    <string name="home_section_locations">Ovilua</string>
+    <string name="home_section_settings">Definição</string>
+    <string name="home_action_new_item">Ocina cimue</string>
+</resources>

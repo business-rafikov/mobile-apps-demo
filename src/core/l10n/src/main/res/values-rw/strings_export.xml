@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ubwoko</string>
+    <string name="export_file_summary">Incamake</string>
+    <string name="export_file_created">Byakozwe</string>
+    <string name="export_count">Inyandiko: %1$d</string>
+    <string name="export_format_xlsx">Urupapuro rw\'imibare (XLSX)</string>
+    <string name="export_format_csv">Imbonerahamwe yoroshye (CSV)</string>
+    <string name="export_format_txt">Umwandiko usomeka (TXT)</string>
+    <string name="export_include_photos">Shyiramo amafoto</string>
+    <string name="export_include_audio">Shyiramo amajwi</string>
+    <string name="export_state_protected">Dosiye zizarindwa n\'ijambobanga.</string>
+    <string name="export_state_unprotected">Dosiye ntizizarindwa. Umuntu wese ubonye dosiye ashobora kuyisoma, harimo na serivisi y\'ubutumwa cyangwa imeyili.</string>
+    <string name="export_password_label">Ijambobanga</string>
+    <string name="export_password_show">Erekana ijambobanga</string>
+    <string name="export_password_hide">Hisha ijambobanga</string>
+    <string name="export_password_generate">Kora ijambobanga</string>
+    <string name="export_password_too_short">Koresha nibura inyuguti %1$d.</string>
+    <string name="export_password_weak">Ijambobanga ridakomeye</string>
+    <string name="export_password_medium">Ijambobanga riringaniye</string>
+    <string name="export_password_strong">Ijambobanga rikomeye</string>
+    <string name="export_password_guidance">Ohereza ijambobanga mu yindi nzira itari iya dosiye. Uyakira akeneye porogaramu ifungura dosiye za ZIP zifungishije AES, nka 7-Zip, WinRAR cyangwa Keka.</string>
+    <string name="export_notice_title">Mbere yo gusohora</string>
+    <string name="export_notice_body">• Dosiye iva mu burinzi bw\'iyi porogaramu.\n• Ni wowe ubazwa uyakira n\'uko uyohereza.\n• Amakuru bwite yoherejwe mu butumwa cyangwa kuri imeyili ashobora kugengwa n\'itegeko rirengera amakuru bwite.</string>
+    <string name="export_notice_hide">Ntuzongere kwerekana</string>
+    <string name="export_create">Kora dosiye</string>
+    <string name="export_phase_preparing">Birategurwa…</string>
+    <string name="export_phase_records">Harandikwa inyandiko…</string>
+    <string name="export_phase_attachments">Harongerwamo amafoto n\'amajwi…</string>
+    <string name="export_phase_finishing">Birarangizwa…</string>
+    <string name="export_failed">Dosiye ntiyashoboye gukorwa. Ongera ugerageze.</string>
+    <string name="export_storage_full">Umwanya ntuhagije. Kuraho nibura %1$s wongere ugerageze.</string>
+    <string name="export_ready">Dosiye iriteguye.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

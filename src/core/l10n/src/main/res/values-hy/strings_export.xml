@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ձևաչափ</string>
+    <string name="export_file_summary">Ամփոփում</string>
+    <string name="export_file_created">Ստեղծվել է</string>
+    <string name="export_count">Գրառումներ՝ %1$d</string>
+    <string name="export_format_xlsx">Աղյուսակաթերթ (XLSX)</string>
+    <string name="export_format_csv">Պարզ աղյուսակ (CSV)</string>
+    <string name="export_format_txt">Ընթեռնելի տեքստ (TXT)</string>
+    <string name="export_include_photos">Ներառել լուսանկարները</string>
+    <string name="export_include_audio">Ներառել ձայնագրությունները</string>
+    <string name="export_state_protected">Ֆայլերը պաշտպանված կլինեն գաղտնաբառով։</string>
+    <string name="export_state_unprotected">Ֆայլերը պաշտպանված չեն լինի։ Ֆայլը ստացող ցանկացած ոք կարող է կարդալ այն, ներառյալ հաղորդագրությունների կամ էլ․ փոստի ծառայությունը։</string>
+    <string name="export_password_label">Գաղտնաբառ</string>
+    <string name="export_password_show">Ցույց տալ գաղտնաբառը</string>
+    <string name="export_password_hide">Թաքցնել գաղտնաբառը</string>
+    <string name="export_password_generate">Ստեղծել գաղտնաբառ</string>
+    <string name="export_password_too_short">Օգտագործեք առնվազն %1$d նիշ։</string>
+    <string name="export_password_weak">Թույլ գաղտնաբառ</string>
+    <string name="export_password_medium">Միջին գաղտնաբառ</string>
+    <string name="export_password_strong">Ուժեղ գաղտնաբառ</string>
+    <string name="export_password_guidance">Գաղտնաբառն ուղարկեք ֆայլից տարբեր ուղիով։ Ստացողին անհրաժեշտ է AES-ով գաղտնագրված ZIP ֆայլեր բացող ծրագիր, օրինակ՝ 7-Zip, WinRAR կամ Keka։</string>
+    <string name="export_notice_title">Արտահանելուց առաջ</string>
+    <string name="export_notice_body">• Ֆայլը դուրս է գալիս այս հավելվածի պաշտպանությունից։\n• Դուք եք պատասխանատու, թե ով է այն ստանում և ինչպես եք ուղարկում։\n• Մեսենջերով կամ էլ․ փոստով ուղարկված անձնական տվյալները կարող են ենթարկվել տվյալների պաշտպանության օրենքին։</string>
+    <string name="export_notice_hide">Այլևս ցույց չտալ</string>
+    <string name="export_create">Ստեղծել ֆայլ</string>
+    <string name="export_phase_preparing">Նախապատրաստվում է…</string>
+    <string name="export_phase_records">Գրառումները գրվում են…</string>
+    <string name="export_phase_attachments">Ավելացվում են լուսանկարներ և ձայնագրություններ…</string>
+    <string name="export_phase_finishing">Ավարտվում է…</string>
+    <string name="export_failed">Ֆայլը հնարավոր չեղավ ստեղծել։ Կրկին փորձեք։</string>
+    <string name="export_storage_full">Բավարար տեղ չկա։ Ազատեք առնվազն %1$s և կրկին փորձեք։</string>
+    <string name="export_ready">Ֆայլը պատրաստ է։</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

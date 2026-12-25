@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Polokelo ya sedirisiwa e tletse. Golola sebaka mme o leke gape.</string>
+    <string name="errors_save_failed">Go boloka go paletse. Leka gape.</string>
+    <string name="errors_settings_unreadable">Dithulaganyo ga di kgone go balwa. Leka gape.</string>
+    <string name="errors_settings_reset">Dithulaganyo di ne di senyegile mme di beilwe sesha. Di tlhatlhobe.</string>
+</resources>

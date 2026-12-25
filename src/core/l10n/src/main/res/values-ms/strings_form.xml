@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Bukan nombor telefon yang sah. Betulkannya, atau pilih negaranya dan buang digit tambahan.</string>
+    <string name="form_phone_country_choose">Pilih negara</string>
+    <string name="form_phone_country_title">Negara nombor ini</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Digunakan baru-baru ini</string>
+    <string name="form_phone_country_all">Semua negara dan wilayah</string>
+    <string name="form_error_required">Wajib</string>
+    <string name="form_error_not_a_number">Masukkan nombor.</string>
+    <string name="form_error_ambiguous_number">Nombor ini tidak jelas. Gunakan %1$s untuk perpuluhan dan jangan gunakan pemisah ribuan.</string>
+    <string name="form_error_format">Format tidak sah.</string>
+    <string name="form_error_below_min">Mestilah sekurang-kurangnya %1$s.</string>
+    <string name="form_error_above_max">Mestilah tidak melebihi %1$s.</string>
+    <string name="form_error_phone_characters">Gunakan hanya digit, +, ruang, sengkang dan kurungan.</string>
+    <string name="form_error_email">Masukkan alamat e-mel seperti nama@example.com.</string>
+    <string name="form_error_no_currency">Tiada mata wang ditetapkan. Pilih satu dalam Tetapan.</string>
+    <string name="form_error_scan">Kod ini tidak dapat digunakan. Baca semula.</string>
+    <string name="form_error_value">Nilai ini tidak dapat digunakan. Masukkan semula.</string>
+    <string name="form_error_messenger_no_phone">Perkhidmatan ini tidak mencari orang melalui nombor telefon. Masukkan nama pengguna.</string>
+    <string name="form_error_messenger_username">Nama pengguna atau ID ini tidak sah untuk perkhidmatan ini.</string>
+    <string name="form_error_messenger_link">Pautan ini bukan pautan profil perkhidmatan ini.</string>
+    <string name="form_error_messenger_workspace">Masukkan nama ruang kerja daripada alamatnya (nama.slack.com).</string>
+    <string name="form_error_messenger_name">Masukkan nama aplikasi mesej (sehingga 50 aksara).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Masukkan sekurang-kurangnya %d aksara.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Gunakan tidak lebih daripada %d aksara.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Gunakan tidak lebih daripada %d tempat perpuluhan.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pilih sekurang-kurangnya %d pilihan.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pilih tidak lebih daripada %d pilihan.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Tidak ditetapkan</string>
+    <string name="form_boolean_yes">Ya</string>
+    <string name="form_boolean_no">Tidak</string>
+    <string name="form_action_clear">Kosongkan</string>
+    <string name="form_time_title">Pilih masa</string>
+    <string name="form_currency_title">Mata wang</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nombor telefon</string>
+    <string name="form_messenger_kind_username">Nama pengguna</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Aplikasi mesej</string>
+    <string name="form_messenger_workspace_label">Ruang kerja</string>
+    <string name="form_messenger_member_id_label">ID ahli</string>
+    <string name="form_scan_none">Belum ada yang dibaca</string>
+    <string name="form_scan_read">Baca daripada gambar</string>
+    <string name="form_scan_read_again">Baca semula</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip audio</string>
+</resources>

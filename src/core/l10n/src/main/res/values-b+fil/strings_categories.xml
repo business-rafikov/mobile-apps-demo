@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Wala pang kategorya</string>
+    <string name="categories_empty_body">Lalabas dito ang mga kategoryang idaragdag mo. Bawat kategorya ay maaaring may mga subkategorya.</string>
+    <string name="categories_no_match">Walang kategoryang tumutugma sa iyong hinahanap.</string>
+    <string name="categories_new_title">Bagong kategorya</string>
+    <string name="categories_name_label">Pangalan</string>
+    <string name="categories_parent_label">Magulang na kategorya</string>
+    <string name="categories_parent_none">Wala (pinakamataas na antas)</string>
+    <string name="categories_parent_locked">May mga subkategorya ang kategoryang ito, kaya nananatili ito sa pinakamataas na antas.</string>
+    <string name="categories_unsaved_body">Hindi pa naka-save ang mga pagbabago mo sa kategoryang ito. Kung aalis ka ngayon, mawawala ang mga ito.</string>
+    <string name="categories_save_failed">Hindi ma-save ang kategorya. Subukan ulit.</string>
+    <string name="categories_missing">Wala na ang kategoryang ito.</string>
+    <string name="categories_delete_title">Burahin ang kategoryang ito?</string>
+    <string name="categories_delete_body">Mabubura rin ang mga subkategorya nito. Mananatili ang mga tala; mawawalan lang sila ng mga kategoryang ito. Hindi na ito maaaring bawiin.</string>
+    <string name="categories_delete_subcategories">Mga subkategorya: %1$d</string>
+    <string name="categories_delete_items">Mga naka-link na tala: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Walang kategorya</string>
+    <string name="categories_item_choose">Pumili ng mga kategorya</string>
+</resources>

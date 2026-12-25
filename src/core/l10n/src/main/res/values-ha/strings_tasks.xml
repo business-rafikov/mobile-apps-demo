@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Babu aiki tukuna</string>
+    <string name="tasks_empty_body">Ayyukan da ka ƙara za su bayyana a nan.</string>
+    <string name="tasks_no_match">Babu aikin da ya dace da tacewarka.</string>
+    <string name="tasks_new_title">Sabon aiki</string>
+    <string name="tasks_show_done">Nuna ayyukan da aka gama</string>
+    <string name="tasks_description_label">Bayani</string>
+    <string name="tasks_details_label">Cikakken bayani</string>
+    <string name="tasks_severity_label">Muhimmanci</string>
+    <string name="tasks_severity_standard">Na yau da kullum</string>
+    <string name="tasks_severity_important">Mai muhimmanci</string>
+    <string name="tasks_severity_critical">Mai matuƙar muhimmanci</string>
+    <string name="tasks_type_task">Aiki</string>
+    <string name="tasks_type_issue">Matsala</string>
+    <string name="tasks_deadline_label">Lokacin ƙarshe</string>
+    <string name="tasks_cost_label">Kuɗi</string>
+    <string name="tasks_done_label">An gama</string>
+    <string name="tasks_assignee_label">Mai alhaki</string>
+    <string name="tasks_assignee_choose">Zaɓi mai alhaki</string>
+    <string name="tasks_item_choose">Zaɓi ayyuka</string>
+</resources>

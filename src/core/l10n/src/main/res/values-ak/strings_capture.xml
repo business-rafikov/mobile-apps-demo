@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR kenkan</string>
+    <string name="capture_qr_tips_body">Wɔkenkan QR wɔ saa mfidie yi so fi wo mfonini mu. Sɛ wopɛ nea ɛyɛ papa a:\n• Twa QR baako pɛ mfonini. Sɛ mfonini no wɔ QR pii a ɛsono emu biara a, wɔrenkenkan biara.\n• Ma QR no nyinaa nka mfonini no mu, ne n\'ano hann a atwa ho ahyia.\n• Hwɛ sɛ QR no da hɔ pefee, hann wɔ ho yiye, ɛnsua dodo, na wɔatwa fi n\'anim.\n• Kwati hann a ɛbɔ san, mpɔtɔ ne asase a akyea.\nQR bi wɔ hɔ a wɔntumi nkenkan: deɛ asɛe anaa wɔasiesie no dodo (logo kɛseɛ, kɔla nsonsonoeɛ kakra), nketewa te sɛ Micro QR ne QR a ɛyɛ ahinanan tenten, QR a wɔakyekyɛ mu nkyɛmu pii a ɛbom, ne barcode foforɔ.</string>
+    <string name="capture_barcode_tips_title">Barcode kenkan</string>
+    <string name="capture_barcode_tips_body">Wɔkenkan barcode wɔ saa mfidie yi so fi wo mfonini mu. Sɛ wopɛ nea ɛyɛ papa a:\n• Twa barcode baako pɛ mfonini. Sɛ mfonini no wɔ barcode pii a ɛsono emu biara a, wɔrenkenkan biara.\n• Ma barcode no nyinaa nka mfonini no mu, ne ano hann a ɛwɔ n\'ano abien no.\n• Kura kamera no tee na bɛn yiye sɛdeɛ nsensaneɛ no bɛyɛ mfonini no tɛtrɛtɛ dodoɔ no ma, na hwɛ sɛ ɛda hɔ pefee.\n• Kwati hann a ɛbɔ san ne asase a akyea.\nBarcode bi wɔ hɔ a wɔntumi nkenkan: deɛ asɛe, wɔatwa anaa ɛsua dodo, barcode a wɔasi so, ne 2D code te sɛ QR.</string>
+    <string name="capture_action_save">Kora so</string>
+    <string name="capture_saved">Wɔakora nkyerɛwee no so</string>
+    <string name="capture_save_failed">Wɔantumi ankora nkyerɛwee no so. San sɔ hwɛ.</string>
+    <string name="capture_unsaved_title">Twa deɛ wohyɛɛ mu no?</string>
+    <string name="capture_unsaved_body">Wɔnkoraa nkyerɛwee yi so ɛ. Sɛ wofi hɔ seesei a, deɛ wohyɛɛ mu no bɛyera.</string>
+    <string name="capture_unsaved_discard">Twa</string>
+    <string name="capture_unsaved_keep">Toa so sesa</string>
+    <string name="capture_draft_resume_text">Wowɔ nkyerɛwee a wɔnkoraa so fi %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Wowɔ nsakrae a wɔnkoraa so fi %1$s.</string>
+    <string name="capture_draft_resume">Toa so</string>
+    <string name="capture_draft_discard">Twa no</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Mfonini %1$d wɔ %2$d mu</item>
+        <item quantity="other">Mfonini %1$d wɔ %2$d mu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Fa mfonini %d ka ho kakra koraa.</item>
+        <item quantity="other">Fa mfonini %d ka ho kakra koraa.</item>
+    </plurals>
+    <string name="capture_photo_take">Twa mfonini</string>
+    <string name="capture_photo_choose">Yi mfonini</string>
+    <string name="capture_photo_description">Mfonini %1$d</string>
+    <string name="capture_attachment_earlier">Anim</string>
+    <string name="capture_attachment_later">Akyire</string>
+    <string name="capture_attachment_remove">Yi fi hɔ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Nne %1$d wɔ %2$d mu</item>
+        <item quantity="other">Nne %1$d wɔ %2$d mu</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Fa nne %d ka ho kakra koraa.</item>
+        <item quantity="other">Fa nne %d ka ho kakra koraa.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kɔsi %1$s nne biara</string>
+    <string name="capture_audio_clip">Nne %1$d, %2$s</string>
+    <string name="capture_audio_play">Bɔ</string>
+    <string name="capture_audio_stop_playback">Gyae</string>
+    <string name="capture_audio_record">Kyere nne</string>
+    <string name="capture_audio_choose">Yi nne fael</string>
+    <string name="capture_audio_recording">Ɛrekyere %1$s</string>
+    <string name="capture_audio_stop_recording">Gyae</string>
+    <string name="capture_media_processing">Ɛreyɛ adwuma…</string>
+    <string name="capture_microphone_title">Maekrofon</string>
+    <string name="capture_microphone_explanation">Sɛ wobɛkyere nne a, saa app yi hia maekrofon. Ɛkyere nne berɛ a worekyere nne nko ara, na ɛkora nne no so wɔ saa mfidie yi so.</string>
+    <string name="capture_microphone_continue">Toa so</string>
+    <string name="capture_microphone_off">Wɔadum maekrofon kwan ma saa app yi, enti ɛntumi nkyere nne. Wobɛtumi asɔ no wɔ app no nhyehyɛe mu, anaa fa nne fael ka ho mmom.</string>
+    <string name="capture_microphone_settings">Bue nhyehyɛe</string>
+    <string name="capture_scan_take_picture">Twa mfonini</string>
+    <string name="capture_scan_choose_picture">Yi mfonini</string>
+    <string name="capture_scan_not_found">Wɔanhunu code biara wɔ mfonini no mu. Hwɛ afotuo no na san sɔ hwɛ.</string>
+    <string name="capture_scan_several">Mfonini no wɔ code pii. Twa code baako pɛ mfonini.</string>
+    <string name="capture_scan_unreadable">Wɔntumi nkenkan saa mfonini yi.</string>
+    <string name="capture_photo_limit">Nkyerɛwee no wɔ mfonini dodoɔ a ɛsɛ dedaw.</string>
+    <string name="capture_photo_unreadable">Wɔntumi mfa saa mfonini yi nni dwuma.</string>
+    <string name="capture_audio_limit">Nkyerɛwee no wɔ nne dodoɔ a ɛsɛ dedaw.</string>
+    <string name="capture_audio_too_long">Saa nne yi wɔ tenten dodo.</string>
+    <string name="capture_audio_unreadable">Wɔntumi mfa saa nne fael yi nni dwuma.</string>
+    <string name="capture_audio_recording_failed">Nne kyere antumi amfiase. San sɔ hwɛ.</string>
+    <string name="capture_audio_playback_failed">Wɔntumi mmɔ saa nne yi.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nsangu ve ntete</string>
+    <string name="records_empty_body_add">Ba nsangu yina nge ke kotisa ta monana awa.</string>
+    <string name="records_load_failed">Ba nsangu me kangama ve.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ndonga: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Konso</string>
+    <string name="records_no_match">Nsangu mosi ve ke wakana ti kusosa to ba filtre na nge.</string>
+    <string name="records_clear_search_and_filters">Katula kusosa mpi ba filtre</string>
+    <string name="records_delete_title">Katula nsangu yai?</string>
+    <string name="records_delete_body">Bifwanisu na yo, bitini ya ndinga, bangwizani mpi bansoba yina bo me bumbisa ve ta katuka mpi. Yai ke vutuka ve.</string>
+    <string name="records_delete_photos">Bifwanisu: %1$d</string>
+    <string name="records_delete_clips">Bitini ya ndinga: %1$d</string>
+    <string name="records_delete_many_title">Katula nsangu yina nge me pona?</string>
+    <string name="records_delete_many_body">Bifwanisu na yo, bitini ya ndinga, bangwizani mpi bansoba yina bo me bumbisa ve ta katuka mpi. Yai ke vutuka ve.</string>
+    <string name="records_selected_count">Me ponama: %1$d</string>
+    <string name="records_select_all">Pona yonso</string>
+    <string name="records_delete_failed">Kukatula me lunga ve. Meka diaka.</string>
+    <string name="records_missing">Nsangu yai kele diaka ve.</string>
+    <string name="records_item_none">Bansangu ve</string>
+    <string name="records_item_choose">Pona bansangu</string>
+    <string name="records_filter_more">Bafiltre ya nkaka</string>
+    <string name="records_filter_form_body">Yo ke monisaka bansangu yina me wakana ti ata kima mosi ya nge me pona na konso kimvuka yina nge ke sadila. Kategori ke vandaka ti bakategori na yandi ya fioti.</string>
+    <string name="records_filter_task_types">Mitindu ya bisalu</string>
+    <string name="records_filter_apply">Monisa bansangu</string>
+</resources>

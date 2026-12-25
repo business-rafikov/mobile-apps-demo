@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Judul</string>
+    <string name="domain_fields_description_label">Pedaran</string>
+    <string name="domain_fields_rate_label">Tarif</string>
+    <string name="domain_fields_enabled_label">Aktip</string>
+    <string name="domain_fields_phone_label">Telepon</string>
+    <string name="domain_fields_photos_label">Poto</string>
+    <string name="domain_fields_voice_notes_label">Catetan sora</string>
+    <string name="domain_fields_reference_qr_label">QR rujukan</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

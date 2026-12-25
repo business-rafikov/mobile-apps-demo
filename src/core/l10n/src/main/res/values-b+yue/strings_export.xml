@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">格式</string>
+    <string name="export_file_summary">摘要</string>
+    <string name="export_file_created">建立時間</string>
+    <string name="export_count">記錄：%1$d</string>
+    <string name="export_format_xlsx">試算表（XLSX）</string>
+    <string name="export_format_csv">簡單表格（CSV）</string>
+    <string name="export_format_txt">易讀文字（TXT）</string>
+    <string name="export_include_photos">包括相片</string>
+    <string name="export_include_audio">包括錄音</string>
+    <string name="export_state_protected">檔案會有密碼保護。</string>
+    <string name="export_state_unprotected">檔案唔會受保護。任何攞到檔案嘅人都睇到內容，包括訊息或者電郵服務供應商。</string>
+    <string name="export_password_label">密碼</string>
+    <string name="export_password_show">顯示密碼</string>
+    <string name="export_password_hide">隱藏密碼</string>
+    <string name="export_password_generate">產生密碼</string>
+    <string name="export_password_too_short">請用最少 %1$d 個字元。</string>
+    <string name="export_password_weak">弱密碼</string>
+    <string name="export_password_medium">中等密碼</string>
+    <string name="export_password_strong">強密碼</string>
+    <string name="export_password_guidance">請用同檔案唔同嘅渠道傳送密碼。收件人需要可以開啟 AES 加密 ZIP 檔案嘅程式，例如 7-Zip、WinRAR 或者 Keka。</string>
+    <string name="export_notice_title">匯出之前</string>
+    <string name="export_notice_body">• 檔案會離開呢個應用程式嘅保護。\n• 邊個收到同點樣傳送，由你負責。\n• 用通訊程式或者電郵傳送嘅個人資料可能受資料保護法例規管。</string>
+    <string name="export_notice_hide">唔好再顯示</string>
+    <string name="export_create">建立檔案</string>
+    <string name="export_phase_preparing">準備緊…</string>
+    <string name="export_phase_records">寫緊記錄…</string>
+    <string name="export_phase_attachments">加緊相片同錄音…</string>
+    <string name="export_phase_finishing">完成緊…</string>
+    <string name="export_failed">建立唔到檔案。請再試一次。</string>
+    <string name="export_storage_full">空間唔夠。請騰出最少 %1$s 再試一次。</string>
+    <string name="export_ready">檔案準備好喇。</string>
+    <string name="export_ready_details">%1$s，%2$s</string>
+</resources>

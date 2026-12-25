@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ད་དུང་ཟིན་ཐོ་མེད།</string>
+    <string name="records_empty_body_add">ཁྱེད་ཀྱིས་ཁ་སྣོན་བྱས་པའི་ཟིན་ཐོ་འདིར་མངོན་ངེས།</string>
+    <string name="records_load_failed">ཟིན་ཐོ་ནང་འཇུག་བྱེད་མ་ཐུབ།</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">གོ་རིམ། %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">གང་རུང་།</string>
+    <string name="records_no_match">ཁྱེད་ཀྱི་འཚོལ་བ་འམ་འདེམས་སྒྲིག་དང་མཐུན་པའི་ཟིན་ཐོ་མེད།</string>
+    <string name="records_clear_search_and_filters">འཚོལ་བ་དང་འདེམས་སྒྲིག་སུབ།</string>
+    <string name="records_delete_title">ཟིན་ཐོ་འདི་སུབ་བམ།</string>
+    <string name="records_delete_body">དེའི་པར་དང་། སྒྲ་ཆ། འབྲེལ་མཐུད། ཉར་ཚགས་མ་བྱས་པའི་བཟོ་བཅོས་རྣམས་ཀྱང་སུབ་ངེས། འདི་ཕྱིར་ལྡོག་བྱེད་མི་ཐུབ།</string>
+    <string name="records_delete_photos">པར། %1$d</string>
+    <string name="records_delete_clips">སྒྲ་ཆ། %1$d</string>
+    <string name="records_delete_many_title">འདེམས་ཟིན་པའི་ཟིན་ཐོ་རྣམས་སུབ་བམ།</string>
+    <string name="records_delete_many_body">དེ་དག་གི་པར་དང་། སྒྲ་ཆ། འབྲེལ་མཐུད། ཉར་ཚགས་མ་བྱས་པའི་བཟོ་བཅོས་རྣམས་ཀྱང་སུབ་ངེས། འདི་ཕྱིར་ལྡོག་བྱེད་མི་ཐུབ།</string>
+    <string name="records_selected_count">འདེམས་ཟིན། %1$d</string>
+    <string name="records_select_all">ཚང་མ་འདེམས།</string>
+    <string name="records_delete_failed">སུབ་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="records_missing">ཟིན་ཐོ་འདི་ད་ལྟ་མེད།</string>
+    <string name="records_item_none">ཟིན་ཐོ་མེད།</string>
+    <string name="records_item_choose">ཟིན་ཐོ་འདེམས།</string>
+    <string name="records_filter_more">འཚག་མ་གཞན།</string>
+    <string name="records_filter_form_body">ཁྱེད་ཀྱིས་བེད་སྤྱོད་བྱེད་པའི་ཚོ་རེ་རེའི་ནང་གི་གདམ་ག་གཅིག་གམ་དེ་ལས་མང་བ་དང་མཐུན་པའི་ཟིན་ཐོ་སྟོན། དབྱེ་རིགས་ནང་དེའི་ཡན་ལག་དབྱེ་རིགས་ཚུད།</string>
+    <string name="records_filter_task_types">ལས་འགན་གྱི་རིགས།</string>
+    <string name="records_filter_apply">ཟིན་ཐོ་སྟོན།</string>
+</resources>

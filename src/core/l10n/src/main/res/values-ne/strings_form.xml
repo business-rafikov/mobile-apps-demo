@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">यो सही फोन नम्बर होइन। यसलाई सच्याउनुहोस्, वा यसको देश छानेर बढी अङ्क हटाउनुहोस्।</string>
+    <string name="form_phone_country_choose">देश छान्नुहोस्</string>
+    <string name="form_phone_country_title">नम्बरको देश</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">हालै प्रयोग गरिएका</string>
+    <string name="form_phone_country_all">सबै देश र क्षेत्र</string>
+    <string name="form_error_required">आवश्यक</string>
+    <string name="form_error_not_a_number">एउटा सङ्ख्या लेख्नुहोस्।</string>
+    <string name="form_error_ambiguous_number">यो सङ्ख्या प्रस्ट छैन। दशमलवका लागि %1$s प्रयोग गर्नुहोस् र हजारको विभाजक नराख्नुहोस्।</string>
+    <string name="form_error_format">ढाँचा सही छैन।</string>
+    <string name="form_error_below_min">कम्तीमा %1$s हुनुपर्छ।</string>
+    <string name="form_error_above_max">बढीमा %1$s हुनुपर्छ।</string>
+    <string name="form_error_phone_characters">अङ्क, +, खाली ठाउँ, ड्यास र कोष्ठ मात्र प्रयोग गर्नुहोस्।</string>
+    <string name="form_error_email">name@example.com जस्तो इमेल ठेगाना लेख्नुहोस्।</string>
+    <string name="form_error_no_currency">कुनै मुद्रा सेट गरिएको छैन। सेटिङमा एउटा छान्नुहोस्।</string>
+    <string name="form_error_scan">यो कोड प्रयोग गर्न सकिँदैन। फेरि पढ्नुहोस्।</string>
+    <string name="form_error_value">यो मान प्रयोग गर्न सकिँदैन। फेरि लेख्नुहोस्।</string>
+    <string name="form_error_messenger_no_phone">यो सेवाले फोन नम्बरबाट मान्छे खोज्दैन। प्रयोगकर्ता नाम लेख्नुहोस्।</string>
+    <string name="form_error_messenger_username">यो प्रयोगकर्ता नाम वा ID यो सेवाका लागि सही छैन।</string>
+    <string name="form_error_messenger_link">यो लिङ्क यो सेवाको प्रोफाइल लिङ्क होइन।</string>
+    <string name="form_error_messenger_workspace">वर्कस्पेसको नाम यसको ठेगानाबाट लेख्नुहोस् (name.slack.com)।</string>
+    <string name="form_error_messenger_name">मेसेन्जरको नाम लेख्नुहोस् (बढीमा 50 अक्षर)।</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">कम्तीमा %d अक्षर लेख्नुहोस्।</item>
+        <item quantity="other">कम्तीमा %d अक्षर लेख्नुहोस्।</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">बढीमा %d अक्षर प्रयोग गर्नुहोस्।</item>
+        <item quantity="other">बढीमा %d अक्षर प्रयोग गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">दशमलवपछि बढीमा %d अङ्क प्रयोग गर्नुहोस्।</item>
+        <item quantity="other">दशमलवपछि बढीमा %d अङ्क प्रयोग गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">कम्तीमा %d विकल्प छान्नुहोस्।</item>
+        <item quantity="other">कम्तीमा %d विकल्प छान्नुहोस्।</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">बढीमा %d विकल्प छान्नुहोस्।</item>
+        <item quantity="other">बढीमा %d विकल्प छान्नुहोस्।</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">सेट गरिएको छैन</string>
+    <string name="form_boolean_yes">हो</string>
+    <string name="form_boolean_no">होइन</string>
+    <string name="form_action_clear">खाली गर्नुहोस्</string>
+    <string name="form_time_title">समय छान्नुहोस्</string>
+    <string name="form_currency_title">मुद्रा</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">फोन नम्बर</string>
+    <string name="form_messenger_kind_username">प्रयोगकर्ता नाम</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">मेसेन्जर</string>
+    <string name="form_messenger_workspace_label">वर्कस्पेस</string>
+    <string name="form_messenger_member_id_label">सदस्य ID</string>
+    <string name="form_scan_none">अहिलेसम्म केही पढिएको छैन</string>
+    <string name="form_scan_read">फोटोबाट पढ्नुहोस्</string>
+    <string name="form_scan_read_again">फेरि पढ्नुहोस्</string>
+    <string name="form_scan_format">ढाँचा: %1$s</string>
+    <string name="form_photos_label">फोटो</string>
+    <string name="form_clips_label">अडियो क्लिप</string>
+</resources>

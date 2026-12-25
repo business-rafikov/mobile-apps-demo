@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Ṣẹ̀dá ẹ̀dà ìpamọ́</string>
+    <string name="data_backup_content">Ẹ̀dà ìpamọ́ ní gbogbo àkọsílẹ̀, fọ́tò àti ohùn rẹ, ṣùgbọ́n kò ní ètò.</string>
+    <string name="data_operation_running">Iṣẹ́ mìíràn ṣì ń lọ lọ́wọ́. Dúró títí yóò fi parí.</string>
+    <string name="data_restore">Dá padà láti ẹ̀dà ìpamọ́</string>
+    <string name="data_restore_choose">Yan fáìlì ẹ̀dà ìpamọ́</string>
+    <string name="data_restore_wrong_password">Ọ̀rọ̀ aṣínà kò tọ́</string>
+    <string name="data_restore_not_backup">Fáìlì yìí ti bàjẹ́ tàbí kì í ṣe ẹ̀dà ìpamọ́ áàpù yìí.</string>
+    <string name="data_restore_newer">Ẹ̀yà áàpù tó tuntun jù ni a fi ṣe ẹ̀dà ìpamọ́ yìí. Kọ́kọ́ ṣe ìmúdójúìwọ̀n áàpù.</string>
+    <string name="data_restore_merge">Fi kún dátà tó wà</string>
+    <string name="data_restore_merge_text">Bí àkọsílẹ̀ bá wà nínú méjèèjì, ẹ̀yà tí a yí padà kẹ́yìn ni a máa pa mọ́.</string>
+    <string name="data_restore_replace">Rọ́pò dátà tó wà</string>
+    <string name="data_restore_replace_text">Gbogbo dátà tó wà nínú áàpù báyìí ni a máa kọ́kọ́ pa rẹ́.</string>
+    <string name="data_restore_done">A ti dá ẹ̀dà ìpamọ́ padà.</string>
+    <string name="data_restore_links">Àwọn olùbásọ̀rọ̀ tí kò sopọ̀ mọ́ ti fóònù mọ́: %1$d</string>
+    <string name="data_retention_keep">Pa àkọsílẹ̀ mọ́ fún</string>
+    <string name="data_retention_forever">Títí láé</string>
+    <string name="data_retention_custom">Iye ọjọ́ tí ẹ fẹ́</string>
+    <string name="data_retention_interval">Pa àkọsílẹ̀ tó ti kọjá àkókò rẹ́</string>
+    <string name="data_interval_daily">Lójoojúmọ́</string>
+    <string name="data_interval_weekly">Lọ́sọ̀ọ̀sẹ̀</string>
+    <string name="data_interval_biweekly">Ní gbogbo ọ̀sẹ̀ 2</string>
+    <string name="data_interval_monthly">Lóṣooṣù (ọjọ́ 30)</string>
+    <string name="data_retention_tasks">Pa iṣẹ́ tó ti kọjá àkókò rẹ́</string>
+    <string name="data_retention_count">Àkọsílẹ̀ tí a máa pa rẹ́ báyìí: %1$s</string>
+    <string name="data_retention_count_tasks">Iṣẹ́ tí a máa pa rẹ́ báyìí: %1$s</string>
+    <string name="data_retention_notice">Ní ọ̀pọ̀ orílẹ̀-èdè, òfin owó-orí àti ìṣirò owó béèrè pé kí a pa àkọsílẹ̀ òwò mọ́ fún ọdún mélòó kan. Ojúṣe yín ni láti tẹ̀lé wọn.</string>
+    <string name="data_reminder">Ìránnilétí ẹ̀dà ìpamọ́</string>
+    <string name="data_reminder_off">Ó wà ní pípa</string>
+    <string name="data_reminder_text">Ó ti pẹ́ díẹ̀ tí a ti ṣẹ̀dá ẹ̀dà ìpamọ́. Bí ẹ̀rọ yìí bá sọnù tàbí bàjẹ́, dátà yín náà yóò sọnù.</string>
+    <string name="data_delete_all">Pa gbogbo dátà rẹ́</string>
+    <string name="data_delete_all_text">A máa pa gbogbo dátà àti ètò áàpù yìí rẹ́ kúrò lórí ẹ̀rọ yìí. Àwọn fáìlì tí ẹ ti fi pamọ́ tàbí fi ránṣẹ́ yóò wà níbẹ̀.</string>
+    <string name="data_storage_alert">Ibi ìpamọ́ ti fẹ́rẹ̀ẹ́ kún: %1$s ló ṣẹ́kù. Bó bá ń lọ báyìí, ó lè tán láìpẹ́. Ẹ ṣe àyè, tàbí kí ẹ ṣẹ̀dá ẹ̀dà ìpamọ́ kí ẹ pa àwọn àkọsílẹ̀ àtijọ́ rẹ́ tàbí dín “%2$s” kù.</string>
+    <string name="data_storage_settings">Ètò ibi ìpamọ́</string>
+    <string name="data_settings_open">Ètò dátà</string>
+    <string name="data_storage_close">Pa dé</string>
+    <string name="data_damaged">Dátà áàpù yìí ti bàjẹ́. A kò pa ohunkóhun rẹ́.</string>
+</resources>

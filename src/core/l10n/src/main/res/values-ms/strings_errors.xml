@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Storan peranti penuh. Kosongkan sedikit ruang dan cuba lagi.</string>
+    <string name="errors_save_failed">Gagal menyimpan. Cuba lagi.</string>
+    <string name="errors_settings_unreadable">Tetapan tidak dapat dibaca. Cuba lagi.</string>
+    <string name="errors_settings_reset">Tetapan telah rosak dan ditetapkan semula. Sila semak.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">E-mel</string>
+    <string name="sharing_target_more">Lagi…</string>
+    <string name="sharing_target_save">Simpan pada peranti</string>
+    <string name="sharing_subject">%1$s – eksport data, %2$s</string>
+    <string name="sharing_body">Fail dilampirkan: %2$s, rekod: %1$d</string>
+    <string name="sharing_large_file">Fail ini besar (%1$s). Banyak perkhidmatan e-mel menolak lampiran melebihi 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi ini tidak dapat dibuka. Pilih yang lain.</string>
+    <string name="sharing_file_expired">Fail tidak lagi tersedia. Cipta semula.</string>
+    <string name="sharing_saved">Fail disimpan</string>
+    <string name="sharing_save_failed">Fail tidak dapat disimpan. Cuba lagi.</string>
+    <string name="sharing_history_title">Fail yang dieksport dan dikongsi</string>
+    <string name="sharing_history_empty">Belum ada fail</string>
+    <string name="sharing_history_note">Senarai ini tidak menunjukkan sama ada fail telah sampai.</string>
+    <string name="sharing_history_other_app">Aplikasi lain</string>
+    <string name="sharing_history_encrypted">Disulitkan</string>
+</resources>

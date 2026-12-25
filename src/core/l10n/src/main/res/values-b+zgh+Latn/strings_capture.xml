@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Taɣuri n QR</string>
+    <string name="capture_qr_tips_body">QR tettwaɣra ɣef wallal-a seg twlaft nnek. Akken ad yili ugemmuḍ igerrzen:\n• Ssawi tawlaft n yat QR kan. Ma tella deg twlaft ugar n yat QR yemgaraden, ur tettwaɣra ula yat.\n• Sseddu QR merra deg twlaft, d tirrugza tamellalt i tt-id-yezzin.\n• Ẓer ma tban QR mliḥ, tella deg tafat, ur tmeẓẓiy aṭas, yerna tettwassawi-d seg sdat.\n• Ḥader tifawin yettirriren, tiɣufa d wudmawen yeknan.\nKra n QR ur ttwaɣrant ara: tid ixesren neɣ tid yettwazewqen aṭas (tumatarin timeqqranin, initen ur nemgarad), tilmas timeẓyanin am Micro QR d QR yeɣzifen, tid yebḍan ɣef waṭas n yiḥricen yeqqnen, d wanawen nniḍen n ubarkud.</string>
+    <string name="capture_barcode_tips_title">Taɣuri n ubarkud</string>
+    <string name="capture_barcode_tips_body">Abarkud yettwaɣra ɣef wallal-a seg twlaft nnek. Akken ad yili ugemmuḍ igerrzen:\n• Ssawi tawlaft n yan ubarkud kan. Ma llan deg twlaft ugar n yan ubarkud yemgaraden, ur yettwaɣra ula yan.\n• Sseddu abarkud merra deg twlaft, d yiṛiyen imellalen n sin yixfawen.\n• Ṭṭef takamiṛat tusridt, tqerreb-d akken ad ččaren yizirigen aṭas seg tehri n twlaft, yerna ẓer ma bɣan mliḥ.\n• Ḥader tifawin yettirriren d wudmawen yeknan.\nKra n yibarkuden ur ttwaɣran ara: wid ixesren, wid yettwagezmen neɣ imeẓyanen aṭas, ibarkuden yettwasnersen, d tingalin 2D am QR.</string>
+    <string name="capture_action_save">Ḥḍu</string>
+    <string name="capture_saved">Yettwaḥḍa usekles</string>
+    <string name="capture_save_failed">Ur yezmir ad yettwaḥḍu usekles. Ɛreḍ tikkelt nniḍen.</string>
+    <string name="capture_unsaved_title">Ad tsefḍeḍ ayen turiḍ?</string>
+    <string name="capture_unsaved_body">Asekles-a ur yettwaḥḍa ara yakan. Ma tffɣeḍ tura, ad iruḥ wayen turiḍ.</string>
+    <string name="capture_unsaved_discard">Sfeḍ</string>
+    <string name="capture_unsaved_keep">Kemmel aseẓreg</string>
+    <string name="capture_draft_resume_text">Tesɛiḍ asekles ur yettwaḥḍan ara seg %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Tesɛiḍ isnfal ur yettwaḥḍan ara seg %1$s.</string>
+    <string name="capture_draft_resume">Kemmel</string>
+    <string name="capture_draft_discard">Sfeḍ-t</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d seg %2$d n twlafin</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Rnu ma drus %d n twlafin.</item>
+    </plurals>
+    <string name="capture_photo_take">Ssawi tawlaft</string>
+    <string name="capture_photo_choose">Sti tiwlafin</string>
+    <string name="capture_photo_description">Tawlaft %1$d</string>
+    <string name="capture_attachment_earlier">Ɣer zdat</string>
+    <string name="capture_attachment_later">Ɣer deffir</string>
+    <string name="capture_attachment_remove">Kkes</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d seg %2$d n yigzumen n imesli</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Rnu ma drus %d n yigzumen n imesli.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ar %1$s i yal agzum</string>
+    <string name="capture_audio_clip">Agzum %1$d, %2$s</string>
+    <string name="capture_audio_play">Sel</string>
+    <string name="capture_audio_stop_playback">Ḥbes</string>
+    <string name="capture_audio_record">Sekles</string>
+    <string name="capture_audio_choose">Sti ifuyla n imesli</string>
+    <string name="capture_audio_recording">Asekles %1$s</string>
+    <string name="capture_audio_stop_recording">Ḥbes</string>
+    <string name="capture_media_processing">Asesfer…</string>
+    <string name="capture_microphone_title">Amikru</string>
+    <string name="capture_microphone_explanation">Akken ad isekles igzumen n imesli, asnas-a yesra anekcum ɣer umikru. Ur isekkles ara ala mi ara tsekklseḍ agzum, yerna iḥeddu igzumen ɣef wallal-a.</string>
+    <string name="capture_microphone_continue">Kemmel</string>
+    <string name="capture_microphone_off">Anekcum ɣer umikru yettwaḥbes i usnas-a, dɣa ur yezmir ad isekles. Tzemreḍ ad t-teldiḍ deg yiɣewwaren n usnas, neɣ ad ternuḍ ifuyla n imesli.</string>
+    <string name="capture_microphone_settings">Ldi iɣewwaren</string>
+    <string name="capture_scan_take_picture">Ssawi tawlaft</string>
+    <string name="capture_scan_choose_picture">Sti tawlaft</string>
+    <string name="capture_scan_not_found">Ulac tangalt deg twlaft. Ẓer iwellihen syin ɛreḍ tikkelt nniḍen.</string>
+    <string name="capture_scan_several">Tawlaft tesɛa aṭas n tingalin. Ssawi tawlaft n yat tangalt kan.</string>
+    <string name="capture_scan_unreadable">Tawlaft-a ur tettwaɣra ara.</string>
+    <string name="capture_photo_limit">Asekles yesɛa yakan amḍan afellay n twlafin.</string>
+    <string name="capture_photo_unreadable">Tawlaft-a ur tettwaseqdac ara.</string>
+    <string name="capture_audio_limit">Asekles yesɛa yakan amḍan afellay n yigzumen n imesli.</string>
+    <string name="capture_audio_too_long">Agzum-a n imesli ɣezzif aṭas.</string>
+    <string name="capture_audio_unreadable">Afaylu-a n imesli ur yettwaseqdac ara.</string>
+    <string name="capture_audio_recording_failed">Ur yebdi ara usekles. Ɛreḍ tikkelt nniḍen.</string>
+    <string name="capture_audio_playback_failed">Agzum-a n imesli ur yettwasel ara.</string>
+</resources>

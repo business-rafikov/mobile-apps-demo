@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Shata</string>
+    <string name="common_busy">Kar rawan dey…</string>
+    <string name="common_busy_still_working">Kar la rawan dey. Khayi lag wakht wanisi.</string>
+    <string name="common_action_ok">Sama da</string>
+    <string name="common_action_cancel">Laghwa</string>
+    <string name="common_search_label">Latun</string>
+    <string name="common_search_nothing_found">Hits wana mondal shu</string>
+    <string name="common_action_retry">Bya hatsa</string>
+    <string name="common_action_home">Kor</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Naway zyat kray</string>
+    <string name="common_action_delete">Rangawal</string>
+    <string name="common_action_done">Shwa</string>
+    <string name="common_action_export">Sadirawal</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Laghwa kegi…</string>
+    <string name="common_progress_cancel_title">Os wadrawal shi?</string>
+    <string name="common_progress_cancel_body">Tar osa shawe kaar ba liri shi.</string>
+    <string name="common_progress_cancel_confirm">Wadrawai</string>
+    <string name="common_progress_cancel_keep">Dawam warkrai</string>
+</resources>

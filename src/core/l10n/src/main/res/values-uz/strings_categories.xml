@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Hali turkum yoʻq</string>
+    <string name="categories_empty_body">Siz qoʻshgan turkumlar shu yerda koʻrinadi. Har bir turkumning quyi turkumlari boʻlishi mumkin.</string>
+    <string name="categories_no_match">Qidiruvingizga mos turkum yoʻq.</string>
+    <string name="categories_new_title">Yangi turkum</string>
+    <string name="categories_name_label">Nomi</string>
+    <string name="categories_parent_label">Asosiy turkum</string>
+    <string name="categories_parent_none">Yoʻq (yuqori daraja)</string>
+    <string name="categories_parent_locked">Bu turkumning quyi turkumlari bor, shuning uchun u yuqori darajada qoladi.</string>
+    <string name="categories_unsaved_body">Bu turkumdagi oʻzgarishlaringiz hali saqlanmagan. Hozir chiqsangiz, ular yoʻqoladi.</string>
+    <string name="categories_save_failed">Turkumni saqlab boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="categories_missing">Bu turkum endi mavjud emas.</string>
+    <string name="categories_delete_title">Bu turkum oʻchirilsinmi?</string>
+    <string name="categories_delete_body">Uning quyi turkumlari ham oʻchiriladi. Yozuvlar qoladi; ular faqat bu turkumlardan ajraladi. Bu amalni bekor qilib boʻlmaydi.</string>
+    <string name="categories_delete_subcategories">Quyi turkumlar: %1$d</string>
+    <string name="categories_delete_items">Bogʻlangan yozuvlar: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Turkum yoʻq</string>
+    <string name="categories_item_choose">Turkumlarni tanlash</string>
+</resources>

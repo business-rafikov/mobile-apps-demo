@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">पाछा</string>
+    <string name="common_busy">काम हो रियो है…</string>
+    <string name="common_busy_still_working">हाल काम चाल रियो है। इणमें थोड़ो बगत लाग सकै।</string>
+    <string name="common_action_ok">ठीक</string>
+    <string name="common_action_cancel">रद्द करो</string>
+    <string name="common_search_label">सोधो</string>
+    <string name="common_search_nothing_found">कीं नीं मिल्यो</string>
+    <string name="common_action_retry">पाछो कोसिस करो</string>
+    <string name="common_action_home">होम</string>
+    <string name="common_action_filter">फिल्टर</string>
+    <string name="common_action_add_new">नूवो जोड़ो</string>
+    <string name="common_action_delete">मिटावो</string>
+    <string name="common_action_done">हो ग्यो</string>
+    <string name="common_action_export">निर्यात</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">रद्द हुय रैयो है…</string>
+    <string name="common_progress_cancel_title">अबार रोकणो है?</string>
+    <string name="common_progress_cancel_body">अब तांई करियोड़ो काम हटा दियो जासी।</string>
+    <string name="common_progress_cancel_confirm">रोको</string>
+    <string name="common_progress_cancel_keep">जारी राखो</string>
+</resources>

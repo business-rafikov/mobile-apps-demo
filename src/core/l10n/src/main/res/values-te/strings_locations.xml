@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ఇంకా స్థానాలు లేవు</string>
+    <string name="locations_no_match">మీ ఫిల్టర్‌కు సరిపోయే స్థానాలు లేవు.</string>
+    <string name="locations_new_title">కొత్త స్థానం</string>
+    <string name="locations_coordinates_label">నిర్దేశాంకాలు</string>
+    <string name="locations_coordinates_get">నిర్దేశాంకాలు పొందండి</string>
+    <string name="locations_latitude">అక్షాంశం</string>
+    <string name="locations_longitude">రేఖాంశం</string>
+    <string name="locations_accuracy">ఖచ్చితత్వం</string>
+    <string name="locations_accuracy_meters">ఖచ్చితత్వం (m)</string>
+    <string name="locations_measured">కొలిచిన సమయం</string>
+    <string name="locations_coordinates_explanation">యాప్ ఈ పరికరం స్థానాన్ని 30 సెకన్ల వరకు చదివి, అత్యంత ఖచ్చితమైన ఫలితాన్ని ఉంచుతుంది.</string>
+    <string name="locations_precise">ఖచ్చితమైన</string>
+    <string name="locations_approximate">సుమారు</string>
+    <string name="locations_failed">స్థానాన్ని గుర్తించలేకపోయాం.</string>
+    <string name="locations_off">ఈ పరికరంలో లొకేషన్ ఆఫ్‌లో ఉంది.</string>
+    <string name="locations_permission_off">యాప్ ఈ పరికరం లొకేషన్‌ను ఉపయోగించలేదు. మీరు సెట్టింగ్‌లలో అనుమతించవచ్చు.</string>
+    <string name="locations_item_choose">స్థానాలు ఎంచుకోండి</string>
+</resources>

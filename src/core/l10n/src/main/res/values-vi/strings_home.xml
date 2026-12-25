@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Mục</string>
+    <string name="home_section_tasks">Công việc</string>
+    <string name="home_section_contacts">Danh bạ</string>
+    <string name="home_section_groups">Nhóm</string>
+    <string name="home_section_categories">Danh mục</string>
+    <string name="home_section_locations">Địa điểm</string>
+    <string name="home_section_settings">Cài đặt</string>
+    <string name="home_action_new_item">Mục mới</string>
+</resources>

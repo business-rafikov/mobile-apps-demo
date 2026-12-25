@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code adalah merek dagang terdaftar milik DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Ketentuan Penggunaan</string>
+    <string name="about_legal_privacy">Kebijakan Privasi</string>
+    <string name="about_legal_addendum">Ketentuan tambahan</string>
+    <string name="about_title">Tentang</string>
+    <string name="about_contacts">Kontak pengembang</string>
+    <string name="about_contacts_subject">Pertanyaan tentang %1$s</string>
+    <string name="about_contacts_hint">Pesan dikirim melalui aplikasi yang Anda pilih, dan kebijakan privasi aplikasi itu berlaku. Jangan kirim data pribadi orang lain.</string>
+    <string name="about_open_failed">Tidak ada aplikasi yang dapat membuka ini.</string>
+    <string name="about_copy">Salin</string>
+    <string name="about_version">Versi aplikasi</string>
+    <string name="about_copyright">© %1$s %2$s. Hak cipta dilindungi undang-undang.</string>
+    <string name="about_licences">Lisensi sumber terbuka</string>
+    <string name="about_diagnostics_send">Kirim diagnostik</string>
+    <string name="about_diagnostics_clear">Hapus log diagnostik</string>
+    <string name="about_diagnostics_preview">Persis inilah yang akan dikirim.</string>
+    <string name="about_diagnostics_empty">Log kosong.</string>
+</resources>

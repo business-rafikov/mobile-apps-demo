@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ya DENSO WAVE INCORPORATED wane neere alaama no kaŋ i hantum.</string>
+    <string name="about_legal_terms">Goyandiyan sariyaŋ</string>
+    <string name="about_legal_privacy">Sirri politiki</string>
+    <string name="about_legal_addendum">Sariya tontoney</string>
+    <string name="about_title">App boŋ</string>
+    <string name="about_contacts">App teekaa hantumyaŋ</string>
+    <string name="about_contacts_subject">Hãyaŋ %1$s boŋ</string>
+    <string name="about_contacts_hint">Alhabarey ga samba nda app kaŋ ni suuban, a sutura fondaa no ga goy. Ma si boro fooyaŋ alhabarey samba.</string>
+    <string name="about_open_failed">App kulu si hin ka woo feeri.</string>
+    <string name="about_copy">Kopiye</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Fondo kulu ga gaakuri.</string>
+    <string name="about_licences">Open-source lisansey</string>
+    <string name="about_diagnostics_send">Diagnostik samba</string>
+    <string name="about_diagnostics_clear">Diagnostik log tuusu</string>
+    <string name="about_diagnostics_preview">Woo cimi no ga samba.</string>
+    <string name="about_diagnostics_empty">Log ga koonu.</string>
+</resources>

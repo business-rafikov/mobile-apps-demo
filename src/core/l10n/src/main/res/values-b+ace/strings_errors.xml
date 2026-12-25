@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Peunyimpanan peurangkat ka peunoh. Peusoh teumpat ngon cuba lom.</string>
+    <string name="errors_save_failed">Keumeung h\'an jeuet. Cuba lom.</string>
+    <string name="errors_settings_unreadable">Pengaturan h\'an jeuet geubaca. Cuba lom.</string>
+    <string name="errors_settings_reset">Pengaturan ka reulôh dan ka geuatô ulang. Neupareksa.</string>
+</resources>

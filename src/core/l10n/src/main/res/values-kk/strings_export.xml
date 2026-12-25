@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Пішім</string>
+    <string name="export_file_summary">Қорытынды</string>
+    <string name="export_file_created">Жасалған уақыты</string>
+    <string name="export_count">Жазбалар: %1$d</string>
+    <string name="export_format_xlsx">Электрондық кесте (XLSX)</string>
+    <string name="export_format_csv">Қарапайым кесте (CSV)</string>
+    <string name="export_format_txt">Оқуға ыңғайлы мәтін (TXT)</string>
+    <string name="export_include_photos">Фотоларды қосу</string>
+    <string name="export_include_audio">Аудиоклиптерді қосу</string>
+    <string name="export_state_protected">Файлдар құпиясөзбен қорғалады.</string>
+    <string name="export_state_unprotected">Файлдар қорғалмайды. Файлды алған кез келген адам, соның ішінде хабар немесе электрондық пошта қызметі, оны оқи алады.</string>
+    <string name="export_password_label">Құпиясөз</string>
+    <string name="export_password_show">Құпиясөзді көрсету</string>
+    <string name="export_password_hide">Құпиясөзді жасыру</string>
+    <string name="export_password_generate">Құпиясөз жасау</string>
+    <string name="export_password_too_short">Кемінде %1$d таңба енгізіңіз.</string>
+    <string name="export_password_weak">Әлсіз құпиясөз</string>
+    <string name="export_password_medium">Орташа құпиясөз</string>
+    <string name="export_password_strong">Күшті құпиясөз</string>
+    <string name="export_password_guidance">Құпиясөзді файлдан бөлек жолмен жіберіңіз. Алушыға AES арқылы шифрланған ZIP файлдарын ашатын бағдарлама қажет, мысалы 7-Zip, WinRAR немесе Keka.</string>
+    <string name="export_notice_title">Экспорттау алдында</string>
+    <string name="export_notice_body">• Файл осы қолданбаның қорғауынан шығады.\n• Оны кім алатынына және қалай жіберетініңізге өзіңіз жауаптысыз.\n• Мессенджер немесе электрондық пошта арқылы жіберілген жеке деректерге деректерді қорғау заңы қолданылуы мүмкін.</string>
+    <string name="export_notice_hide">Қайта көрсетпеу</string>
+    <string name="export_create">Файл жасау</string>
+    <string name="export_phase_preparing">Дайындалуда…</string>
+    <string name="export_phase_records">Жазбалар жазылуда…</string>
+    <string name="export_phase_attachments">Фотолар мен аудиоклиптер қосылуда…</string>
+    <string name="export_phase_finishing">Аяқталуда…</string>
+    <string name="export_failed">Файл жасалмады. Қайталап көріңіз.</string>
+    <string name="export_storage_full">Орын жеткіліксіз. Кемінде %1$s босатып, қайталап көріңіз.</string>
+    <string name="export_ready">Файл дайын.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

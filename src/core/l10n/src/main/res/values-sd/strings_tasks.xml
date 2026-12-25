@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">اڃا ڪو ڪم ناهي</string>
+    <string name="tasks_empty_body">جيڪي ڪم اوهان وڌائيندا، سي هتي نظر ايندا.</string>
+    <string name="tasks_no_match">اوهان جي فلٽر سان ڪو ڪم نٿو ملي.</string>
+    <string name="tasks_new_title">نئون ڪم</string>
+    <string name="tasks_show_done">پورا ٿيل ڪم ڏيکاريو</string>
+    <string name="tasks_description_label">وضاحت</string>
+    <string name="tasks_details_label">تفصيل</string>
+    <string name="tasks_severity_label">اهميت</string>
+    <string name="tasks_severity_standard">عام</string>
+    <string name="tasks_severity_important">اهم</string>
+    <string name="tasks_severity_critical">تمام اهم</string>
+    <string name="tasks_type_task">ڪم</string>
+    <string name="tasks_type_issue">مسئلو</string>
+    <string name="tasks_deadline_label">آخري وقت</string>
+    <string name="tasks_cost_label">خرچ</string>
+    <string name="tasks_done_label">پورو</string>
+    <string name="tasks_assignee_label">ذميوار</string>
+    <string name="tasks_assignee_choose">ذميوار چونڊيو</string>
+    <string name="tasks_item_choose">ڪم چونڊيو</string>
+</resources>

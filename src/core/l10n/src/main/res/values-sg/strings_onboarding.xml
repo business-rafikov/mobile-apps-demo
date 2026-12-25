@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Soro yângâ ti mo</string>
+    <string name="onboarding_continue">Ngbâ na ni</string>
+    <string name="onboarding_adult_title">Mo yeke na ngû 18 wala ahon?</string>
+    <string name="onboarding_adult_body">Application so ayeke gï teti akötä zo. Fa so mo yeke na ngû 18 wala ahon.</string>
+    <string name="onboarding_adult_yes">Ëe, mbï yeke na ngû 18+</string>
+    <string name="onboarding_adult_no">Ën-ën</string>
+    <string name="onboarding_not_adult_title">Gï akötä zo</string>
+    <string name="onboarding_not_adult_body">A lingbi mo yeke na ngû 18 wala ahon ti sâra kua na application so.</string>
+    <string name="onboarding_close_app">Kânga application</string>
+    <string name="onboarding_terms_title">Andïä na bätängö ye ti mo</string>
+    <string name="onboarding_terms_body">Zî sï mo dîko ambëtï kûê so ayeke na gbe ni. Tongana mo pîka Yeda, mo yeda na Andïä ti sarängö kua na ni, sï mo fa so mo dîko Ndïä ti bätängö ye ti mo awe.</string>
+    <string name="onboarding_terms_updated_title">Fini andïä</string>
+    <string name="onboarding_terms_updated_body">Ambëtï ti ndïä ti e achangé. Zî sï mo dîko ambëtï kûê so ayeke na gbe ni, na pekô ni mo pîka Yeda ti ngbâ ti sâra kua na application.</string>
+    <string name="onboarding_terms_opened">Mo zî ni awe</string>
+    <string name="onboarding_terms_not_opened">Mo zî ni ape</string>
+    <string name="onboarding_terms_open_hint">Zî ambëtï kûê sï Yeda asâra kua.</string>
+    <string name="onboarding_terms_accept">Yeda</string>
+    <string name="onboarding_encryption_title">Aye ti mo na chiffrement</string>
+    <string name="onboarding_encryption_body">Na lege ti ngonda ni, a yeke bata aye ti mo na ndö ti telefôni so na chiffrement pëpe. Tongana mo ye chiffrement, zî ni kôzo ti tene mo sû aye ti kpengba: aye so a bata ni oko kozo na chiffrement pëpe, a lîngbi ti hûnzi ni biani na yâ ti telefôni na pekô ni pëpe.</string>
+    <string name="onboarding_encryption_turn_on">Zî chiffrement</string>
+    <string name="onboarding_encryption_not_now">Fadësô pëpe</string>
+    <string name="onboarding_region_title">Kodro na nginza</string>
+    <string name="onboarding_region_body">Kodro ti mo ayeke fa tongana nyen a yeke fa anombre, alâ na anombre ti singa. A yeke sara kua na marä ti nginza so ndali ti nginza kûê na yâ ti app.</string>
+    <string name="onboarding_region_country_label">Kodro wala mara</string>
+    <string name="onboarding_region_currency_choose">Soro marä ti nginza</string>
+</resources>

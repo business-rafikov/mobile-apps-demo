@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Vadivam</string>
+    <string name="export_file_summary">Surukkam</string>
+    <string name="export_file_created">Uruvaakkiyadhu</string>
+    <string name="export_count">Padhivugal: %1$d</string>
+    <string name="export_format_xlsx">Viridhaal (XLSX)</string>
+    <string name="export_format_csv">Eliya attavanai (CSV)</string>
+    <string name="export_format_txt">Padikkakkoodiya urai (TXT)</string>
+    <string name="export_include_photos">Pugaippadangalai ser</string>
+    <string name="export_include_audio">Audio clipgalai ser</string>
+    <string name="export_state_protected">Koppugal kadavuchchollaal paadhugaakkappadum.</string>
+    <string name="export_state_unprotected">Koppugal paadhugaakkappadaadhu. Koppai perum evarum, seydhi alladhu email sevai utpada, adhai padikkalaam.</string>
+    <string name="export_password_label">Kadavuchchol</string>
+    <string name="export_password_show">Kadavuchchollai kaattu</string>
+    <string name="export_password_hide">Kadavuchchollai marai</string>
+    <string name="export_password_generate">Kadavuchchollai uruvaakku</string>
+    <string name="export_password_too_short">Kuraindhadhu %1$d ezhuththugal thevai.</string>
+    <string name="export_password_weak">Balaveenamaana kadavuchchol</string>
+    <string name="export_password_medium">Naduththara kadavuchchol</string>
+    <string name="export_password_strong">Valuvaana kadavuchchol</string>
+    <string name="export_password_guidance">Kadavuchchollai koppai vida veru vazhiyil anuppungal. Perunarukku 7-Zip, WinRAR alladhu Keka ponra, AES encrypt seydha ZIP koppugalai thirakkum program thevai.</string>
+    <string name="export_notice_title">Etrumadhikku mun</string>
+    <string name="export_notice_body">• Koppu indha appin paadhugaappai vittu veliyerugiradhu.\n• Adhai yaar perugiraar, eppadi anuppugireergal enbadharku neengale poruppu.\n• Messenger alladhu email moolam anuppum thanippatta tharavu, tharavu paadhugaappu sattaththirku utpadalaam.</string>
+    <string name="export_notice_hide">Meendum kaattaadhe</string>
+    <string name="export_create">Koppai uruvaakku</string>
+    <string name="export_phase_preparing">Thayaaraagiradhu…</string>
+    <string name="export_phase_records">Padhivugal ezhudhappadugindrana…</string>
+    <string name="export_phase_attachments">Pugaippadangalum audiovum serkkappadugindrana…</string>
+    <string name="export_phase_finishing">Mudivadaigiradhu…</string>
+    <string name="export_failed">Koppai uruvaakka mudiyavillai. Meendum muyalungal.</string>
+    <string name="export_storage_full">Podhiya idam illai. Kuraindhadhu %1$s kaaliseydhu meendum muyalungal.</string>
+    <string name="export_ready">Koppu thayaar.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

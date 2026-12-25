@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Ya bato nyonso</string>
+    <string name="settings_section_data">Badonne</string>
+    <string name="settings_language">Monoko ya app</string>
+    <string name="settings_system_default">Ndenge ya système</string>
+    <string name="settings_region">Ndenge ya etuka</string>
+    <string name="settings_theme">Motindo</string>
+    <string name="settings_theme_light">Pole</string>
+    <string name="settings_theme_dark">Molili</string>
+    <string name="settings_currency_change">Mbongo oyo esili kokomama etikalaka na motango kaka wana, emonisamaka kaka na mbongo ya sika.</string>
+    <string name="settings_icon_style">Motindo ya bilembo</string>
+    <string name="settings_icon_multicolored">Balangi ebele</string>
+    <string name="settings_icon_black_white">Moindo na mpembe</string>
+    <string name="settings_export_format">Format ya ebandeli</string>
+    <string name="settings_export_delimiter">Mokaboli ya CSV</string>
+    <string name="settings_delimiter_region">Na kolanda etuka</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Monoko ya kobimisa</string>
+    <string name="settings_same_as_app">Ndenge moko na app</string>
+    <string name="settings_export_region">Ndenge ya etuka ya kobimisa</string>
+    <string name="settings_export_machine">Mpo na baordinatere (ISO)</string>
+    <string name="settings_export_value_keys">Kotisa bakode ya bavalere</string>
+    <string name="settings_export_recipient">Mozwi ya email ya ebandeli</string>
+    <string name="settings_export_subject">Motó ya likambo ya email</string>
+    <string name="settings_export_notice">Lakisa liyebisi ya sekele liboso ya kobimisa</string>
+    <string name="settings_search_accents">Boluki etalaka te bilembo ya mongongo</string>
+</resources>

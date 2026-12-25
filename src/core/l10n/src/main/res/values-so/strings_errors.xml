@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Kaydka qalabku waa buuxaa. Bannee meel oo mar kale isku day.</string>
+    <string name="errors_save_failed">Kaydintu way fashilantay. Mar kale isku day.</string>
+    <string name="errors_settings_unreadable">Dejinta lama akhriyi karo. Mar kale isku day.</string>
+    <string name="errors_settings_reset">Dejintu way xumaatay, waana dib loo dejiyay. Hubi.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Simiykita akllay</string>
+    <string name="onboarding_continue">Qatiy</string>
+    <string name="onboarding_adult_title">18 watayuqchu utaq aswanchu kanki?</string>
+    <string name="onboarding_adult_body">Kay aplicacionqa kuraqkunallapaqmi. Ama hina kaspa 18 watayuq utaq aswan kasqaykita sut\'inchay.</string>
+    <string name="onboarding_adult_yes">Arí, 18 watayuq utaq aswan</string>
+    <string name="onboarding_adult_no">Manam</string>
+    <string name="onboarding_not_adult_title">Kuraqkunallapaq</string>
+    <string name="onboarding_not_adult_body">Kay aplicacionta llamk\'achinaykipaqqa 18 watayuq utaq aswan kanayki tiyan.</string>
+    <string name="onboarding_close_app">Aplicacionta wisq\'ay</string>
+    <string name="onboarding_terms_title">Kamachikuykuna, pakasqakunapas</string>
+    <string name="onboarding_terms_body">Ama hina kaspa sapa documentota kichaspa ñawinchay. Chaskiyta ñit\'ispa, Llamk\'achinapaq kamachikuykunawan arí ninki, Pakasqa willakuykunapaq kamachiyta ñawinchasqaykitapas sut\'inchanki.</string>
+    <string name="onboarding_terms_updated_title">Musuqyachisqa kamachikuykuna</string>
+    <string name="onboarding_terms_updated_body">Kamachiy documentoykuna tikrakurqan. Ama hina kaspa sapa documentota kichaspa ñawinchay, chaymanta aplicacionta llamk\'achinaykipaq Chaskiyta ñit\'iy.</string>
+    <string name="onboarding_terms_opened">Kichasqa</string>
+    <string name="onboarding_terms_not_opened">Manaraq kichasqa</string>
+    <string name="onboarding_terms_open_hint">Chaskiyta atinaykipaq sapa documentota kichay.</string>
+    <string name="onboarding_terms_accept">Chaskiy</string>
+    <string name="onboarding_encryption_title">Willakuyniykikuna, cifradopas</string>
+    <string name="onboarding_encryption_body">Qallariypiqa willakuyniykikunaqa mana cifrasqa kay aparatopi waqaychakun. Cifradota munaspaqa, sinchi pakasqa willakuykunata manaraq yaykuchispa kichay: huk kuti mana cifrasqa waqaychasqa willakuykunaqa manam qhipaman aparatopa memorianmanta allinta qichukunmanchu.</string>
+    <string name="onboarding_encryption_turn_on">Cifradota kichay</string>
+    <string name="onboarding_encryption_not_now">Manaraq kunanchu</string>
+    <string name="onboarding_region_title">Suyu hinaspa qullqi</string>
+    <string name="onboarding_region_body">Suyuykiqa rikuchin imaynatas yupaykuna, p\'unchawkuna, telefono yupaykuna rikurinqa chayta. Qullqiqa aplicacionpi llapan qullqipaqmi.</string>
+    <string name="onboarding_region_country_label">Suyu utaq k\'iti</string>
+    <string name="onboarding_region_currency_choose">Qullqita akllay</string>
+</resources>

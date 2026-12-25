@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Mawali</string>
+    <string name="common_busy">Sedek makarya…</string>
+    <string name="common_busy_still_working">Kantun makarya. Puniki prasida sue akidik.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Wurung</string>
+    <string name="common_search_label">Rereh</string>
+    <string name="common_search_nothing_found">Nenten wenten sane kapanggih</string>
+    <string name="common_action_retry">Cobin malih</string>
+    <string name="common_action_home">Jumah</string>
+    <string name="common_action_filter">Saring</string>
+    <string name="common_action_add_new">Tambahang anyar</string>
+    <string name="common_action_delete">Ilangang</string>
+    <string name="common_action_done">Puput</string>
+    <string name="common_action_export">Ékspor</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Sedeng kawurungang…</string>
+    <string name="common_progress_cancel_title">Rarianang mangkin?</string>
+    <string name="common_progress_cancel_body">Sané sampun kakaryanin pacang kakutang.</string>
+    <string name="common_progress_cancel_confirm">Rarianang</string>
+    <string name="common_progress_cancel_keep">Lanturang</string>
+</resources>

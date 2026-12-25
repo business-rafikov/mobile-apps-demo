@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Dala isipele</string>
+    <string name="data_backup_content">Isipele siqukethe wonke amarekhodi akho, izithombe nemisindo, kodwa hhayi amasethingi.</string>
+    <string name="data_operation_running">Omunye umsebenzi usaqhubeka. Linda uze uqede.</string>
+    <string name="data_restore">Buyisela esipeleni</string>
+    <string name="data_restore_choose">Khetha ifayela lesipele</string>
+    <string name="data_restore_wrong_password">Iphasiwedi ayilungile</string>
+    <string name="data_restore_not_backup">Leli fayela lonakele noma alisona isipele salolu hlelo lokusebenza.</string>
+    <string name="data_restore_newer">Lesi sipele senziwe ngenguqulo entsha yohlelo lokusebenza. Buyekeza uhlelo lokusebenza kuqala.</string>
+    <string name="data_restore_merge">Engeza kudatha ekhona</string>
+    <string name="data_restore_merge_text">Uma irekhodi likukho kokubili, kugcinwa inguqulo eshintshwe kamuva.</string>
+    <string name="data_restore_replace">Shintsha idatha ekhona</string>
+    <string name="data_restore_replace_text">Yonke idatha ekhona manje ohlelweni lokusebenza iyasuswa kuqala.</string>
+    <string name="data_restore_done">Isipele sibuyiselwe.</string>
+    <string name="data_restore_links">Oxhumana nabo abangasaxhunyiwe kothintana naye wocingo: %1$d</string>
+    <string name="data_retention_keep">Gcina amarekhodi isikhathi esi</string>
+    <string name="data_retention_forever">Phakade</string>
+    <string name="data_retention_custom">Inani lezinsuku ozikhethela lona</string>
+    <string name="data_retention_interval">Susa amarekhodi aphelelwe yisikhathi</string>
+    <string name="data_interval_daily">Nsuku zonke</string>
+    <string name="data_interval_weekly">Masonto onke</string>
+    <string name="data_interval_biweekly">Njalo ngemva kwamasonto ama-2</string>
+    <string name="data_interval_monthly">Ngenyanga (izinsuku ezi-30)</string>
+    <string name="data_retention_tasks">Susa imisebenzi ephelelwe yisikhathi</string>
+    <string name="data_retention_count">Amarekhodi azosuswa manje: %1$s</string>
+    <string name="data_retention_count_tasks">Imisebenzi ezosuswa manje: %1$s</string>
+    <string name="data_retention_notice">Emazweni amaningi, imithetho yentela neyokubalwa kwezimali ifuna ukuba amarekhodi ebhizinisi agcinwe iminyaka eminingana. Kungumthwalo wakho ukuyilandela.</string>
+    <string name="data_reminder">Isikhumbuzi sesipele</string>
+    <string name="data_reminder_off">Kuvaliwe</string>
+    <string name="data_reminder_text">Sekuyisikhathi kungenziwanga isipele. Uma le divayisi ilahleka noma yonakala, nedatha yakho izolahleka.</string>
+    <string name="data_delete_all">Susa yonke idatha</string>
+    <string name="data_delete_all_text">Yonke idatha namasethingi ale app kuzosuswa kule divayisi. Amafayela owagcinile noma owathumele azohlala.</string>
+    <string name="data_storage_alert">Isitoreji sesizogcwala: kusele u-%1$s. Ngalesi sivinini, singaphela maduze. Khulula isikhala, noma wenze isipele bese ususa amarekhodi amadala noma unciphise “%2$s”.</string>
+    <string name="data_storage_settings">Amasethingi esitoreji</string>
+    <string name="data_settings_open">Amasethingi edatha</string>
+    <string name="data_storage_close">Vala</string>
+    <string name="data_damaged">Idatha yale app yonakele. Akukho okususiwe.</string>
+</resources>

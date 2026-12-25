@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Tlamantli</string>
+    <string name="home_section_tasks">Tequitl</string>
+    <string name="home_section_contacts">Tlacah</string>
+    <string name="home_section_groups">Neneuhcayotl</string>
+    <string name="home_section_categories">Tlamantiliztli</string>
+    <string name="home_section_locations">Tlaltzintli</string>
+    <string name="home_section_settings">Ajustes</string>
+    <string name="home_action_new_item">Yancuic tlamantli</string>
+</resources>

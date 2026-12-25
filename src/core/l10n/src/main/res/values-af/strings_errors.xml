@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Die toestel se berging is vol. Maak spasie vry en probeer weer.</string>
+    <string name="errors_save_failed">Stoor het misluk. Probeer weer.</string>
+    <string name="errors_settings_unreadable">Die instellings kan nie gelees word nie. Probeer weer.</string>
+    <string name="errors_settings_reset">Die instellings was beskadig en is teruggestel. Gaan dit na.</string>
+</resources>

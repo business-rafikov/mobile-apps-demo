@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Kũndũ gwa kũiga kwa kĩĩndũ nĩ kũiyũrĩte. Ruta indo imwe na ũgerie rĩngĩ.</string>
+    <string name="errors_save_failed">Kũiga gũtiahotekire. Geria rĩngĩ.</string>
+    <string name="errors_settings_unreadable">Mabataro matingĩthomeka. Geria rĩngĩ.</string>
+    <string name="errors_settings_reset">Mabataro maathũkĩte na nĩmacookeretio kĩambĩrĩria. Marore.</string>
+</resources>

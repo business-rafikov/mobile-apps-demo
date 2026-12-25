@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Surélék</string>
+    <string name="sharing_target_more">Lianna…</string>
+    <string name="sharing_target_save">Simpen dina alat</string>
+    <string name="sharing_subject">%1$s – ékspor data, %2$s</string>
+    <string name="sharing_body">File lampiran: %2$s, catetan: %1$d</string>
+    <string name="sharing_large_file">File ieu gedé (%1$s). Loba layanan surélék nolak lampiran leuwih ti 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi ieu teu bisa dibuka. Pilih nu séjén.</string>
+    <string name="sharing_file_expired">File geus euweuh. Jieun deui.</string>
+    <string name="sharing_saved">File disimpen</string>
+    <string name="sharing_save_failed">File teu bisa disimpen. Cobian deui.</string>
+    <string name="sharing_history_title">File anu diékspor jeung dibagikeun</string>
+    <string name="sharing_history_empty">Can aya file</string>
+    <string name="sharing_history_note">Daptar ieu henteu nembongkeun naha file geus nepi.</string>
+    <string name="sharing_history_other_app">Aplikasi séjén</string>
+    <string name="sharing_history_encrypted">Diénkripsi</string>
+</resources>

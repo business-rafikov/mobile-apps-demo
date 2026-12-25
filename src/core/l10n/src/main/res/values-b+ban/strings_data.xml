@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Karya cadangan</string>
+    <string name="data_backup_content">Cadangan madaging makasami cathetan, foto miwah klip audio ragane, nanging nenten madaging pangaturan.</string>
+    <string name="data_operation_running">Wenten pakaryan lianan kantun mamargi. Antosang ngantos puput.</string>
+    <string name="data_restore">Waliang saking cadangan</string>
+    <string name="data_restore_choose">Pilih berkas cadangan</string>
+    <string name="data_restore_wrong_password">Kruna sandi iwang</string>
+    <string name="data_restore_not_backup">Berkas puniki usak utawi boya cadangan aplikasi puniki.</string>
+    <string name="data_restore_newer">Cadangan puniki kakaryanin antuk versi aplikasi sane anyaran. Anyarin dumun aplikasine.</string>
+    <string name="data_restore_merge">Imbuhin ring data sane wenten</string>
+    <string name="data_restore_merge_text">Yening cathetan wenten ring makakalih, versi sane pinih untat kaubah sane kasimpen.</string>
+    <string name="data_restore_replace">Gentosin data sane wenten</string>
+    <string name="data_restore_replace_text">Makasami data sane mangkin wenten ring aplikasi kaicalang dumun.</string>
+    <string name="data_restore_done">Cadangan sampun kawaliang.</string>
+    <string name="data_restore_links">Kontak sane nenten malih masambung ring kontak telepon: %1$d</string>
+    <string name="data_retention_keep">Simpen cathetan salami</string>
+    <string name="data_retention_forever">Salawasnyane</string>
+    <string name="data_retention_custom">Akeh rahina pilihan</string>
+    <string name="data_retention_interval">Ilangang cathetan sane sampun lintang</string>
+    <string name="data_interval_daily">Nyabran rahina</string>
+    <string name="data_interval_weekly">Nyabran minggu</string>
+    <string name="data_interval_biweekly">Nyabran 2 minggu</string>
+    <string name="data_interval_monthly">Nyabran sasih (30 rahina)</string>
+    <string name="data_retention_tasks">Ilangang pakaryan sane sampun lintang</string>
+    <string name="data_retention_count">Cathetan kaicalang mangkin: %1$s</string>
+    <string name="data_retention_count_tasks">Pakaryan kaicalang mangkin: %1$s</string>
+    <string name="data_retention_notice">Ring akeh negara, hukum pajak lan akuntansi ngwajibang cathetan usaha kasimpen makudang-kudang warsa. Ragane sane tanggung jawab nginutin.</string>
+    <string name="data_reminder">Pangeling cadangan</string>
+    <string name="data_reminder_off">Mati</string>
+    <string name="data_reminder_text">Sampun suwe nenten wenten cadangan. Yening piranti puniki ical utawi usak, data ragane taler ical.</string>
+    <string name="data_delete_all">Ilangang makasami data</string>
+    <string name="data_delete_all_text">Makasami data lan pangaturan aplikasi puniki pacang kaicalang saking piranti puniki. Berkas sane sampun kasimpen utawi kakirim kantun wenten.</string>
+    <string name="data_storage_alert">Genah panyimpenan sampun meh bek: %1$s puyung. Yéning asapuniki terus, gelis telas. Puyungang genah, utawi karyanin cadangan tur ilangang cathetan lami utawi bawakang “%2$s”.</string>
+    <string name="data_storage_settings">Pangaturan panyimpenan</string>
+    <string name="data_settings_open">Pangaturan data</string>
+    <string name="data_storage_close">Tutup</string>
+    <string name="data_damaged">Data aplikasi puniki usak. Nenten wenten sane kaicalang.</string>
+</resources>

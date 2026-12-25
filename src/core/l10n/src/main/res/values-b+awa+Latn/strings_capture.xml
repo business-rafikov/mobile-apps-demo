@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR padhab</string>
+    <string name="capture_qr_tips_body">QR ihai device pai tohri photo se padha jaat hai. Badhiya nateeja ke liye:\n• Bas ekkai QR kai photo kheenchau. Agar photo ma kai alag-alag QR dekhaat hain, tau kaunau naahin padha jaai.\n• Poora QR photo ma rakhau, okre chaariu or kai ujiyaar kinaara samet.\n• Dekhi lew ki QR saaf hoy, roshni theek hoy, bahut chhot na hoy aur saamne se kheencha ga hoy.\n• Chamak, silwat aur tedhi satah se bachau.\nKuchh QR naahin padhe jaai sakat hain: toote ya bahut sajaawati (bade logo, kam contrast), chhot kisim jaise Micro QR aur aayatakaar QR, kai jude code ma bante QR, aur doosar kisim kai barcode.</string>
+    <string name="capture_barcode_tips_title">barcode padhab</string>
+    <string name="capture_barcode_tips_body">barcode ihai device pai tohri photo se padha jaat hai. Badhiya nateeja ke liye:\n• Bas ekkai barcode kai photo kheenchau. Agar photo ma kai alag-alag barcode dekhaat hain, tau kaunau naahin padha jaai.\n• Poora barcode photo ma rakhau, duinau chhor kai ujiyaar kinaara samet.\n• Camera seedha pakdau aur etna nageeche rakhau ki lineain photo kai chaudaai kai jaada hissa bhari len, aur dekhi lew ki u saaf hon.\n• Chamak aur tedhi satah se bachau.\nKuchh barcode naahin padhe jaai sakat hain: toote, kate ya bahut chhot, ek ke oopar ek rakhe barcode, aur 2D code jaise QR.</string>
+    <string name="capture_action_save">Sahejau</string>
+    <string name="capture_saved">Record saheji ga</string>
+    <string name="capture_save_failed">Record naahin saheja jaai saka. Phir se koshish karau.</string>
+    <string name="capture_unsaved_title">Bhari cheejain hataai jaayan?</string>
+    <string name="capture_unsaved_body">I record abahin saheja naahin ga. Agar abahin chala jaabau, tau tohaar bhari cheejain khatam hoi jaihain.</string>
+    <string name="capture_unsaved_discard">Hataavau</string>
+    <string name="capture_unsaved_keep">Badlaav jaari rakhau</string>
+    <string name="capture_draft_resume_text">Tohre lage %1$s kai ek bina saheja record hai.</string>
+    <string name="capture_draft_resume_changes_text">Tohre lage %1$s kai bina saheje badlaav hain.</string>
+    <string name="capture_draft_resume">Jaari rakhau</string>
+    <string name="capture_draft_discard">Eka hataavau</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d ma se %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Kam se kam %d photo jodau.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo kheenchau</string>
+    <string name="capture_photo_choose">Photo chunau</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Pahile</string>
+    <string name="capture_attachment_later">Baad ma</string>
+    <string name="capture_attachment_remove">Hataavau</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d ma se %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Kam se kam %d audio clip jodau.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip %1$s tak</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalaavau</string>
+    <string name="capture_audio_stop_playback">Rokau</string>
+    <string name="capture_audio_record">Record karau</string>
+    <string name="capture_audio_choose">Audio file chunau</string>
+    <string name="capture_audio_recording">Recording %1$s</string>
+    <string name="capture_audio_stop_recording">Rokau</string>
+    <string name="capture_media_processing">Process hot hai…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karai ke liye i app ka microphone kai pahunch chaahi. I bas tabahin record karat hai jab tu clip record karat hau, aur clip ihai device pai rakhat hai.</string>
+    <string name="capture_microphone_continue">Aage badhau</string>
+    <string name="capture_microphone_off">I app ke liye microphone kai pahunch band hai, eh se i record naahin kai sakat. Tu app setting ma eka chaalu kai sakat hau, ya audio file jodi sakat hau.</string>
+    <string name="capture_microphone_settings">Setting kholau</string>
+    <string name="capture_scan_take_picture">Photo kheenchau</string>
+    <string name="capture_scan_choose_picture">Photo chunau</string>
+    <string name="capture_scan_not_found">Photo ma kaunau code naahin mila. Salaah dekhau aur phir se koshish karau.</string>
+    <string name="capture_scan_several">Photo ma kai code hain. Bas ekkai code kai photo kheenchau.</string>
+    <string name="capture_scan_unreadable">I photo naahin padhi jaai sakat.</string>
+    <string name="capture_photo_limit">Record ma pahile se sabse jaada manjoor photo hain.</string>
+    <string name="capture_photo_unreadable">I photo kaam ma naahin aai sakat.</string>
+    <string name="capture_audio_limit">Record ma pahile se sabse jaada manjoor audio clip hain.</string>
+    <string name="capture_audio_too_long">I audio clip bahut lambi hai.</string>
+    <string name="capture_audio_unreadable">I audio file kaam ma naahin aai sakat.</string>
+    <string name="capture_audio_recording_failed">Recording shuru naahin hoi paai. Phir se koshish karau.</string>
+    <string name="capture_audio_playback_failed">I audio clip naahin chali sakat.</string>
+</resources>

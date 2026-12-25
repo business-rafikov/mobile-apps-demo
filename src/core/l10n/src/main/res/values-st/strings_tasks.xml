@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ha ho mesebetsi hajwale</string>
+    <string name="tasks_empty_body">Mesebetsi eo o e eketsang e tla hlaha mona.</string>
+    <string name="tasks_no_match">Ha ho mosebetsi o tsamaelanang le sefe ya hao.</string>
+    <string name="tasks_new_title">Mosebetsi o motjha</string>
+    <string name="tasks_show_done">Bontsha mesebetsi e phethilweng</string>
+    <string name="tasks_description_label">Tlhaloso</string>
+    <string name="tasks_details_label">Dintlha</string>
+    <string name="tasks_severity_label">Bohlokwa</string>
+    <string name="tasks_severity_standard">Wa kamehla</string>
+    <string name="tasks_severity_important">Wa bohlokwa</string>
+    <string name="tasks_severity_critical">Wa bohlokwa haholo</string>
+    <string name="tasks_type_task">Mosebetsi</string>
+    <string name="tasks_type_issue">Bothata</string>
+    <string name="tasks_deadline_label">Nako ya ho qetela</string>
+    <string name="tasks_cost_label">Tjeho</string>
+    <string name="tasks_done_label">O phethilwe</string>
+    <string name="tasks_assignee_label">Ya ikarabellang</string>
+    <string name="tasks_assignee_choose">Kgetha ya ikarabellang</string>
+    <string name="tasks_item_choose">Kgetha mesebetsi</string>
+</resources>

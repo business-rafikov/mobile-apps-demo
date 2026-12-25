@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Gũtirĩ rekodi</string>
+    <string name="records_empty_body_add">Rekodi iria wongereire nĩ ikuoneka haha.</string>
+    <string name="records_load_failed">Rekodi itingĩaretwo.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Mũbango: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">O ĩrĩkũ</string>
+    <string name="records_no_match">Gũtirĩ rekodi ĩringaine na gũcaria gwaku kana filter.</string>
+    <string name="records_clear_search_and_filters">Theria gũcaria na filter</string>
+    <string name="records_delete_title">Ehereria rekodi ĩno?</string>
+    <string name="records_delete_body">Mbica ciayo, mĩgambo, ngwatanio na mũgarũrũko ũtaraigwo nĩ ikũehererio o nacio. Ũndũ ũyũ ndũngĩcookio.</string>
+    <string name="records_delete_photos">Mbica: %1$d</string>
+    <string name="records_delete_clips">Mĩgambo: %1$d</string>
+    <string name="records_delete_many_title">Ehereria rekodi iria ũthuurĩte?</string>
+    <string name="records_delete_many_body">Mbica ciacio, mĩgambo, ngwatanio na mũgarũrũko ũtaraigwo nĩ ikũehererio o nacio. Ũndũ ũyũ ndũngĩcookio.</string>
+    <string name="records_selected_count">Ithuurĩtwo: %1$d</string>
+    <string name="records_select_all">Thuura ciothe</string>
+    <string name="records_delete_failed">Kũehereria gũtiahotekire. Geria rĩngĩ.</string>
+    <string name="records_missing">Rekodi ĩno ndĩrĩ ho rĩngĩ.</string>
+    <string name="records_item_none">Gũtirĩ rekodi</string>
+    <string name="records_item_choose">Thuura rekodi</string>
+    <string name="records_filter_more">Filta ingĩ</string>
+    <string name="records_filter_form_body">Ĩonanagia rekodi iria iringaine na o na kĩndũ kĩmwe wathuura thĩinĩ wa o gĩkundi kĩrĩa ũrahũthĩra. Mũthemba nĩũkoragwo na mĩthemba yaguo mĩnini.</string>
+    <string name="records_filter_task_types">Mĩthemba ya mawĩra</string>
+    <string name="records_filter_apply">Onania rekodi</string>
+</resources>

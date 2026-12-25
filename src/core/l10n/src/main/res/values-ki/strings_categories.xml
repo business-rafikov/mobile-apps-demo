@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Gũtirĩ mĩthemba</string>
+    <string name="categories_empty_body">Mĩthemba ĩrĩa ũkongerera nĩĩkuoneka haha. O mũthemba no ũkorwo na mĩthemba mĩnini.</string>
+    <string name="categories_no_match">Gũtirĩ mũthemba ũringaine na ũrĩa ũracaria.</string>
+    <string name="categories_new_title">Mũthemba mwerũ</string>
+    <string name="categories_name_label">Rĩĩtwa</string>
+    <string name="categories_parent_label">Mũthemba mũnene</string>
+    <string name="categories_parent_none">Gũtirĩ (igũrũ)</string>
+    <string name="categories_parent_locked">Mũthemba ũyũ ũrĩ na mĩthemba mĩnini, nĩ ũndũ ũcio ũikaraga igũrũ.</string>
+    <string name="categories_unsaved_body">Mũgarũrũko waku mũthembainĩ ũyũ ndũraigwo. Ũngiuma rĩu, nĩ ũkũũra.</string>
+    <string name="categories_save_failed">Mũthemba ndũngĩaigirwo. Geria rĩngĩ.</string>
+    <string name="categories_missing">Mũthemba ũyũ ndũrĩ ho rĩngĩ.</string>
+    <string name="categories_delete_title">Ehereria mũthemba ũyũ?</string>
+    <string name="categories_delete_body">Mĩthemba yaguo mĩnini nayo nĩĩkũehererio. Rekodi nĩigũtigwo; irĩũra mĩthemba ĩno tu. Ũndũ ũyũ ndũngĩcookio.</string>
+    <string name="categories_delete_subcategories">Mĩthemba mĩnini: %1$d</string>
+    <string name="categories_delete_items">Rekodi ciohanĩtio: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Gũtirĩ mĩthemba</string>
+    <string name="categories_item_choose">Thuura mĩthemba</string>
+</resources>

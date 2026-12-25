@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">He ko bɛ kɛbɛ</string>
+    <string name="locations_no_match">He ko kɛ otaomɔ lɛ kpãaa gbee.</string>
+    <string name="locations_new_title">He hee</string>
+    <string name="locations_coordinates_label">Koodinetii</string>
+    <string name="locations_coordinates_get">Ŋɔ koodinetii</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Pɛpɛɛpɛfeemɔ</string>
+    <string name="locations_accuracy_meters">Pɛpɛɛpɛfeemɔ (m)</string>
+    <string name="locations_measured">Be ni asusu</string>
+    <string name="locations_coordinates_explanation">App lɛ kaneɔ he ni tsɔne nɛɛ yɔɔ kɛyashi sɛkɛnd 30 ni ekɛ nɔ ni ja fe fɛɛ lɛ toɔ.</string>
+    <string name="locations_precise">Pɛpɛɛpɛ</string>
+    <string name="locations_approximate">Aaafee</string>
+    <string name="locations_failed">Anyɛɛɛ ana he ni eyɔɔ.</string>
+    <string name="locations_off">Agbe he-kwɛmɔ yɛ tsɔne nɛɛ nɔ.</string>
+    <string name="locations_permission_off">App lɛ nyɛŋ ekɛ he ni tsɔne nɛɛ yɔɔ lɛ atsu nii. Obaanyɛ oŋmɛ gbɛ yɛ sɛtin lɛ mli.</string>
+    <string name="locations_item_choose">Hala hei</string>
+</resources>

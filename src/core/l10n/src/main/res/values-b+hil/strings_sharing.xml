@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Iban pa…</string>
+    <string name="sharing_target_save">I-save sa device</string>
+    <string name="sharing_subject">%1$s – export sang datos, %2$s</string>
+    <string name="sharing_body">Kaupod nga file: %2$s, mga rekord: %1$d</string>
+    <string name="sharing_large_file">Daku ini nga file (%1$s). Madamo nga serbisyo sang email ang wala nagabaton sang attachment nga sobra sa 20 MB.</string>
+    <string name="sharing_app_missing">Indi mabuksan ini nga app. Magpili sang iban.</string>
+    <string name="sharing_file_expired">Wala na ang file. Himuon ini liwat.</string>
+    <string name="sharing_saved">Na-save ang file</string>
+    <string name="sharing_save_failed">Indi ma-save ang file. Tilawi liwat.</string>
+    <string name="sharing_history_title">Mga gin-export kag ginpaambit nga file</string>
+    <string name="sharing_history_empty">Wala pa sang file</string>
+    <string name="sharing_history_note">Wala ginapakita sini nga listahan kon nakaabot ang file.</string>
+    <string name="sharing_history_other_app">Iban nga app</string>
+    <string name="sharing_history_encrypted">Naka-encrypt</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Gbogbogbò</string>
+    <string name="settings_section_data">Dátà</string>
+    <string name="settings_language">Èdè áàpù</string>
+    <string name="settings_system_default">Ti ẹ̀rọ</string>
+    <string name="settings_region">Ìlànà agbègbè</string>
+    <string name="settings_theme">Àwòrán ojú</string>
+    <string name="settings_theme_light">Ìmọ́lẹ̀</string>
+    <string name="settings_theme_dark">Òkùnkùn</string>
+    <string name="settings_currency_change">Iye owó tí a ti tẹ̀ tẹ́lẹ̀ kò ní yí nọ́mbà padà, owó tuntun nìkan ni a ó fi hàn wọ́n.</string>
+    <string name="settings_icon_style">Irú àmì</string>
+    <string name="settings_icon_multicolored">Aláwọ̀ púpọ̀</string>
+    <string name="settings_icon_black_white">Dúdú àti funfun</string>
+    <string name="settings_export_format">Ìlànà àtilẹ̀wá</string>
+    <string name="settings_export_delimiter">Olùyapa CSV</string>
+    <string name="settings_delimiter_region">Bí agbègbè ṣe rí</string>
+    <string name="settings_delimiter_comma">Kọ́mà (,)</string>
+    <string name="settings_delimiter_semicolon">Sẹmikọ́lọ̀n (;)</string>
+    <string name="settings_delimiter_tab">Táàbù</string>
+    <string name="settings_export_language">Èdè ìkójáde</string>
+    <string name="settings_same_as_app">Bákan náà bí áàpù</string>
+    <string name="settings_export_region">Ìlànà agbègbè ìkójáde</string>
+    <string name="settings_export_machine">Fún kọ̀ǹpútà (ISO)</string>
+    <string name="settings_export_value_keys">Fi àwọn kóòdù iye kún un</string>
+    <string name="settings_export_recipient">Olùgba ímeèlì àtilẹ̀wá</string>
+    <string name="settings_export_subject">Àkòrí ímeèlì</string>
+    <string name="settings_export_notice">Fi ìkìlọ̀ àṣírí hàn ṣáájú ìkójáde</string>
+    <string name="settings_search_accents">Ìwákiri kì í ka àmì ohùn sí</string>
+</resources>

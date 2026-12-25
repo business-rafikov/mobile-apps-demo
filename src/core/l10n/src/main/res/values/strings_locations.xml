@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the empty Locations list (places the user keeps, with coordinates). Max 40 characters. -->
+    <string name="locations_empty_title">No locations yet</string>
+    <!-- Shown when locations exist but the filter hides all of them. Max 60 characters. -->
+    <string name="locations_no_match">No locations match your filter.</string>
+    <!-- Title of the form of a new location. Max 30 characters. -->
+    <string name="locations_new_title">New location</string>
+    <!-- Label of the location form's list of geographic coordinates. Max 30 characters. -->
+    <string name="locations_coordinates_label">Coordinates</string>
+    <!-- Button that reads the device's position, and title of its dialog. Max 30 characters. -->
+    <string name="locations_coordinates_get">Get coordinates</string>
+    <!-- Label before the geographic latitude, e.g. "Latitude: 48.137154°". Max 20 characters. -->
+    <string name="locations_latitude">Latitude</string>
+    <!-- Label before the geographic longitude, e.g. "Longitude: 11.576124°". Max 20 characters. -->
+    <string name="locations_longitude">Longitude</string>
+    <!-- Label before the accuracy of a position in metres, e.g. "Accuracy: 5 m"; also shown live while the position is read. Max 20 characters. -->
+    <string name="locations_accuracy">Accuracy</string>
+    <!-- Column header of an exported table: the accuracy of a position as a number of metres. Max 30 characters. -->
+    <string name="locations_accuracy_meters">Accuracy (m)</string>
+    <!-- Column header of an exported table: when the position was measured. Max 30 characters. -->
+    <string name="locations_measured">Time measured</string>
+    <!-- Explains what happens after Continue, above the choice Precise or Approximate; Android's permission question may follow. Max 200 characters. -->
+    <string name="locations_coordinates_explanation">The app reads this device\'s position for up to 30 seconds and keeps the most accurate result.</string>
+    <!-- Choice: read the exact position. Max 25 characters. -->
+    <string name="locations_precise">Precise</string>
+    <!-- Choice: read the position only roughly, to about a kilometre. Max 25 characters. -->
+    <string name="locations_approximate">Approximate</string>
+    <!-- Short message when no position was found. Max 80 characters. -->
+    <string name="locations_failed">The position could not be determined.</string>
+    <!-- Dialog when the device's own location setting is off; its button opens the settings. Max 100 characters. -->
+    <string name="locations_off">Location is turned off on this device.</string>
+    <!-- Dialog when location access was denied for good; its button opens the app's settings. Max 200 characters. -->
+    <string name="locations_permission_off">The app is not allowed to use this device\'s location. You can allow it in the settings.</string>
+    <!-- Button that opens the list to select locations, e.g. in the filter form. Max 30 characters. -->
+    <string name="locations_item_choose">Choose locations</string>
+</resources>

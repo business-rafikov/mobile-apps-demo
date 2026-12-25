@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">You no fit divide by zero</string>
+    <string name="calculation_error_overflow">Number too big</string>
+    <string name="calculation_error_invalid_input">Wetin you put no correct</string>
+    <string name="calculation_verify_results">Check the results before you use am for official matter.</string>
+</resources>

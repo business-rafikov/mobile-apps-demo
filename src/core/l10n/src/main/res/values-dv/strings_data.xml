@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ބެކަޕެއް އުފައްދަވާ</string>
+    <string name="data_backup_content">ބެކަޕުގައި ތިޔަބޭފުޅާގެ ހުރިހާ ރެކޯޑުތަކާއި ފޮޓޯއާއި އޯޑިއޯ ކްލިޕްތައް ހިމެނޭ، އެކަމަކު ސެޓިންގްސް ނުހިމެނޭ.</string>
+    <string name="data_operation_running">އެހެން މަސައްކަތެއް އަދިވެސް ކުރިއަށްދަނީ. ނިމެންދެން މަޑުކުރައްވާ.</string>
+    <string name="data_restore">ބެކަޕުން އަނބުރާ ގެންނަވާ</string>
+    <string name="data_restore_choose">ބެކަޕް ފައިލު ޚިޔާރުކުރައްވާ</string>
+    <string name="data_restore_wrong_password">ޕާސްވޯޑް ރަނގަޅެއް ނޫން</string>
+    <string name="data_restore_not_backup">މި ފައިލަކީ ހަލާކުވެފައިވާ ފައިލެއް ނުވަތަ މި އެޕުގެ ބެކަޕެއް ނޫން.</string>
+    <string name="data_restore_newer">މި ބެކަޕް އުފައްދާފައިވަނީ އެޕުގެ އާ ވާޝަނަކުން. ފުރަތަމަ އެޕް އަޕްޑޭޓްކުރައްވާ.</string>
+    <string name="data_restore_merge">މިހާރު ހުރި ޑޭޓާއަށް އިތުރުކުރައްވާ</string>
+    <string name="data_restore_merge_text">ރެކޯޑެއް ދެތަނުގައިވެސް އޮންނަނަމަ އެންމެ ފަހުން ބަދަލުކުރި ވާޝަން ބެހެއްޓޭނެ.</string>
+    <string name="data_restore_replace">މިހާރު ހުރި ޑޭޓާ ބަދަލުކުރައްވާ</string>
+    <string name="data_restore_replace_text">މިހާރު އެޕުގައި ހުރި ހުރިހާ ޑޭޓާއެއް ފުރަތަމަ ފުހެލެވޭނެ.</string>
+    <string name="data_restore_done">ބެކަޕް އަނބުރާ ގެނެވިއްޖެ.</string>
+    <string name="data_restore_links">ފޯނުގެ ގުޅުމަކާ މިހާރު ގުޅިފައިނުވާ ފަރާތްތައް: %1$d</string>
+    <string name="data_retention_keep">ރެކޯޑުތައް ބަހައްޓާނެ މުއްދަތު</string>
+    <string name="data_retention_forever">އަބަދަށް</string>
+    <string name="data_retention_custom">އަމިއްލަ ދުވަހުގެ އަދަދު</string>
+    <string name="data_retention_interval">މުއްދަތު ހަމަވި ރެކޯޑުތައް ފުހެލާ</string>
+    <string name="data_interval_daily">ކޮންމެ ދުވަހަކު</string>
+    <string name="data_interval_weekly">ކޮންމެ ހަފްތާއަކު</string>
+    <string name="data_interval_biweekly">ކޮންމެ 2 ހަފްތާއަކު</string>
+    <string name="data_interval_monthly">ކޮންމެ މަހަކު (30 ދުވަސް)</string>
+    <string name="data_retention_tasks">މުއްދަތު ހަމަވި މަސައްކަތްތައް ފުހެލާ</string>
+    <string name="data_retention_count">މިހާރު ފުހެލެވޭ ރެކޯޑު: %1$s</string>
+    <string name="data_retention_count_tasks">މިހާރު ފުހެލެވޭ މަސައްކަތް: %1$s</string>
+    <string name="data_retention_notice">ގިނަ ޤައުމުތަކުގައި ޓެކްސް އަދި ހިސާބުކިތާބުގެ ޤާނޫނުތަކުން ވިޔަފާރީގެ ރެކޯޑުތައް އެތައް އަހަރަކު ބެހެއްޓުން ލާޒިމުކުރެއެވެ. އެއަށް ޢަމަލުކުރުމަކީ ތިޔަބޭފުޅާގެ ޒިންމާއެކެވެ.</string>
+    <string name="data_reminder">ބެކަޕުގެ ހަނދާންކޮށްދިނުން</string>
+    <string name="data_reminder_off">އޮފް</string>
+    <string name="data_reminder_text">ވަކި މުއްދަތަކު ބެކަޕެއް ނުހެދެއެވެ. މި ޑިވައިސް ގެއްލިއްޖެނަމަ ނުވަތަ ހަލާކުވެއްޖެނަމަ ތިޔަބޭފުޅާގެ ޑޭޓާވެސް ގެއްލޭނެއެވެ.</string>
+    <string name="data_delete_all">ހުރިހާ ޑޭޓާ ފުހެލާ</string>
+    <string name="data_delete_all_text">މި އެޕުގެ ހުރިހާ ޑޭޓާއަކާއި ސެޓިންގްސް މި ޑިވައިސްއިން ފުހެލެވޭނެއެވެ. ރައްކާކުރެއްވި ނުވަތަ ފޮނުއްވި ފައިލްތައް ހުންނާނެއެވެ.</string>
+    <string name="data_storage_alert">ސްޓޯރޭޖް ގާތްގަނޑަކަށް ފުލް: %1$s ހުސްކޮށް. މި މިނުން އަވަހަށް ހުސްވެދާނެއެވެ. ޖާގަ ހުސްކުރައްވާ، ނުވަތަ ބެކަޕެއް ހަދާ ބާ ރެކޯޑުތައް ފުހެލާ، ނުވަތަ “%2$s” ކުޑަކުރައްވާ.</string>
+    <string name="data_storage_settings">ސްޓޯރޭޖް ސެޓިންގްސް</string>
+    <string name="data_settings_open">ޑޭޓާ ސެޓިންގްސް</string>
+    <string name="data_storage_close">ބަންދުކުރައްވާ</string>
+    <string name="data_damaged">މި އެޕުގެ ޑޭޓާ ހަލާކުވެފައިވެއެވެ. އެއްވެސް އެއްޗެއް ފުހެލެވިފައެއް ނުވެއެވެ.</string>
+</resources>

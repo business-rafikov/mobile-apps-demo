@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Durung wenten kategori</string>
+    <string name="categories_empty_body">Kategori sane katambahang olih ragane jagi kaanggen iriki. Soang-soang kategori dados madue subkategori.</string>
+    <string name="categories_no_match">Nenten wenten kategori sane cocok sareng pangrereh ragane.</string>
+    <string name="categories_new_title">Kategori anyar</string>
+    <string name="categories_name_label">Wasta</string>
+    <string name="categories_parent_label">Kategori induk</string>
+    <string name="categories_parent_none">Nenten wenten (tingkat ring duur)</string>
+    <string name="categories_parent_locked">Kategori puniki madue subkategori, mawinan tetep ring tingkat duur.</string>
+    <string name="categories_unsaved_body">Pangubah ragane ring kategori puniki durung kasimpen. Yening ragane medal mangkin, pacang ical.</string>
+    <string name="categories_save_failed">Kategori nenten prasida kasimpen. Cobin malih.</string>
+    <string name="categories_missing">Kategori puniki sampun nenten wenten.</string>
+    <string name="categories_delete_title">Ilangang kategori puniki?</string>
+    <string name="categories_delete_body">Subkategorinyane taler kailangang. Cathetan kantun; wantah ical saking kategori puniki. Puniki nenten prasida kawurungang.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Cathetan sane kawitang: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Nenten wenten kategori</string>
+    <string name="categories_item_choose">Pilih kategori</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ད་དུང་ལས་འགན་མེད།</string>
+    <string name="tasks_empty_body">ཁྱེད་ཀྱིས་ཁ་སྣོན་བྱས་པའི་ལས་འགན་འདིར་མངོན།</string>
+    <string name="tasks_no_match">ཁྱེད་ཀྱི་འཚག་མ་དང་མཐུན་པའི་ལས་འགན་མེད།</string>
+    <string name="tasks_new_title">ལས་འགན་གསར་པ།</string>
+    <string name="tasks_show_done">ལེགས་གྲུབ་བྱུང་བའི་ལས་འགན་སྟོན།</string>
+    <string name="tasks_description_label">འགྲེལ་བཤད།</string>
+    <string name="tasks_details_label">ཞིབ་ཕྲ།</string>
+    <string name="tasks_severity_label">གལ་ཆེའི་ཚད།</string>
+    <string name="tasks_severity_standard">སྤྱིར་བཏང་།</string>
+    <string name="tasks_severity_important">གལ་ཆེན་པོ།</string>
+    <string name="tasks_severity_critical">ཛ་དྲག</string>
+    <string name="tasks_type_task">ལས་འགན།</string>
+    <string name="tasks_type_issue">གནད་དོན།</string>
+    <string name="tasks_deadline_label">དུས་བཀག</string>
+    <string name="tasks_cost_label">འགྲོ་གྲོན།</string>
+    <string name="tasks_done_label">ལེགས་གྲུབ།</string>
+    <string name="tasks_assignee_label">འགན་འཁུར་བ།</string>
+    <string name="tasks_assignee_choose">འགན་འཁུར་བ་འདེམས།</string>
+    <string name="tasks_item_choose">ལས་འགན་འདེམས།</string>
+</resources>

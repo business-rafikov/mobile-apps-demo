@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Melum…</string>
+    <string name="sharing_target_save">Saadhanaththil semi</string>
+    <string name="sharing_subject">%1$s – tharavu etrumadhi, %2$s</string>
+    <string name="sharing_body">Inaiththa koppu: %2$s, padhivugal: %1$d</string>
+    <string name="sharing_large_file">Indha koppu peridhu (%1$s). Pala email sevaigal 20 MB-kku merpatta inaippugalai erkaadhu.</string>
+    <string name="sharing_app_missing">Indha appai thirakka mudiyavillai. Verondrai therndhedungal.</string>
+    <string name="sharing_file_expired">Koppu ippodhu illai. Meendum uruvaakkungal.</string>
+    <string name="sharing_saved">Koppu semikkappattadhu</string>
+    <string name="sharing_save_failed">Koppai semikka mudiyavillai. Meendum muyalungal.</string>
+    <string name="sharing_history_title">Etrumadhi seydha, pagirndha kopugal</string>
+    <string name="sharing_history_empty">Innum kopugal illai</string>
+    <string name="sharing_history_note">Kopu sendradaindhadhaa enbadhai indhap pattiyal kaattaadhu.</string>
+    <string name="sharing_history_other_app">Veroru app</string>
+    <string name="sharing_history_encrypted">Encrypt seyyappattadhu</string>
+</resources>

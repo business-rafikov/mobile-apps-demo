@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Bubuwo…</string>
+    <string name="sharing_target_save">Dzrae ɖo ɖe mɔ̃a dzi</string>
+    <string name="sharing_subject">%1$s – nyatakakawo ɖeɖe ɖe go, %2$s</string>
+    <string name="sharing_body">Fail si kpe ɖe eŋu: %2$s, nuŋlɔɖiwo: %1$d</string>
+    <string name="sharing_large_file">Fail sia lolo (%1$s). Email dɔwɔƒe geɖe mexɔa fail siwo wu 20 MB o.</string>
+    <string name="sharing_app_missing">App sia meʋu o. Tia bubu.</string>
+    <string name="sharing_file_expired">Faila megali o. Gawɔe.</string>
+    <string name="sharing_saved">Wodzra faila ɖo</string>
+    <string name="sharing_save_failed">Womete ŋu dzra faila ɖo o. Gate kpɔ.</string>
+    <string name="sharing_history_title">Faɛl siwo woɖo ɖa kple esiwo woma</string>
+    <string name="sharing_history_empty">Faɛl aɖeke meli haɖe o</string>
+    <string name="sharing_history_note">Xexlẽdzesi sia mefiaa ne faɛl la ɖo o.</string>
+    <string name="sharing_history_other_app">App bubu</string>
+    <string name="sharing_history_encrypted">Woɣlae</string>
+</resources>

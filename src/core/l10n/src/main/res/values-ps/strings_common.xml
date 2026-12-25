@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">شاته</string>
+    <string name="common_busy">کار روان دی…</string>
+    <string name="common_busy_still_working">کار لا روان دی. ښايي لږ وخت ونیسي.</string>
+    <string name="common_action_ok">سمه ده</string>
+    <string name="common_action_cancel">لغوه</string>
+    <string name="common_search_label">لټون</string>
+    <string name="common_search_nothing_found">هېڅ ونه موندل شو</string>
+    <string name="common_action_retry">بیا هڅه</string>
+    <string name="common_action_home">کور</string>
+    <string name="common_action_filter">چاڼ</string>
+    <string name="common_action_add_new">نوی اضافه کړئ</string>
+    <string name="common_action_delete">ړنګول</string>
+    <string name="common_action_done">بشپړ شو</string>
+    <string name="common_action_export">صادرول</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">لغوه کېږي…</string>
+    <string name="common_progress_cancel_title">اوس ودرول شي؟</string>
+    <string name="common_progress_cancel_body">تر اوسه شوی کار به لرې شي.</string>
+    <string name="common_progress_cancel_confirm">ودروئ</string>
+    <string name="common_progress_cancel_keep">دوام ورکړئ</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">உருப்படிகள்</string>
+    <string name="home_section_tasks">பணிகள்</string>
+    <string name="home_section_contacts">தொடர்புகள்</string>
+    <string name="home_section_groups">குழுக்கள்</string>
+    <string name="home_section_categories">வகைகள்</string>
+    <string name="home_section_locations">இடங்கள்</string>
+    <string name="home_section_settings">அமைப்புகள்</string>
+    <string name="home_action_new_item">புதிய உருப்படி</string>
+</resources>

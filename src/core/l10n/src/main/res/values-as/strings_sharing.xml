@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ইমেইল</string>
+    <string name="sharing_target_more">অধিক…</string>
+    <string name="sharing_target_save">ডিভাইচত সংৰক্ষণ কৰক</string>
+    <string name="sharing_subject">%1$s – তথ্য ৰপ্তানি, %2$s</string>
+    <string name="sharing_body">সংলগ্ন ফাইল: %2$s, ৰেকৰ্ড: %1$d</string>
+    <string name="sharing_large_file">এই ফাইলটো ডাঙৰ (%1$s)। বহুতো ইমেইল সেৱাই 20 MBতকৈ ডাঙৰ সংলগ্নক গ্ৰহণ নকৰে।</string>
+    <string name="sharing_app_missing">এই এপটো খুলিব পৰা নগ\'ল। আন এটা বাছক।</string>
+    <string name="sharing_file_expired">ফাইলটো এতিয়া নাই। পুনৰ সৃষ্টি কৰক।</string>
+    <string name="sharing_saved">ফাইল সংৰক্ষিত হ\'ল</string>
+    <string name="sharing_save_failed">ফাইল সংৰক্ষণ কৰিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="sharing_history_title">এক্সপ\'ৰ্ট আৰু শ্বেয়াৰ কৰা ফাইল</string>
+    <string name="sharing_history_empty">এতিয়ালৈকে কোনো ফাইল নাই</string>
+    <string name="sharing_history_note">ফাইল পোৱা গ\'ল নে নাই, এই তালিকাই নেদেখুৱায়।</string>
+    <string name="sharing_history_other_app">আন এটা এপ</string>
+    <string name="sharing_history_encrypted">এনক্ৰিপ্ট কৰা</string>
+</resources>

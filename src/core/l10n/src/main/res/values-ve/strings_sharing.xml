@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeiḽi</string>
+    <string name="sharing_target_more">Zwiṅwe…</string>
+    <string name="sharing_target_save">Vhulungani kha tshishumiswa</string>
+    <string name="sharing_subject">%1$s – u bviswa ha mafhungo, %2$s</string>
+    <string name="sharing_body">Faela yo ṱanganyiswaho: %2$s, rekhodo: %1$d</string>
+    <string name="sharing_large_file">Faela iyi ndi khulwane (%1$s). Tshumelo nnzhi dza imeiḽi dzi hana zwi fhiraho 20 MB.</string>
+    <string name="sharing_app_missing">App iyi a yo ngo vulea. Nangani iṅwe.</string>
+    <string name="sharing_file_expired">Faela a i tsheho. I iteni hafhu.</string>
+    <string name="sharing_saved">Faela yo vhulungwa</string>
+    <string name="sharing_save_failed">Faela a yo ngo vhulungea. Lingedzani hafhu.</string>
+    <string name="sharing_history_title">Faela dzo rumelwaho na dzo kovhelwaho</string>
+    <string name="sharing_history_empty">A hu athu vha na faela</string>
+    <string name="sharing_history_note">Mutevhe uyu a u sumbedzi arali faela yo swika.</string>
+    <string name="sharing_history_other_app">Iṅwe app</string>
+    <string name="sharing_history_encrypted">Yo kodelwa</string>
+</resources>

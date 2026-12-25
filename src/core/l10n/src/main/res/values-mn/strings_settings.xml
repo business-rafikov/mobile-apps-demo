@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Ерөнхий</string>
+    <string name="settings_section_data">Өгөгдөл</string>
+    <string name="settings_language">Аппын хэл</string>
+    <string name="settings_system_default">Системийн өгөгдмөл</string>
+    <string name="settings_region">Бүсийн формат</string>
+    <string name="settings_theme">Загвар</string>
+    <string name="settings_theme_light">Цайвар</string>
+    <string name="settings_theme_dark">Бараан</string>
+    <string name="settings_currency_change">Оруулсан дүнгийн тоо өөрчлөгдөхгүй, зөвхөн шинэ валютаар харагдана.</string>
+    <string name="settings_icon_style">Дүрсний загвар</string>
+    <string name="settings_icon_multicolored">Олон өнгийн</string>
+    <string name="settings_icon_black_white">Хар цагаан</string>
+    <string name="settings_export_format">Өгөгдмөл формат</string>
+    <string name="settings_export_delimiter">CSV тусгаарлагч</string>
+    <string name="settings_delimiter_region">Бүсээр</string>
+    <string name="settings_delimiter_comma">Таслал (,)</string>
+    <string name="settings_delimiter_semicolon">Цэгтэй таслал (;)</string>
+    <string name="settings_delimiter_tab">Таб</string>
+    <string name="settings_export_language">Экспортын хэл</string>
+    <string name="settings_same_as_app">Апптай ижил</string>
+    <string name="settings_export_region">Экспортын бүсийн формат</string>
+    <string name="settings_export_machine">Компьютерт зориулсан (ISO)</string>
+    <string name="settings_export_value_keys">Утгын кодыг оруулах</string>
+    <string name="settings_export_recipient">Имэйлийн өгөгдмөл хүлээн авагч</string>
+    <string name="settings_export_subject">Имэйлийн гарчиг</string>
+    <string name="settings_export_notice">Экспортын өмнө нууцлалын мэдэгдэл харуулах</string>
+    <string name="settings_search_accents">Хайлт өргөлтийн тэмдгийг үл тооно</string>
+</resources>

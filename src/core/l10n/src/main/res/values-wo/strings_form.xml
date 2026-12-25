@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nimero telefon bi baaxul. Defaral ko, walla tànn réewam te dindi nimero yi ëpp.</string>
+    <string name="form_phone_country_choose">Tànn réew</string>
+    <string name="form_phone_country_title">Réewu nimero bi</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yi ñu jëfandikoo léegi</string>
+    <string name="form_phone_country_all">Réew ak diiwaan yépp</string>
+    <string name="form_error_required">Soxla na</string>
+    <string name="form_error_not_a_number">Dugal ab nimero.</string>
+    <string name="form_error_ambiguous_number">Nimero bii leerul. Jëfandikool %1$s ngir desimal te bul def xàjjalekaayu junni.</string>
+    <string name="form_error_format">Melo wi baaxul.</string>
+    <string name="form_error_below_min">War na tollu ci %1$s lu néew.</string>
+    <string name="form_error_above_max">Warul a ëpp %1$s.</string>
+    <string name="form_error_phone_characters">Jëfandikool nimero, +, bérab yu wéet, rëdd ak làkk rekk.</string>
+    <string name="form_error_email">Dugal adrees email ni tur@example.com.</string>
+    <string name="form_error_no_currency">Tànnuñu benn xaalis. Tànnal benn ci Tànneef yi.</string>
+    <string name="form_error_scan">Manuñu jëfandikoo kood bii. Jàngaat ko.</string>
+    <string name="form_error_value">Manuñu jëfandikoo njëg lii. Dugalaat ko.</string>
+    <string name="form_error_messenger_no_phone">Sërwiis bii du seet nit ñi ak nimero telefon. Dugal turu jëfandikukat bi.</string>
+    <string name="form_error_messenger_username">Turu jëfandikukat bii walla ID bii baaxul ci sërwiis bii.</string>
+    <string name="form_error_messenger_link">Lëkkalekaay bii du lëkkalekaayu profil bu sërwiis bii.</string>
+    <string name="form_error_messenger_workspace">Dugal turu workspace bi ci adreesam (tur.slack.com).</string>
+    <string name="form_error_messenger_name">Dugal turu aplikaasiyoŋu bataaxal bi (ba 50 araf).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Dugal lu tollu ci %d araf.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Bul ëpp %d araf.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Bul ëpp %d desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Tànnal lu tollu ci %d tànneef.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Bul tànn lu ëpp %d tànneef.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Defuñu ko</string>
+    <string name="form_boolean_yes">Waaw</string>
+    <string name="form_boolean_no">Déedéet</string>
+    <string name="form_action_clear">Far</string>
+    <string name="form_time_title">Tànn waxtu</string>
+    <string name="form_currency_title">Xaalis</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nimero telefon</string>
+    <string name="form_messenger_kind_username">Turu jëfandikukat</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Aplikaasiyoŋu bataaxal</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID bu cër</string>
+    <string name="form_scan_none">Jànguñu dara ba leegi</string>
+    <string name="form_scan_read">Jàng ci nataal</string>
+    <string name="form_scan_read_again">Jàngaat</string>
+    <string name="form_scan_format">Melo: %1$s</string>
+    <string name="form_photos_label">Nataal</string>
+    <string name="form_clips_label">Baat</string>
+</resources>

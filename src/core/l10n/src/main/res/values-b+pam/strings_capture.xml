@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Pamagbasa ning QR</string>
+    <string name="capture_qr_tips_body">Ing QR basan na ning device a iti manibat king litratu mu. Para king pekamayap a resulta:\n• Metung mu ing QR a litratuan. Nung ing litratu mapakit yang dakal a aliwa-aliwang QR, alang mabasa.\n• Ibie ing buong QR king litratu, kayabe ing malino a gilid king palibut na.\n• Siguraduan mung malino ing QR, sapat ing lawag, e masyadung malati at mililitratu manibat king arap.\n• Lisan ing silaw, deng tiklop at deng kurbadung ibabo.\nAtin QR a e mabasa: deng sira o masyadung me-dekorasyun (maragul a logo, mababang kontrast), maliliit a klase anti ing Micro QR at rektanggulung QR, deng QR a mibiye king dakal a magkakonektang code, at aliwang klase ning barcode.</string>
+    <string name="capture_barcode_tips_title">Pamagbasa ning barcode</string>
+    <string name="capture_barcode_tips_body">Ing barcode basan na ning device a iti manibat king litratu mu. Para king pekamayap a resulta:\n• Metung mu ing barcode a litratuan. Nung ing litratu mapakit yang dakal a aliwa-aliwang barcode, alang mabasa.\n• Ibie ing buong barcode king litratu, kayabe ing malino a gilid king adwang dulo.\n• Tangan me ing camera a matuid at malapit ba deng linya mapunu ing maragul a bage ning lapad ning litratu, at siguraduan mung malino la.\n• Lisan ing silaw at deng kurbadung ibabo.\nAtin barcode a e mabasa: deng sira, mipaltak o masyadung malati, deng barcode a mipatung, at deng 2D code anti ing QR.</string>
+    <string name="capture_action_save">I-save</string>
+    <string name="capture_saved">Me-save ya ing rekord</string>
+    <string name="capture_save_failed">E me-save ing rekord. Subukan meng pasibayu.</string>
+    <string name="capture_unsaved_title">Ibasbas deng mepasok?</string>
+    <string name="capture_unsaved_body">E pa me-save ing rekord a iti. Nung lumual ka ngeni, mawala la deng pepasok mu.</string>
+    <string name="capture_unsaved_discard">Ibasbas</string>
+    <string name="capture_unsaved_keep">Ituloy ing pamag-edit</string>
+    <string name="capture_draft_resume_text">Atin kang rekord a e pa me-save manibat %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Atin kang mibabagu a e pa me-save manibat %1$s.</string>
+    <string name="capture_draft_resume">Ituloy</string>
+    <string name="capture_draft_discard">Ibasbas ya</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d king %2$d a litratu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Magdagdag ka ning e kukulang king %d a litratu.</item>
+    </plurals>
+    <string name="capture_photo_take">Kumua litratu</string>
+    <string name="capture_photo_choose">Mamili litratu</string>
+    <string name="capture_photo_description">Litratu %1$d</string>
+    <string name="capture_attachment_earlier">Mas mumuna</string>
+    <string name="capture_attachment_later">Mas tauli</string>
+    <string name="capture_attachment_remove">Ilako</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d king %2$d a audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Magdagdag ka ning e kukulang king %d a audio clip.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Angga king %1$s balang clip</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Patugtugan</string>
+    <string name="capture_audio_stop_playback">Pigilan</string>
+    <string name="capture_audio_record">Mag-rekord</string>
+    <string name="capture_audio_choose">Mamili audio file</string>
+    <string name="capture_audio_recording">Magrekord %1$s</string>
+    <string name="capture_audio_stop_recording">Pigilan</string>
+    <string name="capture_media_processing">Pipoproseso…</string>
+    <string name="capture_microphone_title">Mikropono</string>
+    <string name="capture_microphone_explanation">Ba yang makarekord audio clip, kailangan na ning app a iti ing access king mikropono. Magrekord ya mu nung magrekord ka clip, at itago na la deng clip king device a iti.</string>
+    <string name="capture_microphone_continue">Ituloy</string>
+    <string name="capture_microphone_off">Mepatay ya ing access king mikropono para king app a iti, anya e ya makarekord. Malyari mung buksan king settings ning app, o magdagdag ka nalang audio file.</string>
+    <string name="capture_microphone_settings">Buksan ing settings</string>
+    <string name="capture_scan_take_picture">Kumua litratu</string>
+    <string name="capture_scan_choose_picture">Mamili litratu</string>
+    <string name="capture_scan_not_found">Alang code a akit king litratu. Lon me deng tip at subukan meng pasibayu.</string>
+    <string name="capture_scan_several">Dakal a code ing atiu king litratu. Metung mung code ing litratuan.</string>
+    <string name="capture_scan_unreadable">E mabasa ing litratu a iti.</string>
+    <string name="capture_photo_limit">Ing rekord atin neng pekamakal a litratung apalubus.</string>
+    <string name="capture_photo_unreadable">E magamit ing litratu a iti.</string>
+    <string name="capture_audio_limit">Ing rekord atin neng pekamakal a audio clip a apalubus.</string>
+    <string name="capture_audio_too_long">Masyadung malaba ing audio clip a iti.</string>
+    <string name="capture_audio_unreadable">E magamit ing audio file a iti.</string>
+    <string name="capture_audio_recording_failed">E megumpisa ing pamagrekord. Subukan meng pasibayu.</string>
+    <string name="capture_audio_playback_failed">E mapatugtug ing audio clip a iti.</string>
+</resources>

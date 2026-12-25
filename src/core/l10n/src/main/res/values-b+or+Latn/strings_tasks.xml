@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Apparyyant kaunasi kaama naahin</string>
+    <string name="tasks_empty_body">Aapana jodithibaa kaama ethi dekhaayiba.</string>
+    <string name="tasks_no_match">Aapananka filter sahita kaunasi kaama milila naahin.</string>
+    <string name="tasks_new_title">Nua kaama</string>
+    <string name="tasks_show_done">Samaapta kaama dekhaantu</string>
+    <string name="tasks_description_label">Bibarani</string>
+    <string name="tasks_details_label">Bistruta tathya</string>
+    <string name="tasks_severity_label">Gurutwa</string>
+    <string name="tasks_severity_standard">Saadhaarana</string>
+    <string name="tasks_severity_important">Gurutwapurna</string>
+    <string name="tasks_severity_critical">Atyanta gurutara</string>
+    <string name="tasks_type_task">Kaama</string>
+    <string name="tasks_type_issue">Samasyaa</string>
+    <string name="tasks_deadline_label">Samaya simaa</string>
+    <string name="tasks_cost_label">Kharchcha</string>
+    <string name="tasks_done_label">Samaapta</string>
+    <string name="tasks_assignee_label">Daayitwabaan</string>
+    <string name="tasks_assignee_choose">Daayitwabaan chayan karantu</string>
+    <string name="tasks_item_choose">Kaama chayan karantu</string>
+</resources>

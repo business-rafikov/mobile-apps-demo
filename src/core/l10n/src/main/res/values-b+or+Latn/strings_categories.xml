@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Apparyyant kaunasi shreni naahin</string>
+    <string name="categories_empty_body">Aapana jodithibaa shreni ethi dekhaayiba. Pratyek shrenira upa-shreni rahipaare.</string>
+    <string name="categories_no_match">Aapanank khoja saha kaunasi shreni milunaahin.</string>
+    <string name="categories_new_title">Nua shreni</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Kichhi naahin (sabuthu upare)</string>
+    <string name="categories_parent_locked">Ei shrenira upa-shreni achhi, tenu ehaa sabuthu upare rahe.</string>
+    <string name="categories_unsaved_body">Ei shrenire aapanank paribartan apparyyant save hoinaahin. Ebe baahaarile segudika haraaijiba.</string>
+    <string name="categories_save_failed">Shreni save hoipaarilaa naahin. Puni cheshtaa karantu.</string>
+    <string name="categories_missing">Ei shreni aau naahin.</string>
+    <string name="categories_delete_title">Ei shreni dilit karibe ki?</string>
+    <string name="categories_delete_body">Ehaara upa-shreni madhya dilit hebaa. Record rahiba; segudika kebal ei shreni haraaibe. Ehaaku pheraayaaipaarib naahin.</string>
+    <string name="categories_delete_subcategories">Upa-shreni: %1$d</string>
+    <string name="categories_delete_items">Sanjukta record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kaunasi shreni naahin</string>
+    <string name="categories_item_choose">Shreni chayan karantu</string>
+</resources>

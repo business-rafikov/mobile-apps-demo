@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Telefɔni nimɔrɔ tɛ ɲɛ. A latilen, walima a jamana sugandi ka nimɔrɔ farankanw bɔ.</string>
+    <string name="form_phone_country_choose">Jamana sugandi</string>
+    <string name="form_phone_country_title">Nimɔrɔ jamana</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Minnu baarala kɔsa in na</string>
+    <string name="form_phone_country_all">Jamana ni mara bɛɛ</string>
+    <string name="form_error_required">Wajibi</string>
+    <string name="form_error_not_a_number">Nimɔrɔ dɔ don.</string>
+    <string name="form_error_ambiguous_number">Nin nimɔrɔ ma jɛ. %1$s baara tilayɔrɔw kama, ani kana ba tilannan don.</string>
+    <string name="form_error_format">Cogoya tɛ ɲɛ.</string>
+    <string name="form_error_below_min">A ka kan ka se %1$s ma a dɔgɔya la.</string>
+    <string name="form_error_above_max">A man kan ka tɛmɛ %1$s kan.</string>
+    <string name="form_error_phone_characters">Nimɔrɔw, +, yɔrɔ lankolon, sirilan ani kurunw dɔrɔn baara.</string>
+    <string name="form_error_email">Email adiresi don i n\'a fɔ tɔgɔ@example.com.</string>
+    <string name="form_error_no_currency">Wari si ma sugandi. Kelen sugandi Labɛnw na.</string>
+    <string name="form_error_scan">Nin kode tɛ se ka baara. A kalan tugun.</string>
+    <string name="form_error_value">Nin hakɛ tɛ se ka baara. A don tugun.</string>
+    <string name="form_error_messenger_no_phone">Nin baarakɛyɔrɔ tɛ mɔgɔw ɲini telefɔni nimɔrɔ la. Baarakɛla tɔgɔ don.</string>
+    <string name="form_error_messenger_username">Nin baarakɛla tɔgɔ walima ID tɛ ɲɛ nin baarakɛyɔrɔ ma.</string>
+    <string name="form_error_messenger_link">Nin jɛnsɛn tɛ nin baarakɛyɔrɔ profili jɛnsɛn ye.</string>
+    <string name="form_error_messenger_workspace">Workspace tɔgɔ don a adiresi la (tɔgɔ.slack.com).</string>
+    <string name="form_error_messenger_name">Cikan appli tɔgɔ don (ka se sɛbɛnden 50 ma).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Sɛbɛnden %d don a dɔgɔya la.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Kana tɛmɛ sɛbɛnden %d kan.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Kana tɛmɛ tilayɔrɔ %d kan.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Sugandili %d kɛ a dɔgɔya la.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Kana tɛmɛ sugandili %d kan.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">A ma labɛn</string>
+    <string name="form_boolean_yes">Ɔwɔ</string>
+    <string name="form_boolean_no">Ayi</string>
+    <string name="form_action_clear">A jɔsi</string>
+    <string name="form_time_title">Waati sugandi</string>
+    <string name="form_currency_title">Wari</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefɔni nimɔrɔ</string>
+    <string name="form_messenger_kind_username">Baarakɛla tɔgɔ</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Cikan appli</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Tɔnden ID</string>
+    <string name="form_scan_none">Foyi ma kalan fɔlɔ</string>
+    <string name="form_scan_read">A kalan ja la</string>
+    <string name="form_scan_read_again">A kalan tugun</string>
+    <string name="form_scan_format">Cogoya: %1$s</string>
+    <string name="form_photos_label">Jaw</string>
+    <string name="form_clips_label">Kumakanw</string>
+</resources>

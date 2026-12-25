@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Okugabanya ne zeero</string>
+    <string name="calculation_error_overflow">Ennamba nnene nnyo</string>
+    <string name="calculation_error_invalid_input">Ebiyingiziddwa si bituufu</string>
+    <string name="calculation_verify_results">Kakasa ebivuddemu nga tonnabikozesa mu butongole.</string>
+</resources>

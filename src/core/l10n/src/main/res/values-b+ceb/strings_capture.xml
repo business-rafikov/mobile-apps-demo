@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Pagbasa og QR</string>
+    <string name="capture_qr_tips_body">Ang QR basahon niining device gikan sa imong litrato. Para sa labing maayong resulta:\n• Litrato og usa lang ka QR. Kung ang litrato nagpakita og daghang lain-laing QR, walay basahon bisan usa.\n• Iapil ang tibuok QR sa litrato, apil ang hayag nga ngilit palibot niini.\n• Siguroha nga klaro ang QR, igo ang kahayag, dili kaayo gamay ug gilitratohan gikan sa atubangan.\n• Likayi ang silaw, mga pilo ug mga kurbado nga nawong.\nAdunay mga QR nga dili mabasa: ang guba o sobra ka dekorasyon (dagkong logo, ubos nga kontrast), gagmay nga klase sama sa Micro QR ug rektanggulo nga QR, mga QR nga gibahin sa daghang konektadong code, ug ubang klase sa barcode.</string>
+    <string name="capture_barcode_tips_title">Pagbasa og barcode</string>
+    <string name="capture_barcode_tips_body">Ang barcode basahon niining device gikan sa imong litrato. Para sa labing maayong resulta:\n• Litrato og usa lang ka barcode. Kung ang litrato nagpakita og daghang lain-laing barcode, walay basahon bisan usa.\n• Iapil ang tibuok barcode sa litrato, apil ang hayag nga ngilit sa duha ka tumoy.\n• Kupti ang camera nga tul-id ug duol aron ang mga linya mopuno sa dakong bahin sa gilapdon sa litrato, ug siguroha nga klaro kini.\n• Likayi ang silaw ug mga kurbado nga nawong.\nAdunay mga barcode nga dili mabasa: ang guba, naputol o gamay kaayo, mga barcode nga gipatong, ug mga 2D code sama sa QR.</string>
+    <string name="capture_action_save">I-save</string>
+    <string name="capture_saved">Na-save ang rekord</string>
+    <string name="capture_save_failed">Dili ma-save ang rekord. Sulayi pag-usab.</string>
+    <string name="capture_unsaved_title">Ilabay ang gisulod?</string>
+    <string name="capture_unsaved_body">Wala pa ma-save kini nga rekord. Kung mogawas ka karon, mawala ang imong gisulod.</string>
+    <string name="capture_unsaved_discard">Ilabay</string>
+    <string name="capture_unsaved_keep">Padayon pag-edit</string>
+    <string name="capture_draft_resume_text">Aduna kay rekord nga wala ma-save gikan sa %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Aduna kay mga kausaban nga wala ma-save gikan sa %1$s.</string>
+    <string name="capture_draft_resume">Padayon</string>
+    <string name="capture_draft_discard">Ilabay kini</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d sa %2$d ka litrato</item>
+        <item quantity="other">%1$d sa %2$d ka litrato</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Pagdugang og labing menos %d ka litrato.</item>
+        <item quantity="other">Pagdugang og labing menos %d ka litrato.</item>
+    </plurals>
+    <string name="capture_photo_take">Pag-litrato</string>
+    <string name="capture_photo_choose">Pagpili og litrato</string>
+    <string name="capture_photo_description">Litrato %1$d</string>
+    <string name="capture_attachment_earlier">Una</string>
+    <string name="capture_attachment_later">Ulahi</string>
+    <string name="capture_attachment_remove">Tangtangon</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d sa %2$d ka audio clip</item>
+        <item quantity="other">%1$d sa %2$d ka audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Pagdugang og labing menos %d ka audio clip.</item>
+        <item quantity="other">Pagdugang og labing menos %d ka audio clip.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hangtod %1$s matag clip</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">I-play</string>
+    <string name="capture_audio_stop_playback">Hunong</string>
+    <string name="capture_audio_record">I-record</string>
+    <string name="capture_audio_choose">Pagpili og audio file</string>
+    <string name="capture_audio_recording">Nag-record %1$s</string>
+    <string name="capture_audio_stop_recording">Hunong</string>
+    <string name="capture_media_processing">Giproseso…</string>
+    <string name="capture_microphone_title">Mikropono</string>
+    <string name="capture_microphone_explanation">Aron maka-record og audio clip, kinahanglan niining app ang access sa mikropono. Mo-record lang kini samtang nag-record ka og clip, ug tipigan ang mga clip niining device.</string>
+    <string name="capture_microphone_continue">Padayon</string>
+    <string name="capture_microphone_off">Gipalong ang access sa mikropono para niining app, busa dili kini maka-record. Mahimo nimo kining i-on sa settings sa app, o magdugang og audio file.</string>
+    <string name="capture_microphone_settings">Ablihi ang settings</string>
+    <string name="capture_scan_take_picture">Pag-litrato</string>
+    <string name="capture_scan_choose_picture">Pagpili og litrato</string>
+    <string name="capture_scan_not_found">Walay code nga nakit-an sa litrato. Tan-awa ang mga tip ug sulayi pag-usab.</string>
+    <string name="capture_scan_several">Daghang code ang naa sa litrato. Litrato og usa lang ka code.</string>
+    <string name="capture_scan_unreadable">Dili mabasa kini nga litrato.</string>
+    <string name="capture_photo_limit">Naa na sa rekord ang kinadaghang litrato nga gitugot.</string>
+    <string name="capture_photo_unreadable">Dili magamit kini nga litrato.</string>
+    <string name="capture_audio_limit">Naa na sa rekord ang kinadaghang audio clip nga gitugot.</string>
+    <string name="capture_audio_too_long">Taas ra kaayo kini nga audio clip.</string>
+    <string name="capture_audio_unreadable">Dili magamit kini nga audio file.</string>
+    <string name="capture_audio_recording_failed">Dili makasugod ang pag-record. Sulayi pag-usab.</string>
+    <string name="capture_audio_playback_failed">Dili ma-play kini nga audio clip.</string>
+</resources>

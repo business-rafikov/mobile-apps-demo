@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Khaikhawmna</string>
+    <string name="export_file_created">Siam hun</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Table awlsam (CSV)</string>
+    <string name="export_format_txt">Thu chhiar theih (TXT)</string>
+    <string name="export_include_photos">Thlalak telh</string>
+    <string name="export_include_audio">Audio clip telh</string>
+    <string name="export_state_protected">File te chu password hmanga vên a ni ang.</string>
+    <string name="export_state_unprotected">File te chu vên a ni lo vang. File neitu apiang chuan an chhiar thei, message emaw email service pawhin.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password tilang rawh</string>
+    <string name="export_password_hide">Password thup rawh</string>
+    <string name="export_password_generate">Password siam rawh</string>
+    <string name="export_password_too_short">A tlem berah hawrawp %1$d hmang rawh.</string>
+    <string name="export_password_weak">Password chak lo</string>
+    <string name="export_password_medium">Password pangngai</string>
+    <string name="export_password_strong">Password chak</string>
+    <string name="export_password_guidance">Password chu file thawnna aṭanga danglam kawngin thawn rawh. A dawngtu chuan AES hmanga encrypt ZIP file hawng thei program a mamawh, 7-Zip, WinRAR emaw Keka ang chi.</string>
+    <string name="export_notice_title">Export hmain</string>
+    <string name="export_notice_body">• File chuan he app vênna hi a chhuahsan.\n• Tuin nge dawng a, engtin nge i thawn tih chu nangmah mawhphurhna a ni.\n• Messenger emaw email hmanga mimal data thawn chu data vênna dan hnuaiah a awm thei.</string>
+    <string name="export_notice_hide">Tilang leh tawh lo</string>
+    <string name="export_create">File siam rawh</string>
+    <string name="export_phase_preparing">Buatsaih mek a ni…</string>
+    <string name="export_phase_records">Record ziah mek a ni…</string>
+    <string name="export_phase_attachments">Thlalak leh audio clip telh mek a ni…</string>
+    <string name="export_phase_finishing">Zawh mek a ni…</string>
+    <string name="export_failed">File siam theih a ni lo. Tum leh rawh.</string>
+    <string name="export_storage_full">Hmun a tawk lo. A tlem berah %1$s tihlawn la tum leh rawh.</string>
+    <string name="export_ready">File a inpeih tawh.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

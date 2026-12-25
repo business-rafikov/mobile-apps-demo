@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Português</string>
+    <string name="languages_group_africa_european">África – línguas europeias</string>
+    <string name="languages_group_europe">Europa</string>
+    <string name="languages_group_africa_indigenous">África – línguas nativas</string>
+    <string name="languages_group_central_asia">Ásia Central</string>
+    <string name="languages_group_east_asia">Ásia Oriental</string>
+    <string name="languages_group_south_asia">Índia, Paquistão e países vizinhos</string>
+    <string name="languages_group_latin_america">América Latina</string>
+    <string name="languages_group_middle_east">Oriente Médio</string>
+    <string name="languages_group_southeast_asia">Sudeste Asiático</string>
+    <string name="languages_country_section">Idiomas de %1$s</string>
+    <string name="languages_country_section_unknown">Idiomas sugeridos</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ایمیل</string>
+    <string name="sharing_target_more">گیشتر…</string>
+    <string name="sharing_target_save">ڈیوائسءَ سیو بکنیت</string>
+    <string name="sharing_subject">%1$s – ڈیٹا در کنگ، %2$s</string>
+    <string name="sharing_body">ہواریں فائل: %2$s، ریکارڈ: %1$d</string>
+    <string name="sharing_large_file">اے فائل مزن اِنت (%1$s). بازیں ایمیل سروس چہ 20 MB مزنتریں اٹیچمنٹ نہ زوراَنت.</string>
+    <string name="sharing_app_missing">اے ایپ پچ نہ بوت. دگرے گچین بکنیت.</string>
+    <string name="sharing_file_expired">فائل نوں نیست. پدا جوڑ بکنیت.</string>
+    <string name="sharing_saved">فائل سیو بوت</string>
+    <string name="sharing_save_failed">فائل سیو نہ بوت. پدا جہد بکنیت.</string>
+    <string name="sharing_history_title">ایکسپورٹ ءُ شیئر کتگیں فائل</string>
+    <string name="sharing_history_empty">انگت ہچ فائل نیست</string>
+    <string name="sharing_history_note">اے لسٹ پیش نہ داریت کہ فائل رستگ یا نہ۔</string>
+    <string name="sharing_history_other_app">دگہ ایپ</string>
+    <string name="sharing_history_encrypted">انکرپٹ کتگیں</string>
+</resources>

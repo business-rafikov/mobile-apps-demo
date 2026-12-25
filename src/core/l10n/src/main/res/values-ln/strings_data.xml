@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Sala kopi ya libateli</string>
+    <string name="data_backup_content">Kopi ya libateli ezali na mikanda, bafoto mpe mingongo na bino nyonso, kasi mibongiseli te.</string>
+    <string name="data_operation_running">Mosala mosusu ezali naino kosalema. Zela tii ekosila.</string>
+    <string name="data_restore">Kozongisa uta na kopi ya libateli</string>
+    <string name="data_restore_choose">Pona fisye ya kopi ya libateli</string>
+    <string name="data_restore_wrong_password">Mot de passe ezali malamu te</string>
+    <string name="data_restore_not_backup">Fisye oyo ebebi to ezali kopi ya libateli ya app oyo te.</string>
+    <string name="data_restore_newer">Kopi oyo esalemaki na version ya sika ya app. Bongisa app liboso.</string>
+    <string name="data_restore_merge">Bakisa na ba-donnée oyo ezali</string>
+    <string name="data_restore_merge_text">Soki mokanda ezali na nyonso mibale, version oyo ebongwanaki nsuka ekobatelama.</string>
+    <string name="data_restore_replace">Zwela ba-donnée oyo ezali esika</string>
+    <string name="data_restore_replace_text">Ba-donnée nyonso oyo ezali na app sikoyo ekolongolama liboso.</string>
+    <string name="data_restore_done">Kopi ya libateli ezongisami.</string>
+    <string name="data_restore_links">Bato ya kosolola oyo bakangami lisusu te na moto ya telefone: %1$d</string>
+    <string name="data_retention_keep">Bobomba mikanda mpo na</string>
+    <string name="data_retention_forever">Libela</string>
+    <string name="data_retention_custom">Motango ya mikolo oyo olingi</string>
+    <string name="data_retention_interval">Longola mikanda oyo elekisi ngonga</string>
+    <string name="data_interval_daily">Mokolo na mokolo</string>
+    <string name="data_interval_weekly">Mposo na mposo</string>
+    <string name="data_interval_biweekly">Mposo 2 nyonso</string>
+    <string name="data_interval_monthly">Sanza na sanza (mikolo 30)</string>
+    <string name="data_retention_tasks">Longola misala oyo elekisi ngonga</string>
+    <string name="data_retention_count">Mikanda ya kolongola sikoyo: %1$s</string>
+    <string name="data_retention_count_tasks">Misala ya kolongola sikoyo: %1$s</string>
+    <string name="data_retention_notice">Na mikili mingi, mibeko ya mpako mpe ya kontabilite esengaka kobomba mikanda ya mombongo mibu ebele. Mokumba ya kotosa yango ezali ya bino.</string>
+    <string name="data_reminder">Ekundweli ya kopi ya libateli</string>
+    <string name="data_reminder_off">Ekangami</string>
+    <string name="data_reminder_text">Eleki ntango kopi ya libateli esalemaki te. Soki apareyi oyo ebungi to ebebi, bansango na bino mpe ekobunga.</string>
+    <string name="data_delete_all">Longola bansango nyonso</string>
+    <string name="data_delete_all_text">Bansango nyonso mpe mibongiseli ya app oyo ekolongwa na apareyi oyo. Bafichier oyo bobombaki to botindaki ekotikala.</string>
+    <string name="data_storage_alert">Esika ya kobomba elingi kotonda: etikali %1$s. Na mbangu oyo, ekoki kosila kala mingi te. Bósala esika, to bósala kopi ya libateli mpe bólongola mikanda ya kala to bókitisa “%2$s”.</string>
+    <string name="data_storage_settings">Mibongiseli ya esika</string>
+    <string name="data_settings_open">Mibongiseli ya ba-donnée</string>
+    <string name="data_storage_close">Kanga</string>
+    <string name="data_damaged">Bansango ya app oyo ebebi. Eloko moko te elongolami.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fasal</string>
+    <string name="export_file_summary">Dunguriya</string>
+    <string name="export_file_created">Teeyaŋ</string>
+    <string name="export_count">Hantumey: %1$d</string>
+    <string name="export_format_xlsx">Lasaabu tiira (XLSX)</string>
+    <string name="export_format_csv">Taabulo fala (CSV)</string>
+    <string name="export_format_txt">Hantum kaŋ ga cawandi (TXT)</string>
+    <string name="export_include_photos">Biiyey daŋ a ra</string>
+    <string name="export_include_audio">Jindey daŋ a ra</string>
+    <string name="export_state_protected">Fiilo-izey ga halle nda senni tuguyante.</string>
+    <string name="export_state_unprotected">Fiilo-izey si halle. Boro kulu kaŋ du fiilo ga hin k\'a caw, hala nda alhabar wala imel goy-teerey.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password cabe</string>
+    <string name="export_password_hide">Password tugu</string>
+    <string name="export_password_generate">Password te</string>
+    <string name="export_password_too_short">Goy nda harfu %1$d wala ka bisa.</string>
+    <string name="export_password_weak">Password londibuuno</string>
+    <string name="export_password_medium">Password game</string>
+    <string name="export_password_strong">Password gaabikoyo</string>
+    <string name="export_password_guidance">Password samba nda fondo fo kaŋ manti fiilo wane. Boro kaŋ ga ta ga laami porogaramu kaŋ ga ZIP fiilo-izey kaŋ yaŋ AES n\'i tugu feeri, sanda 7-Zip, WinRAR wala Keka.</string>
+    <string name="export_notice_title">Hala ni mana kaa taray</string>
+    <string name="export_notice_body">• Fiilo ga fun porogaramo wo hallasiyaŋo ra.\n• Ni no ga goyo jare boro kaŋ ga ta nda mate kaŋ ni ga samba boŋ.\n• Boro alhabar kaŋ i samba nda alhabar porogaramu wala imel ga hin ka cindi alhabar hallasiyaŋ asariya cire.</string>
+    <string name="export_notice_hide">Si ye ka cabe</string>
+    <string name="export_create">Fiilo te</string>
+    <string name="export_phase_preparing">Goono ga soola…</string>
+    <string name="export_phase_records">Goono ga hantumey hantum…</string>
+    <string name="export_phase_attachments">Goono ga biiyey nda jindey tonton…</string>
+    <string name="export_phase_finishing">Goono ga ban…</string>
+    <string name="export_failed">Fiilo mana hin ka te. Ceeci koyne.</string>
+    <string name="export_storage_full">Nangu mana wasa. %1$s wala ka bisa kaa ka ceeci koyne.</string>
+    <string name="export_ready">Fiilo soola.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

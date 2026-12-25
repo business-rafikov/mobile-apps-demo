@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ekhano kono record nei</string>
+    <string name="records_empty_body_add">Apnar jog kora record ekhane dekha jay.</string>
+    <string name="records_load_failed">Record load karaa yaayani.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Yekono</string>
+    <string name="records_no_match">Aapanaar khonj baa philtaarer sange kono record meleni.</string>
+    <string name="records_clear_search_and_filters">Khonj o philtaar muchhun</string>
+    <string name="records_delete_title">Ei recordti muchhben?</string>
+    <string name="records_delete_body">Eti chhabi, audio clip, link aar asanrakshit paribartano muchhe yaabe. Eti aar pheraano yaabe naa.</string>
+    <string name="records_delete_photos">Chhabi: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Nirbaachita recordguli muchhben?</string>
+    <string name="records_delete_many_body">Segulir chhabi, audio clip, link aar asanrakshit paribartano muchhe yaabe. Eti aar pheraano yaabe naa.</string>
+    <string name="records_selected_count">Nirbaachita: %1$d</string>
+    <string name="records_select_all">Sab nirbaachan karun</string>
+    <string name="records_delete_failed">Muchhaa yaayani. Aabaar cheshtaa karun.</string>
+    <string name="records_missing">Ei recordti aar nei.</string>
+    <string name="records_item_none">Kono record nei</string>
+    <string name="records_item_choose">Record baachhun</string>
+    <string name="records_filter_more">Aaro filter</string>
+    <string name="records_filter_form_body">Aapanaar byabahrita pratiti daler antata ekti pachhander sange mele eman record dekhaay. Bibhaage taar upabibhaago antarbhukta.</string>
+    <string name="records_filter_task_types">Kaajer dharan</string>
+    <string name="records_filter_apply">Record dekhaan</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ኣቑሑ</string>
+    <string name="home_section_tasks">ዕማማት</string>
+    <string name="home_section_contacts">ርክባት</string>
+    <string name="home_section_groups">ጉጅለታት</string>
+    <string name="home_section_categories">ምድባት</string>
+    <string name="home_section_locations">ቦታታት</string>
+    <string name="home_section_settings">ምድላዋት</string>
+    <string name="home_action_new_item">ሓድሽ ኣቕሓ</string>
+</resources>

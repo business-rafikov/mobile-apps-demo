@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Öğeler</string>
+    <string name="home_section_tasks">Görevler</string>
+    <string name="home_section_contacts">Kişiler</string>
+    <string name="home_section_groups">Gruplar</string>
+    <string name="home_section_categories">Kategoriler</string>
+    <string name="home_section_locations">Konumlar</string>
+    <string name="home_section_settings">Ayarlar</string>
+    <string name="home_action_new_item">Yeni öğe</string>
+</resources>

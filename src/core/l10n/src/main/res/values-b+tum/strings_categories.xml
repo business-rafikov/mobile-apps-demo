@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Palije mitundu</string>
+    <string name="categories_empty_body">Mitundu iyo mwasazgamo yiwonekenge apa. Mtundu uliwose ungaŵa na mitundu yimanavi.</string>
+    <string name="categories_no_match">Palije mtundu wakukolerana na icho mukupenja.</string>
+    <string name="categories_new_title">Mtundu uphya</string>
+    <string name="categories_name_label">Zina</string>
+    <string name="categories_parent_label">Mtundu ukuru</string>
+    <string name="categories_parent_none">Palije (pachanya)</string>
+    <string name="categories_parent_locked">Mtundu uwu uli na mitundu yimanavi, ntheura ukukhala pachanya.</string>
+    <string name="categories_unsaved_body">Vyakusintha vyinu mu mtundu uwu vindasungike. Mungafuma sono, vimalenge.</string>
+    <string name="categories_save_failed">Mtundu ukutondeka kusungika. Yezganiso.</string>
+    <string name="categories_missing">Mtundu uwu kulije so.</string>
+    <string name="categories_delete_title">Fumiskani mtundu uwu?</string>
+    <string name="categories_delete_body">Mitundu yake yimanavi nayo yifumiskikenge. Marekodi ghakhalenge; ghazamuluza waka mitundu iyi. Ichi chingawezgeka yayi.</string>
+    <string name="categories_delete_subcategories">Mitundu yimanavi: %1$d</string>
+    <string name="categories_delete_items">Marekodi ghakukolerana: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Palije mitundu</string>
+    <string name="categories_item_choose">Sankhani mitundu</string>
+</resources>

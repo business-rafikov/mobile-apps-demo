@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Mbola tsy misy firaketana</string>
+    <string name="records_empty_body_add">Eto no miseho ireo firaketana ampianao.</string>
+    <string name="records_load_failed">Tsy nety nampidirina ireo firaketana.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Filaharana: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Rehetra</string>
+    <string name="records_no_match">Tsy misy firaketana mifanaraka amin\'ny fikarohana na sivana.</string>
+    <string name="records_clear_search_and_filters">Fafao ny fikarohana sy sivana</string>
+    <string name="records_delete_title">Hofafana ity firaketana ity?</string>
+    <string name="records_delete_body">Ho voafafa koa ny sariny, ny feony, ny rohy ary ny fanovana tsy voatahiry. Tsy azo averina izany.</string>
+    <string name="records_delete_photos">Sary: %1$d</string>
+    <string name="records_delete_clips">Feo: %1$d</string>
+    <string name="records_delete_many_title">Hofafana ireo firaketana voafidy?</string>
+    <string name="records_delete_many_body">Ho voafafa koa ny sarin\'izy ireo, ny feony, ny rohy ary ny fanovana tsy voatahiry. Tsy azo averina izany.</string>
+    <string name="records_selected_count">Voafidy: %1$d</string>
+    <string name="records_select_all">Safidio daholo</string>
+    <string name="records_delete_failed">Tsy voafafa. Andramo indray.</string>
+    <string name="records_missing">Tsy misy intsony ity firaketana ity.</string>
+    <string name="records_item_none">Tsy misy firaketana</string>
+    <string name="records_item_choose">Mifidiana firaketana</string>
+    <string name="records_filter_more">Sivana hafa</string>
+    <string name="records_filter_form_body">Mampiseho ny firaketana mifanaraka amin\'ny safidy iray farafahakeliny ao amin\'ny vondrona tsirairay ampiasainao. Ny sokajy dia mahafaoka ny zana-tsokajiny.</string>
+    <string name="records_filter_task_types">Karazana asa</string>
+    <string name="records_filter_apply">Asehoy ny firaketana</string>
+</resources>

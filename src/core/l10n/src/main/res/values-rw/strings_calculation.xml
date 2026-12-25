@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kugabanya na zeru</string>
+    <string name="calculation_error_overflow">Umubare ni munini cyane</string>
+    <string name="calculation_error_invalid_input">Ibyinjijwe si byo</string>
+    <string name="calculation_verify_results">Genzura ibisubizo mbere yo kubikoresha ku mugaragaro.</string>
+</resources>

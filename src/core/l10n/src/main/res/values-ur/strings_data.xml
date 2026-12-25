@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">بیک اپ بنائیں</string>
+    <string name="data_backup_content">بیک اپ میں آپ کے تمام ریکارڈز، فوٹوز اور آڈیو کلپس ہوتے ہیں، لیکن ترتیبات نہیں۔</string>
+    <string name="data_operation_running">دوسرا کام ابھی چل رہا ہے۔ اس کے مکمل ہونے تک انتظار کریں۔</string>
+    <string name="data_restore">بیک اپ سے بحال کریں</string>
+    <string name="data_restore_choose">بیک اپ فائل منتخب کریں</string>
+    <string name="data_restore_wrong_password">پاس ورڈ غلط ہے</string>
+    <string name="data_restore_not_backup">یہ فائل خراب ہے یا اس ایپ کا بیک اپ نہیں ہے۔</string>
+    <string name="data_restore_newer">یہ بیک اپ ایپ کے نئے ورژن سے بنا ہے۔ پہلے ایپ اپ ڈیٹ کریں۔</string>
+    <string name="data_restore_merge">موجودہ ڈیٹا میں شامل کریں</string>
+    <string name="data_restore_merge_text">اگر کوئی ریکارڈ دونوں میں ہو تو آخری بار بدلا گیا ورژن رکھا جاتا ہے۔</string>
+    <string name="data_restore_replace">موجودہ ڈیٹا کو بدل دیں</string>
+    <string name="data_restore_replace_text">ایپ میں اس وقت موجود تمام ڈیٹا پہلے حذف کیا جاتا ہے۔</string>
+    <string name="data_restore_done">بیک اپ بحال ہو گیا۔</string>
+    <string name="data_restore_links">فون کے رابطے سے اب منسلک نہ رہنے والے روابط: %1$d</string>
+    <string name="data_retention_keep">ریکارڈز رکھنے کی مدت</string>
+    <string name="data_retention_forever">ہمیشہ</string>
+    <string name="data_retention_custom">اپنی مرضی کے دن</string>
+    <string name="data_retention_interval">پرانے ریکارڈز حذف کریں</string>
+    <string name="data_interval_daily">روزانہ</string>
+    <string name="data_interval_weekly">ہر ہفتے</string>
+    <string name="data_interval_biweekly">ہر 2 ہفتے</string>
+    <string name="data_interval_monthly">ہر مہینے (30 دن)</string>
+    <string name="data_retention_tasks">پرانے کام حذف کریں</string>
+    <string name="data_retention_count">ابھی حذف ہونے والے ریکارڈز: %1$s</string>
+    <string name="data_retention_count_tasks">ابھی حذف ہونے والے کام: %1$s</string>
+    <string name="data_retention_notice">بہت سے ممالک میں ٹیکس اور حساب کتاب کے قوانین کاروباری ریکارڈز کئی سال رکھنے کا تقاضا کرتے ہیں۔ ان پر عمل کرنا آپ کی ذمہ داری ہے۔</string>
+    <string name="data_reminder">بیک اپ کی یاد دہانی</string>
+    <string name="data_reminder_off">بند</string>
+    <string name="data_reminder_text">کچھ عرصے سے بیک اپ نہیں بنایا گیا۔ اگر یہ ڈیوائس گم یا خراب ہو جائے تو آپ کا ڈیٹا بھی ضائع ہو جائے گا۔</string>
+    <string name="data_delete_all">تمام ڈیٹا حذف کریں</string>
+    <string name="data_delete_all_text">اس ایپ کا تمام ڈیٹا اور ترتیبات اس ڈیوائس سے حذف کر دی جائیں گی۔ آپ کی محفوظ کی ہوئی یا بھیجی ہوئی فائلیں باقی رہیں گی۔</string>
+    <string name="data_storage_alert">اسٹوریج تقریباً بھر چکی ہے: %1$s خالی۔ اس رفتار سے یہ جلد ختم ہو سکتی ہے۔ جگہ خالی کریں، یا بیک اپ بنا کر پرانے ریکارڈز حذف کریں یا ”%2$s“ کم کریں۔</string>
+    <string name="data_storage_settings">اسٹوریج کی ترتیبات</string>
+    <string name="data_settings_open">ڈیٹا کی ترتیبات</string>
+    <string name="data_storage_close">بند کریں</string>
+    <string name="data_damaged">اس ایپ کا ڈیٹا خراب ہو گیا ہے۔ کچھ بھی حذف نہیں کیا گیا۔</string>
+</resources>

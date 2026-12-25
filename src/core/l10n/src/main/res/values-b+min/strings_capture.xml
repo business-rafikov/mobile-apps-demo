@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Mambaco QR</string>
+    <string name="capture_qr_tips_body">QR dibaco di parangkaik ko dari gambar Sanak. Supayo hasilnyo rancak:\n• Fotolah ciek QR sajo. Kalau gambar manunjuakan babarapo QR nan babeda, indak ado nan dibaco.\n• Masuakan saluruah QR ka dalam gambar, tamasuak tapi tarang di sakaliliangnyo.\n• Pastikan QR tajam, cukuik tarang, indak talalu ketek jo difoto dari muko.\n• Hindari pantulan cahayo, lipatan jo pamukaan nan malengkuang.\nAdo QR nan indak dapek dibaco: nan rusak atau banyak hiasannyo (logo gadang, kontras randah), jinih ketek sarupo Micro QR jo QR persegi panjang, QR nan dibagi ka babarapo code nan basambuang, jo jinih barcode lainnyo.</string>
+    <string name="capture_barcode_tips_title">Mambaco barcode</string>
+    <string name="capture_barcode_tips_body">Barcode dibaco di parangkaik ko dari gambar Sanak. Supayo hasilnyo rancak:\n• Fotolah ciek barcode sajo. Kalau gambar manunjuakan babarapo barcode nan babeda, indak ado nan dibaco.\n• Masuakan saluruah barcode ka dalam gambar, tamasuak tapi tarang di kaduo ujuangnyo.\n• Pacik kamera luruih jo cukuik dakek supayo garih-garihnyo mamanuhi sabagian gadang leba gambar, jo pastikan garih-garih tu tajam.\n• Hindari pantulan cahayo jo pamukaan nan malengkuang.\nAdo barcode nan indak dapek dibaco: nan rusak, tapotong atau sangaik ketek, barcode batumpuak, jo code 2D sarupo QR.</string>
+    <string name="capture_action_save">Simpan</string>
+    <string name="capture_saved">Catatan alah disimpan</string>
+    <string name="capture_save_failed">Catatan indak dapek disimpan. Cubo baliak.</string>
+    <string name="capture_unsaved_title">Buang isian?</string>
+    <string name="capture_unsaved_body">Catatan ko alun disimpan. Kalau Sanak kalua kini, isian Sanak ka hilang.</string>
+    <string name="capture_unsaved_discard">Buang</string>
+    <string name="capture_unsaved_keep">Lanjuik maedit</string>
+    <string name="capture_draft_resume_text">Sanak punyo catatan nan alun disimpan dari %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Sanak punyo parubahan nan alun disimpan dari %1$s.</string>
+    <string name="capture_draft_resume">Lanjuik</string>
+    <string name="capture_draft_discard">Buang sajo</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d dari %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahan sakuranganyo %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Ambiak foto</string>
+    <string name="capture_photo_choose">Piliah foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Labiah dulu</string>
+    <string name="capture_attachment_later">Labiah kudian</string>
+    <string name="capture_attachment_remove">Hapuih</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d dari %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahan sakuranganyo %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Sampai %1$s per klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Putar</string>
+    <string name="capture_audio_stop_playback">Baranti</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Piliah file audio</string>
+    <string name="capture_audio_recording">Marekam %1$s</string>
+    <string name="capture_audio_stop_recording">Baranti</string>
+    <string name="capture_media_processing">Sadang diproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Untuak marekam klip audio, aplikasi ko paralu akses ka mikrofon. Aplikasi ko marekam hanyo katiko Sanak marekam klip, jo manyimpan klip di parangkaik ko.</string>
+    <string name="capture_microphone_continue">Lanjuik</string>
+    <string name="capture_microphone_off">Akses mikrofon dimatian untuak aplikasi ko, jadi indak dapek marekam. Sanak dapek maidupannyo di pangaturan aplikasi, atau manambahan file audio sajo.</string>
+    <string name="capture_microphone_settings">Bukak pangaturan</string>
+    <string name="capture_scan_take_picture">Ambiak gambar</string>
+    <string name="capture_scan_choose_picture">Piliah gambar</string>
+    <string name="capture_scan_not_found">Indak ado code nan basobok di gambar. Caliak tips jo cubo baliak.</string>
+    <string name="capture_scan_several">Gambar manunjuakan babarapo code. Fotolah ciek code sajo.</string>
+    <string name="capture_scan_unreadable">Gambar ko indak dapek dibaco.</string>
+    <string name="capture_photo_limit">Catatan ko alah punyo foto paliang banyak nan dibuliahan.</string>
+    <string name="capture_photo_unreadable">Foto ko indak dapek dipakai.</string>
+    <string name="capture_audio_limit">Catatan ko alah punyo klip audio paliang banyak nan dibuliahan.</string>
+    <string name="capture_audio_too_long">Klip audio ko talalu panjang.</string>
+    <string name="capture_audio_unreadable">File audio ko indak dapek dipakai.</string>
+    <string name="capture_audio_recording_failed">Parekaman indak dapek dimulai. Cubo baliak.</string>
+    <string name="capture_audio_playback_failed">Klip audio ko indak dapek diputar.</string>
+</resources>

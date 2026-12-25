@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ບ່ອນເກັບຂໍ້ມູນຂອງອຸປະກອນເຕັມແລ້ວ. ກະລຸນາເພີ່ມບ່ອນຫວ່າງ ແລ້ວລອງໃໝ່.</string>
+    <string name="errors_save_failed">ບັນທຶກບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="errors_settings_unreadable">ອ່ານການຕັ້ງຄ່າບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="errors_settings_reset">ການຕັ້ງຄ່າເສຍຫາຍ ແລະ ຖືກຣີເຊັດແລ້ວ. ກະລຸນາກວດສອບ.</string>
+</resources>

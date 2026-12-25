@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">A dang…</string>
+    <string name="sharing_target_save">Device-ah vawng rawh</string>
+    <string name="sharing_subject">%1$s – data export, %2$s</string>
+    <string name="sharing_body">File thil tel: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">He file hi a lian (%1$s). Email service tam takin 20 MB aia lian attachment an pawm lo.</string>
+    <string name="sharing_app_missing">He app hi hawn theih a ni lo. A dang thlang rawh.</string>
+    <string name="sharing_file_expired">File a awm tawh lo. Siam leh rawh.</string>
+    <string name="sharing_saved">File vawn a ni</string>
+    <string name="sharing_save_failed">File vawn theih a ni lo. Tum leh rawh.</string>
+    <string name="sharing_history_title">File export leh share te</string>
+    <string name="sharing_history_empty">File a la awm lo</string>
+    <string name="sharing_history_note">He list hian file a thleng leh thleng loh a tarlang lo.</string>
+    <string name="sharing_history_other_app">App dang</string>
+    <string name="sharing_history_encrypted">Encrypt tawh</string>
+</resources>

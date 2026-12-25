@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">بلوچی</string>
+    <string name="languages_group_africa_european">اپریکا – یورپی زبان</string>
+    <string name="languages_group_europe">یورپ</string>
+    <string name="languages_group_africa_indigenous">اپریکا – دمگی زبان</string>
+    <string name="languages_group_central_asia">نیامی ایشیا</string>
+    <string name="languages_group_east_asia">رودراتکی ایشیا</string>
+    <string name="languages_group_south_asia">ہندوستان، پاکستان و ہمسایگیں ملک</string>
+    <string name="languages_group_latin_america">لاطینی امریکہ</string>
+    <string name="languages_group_middle_east">نیامی رودرکت</string>
+    <string name="languages_group_southeast_asia">زرباری رودراتکی ایشیا</string>
+    <string name="languages_country_section">%1$s ءِ زبان</string>
+    <string name="languages_country_section_unknown">سلاہ دیگ بوتگیں زبان</string>
+</resources>

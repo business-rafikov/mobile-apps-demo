@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Ulah cadangan</string>
+    <string name="data_backup_content">Cadangan baisi samunyaan catatan, foto wan klip audio pian, tagal kada tamasuk pangaturan.</string>
+    <string name="data_operation_running">Gawian lain masih bajalan. Hadangi sampai tuntung.</string>
+    <string name="data_restore">Pulihakan matan cadangan</string>
+    <string name="data_restore_choose">Pilih barakas cadangan</string>
+    <string name="data_restore_wrong_password">Kata sandi salah</string>
+    <string name="data_restore_not_backup">Barakas ini rusak atawa lain cadangan aplikasi ini.</string>
+    <string name="data_restore_newer">Cadangan ini diulah lawan versi aplikasi nang labih hanyar. Hanyari aplikasinya badahulu.</string>
+    <string name="data_restore_merge">Tambahakan ka data nang ada</string>
+    <string name="data_restore_merge_text">Amun catatan ada di kaduanya, versi nang pauncitan diubah nang disimpan.</string>
+    <string name="data_restore_replace">Ganti data nang ada</string>
+    <string name="data_restore_replace_text">Samunyaan data nang wayah ini ada di aplikasi dihapus badahulu.</string>
+    <string name="data_restore_done">Cadangan sudah dipulihakan.</string>
+    <string name="data_restore_links">Kontak nang kada tasambung lagi lawan kontak telepon: %1$d</string>
+    <string name="data_retention_keep">Simpan catatan salawas</string>
+    <string name="data_retention_forever">Salawasan</string>
+    <string name="data_retention_custom">Jumlah hari saurang</string>
+    <string name="data_retention_interval">Hapus catatan nang kadaluwarsa</string>
+    <string name="data_interval_daily">Saban hari</string>
+    <string name="data_interval_weekly">Saban minggu</string>
+    <string name="data_interval_biweekly">Saban 2 minggu</string>
+    <string name="data_interval_monthly">Saban bulan (30 hari)</string>
+    <string name="data_retention_tasks">Hapus gawian nang kadaluwarsa</string>
+    <string name="data_retention_count">Catatan nang dihapus wayah ini: %1$s</string>
+    <string name="data_retention_count_tasks">Gawian nang dihapus wayah ini: %1$s</string>
+    <string name="data_retention_notice">Di banyak nagara, hukum pajak wan akuntansi mawajibakan catatan usaha disimpan babarapa tahun. Pian nang batanggung jawab gasan mamatuhinya.</string>
+    <string name="data_reminder">Pangingat cadangan</string>
+    <string name="data_reminder_off">Mati</string>
+    <string name="data_reminder_text">Sudah lawas kadada cadangan. Amun parangkat ini hilang atawa rusak, data pian hilang jua.</string>
+    <string name="data_delete_all">Hapus samunyaan data</string>
+    <string name="data_delete_all_text">Samunyaan data wan pangaturan aplikasi ini cagar dihapus matan parangkat ini. Barakas nang pian simpan atawa kirim tatap ada.</string>
+    <string name="data_storage_alert">Panyimpanan parak hibak: %1$s kosong. Amun kaya ini tarus, kawa habis satumat lagi. Kosongakan wadah, atawa ulah cadangan wan hapus catatan lawas atawa pahandapi “%2$s”.</string>
+    <string name="data_storage_settings">Pangaturan panyimpanan</string>
+    <string name="data_settings_open">Pangaturan data</string>
+    <string name="data_storage_close">Tutup</string>
+    <string name="data_damaged">Data aplikasi ini rusak. Kadada nang dihapus.</string>
+</resources>

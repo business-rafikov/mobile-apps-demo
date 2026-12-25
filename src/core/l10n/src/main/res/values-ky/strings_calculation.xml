@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Нөлгө бөлүү</string>
+    <string name="calculation_error_overflow">Сан өтө чоң</string>
+    <string name="calculation_error_invalid_input">Жараксыз маалымат</string>
+    <string name="calculation_verify_results">Расмий колдонуудан мурун натыйжаларды текшериңиз.</string>
+</resources>

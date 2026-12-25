@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Zaɓi harshenka</string>
+    <string name="onboarding_continue">Ci gaba</string>
+    <string name="onboarding_adult_title">Shekarunka 18 ko fiye?</string>
+    <string name="onboarding_adult_body">Wannan manhaja ta manya ce kawai. Da fatan za ka tabbatar cewa shekarunka 18 ko fiye.</string>
+    <string name="onboarding_adult_yes">E, shekaruna 18 ko fiye</string>
+    <string name="onboarding_adult_no">A\'a</string>
+    <string name="onboarding_not_adult_title">Manya kawai</string>
+    <string name="onboarding_not_adult_body">Dole ne shekarunka su kai 18 ko fiye don amfani da wannan manhaja.</string>
+    <string name="onboarding_close_app">Rufe manhaja</string>
+    <string name="onboarding_terms_title">Sharuɗɗa da sirri</string>
+    <string name="onboarding_terms_body">Da fatan za ka buɗe ka karanta kowane takarda a ƙasa. Ta danna Amince, ka yarda da Sharuɗɗan Amfani kuma ka tabbatar ka karanta Manufar Sirri.</string>
+    <string name="onboarding_terms_updated_title">Sabbin sharuɗɗa</string>
+    <string name="onboarding_terms_updated_body">Takardunmu na shari\'a sun canza. Da fatan za ka buɗe ka karanta kowane takarda a ƙasa, sannan ka danna Amince don ci gaba da amfani da manhajar.</string>
+    <string name="onboarding_terms_opened">An buɗe</string>
+    <string name="onboarding_terms_not_opened">Ba a buɗe ba tukuna</string>
+    <string name="onboarding_terms_open_hint">Buɗe kowane takarda don kunna Amince.</string>
+    <string name="onboarding_terms_accept">Amince</string>
+    <string name="onboarding_encryption_title">Bayananka da ɓoyewa</string>
+    <string name="onboarding_encryption_body">Ta asali, ana ajiye bayananka ba tare da ɓoyewa ba a wannan na\'urar. Idan kana son ɓoyewa, kunna ta kafin ka shigar da bayanai masu muhimmanci: bayanan da aka taɓa ajiyewa ba tare da ɓoyewa ba ba za a iya goge su da tabbaci daga ma\'ajiyar na\'urar daga baya ba.</string>
+    <string name="onboarding_encryption_turn_on">Kunna ɓoyewa</string>
+    <string name="onboarding_encryption_not_now">Ba yanzu ba</string>
+    <string name="onboarding_region_title">Ƙasa da kuɗi</string>
+    <string name="onboarding_region_body">Ƙasarka ce ke ƙayyade yadda ake nuna lambobi, ranaku da lambobin waya. Ana amfani da kuɗin ga duk adadin kuɗi a manhajar.</string>
+    <string name="onboarding_region_country_label">Ƙasa ko yanki</string>
+    <string name="onboarding_region_currency_choose">Zaɓi kuɗi</string>
+</resources>

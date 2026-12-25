@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">اے درستیں ٹیلیفون نمبر نہ اِنت. اِشیءَ راست بکنیت، یا اِشیءِ ملک گچین بکنیت و گیشیں نمبراں درکنیت.</string>
+    <string name="form_phone_country_choose">ملک گچین بکنیت</string>
+    <string name="form_phone_country_title">نمبرءِ ملک</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">نوکی کارمرز کتگیں</string>
+    <string name="form_phone_country_all">سجّیں ملک و دمگ</string>
+    <string name="form_error_required">زلوری</string>
+    <string name="form_error_not_a_number">یک نمبرے بنویسیت.</string>
+    <string name="form_error_ambiguous_number">اے نمبر ساپ نہ اِنت. اعشاریہءِ واستہ %1$s کارمرز بکنیت و ہزارانی جتاکنوک مہ کنیت.</string>
+    <string name="form_error_format">پارمیٹ درست نہ اِنت.</string>
+    <string name="form_error_below_min">کم چہ کم %1$s بہ بیت.</string>
+    <string name="form_error_above_max">گیش چہ گیش %1$s بہ بیت.</string>
+    <string name="form_error_phone_characters">تہنا نمبر، +، ہالیگیں جاگہ، ڈیش و بریکٹ کارمرز بکنیت.</string>
+    <string name="form_error_email">name@example.com پیمیں ای میل ایڈریس بنویسیت.</string>
+    <string name="form_error_no_currency">ہچ زرّ سیٹ نہ اِنت. سیٹنگءَ یکے گچین بکنیت.</string>
+    <string name="form_error_scan">اے کوڈ کارمرز کنگ نہ بیت. پدا بوانیت.</string>
+    <string name="form_error_value">اے ارزشت کارمرز کنگ نہ بیت. پدا بنویسیت.</string>
+    <string name="form_error_messenger_no_phone">اے سروس مردماں ٹیلیفون نمبرءَ گوں شوہاز نہ کنت. یوزرنیم بنویسیت.</string>
+    <string name="form_error_messenger_username">اے یوزرنیم یا ID اے سروسءِ واستہ درست نہ اِنت.</string>
+    <string name="form_error_messenger_link">اے لنک اے سروسءِ پروفائلءِ لنک نہ اِنت.</string>
+    <string name="form_error_messenger_workspace">ورک اسپیسءِ نام آئیءِ ایڈریسءَ چہ بنویسیت (name.slack.com).</string>
+    <string name="form_error_messenger_name">میسنجرءِ نام بنویسیت (گیش چہ گیش 50 حرف).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">کم چہ کم %d حرف بنویسیت.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">گیش چہ گیش %d حرف کارمرز بکنیت.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">اعشاریہءِ رندا گیش چہ گیش %d نمبر کارمرز بکنیت.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">کم چہ کم %d گچین بکنیت.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">گیش چہ گیش %d گچین بکنیت.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">سیٹ نہ اِنت</string>
+    <string name="form_boolean_yes">ہو</string>
+    <string name="form_boolean_no">نہ</string>
+    <string name="form_action_clear">ساپ بکنیت</string>
+    <string name="form_time_title">وہد گچین بکنیت</string>
+    <string name="form_currency_title">زرّ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ٹیلیفون نمبر</string>
+    <string name="form_messenger_kind_username">یوزرنیم</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">میسنجر</string>
+    <string name="form_messenger_workspace_label">ورک اسپیس</string>
+    <string name="form_messenger_member_id_label">ممبر ID</string>
+    <string name="form_scan_none">انگت ہچ وانگ نہ بوتگ</string>
+    <string name="form_scan_read">پوٹوءَ چہ بوانیت</string>
+    <string name="form_scan_read_again">پدا بوانیت</string>
+    <string name="form_scan_format">پارمیٹ: %1$s</string>
+    <string name="form_photos_label">پوٹو</string>
+    <string name="form_clips_label">آڈیو کلپ</string>
+</resources>

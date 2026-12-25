@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">选择您的语言</string>
+    <string name="onboarding_continue">继续</string>
+    <string name="onboarding_adult_title">您是否年满 18 岁？</string>
+    <string name="onboarding_adult_body">本应用仅供成年人使用。请确认您已年满 18 岁。</string>
+    <string name="onboarding_adult_yes">是，我已年满 18 岁</string>
+    <string name="onboarding_adult_no">否</string>
+    <string name="onboarding_not_adult_title">仅限成年人</string>
+    <string name="onboarding_not_adult_body">您必须年满 18 岁才能使用本应用。</string>
+    <string name="onboarding_close_app">关闭应用</string>
+    <string name="onboarding_terms_title">条款和隐私</string>
+    <string name="onboarding_terms_body">请打开并阅读下面的每份文件。点按“接受”即表示您同意使用条款，并确认您已阅读隐私政策。</string>
+    <string name="onboarding_terms_updated_title">条款已更新</string>
+    <string name="onboarding_terms_updated_body">我们的法律文件已更改。请打开并阅读下面的每份文件，然后点按“接受”以继续使用本应用。</string>
+    <string name="onboarding_terms_opened">已打开</string>
+    <string name="onboarding_terms_not_opened">尚未打开</string>
+    <string name="onboarding_terms_open_hint">打开每份文件后即可点按“接受”。</string>
+    <string name="onboarding_terms_accept">接受</string>
+    <string name="onboarding_encryption_title">您的数据与加密</string>
+    <string name="onboarding_encryption_body">默认情况下，您的数据以未加密方式存储在本设备上。如需加密，请在输入敏感数据之前开启：曾经以未加密方式存储的数据，之后无法从设备存储中可靠地清除。</string>
+    <string name="onboarding_encryption_turn_on">开启加密</string>
+    <string name="onboarding_encryption_not_now">以后再说</string>
+    <string name="onboarding_region_title">国家/地区和货币</string>
+    <string name="onboarding_region_body">您所在的国家/地区决定数字、日期和电话号码的显示方式。所选货币用于应用中的所有金额。</string>
+    <string name="onboarding_region_country_label">国家或地区</string>
+    <string name="onboarding_region_currency_choose">选择货币</string>
+</resources>

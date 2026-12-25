@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">د QR لوستل</string>
+    <string name="capture_qr_tips_body">QR ستاسو له انځور څخه په همدې وسیله لوستل کېږي. د ښې پایلې لپاره:\n• یوازې د یوه QR انځور واخلئ. که په انځور کې څو بېلابېل QR وي، هېڅ یو نه لوستل کېږي.\n• ټول QR د شاوخوا روښانه څنډې سره په انځور کې وساتئ.\n• ډاډ ترلاسه کړئ چې QR روښانه، په ښه رڼا کې، ډېر کوچنی نه او له مخې اخیستل شوی وي.\n• له ځلا، ګونځو او کږو سطحو ډډه وکړئ.\nځینې QR نه لوستل کېږي: خراب شوي یا ډېر ښکلي شوي (لوی لوګو، لږ توپیر)، کوچني ډولونه لکه Micro QR او مستطیل QR، هغه QR چې په څو تړلو کوډونو وېشل شوي، او د بارکوډ نور ډولونه.</string>
+    <string name="capture_barcode_tips_title">د بارکوډ لوستل</string>
+    <string name="capture_barcode_tips_body">بارکوډ ستاسو له انځور څخه په همدې وسیله لوستل کېږي. د ښې پایلې لپاره:\n• یوازې د یوه بارکوډ انځور واخلئ. که په انځور کې څو بېلابېل بارکوډونه وي، هېڅ یو نه لوستل کېږي.\n• ټول بارکوډ د دواړو خواوو د روښانه برخو سره په انځور کې وساتئ.\n• کمره سمه او دومره نږدې ونیسئ چې کرښې د انځور د پلنوالي ډېره برخه ډکه کړي، او ډاډ ترلاسه کړئ چې روښانه دي.\n• له ځلا او کږو سطحو ډډه وکړئ.\nځینې بارکوډونه نه لوستل کېږي: خراب، پرې شوي یا ډېر کوچني، یو پر بل ایښودل شوي بارکوډونه، او دوه اړخیز کوډونه لکه QR.</string>
+    <string name="capture_action_save">ساتل</string>
+    <string name="capture_saved">ریکارډ وساتل شو</string>
+    <string name="capture_save_failed">ریکارډ ونه ساتل شو. بیا هڅه وکړئ.</string>
+    <string name="capture_unsaved_title">داخل شوي معلومات لرې کړئ؟</string>
+    <string name="capture_unsaved_body">دا ریکارډ لا نه دی ساتل شوی. که اوس ووځئ، ستاسو داخل شوي معلومات به ورک شي.</string>
+    <string name="capture_unsaved_discard">لرې کول</string>
+    <string name="capture_unsaved_keep">سمون ته دوام</string>
+    <string name="capture_draft_resume_text">تاسو د %1$s یو نه ساتل شوی ریکارډ لرئ.</string>
+    <string name="capture_draft_resume_changes_text">تاسو د %1$s نه ساتل شوي بدلونونه لرئ.</string>
+    <string name="capture_draft_resume">دوام</string>
+    <string name="capture_draft_discard">لرې یې کړئ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">له %2$d څخه %1$d انځور</item>
+        <item quantity="other">له %2$d څخه %1$d انځورونه</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">لږ تر لږه %d انځور اضافه کړئ.</item>
+        <item quantity="other">لږ تر لږه %d انځورونه اضافه کړئ.</item>
+    </plurals>
+    <string name="capture_photo_take">انځور اخیستل</string>
+    <string name="capture_photo_choose">انځورونه غوره کول</string>
+    <string name="capture_photo_description">انځور %1$d</string>
+    <string name="capture_attachment_earlier">مخکې</string>
+    <string name="capture_attachment_later">وروسته</string>
+    <string name="capture_attachment_remove">لرې کول</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">له %2$d څخه %1$d غږیز کلیپ</item>
+        <item quantity="other">له %2$d څخه %1$d غږیز کلیپونه</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">لږ تر لږه %d غږیز کلیپ اضافه کړئ.</item>
+        <item quantity="other">لږ تر لږه %d غږیز کلیپونه اضافه کړئ.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">هر کلیپ تر %1$s پورې</string>
+    <string name="capture_audio_clip">کلیپ %1$d، %2$s</string>
+    <string name="capture_audio_play">غږول</string>
+    <string name="capture_audio_stop_playback">درول</string>
+    <string name="capture_audio_record">ثبتول</string>
+    <string name="capture_audio_choose">غږیز فایلونه غوره کول</string>
+    <string name="capture_audio_recording">ثبتېږي %1$s</string>
+    <string name="capture_audio_stop_recording">درول</string>
+    <string name="capture_media_processing">پروسس کېږي…</string>
+    <string name="capture_microphone_title">مایکروفون</string>
+    <string name="capture_microphone_explanation">د غږیزو کلیپونو د ثبتولو لپاره دې اپ ته مایکروفون پکار دی. دا یوازې هغه وخت ثبتوي چې تاسو کلیپ ثبتوئ، او کلیپونه په همدې وسیله ساتي.</string>
+    <string name="capture_microphone_continue">دوام</string>
+    <string name="capture_microphone_off">د دې اپ لپاره د مایکروفون اجازه بنده ده، نو غږ نشي ثبتولی. تاسو کولی شئ دا د اپ په ترتیباتو کې فعاله کړئ، یا پر ځای یې غږیز فایلونه اضافه کړئ.</string>
+    <string name="capture_microphone_settings">ترتیبات پرانیستل</string>
+    <string name="capture_scan_take_picture">انځور اخیستل</string>
+    <string name="capture_scan_choose_picture">انځور غوره کول</string>
+    <string name="capture_scan_not_found">په انځور کې هېڅ کوډ ونه موندل شو. لارښوونې وګورئ او بیا هڅه وکړئ.</string>
+    <string name="capture_scan_several">په انځور کې څو کوډونه دي. یوازې د یوه کوډ انځور واخلئ.</string>
+    <string name="capture_scan_unreadable">دا انځور نه لوستل کېږي.</string>
+    <string name="capture_photo_limit">ریکارډ دمخه د انځورونو اعظمي شمېر لري.</string>
+    <string name="capture_photo_unreadable">دا انځور نشي کارول کېدای.</string>
+    <string name="capture_audio_limit">ریکارډ دمخه د غږیزو کلیپونو اعظمي شمېر لري.</string>
+    <string name="capture_audio_too_long">دا غږیز کلیپ ډېر اوږد دی.</string>
+    <string name="capture_audio_unreadable">دا غږیز فایل نشي کارول کېدای.</string>
+    <string name="capture_audio_recording_failed">ثبتول پیل نه شول. بیا هڅه وکړئ.</string>
+    <string name="capture_audio_playback_failed">دا غږیز کلیپ نشي غږول کېدای.</string>
+</resources>

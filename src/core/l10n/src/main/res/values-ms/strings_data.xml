@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Buat sandaran</string>
+    <string name="data_backup_content">Sandaran mengandungi semua rekod, foto dan klip audio anda, tetapi bukan tetapan.</string>
+    <string name="data_operation_running">Tugas lain masih berjalan. Tunggu sehingga selesai.</string>
+    <string name="data_restore">Pulihkan daripada sandaran</string>
+    <string name="data_restore_choose">Pilih fail sandaran</string>
+    <string name="data_restore_wrong_password">Kata laluan salah</string>
+    <string name="data_restore_not_backup">Fail ini rosak atau bukan sandaran apl ini.</string>
+    <string name="data_restore_newer">Sandaran ini dibuat dengan versi apl yang lebih baharu. Kemas kini apl dahulu.</string>
+    <string name="data_restore_merge">Tambah pada data sedia ada</string>
+    <string name="data_restore_merge_text">Jika rekod ada dalam kedua-duanya, versi yang terakhir diubah dikekalkan.</string>
+    <string name="data_restore_replace">Ganti data sedia ada</string>
+    <string name="data_restore_replace_text">Semua data yang kini ada dalam apl dipadamkan dahulu.</string>
+    <string name="data_restore_done">Sandaran telah dipulihkan.</string>
+    <string name="data_restore_links">Kenalan yang tidak lagi dipautkan kepada kenalan telefon: %1$d</string>
+    <string name="data_retention_keep">Simpan rekod selama</string>
+    <string name="data_retention_forever">Selama-lamanya</string>
+    <string name="data_retention_custom">Bilangan hari tersuai</string>
+    <string name="data_retention_interval">Padam rekod tamat tempoh</string>
+    <string name="data_interval_daily">Setiap hari</string>
+    <string name="data_interval_weekly">Setiap minggu</string>
+    <string name="data_interval_biweekly">Setiap 2 minggu</string>
+    <string name="data_interval_monthly">Setiap bulan (30 hari)</string>
+    <string name="data_retention_tasks">Padam tugasan tamat tempoh</string>
+    <string name="data_retention_count">Rekod yang akan dipadam sekarang: %1$s</string>
+    <string name="data_retention_count_tasks">Tugasan yang akan dipadam sekarang: %1$s</string>
+    <string name="data_retention_notice">Di banyak negara, undang-undang cukai dan perakaunan menghendaki rekod perniagaan disimpan selama beberapa tahun. Anda bertanggungjawab untuk mematuhinya.</string>
+    <string name="data_reminder">Peringatan sandaran</string>
+    <string name="data_reminder_off">Mati</string>
+    <string name="data_reminder_text">Sudah lama tiada sandaran dibuat. Jika peranti ini hilang atau rosak, data anda juga akan hilang.</string>
+    <string name="data_delete_all">Padam semua data</string>
+    <string name="data_delete_all_text">Semua data dan tetapan aplikasi ini akan dipadam daripada peranti ini. Fail yang telah anda simpan atau hantar dikekalkan.</string>
+    <string name="data_storage_alert">Storan hampir penuh: %1$s kosong. Pada kadar sekarang, ruang mungkin habis tidak lama lagi. Kosongkan ruang, atau buat sandaran dan padam rekod lama atau pendekkan “%2$s”.</string>
+    <string name="data_storage_settings">Tetapan storan</string>
+    <string name="data_settings_open">Tetapan data</string>
+    <string name="data_storage_close">Tutup</string>
+    <string name="data_damaged">Data aplikasi ini telah rosak. Tiada apa-apa dipadam.</string>
+</resources>

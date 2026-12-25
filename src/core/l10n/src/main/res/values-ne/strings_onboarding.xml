@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">आफ्नो भाषा छान्नुहोस्</string>
+    <string name="onboarding_continue">जारी राख्नुहोस्</string>
+    <string name="onboarding_adult_title">के तपाईंको उमेर 18 वर्ष वा बढी हो?</string>
+    <string name="onboarding_adult_body">यो एप वयस्कका लागि मात्र हो। कृपया तपाईंको उमेर 18 वर्ष वा बढी भएको पुष्टि गर्नुहोस्।</string>
+    <string name="onboarding_adult_yes">हो, मेरो उमेर 18+ हो</string>
+    <string name="onboarding_adult_no">होइन</string>
+    <string name="onboarding_not_adult_title">वयस्कका लागि मात्र</string>
+    <string name="onboarding_not_adult_body">यो एप प्रयोग गर्न तपाईंको उमेर 18 वर्ष वा बढी हुनुपर्छ।</string>
+    <string name="onboarding_close_app">एप बन्द गर्नुहोस्</string>
+    <string name="onboarding_terms_title">सर्त र गोपनीयता</string>
+    <string name="onboarding_terms_body">कृपया तलको प्रत्येक कागजात खोलेर पढ्नुहोस्। स्वीकार गर्नुहोस् थिचेर तपाईं प्रयोगका सर्तहरूमा सहमत हुनुहुन्छ र गोपनीयता नीति पढेको पुष्टि गर्नुहुन्छ।</string>
+    <string name="onboarding_terms_updated_title">अद्यावधिक सर्तहरू</string>
+    <string name="onboarding_terms_updated_body">हाम्रा कानुनी कागजात बदलिएका छन्। कृपया तलको प्रत्येक कागजात खोलेर पढ्नुहोस्, अनि एप प्रयोग जारी राख्न स्वीकार गर्नुहोस् थिच्नुहोस्।</string>
+    <string name="onboarding_terms_opened">खोलियो</string>
+    <string name="onboarding_terms_not_opened">अझै खोलिएको छैन</string>
+    <string name="onboarding_terms_open_hint">स्वीकार गर्नुहोस् सक्रिय गर्न प्रत्येक कागजात खोल्नुहोस्।</string>
+    <string name="onboarding_terms_accept">स्वीकार गर्नुहोस्</string>
+    <string name="onboarding_encryption_title">तपाईंको डेटा र इन्क्रिप्सन</string>
+    <string name="onboarding_encryption_body">पूर्वनिर्धारित रूपमा तपाईंको डेटा यो डिभाइसमा इन्क्रिप्सनबिना राखिन्छ। इन्क्रिप्सन चाहनुहुन्छ भने संवेदनशील डेटा लेख्नुअघि नै यसलाई खोल्नुहोस्: एक पटक इन्क्रिप्सनबिना राखिएको डेटा पछि डिभाइसको भण्डारणबाट भरपर्दो तरिकाले मेटाउन सकिँदैन।</string>
+    <string name="onboarding_encryption_turn_on">इन्क्रिप्सन खोल्नुहोस्</string>
+    <string name="onboarding_encryption_not_now">अहिले होइन</string>
+    <string name="onboarding_region_title">देश र मुद्रा</string>
+    <string name="onboarding_region_body">संख्या, मिति र फोन नम्बर कसरी देखाउने भन्ने तपाईंको देशले तय गर्छ। मुद्रा एपका सबै रकमका लागि प्रयोग हुन्छ।</string>
+    <string name="onboarding_region_country_label">देश वा क्षेत्र</string>
+    <string name="onboarding_region_currency_choose">मुद्रा छान्नुहोस्</string>
+</resources>

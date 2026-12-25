@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Gũtirĩ mawĩra</string>
+    <string name="tasks_empty_body">Mawĩra marĩa ũkongerera nĩmekuoneka haha.</string>
+    <string name="tasks_no_match">Gũtirĩ wĩra ũringaine na kĩrĩa ũracaria.</string>
+    <string name="tasks_new_title">Wĩra mwerũ</string>
+    <string name="tasks_show_done">Onania mawĩra marĩa marĩku</string>
+    <string name="tasks_description_label">Ũtaarĩria</string>
+    <string name="tasks_details_label">Maũndũ makĩria</string>
+    <string name="tasks_severity_label">Ũritũ</string>
+    <string name="tasks_severity_standard">Wa ndũire</string>
+    <string name="tasks_severity_important">Wa bata</string>
+    <string name="tasks_severity_critical">Wa bata mũno</string>
+    <string name="tasks_type_task">Wĩra</string>
+    <string name="tasks_type_issue">Thĩna</string>
+    <string name="tasks_deadline_label">Ihinda rĩa mũthia</string>
+    <string name="tasks_cost_label">Thogora</string>
+    <string name="tasks_done_label">Nĩwarĩka</string>
+    <string name="tasks_assignee_label">Mũruti wĩra</string>
+    <string name="tasks_assignee_choose">Thuura mũruti wĩra</string>
+    <string name="tasks_item_choose">Thuura mawĩra</string>
+</resources>

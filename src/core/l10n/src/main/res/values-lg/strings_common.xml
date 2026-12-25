@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Ddayo</string>
+    <string name="common_busy">Kikola…</string>
+    <string name="common_busy_still_working">Kikyakola. Kino kiyinza okutwala akaseera.</string>
+    <string name="common_action_ok">Kale</string>
+    <string name="common_action_cancel">Sazaamu</string>
+    <string name="common_search_label">Noonya</string>
+    <string name="common_search_nothing_found">Tewali kisangiddwa</string>
+    <string name="common_action_retry">Ddamu ogezeeko</string>
+    <string name="common_action_home">Awaka</string>
+    <string name="common_action_filter">Londoola</string>
+    <string name="common_action_add_new">Yongerako ekipya</string>
+    <string name="common_action_delete">Sangula</string>
+    <string name="common_action_done">Kiwedde</string>
+    <string name="common_action_export">Fulumya</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kisazibwamu…</string>
+    <string name="common_progress_cancel_title">Tuyimirize kati?</string>
+    <string name="common_progress_cancel_body">Ebikoleddwa okutuusa kati bijja kusuulibwa.</string>
+    <string name="common_progress_cancel_confirm">Yimiriza</string>
+    <string name="common_progress_cancel_keep">Genda mu maaso</string>
+</resources>

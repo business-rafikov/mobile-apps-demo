@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Aliwan duga a numero na telepono. Pasimpitan, odino pilien so bansa to tan ekalen so sobra a numero.</string>
+    <string name="form_phone_country_choose">Manpili na bansa</string>
+    <string name="form_phone_country_title">Bansa na numero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Balo ya inusar</string>
+    <string name="form_phone_country_all">Amin a bansa tan rehiyon</string>
+    <string name="form_error_required">Kaukolan</string>
+    <string name="form_error_not_a_number">Mangiyakar na numero.</string>
+    <string name="form_error_ambiguous_number">Ag-malinew iyan numero. Usaren so %1$s parad desimal tan ag-iyakar so saray pambingay na libo.</string>
+    <string name="form_error_format">Aliwan duga so format.</string>
+    <string name="form_error_below_min">Nepeg ya ag-ankulang ed %1$s.</string>
+    <string name="form_error_above_max">Nepeg ya ag-onlabas ed %1$s.</string>
+    <string name="form_error_phone_characters">Numero, +, espasyo, gitling tan bracket labat so usaren.</string>
+    <string name="form_error_email">Mangiyakar na email address singa say name@example.com.</string>
+    <string name="form_error_no_currency">Anggapoy pirak ya napili. Manpili ed Settings.</string>
+    <string name="form_error_scan">Ag-nausar iyan code. Basaen lamet.</string>
+    <string name="form_error_value">Ag-nausar iyan value. Iyakar lamet.</string>
+    <string name="form_error_messenger_no_phone">Sayan serbisyo et ag-mananap na too gamit so numero na telepono. Iyakar so username.</string>
+    <string name="form_error_messenger_username">Aliwan duga iyan username odino ID parad sayan serbisyo.</string>
+    <string name="form_error_messenger_link">Aliwan link na profile na sayan serbisyo iyan link.</string>
+    <string name="form_error_messenger_workspace">Iyakar so ngaran na workspace manlapud address to (name.slack.com).</string>
+    <string name="form_error_messenger_name">Iyakar so ngaran na messenger (angga ed 50 a karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Mangiyakar na ag-ankulang ed %d a karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Mangusar na ag-onlabas ed %d a karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Mangusar na ag-onlabas ed %d a desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Manpili na ag-ankulang ed %d a pilien.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Manpili na ag-onlabas ed %d a pilien.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ag-intakda</string>
+    <string name="form_boolean_yes">On</string>
+    <string name="form_boolean_no">Andi</string>
+    <string name="form_action_clear">Pukasen</string>
+    <string name="form_time_title">Pilien so oras</string>
+    <string name="form_currency_title">Pirak</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Numero na telepono</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Anggapo ni so nabasa</string>
+    <string name="form_scan_read">Basaen manlapud litrato</string>
+    <string name="form_scan_read_again">Basaen lamet</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Litrato</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

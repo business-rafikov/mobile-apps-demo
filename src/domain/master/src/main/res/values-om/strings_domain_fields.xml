@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Mata-duree</string>
+    <string name="domain_fields_description_label">Ibsa</string>
+    <string name="domain_fields_rate_label">Sadarkaa</string>
+    <string name="domain_fields_enabled_label">Banameera</string>
+    <string name="domain_fields_phone_label">Bilbila</string>
+    <string name="domain_fields_photos_label">Suuraawwan</string>
+    <string name="domain_fields_voice_notes_label">Yaadannoo sagalee</string>
+    <string name="domain_fields_reference_qr_label">QR wabii</string>
+    <string name="domain_fields_barcode_label">Baarkoodii</string>
+</resources>

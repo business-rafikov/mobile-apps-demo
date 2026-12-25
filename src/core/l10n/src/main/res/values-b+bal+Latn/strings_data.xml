@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup jorh kanit</string>
+    <string name="data_backup_content">Backup e taha shumay sajjahen record, photo o audio clip hast ant, bale settings nest.</string>
+    <string name="data_operation_running">Digah kaare angat rawan int. Aai e halaas buwag e wadaar a bikanit.</string>
+    <string name="data_restore">Backup a cha padha biyarit</string>
+    <string name="data_restore_choose">Backup e file a gachin bikanit</string>
+    <string name="data_restore_wrong_password">Password radi int</string>
+    <string name="data_restore_not_backup">E file kharab int ya e app e backup na int.</string>
+    <string name="data_restore_newer">E backup app e nokteren version a jorh butag. Pesara app a update bikanit.</string>
+    <string name="data_restore_merge">Hasten data a hawaar bikanit</string>
+    <string name="data_restore_merge_text">Agan record har doenani taha bibit, guddi badal butagen version daarag bit.</string>
+    <string name="data_restore_replace">Hasten data a badal bikanit</string>
+    <string name="data_restore_replace_text">App e taha anun hasten sajjahen data pesara gaar kanag bit.</string>
+    <string name="data_restore_done">Backup padha aarag but.</string>
+    <string name="data_restore_links">A raabta ki nun gon phone e raabta a bastag na ant: %1$d</string>
+    <string name="data_retention_keep">Recorday daragay wahd</string>
+    <string name="data_retention_forever">Modam</string>
+    <string name="data_retention_custom">Wati rochani shomar</string>
+    <string name="data_retention_interval">Wahd gwastagen record gaar bikanit</string>
+    <string name="data_interval_daily">Har roch</string>
+    <string name="data_interval_weekly">Har haptag</string>
+    <string name="data_interval_biweekly">Har 2 haptag</string>
+    <string name="data_interval_monthly">Har mah (30 roch)</string>
+    <string name="data_retention_tasks">Wahd gwastagen kaar gaar bikanit</string>
+    <string name="data_retention_count">Anun gaar bugi record: %1$s</string>
+    <string name="data_retention_count_tasks">Anun gaar bugi kaar: %1$s</string>
+    <string name="data_retention_notice">Bazen molkan maliyat o hesabay kanud lotant ke karobaray record lahten sal darag bebant. Ahani mannag shomay zemmah ent.</string>
+    <string name="data_reminder">Backupay yatgiri</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Lahten wahda backup jorh na butag. Agan e device gaar ya harab bebit, shomay data ham gaar bit.</string>
+    <string name="data_delete_all">Sajjahen data gaar bikanit</string>
+    <string name="data_delete_all_text">E appay sajjahen data o settings cha e devicea gaar kanag bant. Shomay save kotagen ya dem datagen file manant.</string>
+    <string name="data_storage_alert">Storage go por bog a int: %1$s haalig. Hame raftaar a zut halaas but kant. Jaaga haalig bikanit, ya backup jorh kanit o kohnen record gaar bikanit ya “%2$s” kam bikanit.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Band bikanit</string>
+    <string name="data_damaged">E appay data kharaab butag. Hech chiz gaar kanag na butag.</string>
+</resources>

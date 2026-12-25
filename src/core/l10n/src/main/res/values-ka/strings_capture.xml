@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR-ის წაკითხვა</string>
+    <string name="capture_qr_tips_body">QR იკითხება ამ მოწყობილობაზე თქვენი სურათიდან. საუკეთესო შედეგისთვის:\n• გადაიღეთ მხოლოდ ერთი QR. თუ სურათზე რამდენიმე განსხვავებული QR-ია, არცერთი არ წაიკითხება.\n• მთელი QR მოაქციეთ სურათში, მის გარშემო არსებული ღია კიდის ჩათვლით.\n• დარწმუნდით, რომ QR მკვეთრია, კარგად განათებული, არც ისე პატარა და გადაღებულია წინიდან.\n• მოერიდეთ ანარეკლს, ნაკეცებს და მრუდე ზედაპირებს.\nზოგიერთი QR ვერ წაიკითხება: დაზიანებული ან ძლიერ გაფორმებული (დიდი ლოგოები, დაბალი კონტრასტი), პატარა ვარიანტები, როგორიცაა Micro QR და მართკუთხა QR, რამდენიმე დაკავშირებულ კოდად დაყოფილი QR-ები და შტრიხკოდის სხვა სახეები.</string>
+    <string name="capture_barcode_tips_title">შტრიხკოდის წაკითხვა</string>
+    <string name="capture_barcode_tips_body">შტრიხკოდი იკითხება ამ მოწყობილობაზე თქვენი სურათიდან. საუკეთესო შედეგისთვის:\n• გადაიღეთ მხოლოდ ერთი შტრიხკოდი. თუ სურათზე რამდენიმე განსხვავებული შტრიხკოდია, არცერთი არ წაიკითხება.\n• მთელი შტრიხკოდი მოაქციეთ სურათში, ორივე ბოლოს ღია ველების ჩათვლით.\n• კამერა დაიჭირეთ სწორად და საკმარისად ახლოს, რომ ზოლებმა სურათის სიგანის დიდი ნაწილი დაიკავოს, და დარწმუნდით, რომ ისინი მკვეთრია.\n• მოერიდეთ ანარეკლს და მრუდე ზედაპირებს.\nზოგიერთი შტრიხკოდი ვერ წაიკითხება: დაზიანებული, მოჭრილი ან ძალიან პატარა, ერთმანეთზე დაწყობილი შტრიხკოდები და 2D კოდები, როგორიცაა QR.</string>
+    <string name="capture_action_save">შენახვა</string>
+    <string name="capture_saved">ჩანაწერი შენახულია</string>
+    <string name="capture_save_failed">ჩანაწერის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="capture_unsaved_title">გაუქმდეს შეყვანილი?</string>
+    <string name="capture_unsaved_body">ეს ჩანაწერი ჯერ არ არის შენახული. თუ ახლა გახვალთ, შეყვანილი დაიკარგება.</string>
+    <string name="capture_unsaved_discard">გაუქმება</string>
+    <string name="capture_unsaved_keep">რედაქტირება</string>
+    <string name="capture_draft_resume_text">გაქვთ შეუნახავი ჩანაწერი: %1$s.</string>
+    <string name="capture_draft_resume_changes_text">გაქვთ შეუნახავი ცვლილებები: %1$s.</string>
+    <string name="capture_draft_resume">გაგრძელება</string>
+    <string name="capture_draft_discard">წაშლა</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d / %2$d ფოტო</item>
+        <item quantity="other">%1$d / %2$d ფოტო</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">დაამატეთ მინიმუმ %d ფოტო.</item>
+        <item quantity="other">დაამატეთ მინიმუმ %d ფოტო.</item>
+    </plurals>
+    <string name="capture_photo_take">ფოტოს გადაღება</string>
+    <string name="capture_photo_choose">ფოტოების არჩევა</string>
+    <string name="capture_photo_description">ფოტო %1$d</string>
+    <string name="capture_attachment_earlier">წინ</string>
+    <string name="capture_attachment_later">უკან</string>
+    <string name="capture_attachment_remove">წაშლა</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d / %2$d აუდიოჩანაწერი</item>
+        <item quantity="other">%1$d / %2$d აუდიოჩანაწერი</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">დაამატეთ მინიმუმ %d აუდიოჩანაწერი.</item>
+        <item quantity="other">დაამატეთ მინიმუმ %d აუდიოჩანაწერი.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">თითოეული მაქს. %1$s</string>
+    <string name="capture_audio_clip">ჩანაწერი %1$d, %2$s</string>
+    <string name="capture_audio_play">დაკვრა</string>
+    <string name="capture_audio_stop_playback">შეჩერება</string>
+    <string name="capture_audio_record">ჩაწერა</string>
+    <string name="capture_audio_choose">აუდიოფაილების არჩევა</string>
+    <string name="capture_audio_recording">იწერება %1$s</string>
+    <string name="capture_audio_stop_recording">შეჩერება</string>
+    <string name="capture_media_processing">მუშავდება…</string>
+    <string name="capture_microphone_title">მიკროფონი</string>
+    <string name="capture_microphone_explanation">აუდიოს ჩასაწერად ამ აპს მიკროფონზე წვდომა სჭირდება. ის მხოლოდ მაშინ იწერს, როცა თქვენ წერთ ჩანაწერს, და ჩანაწერებს ამ მოწყობილობაზე ინახავს.</string>
+    <string name="capture_microphone_continue">გაგრძელება</string>
+    <string name="capture_microphone_off">მიკროფონზე წვდომა ამ აპისთვის გამორთულია, ამიტომ ჩაწერა შეუძლებელია. შეგიძლიათ ჩართოთ ის აპის პარამეტრებში ან დაამატოთ აუდიოფაილები.</string>
+    <string name="capture_microphone_settings">პარამეტრების გახსნა</string>
+    <string name="capture_scan_take_picture">სურათის გადაღება</string>
+    <string name="capture_scan_choose_picture">სურათის არჩევა</string>
+    <string name="capture_scan_not_found">სურათზე კოდი ვერ მოიძებნა. ნახეთ რჩევები და სცადეთ ხელახლა.</string>
+    <string name="capture_scan_several">სურათზე რამდენიმე კოდია. გადაიღეთ მხოლოდ ერთი კოდი.</string>
+    <string name="capture_scan_unreadable">ამ სურათის წაკითხვა შეუძლებელია.</string>
+    <string name="capture_photo_limit">ჩანაწერს უკვე აქვს ფოტოების დასაშვები მაქსიმუმი.</string>
+    <string name="capture_photo_unreadable">ამ ფოტოს გამოყენება შეუძლებელია.</string>
+    <string name="capture_audio_limit">ჩანაწერს უკვე აქვს აუდიოს დასაშვები მაქსიმუმი.</string>
+    <string name="capture_audio_too_long">ეს აუდიოჩანაწერი ძალიან გრძელია.</string>
+    <string name="capture_audio_unreadable">ამ აუდიოფაილის გამოყენება შეუძლებელია.</string>
+    <string name="capture_audio_recording_failed">ჩაწერის დაწყება ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="capture_audio_playback_failed">ამ აუდიოჩანაწერის დაკვრა შეუძლებელია.</string>
+</resources>

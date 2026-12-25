@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ཀློག་པ།</string>
+    <string name="capture_qr_tips_body">QR དེ་སྒྲིག་ཆས་འདིའི་ནང་ཁྱེད་ཀྱི་པར་ནས་ཀློག་གི་ཡོད། འབྲས་བུ་ཡག་པོ་ཐོབ་ཆེད་དུ།\n• QR གཅིག་ཁོ་ནའི་པར་ལེན་རོགས། པར་ནང་ QR མི་འདྲ་བ་མང་པོ་མཐོང་ན་གཅིག་ཀྱང་མི་ཀློག\n• QR ཧྲིལ་པོ་པར་ནང་འཇོག་རོགས། དེའི་མཐའ་སྐོར་གྱི་མདོག་སྐྱ་བའི་མཐའ་མཚམས་བཅས།\n• QR གསལ་པོ་དང་འོད་འདང་ངེས། ཆུང་དྲགས་པ་མ་ཡིན་པ། མདུན་ནས་པར་བླངས་པ་ཡིན་པ་ངེས་གཏན་བྱོས།\n• འོད་ལྡོག་དང་། ལྟེབ་རིས། ཀྱག་པའི་ངོས་བཅས་ལས་གཡོལ་རོགས།\nQR ཁ་ཤས་ཀློག་མི་ཐུབ། ཆག་སྐྱོན་ཡོད་པ་འམ་བརྒྱན་སྤྲས་མང་དྲགས་པ། (logo ཆེན་པོ། མདོག་ཁྱད་ཆུང་བ།) Micro QR དང་ QR ཟུར་བཞི་རིང་པོ་ལྟ་བུའི་རིགས་ཆུང་བ། code འབྲེལ་བ་ཅན་མང་པོར་བགོས་པའི་ QR དང་ barcode རིགས་གཞན།</string>
+    <string name="capture_barcode_tips_title">barcode ཀློག་པ།</string>
+    <string name="capture_barcode_tips_body">barcode དེ་སྒྲིག་ཆས་འདིའི་ནང་ཁྱེད་ཀྱི་པར་ནས་ཀློག་གི་ཡོད། འབྲས་བུ་ཡག་པོ་ཐོབ་ཆེད་དུ།\n• barcode གཅིག་ཁོ་ནའི་པར་ལེན་རོགས། པར་ནང་ barcode མི་འདྲ་བ་མང་པོ་མཐོང་ན་གཅིག་ཀྱང་མི་ཀློག\n• barcode ཧྲིལ་པོ་པར་ནང་འཇོག་རོགས། མཐའ་གཉིས་ཀྱི་མདོག་སྐྱ་བའི་མཐའ་མཚམས་བཅས།\n• པར་ཆས་ཐད་ཀར་འཛིན་ནས་ཐིག་རིས་ཀྱིས་པར་གྱི་ཞེང་ཚད་ཕལ་ཆེར་ཁེངས་པར་ཉེ་རུ་ཐོན་རོགས། དེ་དག་གསལ་པོ་ཡིན་པ་ངེས་གཏན་བྱོས།\n• འོད་ལྡོག་དང་ཀྱག་པའི་ངོས་ལས་གཡོལ་རོགས།\nbarcode ཁ་ཤས་ཀློག་མི་ཐུབ། ཆག་སྐྱོན་ཡོད་པ། བཅད་པ་འམ་ཆུང་དྲགས་པ། གཅིག་གི་སྟེང་དུ་གཅིག་བརྩེགས་པའི་ barcode དང་ QR ལྟ་བུའི་ 2D code།</string>
+    <string name="capture_action_save">ཉར་ཚགས།</string>
+    <string name="capture_saved">ཟིན་ཐོ་ཉར་ཚགས་བྱས་ཟིན།</string>
+    <string name="capture_save_failed">ཟིན་ཐོ་ཉར་ཚགས་བྱེད་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="capture_unsaved_title">བཅུག་པ་དོར་རམ།</string>
+    <string name="capture_unsaved_body">ཟིན་ཐོ་འདི་ད་དུང་ཉར་ཚགས་བྱས་མེད། ད་ལྟ་ཕྱིར་ཐོན་ན་ཁྱེད་ཀྱིས་བཅུག་པ་ཚང་མ་བརླག་ངེས།</string>
+    <string name="capture_unsaved_discard">དོར་བ།</string>
+    <string name="capture_unsaved_keep">རྩོམ་སྒྲིག་མུ་མཐུད།</string>
+    <string name="capture_draft_resume_text">ཁྱེད་ལ་ %1$s གི་ཉར་ཚགས་མ་བྱས་པའི་ཟིན་ཐོ་ཞིག་ཡོད།</string>
+    <string name="capture_draft_resume_changes_text">ཁྱེད་ལ་ %1$s གི་ཉར་ཚགས་མ་བྱས་པའི་བཟོ་བཅོས་ཡོད།</string>
+    <string name="capture_draft_resume">མུ་མཐུད།</string>
+    <string name="capture_draft_discard">དེ་དོར་བ།</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">པར་ %2$d ལས་ %1$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">ཉུང་མཐར་པར་ %d ཁ་སྣོན་བྱོས།</item>
+    </plurals>
+    <string name="capture_photo_take">པར་ལེན།</string>
+    <string name="capture_photo_choose">པར་འདེམས།</string>
+    <string name="capture_photo_description">པར་ %1$d</string>
+    <string name="capture_attachment_earlier">སྔོན་ལ།</string>
+    <string name="capture_attachment_later">རྗེས་སུ།</string>
+    <string name="capture_attachment_remove">སུབ་པ།</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">སྒྲ་ཆ་ %2$d ལས་ %1$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">ཉུང་མཐར་སྒྲ་ཆ་ %d ཁ་སྣོན་བྱོས།</item>
+    </plurals>
+    <string name="capture_audio_max_duration">སྒྲ་ཆ་རེ་རེར་ %1$s བར།</string>
+    <string name="capture_audio_clip">སྒྲ་ཆ་ %1$d། %2$s</string>
+    <string name="capture_audio_play">གཏོང་བ།</string>
+    <string name="capture_audio_stop_playback">མཚམས་འཇོག</string>
+    <string name="capture_audio_record">སྒྲ་ཕབ།</string>
+    <string name="capture_audio_choose">སྒྲ་ཡིག་ཆ་འདེམས།</string>
+    <string name="capture_audio_recording">སྒྲ་ཕབ་བཞིན་པ། %1$s</string>
+    <string name="capture_audio_stop_recording">མཚམས་འཇོག</string>
+    <string name="capture_media_processing">ལས་སྣོན་བྱེད་བཞིན་པ།…</string>
+    <string name="capture_microphone_title">སྐད་སྒྲོག་ཆས།</string>
+    <string name="capture_microphone_explanation">སྒྲ་ཆ་ཕབ་ཆེད་ app འདིར་སྐད་སྒྲོག་ཆས་བེད་སྤྱོད་ཀྱི་ཆོག་མཆན་དགོས། ཁྱེད་ཀྱིས་སྒྲ་ཆ་ཕབ་སྐབས་ཁོ་ནར་སྒྲ་ཕབ་བྱེད་ཅིང་། སྒྲ་ཆ་དེ་དག་སྒྲིག་ཆས་འདིའི་ནང་ཉར་གྱི་ཡོད།</string>
+    <string name="capture_microphone_continue">མུ་མཐུད།</string>
+    <string name="capture_microphone_off">app འདིའི་སྐད་སྒྲོག་ཆས་ཀྱི་ཆོག་མཆན་བཀག་ཡོད་པས་སྒྲ་ཕབ་མི་ཐུབ། app སྒྲིག་འགོད་ནང་དེ་ཁ་ཕྱེ་ཆོག་ལ། ཡང་ན་སྒྲ་ཡིག་ཆ་ཁ་སྣོན་བྱེད་ཆོག</string>
+    <string name="capture_microphone_settings">སྒྲིག་འགོད་ཁ་ཕྱེ།</string>
+    <string name="capture_scan_take_picture">པར་ལེན།</string>
+    <string name="capture_scan_choose_picture">པར་འདེམས།</string>
+    <string name="capture_scan_not_found">པར་ནང་ code རྙེད་མ་བྱུང་། གསལ་བཤད་ལ་ལྟོས་ནས་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="capture_scan_several">པར་ནང་ code མང་པོ་ཡོད། code གཅིག་ཁོ་ནའི་པར་ལེན་རོགས།</string>
+    <string name="capture_scan_unreadable">པར་འདི་ཀློག་མི་ཐུབ།</string>
+    <string name="capture_photo_limit">ཟིན་ཐོ་འདིར་ཆོག་མཆན་ཡོད་པའི་པར་གྲངས་མང་ཤོས་ཡོད་ཟིན།</string>
+    <string name="capture_photo_unreadable">པར་འདི་བེད་སྤྱོད་བྱེད་མི་ཐུབ།</string>
+    <string name="capture_audio_limit">ཟིན་ཐོ་འདིར་ཆོག་མཆན་ཡོད་པའི་སྒྲ་ཆ་མང་ཤོས་ཡོད་ཟིན།</string>
+    <string name="capture_audio_too_long">སྒྲ་ཆ་འདི་རིང་དྲགས།</string>
+    <string name="capture_audio_unreadable">སྒྲ་ཡིག་ཆ་འདི་བེད་སྤྱོད་བྱེད་མི་ཐུབ།</string>
+    <string name="capture_audio_recording_failed">སྒྲ་ཕབ་འགོ་འཛུགས་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="capture_audio_playback_failed">སྒྲ་ཆ་འདི་གཏོང་མི་ཐུབ།</string>
+</resources>

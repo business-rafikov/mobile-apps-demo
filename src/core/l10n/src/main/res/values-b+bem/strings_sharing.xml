@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Na fimbi…</string>
+    <string name="sharing_target_save">Sunga pa cipangilwa</string>
+    <string name="sharing_subject">%1$s – ukufumya ifyebo, %2$s</string>
+    <string name="sharing_body">Ifailo lyalundwako: %2$s, ifilembwa: %1$d</string>
+    <string name="sharing_large_file">Ili failo likulu (%1$s). Bakampani abengi aba email balakaana amafailo ayacila pali 20 MB.</string>
+    <string name="sharing_app_missing">Iyi app taiisukile. Saleni imbi.</string>
+    <string name="sharing_file_expired">Ifailo taliliko nakabili. Pangeni cipya.</string>
+    <string name="sharing_saved">Ifailo lyasungwa</string>
+    <string name="sharing_save_failed">Ifailo talyasungwa. Esheni na kabili.</string>
+    <string name="sharing_history_title">Amafaelo ayatumwa kunse na ayakwakana</string>
+    <string name="sharing_history_empty">Takuli amafaelo</string>
+    <string name="sharing_history_note">Ulu lutande talulanga nga file yafikile.</string>
+    <string name="sharing_history_other_app">App imbi</string>
+    <string name="sharing_history_encrypted">Iyafiswa</string>
+</resources>

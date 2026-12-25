@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Gadzira backup</string>
+    <string name="data_backup_content">Backup ine marekodi ako ese, mifananidzo nemanzwi, asi haina zvirongwa.</string>
+    <string name="data_operation_running">Rimwe basa richiri kushanda. Mirira kusvikira rapera.</string>
+    <string name="data_restore">Dzosera kubva kubackup</string>
+    <string name="data_restore_choose">Sarudza faira rebackup</string>
+    <string name="data_restore_wrong_password">Password haina kururama</string>
+    <string name="data_restore_not_backup">Faira iri rakakuvara kana kuti harisi backup yeapp ino.</string>
+    <string name="data_restore_newer">Backup iyi yakagadzirwa nevhezheni itsva yeapp. Tanga wavandudza app.</string>
+    <string name="data_restore_merge">Wedzera kudata iripo</string>
+    <string name="data_restore_merge_text">Kana rekodi iri mune zvose zviri zviviri, vhezheni yakapedzisira kushandurwa inochengetwa.</string>
+    <string name="data_restore_replace">Tsiva data iripo</string>
+    <string name="data_restore_replace_text">Data rese riri muapp iye zvino rinotanga kudzimwa.</string>
+    <string name="data_restore_done">Backup yadzoserwa.</string>
+    <string name="data_restore_links">Vanobatwa vasisina kubatanidzwa nemunhu ari pafoni: %1$d</string>
+    <string name="data_retention_keep">Chengeta marekodi kwe</string>
+    <string name="data_retention_forever">Nekusingaperi</string>
+    <string name="data_retention_custom">Nhamba yemazuva yako</string>
+    <string name="data_retention_interval">Dzima marekodi apera nguva</string>
+    <string name="data_interval_daily">Zuva nezuva</string>
+    <string name="data_interval_weekly">Vhiki nevhiki</string>
+    <string name="data_interval_biweekly">Mavhiki 2 oga oga</string>
+    <string name="data_interval_monthly">Mwedzi nemwedzi (mazuva 30)</string>
+    <string name="data_retention_tasks">Dzima mabasa apera nguva</string>
+    <string name="data_retention_count">Marekodi achadzimwa izvozvi: %1$s</string>
+    <string name="data_retention_count_tasks">Mabasa achadzimwa izvozvi: %1$s</string>
+    <string name="data_retention_notice">Munyika dzakawanda, mitemo yemutero neyemaakaundi inoda kuti marekodi ebhizinesi achengetwe kwemakore akati wandei. Ibasa renyu kuitevedza.</string>
+    <string name="data_reminder">Chiyeuchidzo chebackup</string>
+    <string name="data_reminder_off">Kwakadzimwa</string>
+    <string name="data_reminder_text">Papera nguva pasina backup yaitwa. Kana mudziyo uyu ukarasika kana kukuvara, data yenyu icharasikawo.</string>
+    <string name="data_delete_all">Dzima data rese</string>
+    <string name="data_delete_all_text">Data rese nezvirongwa zveapp iyi zvichadzimwa pamudziyo uyu. Mafaira amakachengeta kana kutumira acharamba aripo.</string>
+    <string name="data_storage_alert">Nzvimbo yekuchengetera yava kuda kuzara: kwasara %1$s. Nekumhanya uku, inogona kupera munguva pfupi. Sunungurai nzvimbo, kana kugadzira backup modzima marekodi ekare kana kuderedza “%2$s”.</string>
+    <string name="data_storage_settings">Zvirongwa zvenzvimbo</string>
+    <string name="data_settings_open">Zvirongwa zvedata</string>
+    <string name="data_storage_close">Vhara</string>
+    <string name="data_damaged">Data reapp iyi rakanganisika. Hapana chadzimwa.</string>
+</resources>

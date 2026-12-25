@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Résumé</string>
+    <string name="export_file_created">Créé le</string>
+    <string name="export_count">Fiches : %1$d</string>
+    <string name="export_format_xlsx">Feuille de calcul (XLSX)</string>
+    <string name="export_format_csv">Tableau simple (CSV)</string>
+    <string name="export_format_txt">Texte lisible (TXT)</string>
+    <string name="export_include_photos">Inclure les photos</string>
+    <string name="export_include_audio">Inclure les clips audio</string>
+    <string name="export_state_protected">Les fichiers seront protégés par un mot de passe.</string>
+    <string name="export_state_unprotected">Les fichiers ne seront pas protégés. Toute personne qui reçoit le fichier peut le lire, y compris le service de messagerie ou d\'e-mail.</string>
+    <string name="export_password_label">Mot de passe</string>
+    <string name="export_password_show">Afficher le mot de passe</string>
+    <string name="export_password_hide">Masquer le mot de passe</string>
+    <string name="export_password_generate">Créer un mot de passe</string>
+    <string name="export_password_too_short">Utilisez au moins %1$d caractères.</string>
+    <string name="export_password_weak">Mot de passe faible</string>
+    <string name="export_password_medium">Mot de passe moyen</string>
+    <string name="export_password_strong">Mot de passe fort</string>
+    <string name="export_password_guidance">Envoyez le mot de passe par un autre canal que le fichier. Le destinataire a besoin d\'un programme qui ouvre les fichiers ZIP chiffrés en AES, comme 7-Zip, WinRAR ou Keka.</string>
+    <string name="export_notice_title">Avant d\'exporter</string>
+    <string name="export_notice_body">• Le fichier quitte la protection de cette application.\n• Vous êtes responsable du destinataire et du moyen d\'envoi.\n• Les données personnelles envoyées par messagerie ou e-mail peuvent relever de la loi sur la protection des données.</string>
+    <string name="export_notice_hide">Ne plus afficher</string>
+    <string name="export_create">Créer le fichier</string>
+    <string name="export_phase_preparing">Préparation…</string>
+    <string name="export_phase_records">Écriture des fiches…</string>
+    <string name="export_phase_attachments">Ajout des photos et des clips audio…</string>
+    <string name="export_phase_finishing">Finalisation…</string>
+    <string name="export_failed">Le fichier n\'a pas pu être créé. Réessayez.</string>
+    <string name="export_storage_full">Espace insuffisant. Libérez au moins %1$s et réessayez.</string>
+    <string name="export_ready">Le fichier est prêt.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

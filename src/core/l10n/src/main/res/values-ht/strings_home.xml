@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Atik</string>
+    <string name="home_section_tasks">Travay</string>
+    <string name="home_section_contacts">Kontak</string>
+    <string name="home_section_groups">Gwoup</string>
+    <string name="home_section_categories">Kategori</string>
+    <string name="home_section_locations">Kote</string>
+    <string name="home_section_settings">Paramèt</string>
+    <string name="home_action_new_item">Nouvo atik</string>
+</resources>

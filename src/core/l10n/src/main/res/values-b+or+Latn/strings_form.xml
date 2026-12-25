@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ehaa thik phone number nuhen. Ehaaku sudhaarantu, kimbaa ehaar desh baachhi atirikt ank hataantu.</string>
+    <string name="form_phone_country_choose">Desh baachhantu</string>
+    <string name="form_phone_country_title">Numberar desh</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Nikatare byabahrut</string>
+    <string name="form_phone_country_all">Samast desh o anchal</string>
+    <string name="form_error_required">Aabashyak</string>
+    <string name="form_error_not_a_number">Gotie sankhyaa diantu.</string>
+    <string name="form_error_ambiguous_number">Ehi sankhyaa spasht nuhen. Dashamik paain %1$s byabahaar karantu eban hajaar bibhaajak diantu naahin.</string>
+    <string name="form_error_format">Pharmaat thik nuhen.</string>
+    <string name="form_error_below_min">Ati kamare %1$s hebaa aabashyak.</string>
+    <string name="form_error_above_max">Sarbaadhik %1$s hebaa aabashyak.</string>
+    <string name="form_error_phone_characters">Kebal ank, +, spes, dyaas o bandhanee byabahaar karantu.</string>
+    <string name="form_error_email">Name@example.com bhali email thikanaa diantu.</string>
+    <string name="form_error_no_currency">Kaunasi mudraa set hoinaahin. Settingsare gotie baachhantu.</string>
+    <string name="form_error_scan">Ehi kod byabahaar karaayaaipaarib naahin. Puni parhantu.</string>
+    <string name="form_error_value">Ehi mooly byabahaar karaayaaipaarib naahin. Puni diantu.</string>
+    <string name="form_error_messenger_no_phone">Ehi sebaa phone numberare lokanku khoje naahin. Username diantu.</string>
+    <string name="form_error_messenger_username">Ehi username baa ID ehi sebaa paain thik nuhen.</string>
+    <string name="form_error_messenger_link">Ehi link ehi sebaar profile link nuhen.</string>
+    <string name="form_error_messenger_workspace">Warkaspesr naam ehaar thikanaaru diantu (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengerr naam diantu (sarbaadhik 50 akshar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ati kamare %d akshar diantu.</item>
+        <item quantity="other">Ati kamare %d akshar diantu.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Sarbaadhik %d akshar byabahaar karantu.</item>
+        <item quantity="other">Sarbaadhik %d akshar byabahaar karantu.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashamik pare sarbaadhik %d ank byabahaar karantu.</item>
+        <item quantity="other">Dashamik pare sarbaadhik %d ank byabahaar karantu.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Ati kamare %d bikalp baachhantu.</item>
+        <item quantity="other">Ati kamare %d bikalp baachhantu.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Sarbaadhik %d bikalp baachhantu.</item>
+        <item quantity="other">Sarbaadhik %d bikalp baachhantu.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set naahin</string>
+    <string name="form_boolean_yes">Han</string>
+    <string name="form_boolean_no">Naa</string>
+    <string name="form_action_clear">Saphaa karantu</string>
+    <string name="form_time_title">Samay baachhantu</string>
+    <string name="form_currency_title">Mudraa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Warkaspes</string>
+    <string name="form_messenger_member_id_label">Memberr ID</string>
+    <string name="form_scan_none">Apparyyant kichhi parhaayaainaahin</string>
+    <string name="form_scan_read">Photoru parhantu</string>
+    <string name="form_scan_read_again">Puni parhantu</string>
+    <string name="form_scan_format">Pharmaat: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

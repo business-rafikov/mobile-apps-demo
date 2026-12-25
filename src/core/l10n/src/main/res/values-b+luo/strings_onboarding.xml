@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Yier dhoggi</string>
+    <string name="onboarding_continue">Dhi nyime</string>
+    <string name="onboarding_adult_title">Bende in higni 18 kata mohingo?</string>
+    <string name="onboarding_adult_body">App ni en mar jomadongo kende. Kiyie, nyis ni in higni 18 kata mohingo.</string>
+    <string name="onboarding_adult_yes">Ee, an higni 18 kata mohingo</string>
+    <string name="onboarding_adult_no">Ooyo</string>
+    <string name="onboarding_not_adult_title">Mar jomadongo kende</string>
+    <string name="onboarding_not_adult_body">Nyaka ibed higni 18 kata mohingo mondo iti gi app ni.</string>
+    <string name="onboarding_close_app">Lor app</string>
+    <string name="onboarding_terms_title">Chike kod siri</string>
+    <string name="onboarding_terms_body">Kiyie, yaw kendo isom kalatas ka kalatas mantie piny. Ka igoyo Yie, iyie Chike mag Tiyo kendo inyiso ni isesomo Chik mar Siri.</string>
+    <string name="onboarding_terms_updated_title">Chike molokore</string>
+    <string name="onboarding_terms_updated_body">Kalatase wa mag chik oselokore. Kiyie, yaw kendo isom kalatas ka kalatas mantie piny, eka igo Yie mondo idhi nyime gi tiyo gi app.</string>
+    <string name="onboarding_terms_opened">Oseyawi</string>
+    <string name="onboarding_terms_not_opened">Pod ok oyawi</string>
+    <string name="onboarding_terms_open_hint">Yaw kalatas ka kalatas mondo Yie oti.</string>
+    <string name="onboarding_terms_accept">Yie</string>
+    <string name="onboarding_encryption_title">Weche mag ni kod pando</string>
+    <string name="onboarding_encryption_body">Kaka ochakore, weche magi ikano ka ok opandi e gimani. Ka idwaro pando, yawe kapok iketo weche mopondo: weche ma nosekan ka ok opandi ok nyal ruchi chuth koa e kar kano mar gimani bang\'e.</string>
+    <string name="onboarding_encryption_turn_on">Yaw pando</string>
+    <string name="onboarding_encryption_not_now">Ok sani</string>
+    <string name="onboarding_region_title">Piny gi pesa</string>
+    <string name="onboarding_region_body">Pinyi e ma nyiso kaka namba, tarik gi namba simo biro nenore. Pesano itiyogo ne kwan duto mag pesa e app.</string>
+    <string name="onboarding_region_country_label">Piny kata gwenge</string>
+    <string name="onboarding_region_currency_choose">Yier pesa</string>
+</resources>

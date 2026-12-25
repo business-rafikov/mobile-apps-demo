@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Wala pay mga buluhaton</string>
+    <string name="tasks_empty_body">Makita dinhi ang mga buluhaton nga imong idugang.</string>
+    <string name="tasks_no_match">Walay buluhaton nga mohaom sa imong filter.</string>
+    <string name="tasks_new_title">Bag-ong buluhaton</string>
+    <string name="tasks_show_done">Ipakita ang nahuman nga mga buluhaton</string>
+    <string name="tasks_description_label">Deskripsyon</string>
+    <string name="tasks_details_label">Mga detalye</string>
+    <string name="tasks_severity_label">Kabug-aton</string>
+    <string name="tasks_severity_standard">Kasagaran</string>
+    <string name="tasks_severity_important">Importante</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Buluhaton</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Katapusang petsa</string>
+    <string name="tasks_cost_label">Gasto</string>
+    <string name="tasks_done_label">Nahuman</string>
+    <string name="tasks_assignee_label">Gi-assign</string>
+    <string name="tasks_assignee_choose">Pagpili og i-assign</string>
+    <string name="tasks_item_choose">Pagpili og mga buluhaton</string>
+</resources>

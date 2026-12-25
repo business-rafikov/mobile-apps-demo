@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अजें कोई रिकार्ड नेईं</string>
+    <string name="records_empty_body_add">तुसें जोड़े दे रिकार्ड इत्थें दिक्खङन।</string>
+    <string name="records_load_failed">रिकार्ड लोड नेईं होई सके।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कोई बी</string>
+    <string name="records_no_match">तुंदी तुप्पन जां फिल्टरें कन्नै कोई रिकार्ड मेल नेईं खंदा।</string>
+    <string name="records_clear_search_and_filters">तुप्पन ते फिल्टर मटाओ</string>
+    <string name="records_delete_title">एह् रिकार्ड मटाना ऐ?</string>
+    <string name="records_delete_body">इसदे फोटो, ऑडियो क्लिप, लिंक ते बिना सेव कीते दे बदलाऽ बी मटी जाङन। इसगी बापस नेईं कीता जाई सकदा।</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">चुने दे रिकार्ड मटाने न?</string>
+    <string name="records_delete_many_body">उंदे फोटो, ऑडियो क्लिप, लिंक ते बिना सेव कीते दे बदलाऽ बी मटी जाङन। इसगी बापस नेईं कीता जाई सकदा।</string>
+    <string name="records_selected_count">चुने दे: %1$d</string>
+    <string name="records_select_all">सब चुनो</string>
+    <string name="records_delete_failed">मटाई नेईं सके। फ्ही कोशश करो।</string>
+    <string name="records_missing">एह् रिकार्ड हून नेईं ऐ।</string>
+    <string name="records_item_none">कोई रिकार्ड नेईं</string>
+    <string name="records_item_choose">रिकार्ड चुनो</string>
+    <string name="records_filter_more">होर फ़िल्टर</string>
+    <string name="records_filter_form_body">ओह् रिकार्ड दसदा ऐ जेह्ड़े तुंदे बरते दे हर समूह् च घट्टोघट्ट इक्क पसंद कन्नै मिलदे न। श्रेणी च ओह्दियां उपश्रेणियां बी शामल न।</string>
+    <string name="records_filter_task_types">कम्मै दे प्रकार</string>
+    <string name="records_filter_apply">रिकार्ड दस्सो</string>
+</resources>

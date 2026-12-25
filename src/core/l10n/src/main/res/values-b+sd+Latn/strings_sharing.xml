@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Wadheek…</string>
+    <string name="sharing_target_save">Device te save karyo</string>
+    <string name="sharing_subject">%1$s – data baraamad, %2$s</string>
+    <string name="sharing_body">Shaamil file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Hee file wadi aahe (%1$s). Kaeen email serviceoon 20 MB khaan wadyoon attachment na wathandyoon aahin.</string>
+    <string name="sharing_app_missing">Hee app na khuli saghi. Bi chundyo.</string>
+    <string name="sharing_file_expired">File haane mojood nahe. Biyhar thaahyo.</string>
+    <string name="sharing_saved">File save thi wai</string>
+    <string name="sharing_save_failed">File save na thi saghi. Biyhar koshish karyo.</string>
+    <string name="sharing_history_title">Export ain share kayal filoon</string>
+    <string name="sharing_history_empty">Ajan ka file nahe</string>
+    <string name="sharing_history_note">Hee list na thi daekhare ta file pahuti ya na.</string>
+    <string name="sharing_history_other_app">Bi app</string>
+    <string name="sharing_history_encrypted">Encrypt thayal</string>
+</resources>

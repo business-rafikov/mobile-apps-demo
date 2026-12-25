@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main page button and screen title of the section with the saved records (the app's main data, e.g. goods, vehicles or jobs). Max 20 characters. -->
+    <string name="home_section_items">Items</string>
+    <!-- Main page button and screen title of the section with tasks (to-dos with deadlines). Max 20 characters. -->
+    <string name="home_section_tasks">Tasks</string>
+    <!-- Main page button and screen title of the section with contacts (people and companies). Max 20 characters. -->
+    <string name="home_section_contacts">Contacts</string>
+    <!-- Main page button and screen title of the section with contact groups (e.g. Customers, Suppliers). Max 20 characters. -->
+    <string name="home_section_groups">Groups</string>
+    <!-- Main page button and screen title of the section with categories that sort the items. Max 20 characters. -->
+    <string name="home_section_categories">Categories</string>
+    <!-- Main page button and screen title of the section with places (addresses with coordinates and photos). Max 20 characters. -->
+    <string name="home_section_locations">Locations</string>
+    <!-- Main page button and screen title of the app settings. Max 20 characters. -->
+    <string name="home_section_settings">Settings</string>
+    <!-- Large main page button that opens an empty form for a new item; also the title of that form. Max 25 characters. -->
+    <string name="home_action_new_item">New item</string>
+</resources>

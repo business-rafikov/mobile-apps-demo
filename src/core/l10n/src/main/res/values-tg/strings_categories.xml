@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ҳанӯз категория нест</string>
+    <string name="categories_empty_body">Категорияҳое, ки шумо илова мекунед, дар ин ҷо намоиш дода мешаванд. Ҳар категория метавонад зеркатегорияҳо дошта бошад.</string>
+    <string name="categories_no_match">Ягон категория ба ҷустуҷӯи шумо мувофиқ нест.</string>
+    <string name="categories_new_title">Категорияи нав</string>
+    <string name="categories_name_label">Ном</string>
+    <string name="categories_parent_label">Категорияи асосӣ</string>
+    <string name="categories_parent_none">Ҳеҷ (сатҳи боло)</string>
+    <string name="categories_parent_locked">Ин категория зеркатегорияҳо дорад, бинобар ин дар сатҳи боло мемонад.</string>
+    <string name="categories_unsaved_body">Тағйироти шумо дар ин категория ҳанӯз нигоҳ дошта нашудааст. Агар ҳозир бароед, онҳо гум мешаванд.</string>
+    <string name="categories_save_failed">Категорияро нигоҳ доштан нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="categories_missing">Ин категория дигар вуҷуд надорад.</string>
+    <string name="categories_delete_title">Ин категория нест карда шавад?</string>
+    <string name="categories_delete_body">Зеркатегорияҳои он низ нест карда мешаванд. Сабтҳо боқӣ мемонанд; онҳо танҳо ин категорияҳоро гум мекунанд. Ин амалро бекор кардан ғайриимкон аст.</string>
+    <string name="categories_delete_subcategories">Зеркатегорияҳо: %1$d</string>
+    <string name="categories_delete_items">Сабтҳои алоқаманд: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Категория нест</string>
+    <string name="categories_item_choose">Интихоби категорияҳо</string>
+</resources>

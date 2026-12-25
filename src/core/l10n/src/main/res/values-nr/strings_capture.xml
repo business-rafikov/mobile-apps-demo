@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ukufunda i-QR</string>
+    <string name="capture_qr_tips_body">I-QR ifundwa kilesi isisetjenziswa esithombeni sakho. Bona uthole imiphumela emihle:\n• Thatha isithombe se-QR yinye kwaphela. Nengabe isithombe sitjengisa ama-QR amanengi ahlukahlukeneko, akukho efundwako.\n• Faka i-QR yoke esithombeni, kufaka hlangana nomphetho okhanyako oyibhodileko.\n• Qinisekisa bona i-QR icacile, inokukhanya okwaneleko, ayisincani khulu begodu ithwetjulwe ngaphambili.\n• Gwema ukukhazimula, ukugoqeka neendawo ezigobileko.\nAma-QR athileko angekhe afundwe: alimeleko namkha ahlotjiswe khulu (amalogo amakhulu, umehluko wemibala omncani), iinhlobo ezincani ezifana ne-Micro QR ne-QR enobude, ama-QR ahlukaniswe kuma-code amanengi ahlanganisiweko, neenhlobo zamanye ama-barcode.</string>
+    <string name="capture_barcode_tips_title">Ukufunda i-barcode</string>
+    <string name="capture_barcode_tips_body">I-barcode ifundwa kilesi isisetjenziswa esithombeni sakho. Bona uthole imiphumela emihle:\n• Thatha isithombe se-barcode yinye kwaphela. Nengabe isithombe sitjengisa ama-barcode amanengi ahlukahlukeneko, akukho efundwako.\n• Faka i-barcode yoke esithombeni, kufaka hlangana nemiphetho ekhanyako kizo zombili iinhloko.\n• Bamba ikhamera iqondile begodu useduze bona imigqa izalise ingcenye enkulu yobubanzi besithombe, uqinisekise bona icacile.\n• Gwema ukukhazimula neendawo ezigobileko.\nAma-barcode athileko angekhe afundwe: alimeleko, aqunyiweko namkha amancani khulu, ama-barcode abekwe phezu kwamanye, nama-code we-2D afana ne-QR.</string>
+    <string name="capture_action_save">Gcina</string>
+    <string name="capture_saved">Irekhodi ligciniwe</string>
+    <string name="capture_save_failed">Irekhodi alikwazanga ukugcinwa. Linga godu.</string>
+    <string name="capture_unsaved_title">Lahla okufakiweko?</string>
+    <string name="capture_unsaved_body">Irekhodi leli alikagcinwa. Nawukhamba nje, okufakileko kuzokulahleka.</string>
+    <string name="capture_unsaved_discard">Lahla</string>
+    <string name="capture_unsaved_keep">Ragela phambili uhlela</string>
+    <string name="capture_draft_resume_text">Unerekhodi elingakagcinwa kusukela ngo-%1$s.</string>
+    <string name="capture_draft_resume_changes_text">Unamatjhugululo angakagcinwa kusukela ngo-%1$s.</string>
+    <string name="capture_draft_resume">Ragela phambili</string>
+    <string name="capture_draft_discard">Lilahle</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d kwesi-%2$d isithombe</item>
+        <item quantity="other">%1$d kwezi-%2$d izithombe</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Faka okungenani isithombe esi-%d.</item>
+        <item quantity="other">Faka okungenani izithombe ezi-%d.</item>
+    </plurals>
+    <string name="capture_photo_take">Thatha isithombe</string>
+    <string name="capture_photo_choose">Khetha izithombe</string>
+    <string name="capture_photo_description">Isithombe %1$d</string>
+    <string name="capture_attachment_earlier">Ngaphambili</string>
+    <string name="capture_attachment_later">Ngemva</string>
+    <string name="capture_attachment_remove">Susa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d kweyi-%2$d inqopho yomsindo</item>
+        <item quantity="other">%1$d kwezi-%2$d iinqopho zomsindo</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Faka okungenani inqopho yomsindo e-%d.</item>
+        <item quantity="other">Faka okungenani iinqopho zomsindo ezi-%d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Bekube ngu-%1$s ngenqopho</string>
+    <string name="capture_audio_clip">Inqopho %1$d, %2$s</string>
+    <string name="capture_audio_play">Dlala</string>
+    <string name="capture_audio_stop_playback">Jamisa</string>
+    <string name="capture_audio_record">Rekhoda</string>
+    <string name="capture_audio_choose">Khetha amafayela womsindo</string>
+    <string name="capture_audio_recording">Kuyarekhodwa %1$s</string>
+    <string name="capture_audio_stop_recording">Jamisa</string>
+    <string name="capture_media_processing">Kuyasetjenzwa…</string>
+    <string name="capture_microphone_title">Imakrofoni</string>
+    <string name="capture_microphone_explanation">Bona irekhode iinqopho zomsindo, le-app itlhoga ukufikelela imakrofoni. Irekhoda kwaphela nawurekhoda inqopho, begodu igcina iinqopho kilesi isisetjenziswa.</string>
+    <string name="capture_microphone_continue">Ragela phambili</string>
+    <string name="capture_microphone_off">Ukufikelela imakrofoni kuvaliwe kile-app, ngalokho ayikwazi ukurekhoda. Ungakuvula kumasethingi we-app, namkha ufake amafayela womsindo.</string>
+    <string name="capture_microphone_settings">Vula amasethingi</string>
+    <string name="capture_scan_take_picture">Thatha isithombe</string>
+    <string name="capture_scan_choose_picture">Khetha isithombe</string>
+    <string name="capture_scan_not_found">Akukho code etholakeleko esithombeni. Qala amathiphu begodu ulinge godu.</string>
+    <string name="capture_scan_several">Isithombe sitjengisa ama-code amanengi. Thatha isithombe se-code yinye kwaphela.</string>
+    <string name="capture_scan_unreadable">Isithombe lesi angekhe sifundwe.</string>
+    <string name="capture_photo_limit">Irekhodi selinezithombe ezinengi kunazo zoke ezivumelekileko.</string>
+    <string name="capture_photo_unreadable">Isithombe lesi angekhe sisetjenziswe.</string>
+    <string name="capture_audio_limit">Irekhodi selineenqopho zomsindo ezinengi kunazo zoke ezivumelekileko.</string>
+    <string name="capture_audio_too_long">Inqopho yomsindo le yinde khulu.</string>
+    <string name="capture_audio_unreadable">Ifayela lomsindo leli angekhe lisetjenziswe.</string>
+    <string name="capture_audio_recording_failed">Ukurekhoda akukwazanga ukuthoma. Linga godu.</string>
+    <string name="capture_audio_playback_failed">Inqopho yomsindo le angekhe idlalwe.</string>
+</resources>

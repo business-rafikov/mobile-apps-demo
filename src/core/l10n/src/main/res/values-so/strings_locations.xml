@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Weli goob ma jirto</string>
+    <string name="locations_no_match">Ma jirto goob ku habboon shaandhadaada.</string>
+    <string name="locations_new_title">Goob cusub</string>
+    <string name="locations_coordinates_label">Isku-duwayaal</string>
+    <string name="locations_coordinates_get">Hel isku-duwayaasha</string>
+    <string name="locations_latitude">Loolka</string>
+    <string name="locations_longitude">Dhigaha</string>
+    <string name="locations_accuracy">Saxnaanta</string>
+    <string name="locations_accuracy_meters">Saxnaanta (m)</string>
+    <string name="locations_measured">Waqtiga cabbirka</string>
+    <string name="locations_coordinates_explanation">App-ku wuxuu akhriyaa goobta qalabkan ilaa 30 ilbiriqsi wuxuuna keydiyaa natiijada ugu saxsan.</string>
+    <string name="locations_precise">Sax ah</string>
+    <string name="locations_approximate">Qiyaas</string>
+    <string name="locations_failed">Goobta lama ogaan karin.</string>
+    <string name="locations_off">Goobtu way ka dansan tahay qalabkan.</string>
+    <string name="locations_permission_off">App-ku ma isticmaali karo goobta qalabkan. Waxaad u oggolaan kartaa dejinta.</string>
+    <string name="locations_item_choose">Dooro goobo</string>
+</resources>

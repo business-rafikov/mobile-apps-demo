@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">格式</string>
+    <string name="export_file_summary">摘要</string>
+    <string name="export_file_created">创建时间</string>
+    <string name="export_count">记录：%1$d</string>
+    <string name="export_format_xlsx">电子表格（XLSX）</string>
+    <string name="export_format_csv">简单表格（CSV）</string>
+    <string name="export_format_txt">可读文本（TXT）</string>
+    <string name="export_include_photos">包含照片</string>
+    <string name="export_include_audio">包含音频片段</string>
+    <string name="export_state_protected">文件将受密码保护。</string>
+    <string name="export_state_unprotected">文件不会受到保护。任何拿到文件的人都能读取，包括消息或电子邮件服务商。</string>
+    <string name="export_password_label">密码</string>
+    <string name="export_password_show">显示密码</string>
+    <string name="export_password_hide">隐藏密码</string>
+    <string name="export_password_generate">生成密码</string>
+    <string name="export_password_too_short">至少使用 %1$d 个字符。</string>
+    <string name="export_password_weak">弱密码</string>
+    <string name="export_password_medium">中等密码</string>
+    <string name="export_password_strong">强密码</string>
+    <string name="export_password_guidance">请通过与文件不同的渠道发送密码。收件人需要能打开 AES 加密 ZIP 文件的程序，例如 7-Zip、WinRAR 或 Keka。</string>
+    <string name="export_notice_title">导出之前</string>
+    <string name="export_notice_body">• 文件将脱离本应用的保护。\n• 由谁接收以及如何发送由您负责。\n• 通过即时通讯或电子邮件发送的个人数据可能受数据保护法约束。</string>
+    <string name="export_notice_hide">不再显示</string>
+    <string name="export_create">创建文件</string>
+    <string name="export_phase_preparing">正在准备…</string>
+    <string name="export_phase_records">正在写入记录…</string>
+    <string name="export_phase_attachments">正在添加照片和音频片段…</string>
+    <string name="export_phase_finishing">正在完成…</string>
+    <string name="export_failed">无法创建文件。请重试。</string>
+    <string name="export_storage_full">可用空间不足。请至少释放 %1$s 后重试。</string>
+    <string name="export_ready">文件已就绪。</string>
+    <string name="export_ready_details">%1$s，%2$s</string>
+</resources>

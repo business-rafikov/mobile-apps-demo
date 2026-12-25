@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Tlhopha puo ya gago</string>
+    <string name="onboarding_continue">Tswelela</string>
+    <string name="onboarding_adult_title">A o dingwaga di le 18 kgotsa go feta?</string>
+    <string name="onboarding_adult_body">App e ke ya bagolo fela. Tsweetswee netefatsa gore o dingwaga di le 18 kgotsa go feta.</string>
+    <string name="onboarding_adult_yes">Ee, ke dingwaga di le 18+</string>
+    <string name="onboarding_adult_no">Nnyaa</string>
+    <string name="onboarding_not_adult_title">Bagolo fela</string>
+    <string name="onboarding_not_adult_body">O tshwanetse go nna dingwaga di le 18 kgotsa go feta go dirisa app e.</string>
+    <string name="onboarding_close_app">Tswala app</string>
+    <string name="onboarding_terms_title">Melawana le sephiri</string>
+    <string name="onboarding_terms_body">Tsweetswee bula mme o bale tokomane nngwe le nngwe fa tlase. Ka go tobetsa Amogela, o dumalana le Melawana ya Tiriso mme o netefatsa gore o badile Pholisi ya Sephiri.</string>
+    <string name="onboarding_terms_updated_title">Melawana e e ntšhafaditsweng</string>
+    <string name="onboarding_terms_updated_body">Ditokomane tsa rona tsa semolao di fetogile. Tsweetswee bula mme o bale tokomane nngwe le nngwe fa tlase, morago o tobetse Amogela go tswelela go dirisa app.</string>
+    <string name="onboarding_terms_opened">E butswe</string>
+    <string name="onboarding_terms_not_opened">Ga e ise e bulwe</string>
+    <string name="onboarding_terms_open_hint">Bula tokomane nngwe le nngwe gore Amogela e dire.</string>
+    <string name="onboarding_terms_accept">Amogela</string>
+    <string name="onboarding_encryption_title">Data ya gago le go fitlha</string>
+    <string name="onboarding_encryption_body">Ka tlwaelo, data ya gago e bolokwa e sa fitlhwa mo sedirisiweng se. Fa o batla go fitlha, go bule pele o tsenya data e e botlhokwa: data e e kileng ya bolokwa e sa fitlhwa ga e kgone go phimolwa ka botlalo mo polokelong ya sedirisiwa morago.</string>
+    <string name="onboarding_encryption_turn_on">Bula go fitlha</string>
+    <string name="onboarding_encryption_not_now">E seng jaanong</string>
+    <string name="onboarding_region_title">Naga le madi</string>
+    <string name="onboarding_region_body">Naga ya gago e laola ka fa dinomoro, matlha le dinomoro tsa mogala di bontshiwang ka teng. Madi a dirisiwa mo ditlhwatlhweng tsotlhe tsa madi mo app.</string>
+    <string name="onboarding_region_country_label">Naga kgotsa lefelo</string>
+    <string name="onboarding_region_currency_choose">Tlhopha madi</string>
+</resources>

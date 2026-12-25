@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Somo QR</string>
+    <string name="capture_qr_tips_body">QR isomo e gimani koa e picha mari. Mondo iyud gik maber:\n• Gol picha mar QR achiel kende. Ka picha nyiso QR mang\'eny mopogore, onge ma isomo.\n• Ket QR duto e picha, kaachiel gi tok marieny molwore.\n• Ne ni QR ler, nigi ler moromo, ok en matin ahinya kendo ne ogol picha koa nyim.\n• Kwer rieny mar ler, kuonde mopodho kod kuonde mobam.\nNitie QR moko ma ok nyal somo: mokethore kata mochwe ahinya (logo madongo, rangi ma ok opogore), kinde matindo kaka Micro QR gi QR ma bor, QR mopogi e code mang\'eny moriwore, kod kinde mamoko mag barcode.</string>
+    <string name="capture_barcode_tips_title">Somo barcode</string>
+    <string name="capture_barcode_tips_body">Barcode isomo e gimani koa e picha mari. Mondo iyud gik maber:\n• Gol picha mar barcode achiel kende. Ka picha nyiso barcode mang\'eny mopogore, onge ma isomo.\n• Ket barcode duto e picha, kaachiel gi tok marieny e tuke ariyo.\n• Mak kamera tir kendo isudi machiegni mondo laini opong bath mar ber mar picha, kendo ne ni gin ler.\n• Kwer rieny mar ler kod kuonde mobam.\nNitie barcode moko ma ok nyal somo: mokethore, mongʼad kata matin ahinya, barcode moket ewi wadgi, kod code mag 2D kaka QR.</string>
+    <string name="capture_action_save">Kan</string>
+    <string name="capture_saved">Ndiko osekan</string>
+    <string name="capture_save_failed">Ndiko ok onyal kan. Tem kendo.</string>
+    <string name="capture_unsaved_title">Wit gik mosekete?</string>
+    <string name="capture_unsaved_body">Ndiko ni pod ok okan. Ka iwuok sani, gik ma iseketo biro lal.</string>
+    <string name="capture_unsaved_discard">Wit</string>
+    <string name="capture_unsaved_keep">Dhi nyime gi loso</string>
+    <string name="capture_draft_resume_text">In gi ndiko ma pod ok okan chakre %1$s.</string>
+    <string name="capture_draft_resume_changes_text">In gi lokruok ma pod ok okan chakre %1$s.</string>
+    <string name="capture_draft_resume">Dhi nyime</string>
+    <string name="capture_draft_discard">Wite</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d kuom picha %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Med picha %d kata mohingo.</item>
+    </plurals>
+    <string name="capture_photo_take">Gol picha</string>
+    <string name="capture_photo_choose">Yier picha</string>
+    <string name="capture_photo_description">Picha %1$d</string>
+    <string name="capture_attachment_earlier">Mokwongo</string>
+    <string name="capture_attachment_later">Bang\'e</string>
+    <string name="capture_attachment_remove">Gole</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d kuom twak %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Med twak %d kata mohingo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Nyaka %1$s e twak ka twak</string>
+    <string name="capture_audio_clip">Twak %1$d, %2$s</string>
+    <string name="capture_audio_play">Wer</string>
+    <string name="capture_audio_stop_playback">Chung\'</string>
+    <string name="capture_audio_record">Kan dwol</string>
+    <string name="capture_audio_choose">Yier fail mag dwol</string>
+    <string name="capture_audio_recording">Kano dwol %1$s</string>
+    <string name="capture_audio_stop_recording">Chung\'</string>
+    <string name="capture_media_processing">Tiyo…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Mondo okan twak mag dwol, app ni dwaro yo mar tiyo gi mikrofon. Okano mana ka ikano twak, kendo okano twak e gimani.</string>
+    <string name="capture_microphone_continue">Dhi nyime</string>
+    <string name="capture_microphone_off">Yo mar mikrofon olor ne app ni, omiyo ok onyal kano. Inyalo yawe e settings mar app, kata imed fail mag dwol.</string>
+    <string name="capture_microphone_settings">Yaw settings</string>
+    <string name="capture_scan_take_picture">Gol picha</string>
+    <string name="capture_scan_choose_picture">Yier picha</string>
+    <string name="capture_scan_not_found">Onge code moyudi e picha. Ne puonj kendo item kendo.</string>
+    <string name="capture_scan_several">Picha nyiso code mang\'eny. Gol picha mar code achiel kende.</string>
+    <string name="capture_scan_unreadable">Picha ni ok nyal somo.</string>
+    <string name="capture_photo_limit">Ndiko oseyudo picha mang\'eny moyiene.</string>
+    <string name="capture_photo_unreadable">Picha ni ok nyal ti.</string>
+    <string name="capture_audio_limit">Ndiko oseyudo twak mag dwol mang\'eny moyiene.</string>
+    <string name="capture_audio_too_long">Twak mar dwol ni bor ahinya.</string>
+    <string name="capture_audio_unreadable">Fail mar dwol ni ok nyal ti.</string>
+    <string name="capture_audio_recording_failed">Kano ok onyal chakore. Tem kendo.</string>
+    <string name="capture_audio_playback_failed">Twak mar dwol ni ok nyal wer.</string>
+</resources>

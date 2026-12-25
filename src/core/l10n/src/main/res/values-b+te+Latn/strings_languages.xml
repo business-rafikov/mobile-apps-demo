@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Telugu (Latin)</string>
+    <string name="languages_group_africa_european">Offrikaa – yooropiyan bhaashalu</string>
+    <string name="languages_group_europe">Yooropu</string>
+    <string name="languages_group_africa_indigenous">Offrikaa – sthaanika bhaashalu</string>
+    <string name="languages_group_central_asia">Madhya aasiyaa</string>
+    <string name="languages_group_east_asia">Toorpu aasiyaa</string>
+    <string name="languages_group_south_asia">Bhaaratadeshan, paakistaan mariyu porugu deshaalu</string>
+    <string name="languages_group_latin_america">Laatin amerikaa</string>
+    <string name="languages_group_middle_east">Madhya praachyam</string>
+    <string name="languages_group_southeast_asia">Aagneya aasiyaa</string>
+    <string name="languages_country_section">%1$s bhaashalu</string>
+    <string name="languages_country_section_unknown">Suchinchina bhaashalu</string>
+</resources>

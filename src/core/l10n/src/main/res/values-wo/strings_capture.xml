@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Jàng QR</string>
+    <string name="capture_qr_tips_body">QR bi dañu koy jàng ci masin bii ci sa nataal. Ngir am njureef bu baax:\n• Jël nataalu benn QR rekk. Bu nataal bi amee ay QR yu bare yu wuute, duñu jàng benn.\n• Def QR bi yépp ci nataal bi, ak wetu leer bi ko wër.\n• Seet ne QR bi dafa leer, am na leer bu doy, du tuuti lool, te jël nañu ko ci kanam.\n• Moytul leer buy dellu, ñaxal ak bérab yu lank.\nAm na QR yu ñu manul jàng: yu yàqu walla yu ñu taaral lool (logo bu mag, wuute melo bu tuuti), xeet yu ndaw ni Micro QR ak QR bu rectangle, QR yu ñu xàjjale ci ay pàcc yu bare yu jokkoo, ak yeneen barcode.</string>
+    <string name="capture_barcode_tips_title">Jàng barcode</string>
+    <string name="capture_barcode_tips_body">Barcode bi dañu koy jàng ci masin bii ci sa nataal. Ngir am njureef bu baax:\n• Jël nataalu benn barcode rekk. Bu nataal bi amee ay barcode yu bare yu wuute, duñu jàng benn.\n• Def barcode bi yépp ci nataal bi, ak bérab yu leer yi ci ñaari cat yi.\n• Jàppal kamera bi mu jub te jege ba rëdd yi feesal li ëpp ci yaatuwaayu nataal bi, te nu leer.\n• Moytul leer buy dellu ak bérab yu lank.\nAm na barcode yu ñu manul jàng: yu yàqu, yu ñu dagg walla yu tuuti lool, barcode yu ñu tegale, ak kood 2D yu mel ni QR.</string>
+    <string name="capture_action_save">Denc</string>
+    <string name="capture_saved">Bind bi denc nañu ko</string>
+    <string name="capture_save_failed">Manuñu denc bind bi. Jéemaatal.</string>
+    <string name="capture_unsaved_title">Bàyyi li nga dugal?</string>
+    <string name="capture_unsaved_body">Bind bii dencuñu ko ba leegi. Bu nga génnee leegi, li nga dugal dina réer.</string>
+    <string name="capture_unsaved_discard">Bàyyi</string>
+    <string name="capture_unsaved_keep">Wéy ci soppi</string>
+    <string name="capture_draft_resume_text">Am nga bind bu ñu dencul dale ko %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Am nga ay coppite yu ñu dencul dale ko %1$s.</string>
+    <string name="capture_draft_resume">Wéy</string>
+    <string name="capture_draft_discard">Bàyyi ko</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Nataal %1$d ci %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Yokkal lu tollu ci %d nataal.</item>
+    </plurals>
+    <string name="capture_photo_take">Jël nataal</string>
+    <string name="capture_photo_choose">Tànn ay nataal</string>
+    <string name="capture_photo_description">Nataal %1$d</string>
+    <string name="capture_attachment_earlier">Kanam</string>
+    <string name="capture_attachment_later">Ginnaaw</string>
+    <string name="capture_attachment_remove">Dindi</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Baat %1$d ci %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Yokkal lu tollu ci %d baat.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ba %1$s ci baat bu nekk</string>
+    <string name="capture_audio_clip">Baat %1$d, %2$s</string>
+    <string name="capture_audio_play">Déglu</string>
+    <string name="capture_audio_stop_playback">Taxawal</string>
+    <string name="capture_audio_record">Rëkkoo</string>
+    <string name="capture_audio_choose">Tànn ay fiise baat</string>
+    <string name="capture_audio_recording">Mi ngi rëkkoo %1$s</string>
+    <string name="capture_audio_stop_recording">Taxawal</string>
+    <string name="capture_media_processing">Mi ngi liggéey…</string>
+    <string name="capture_microphone_title">Mikoro</string>
+    <string name="capture_microphone_explanation">Ngir rëkkoo ay baat, aplikaasiyoŋ bii soxla na mikoro bi. Day rëkkoo rekk bu ngay rëkkoo baat, te day denc baat yi ci masin bii.</string>
+    <string name="capture_microphone_continue">Wéy</string>
+    <string name="capture_microphone_off">Mikoro bi dañu ko tëj ci aplikaasiyoŋ bii, kon manul rëkkoo. Man nga ko ubbi ci tànneefi aplikaasiyoŋ bi, walla nga yokk ay fiise baat.</string>
+    <string name="capture_microphone_settings">Ubbi tànneef yi</string>
+    <string name="capture_scan_take_picture">Jël nataal</string>
+    <string name="capture_scan_choose_picture">Tànn nataal</string>
+    <string name="capture_scan_not_found">Gisuñu benn kood ci nataal bi. Xoolal digle yi te jéemaat.</string>
+    <string name="capture_scan_several">Nataal bi am na ay kood yu bare. Jël nataalu benn kood rekk.</string>
+    <string name="capture_scan_unreadable">Manuñu jàng nataal bii.</string>
+    <string name="capture_photo_limit">Bind bi am na fi nataal yi gën a bare yu ñu may.</string>
+    <string name="capture_photo_unreadable">Manuñu jëfandikoo nataal bii.</string>
+    <string name="capture_audio_limit">Bind bi am na fi baat yi gën a bare yu ñu may.</string>
+    <string name="capture_audio_too_long">Baat bii dafa gudd lool.</string>
+    <string name="capture_audio_unreadable">Manuñu jëfandikoo fiise baat bii.</string>
+    <string name="capture_audio_recording_failed">Rëkkoo gi manul a tàmbali. Jéemaatal.</string>
+    <string name="capture_audio_playback_failed">Manuñu déglu baat bii.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Gumawa ng backup</string>
+    <string name="data_backup_content">Nasa backup ang lahat ng iyong tala, larawan at audio clip, pero hindi ang settings.</string>
+    <string name="data_operation_running">May iba pang gawaing tumatakbo. Hintaying matapos ito.</string>
+    <string name="data_restore">I-restore mula sa backup</string>
+    <string name="data_restore_choose">Pumili ng backup file</string>
+    <string name="data_restore_wrong_password">Maling password</string>
+    <string name="data_restore_not_backup">Sira ang file na ito o hindi ito backup ng app na ito.</string>
+    <string name="data_restore_newer">Ginawa ang backup na ito sa mas bagong bersyon ng app. I-update muna ang app.</string>
+    <string name="data_restore_merge">Idagdag sa kasalukuyang data</string>
+    <string name="data_restore_merge_text">Kung nasa pareho ang isang tala, ang huling binagong bersyon ang pananatilihin.</string>
+    <string name="data_restore_replace">Palitan ang kasalukuyang data</string>
+    <string name="data_restore_replace_text">Buburahin muna ang lahat ng data na nasa app ngayon.</string>
+    <string name="data_restore_done">Na-restore na ang backup.</string>
+    <string name="data_restore_links">Mga contact na hindi na naka-link sa contact ng telepono: %1$d</string>
+    <string name="data_retention_keep">Itago ang mga tala nang</string>
+    <string name="data_retention_forever">Habambuhay</string>
+    <string name="data_retention_custom">Sariling bilang ng araw</string>
+    <string name="data_retention_interval">I-delete ang mga lumang tala</string>
+    <string name="data_interval_daily">Araw-araw</string>
+    <string name="data_interval_weekly">Linggo-linggo</string>
+    <string name="data_interval_biweekly">Tuwing 2 linggo</string>
+    <string name="data_interval_monthly">Buwan-buwan (30 araw)</string>
+    <string name="data_retention_tasks">I-delete ang mga lumang gawain</string>
+    <string name="data_retention_count">Mga talang ide-delete ngayon: %1$s</string>
+    <string name="data_retention_count_tasks">Mga gawaing ide-delete ngayon: %1$s</string>
+    <string name="data_retention_notice">Sa maraming bansa, hinihingi ng mga batas sa buwis at accounting na itago ang mga tala ng negosyo nang ilang taon. Kayo ang responsable sa pagsunod sa mga ito.</string>
+    <string name="data_reminder">Paalala sa backup</string>
+    <string name="data_reminder_off">Naka-off</string>
+    <string name="data_reminder_text">Matagal nang walang ginawang backup. Kung mawala o masira ang device na ito, mawawala rin ang inyong data.</string>
+    <string name="data_delete_all">I-delete ang lahat ng data</string>
+    <string name="data_delete_all_text">Ide-delete sa device na ito ang lahat ng data at setting ng app na ito. Mananatili ang mga file na na-save o naipadala ninyo.</string>
+    <string name="data_storage_alert">Halos puno na ang storage: %1$s ang bakante. Sa kasalukuyang bilis, maaari itong maubos sa lalong madaling panahon. Magbakante ng espasyo, o gumawa ng backup at burahin ang mga lumang tala o paikliin ang “%2$s”.</string>
+    <string name="data_storage_settings">Settings ng storage</string>
+    <string name="data_settings_open">Settings ng data</string>
+    <string name="data_storage_close">Isara</string>
+    <string name="data_damaged">Nasira ang data ng app na ito. Walang na-delete.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अजून नोंदी नात</string>
+    <string name="records_empty_body_add">तुमी जोडिल्ल्यो नोंदी हांगा दिसतल्यो.</string>
+    <string name="records_load_failed">नोंदी लोड जावंक नात.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">खंयचोय</string>
+    <string name="records_no_match">तुमच्या सोदाक वा फिल्टरांक जुळपी खंयचीच नोंद ना.</string>
+    <string name="records_clear_search_and_filters">सोद आनी फिल्टर पुसून उडय</string>
+    <string name="records_delete_title">ही नोंद पुसून उडोवची?</string>
+    <string name="records_delete_body">हिचे फोटो, ऑडियो क्लिप, लिंक आनी सांबाळूंक नाशिल्ले बदलूय पुसून उडयतले. हें परत करूंक मेळना.</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">वेंचिल्ल्यो नोंदी पुसून उडोवच्यो?</string>
+    <string name="records_delete_many_body">तांचे फोटो, ऑडियो क्लिप, लिंक आनी सांबाळूंक नाशिल्ले बदलूय पुसून उडयतले. हें परत करूंक मेळना.</string>
+    <string name="records_selected_count">वेंचिल्ल्यो: %1$d</string>
+    <string name="records_select_all">सगळें वेंचात</string>
+    <string name="records_delete_failed">पुसून उडोवंक जमलें ना. परत यत्न करात.</string>
+    <string name="records_missing">ही नोंद आतां ना.</string>
+    <string name="records_item_none">नोंदी नात</string>
+    <string name="records_item_choose">नोंदी वेंचात</string>
+    <string name="records_filter_more">आनीक फिल्टर</string>
+    <string name="records_filter_form_body">तुमी वापरतात त्या दरेक गटांत उण्यांत उणी एक निवड जुळटा अशो नोंदी दाखयता. वर्गांत ताचे उपवर्ग आसपावतात.</string>
+    <string name="records_filter_task_types">कामाचे प्रकार</string>
+    <string name="records_filter_apply">नोंदी दाखयात</string>
+</resources>

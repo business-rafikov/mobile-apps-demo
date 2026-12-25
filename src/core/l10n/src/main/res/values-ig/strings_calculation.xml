@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Nkewa site na efu</string>
+    <string name="calculation_error_overflow">Nọmba ahụ buru oke ibu</string>
+    <string name="calculation_error_invalid_input">Ihe etinyere ezighi ezi</string>
+    <string name="calculation_verify_results">Nyochaa rịzọlt ndị a tupu iji ya mee ihe gọọmentị.</string>
+</resources>

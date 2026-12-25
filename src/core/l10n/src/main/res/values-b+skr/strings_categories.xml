@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">اڄݨ کوئی قسم کائنی</string>
+    <string name="categories_empty_body">تہاݙیاں جوڑیاں قسماں اتھ ݙسسن۔ ہر قسم دیاں نکیاں قسماں تھی سڳدیاں ہن۔</string>
+    <string name="categories_no_match">تہاݙی ڳول نال کوئی قسم نہیں ملدی۔</string>
+    <string name="categories_new_title">نویں قسم</string>
+    <string name="categories_name_label">ناں</string>
+    <string name="categories_parent_label">وݙی قسم</string>
+    <string name="categories_parent_none">کوئی نہیں (سب توں اُتے)</string>
+    <string name="categories_parent_locked">ایں قسم دیاں نکیاں قسماں ہن، ایں کیتے ایہ سب توں اُتے راہندی ہے۔</string>
+    <string name="categories_unsaved_body">ایں قسم وچ تہاݙیاں تبدیلیاں اڄݨ محفوظ نہیں تھیاں۔ جے ہُݨ ٹُر ڳئے تاں ایہ گم تھی ویسن۔</string>
+    <string name="categories_save_failed">قسم محفوظ نہیں تھی سڳی۔ ولا کوشش کرو۔</string>
+    <string name="categories_missing">ایہ قسم ہُݨ کائنی۔</string>
+    <string name="categories_delete_title">ایہ قسم مٹاوݨی ہے؟</string>
+    <string name="categories_delete_body">ایندیاں نکیاں قسماں وی مٹ ویسن۔ ریکارڈ رہسن؛ اُنہاں کنوں بس ایہ قسماں ہٹ ویسن۔ ایکوں واپس نہیں کیتا ونڄ سڳدا۔</string>
+    <string name="categories_delete_subcategories">نکیاں قسماں: %1$d</string>
+    <string name="categories_delete_items">جُڑے ہوئے ریکارڈ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">کوئی قسم کائنی</string>
+    <string name="categories_item_choose">قسماں چݨو</string>
+</resources>

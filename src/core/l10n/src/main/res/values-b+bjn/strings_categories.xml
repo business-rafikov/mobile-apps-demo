@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Balum ada kategori</string>
+    <string name="categories_empty_body">Kategori nang pian tambahakan muncul di sini. Satiap kategori kawa baisi subkategori.</string>
+    <string name="categories_no_match">Kadada kategori nang cocok lawan panggaian pian.</string>
+    <string name="categories_new_title">Kategori hanyar</string>
+    <string name="categories_name_label">Ngaran</string>
+    <string name="categories_parent_label">Kategori induk</string>
+    <string name="categories_parent_none">Kadada (tingkat paling atas)</string>
+    <string name="categories_parent_locked">Kategori ini baisi subkategori, jadi tatap di tingkat paling atas.</string>
+    <string name="categories_unsaved_body">Parubahan pian di kategori ini balum disimpan. Amun pian kaluar wayahini, parubahan hilang.</string>
+    <string name="categories_save_failed">Kategori kada kawa disimpan. Cuba pulang.</string>
+    <string name="categories_missing">Kategori ini sudah kada ada lagi.</string>
+    <string name="categories_delete_title">Hapus kategori ini?</string>
+    <string name="categories_delete_body">Subkategorinya jua tahapus. Catatan tatap ada; cuma kahilangan kategori ini haja. Ini kada kawa dibatalakan.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Catatan nang tahubung: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kadada kategori</string>
+    <string name="categories_item_choose">Pilih kategori</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilih bahasa pian</string>
+    <string name="onboarding_continue">Tarusakan</string>
+    <string name="onboarding_adult_title">Umur pian 18 tahun atau labih?</string>
+    <string name="onboarding_adult_body">Aplikasi ini gasan urang dewasa haja. Tolong pastiakan umur pian 18 tahun atau labih.</string>
+    <string name="onboarding_adult_yes">Inggih, umur ulun 18 atau labih</string>
+    <string name="onboarding_adult_no">Kada</string>
+    <string name="onboarding_not_adult_title">Gasan urang dewasa haja</string>
+    <string name="onboarding_not_adult_body">Umur pian harus 18 tahun atau labih gasan mamakai aplikasi ini.</string>
+    <string name="onboarding_close_app">Tutup aplikasi</string>
+    <string name="onboarding_terms_title">Katantuan wan privasi</string>
+    <string name="onboarding_terms_body">Tolong bukak wan baca satiap dokumen di bawah. Lawan manikin Tarima, pian satuju lawan Katantuan Pamakaian wan mangaku sudah mambaca Kabijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Katantuan hanyar</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukum kami sudah baubah. Tolong bukak wan baca satiap dokumen di bawah, imbah itu tikin Tarima gasan tarus mamakai aplikasi.</string>
+    <string name="onboarding_terms_opened">Sudah dibukak</string>
+    <string name="onboarding_terms_not_opened">Balum dibukak</string>
+    <string name="onboarding_terms_open_hint">Bukak satiap dokumen supaya Tarima kawa ditikin.</string>
+    <string name="onboarding_terms_accept">Tarima</string>
+    <string name="onboarding_encryption_title">Data pian wan enkripsi</string>
+    <string name="onboarding_encryption_body">Sacara bawaan, data pian disimpan kada tainkripsi di parangkat ini. Amun pian handak enkripsi, hidupakan sabalum mamasukakan data sansitif: data nang suah disimpan kada tainkripsi kada kawa dihapus lawan pasti matan panyimpanan parangkat kaina.</string>
+    <string name="onboarding_encryption_turn_on">Hidupakan enkripsi</string>
+    <string name="onboarding_encryption_not_now">Kada wayahini</string>
+    <string name="onboarding_region_title">Nagara wan mata duit</string>
+    <string name="onboarding_region_body">Nagara pian manantuakan kayapa angka, tanggal, wan numur talipon ditampaiakan. Mata duit dipakai gasan samunyaan jumlah di aplikasi.</string>
+    <string name="onboarding_region_country_label">Nagara atawa wilayah</string>
+    <string name="onboarding_region_currency_choose">Pilih mata duit</string>
+</resources>

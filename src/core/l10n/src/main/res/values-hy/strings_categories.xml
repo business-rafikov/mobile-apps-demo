@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Դեռ կատեգորիաներ չկան</string>
+    <string name="categories_empty_body">Ձեր ավելացրած կատեգորիաները կհայտնվեն այստեղ։ Յուրաքանչյուր կատեգորիա կարող է ունենալ ենթակատեգորիաներ։</string>
+    <string name="categories_no_match">Ձեր որոնմանը համապատասխանող կատեգորիա չկա։</string>
+    <string name="categories_new_title">Նոր կատեգորիա</string>
+    <string name="categories_name_label">Անվանում</string>
+    <string name="categories_parent_label">Ծնող կատեգորիա</string>
+    <string name="categories_parent_none">Ոչ մեկը (վերին մակարդակ)</string>
+    <string name="categories_parent_locked">Այս կատեգորիան ունի ենթակատեգորիաներ, ուստի մնում է վերին մակարդակում։</string>
+    <string name="categories_unsaved_body">Այս կատեգորիայի ձեր փոփոխությունները դեռ պահված չեն։ Եթե հիմա դուրս գաք, դրանք կկորչեն։</string>
+    <string name="categories_save_failed">Չհաջողվեց պահել կատեգորիան։ Կրկին փորձեք։</string>
+    <string name="categories_missing">Այս կատեգորիան այլևս գոյություն չունի։</string>
+    <string name="categories_delete_title">Ջնջե՞լ այս կատեգորիան։</string>
+    <string name="categories_delete_body">Կջնջվեն նաև դրա ենթակատեգորիաները։ Գրառումները կմնան՝ կկորցնեն միայն այս կատեգորիաները։ Այս գործողությունը հնարավոր չէ հետարկել։</string>
+    <string name="categories_delete_subcategories">Ենթակատեգորիաներ՝ %1$d</string>
+    <string name="categories_delete_items">Կապված գրառումներ՝ %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Կատեգորիաներ չկան</string>
+    <string name="categories_item_choose">Ընտրել կատեգորիաներ</string>
+</resources>

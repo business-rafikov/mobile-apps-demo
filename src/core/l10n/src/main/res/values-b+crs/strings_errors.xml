@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Memwar aparey i ranpli. Fer en pe lplas e esey ankor.</string>
+    <string name="errors_save_failed">Pa\'n kapab sov. Esey ankor.</string>
+    <string name="errors_settings_unreadable">Pa kapab lir bann paramet. Esey ankor.</string>
+    <string name="errors_settings_reset">Bann paramet ti andomaze e in ganny reinisyalize. Verifye zot.</string>
+</resources>

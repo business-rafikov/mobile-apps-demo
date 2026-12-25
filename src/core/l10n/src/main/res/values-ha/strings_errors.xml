@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ma\'ajiyar na\'urar ta cika. Ka ɗan share wuri sannan ka sake gwadawa.</string>
+    <string name="errors_save_failed">Ba a iya ajiyewa ba. Sake gwadawa.</string>
+    <string name="errors_settings_unreadable">Ba a iya karanta saituna ba. Sake gwadawa.</string>
+    <string name="errors_settings_reset">Saituna sun lalace kuma an sake saita su. Duba su.</string>
+</resources>

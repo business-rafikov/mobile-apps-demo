@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ދިވެހި</string>
+    <string name="languages_group_africa_european">އެފްރިކާ – ޔޫރަޕުގެ ބަސްތައް</string>
+    <string name="languages_group_europe">ޔޫރަޕު</string>
+    <string name="languages_group_africa_indigenous">އެފްރިކާ – ދިރިއުޅުންތެރިންގެ ބަސްތައް</string>
+    <string name="languages_group_central_asia">މެދު އޭޝިއާ</string>
+    <string name="languages_group_east_asia">އިރުމަތީ އޭޝިއާ</string>
+    <string name="languages_group_south_asia">އިންޑިއާ، ޕާކިސްތާނާއި އަވަށްޓެރި ޤައުމުތައް</string>
+    <string name="languages_group_latin_america">ލެޓިން އެމެރިކާ</string>
+    <string name="languages_group_middle_east">މެދުއިރުމަތި</string>
+    <string name="languages_group_southeast_asia">ދެކުނު އިރުމަތީ އޭޝިއާ</string>
+    <string name="languages_country_section">%1$s ގެ ބަސްތައް</string>
+    <string name="languages_country_section_unknown">ހުށަހަޅާ ބަސްތައް</string>
+</resources>

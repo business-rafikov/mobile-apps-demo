@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">التنسيق</string>
+    <string name="export_file_summary">الملخص</string>
+    <string name="export_file_created">تاريخ الإنشاء</string>
+    <string name="export_count">السجلات: %1$d</string>
+    <string name="export_format_xlsx">جدول بيانات (XLSX)</string>
+    <string name="export_format_csv">جدول بسيط (CSV)</string>
+    <string name="export_format_txt">نص للقراءة (TXT)</string>
+    <string name="export_include_photos">تضمين الصور</string>
+    <string name="export_include_audio">تضمين المقاطع الصوتية</string>
+    <string name="export_state_protected">ستكون الملفات محمية بكلمة مرور.</string>
+    <string name="export_state_unprotected">لن تكون الملفات محمية. يمكن لأي شخص يحصل على الملف قراءته، بما في ذلك خدمة المراسلة أو البريد الإلكتروني.</string>
+    <string name="export_password_label">كلمة المرور</string>
+    <string name="export_password_show">إظهار كلمة المرور</string>
+    <string name="export_password_hide">إخفاء كلمة المرور</string>
+    <string name="export_password_generate">إنشاء كلمة مرور</string>
+    <string name="export_password_too_short">استخدم %1$d أحرف على الأقل.</string>
+    <string name="export_password_weak">كلمة مرور ضعيفة</string>
+    <string name="export_password_medium">كلمة مرور متوسطة</string>
+    <string name="export_password_strong">كلمة مرور قوية</string>
+    <string name="export_password_guidance">أرسل كلمة المرور عبر قناة مختلفة عن قناة الملف. يحتاج المستلم إلى برنامج يفتح ملفات ZIP المشفرة بـ AES، مثل 7-Zip أو WinRAR أو Keka.</string>
+    <string name="export_notice_title">قبل التصدير</string>
+    <string name="export_notice_body">• يخرج الملف من حماية هذا التطبيق.\n• أنت مسؤول عمن يستلمه وعن طريقة إرساله.\n• قد تخضع البيانات الشخصية المرسلة عبر تطبيقات المراسلة أو البريد الإلكتروني لقانون حماية البيانات.</string>
+    <string name="export_notice_hide">عدم الإظهار مرة أخرى</string>
+    <string name="export_create">إنشاء ملف</string>
+    <string name="export_phase_preparing">جارٍ التحضير…</string>
+    <string name="export_phase_records">جارٍ كتابة السجلات…</string>
+    <string name="export_phase_attachments">جارٍ إضافة الصور والمقاطع الصوتية…</string>
+    <string name="export_phase_finishing">جارٍ الإنهاء…</string>
+    <string name="export_failed">تعذر إنشاء الملف. حاول مرة أخرى.</string>
+    <string name="export_storage_full">لا توجد مساحة كافية. أفرغ %1$s على الأقل وحاول مرة أخرى.</string>
+    <string name="export_ready">الملف جاهز.</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

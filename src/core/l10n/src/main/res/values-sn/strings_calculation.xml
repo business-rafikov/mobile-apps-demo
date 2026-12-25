@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kupatsanura nezero</string>
+    <string name="calculation_error_overflow">Nhamba yakakurisa</string>
+    <string name="calculation_error_invalid_input">Zvaiswa hazvina kururama</string>
+    <string name="calculation_verify_results">Simbisai zvabuda musati mazvishandisa zviri pamutemo.</string>
+</resources>

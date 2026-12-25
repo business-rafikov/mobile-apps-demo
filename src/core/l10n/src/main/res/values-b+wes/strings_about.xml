@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code na trademark weh DENSO WAVE INCORPORATED don register.</string>
+    <string name="about_legal_terms">Rules for Yus</string>
+    <string name="about_legal_privacy">Privacy Policy</string>
+    <string name="about_legal_addendum">Oda rules</string>
+    <string name="about_title">About</string>
+    <string name="about_contacts">Developer contacts</string>
+    <string name="about_contacts_subject">Question about %1$s</string>
+    <string name="about_contacts_hint">Message dey go through the app wey you choose, and na im privacy policy dey work. No send other people personal data.</string>
+    <string name="about_open_failed">No app fit open this one.</string>
+    <string name="about_copy">Copy</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. All rights reserved.</string>
+    <string name="about_licences">Open-source licenses</string>
+    <string name="about_diagnostics_send">Send diagnostics</string>
+    <string name="about_diagnostics_clear">Clear diagnostics log</string>
+    <string name="about_diagnostics_preview">Na exactly this one go go.</string>
+    <string name="about_diagnostics_empty">The log dey empty.</string>
+</resources>

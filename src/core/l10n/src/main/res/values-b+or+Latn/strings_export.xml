@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Pharmaat</string>
+    <string name="export_file_summary">Saaraansha</string>
+    <string name="export_file_created">Tiaari samaya</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadhaarana saarani (CSV)</string>
+    <string name="export_format_txt">Padhihebaa bhali lekhaa (TXT)</string>
+    <string name="export_include_photos">Photo saamil karantu</string>
+    <string name="export_include_audio">Audio clip saamil karantu</string>
+    <string name="export_state_protected">File passwordre surakhyita rahiba.</string>
+    <string name="export_state_unprotected">File surakhyita rahiba naahin. Jie file paaiba se padhipaariba, message kimbaa email sebaa madhya.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dekhaantu</string>
+    <string name="export_password_hide">Password luchaantu</string>
+    <string name="export_password_generate">Password tiaari karantu</string>
+    <string name="export_password_too_short">Atikamre %1$dti akhyara byabahaara karantu.</string>
+    <string name="export_password_weak">Durbala password</string>
+    <string name="export_password_medium">Madhyama password</string>
+    <string name="export_password_strong">Majabut password</string>
+    <string name="export_password_guidance">Password filethaaru alagaa maadhyamare pathaantu. Paaibaa lokanku AES encrypt ZIP file kholu thibaa program darakaara, jemiti 7-Zip, WinRAR kimbaa Keka.</string>
+    <string name="export_notice_title">Raptaani purbaru</string>
+    <string name="export_notice_body">• File ei appra surakhyaaru baahaaraku chaalijaae.\n• Eha kie paae o aapana kipari pathaanti, tahaara daayitwa aapananka.\n• Messenger kimbaa emailre pathaajaaithibaa byaktigata tathya upare data surakhyaa aain laagu hoipaare.</string>
+    <string name="export_notice_hide">Aau dekhaantu naahin</string>
+    <string name="export_create">File tiaari karantu</string>
+    <string name="export_phase_preparing">Prastuta heuchhi…</string>
+    <string name="export_phase_records">Record lekhaajaauchhi…</string>
+    <string name="export_phase_attachments">Photo o audio clip jodaajaauchhi…</string>
+    <string name="export_phase_finishing">Sesa heuchhi…</string>
+    <string name="export_failed">File tiaari hoipaarilaa naahin. Puni cheshtaa karantu.</string>
+    <string name="export_storage_full">Jathesta sthaana naahin. Atikamre %1$s khaali kari puni cheshtaa karantu.</string>
+    <string name="export_ready">File prastuta.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

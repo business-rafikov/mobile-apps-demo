@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ammallee hojiin hin jiru</string>
+    <string name="tasks_empty_body">Hojiiwwan ati dabaltu as ni mul\'atu.</string>
+    <string name="tasks_no_match">Hojiin calaltuu kee waliin wal simu hin jiru.</string>
+    <string name="tasks_new_title">Hojii haaraa</string>
+    <string name="tasks_show_done">Hojiiwwan xumuraman agarsiisi</string>
+    <string name="tasks_description_label">Ibsa</string>
+    <string name="tasks_details_label">Bal\'ina</string>
+    <string name="tasks_severity_label">Ulfaatina</string>
+    <string name="tasks_severity_standard">Idilee</string>
+    <string name="tasks_severity_important">Barbaachisaa</string>
+    <string name="tasks_severity_critical">Baay\'ee cimaa</string>
+    <string name="tasks_type_task">Hojii</string>
+    <string name="tasks_type_issue">Rakkoo</string>
+    <string name="tasks_deadline_label">Yeroo dhumaa</string>
+    <string name="tasks_cost_label">Baasii</string>
+    <string name="tasks_done_label">Xumurameera</string>
+    <string name="tasks_assignee_label">Itti gaafatamaa</string>
+    <string name="tasks_assignee_choose">Itti gaafatamaa fili</string>
+    <string name="tasks_item_choose">Hojiiwwan fili</string>
+</resources>

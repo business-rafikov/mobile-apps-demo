@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Nibii fɛɛ</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App lɛ wiemɔ</string>
+    <string name="settings_system_default">Sistem lɛ nɔ̃</string>
+    <string name="settings_region">Kpokpaa lɛ su</string>
+    <string name="settings_theme">Sui</string>
+    <string name="settings_theme_light">La</string>
+    <string name="settings_theme_dark">Duŋ</string>
+    <string name="settings_currency_change">Shika falɔi ni aŋma momo lɛ hiɔ nakai nɔŋŋ, shika hee lɛ mli pɛ ajieɔ lɛ kpo yɛ.</string>
+    <string name="settings_icon_style">Icon su</string>
+    <string name="settings_icon_multicolored">Sui babaoo</string>
+    <string name="settings_icon_black_white">Diŋ kɛ yɛŋ</string>
+    <string name="settings_export_format">Format ni ma shi</string>
+    <string name="settings_export_delimiter">CSV gbálamɔ nɔ̃</string>
+    <string name="settings_delimiter_region">Yɛ kpokpaa lɛ naa</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Wiemɔ ni akɛjieɔ kpo</string>
+    <string name="settings_same_as_app">Tamɔ app lɛ</string>
+    <string name="settings_export_region">Kpokpaa su ni akɛjieɔ kpo</string>
+    <string name="settings_export_machine">Kɛha kɔmpiutai (ISO)</string>
+    <string name="settings_export_value_keys">Kɛ jarawoo kɔdi afata he</string>
+    <string name="settings_export_recipient">Email hemɔlɔ ni ma shi</string>
+    <string name="settings_export_subject">Email saneyitso</string>
+    <string name="settings_export_notice">Tsɔɔ teemɔŋ sane he kɔkɔbɔɔ dani ojie kpo</string>
+    <string name="settings_search_accents">Taomɔ kwɛɛɛ gbee okadii</string>
+</resources>

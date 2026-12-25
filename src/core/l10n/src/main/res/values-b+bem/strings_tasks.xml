@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Takuli imilimo</string>
+    <string name="tasks_empty_body">Imilimo mwalundako ikamoneka pano.</string>
+    <string name="tasks_no_match">Takuli mulimo uwalingana ne fyo mulefwaya.</string>
+    <string name="tasks_new_title">Umulimo upya</string>
+    <string name="tasks_show_done">Langeni imilimo iyapwa</string>
+    <string name="tasks_description_label">Ubulondoloshi</string>
+    <string name="tasks_details_label">Ifyebo fyonse</string>
+    <string name="tasks_severity_label">Ubukankala</string>
+    <string name="tasks_severity_standard">Iya lyonse</string>
+    <string name="tasks_severity_important">Iikankala</string>
+    <string name="tasks_severity_critical">Iikankala sana</string>
+    <string name="tasks_type_task">Umulimo</string>
+    <string name="tasks_type_issue">Ubwafya</string>
+    <string name="tasks_deadline_label">Inshita ya kupwisha</string>
+    <string name="tasks_cost_label">Umutengo</string>
+    <string name="tasks_done_label">Yapwa</string>
+    <string name="tasks_assignee_label">Uulebomba</string>
+    <string name="tasks_assignee_choose">Saleni uulebomba</string>
+    <string name="tasks_item_choose">Saleni imilimo</string>
+</resources>

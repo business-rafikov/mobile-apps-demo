@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Gĩkũyũ</string>
+    <string name="languages_group_africa_european">Abirika – thiomi cia Ruraya</string>
+    <string name="languages_group_europe">Ruraya</string>
+    <string name="languages_group_africa_indigenous">Abirika – thiomi cia bũrũri</string>
+    <string name="languages_group_central_asia">Asia ya gatagatĩ</string>
+    <string name="languages_group_east_asia">Asia ya irathĩro</string>
+    <string name="languages_group_south_asia">India, Pakistan na mabũrũri marĩa macirigĩrĩirie</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Irathĩro rĩa gatagatĩ</string>
+    <string name="languages_group_southeast_asia">Asia ya mũhuro-irathĩro</string>
+    <string name="languages_country_section">Thiomi cia %1$s</string>
+    <string name="languages_country_section_unknown">Thiomi iria ciugitwo</string>
+</resources>

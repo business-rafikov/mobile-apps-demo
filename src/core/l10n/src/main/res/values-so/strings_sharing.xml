@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Iimayl</string>
+    <string name="sharing_target_more">Wax kale…</string>
+    <string name="sharing_target_save">Ku kaydi qalabka</string>
+    <string name="sharing_subject">%1$s – dhoofinta xogta, %2$s</string>
+    <string name="sharing_body">Faylka ku lifaaqan: %2$s, diiwaannada: %1$d</string>
+    <string name="sharing_large_file">Faylkani waa weyn yahay (%1$s). Adeegyo badan oo iimayl ma aqbalaan wax ka badan 20 MB.</string>
+    <string name="sharing_app_missing">App-kan lama furi karin. Mid kale dooro.</string>
+    <string name="sharing_file_expired">Faylku hadda ma jiro. Mar kale samee.</string>
+    <string name="sharing_saved">Faylka waa la kaydiyay</string>
+    <string name="sharing_save_failed">Faylka lama kaydin karin. Mar kale isku day.</string>
+    <string name="sharing_history_title">Faylasha la dhoofiyey iyo la wadaagay</string>
+    <string name="sharing_history_empty">Weli fayl ma jiro</string>
+    <string name="sharing_history_note">Liiskani ma muujinayo in faylku gaadhay.</string>
+    <string name="sharing_history_other_app">App kale</string>
+    <string name="sharing_history_encrypted">Sir-qaran</string>
+</resources>

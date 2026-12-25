@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ابھی کوئی مقام نہیں</string>
+    <string name="locations_no_match">آپ کے فلٹر سے کوئی مقام مطابقت نہیں رکھتا۔</string>
+    <string name="locations_new_title">نیا مقام</string>
+    <string name="locations_coordinates_label">کوآرڈینیٹس</string>
+    <string name="locations_coordinates_get">کوآرڈینیٹس حاصل کریں</string>
+    <string name="locations_latitude">عرض بلد</string>
+    <string name="locations_longitude">طول بلد</string>
+    <string name="locations_accuracy">درستگی</string>
+    <string name="locations_accuracy_meters">درستگی (m)</string>
+    <string name="locations_measured">پیمائش کا وقت</string>
+    <string name="locations_coordinates_explanation">ایپ اس آلے کا مقام 30 سیکنڈ تک پڑھتی ہے اور سب سے درست نتیجہ رکھتی ہے۔</string>
+    <string name="locations_precise">درست</string>
+    <string name="locations_approximate">تخمینی</string>
+    <string name="locations_failed">مقام معلوم نہیں ہو سکا۔</string>
+    <string name="locations_off">اس آلے پر لوکیشن بند ہے۔</string>
+    <string name="locations_permission_off">ایپ اس آلے کی لوکیشن استعمال نہیں کر سکتی۔ آپ ترتیبات میں اجازت دے سکتے ہیں۔</string>
+    <string name="locations_item_choose">مقامات منتخب کریں</string>
+</resources>

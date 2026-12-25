@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ཕྱིར་ལོག</string>
+    <string name="common_busy">ལས་ཀ་བྱེད་བཞིན་པ།…</string>
+    <string name="common_busy_still_working">ད་དུང་ལས་ཀ་བྱེད་བཞིན་ཡོད། འདིར་དུས་ཚོད་ཅུང་ཟད་འགོར་སྲིད།</string>
+    <string name="common_action_ok">འགྲིག</string>
+    <string name="common_action_cancel">རྩིས་མེད།</string>
+    <string name="common_search_label">འཚོལ་བ།</string>
+    <string name="common_search_nothing_found">ཅི་ཡང་རྙེད་མ་བྱུང་།</string>
+    <string name="common_action_retry">ཡང་བསྐྱར་ཚོད་ལྟ།</string>
+    <string name="common_action_home">གཙོ་ངོས།</string>
+    <string name="common_action_filter">འདེམས་འཚགས།</string>
+    <string name="common_action_add_new">གསར་པ་ཁ་སྣོན།</string>
+    <string name="common_action_delete">སུབ་པ།</string>
+    <string name="common_action_done">ལེགས་གྲུབ།</string>
+    <string name="common_action_export">ཕྱིར་འདྲེན།</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">རྩིས་མེད་གཏོང་བཞིན་པ…</string>
+    <string name="common_progress_cancel_title">ད་ལྟ་མཚམས་འཇོག་གམ།</string>
+    <string name="common_progress_cancel_body">ད་བར་བྱས་པ་རྣམས་དོར་ངེས།</string>
+    <string name="common_progress_cancel_confirm">མཚམས་འཇོག</string>
+    <string name="common_progress_cancel_keep">མུ་མཐུད།</string>
+</resources>

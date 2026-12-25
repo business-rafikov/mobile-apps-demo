@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">සිංහල</string>
+    <string name="languages_group_africa_european">අප්‍රිකාව – යුරෝපීය භාෂා</string>
+    <string name="languages_group_europe">යුරෝපය</string>
+    <string name="languages_group_africa_indigenous">අප්‍රිකාව – දේශීය භාෂා</string>
+    <string name="languages_group_central_asia">මධ්‍යම ආසියාව</string>
+    <string name="languages_group_east_asia">නැගෙනහිර ආසියාව</string>
+    <string name="languages_group_south_asia">ඉන්දියාව, පාකිස්තානය සහ අසල්වැසි රටවල්</string>
+    <string name="languages_group_latin_america">ලතින් ඇමරිකාව</string>
+    <string name="languages_group_middle_east">මැද පෙරදිග</string>
+    <string name="languages_group_southeast_asia">අග්නිදිග ආසියාව</string>
+    <string name="languages_country_section">%1$s හි භාෂා</string>
+    <string name="languages_country_section_unknown">යෝජිත භාෂා</string>
+</resources>

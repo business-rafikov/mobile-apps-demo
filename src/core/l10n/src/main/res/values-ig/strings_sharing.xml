@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Ndị ọzọ…</string>
+    <string name="sharing_target_save">Chekwaa na ngwaọrụ</string>
+    <string name="sharing_subject">%1$s – mbupụ data, %2$s</string>
+    <string name="sharing_body">Faịlụ agbakwunyere: %2$s, ndekọ: %1$d</string>
+    <string name="sharing_large_file">Faịlụ a buru ibu (%1$s). Ọtụtụ ọrụ email na-ajụ ihe karịrị 20 MB.</string>
+    <string name="sharing_app_missing">Ngwa a emegheghị. Họrọ ọzọ.</string>
+    <string name="sharing_file_expired">Faịlụ adịghịzi. Mepụta ya ọzọ.</string>
+    <string name="sharing_saved">Echekwara faịlụ</string>
+    <string name="sharing_save_failed">Enweghị ike ichekwa faịlụ. Nwaa ọzọ.</string>
+    <string name="sharing_history_title">Faịlụ ebupụrụ na nke ekekọrịtara</string>
+    <string name="sharing_history_empty">Enweghị faịlụ ọ bụla</string>
+    <string name="sharing_history_note">Ndepụta a anaghị egosi ma faịlụ o rutere.</string>
+    <string name="sharing_history_other_app">Ngwa ọzọ</string>
+    <string name="sharing_history_encrypted">Ezoro ezo</string>
+</resources>

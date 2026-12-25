@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Phone number dik a ni lo. Siam dik rawh, a nih loh pawhin a ram thlang la number tam lutuk paih rawh.</string>
+    <string name="form_phone_country_choose">Ram thlang rawh</string>
+    <string name="form_phone_country_title">Number ram</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Tun hnaia hman</string>
+    <string name="form_phone_country_all">Ram leh bial zawng zawng</string>
+    <string name="form_error_required">A ngai</string>
+    <string name="form_error_not_a_number">Number dah luh rawh.</string>
+    <string name="form_error_ambiguous_number">He number hi a fiah lo. Decimal atan %1$s hmang la, sang thenna chhinchhiahna dah suh.</string>
+    <string name="form_error_format">Format a dik lo.</string>
+    <string name="form_error_below_min">A tlem berah %1$s a ni tur a ni.</string>
+    <string name="form_error_above_max">A tam berah %1$s a ni tur a ni.</string>
+    <string name="form_error_phone_characters">Number, +, space, dash leh bracket chauh hmang rawh.</string>
+    <string name="form_error_email">name@example.com ang chi email address dah luh rawh.</string>
+    <string name="form_error_no_currency">Pawisa thlan a awm lo. Settings-ah pakhat thlang rawh.</string>
+    <string name="form_error_scan">He code hi hman theih a ni lo. Chhiar leh rawh.</string>
+    <string name="form_error_value">He value hi hman theih a ni lo. Dah luh leh rawh.</string>
+    <string name="form_error_messenger_no_phone">He service hian phone number hmangin mi a zawng lo. Username dah luh rawh.</string>
+    <string name="form_error_messenger_username">He username emaw ID hi he service tan a dik lo.</string>
+    <string name="form_error_messenger_link">He link hi he service profile link a ni lo.</string>
+    <string name="form_error_messenger_workspace">Workspace hming chu a address atangin dah luh rawh (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger hming dah luh rawh (character 50 thleng).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">A tlem berah character %d dah luh rawh.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">A tam berah character %d hmang rawh.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">A tam berah decimal %d hmang rawh.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">A tlem berah thlan tur %d thlang rawh.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">A tam berah thlan tur %d thlang rawh.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ruat a ni lo</string>
+    <string name="form_boolean_yes">Aw</string>
+    <string name="form_boolean_no">Aih</string>
+    <string name="form_action_clear">Paih rawh</string>
+    <string name="form_time_title">Hun thlang rawh</string>
+    <string name="form_currency_title">Pawisa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Engmah chhiar a la ni lo</string>
+    <string name="form_scan_read">Thlalak atangin chhiar rawh</string>
+    <string name="form_scan_read_again">Chhiar leh rawh</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Thlalak</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

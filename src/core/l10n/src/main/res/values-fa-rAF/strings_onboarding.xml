@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">زبان خود را انتخاب کنید</string>
+    <string name="onboarding_continue">ادامه</string>
+    <string name="onboarding_adult_title">آیا ۱۸ سال یا بیشتر عمر دارید؟</string>
+    <string name="onboarding_adult_body">این برنامه تنها برای بزرگسالان است. لطفاً تأیید کنید که ۱۸ سال یا بیشتر عمر دارید.</string>
+    <string name="onboarding_adult_yes">بلی، ۱۸ سال یا بیشتر دارم</string>
+    <string name="onboarding_adult_no">نخیر</string>
+    <string name="onboarding_not_adult_title">تنها برای بزرگسالان</string>
+    <string name="onboarding_not_adult_body">برای استفاده از این برنامه باید ۱۸ سال یا بیشتر عمر داشته باشید.</string>
+    <string name="onboarding_close_app">بستن برنامه</string>
+    <string name="onboarding_terms_title">شرایط و حریم خصوصی</string>
+    <string name="onboarding_terms_body">لطفاً هر سند زیر را باز کنید و بخوانید. با زدن «پذیرفتن»، شرایط استفاده را می‌پذیرید و تأیید می‌کنید که پالیسی حریم خصوصی را خوانده‌اید.</string>
+    <string name="onboarding_terms_updated_title">شرایط تازه‌شده</string>
+    <string name="onboarding_terms_updated_body">اسناد حقوقی ما تغییر کرده است. لطفاً هر سند زیر را باز کنید و بخوانید، سپس برای ادامهٔ استفاده از برنامه «پذیرفتن» را بزنید.</string>
+    <string name="onboarding_terms_opened">باز شد</string>
+    <string name="onboarding_terms_not_opened">هنوز باز نشده</string>
+    <string name="onboarding_terms_open_hint">برای فعال شدن «پذیرفتن» هر سند را باز کنید.</string>
+    <string name="onboarding_terms_accept">پذیرفتن</string>
+    <string name="onboarding_encryption_title">معلومات شما و رمزگذاری</string>
+    <string name="onboarding_encryption_body">معلومات شما به‌طور پیش‌فرض بدون رمزگذاری روی این دستگاه نگه‌داری می‌شود. اگر رمزگذاری می‌خواهید، پیش از وارد کردن معلومات حساس آن را روشن کنید: معلوماتی که یک بار بدون رمزگذاری نگه‌داری شده، بعداً به‌طور مطمئن از حافظهٔ دستگاه پاک شده نمی‌تواند.</string>
+    <string name="onboarding_encryption_turn_on">روشن کردن رمزگذاری</string>
+    <string name="onboarding_encryption_not_now">حالا نه</string>
+    <string name="onboarding_region_title">کشور و پول</string>
+    <string name="onboarding_region_body">کشور شما تعیین می‌کند که اعداد، تاریخ‌ها و شماره‌های تلفن چگونه نشان داده شوند. این پول برای همهٔ مبالغ در برنامه استفاده می‌شود.</string>
+    <string name="onboarding_region_country_label">کشور یا منطقه</string>
+    <string name="onboarding_region_currency_choose">انتخاب پول</string>
+</resources>

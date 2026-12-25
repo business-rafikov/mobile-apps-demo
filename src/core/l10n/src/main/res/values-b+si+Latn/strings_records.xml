@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Thawama waarthaa naetha</string>
+    <string name="records_empty_body_add">Oba ekathu karana waarthaa mehi penwayi.</string>
+    <string name="records_load_failed">Waarthaa pooranaya kala nohaeki wiya.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Anupiliwela: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Oonaaema</string>
+    <string name="records_no_match">Obagee seweemata hoo perahanwalata gaelapena waarthaawak naetha.</string>
+    <string name="records_clear_search_and_filters">Seweema saha perahan his karanna</string>
+    <string name="records_delete_title">Mema waarthaawa makannadha?</string>
+    <string name="records_delete_body">Ehi chhaayaaroopa, audio clip, sabandhatha saha suraekee naethi wenaskam dha makaa dhaemae. Meya ahoosi kala nohaeka.</string>
+    <string name="records_delete_photos">Chhaayaaroopa: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Thoraagaththa waarthaa makannadha?</string>
+    <string name="records_delete_many_body">Ewaye chhaayaaroopa, audio clip, sabandhatha saha suraekee naethi wenaskam dha makaa dhaemae. Meya ahoosi kala nohaeka.</string>
+    <string name="records_selected_count">Thoraagaththa: %1$d</string>
+    <string name="records_select_all">Siyalla thoraganna</string>
+    <string name="records_delete_failed">Makaa dhaemiya nohaeki wiya. Naewatha uthsaaha karanna.</string>
+    <string name="records_missing">Mema waarthaawa thawadhuratath nomaetha.</string>
+    <string name="records_item_none">Waarthaa naetha</string>
+    <string name="records_item_choose">Waarthaa thoranna</string>
+    <string name="records_filter_more">Thawath perahan</string>
+    <string name="records_filter_form_body">Oba bhaavitha karana saema kandaayamakama awama wasayen eka theereemakata gaelapena waarthaa pennayi. Kaandayata ehi upakaanda da aethulath wee.</string>
+    <string name="records_filter_task_types">Kaarya warga</string>
+    <string name="records_filter_apply">Waarthaa pennanna</string>
+</resources>

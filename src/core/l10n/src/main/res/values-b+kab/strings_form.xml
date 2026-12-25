@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Mačči d uṭṭun n tiliɣri ameɣtu. Seɣti-t, neɣ fren tamurt-is u kkes izwilen i d-yernan.</string>
+    <string name="form_phone_country_choose">Fren tamurt</string>
+    <string name="form_phone_country_title">Tamurt n wuṭṭun</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yettwasqedcen melmi kan</string>
+    <string name="form_phone_country_all">Akk timura d tmennaḍin</string>
+    <string name="form_error_required">Yettwasra</string>
+    <string name="form_error_not_a_number">Sekcem amḍan.</string>
+    <string name="form_error_ambiguous_number">Amḍan-a ur yeffiɣ ara s telqay. Seqdec %1$s i yimrawen, ur sseqdac ara ifeṛṛuqen n yigiman.</string>
+    <string name="form_error_format">Amasal ur yeɣtu ara.</string>
+    <string name="form_error_below_min">Ilaq ad yili ɣer tal tagara %1$s.</string>
+    <string name="form_error_above_max">Ilaq ur yettɛeddi ara %1$s.</string>
+    <string name="form_error_phone_characters">Seqdec kan izwilen, +, tallunin, ijerriḍen d tacciwin.</string>
+    <string name="form_error_email">Sekcem tansa n yimayl am name@example.com.</string>
+    <string name="form_error_no_currency">Ulac tadrimt yettwasbedden. Fren yiwet deg yiɣewwaren.</string>
+    <string name="form_error_scan">Code-a ur yettwaseqdac ara. Ɣer-it tikkelt-nniḍen.</string>
+    <string name="form_error_value">Azal-a ur yettwaseqdac ara. Sekcem-it tikkelt-nniḍen.</string>
+    <string name="form_error_messenger_no_phone">Ameẓlu-a ur yettnadi ara ɣef yimdanen s wuṭṭun n tiliɣri. Sekcem isem n useqdac.</string>
+    <string name="form_error_messenger_username">Isem-a n useqdac neɣ ID ur yeɣtu ara i umeẓlu-a.</string>
+    <string name="form_error_messenger_link">Aseɣwen-a mačči d aseɣwen n umaɣnu n umeẓlu-a.</string>
+    <string name="form_error_messenger_workspace">Sekcem isem n workspace seg tansa-ines (name.slack.com).</string>
+    <string name="form_error_messenger_name">Sekcem isem n messenger (alamma d 50 n yisekkilen).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Sekcem ɣer tal tagara %d n usekkil.</item>
+        <item quantity="other">Sekcem ɣer tal tagara %d n yisekkilen.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Ur sseqdac ara ugar n %d n usekkil.</item>
+        <item quantity="other">Ur sseqdac ara ugar n %d n yisekkilen.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Ur sseqdac ara ugar n %d n umḍan deffir n tefrayt.</item>
+        <item quantity="other">Ur sseqdac ara ugar n %d n yimḍanen deffir n tefrayt.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Fren ɣer tal tagara %d n textiṛt.</item>
+        <item quantity="other">Fren ɣer tal tagara %d n textiṛiyin.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Ur ttafren ara ugar n %d n textiṛt.</item>
+        <item quantity="other">Ur ttafren ara ugar n %d n textiṛiyin.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ur yettwasbadu ara</string>
+    <string name="form_boolean_yes">Ih</string>
+    <string name="form_boolean_no">Ala</string>
+    <string name="form_action_clear">Sfeḍ</string>
+    <string name="form_time_title">Fren akud</string>
+    <string name="form_currency_title">Tadrimt</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Uṭṭun n tiliɣri</string>
+    <string name="form_messenger_kind_username">Isem n useqdac</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID n uɛeggal</string>
+    <string name="form_scan_none">Mazal ur yettwaɣra kra</string>
+    <string name="form_scan_read">Ɣer seg tugna</string>
+    <string name="form_scan_read_again">Ɣer tikkelt-nniḍen</string>
+    <string name="form_scan_format">Amasal: %1$s</string>
+    <string name="form_photos_label">Tugniwin</string>
+    <string name="form_clips_label">Tmeslayin n imesli</string>
+</resources>

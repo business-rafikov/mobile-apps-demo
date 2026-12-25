@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Kodje bu língua</string>
+    <string name="onboarding_continue">Kontinua</string>
+    <string name="onboarding_adult_title">Bu ten 18 anu o más?</string>
+    <string name="onboarding_adult_body">Es aplikason é só pa adultu. Favor konfirma ma bu ten 18 anu o más.</string>
+    <string name="onboarding_adult_yes">Sin, N ten 18 anu o más</string>
+    <string name="onboarding_adult_no">Nau</string>
+    <string name="onboarding_not_adult_title">Só pa adultu</string>
+    <string name="onboarding_not_adult_body">Bu ten ki ten 18 anu o más pa uza es aplikason.</string>
+    <string name="onboarding_close_app">Fitxa aplikason</string>
+    <string name="onboarding_terms_title">Termus y privasidadi</string>
+    <string name="onboarding_terms_body">Favor abri y lé kada dokumentu li baxu. Óra ki bu toka na Asita, bu sta di akordu ku Termus di Uzu y bu ta konfirma ma bu lé Pulítika di Privasidadi.</string>
+    <string name="onboarding_terms_updated_title">Termus atualizadu</string>
+    <string name="onboarding_terms_updated_body">Nos dokumentu legal muda. Favor abri y lé kada dokumentu li baxu, dipos toka na Asita pa kontinua ta uza aplikason.</string>
+    <string name="onboarding_terms_opened">Abridu</string>
+    <string name="onboarding_terms_not_opened">Inda ka abridu</string>
+    <string name="onboarding_terms_open_hint">Abri kada dokumentu pa ativa Asita.</string>
+    <string name="onboarding_terms_accept">Asita</string>
+    <string name="onboarding_encryption_title">Bu dadus y kriptografia</string>
+    <string name="onboarding_encryption_body">Pa padron, bu dadus ta guardadu sen kriptografia na kel aparelhu li. Si bu kre kriptografia, liga-l antis di bu pô dadus sensível: dadus ki dja foi guardadu sen kriptografia ka ta podi ser apagadu di forma sigur di memória di aparelhu dipos.</string>
+    <string name="onboarding_encryption_turn_on">Liga kriptografia</string>
+    <string name="onboarding_encryption_not_now">Gosi nau</string>
+    <string name="onboarding_region_title">País y moeda</string>
+    <string name="onboarding_region_body">Bu país ta difini modi ki númerus, datas y númerus di telefoni ta parse. Moeda ta uzadu pa tudu valor na aplikason.</string>
+    <string name="onboarding_region_country_label">País ô rejion</string>
+    <string name="onboarding_region_currency_choose">Kodje moeda</string>
+</resources>

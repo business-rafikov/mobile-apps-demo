@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Sɔ́ gbè towe</string>
+    <string name="onboarding_continue">Bló dó jí</string>
+    <string name="onboarding_adult_title">A ɖó xwè 18 alǒ hú mɔ̌ à?</string>
+    <string name="onboarding_adult_body">Aplikasiɔ̃ elɔ nyí mɛxó lɛ tɔn ɖeɖe. Kɛ́nklɛ́n, ɖɔ ɖɔ a ɖó xwè 18 alǒ hú mɔ̌.</string>
+    <string name="onboarding_adult_yes">Ɛɛn, un ɖó xwè 18</string>
+    <string name="onboarding_adult_no">Eǒ</string>
+    <string name="onboarding_not_adult_title">Mɛxó lɛ ɖeɖe</string>
+    <string name="onboarding_not_adult_body">A ɖó ná ɖó xwè 18 alǒ hú mɔ̌ cóbó na zán aplikasiɔ̃ elɔ.</string>
+    <string name="onboarding_close_app">Su aplikasiɔ̃</string>
+    <string name="onboarding_terms_title">Sɛ́n lɛ kpo nǔ ɖěɖee kpo</string>
+    <string name="onboarding_terms_body">Kɛ́nklɛ́n, hun bo xa wěma ɖokpo ɖokpo e ɖò glɔ́ é. Enyi a zín Yí ɔ, a yí Sɛ́n e ɖò zinzan mɛ lɛ bo ɖɔ ɖɔ a xa Politiki nǔ ɖěɖee tɔn.</string>
+    <string name="onboarding_terms_updated_title">Sɛ́n yɔ̌yɔ̌ lɛ</string>
+    <string name="onboarding_terms_updated_body">Mǐ sín wěma sɛ́n tɔn lɛ ɖyɔ. Kɛ́nklɛ́n, hun bo xa wěma ɖokpo ɖokpo e ɖò glɔ́ é, bɔ a na zín Yí bo na zán aplikasiɔ̃ ɔ dó jí.</string>
+    <string name="onboarding_terms_opened">È hun</string>
+    <string name="onboarding_terms_not_opened">È ko hun ǎ</string>
+    <string name="onboarding_terms_open_hint">Hun wěma ɖokpo ɖokpo bɔ Yí na wà azɔ̌.</string>
+    <string name="onboarding_terms_accept">Yí</string>
+    <string name="onboarding_encryption_title">Nǔ towe lɛ kpo chiffrement kpo</string>
+    <string name="onboarding_encryption_body">Ɖò bǐbɛ́ mɛ ɔ, è nɔ hɛn nǔ towe lɛ ɖò nǔ elɔ jí, bɔ è ma chiffré ǎ. Enyi a jló chiffrement ɔ, hun cóbó na byɔ́ nǔ e ɖó tají lɛ é: nǔ e è hɛn bɔ è ma chiffré ǎ ɖò tɛ́nmɛ ɖokpo é sixu ma sú ganji ɖò fí e è nɔ hɛn nǔ dó é ɖò gudo ǎ.</string>
+    <string name="onboarding_encryption_turn_on">Hun chiffrement</string>
+    <string name="onboarding_encryption_not_now">Din ǎ</string>
+    <string name="onboarding_region_title">To kpo akwɛ kpo</string>
+    <string name="onboarding_region_body">To towe wɛ nɔ ɖexlɛ́ lee è na xlɛ́ kɛ́n, azǎn kpo alokàn kɛ́n lɛ kpo gbɔn é. Akwɛ ɔ wɛ è na zán nú akwɛ bǐ ɖò app ɔ mɛ.</string>
+    <string name="onboarding_region_country_label">To alǒ tɛn</string>
+    <string name="onboarding_region_currency_choose">Sɔ́ akwɛ</string>
+</resources>

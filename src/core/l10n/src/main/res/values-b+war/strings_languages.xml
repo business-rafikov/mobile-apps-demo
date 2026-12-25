@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Winaray</string>
+    <string name="languages_group_africa_european">Africa – mga yinaknan nga taga-Europa</string>
+    <string name="languages_group_europe">Europa</string>
+    <string name="languages_group_africa_indigenous">Africa – mga lumad nga yinaknan</string>
+    <string name="languages_group_central_asia">Sentral nga Asya</string>
+    <string name="languages_group_east_asia">Sinirangan nga Asya</string>
+    <string name="languages_group_south_asia">India, Pakistan ngan mga kasilingan nga nasud</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Butnga nga Sinirangan</string>
+    <string name="languages_group_southeast_asia">Habagatan-sinirangan nga Asya</string>
+    <string name="languages_country_section">Mga yinaknan han %1$s</string>
+    <string name="languages_country_section_unknown">Ginsusugyot nga mga yinaknan</string>
+</resources>

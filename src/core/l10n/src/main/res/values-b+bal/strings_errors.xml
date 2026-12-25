@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ڈیوائسءِ اسٹوریج پُر اِنت. لہتیں جاگہ ہالیگ بکنیت و پدا جہد بکنیت.</string>
+    <string name="errors_save_failed">سیو نہ بوت. پدا جہد بکنیت.</string>
+    <string name="errors_settings_unreadable">سیٹنگ وانگ نہ بنت. پدا جہد بکنیت.</string>
+    <string name="errors_settings_reset">سیٹنگ خراب بوتگ اتنت و ری سیٹ کنگ بوتگ انت. آہاں بچاریت.</string>
+</resources>

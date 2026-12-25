@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Elementos</string>
+    <string name="home_section_tasks">Tareas</string>
+    <string name="home_section_contacts">Contactos</string>
+    <string name="home_section_groups">Grupos</string>
+    <string name="home_section_categories">Categorías</string>
+    <string name="home_section_locations">Ubicaciones</string>
+    <string name="home_section_settings">Ajustes</string>
+    <string name="home_action_new_item">Nuevo elemento</string>
+</resources>

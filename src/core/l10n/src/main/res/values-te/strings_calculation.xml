@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">సున్నాతో భాగహారం</string>
+    <string name="calculation_error_overflow">సంఖ్య చాలా పెద్దది</string>
+    <string name="calculation_error_invalid_input">చెల్లని సమాచారం</string>
+    <string name="calculation_verify_results">అధికారిక వినియోగానికి ముందు ఫలితాలను సరిచూడండి.</string>
+</resources>

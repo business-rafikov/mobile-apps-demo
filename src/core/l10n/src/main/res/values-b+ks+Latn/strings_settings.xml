@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Aam</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Appich zabaan</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Alaqich format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Gaash</string>
+    <string name="settings_theme_dark">Anigot</string>
+    <string name="settings_currency_change">Brontthai darj karith raqmach adad chhe tithai rozaan, sirf navis currencyas manz yivaan haavnu.</string>
+    <string name="settings_icon_style">Iconuk andaaz</string>
+    <string name="settings_icon_multicolored">Vaaryaah rang</string>
+    <string name="settings_icon_black_white">Kruhun tu safed</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV alag karan wol</string>
+    <string name="settings_delimiter_region">Alaqe mutaabiq</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Export-ich zabaan</string>
+    <string name="settings_same_as_app">App hyuh</string>
+    <string name="settings_export_region">Export-uk alaqa format</string>
+    <string name="settings_export_machine">Computeran khaetre (ISO)</string>
+    <string name="settings_export_value_keys">Qadran hind code shaamil kaeriv</string>
+    <string name="settings_export_recipient">Default email haasil karan wol</string>
+    <string name="settings_export_subject">Email-uk mawzoo</string>
+    <string name="settings_export_notice">Export bronth raazdaari hund notice haaviv</string>
+    <string name="settings_search_accents">Tsaarnas manz chhi ni accent wuchhnu yivaan</string>
+</resources>

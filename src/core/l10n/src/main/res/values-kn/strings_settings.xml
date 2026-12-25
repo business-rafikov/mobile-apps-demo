@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">ಸಾಮಾನ್ಯ</string>
+    <string name="settings_section_data">ಡೇಟಾ</string>
+    <string name="settings_language">ಆ್ಯಪ್ ಭಾಷೆ</string>
+    <string name="settings_system_default">ಸಿಸ್ಟಂ ಡಿಫಾಲ್ಟ್</string>
+    <string name="settings_region">ಪ್ರದೇಶದ ಸ್ವರೂಪ</string>
+    <string name="settings_theme">ಥೀಮ್</string>
+    <string name="settings_theme_light">ತಿಳಿ</string>
+    <string name="settings_theme_dark">ಗಾಢ</string>
+    <string name="settings_currency_change">ಈಗಾಗಲೇ ನಮೂದಿಸಿದ ಮೊತ್ತಗಳ ಸಂಖ್ಯೆ ಹಾಗೆಯೇ ಇರುತ್ತದೆ, ಹೊಸ ಕರೆನ್ಸಿಯಲ್ಲಿ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="settings_icon_style">ಐಕಾನ್ ಶೈಲಿ</string>
+    <string name="settings_icon_multicolored">ಬಹುವರ್ಣ</string>
+    <string name="settings_icon_black_white">ಕಪ್ಪು ಮತ್ತು ಬಿಳಿ</string>
+    <string name="settings_export_format">ಡಿಫಾಲ್ಟ್ ಸ್ವರೂಪ</string>
+    <string name="settings_export_delimiter">CSV ವಿಭಜಕ</string>
+    <string name="settings_delimiter_region">ಪ್ರದೇಶದ ಪ್ರಕಾರ</string>
+    <string name="settings_delimiter_comma">ಅಲ್ಪವಿರಾಮ (,)</string>
+    <string name="settings_delimiter_semicolon">ಅರ್ಧವಿರಾಮ (;)</string>
+    <string name="settings_delimiter_tab">ಟ್ಯಾಬ್</string>
+    <string name="settings_export_language">ರಫ್ತು ಭಾಷೆ</string>
+    <string name="settings_same_as_app">ಆ್ಯಪ್‌ನಂತೆಯೇ</string>
+    <string name="settings_export_region">ರಫ್ತಿನ ಪ್ರದೇಶ ಸ್ವರೂಪ</string>
+    <string name="settings_export_machine">ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗಾಗಿ (ISO)</string>
+    <string name="settings_export_value_keys">ಮೌಲ್ಯ ಕೋಡ್‌ಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="settings_export_recipient">ಡಿಫಾಲ್ಟ್ ಇಮೇಲ್ ಸ್ವೀಕರಿಸುವವರು</string>
+    <string name="settings_export_subject">ಇಮೇಲ್ ವಿಷಯ</string>
+    <string name="settings_export_notice">ರಫ್ತಿಗೆ ಮೊದಲು ಗೌಪ್ಯತೆ ಸೂಚನೆ ತೋರಿಸಿ</string>
+    <string name="settings_search_accents">ಹುಡುಕಾಟ ಸ್ವರಚಿಹ್ನೆಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸುತ್ತದೆ</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">یہ درست فون نمبر نہیں ہے۔ اسے درست کریں، یا اس کا ملک منتخب کریں اور فالتو ہندسے ہٹائیں۔</string>
+    <string name="form_phone_country_choose">ملک منتخب کریں</string>
+    <string name="form_phone_country_title">نمبر کا ملک</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">حال ہی میں استعمال شدہ</string>
+    <string name="form_phone_country_all">تمام ممالک اور علاقے</string>
+    <string name="form_error_required">ضروری</string>
+    <string name="form_error_not_a_number">کوئی عدد درج کریں۔</string>
+    <string name="form_error_ambiguous_number">یہ عدد واضح نہیں ہے۔ اعشاریہ کے لیے %1$s استعمال کریں اور ہزار کے فاصل نہ لگائیں۔</string>
+    <string name="form_error_format">فارمیٹ درست نہیں ہے۔</string>
+    <string name="form_error_below_min">کم از کم %1$s ہونا چاہیے۔</string>
+    <string name="form_error_above_max">زیادہ سے زیادہ %1$s ہونا چاہیے۔</string>
+    <string name="form_error_phone_characters">صرف ہندسے، +، اسپیس، ڈیش اور بریکٹ استعمال کریں۔</string>
+    <string name="form_error_email">name@example.com جیسا ای میل پتا درج کریں۔</string>
+    <string name="form_error_no_currency">کوئی کرنسی سیٹ نہیں ہے۔ ترتیبات میں ایک کرنسی منتخب کریں۔</string>
+    <string name="form_error_scan">یہ کوڈ استعمال نہیں کیا جا سکتا۔ اسے دوبارہ پڑھیں۔</string>
+    <string name="form_error_value">یہ قدر استعمال نہیں کی جا سکتی۔ اسے دوبارہ درج کریں۔</string>
+    <string name="form_error_messenger_no_phone">یہ سروس لوگوں کو فون نمبر سے نہیں ڈھونڈتی۔ یوزر نیم درج کریں۔</string>
+    <string name="form_error_messenger_username">یہ یوزر نیم یا ID اس سروس کے لیے درست نہیں ہے۔</string>
+    <string name="form_error_messenger_link">یہ لنک اس سروس کی پروفائل کا لنک نہیں ہے۔</string>
+    <string name="form_error_messenger_workspace">ورک اسپیس کا نام اس کے پتے سے درج کریں (name.slack.com)۔</string>
+    <string name="form_error_messenger_name">میسنجر کا نام درج کریں (زیادہ سے زیادہ 50 حروف)۔</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">کم از کم %d حرف درج کریں۔</item>
+        <item quantity="other">کم از کم %d حروف درج کریں۔</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">زیادہ سے زیادہ %d حرف استعمال کریں۔</item>
+        <item quantity="other">زیادہ سے زیادہ %d حروف استعمال کریں۔</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">اعشاریہ کے بعد زیادہ سے زیادہ %d ہندسہ استعمال کریں۔</item>
+        <item quantity="other">اعشاریہ کے بعد زیادہ سے زیادہ %d ہندسے استعمال کریں۔</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">کم از کم %d آپشن منتخب کریں۔</item>
+        <item quantity="other">کم از کم %d آپشنز منتخب کریں۔</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">زیادہ سے زیادہ %d آپشن منتخب کریں۔</item>
+        <item quantity="other">زیادہ سے زیادہ %d آپشنز منتخب کریں۔</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">سیٹ نہیں</string>
+    <string name="form_boolean_yes">ہاں</string>
+    <string name="form_boolean_no">نہیں</string>
+    <string name="form_action_clear">صاف کریں</string>
+    <string name="form_time_title">وقت منتخب کریں</string>
+    <string name="form_currency_title">کرنسی</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">فون نمبر</string>
+    <string name="form_messenger_kind_username">یوزر نیم</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">میسنجر</string>
+    <string name="form_messenger_workspace_label">ورک اسپیس</string>
+    <string name="form_messenger_member_id_label">ممبر ID</string>
+    <string name="form_scan_none">ابھی کچھ نہیں پڑھا گیا</string>
+    <string name="form_scan_read">فوٹو سے پڑھیں</string>
+    <string name="form_scan_read_again">دوبارہ پڑھیں</string>
+    <string name="form_scan_format">فارمیٹ: %1$s</string>
+    <string name="form_photos_label">تصاویر</string>
+    <string name="form_clips_label">آڈیو کلپس</string>
+</resources>

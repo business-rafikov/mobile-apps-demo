@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code kele kidimbu ya mumbongo yina DENSO WAVE INCORPORATED sonikaka.</string>
+    <string name="about_legal_terms">Mansiku ya kusadila</string>
+    <string name="about_legal_privacy">Politiki ya mambu ya kinsweki</string>
+    <string name="about_legal_addendum">Mansiku ya kuyika</string>
+    <string name="about_title">Mambu ya app</string>
+    <string name="about_contacts">Kusolula ti nsadi ya app</string>
+    <string name="about_contacts_subject">Ngiufula ya %1$s</string>
+    <string name="about_contacts_hint">Bansangu ke kwenda na app yina nge me sola, mpi bansiku ya yandi ya kinsweki ke sala. Kutinda ve bansangu ya bantu ya nkaka.</string>
+    <string name="about_open_failed">App mosi ve lenda ziula yai.</string>
+    <string name="about_copy">Kopie</string>
+    <string name="about_version">Version ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Banswa yonso me bumbama.</string>
+    <string name="about_licences">Banswa ya open-source</string>
+    <string name="about_diagnostics_send">Tinda diagnostic</string>
+    <string name="about_diagnostics_clear">Kombola log ya diagnostic</string>
+    <string name="about_diagnostics_preview">Yai mpenza yandi ta kwenda.</string>
+    <string name="about_diagnostics_empty">Log kele mpamba.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Divizyon pa zewo</string>
+    <string name="calculation_error_overflow">Nimewo a twò gwo</string>
+    <string name="calculation_error_invalid_input">Enfòmasyon an pa valab</string>
+    <string name="calculation_verify_results">Verifye rezilta yo anvan ou sèvi avèk yo ofisyèlman.</string>
+</resources>

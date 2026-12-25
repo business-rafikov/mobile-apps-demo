@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Crear copia de seguridad</string>
+    <string name="data_backup_content">La copia de seguridad contiene todos sus registros, fotos y clips de audio, pero no los ajustes.</string>
+    <string name="data_operation_running">Todavía hay otra tarea en curso. Espere a que termine.</string>
+    <string name="data_restore">Restaurar copia de seguridad</string>
+    <string name="data_restore_choose">Elegir la copia de seguridad</string>
+    <string name="data_restore_wrong_password">Contraseña incorrecta</string>
+    <string name="data_restore_not_backup">Este archivo está dañado o no es una copia de seguridad de esta app.</string>
+    <string name="data_restore_newer">Esta copia de seguridad se creó con una versión más reciente de la app. Actualice primero la app.</string>
+    <string name="data_restore_merge">Añadir a los datos existentes</string>
+    <string name="data_restore_merge_text">Si un registro está en ambos, se conserva la última versión modificada.</string>
+    <string name="data_restore_replace">Reemplazar los datos existentes</string>
+    <string name="data_restore_replace_text">Primero se borran todos los datos que hay ahora en la app.</string>
+    <string name="data_restore_done">Se restauró la copia de seguridad.</string>
+    <string name="data_restore_links">Contactos que ya no están vinculados a un contacto del teléfono: %1$d</string>
+    <string name="data_retention_keep">Conservar los registros durante</string>
+    <string name="data_retention_forever">Siempre</string>
+    <string name="data_retention_custom">Número de días personalizado</string>
+    <string name="data_retention_interval">Eliminar registros vencidos</string>
+    <string name="data_interval_daily">Cada día</string>
+    <string name="data_interval_weekly">Cada semana</string>
+    <string name="data_interval_biweekly">Cada 2 semanas</string>
+    <string name="data_interval_monthly">Cada mes (30 días)</string>
+    <string name="data_retention_tasks">Eliminar tareas vencidas</string>
+    <string name="data_retention_count">Registros que se eliminarán ahora: %1$s</string>
+    <string name="data_retention_count_tasks">Tareas que se eliminarán ahora: %1$s</string>
+    <string name="data_retention_notice">En muchos países, las leyes fiscales y contables exigen conservar los registros comerciales durante varios años. Usted es responsable de cumplirlas.</string>
+    <string name="data_reminder">Recordatorio de copia</string>
+    <string name="data_reminder_off">Desactivado</string>
+    <string name="data_reminder_text">Hace tiempo que no se crea una copia de seguridad. Si este dispositivo se pierde o se estropea, también se perderán sus datos.</string>
+    <string name="data_delete_all">Eliminar todos los datos</string>
+    <string name="data_delete_all_text">Se eliminarán de este dispositivo todos los datos y ajustes de esta app. Los archivos que haya guardado o enviado se conservan.</string>
+    <string name="data_storage_alert">El almacenamiento está casi lleno: %1$s libres. Al ritmo actual podría agotarse pronto. Libere espacio, o cree una copia de seguridad y elimine registros antiguos o acorte «%2$s».</string>
+    <string name="data_storage_settings">Ajustes de almacenamiento</string>
+    <string name="data_settings_open">Ajustes de datos</string>
+    <string name="data_storage_close">Cerrar</string>
+    <string name="data_damaged">Los datos de esta app están dañados. No se ha eliminado nada.</string>
+</resources>

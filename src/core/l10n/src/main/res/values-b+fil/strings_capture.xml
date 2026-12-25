@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Pagbasa ng QR</string>
+    <string name="capture_qr_tips_body">Binabasa ang QR sa device na ito mula sa iyong larawan. Para sa pinakamagandang resulta:\n• Isang QR lang ang kunan ng larawan. Kung may ilang magkakaibang QR sa larawan, walang mababasa.\n• Isama sa larawan ang buong QR, pati ang maliwanag na gilid sa paligid nito.\n• Tiyaking malinaw ang QR, maliwanag, hindi masyadong maliit, at kinunan mula sa harap.\n• Iwasan ang reflection, tupi at kurbadong ibabaw.\nMay mga QR na hindi mababasa: mga sira o masyadong pinaganda (malalaking logo, mababang contrast), maliliit na uri gaya ng Micro QR at rectangular QR, mga QR na hinati sa ilang magkakaugnay na code, at iba pang uri ng barcode.</string>
+    <string name="capture_barcode_tips_title">Pagbasa ng barcode</string>
+    <string name="capture_barcode_tips_body">Binabasa ang barcode sa device na ito mula sa iyong larawan. Para sa pinakamagandang resulta:\n• Isang barcode lang ang kunan ng larawan. Kung may ilang magkakaibang barcode sa larawan, walang mababasa.\n• Isama sa larawan ang buong barcode, pati ang maliwanag na margin sa magkabilang dulo.\n• Hawakan nang tuwid ang camera at sapat na malapit para masakop ng mga guhit ang malaking bahagi ng lapad ng larawan, at tiyaking malinaw ang mga ito.\n• Iwasan ang reflection at kurbadong ibabaw.\nMay mga barcode na hindi mababasa: mga sira, putol o napakaliit, stacked barcode, at mga 2D code gaya ng QR.</string>
+    <string name="capture_action_save">I-save</string>
+    <string name="capture_saved">Na-save ang tala</string>
+    <string name="capture_save_failed">Hindi ma-save ang tala. Subukan ulit.</string>
+    <string name="capture_unsaved_title">Itapon ang mga inilagay?</string>
+    <string name="capture_unsaved_body">Hindi pa naka-save ang talang ito. Kung aalis ka ngayon, mawawala ang mga inilagay mo.</string>
+    <string name="capture_unsaved_discard">Itapon</string>
+    <string name="capture_unsaved_keep">Ituloy ang pag-edit</string>
+    <string name="capture_draft_resume_text">May hindi pa naka-save na tala ka mula %1$s.</string>
+    <string name="capture_draft_resume_changes_text">May mga hindi pa naka-save na pagbabago ka mula %1$s.</string>
+    <string name="capture_draft_resume">Ituloy</string>
+    <string name="capture_draft_discard">Itapon ito</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d sa %2$d larawan</item>
+        <item quantity="other">%1$d sa %2$d larawan</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Magdagdag ng kahit %d larawan.</item>
+        <item quantity="other">Magdagdag ng kahit %d larawan.</item>
+    </plurals>
+    <string name="capture_photo_take">Kumuha ng larawan</string>
+    <string name="capture_photo_choose">Pumili ng larawan</string>
+    <string name="capture_photo_description">Larawan %1$d</string>
+    <string name="capture_attachment_earlier">Iuna</string>
+    <string name="capture_attachment_later">Ihuli</string>
+    <string name="capture_attachment_remove">Alisin</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d sa %2$d audio clip</item>
+        <item quantity="other">%1$d sa %2$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Magdagdag ng kahit %d audio clip.</item>
+        <item quantity="other">Magdagdag ng kahit %d audio clip.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hanggang %1$s bawat clip</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">I-play</string>
+    <string name="capture_audio_stop_playback">Ihinto</string>
+    <string name="capture_audio_record">Mag-record</string>
+    <string name="capture_audio_choose">Pumili ng audio file</string>
+    <string name="capture_audio_recording">Nagre-record %1$s</string>
+    <string name="capture_audio_stop_recording">Ihinto</string>
+    <string name="capture_media_processing">Pinoproseso…</string>
+    <string name="capture_microphone_title">Mikropono</string>
+    <string name="capture_microphone_explanation">Para makapag-record ng audio clip, kailangan ng app na ito ng access sa mikropono. Nagre-record lang ito habang nagre-record ka ng clip, at sa device na ito itinatago ang mga clip.</string>
+    <string name="capture_microphone_continue">Magpatuloy</string>
+    <string name="capture_microphone_off">Naka-off ang access sa mikropono para sa app na ito, kaya hindi ito makapag-record. Maaari mo itong i-on sa settings ng app, o magdagdag na lang ng audio file.</string>
+    <string name="capture_microphone_settings">Buksan ang settings</string>
+    <string name="capture_scan_take_picture">Kumuha ng larawan</string>
+    <string name="capture_scan_choose_picture">Pumili ng larawan</string>
+    <string name="capture_scan_not_found">Walang nakitang code sa larawan. Tingnan ang mga tip at subukan ulit.</string>
+    <string name="capture_scan_several">May ilang code sa larawan. Isang code lang ang kunan.</string>
+    <string name="capture_scan_unreadable">Hindi mabasa ang larawang ito.</string>
+    <string name="capture_photo_limit">Nasa pinakamaraming pinapayagang larawan na ang tala.</string>
+    <string name="capture_photo_unreadable">Hindi magagamit ang larawang ito.</string>
+    <string name="capture_audio_limit">Nasa pinakamaraming pinapayagang audio clip na ang tala.</string>
+    <string name="capture_audio_too_long">Masyadong mahaba ang audio clip na ito.</string>
+    <string name="capture_audio_unreadable">Hindi magagamit ang audio file na ito.</string>
+    <string name="capture_audio_recording_failed">Hindi makapagsimula ang pag-record. Subukan ulit.</string>
+    <string name="capture_audio_playback_failed">Hindi ma-play ang audio clip na ito.</string>
+</resources>

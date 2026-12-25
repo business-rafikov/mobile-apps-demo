@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Usoro</string>
+    <string name="export_file_summary">Nchịkọta</string>
+    <string name="export_file_created">Emepụtara</string>
+    <string name="export_count">Ndekọ: %1$d</string>
+    <string name="export_format_xlsx">Mpempe mgbakọ (XLSX)</string>
+    <string name="export_format_csv">Tebụl dị mfe (CSV)</string>
+    <string name="export_format_txt">Ederede a na-agụ agụ (TXT)</string>
+    <string name="export_include_photos">Tinye foto</string>
+    <string name="export_include_audio">Tinye mkpirisi ụda</string>
+    <string name="export_state_protected">A ga-eji paswọọdụ chebe faịlụ.</string>
+    <string name="export_state_unprotected">A gaghị echebe faịlụ. Onye ọ bụla nwetara faịlụ nwere ike ịgụ ya, tinyere ọrụ ozi ma ọ bụ email.</string>
+    <string name="export_password_label">Paswọọdụ</string>
+    <string name="export_password_show">Gosi paswọọdụ</string>
+    <string name="export_password_hide">Zoo paswọọdụ</string>
+    <string name="export_password_generate">Mepụta paswọọdụ</string>
+    <string name="export_password_too_short">Jiri ma ọ dịkarịa ala mkpụrụ edemede %1$d.</string>
+    <string name="export_password_weak">Paswọọdụ adịghị ike</string>
+    <string name="export_password_medium">Paswọọdụ dị n\'etiti</string>
+    <string name="export_password_strong">Paswọọdụ siri ike</string>
+    <string name="export_password_guidance">Ziga paswọọdụ n\'ụzọ ọzọ na-abụghị nke faịlụ. Onye nnata chọrọ mmemme na-emepe faịlụ ZIP e ji AES zoo, dịka 7-Zip, WinRAR ma ọ bụ Keka.</string>
+    <string name="export_notice_title">Tupu ị bupụ</string>
+    <string name="export_notice_body">• Faịlụ na-apụ na nchebe nke ngwa a.\n• Ọ bụ gị na-ahụ maka onye na-anata ya na otu i si eziga ya.\n• Data onwe onye e zigara site na ngwa ozi ma ọ bụ email nwere ike ịdị n\'okpuru iwu nchebe data.</string>
+    <string name="export_notice_hide">Egosila ọzọ</string>
+    <string name="export_create">Mepụta faịlụ</string>
+    <string name="export_phase_preparing">Na-akwado…</string>
+    <string name="export_phase_records">Na-ede ndekọ…</string>
+    <string name="export_phase_attachments">Na-agbakwunye foto na mkpirisi ụda…</string>
+    <string name="export_phase_finishing">Na-emecha…</string>
+    <string name="export_failed">Enweghị ike imepụta faịlụ. Nwaa ọzọ.</string>
+    <string name="export_storage_full">Ohere ezughị. Mee ka ma ọ dịkarịa ala %1$s tọgbọ ma nwaa ọzọ.</string>
+    <string name="export_ready">Faịlụ dị njikere.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

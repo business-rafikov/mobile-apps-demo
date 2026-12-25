@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Hajee koee shreni nathee</string>
+    <string name="categories_empty_body">Tame umerelee shrenio aheen dekhaashe. Darek shrenimaan peta-shrenio hoee shake chhe.</string>
+    <string name="categories_no_match">Tamaaree shodh saathe koee shreni maltee nathee.</string>
+    <string name="categories_new_title">Navee shreni</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mukhya shreni</string>
+    <string name="categories_parent_none">Koee naheen (tochanun star)</string>
+    <string name="categories_parent_locked">Aa shrenimaan peta-shrenio chhe, tethee te tochana star par rahe chhe.</string>
+    <string name="categories_unsaved_body">Aa shrenimaan tamaaraa pheraphaaro hajee sev thayaa nathee. Hamanaan bahaar jasho to te khovaaee jashe.</string>
+    <string name="categories_save_failed">Shreni sev thaee shakee naheen. Pharee prayaas karo.</string>
+    <string name="categories_missing">Aa shreni have astitvamaan nathee.</string>
+    <string name="categories_delete_title">Aa shreni dileet karavee chhe?</string>
+    <string name="categories_delete_body">Tenee peta-shrenio pan dileet thashe. Record rahesh; te maatr aa shrenio gumaavashe. Aa paachhun pheravee shakaatun nathee.</string>
+    <string name="categories_delete_subcategories">Peta-shrenio: %1$d</string>
+    <string name="categories_delete_items">Joditaa record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Koee shreni nathee</string>
+    <string name="categories_item_choose">Shrenio pasand karo</string>
+</resources>

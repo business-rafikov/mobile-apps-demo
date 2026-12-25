@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Азырынча категория жок</string>
+    <string name="categories_empty_body">Сиз кошкон категориялар бул жерде көрүнөт. Ар бир категориянын ички категориялары болушу мүмкүн.</string>
+    <string name="categories_no_match">Издөөңүзгө дал келген категория жок.</string>
+    <string name="categories_new_title">Жаңы категория</string>
+    <string name="categories_name_label">Аталышы</string>
+    <string name="categories_parent_label">Ата категория</string>
+    <string name="categories_parent_none">Жок (жогорку деңгээл)</string>
+    <string name="categories_parent_locked">Бул категориянын ички категориялары бар, ошондуктан ал жогорку деңгээлде калат.</string>
+    <string name="categories_unsaved_body">Бул категориядагы өзгөртүүлөрүңүз али сакталган жок. Азыр чыксаңыз, алар жоголот.</string>
+    <string name="categories_save_failed">Категорияны сактоо мүмкүн болгон жок. Кайра аракет кылыңыз.</string>
+    <string name="categories_missing">Бул категория мындан ары жок.</string>
+    <string name="categories_delete_title">Бул категория өчүрүлсүнбү?</string>
+    <string name="categories_delete_body">Анын ички категориялары да өчүрүлөт. Жазуулар калат; алар бул категориялардан гана ажырайт. Бул аракетти артка кайтаруу мүмкүн эмес.</string>
+    <string name="categories_delete_subcategories">Ички категориялар: %1$d</string>
+    <string name="categories_delete_items">Байланышкан жазуулар: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Категория жок</string>
+    <string name="categories_item_choose">Категорияларды тандоо</string>
+</resources>

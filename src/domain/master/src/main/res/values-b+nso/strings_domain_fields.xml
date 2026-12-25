@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Hlogo</string>
+    <string name="domain_fields_description_label">Tlhalošo</string>
+    <string name="domain_fields_rate_label">Phesente</string>
+    <string name="domain_fields_enabled_label">E bulegile</string>
+    <string name="domain_fields_phone_label">Mogala</string>
+    <string name="domain_fields_photos_label">Diswantšho</string>
+    <string name="domain_fields_voice_notes_label">Dinoutse tša lentšu</string>
+    <string name="domain_fields_reference_qr_label">QR ya tšhupetšo</string>
+    <string name="domain_fields_barcode_label">Barekhoutu</string>
+</resources>

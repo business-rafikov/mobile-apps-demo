@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Mutindu</string>
+    <string name="export_file_summary">Na bunkufi</string>
+    <string name="export_file_created">Salamaka</string>
+    <string name="export_count">Bansangu: %1$d</string>
+    <string name="export_format_xlsx">Lukaya ya kutanga (XLSX)</string>
+    <string name="export_format_csv">Tablo ya pete (CSV)</string>
+    <string name="export_format_txt">Masono ya kutanga (TXT)</string>
+    <string name="export_include_photos">Yika bifwanisu</string>
+    <string name="export_include_audio">Yika bitini</string>
+    <string name="export_state_protected">Bafishie ta taninama na mpovo ya kinsweki.</string>
+    <string name="export_state_unprotected">Bafishie ta taninama ve. Konso muntu yina ta baka fishie lenda tanga yo, ata kisalu ya bansangu to email.</string>
+    <string name="export_password_label">Mpovo ya kinsweki</string>
+    <string name="export_password_show">Songa mpovo ya kinsweki</string>
+    <string name="export_password_hide">Sweka mpovo ya kinsweki</string>
+    <string name="export_password_generate">Sala mpovo ya kinsweki</string>
+    <string name="export_password_too_short">Sadila bisono %1$d to kuluta.</string>
+    <string name="export_password_weak">Mpovo ya kulemba</string>
+    <string name="export_password_medium">Mpovo ya kati-kati</string>
+    <string name="export_password_strong">Mpovo ya ngolo</string>
+    <string name="export_password_guidance">Tinda mpovo ya kinsweki na nzila ya nkaka, kansi ya fishie ve. Muntu yina ta baka yo kele na mfunu ya programe yina ke zibulaka bafishie ZIP ya kukangama na AES, bonso 7-Zip, WinRAR to Keka.</string>
+    <string name="export_notice_title">Na ntwala ya kubasisa</string>
+    <string name="export_notice_body">• Fishie ke basika na lutaninu ya aplikasio yai.\n• Nge kele na mukumba ya muntu yina ta baka yo mpi ya mutindu nge ta tinda yo.\n• Bansangu ya muntu yina me tindama na bansangu to email lenda vwanda na nsi ya nsiku ya lutaninu.</string>
+    <string name="export_notice_hide">Songa yo diaka ve</string>
+    <string name="export_create">Sala fishie</string>
+    <string name="export_phase_preparing">Ke yidika…</string>
+    <string name="export_phase_records">Ke sonika bansangu…</string>
+    <string name="export_phase_attachments">Ke yika bifwanisu ti bitini…</string>
+    <string name="export_phase_finishing">Ke manisa…</string>
+    <string name="export_failed">Fishie me salama ve. Meka diaka.</string>
+    <string name="export_storage_full">Kisika me fwana ve. Katula %1$s to kuluta mpi meka diaka.</string>
+    <string name="export_ready">Fishie me yilama.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

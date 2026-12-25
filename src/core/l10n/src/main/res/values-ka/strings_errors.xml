@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">მოწყობილობის მეხსიერება სავსეა. გაათავისუფლეთ ადგილი და სცადეთ ხელახლა.</string>
+    <string name="errors_save_failed">შენახვა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="errors_settings_unreadable">პარამეტრების წაკითხვა შეუძლებელია. სცადეთ ხელახლა.</string>
+    <string name="errors_settings_reset">პარამეტრები დაზიანებული იყო და ჩამოიყარა. შეამოწმეთ ისინი.</string>
+</resources>

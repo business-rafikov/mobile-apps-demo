@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बैकअप बनाएँ</string>
+    <string name="data_backup_content">बैकअप में आपके सभी रिकॉर्ड, फ़ोटो और ऑडियो क्लिप होते हैं, लेकिन सेटिंग नहीं।</string>
+    <string name="data_operation_running">दूसरा काम अभी चल रहा है। उसके पूरा होने तक रुकें।</string>
+    <string name="data_restore">बैकअप से वापस लाएँ</string>
+    <string name="data_restore_choose">बैकअप फ़ाइल चुनें</string>
+    <string name="data_restore_wrong_password">पासवर्ड गलत है</string>
+    <string name="data_restore_not_backup">यह फ़ाइल खराब है या इस ऐप का बैकअप नहीं है।</string>
+    <string name="data_restore_newer">यह बैकअप ऐप के नए संस्करण से बना है। पहले ऐप अपडेट करें।</string>
+    <string name="data_restore_merge">मौजूदा डेटा में जोड़ें</string>
+    <string name="data_restore_merge_text">अगर कोई रिकॉर्ड दोनों में है, तो आखिरी बार बदला गया संस्करण रखा जाता है।</string>
+    <string name="data_restore_replace">मौजूदा डेटा बदलें</string>
+    <string name="data_restore_replace_text">ऐप में अभी मौजूद सारा डेटा पहले हटाया जाता है।</string>
+    <string name="data_restore_done">बैकअप वापस लाया गया।</string>
+    <string name="data_restore_links">फ़ोन के संपर्क से अब न जुड़े संपर्क: %1$d</string>
+    <string name="data_retention_keep">रिकॉर्ड रखने की अवधि</string>
+    <string name="data_retention_forever">हमेशा</string>
+    <string name="data_retention_custom">अपनी पसंद के दिन</string>
+    <string name="data_retention_interval">पुराने रिकॉर्ड हटाएँ</string>
+    <string name="data_interval_daily">हर दिन</string>
+    <string name="data_interval_weekly">हर हफ़्ते</string>
+    <string name="data_interval_biweekly">हर 2 हफ़्ते</string>
+    <string name="data_interval_monthly">हर महीने (30 दिन)</string>
+    <string name="data_retention_tasks">पुराने कार्य हटाएँ</string>
+    <string name="data_retention_count">अभी हटाए जाने वाले रिकॉर्ड: %1$s</string>
+    <string name="data_retention_count_tasks">अभी हटाए जाने वाले कार्य: %1$s</string>
+    <string name="data_retention_notice">कई देशों में कर और लेखा कानूनों के अनुसार व्यवसाय के रिकॉर्ड कई साल तक रखने होते हैं। इनका पालन करना आपकी ज़िम्मेदारी है।</string>
+    <string name="data_reminder">बैकअप रिमाइंडर</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">कुछ समय से बैकअप नहीं बनाया गया है। अगर यह डिवाइस खो जाए या खराब हो जाए, तो आपका डेटा भी खो जाएगा।</string>
+    <string name="data_delete_all">सारा डेटा हटाएँ</string>
+    <string name="data_delete_all_text">इस ऐप का सारा डेटा और सेटिंग इस डिवाइस से हटा दी जाएँगी। आपकी सेव की गई या भेजी गई फ़ाइलें बनी रहेंगी।</string>
+    <string name="data_storage_alert">स्टोरेज लगभग भर गया है: %1$s खाली। इस रफ़्तार से यह जल्द ख़त्म हो सकता है। जगह खाली करें, या बैकअप बनाकर पुराने रिकॉर्ड हटाएँ या “%2$s” घटाएँ।</string>
+    <string name="data_storage_settings">स्टोरेज सेटिंग</string>
+    <string name="data_settings_open">डेटा सेटिंग</string>
+    <string name="data_storage_close">बंद करें</string>
+    <string name="data_damaged">इस ऐप का डेटा खराब हो गया है। कुछ भी हटाया नहीं गया है।</string>
+</resources>

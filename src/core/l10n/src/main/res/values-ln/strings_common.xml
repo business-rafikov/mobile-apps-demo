@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kozonga</string>
+    <string name="common_busy">Ezali kosala…</string>
+    <string name="common_busy_still_working">Ezali naino kosala. Ekoki kozwa mwa ntango.</string>
+    <string name="common_action_ok">Malamu</string>
+    <string name="common_action_cancel">Kotika</string>
+    <string name="common_search_label">Koluka</string>
+    <string name="common_search_nothing_found">Eloko ezwami te</string>
+    <string name="common_action_retry">Komeka lisusu</string>
+    <string name="common_action_home">Ndako</string>
+    <string name="common_action_filter">Pona</string>
+    <string name="common_action_add_new">Bakisa ya sika</string>
+    <string name="common_action_delete">Longola</string>
+    <string name="common_action_done">Esili</string>
+    <string name="common_action_export">Kobimisa</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ezali kotika…</string>
+    <string name="common_progress_cancel_title">Kotelemisa sikoyo?</string>
+    <string name="common_progress_cancel_body">Oyo esalemi kino sikoyo ekobwakama.</string>
+    <string name="common_progress_cancel_confirm">Kotelemisa</string>
+    <string name="common_progress_cancel_keep">Kokoba</string>
+</resources>

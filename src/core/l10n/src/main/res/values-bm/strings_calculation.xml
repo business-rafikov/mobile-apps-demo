@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Tilali ni fu ye</string>
+    <string name="calculation_error_overflow">Nimɔrɔ ka bon kojugu</string>
+    <string name="calculation_error_invalid_input">Kunnafoni donnen tɛ ɲɛ</string>
+    <string name="calculation_verify_results">Jaabiw sɛgɛsɛgɛ sani u ka kɛ fanga baaraw la.</string>
+</resources>

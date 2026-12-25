@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Krio</string>
+    <string name="languages_group_africa_european">Afrika – Yurop langwej dɛn</string>
+    <string name="languages_group_europe">Yurop</string>
+    <string name="languages_group_africa_indigenous">Afrika – Afrikan langwej dɛn</string>
+    <string name="languages_group_central_asia">Sɛntral Esha</string>
+    <string name="languages_group_east_asia">Ist Esha</string>
+    <string name="languages_group_south_asia">India, Pakistan ɛn di kɔntri dɛn we de nia</string>
+    <string name="languages_group_latin_america">Latin Amɛrika</string>
+    <string name="languages_group_middle_east">Midul Ist</string>
+    <string name="languages_group_southeast_asia">Saut-Ist Esha</string>
+    <string name="languages_country_section">Langwej dɛn na %1$s</string>
+    <string name="languages_country_section_unknown">Langwej dɛn we wi de advays</string>
+</resources>

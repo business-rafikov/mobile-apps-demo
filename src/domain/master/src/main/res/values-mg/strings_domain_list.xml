@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Ny vaovao indrindra aloha</string>
+    <string name="domain_list_sort_oldest">Ny tranainy indrindra aloha</string>
+    <string name="domain_list_sort_title">Lohateny A–Z</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Durung wenten cathetan</string>
+    <string name="records_empty_body_add">Cathetan sane katambahang pacang katon iriki.</string>
+    <string name="records_load_failed">Cathetan nenten prasida kamuat.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Napi kemanten</string>
+    <string name="records_no_match">Nenten wenten cathetan sane cocok ring pangrereh utawi filter ragane.</string>
+    <string name="records_clear_search_and_filters">Ilangang pangrereh miwah filter</string>
+    <string name="records_delete_title">Ilangang cathetan puniki?</string>
+    <string name="records_delete_body">Foto, klip audio, tautan miwah pangubah sane durung kasimpen taler kailangang. Puniki nenten prasida kawurungang.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip audio: %1$d</string>
+    <string name="records_delete_many_title">Ilangang cathetan sane kapilih?</string>
+    <string name="records_delete_many_body">Foto, klip audio, tautan miwah pangubah sane durung kasimpen taler kailangang. Puniki nenten prasida kawurungang.</string>
+    <string name="records_selected_count">Kapilih: %1$d</string>
+    <string name="records_select_all">Pilih sami</string>
+    <string name="records_delete_failed">Ngilangang nenten prasida. Cobin malih.</string>
+    <string name="records_missing">Cathetan puniki sampun nenten wenten.</string>
+    <string name="records_item_none">Nenten wenten cathetan</string>
+    <string name="records_item_choose">Pilih cathetan</string>
+    <string name="records_filter_more">Filter lianan</string>
+    <string name="records_filter_form_body">Nyihnayang cathetan sane cocok sareng pinih kidik asiki pilihan ring soang-soang grup sane kaanggen. Kategori ngranjing subkategorinnyane.</string>
+    <string name="records_filter_task_types">Soroh pakaryan</string>
+    <string name="records_filter_apply">Cihnayang cathetan</string>
+</resources>

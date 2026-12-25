@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ゼロで除算</string>
+    <string name="calculation_error_overflow">数値が大きすぎます</string>
+    <string name="calculation_error_invalid_input">入力が無効です</string>
+    <string name="calculation_verify_results">正式に使用する前に結果を確認してください。</string>
+</resources>

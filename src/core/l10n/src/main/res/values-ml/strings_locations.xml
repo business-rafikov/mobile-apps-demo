@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ഇതുവരെ സ്ഥലങ്ങളില്ല</string>
+    <string name="locations_no_match">നിങ്ങളുടെ ഫിൽട്ടറിന് യോജിച്ച സ്ഥലങ്ങളില്ല.</string>
+    <string name="locations_new_title">പുതിയ സ്ഥലം</string>
+    <string name="locations_coordinates_label">കോർഡിനേറ്റുകൾ</string>
+    <string name="locations_coordinates_get">കോർഡിനേറ്റുകൾ എടുക്കുക</string>
+    <string name="locations_latitude">അക്ഷാംശം</string>
+    <string name="locations_longitude">രേഖാംശം</string>
+    <string name="locations_accuracy">കൃത്യത</string>
+    <string name="locations_accuracy_meters">കൃത്യത (m)</string>
+    <string name="locations_measured">അളന്ന സമയം</string>
+    <string name="locations_coordinates_explanation">ആപ്പ് ഈ ഉപകരണത്തിന്റെ സ്ഥാനം 30 സെക്കൻഡ് വരെ വായിച്ച് ഏറ്റവും കൃത്യമായ ഫലം സൂക്ഷിക്കുന്നു.</string>
+    <string name="locations_precise">കൃത്യം</string>
+    <string name="locations_approximate">ഏകദേശം</string>
+    <string name="locations_failed">സ്ഥാനം കണ്ടെത്താനായില്ല.</string>
+    <string name="locations_off">ഈ ഉപകരണത്തിൽ ലൊക്കേഷൻ ഓഫാണ്.</string>
+    <string name="locations_permission_off">ആപ്പിന് ഈ ഉപകരണത്തിന്റെ ലൊക്കേഷൻ ഉപയോഗിക്കാനാവില്ല. നിങ്ങൾക്ക് ക്രമീകരണങ്ങളിൽ അനുവദിക്കാം.</string>
+    <string name="locations_item_choose">സ്ഥലങ്ങൾ തിരഞ്ഞെടുക്കുക</string>
+</resources>

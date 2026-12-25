@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Balik</string>
+    <string name="common_busy">Nagaobra…</string>
+    <string name="common_busy_still_working">Nagaobra pa. Mahimo nga madugay sing diutay.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kanselahon</string>
+    <string name="common_search_label">Pangita</string>
+    <string name="common_search_nothing_found">Wala sang nakita</string>
+    <string name="common_action_retry">Tilawi liwat</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Salaon</string>
+    <string name="common_action_add_new">Magdugang sang bag-o</string>
+    <string name="common_action_delete">Panasan</string>
+    <string name="common_action_done">Tapos na</string>
+    <string name="common_action_export">I-export</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ginakansela…</string>
+    <string name="common_progress_cancel_title">Untaton na subong?</string>
+    <string name="common_progress_cancel_body">Ihaboy ang nahimo na.</string>
+    <string name="common_progress_cancel_confirm">Untaton</string>
+    <string name="common_progress_cancel_keep">Ipadayon</string>
+</resources>

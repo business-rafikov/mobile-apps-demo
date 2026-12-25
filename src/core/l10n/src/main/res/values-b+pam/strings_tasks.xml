@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ala pang obra</string>
+    <string name="tasks_empty_body">Lumitaw keni deng obra a ibili mu.</string>
+    <string name="tasks_no_match">Alang obrang tutugma king filter mu.</string>
+    <string name="tasks_new_title">Bayung obra</string>
+    <string name="tasks_show_done">Pakit la deng ayari nang obra</string>
+    <string name="tasks_description_label">Paglarawan</string>
+    <string name="tasks_details_label">Deng detalye</string>
+    <string name="tasks_severity_label">Kaimpurtantian</string>
+    <string name="tasks_severity_standard">Karaniwan</string>
+    <string name="tasks_severity_important">Maimpurtanti</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Obra</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Tauling aldo</string>
+    <string name="tasks_cost_label">Gastus</string>
+    <string name="tasks_done_label">Ayari na</string>
+    <string name="tasks_assignee_label">Makatuking gagawa</string>
+    <string name="tasks_assignee_choose">Mamili gagawa</string>
+    <string name="tasks_item_choose">Mamili obra</string>
+</resources>

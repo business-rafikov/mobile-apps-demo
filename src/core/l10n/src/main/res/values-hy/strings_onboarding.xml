@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Ընտրեք Ձեր լեզուն</string>
+    <string name="onboarding_continue">Շարունակել</string>
+    <string name="onboarding_adult_title">Դուք 18 տարեկան կամ մեծ ե՞ք</string>
+    <string name="onboarding_adult_body">Այս հավելվածը միայն չափահասների համար է։ Խնդրում ենք հաստատել, որ Դուք 18 տարեկան կամ ավելի մեծ եք։</string>
+    <string name="onboarding_adult_yes">Այո, ես 18 կամ ավելի եմ</string>
+    <string name="onboarding_adult_no">Ոչ</string>
+    <string name="onboarding_not_adult_title">Միայն չափահասների համար</string>
+    <string name="onboarding_not_adult_body">Այս հավելվածն օգտագործելու համար պետք է լինեք 18 տարեկան կամ ավելի մեծ։</string>
+    <string name="onboarding_close_app">Փակել հավելվածը</string>
+    <string name="onboarding_terms_title">Պայմաններ և գաղտնիություն</string>
+    <string name="onboarding_terms_body">Խնդրում ենք բացել և կարդալ ստորև ներկայացված յուրաքանչյուր փաստաթուղթ։ Սեղմելով «Ընդունել»՝ Դուք համաձայնում եք Օգտագործման պայմաններին և հաստատում եք, որ կարդացել եք Գաղտնիության քաղաքականությունը։</string>
+    <string name="onboarding_terms_updated_title">Թարմացված պայմաններ</string>
+    <string name="onboarding_terms_updated_body">Մեր իրավական փաստաթղթերը փոխվել են։ Խնդրում ենք բացել և կարդալ ստորև ներկայացված յուրաքանչյուր փաստաթուղթ, ապա սեղմել «Ընդունել»՝ հավելվածն օգտագործելը շարունակելու համար։</string>
+    <string name="onboarding_terms_opened">Բացված է</string>
+    <string name="onboarding_terms_not_opened">Դեռ բացված չէ</string>
+    <string name="onboarding_terms_open_hint">Բացեք յուրաքանչյուր փաստաթուղթ՝ «Ընդունել»-ը միացնելու համար։</string>
+    <string name="onboarding_terms_accept">Ընդունել</string>
+    <string name="onboarding_encryption_title">Ձեր տվյալները և գաղտնագրումը</string>
+    <string name="onboarding_encryption_body">Ըստ կանխադրման՝ Ձեր տվյալները այս սարքում պահվում են առանց գաղտնագրման։ Եթե գաղտնագրում եք ուզում, միացրեք այն մինչև զգայուն տվյալներ մուտքագրելը. մեկ անգամ առանց գաղտնագրման պահված տվյալները հետագայում հնարավոր չէ հուսալիորեն ջնջել սարքի հիշողությունից։</string>
+    <string name="onboarding_encryption_turn_on">Միացնել գաղտնագրումը</string>
+    <string name="onboarding_encryption_not_now">Ոչ հիմա</string>
+    <string name="onboarding_region_title">Երկիր և արժույթ</string>
+    <string name="onboarding_region_body">Ձեր երկիրը որոշում է, թե ինչպես են ցուցադրվում թվերը, ամսաթվերը և հեռախոսահամարները։ Արժույթն օգտագործվում է հավելվածի բոլոր գումարների համար։</string>
+    <string name="onboarding_region_country_label">Երկիր կամ տարածաշրջան</string>
+    <string name="onboarding_region_currency_choose">Ընտրել արժույթը</string>
+</resources>

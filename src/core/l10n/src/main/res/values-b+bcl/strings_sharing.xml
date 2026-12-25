@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Iba pa…</string>
+    <string name="sharing_target_save">I-save sa device</string>
+    <string name="sharing_subject">%1$s – export nin datos, %2$s</string>
+    <string name="sharing_body">Kaibang file: %2$s, mga rekord: %1$d</string>
+    <string name="sharing_large_file">Dakula ining file (%1$s). Dakul na serbisyo nin email an dai nag-aako nin attachment na labi sa 20 MB.</string>
+    <string name="sharing_app_missing">Dai nabuksan ining app. Magpili nin iba.</string>
+    <string name="sharing_file_expired">Mayo na an file. Gibohon giraray.</string>
+    <string name="sharing_saved">Na-save an file</string>
+    <string name="sharing_save_failed">Dai na-save an file. Probaran giraray.</string>
+    <string name="sharing_history_title">Mga in-export asin ihinirang file</string>
+    <string name="sharing_history_empty">Mayo pang file</string>
+    <string name="sharing_history_note">Dai ipinapahiling kan listahan na ini kun nakaabot an file.</string>
+    <string name="sharing_history_other_app">Ibang app</string>
+    <string name="sharing_history_encrypted">Naka-encrypt</string>
+</resources>

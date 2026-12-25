@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code DENSO WAVE INCORPORATED dagoh xongaaxagoh kurte asmatah calaamat kinni.</string>
+    <string name="about_legal_terms">Xoqoyuh Sharci</string>
+    <string name="about_legal_privacy">Qellisso Siyaasa</string>
+    <string name="about_legal_addendum">Osissa Sharci</string>
+    <string name="about_title">Taagah</string>
+    <string name="about_contacts">App biceynitih xagana</string>
+    <string name="about_contacts_subject">%1$s wagittam esser</string>
+    <string name="about_contacts_hint">Farmo atu dooritta appal rubsimtah, too appih qellisso siyaasa tantabiqqeh. Kalah marih numtin xagana marubina.</string>
+    <string name="about_open_failed">Tah fakah duddah app matan.</string>
+    <string name="about_copy">Kobbiya edis</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Inkih cakki dacrimeh</string>
+    <string name="about_licences">Fakut yan kodih idinitte</string>
+    <string name="about_diagnostics_send">Diagnostik rub</string>
+    <string name="about_diagnostics_clear">Diagnostik log baxxis</string>
+    <string name="about_diagnostics_preview">Tah diggaluk rubsimtam kinni.</string>
+    <string name="about_diagnostics_empty">Log foyya kinni.</string>
+</resources>

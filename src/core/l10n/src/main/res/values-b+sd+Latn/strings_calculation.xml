@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Zero saan wand</string>
+    <string name="calculation_error_overflow">Ang tamam wado aahe</string>
+    <string name="calculation_error_invalid_input">Galat maloomaat</string>
+    <string name="calculation_verify_results">Sarkari istemaal khaan agu nateeja jaanchyo.</string>
+</resources>

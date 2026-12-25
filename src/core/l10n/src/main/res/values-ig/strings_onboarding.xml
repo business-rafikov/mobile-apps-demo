@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Họrọ asụsụ gị</string>
+    <string name="onboarding_continue">Gaa n\'ihu</string>
+    <string name="onboarding_adult_title">Ị gbara afọ 18 ma ọ bụ karịa?</string>
+    <string name="onboarding_adult_body">Ngwa a bụ maka ndị okenye naanị. Biko kwado na ị gbara afọ 18 ma ọ bụ karịa.</string>
+    <string name="onboarding_adult_yes">Ee, agbaala m afọ 18</string>
+    <string name="onboarding_adult_no">Mba</string>
+    <string name="onboarding_not_adult_title">Ndị okenye naanị</string>
+    <string name="onboarding_not_adult_body">Ị ga-agbarịrị afọ 18 ma ọ bụ karịa iji jiri ngwa a.</string>
+    <string name="onboarding_close_app">Mechie ngwa</string>
+    <string name="onboarding_terms_title">Usoro na nzuzo</string>
+    <string name="onboarding_terms_body">Biko mepee ma gụọ akwụkwọ ọ bụla dị n\'okpuru. Site na ịpị Nabata, ị kwenyere na Usoro Ojiji ma kwado na ị gụọla Iwu Nzuzo.</string>
+    <string name="onboarding_terms_updated_title">Usoro emelitere</string>
+    <string name="onboarding_terms_updated_body">Akwụkwọ iwu anyị agbanweela. Biko mepee ma gụọ akwụkwọ ọ bụla dị n\'okpuru, wee pịa Nabata iji gaa n\'ihu iji ngwa ahụ.</string>
+    <string name="onboarding_terms_opened">Emepela</string>
+    <string name="onboarding_terms_not_opened">Emepebeghị</string>
+    <string name="onboarding_terms_open_hint">Mepee akwụkwọ ọ bụla iji mee ka Nabata rụọ ọrụ.</string>
+    <string name="onboarding_terms_accept">Nabata</string>
+    <string name="onboarding_encryption_title">Data gị na izo ya ezo</string>
+    <string name="onboarding_encryption_body">Na ndabara, a na-echekwa data gị na-ezoghị ezo na ngwaọrụ a. Ọ bụrụ na ịchọrọ izo ezo, gbanye ya tupu i tinye data dị mkpa: data e chekwara na-ezoghị ezo otu ugboro enweghị ike ihichapụ ya kpam kpam na nchekwa ngwaọrụ mgbe e mesịrị.</string>
+    <string name="onboarding_encryption_turn_on">Gbanye izo ezo</string>
+    <string name="onboarding_encryption_not_now">Ọ bụghị ugbu a</string>
+    <string name="onboarding_region_title">Obodo na ego</string>
+    <string name="onboarding_region_body">Obodo gị na-ekpebi otú e si egosi nọmba, ụbọchị na nọmba ekwentị. A na-eji ego a eme ihe maka ego niile dị na ngwa a.</string>
+    <string name="onboarding_region_country_label">Obodo ma ọ bụ mpaghara</string>
+    <string name="onboarding_region_currency_choose">Họrọ ego</string>
+</resources>

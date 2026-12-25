@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code nye DENSO WAVE INCORPORATED ƒe asitsadzidzedze ƒe dzesi si woŋlɔ ɖi.</string>
+    <string name="about_legal_terms">Zãzã ƒe Ɖoɖowo</string>
+    <string name="about_legal_privacy">Ameŋunyawo Dzidzɔkpɔkpɔ ƒe Ɖoɖo</string>
+    <string name="about_legal_addendum">Ɖoɖo bubuwo</string>
+    <string name="about_title">Tso app la ŋu</string>
+    <string name="about_contacts">App la wɔla ƒe kadodo</string>
+    <string name="about_contacts_subject">Biabia tso %1$s ŋu</string>
+    <string name="about_contacts_hint">Woɖoa gbedasiawo to app si nètia dzi, eye eƒe nyaɣaɣla ɖoɖowoe wɔa dɔ. Mègaɖo ame bubuwo ƒe nyatakakawo ɖa o.</string>
+    <string name="about_open_failed">App aɖeke mate ŋu aʋu esia o.</string>
+    <string name="about_copy">Kɔpi</string>
+    <string name="about_version">App la ƒe version</string>
+    <string name="about_copyright">© %1$s %2$s. Wolé gomekpɔkpɔwo katã ɖe asi.</string>
+    <string name="about_licences">Open-source mɔɖegbalẽwo</string>
+    <string name="about_diagnostics_send">Ɖo diagnostics ɖa</string>
+    <string name="about_diagnostics_clear">Tutu diagnostics log</string>
+    <string name="about_diagnostics_preview">Esia tututue woaɖo ɖa.</string>
+    <string name="about_diagnostics_empty">Naneke mele log la me o.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">এতিয়ালৈকে কোনো শ্ৰেণী নাই</string>
+    <string name="categories_empty_body">আপুনি যোগ কৰা শ্ৰেণীসমূহ ইয়াত দেখা যাব। প্ৰতিটো শ্ৰেণীৰ উপ-শ্ৰেণী থাকিব পাৰে।</string>
+    <string name="categories_no_match">আপোনাৰ সন্ধানৰ সৈতে কোনো শ্ৰেণী নিমিলে।</string>
+    <string name="categories_new_title">নতুন শ্ৰেণী</string>
+    <string name="categories_name_label">নাম</string>
+    <string name="categories_parent_label">মূল শ্ৰেণী</string>
+    <string name="categories_parent_none">নাই (শীৰ্ষ স্তৰ)</string>
+    <string name="categories_parent_locked">এই শ্ৰেণীটোৰ উপ-শ্ৰেণী আছে, সেয়ে ই শীৰ্ষ স্তৰতে থাকে।</string>
+    <string name="categories_unsaved_body">এই শ্ৰেণীত কৰা সালসলনি এতিয়াও ছেভ হোৱা নাই। এতিয়া ওলাই গ\'লে সেইবোৰ হেৰাই যাব।</string>
+    <string name="categories_save_failed">শ্ৰেণীটো ছেভ কৰিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="categories_missing">এই শ্ৰেণীটো আৰু নাই।</string>
+    <string name="categories_delete_title">এই শ্ৰেণীটো মচিবনে?</string>
+    <string name="categories_delete_body">ইয়াৰ উপ-শ্ৰেণীবোৰো মচা হ\'ব। ৰেকৰ্ডবোৰ থাকিব; সেইবোৰে কেৱল এই শ্ৰেণীবোৰ হেৰুৱাব। এইটো উভতাব নোৱাৰি।</string>
+    <string name="categories_delete_subcategories">উপ-শ্ৰেণী: %1$d</string>
+    <string name="categories_delete_items">সংযুক্ত ৰেকৰ্ড: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">কোনো শ্ৰেণী নাই</string>
+    <string name="categories_item_choose">শ্ৰেণী বাছক</string>
+</resources>

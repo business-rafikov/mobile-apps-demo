@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kria backup</string>
+    <string name="data_backup_content">Backup iha Ita-nia rejistu, foto no klipe áudiu hotu, maibé la iha konfigurasaun.</string>
+    <string name="data_operation_running">Knaar seluk sei la\'o hela. Hein to\'o hotu.</string>
+    <string name="data_restore">Restaura husi backup</string>
+    <string name="data_restore_choose">Hili ficheiru backup</string>
+    <string name="data_restore_wrong_password">Liafuan-xave la loos</string>
+    <string name="data_restore_not_backup">Ficheiru ne\'e aat ona ka la\'ós backup husi app ne\'e.</string>
+    <string name="data_restore_newer">Backup ne\'e halo ho versaun foun liu husi app. Atualiza app uluk.</string>
+    <string name="data_restore_merge">Aumenta ba dadus ne\'ebé iha</string>
+    <string name="data_restore_merge_text">Se rejistu iha rua hotu, versaun ne\'ebé troka ikus mak rai.</string>
+    <string name="data_restore_replace">Troka dadus ne\'ebé iha</string>
+    <string name="data_restore_replace_text">Dadus hotu ne\'ebé agora iha app sei hamoos uluk.</string>
+    <string name="data_restore_done">Backup restaura ona.</string>
+    <string name="data_restore_links">Kontaktu ne\'ebé la liga ona ho kontaktu telefone: %1$d</string>
+    <string name="data_retention_keep">Rai rejistu durante</string>
+    <string name="data_retention_forever">Ba nafatin</string>
+    <string name="data_retention_custom">Númeru loron rasik</string>
+    <string name="data_retention_interval">Hamoos rejistu ne\'ebé liu tempu</string>
+    <string name="data_interval_daily">Loroloron</string>
+    <string name="data_interval_weekly">Semana-semana</string>
+    <string name="data_interval_biweekly">Semana 2 dala ida</string>
+    <string name="data_interval_monthly">Fulafulan (loron 30)</string>
+    <string name="data_retention_tasks">Hamoos knaar ne\'ebé liu tempu</string>
+    <string name="data_retention_count">Rejistu atu hamoos agora: %1$s</string>
+    <string name="data_retention_count_tasks">Knaar atu hamoos agora: %1$s</string>
+    <string name="data_retention_notice">Iha nasaun barak, lei kona-ba impostu no kontabilidade ezije atu rai rejistu negósiu nian durante tinan balu. Ita mak responsavel atu tuir lei sira-ne\'e.</string>
+    <string name="data_reminder">Lembrete backup</string>
+    <string name="data_reminder_off">Mate</string>
+    <string name="data_reminder_text">Kleur ona la halo backup. Se aparellu ida-ne\'e lakon ka aat, Ita-nia dadus mós lakon.</string>
+    <string name="data_delete_all">Hamoos dadus hotu</string>
+    <string name="data_delete_all_text">Dadus no konfigurasaun hotu app ida-ne\'e nian sei hamoos husi aparellu ida-ne\'e. Fixeiru ne\'ebé Ita rai ka haruka sei hela.</string>
+    <string name="data_storage_alert">Armazenamentu besik nakonu: %1$s livre. Ho ritmu ida-ne\'e, bele hotu lalais. Halo mamuk fatin, ka halo backup no hamoos rejistu tuan ka hamenus “%2$s”.</string>
+    <string name="data_storage_settings">Konfigurasaun armazenamentu</string>
+    <string name="data_settings_open">Konfigurasaun dadus</string>
+    <string name="data_storage_close">Taka</string>
+    <string name="data_damaged">Dadus app ida-ne\'e nian aat ona. La iha buat ida mak hamoos.</string>
+</resources>

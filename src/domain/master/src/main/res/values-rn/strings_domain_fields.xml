@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Umutwe</string>
+    <string name="domain_fields_description_label">Insobanuro</string>
+    <string name="domain_fields_rate_label">Igipimo</string>
+    <string name="domain_fields_enabled_label">Birakora</string>
+    <string name="domain_fields_phone_label">Terefone</string>
+    <string name="domain_fields_photos_label">Amafoto</string>
+    <string name="domain_fields_voice_notes_label">Ubutumwa bw\'ijwi</string>
+    <string name="domain_fields_reference_qr_label">QR y\'indango</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Hatsotso aɖeke meli haɖe o</string>
+    <string name="categories_empty_body">Hatsotso siwo nàtsɔ akpe ɖe eŋu la adze le afi sia. Hatsotso ɖesiaɖe ate ŋu akpɔ hatsotso suewo.</string>
+    <string name="categories_no_match">Hatsotso aɖeke mewɔ ɖeka kple nusi dim nèle o.</string>
+    <string name="categories_new_title">Hatsotso yeye</string>
+    <string name="categories_name_label">Ŋkɔ</string>
+    <string name="categories_parent_label">Hatsotso gã</string>
+    <string name="categories_parent_none">Naneke o (etame)</string>
+    <string name="categories_parent_locked">Hatsotso sia kpɔ hatsotso suewo, eya ta anɔ etame.</string>
+    <string name="categories_unsaved_body">Tɔtrɔ siwo nèwɔ le hatsotso sia ŋu la, womedzra wo ɖo haɖe o. Ne èdzo azɔ la, woabu.</string>
+    <string name="categories_save_failed">Womete ŋu dzra hatsotso la ɖo o. Gate kpɔ.</string>
+    <string name="categories_missing">Hatsotso sia meli o.</string>
+    <string name="categories_delete_title">Tutu hatsotso sia?</string>
+    <string name="categories_delete_body">Woatutu eƒe hatsotso suewo hã. Nuŋlɔɖiawo anɔ anyi; hatsotso siawo ko abu le wo si. Womate ŋu agbugbɔ esia o.</string>
+    <string name="categories_delete_subcategories">Hatsotso suewo: %1$d</string>
+    <string name="categories_delete_items">Nuŋlɔɖi siwo wotsɔ do kae: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Hatsotso aɖeke meli o</string>
+    <string name="categories_item_choose">Tia hatsotsowo</string>
+</resources>

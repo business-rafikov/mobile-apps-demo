@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Maca QR</string>
+    <string name="capture_qr_tips_body">QR diwaca ing piranti iki saka gambar sampeyan. Supaya asile apik:\n• Jupuken gambar mung siji QR. Yen gambar nuduhake sawetara QR sing beda-beda, ora ana siji-sijia sing diwaca.\n• Lebokna kabeh QR ing gambar, kalebu pinggiran padhang ing sakubenge.\n• Priksanen QR cetha, cukup padhang, ora cilik banget lan dipotret saka ngarep.\n• Aja nganti ana pantulan, lempitan lan permukaan sing mlengkung.\nSawetara QR ora bisa diwaca: sing rusak utawa digawe gaya banget (logo gedhe, kontras sithik), varian cilik kayata Micro QR lan QR persegi dawa, QR sing dipérang dadi sawetara kode sing nyambung, lan jinis barcode liyane.</string>
+    <string name="capture_barcode_tips_title">Maca barcode</string>
+    <string name="capture_barcode_tips_body">Barcode diwaca ing piranti iki saka gambar sampeyan. Supaya asile apik:\n• Jupuken gambar mung siji barcode. Yen gambar nuduhake sawetara barcode sing beda-beda, ora ana siji-sijia sing diwaca.\n• Lebokna kabeh barcode ing gambar, kalebu pinggiran padhang ing pucuk loro-lorone.\n• Cekel kamera kanthi jejeg lan cukup cedhak supaya garis-garise ngebaki akeh bagean ambane gambar, lan priksanen cetha.\n• Aja nganti ana pantulan lan permukaan sing mlengkung.\nSawetara barcode ora bisa diwaca: sing rusak, kepotong utawa cilik banget, barcode sing ditumpuk, lan kode 2D kayata QR.</string>
+    <string name="capture_action_save">Simpen</string>
+    <string name="capture_saved">Cathetan wis disimpen</string>
+    <string name="capture_save_failed">Cathetan ora bisa disimpen. Jajal maneh.</string>
+    <string name="capture_unsaved_title">Buang isian?</string>
+    <string name="capture_unsaved_body">Cathetan iki durung disimpen. Yen sampeyan metu saiki, isian sampeyan bakal ilang.</string>
+    <string name="capture_unsaved_discard">Buang</string>
+    <string name="capture_unsaved_keep">Terusna ngowahi</string>
+    <string name="capture_draft_resume_text">Sampeyan duwe cathetan sing durung disimpen saka %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Sampeyan duwe owahan sing durung disimpen saka %1$s.</string>
+    <string name="capture_draft_resume">Terusna</string>
+    <string name="capture_draft_discard">Buang wae</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d saka %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahna paling ora %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Jupuk foto</string>
+    <string name="capture_photo_choose">Pilih foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Luwih dhisik</string>
+    <string name="capture_attachment_later">Mburi</string>
+    <string name="capture_attachment_remove">Busak</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d saka %2$d klip swara</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahna paling ora %d klip swara.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Nganti %1$s saben klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Puter</string>
+    <string name="capture_audio_stop_playback">Mandheg</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Pilih berkas swara</string>
+    <string name="capture_audio_recording">Ngrekam %1$s</string>
+    <string name="capture_audio_stop_recording">Mandheg</string>
+    <string name="capture_media_processing">Lagi diproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Kanggo ngrekam klip swara, aplikasi iki butuh akses menyang mikrofon. Aplikasi mung ngrekam nalika sampeyan ngrekam klip, lan nyimpen klip ing piranti iki.</string>
+    <string name="capture_microphone_continue">Terusna</string>
+    <string name="capture_microphone_off">Akses mikrofon dipateni kanggo aplikasi iki, mula ora bisa ngrekam. Sampeyan bisa nguripake ing setelan aplikasi, utawa nambahake berkas swara.</string>
+    <string name="capture_microphone_settings">Bukak setelan</string>
+    <string name="capture_scan_take_picture">Jupuk gambar</string>
+    <string name="capture_scan_choose_picture">Pilih gambar</string>
+    <string name="capture_scan_not_found">Ora ana kode ing gambar. Delengen tips lan jajal maneh.</string>
+    <string name="capture_scan_several">Gambar nuduhake sawetara kode. Jupuken gambar mung siji kode.</string>
+    <string name="capture_scan_unreadable">Gambar iki ora bisa diwaca.</string>
+    <string name="capture_photo_limit">Cathetan iki wis duwe foto paling akeh sing diidinake.</string>
+    <string name="capture_photo_unreadable">Foto iki ora bisa dienggo.</string>
+    <string name="capture_audio_limit">Cathetan iki wis duwe klip swara paling akeh sing diidinake.</string>
+    <string name="capture_audio_too_long">Klip swara iki kedawan.</string>
+    <string name="capture_audio_unreadable">Berkas swara iki ora bisa dienggo.</string>
+    <string name="capture_audio_recording_failed">Rekaman ora bisa diwiwiti. Jajal maneh.</string>
+    <string name="capture_audio_playback_failed">Klip swara iki ora bisa diputer.</string>
+</resources>

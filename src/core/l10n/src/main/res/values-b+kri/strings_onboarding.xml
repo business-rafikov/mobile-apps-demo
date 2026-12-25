@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pik yu langwej</string>
+    <string name="onboarding_continue">Kɔntinyu</string>
+    <string name="onboarding_adult_title">Yu dɔn rich 18 ɔ pas?</string>
+    <string name="onboarding_adult_body">Dis ap na fɔ big pipul nɔmɔ. Duya kɔnfam se yu dɔn rich 18 ia ɔ pas.</string>
+    <string name="onboarding_adult_yes">Yɛs, a dɔn rich 18 ɔ pas</string>
+    <string name="onboarding_adult_no">Nɔ</string>
+    <string name="onboarding_not_adult_title">Big pipul nɔmɔ</string>
+    <string name="onboarding_not_adult_body">Yu fɔ dɔn rich 18 ɔ pas fɔ yuz dis ap.</string>
+    <string name="onboarding_close_app">Lɔk di ap</string>
+    <string name="onboarding_terms_title">Rul dɛn ɛn prayvesi</string>
+    <string name="onboarding_terms_body">Duya opin ɛn rid ɛni dɔkyumɛnt we de dɔŋ ya. If yu tap Gri, yu gri wit di Rul dɛn fɔ Yuz ɛn yu kɔnfam se yu dɔn rid di Polisi fɔ Prayvesi.</string>
+    <string name="onboarding_terms_updated_title">Nyu rul dɛn</string>
+    <string name="onboarding_terms_updated_body">Wi lɔ dɔkyumɛnt dɛn dɔn chenj. Duya opin ɛn rid ɛni dɔkyumɛnt we de dɔŋ ya, dɔn tap Gri fɔ kɔntinyu fɔ yuz di ap.</string>
+    <string name="onboarding_terms_opened">Yu dɔn opin am</string>
+    <string name="onboarding_terms_not_opened">Yu nɔ opin am yet</string>
+    <string name="onboarding_terms_open_hint">Opin ɛni dɔkyumɛnt fɔ mek Gri wok.</string>
+    <string name="onboarding_terms_accept">Gri</string>
+    <string name="onboarding_encryption_title">Yu data ɛn ɛnkripshɔn</string>
+    <string name="onboarding_encryption_body">Fɔ fɔs, dis fon de kip yu data we nɔ ɛnkript. If yu want ɛnkripshɔn, ɔn am bifo yu rayt ɛni sikrit data: data we dɛn dɔn kip wan tɛm we nɔ ɛnkript, yu nɔ go ebul dilit am kɔmplit frɔm di fon in spes leta.</string>
+    <string name="onboarding_encryption_turn_on">Ɔn ɛnkripshɔn</string>
+    <string name="onboarding_encryption_not_now">Nɔto naw</string>
+    <string name="onboarding_region_title">Kɔntri ɛn kɔrɛnsi</string>
+    <string name="onboarding_region_body">Yu kɔntri de sho aw nɔmba, det ɛn fon nɔmba go sho. Di kɔrɛnsi na fɔ ɔl di mɔni we de na di ap.</string>
+    <string name="onboarding_region_country_label">Kɔntri ɔ rijɔn</string>
+    <string name="onboarding_region_currency_choose">Pik kɔrɛnsi</string>
+</resources>

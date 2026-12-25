@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">आइटम</string>
+    <string name="home_section_tasks">काम</string>
+    <string name="home_section_contacts">संपर्क</string>
+    <string name="home_section_groups">समूह</string>
+    <string name="home_section_categories">श्रेनी</string>
+    <string name="home_section_locations">जगा</string>
+    <string name="home_section_settings">सेटिंग</string>
+    <string name="home_action_new_item">नवा आइटम</string>
+</resources>

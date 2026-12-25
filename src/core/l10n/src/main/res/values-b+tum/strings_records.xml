@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Palije marekodi</string>
+    <string name="records_empty_body_add">Marekodi agho mukusazgirapo ghazamuwoneka apa.</string>
+    <string name="records_load_failed">Marekodi ghatondeka kujula.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kalondezgero: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Chilichose</string>
+    <string name="records_no_match">Palije rekodi iyo yikukolerana na kupenja panji ma filter ghinu.</string>
+    <string name="records_clear_search_and_filters">Wuskani kupenja na ma filter</string>
+    <string name="records_delete_title">Fumiskani rekodi iyi?</string>
+    <string name="records_delete_body">Vithuzi vyake, mazgu, malumikizgo na vyakusintha vyambura kusungika navyo vifumiskikenge. Ichi chingawezgeka yayi.</string>
+    <string name="records_delete_photos">Vithuzi: %1$d</string>
+    <string name="records_delete_clips">Mazgu: %1$d</string>
+    <string name="records_delete_many_title">Fumiskani marekodi ghakusankhika?</string>
+    <string name="records_delete_many_body">Vithuzi vyawo, mazgu, malumikizgo na vyakusintha vyambura kusungika navyo vifumiskikenge. Ichi chingawezgeka yayi.</string>
+    <string name="records_selected_count">Ghakusankhika: %1$d</string>
+    <string name="records_select_all">Sankhani vyose</string>
+    <string name="records_delete_failed">Kufumiska kwatondeka. Yezganiso.</string>
+    <string name="records_missing">Rekodi iyi kulije so.</string>
+    <string name="records_item_none">Palije marekodi</string>
+    <string name="records_item_choose">Sankhani marekodi</string>
+    <string name="records_filter_more">Masefa ghanyake</string>
+    <string name="records_filter_form_body">Vikulongora marekodi agho ghakukolerana na chinthu chimoza icho mwasankha mu gulu lililose ilo mukugwiriskira ntchito. Gulu likusazgapo tumagulu twake.</string>
+    <string name="records_filter_task_types">Mitundu ya milimo</string>
+    <string name="records_filter_apply">Longorani marekodi</string>
+</resources>

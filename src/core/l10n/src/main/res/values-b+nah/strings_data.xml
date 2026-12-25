@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Xicchihua backup</string>
+    <string name="data_backup_content">Itech backup oncah mochi motlahcuilol, mofoto ihuan moaudio, zan amo ajustes.</string>
+    <string name="data_operation_running">Oc oncah occe tequitl tlen mochihua. Xicchiya ma tlami.</string>
+    <string name="data_restore">Xiccuepa itech backup</string>
+    <string name="data_restore_choose">Xicpepena amatl backup</string>
+    <string name="data_restore_wrong_password">Ichtaca tlahtolli amo cualli</string>
+    <string name="data_restore_not_backup">Inin amatl oihtlacauh ahnozo amo ibackup inin app.</string>
+    <string name="data_restore_newer">Inin backup omochiuh ica app yancuic. Achto xicyancuili app.</string>
+    <string name="data_restore_merge">Xictlalili tlamachilli tlen oncah</string>
+    <string name="data_restore_merge_text">Intla tlahcuilolli oncah itech omemeh, mopiyaz tlen zatepan omopatlac.</string>
+    <string name="data_restore_replace">Xicpatla tlamachilli tlen oncah</string>
+    <string name="data_restore_replace_text">Achto mopohpoloa mochi tlamachilli tlen axcan oncah itech app.</string>
+    <string name="data_restore_done">Backup omocuep.</string>
+    <string name="data_restore_links">Tlacah tlen ayocmo motzicoa ica tlacatl itech teposmecatl: %1$d</string>
+    <string name="data_retention_keep">Quezqui cahuitl mopiyaz tlahcuilolli</string>
+    <string name="data_retention_forever">Nochipa</string>
+    <string name="data_retention_custom">Motlanequiliz tonalli</string>
+    <string name="data_retention_interval">Xiquixpolo tlahcuilolli tlen yopanoc</string>
+    <string name="data_interval_daily">Momoztla</string>
+    <string name="data_interval_weekly">Cecen chicontonal</string>
+    <string name="data_interval_biweekly">Cecen 2 chicontonal</string>
+    <string name="data_interval_monthly">Cecen metztli (30 tonalli)</string>
+    <string name="data_retention_tasks">Xiquixpolo tequitl tlen yopanoc</string>
+    <string name="data_retention_count">Tlahcuilolli tlen mopohpoloz axcan: %1$s</string>
+    <string name="data_retention_count_tasks">Tequitl tlen mopohpoloz axcan: %1$s</string>
+    <string name="data_retention_notice">Itech miac altepetl, in tenahuatilli itech tlacalaquilli ihuan tlapohualli quitlani ma mopiya tlahcuilolli itech tlanamaquiliztli miac xihuitl. Teh moneki tictlacamatiz.</string>
+    <string name="data_reminder">Tlalnamictiliztli backup</string>
+    <string name="data_reminder_off">Tzacua</string>
+    <string name="data_reminder_text">Huehcauhtica ahmo omochiuh backup. Intla inin tepoztli polihui noso ihtlacahui, motlamachilli no polihuiz.</string>
+    <string name="data_delete_all">Xiquixpolo mochi tlamachilli</string>
+    <string name="data_delete_all_text">Mochi tlamachilli ihuan ajustes itech inin app mopohpoloz itech inin tepoztli. Archivos tlen oticpix noso otictitlan mocahuazqueh.</string>
+    <string name="data_storage_alert">Tlapiyaloyan ye achi temi: %1$s cactoc. Intla ihcon yaz, hueliz tlamiz nimantzin. Xicchiquahua tlalli, noso xicchihua backup ihuan xiquixpolo huehca tlahcuilolli noso xictzicoa “%2$s”.</string>
+    <string name="data_storage_settings">Ajustes tlapiyaloyan</string>
+    <string name="data_settings_open">Ajustes datos</string>
+    <string name="data_storage_close">Xictzacua</string>
+    <string name="data_damaged">Inin app itlamachil omihtlacoh. Amo itla omopohpoloh.</string>
+</resources>

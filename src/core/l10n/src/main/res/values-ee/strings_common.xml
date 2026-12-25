@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Trɔ yi megbe</string>
+    <string name="common_busy">Ele dɔ wɔm…</string>
+    <string name="common_busy_still_working">Egale dɔ wɔm. Esia ate ŋu axɔ ɣeyiɣi vie.</string>
+    <string name="common_action_ok">Enyo</string>
+    <string name="common_action_cancel">Gbe</string>
+    <string name="common_search_label">Di</string>
+    <string name="common_search_nothing_found">Womekpɔ naneke o</string>
+    <string name="common_action_retry">Gate kpɔ</string>
+    <string name="common_action_home">Aƒe</string>
+    <string name="common_action_filter">Tia</string>
+    <string name="common_action_add_new">Tsɔ yeye kpe ɖe eŋu</string>
+    <string name="common_action_delete">Tutu</string>
+    <string name="common_action_done">Ewu enu</string>
+    <string name="common_action_export">Ɖee ɖe go</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ele gbegbem…</string>
+    <string name="common_progress_cancel_title">Matɔ te fifia?</string>
+    <string name="common_progress_cancel_body">Woatsɔ nu si wowɔ va se ɖe fifia aƒu gbe.</string>
+    <string name="common_progress_cancel_confirm">Tɔ te</string>
+    <string name="common_progress_cancel_keep">Yi edzi</string>
+</resources>

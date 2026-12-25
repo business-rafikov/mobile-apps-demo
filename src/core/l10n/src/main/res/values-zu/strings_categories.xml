@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Azikho izigaba okwamanje</string>
+    <string name="categories_empty_body">Izigaba ozengezayo zizovela lapha. Isigaba ngasinye singaba nezigatshana.</string>
+    <string name="categories_no_match">Asikho isigaba esifana nalokho okufunayo.</string>
+    <string name="categories_new_title">Isigaba esisha</string>
+    <string name="categories_name_label">Igama</string>
+    <string name="categories_parent_label">Isigaba esikhulu</string>
+    <string name="categories_parent_none">Lutho (phezulu)</string>
+    <string name="categories_parent_locked">Lesi sigaba sinezigatshana, ngakho sihlala phezulu.</string>
+    <string name="categories_unsaved_body">Izinguquko zakho kulesi sigaba azikalondolozwa. Uma uphuma manje, zizolahleka.</string>
+    <string name="categories_save_failed">Isigaba asikwazanga ukulondolozwa. Zama futhi.</string>
+    <string name="categories_missing">Lesi sigaba asisekho.</string>
+    <string name="categories_delete_title">Susa lesi sigaba?</string>
+    <string name="categories_delete_body">Izigatshana zaso nazo zizosuswa. Amarekhodi azosala; azolahlekelwa yilezi zigaba kuphela. Lokhu akukwazi ukuhlehliswa.</string>
+    <string name="categories_delete_subcategories">Izigatshana: %1$d</string>
+    <string name="categories_delete_items">Amarekhodi axhunyiwe: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Azikho izigaba</string>
+    <string name="categories_item_choose">Khetha izigaba</string>
+</resources>

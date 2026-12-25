@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formato</string>
+    <string name="export_file_summary">Juk\'aptayata</string>
+    <string name="export_file_created">Luratawi</string>
+    <string name="export_count">Qillqatanaka: %1$d</string>
+    <string name="export_format_xlsx">Jakhuwi laphi (XLSX)</string>
+    <string name="export_format_csv">Jasa tabla (CSV)</string>
+    <string name="export_format_txt">Ullañjama qillqata (TXT)</string>
+    <string name="export_include_photos">Fotonaka uñt\'ayaña</string>
+    <string name="export_include_audio">Audionaka uñt\'ayaña</string>
+    <string name="export_state_protected">Archivonakax jamasat arumpiw jark\'atäni.</string>
+    <string name="export_state_unprotected">Archivonakax janiw jark\'atäkaniti. Khititix archivo katuqkani ukax ullaspawa, mensaje jan ukax email servicio ukampi.</string>
+    <string name="export_password_label">Jamasat aru</string>
+    <string name="export_password_show">Jamasat aru uñachayaña</string>
+    <string name="export_password_hide">Jamasat aru imantaña</string>
+    <string name="export_password_generate">Jamasat aru luraña</string>
+    <string name="export_password_too_short">Juk\'atsti %1$d chimpunak apnaqam.</string>
+    <string name="export_password_weak">Jamasat arux janiw ch\'amanikiti</string>
+    <string name="export_password_medium">Jamasat arux taypinkiwa</string>
+    <string name="export_password_strong">Jamasat arux ch\'amaniwa</string>
+    <string name="export_password_guidance">Jamasat aru yaqha thakhi apayam, janiw archivompi chikaki. Katuqirix AES ukamp jark\'at ZIP archivonak jist\'arir programa muni, 7-Zip, WinRAR jan ukax Keka ukham.</string>
+    <string name="export_notice_title">Janïr apsusina</string>
+    <string name="export_notice_body">• Archivox aka aplicacionan jark\'aqatapat mistuwa.\n• Jumaw khitis katuqani, kunjams apayäta ukxat phuqhañama.\n• Mensaje jan ukax email tuq apayat jaqin yatiyawinakapax datos jark\'aqañ kamachiruw mantaspa.</string>
+    <string name="export_notice_hide">Jan mayamp uñachayamti</string>
+    <string name="export_create">Archivo luraña</string>
+    <string name="export_phase_preparing">Wakicht\'aski…</string>
+    <string name="export_phase_records">Qillqatanak qillqaski…</string>
+    <string name="export_phase_attachments">Fotonak audionak yapxataski…</string>
+    <string name="export_phase_finishing">Tukuyaski…</string>
+    <string name="export_failed">Archivox janiw luraskaspati. Wasitat yant\'am.</string>
+    <string name="export_storage_full">Chiqax janiw phuqatäkiti. Juk\'atsti %1$s ch\'usachasin wasitat yant\'am.</string>
+    <string name="export_ready">Archivox wakicht\'atawa.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

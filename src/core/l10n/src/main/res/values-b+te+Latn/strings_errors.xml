@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Parikara nilva nindipoyindi. Konta sthalan khaalee chesi mallee prayatninchandi.</string>
+    <string name="errors_save_failed">Save cheyalekapoyaamu. Mallee prayatninchandi.</string>
+    <string name="errors_settings_unreadable">Settinglanu chadavalekapotunnaamu. Mallee prayatninchandi.</string>
+    <string name="errors_settings_reset">Settinglu paadayyaayi, reset cheyabaddaayi. Vaatini tanikhee cheyandi.</string>
+</resources>

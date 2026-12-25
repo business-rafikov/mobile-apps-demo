@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">सामान्य</string>
+    <string name="settings_section_data">डेटा</string>
+    <string name="settings_language">ऐप री भासा</string>
+    <string name="settings_system_default">सिस्टम डिफॉल्ट</string>
+    <string name="settings_region">इलाकै रो फॉर्मेट</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_light">उजाळो</string>
+    <string name="settings_theme_dark">अंधारो</string>
+    <string name="settings_currency_change">पैली सूं भरियोड़ी रकम रा आंकड़ा बै ई रैवै, फगत नवी मुद्रा में दीखै।</string>
+    <string name="settings_icon_style">आइकन री सैली</string>
+    <string name="settings_icon_multicolored">घणा रंग</string>
+    <string name="settings_icon_black_white">काळो अर धोळो</string>
+    <string name="settings_export_format">डिफॉल्ट फॉर्मेट</string>
+    <string name="settings_export_delimiter">CSV न्यारो करणियो</string>
+    <string name="settings_delimiter_region">इलाकै मुजब</string>
+    <string name="settings_delimiter_comma">कॉमा (,)</string>
+    <string name="settings_delimiter_semicolon">सेमीकोलन (;)</string>
+    <string name="settings_delimiter_tab">टैब</string>
+    <string name="settings_export_language">निर्यात री भासा</string>
+    <string name="settings_same_as_app">ऐप जैड़ो</string>
+    <string name="settings_export_region">निर्यात रो इलाको फॉर्मेट</string>
+    <string name="settings_export_machine">कंप्यूटर सारू (ISO)</string>
+    <string name="settings_export_value_keys">मान रा कोड जोड़ो</string>
+    <string name="settings_export_recipient">डिफॉल्ट ईमेल पावणियो</string>
+    <string name="settings_export_subject">ईमेल रो विसय</string>
+    <string name="settings_export_notice">निर्यात सूं पैली गोपनीयता सूचना दिखाओ</string>
+    <string name="settings_search_accents">खोज में मात्रा चिह्न कोनी देखीजै</string>
+</resources>

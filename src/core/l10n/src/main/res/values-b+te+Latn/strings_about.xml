@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code anedi DENSO WAVE INCORPORATED yokka rijistard trademark.</string>
+    <string name="about_legal_terms">Viniyoga nibandhanalu</string>
+    <string name="about_legal_privacy">Gopyataa vidhaanan</string>
+    <string name="about_legal_addendum">Adanapu nibandhanalu</string>
+    <string name="about_title">App gurinchi</string>
+    <string name="about_contacts">Developer samparkaalu</string>
+    <string name="about_contacts_subject">%1$s gurinchi prashna</string>
+    <string name="about_contacts_hint">Meeru enchukunna app dwaaraa sandeshaalu pampabadataayi, aa app gopyataa vidhaanam vartistundi. Itarula vyaktigata data pampavaddu.</string>
+    <string name="about_open_failed">Ee app kooda deenini theravaledu.</string>
+    <string name="about_copy">Copy cheyandi</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Anni hakkulu pratyekinchabadinavi.</string>
+    <string name="about_licences">Open-source licenselu</string>
+    <string name="about_diagnostics_send">Diagnostics pampandi</string>
+    <string name="about_diagnostics_clear">Diagnostics log clear cheyandi</string>
+    <string name="about_diagnostics_preview">Kachchitangaa ide pampabadutundi.</string>
+    <string name="about_diagnostics_empty">Log khaaleegaa undi.</string>
+</resources>

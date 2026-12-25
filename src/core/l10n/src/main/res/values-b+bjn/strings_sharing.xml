@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Lainnya…</string>
+    <string name="sharing_target_save">Simpan ka parangkat</string>
+    <string name="sharing_subject">%1$s – ekspor data, %2$s</string>
+    <string name="sharing_body">Barakas talampir: %2$s, catatan: %1$d</string>
+    <string name="sharing_large_file">Barakas ngini ganal (%1$s). Banyak layanan email manulak lampiran labih pada 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi ngini kada kawa dibuka. Pilih nang lain.</string>
+    <string name="sharing_file_expired">Barakas kadada lagi. Ulah pulang.</string>
+    <string name="sharing_saved">Barakas tasimpan</string>
+    <string name="sharing_save_failed">Barakas kada kawa disimpan. Cuba pulang.</string>
+    <string name="sharing_history_title">File nang diekspor wan dibagiakan</string>
+    <string name="sharing_history_empty">Balum ada file</string>
+    <string name="sharing_history_note">Daptar ini kada manampaiakan apakah file sudah sampai.</string>
+    <string name="sharing_history_other_app">Aplikasi lain</string>
+    <string name="sharing_history_encrypted">Taenkripsi</string>
+</resources>

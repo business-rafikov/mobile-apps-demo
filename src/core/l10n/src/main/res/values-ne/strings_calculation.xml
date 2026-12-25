@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">शून्यले भाग</string>
+    <string name="calculation_error_overflow">सङ्ख्या धेरै ठूलो छ</string>
+    <string name="calculation_error_invalid_input">अमान्य विवरण</string>
+    <string name="calculation_verify_results">आधिकारिक प्रयोग गर्नुअघि नतिजा जाँच्नुहोस्।</string>
+</resources>

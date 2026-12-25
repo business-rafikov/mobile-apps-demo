@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Hindi wastong numero ng telepono. Itama ito, o piliin ang bansa nito at alisin ang sobrang digit.</string>
+    <string name="form_phone_country_choose">Pumili ng bansa</string>
+    <string name="form_phone_country_title">Bansa ng numero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Kamakailang ginamit</string>
+    <string name="form_phone_country_all">Lahat ng bansa at rehiyon</string>
+    <string name="form_error_required">Kailangan</string>
+    <string name="form_error_not_a_number">Maglagay ng numero.</string>
+    <string name="form_error_ambiguous_number">Hindi malinaw ang numerong ito. Gamitin ang %1$s para sa decimal at huwag gumamit ng separator ng libo.</string>
+    <string name="form_error_format">Hindi wasto ang format.</string>
+    <string name="form_error_below_min">Dapat ay hindi bababa sa %1$s.</string>
+    <string name="form_error_above_max">Dapat ay hindi hihigit sa %1$s.</string>
+    <string name="form_error_phone_characters">Gumamit lang ng digit, +, espasyo, gitling at panaklong.</string>
+    <string name="form_error_email">Maglagay ng email address gaya ng pangalan@example.com.</string>
+    <string name="form_error_no_currency">Walang nakatakdang currency. Pumili sa Settings.</string>
+    <string name="form_error_scan">Hindi magagamit ang code na ito. Basahin ulit.</string>
+    <string name="form_error_value">Hindi magagamit ang value na ito. Ilagay ulit.</string>
+    <string name="form_error_messenger_no_phone">Hindi naghahanap ng tao ang serbisyong ito gamit ang numero ng telepono. Ilagay ang username.</string>
+    <string name="form_error_messenger_username">Hindi wasto ang username o ID na ito para sa serbisyong ito.</string>
+    <string name="form_error_messenger_link">Hindi profile link ng serbisyong ito ang link na ito.</string>
+    <string name="form_error_messenger_workspace">Ilagay ang pangalan ng workspace mula sa address nito (pangalan.slack.com).</string>
+    <string name="form_error_messenger_name">Ilagay ang pangalan ng messenger (hanggang 50 character).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Maglagay ng kahit %d character.</item>
+        <item quantity="other">Maglagay ng kahit %d character.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Gumamit ng hanggang %d character.</item>
+        <item quantity="other">Gumamit ng hanggang %d character.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Gumamit ng hanggang %d decimal place.</item>
+        <item quantity="other">Gumamit ng hanggang %d decimal place.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Pumili ng kahit %d opsiyon.</item>
+        <item quantity="other">Pumili ng kahit %d opsiyon.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Pumili ng hanggang %d opsiyon.</item>
+        <item quantity="other">Pumili ng hanggang %d opsiyon.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Hindi nakatakda</string>
+    <string name="form_boolean_yes">Oo</string>
+    <string name="form_boolean_no">Hindi</string>
+    <string name="form_action_clear">I-clear</string>
+    <string name="form_time_title">Piliin ang oras</string>
+    <string name="form_currency_title">Currency</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Numero ng telepono</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Wala pang nababasa</string>
+    <string name="form_scan_read">Basahin mula sa larawan</string>
+    <string name="form_scan_read_again">Basahin ulit</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Larawan</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

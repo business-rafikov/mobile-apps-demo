@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ኢሜይል</string>
+    <string name="sharing_target_more">ተጨማሪ…</string>
+    <string name="sharing_target_save">በመሣሪያው ላይ አስቀምጥ</string>
+    <string name="sharing_subject">%1$s – የውሂብ መላኪያ፣ %2$s</string>
+    <string name="sharing_body">የተያያዘ ፋይል፦ %2$s፣ መዝገቦች፦ %1$d</string>
+    <string name="sharing_large_file">ይህ ፋይል ትልቅ ነው (%1$s)። ብዙ የኢሜይል አገልግሎቶች ከ20 ሜባ በላይ አባሪዎችን አይቀበሉም።</string>
+    <string name="sharing_app_missing">ይህ መተግበሪያ ሊከፈት አልቻለም። ሌላ ይምረጡ።</string>
+    <string name="sharing_file_expired">ፋይሉ ከእንግዲህ አይገኝም። እንደገና ይፍጠሩት።</string>
+    <string name="sharing_saved">ፋይሉ ተቀምጧል</string>
+    <string name="sharing_save_failed">ፋይሉ ሊቀመጥ አልቻለም። እንደገና ይሞክሩ።</string>
+    <string name="sharing_history_title">የተላኩ እና የተጋሩ ፋይሎች</string>
+    <string name="sharing_history_empty">እስካሁን ምንም ፋይል የለም</string>
+    <string name="sharing_history_note">ይህ ዝርዝር ፋይሉ መድረሱን አያሳይም።</string>
+    <string name="sharing_history_other_app">ሌላ መተግበሪያ</string>
+    <string name="sharing_history_encrypted">የተመሰጠረ</string>
+</resources>

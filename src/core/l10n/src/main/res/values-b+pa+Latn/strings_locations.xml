@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Haale koi thaan nahin</string>
+    <string name="locations_no_match">Tuhaade filter naal koi thaan nahin mildi.</string>
+    <string name="locations_new_title">Naveen thaan</string>
+    <string name="locations_coordinates_label">Nirdeshank</string>
+    <string name="locations_coordinates_get">Nirdeshank lavo</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Shuddhta</string>
+    <string name="locations_accuracy_meters">Shuddhta (m)</string>
+    <string name="locations_measured">Maapan da samaan</string>
+    <string name="locations_coordinates_explanation">App is device di thaan 30 sakintaan takk padhdi hai te sabh ton sahi nateeja rakhdi hai.</string>
+    <string name="locations_precise">Sahi</string>
+    <string name="locations_approximate">Andaazan</string>
+    <string name="locations_failed">Thaan da pata nahin lagg sakeya.</string>
+    <string name="locations_off">Is device te location band hai.</string>
+    <string name="locations_permission_off">App is device di location nahin vart sakdi. Tusin settings vich ijaazat de sakde ho.</string>
+    <string name="locations_item_choose">Thaavaan chuno</string>
+</resources>

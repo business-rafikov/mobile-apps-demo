@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">เลือกภาษาของคุณ</string>
+    <string name="onboarding_continue">ดำเนินการต่อ</string>
+    <string name="onboarding_adult_title">คุณอายุ 18 ปีขึ้นไปหรือไม่</string>
+    <string name="onboarding_adult_body">แอปนี้สำหรับผู้ใหญ่เท่านั้น โปรดยืนยันว่าคุณมีอายุ 18 ปีขึ้นไป</string>
+    <string name="onboarding_adult_yes">ใช่ ฉันอายุ 18 ปีขึ้นไป</string>
+    <string name="onboarding_adult_no">ไม่ใช่</string>
+    <string name="onboarding_not_adult_title">สำหรับผู้ใหญ่เท่านั้น</string>
+    <string name="onboarding_not_adult_body">คุณต้องมีอายุ 18 ปีขึ้นไปจึงจะใช้แอปนี้ได้</string>
+    <string name="onboarding_close_app">ปิดแอป</string>
+    <string name="onboarding_terms_title">ข้อกำหนดและความเป็นส่วนตัว</string>
+    <string name="onboarding_terms_body">โปรดเปิดและอ่านเอกสารแต่ละฉบับด้านล่าง เมื่อแตะยอมรับ แสดงว่าคุณยอมรับข้อกำหนดการใช้งานและยืนยันว่าได้อ่านนโยบายความเป็นส่วนตัวแล้ว</string>
+    <string name="onboarding_terms_updated_title">ข้อกำหนดมีการอัปเดต</string>
+    <string name="onboarding_terms_updated_body">เอกสารทางกฎหมายของเรามีการเปลี่ยนแปลง โปรดเปิดและอ่านเอกสารแต่ละฉบับด้านล่าง แล้วแตะยอมรับเพื่อใช้แอปต่อ</string>
+    <string name="onboarding_terms_opened">เปิดแล้ว</string>
+    <string name="onboarding_terms_not_opened">ยังไม่ได้เปิด</string>
+    <string name="onboarding_terms_open_hint">เปิดเอกสารแต่ละฉบับเพื่อเปิดใช้ปุ่มยอมรับ</string>
+    <string name="onboarding_terms_accept">ยอมรับ</string>
+    <string name="onboarding_encryption_title">ข้อมูลของคุณและการเข้ารหัส</string>
+    <string name="onboarding_encryption_body">โดยค่าเริ่มต้น ข้อมูลของคุณจะเก็บไว้ในอุปกรณ์นี้โดยไม่เข้ารหัส หากต้องการเข้ารหัส ให้เปิดก่อนป้อนข้อมูลที่ละเอียดอ่อน เพราะข้อมูลที่เคยเก็บแบบไม่เข้ารหัสจะไม่สามารถลบออกจากพื้นที่เก็บข้อมูลของอุปกรณ์ได้อย่างแน่นอนในภายหลัง</string>
+    <string name="onboarding_encryption_turn_on">เปิดการเข้ารหัส</string>
+    <string name="onboarding_encryption_not_now">ไว้ทีหลัง</string>
+    <string name="onboarding_region_title">ประเทศและสกุลเงิน</string>
+    <string name="onboarding_region_body">ประเทศของคุณกำหนดวิธีแสดงตัวเลข วันที่ และหมายเลขโทรศัพท์ สกุลเงินนี้ใช้กับจำนวนเงินทั้งหมดในแอป</string>
+    <string name="onboarding_region_country_label">ประเทศหรือภูมิภาค</string>
+    <string name="onboarding_region_currency_choose">เลือกสกุลเงิน</string>
+</resources>

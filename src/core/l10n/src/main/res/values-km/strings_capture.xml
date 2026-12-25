@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">ការអាន QR</string>
+    <string name="capture_qr_tips_body">QR ត្រូវបានអាននៅលើឧបករណ៍នេះពីរូបភាពរបស់អ្នក។ ដើម្បីទទួលបានលទ្ធផលល្អបំផុត៖\n• ថតរូប QR តែមួយប៉ុណ្ណោះ។ ប្រសិនបើរូបភាពមាន QR ច្រើនផ្សេងៗគ្នា នឹងមិនអានណាមួយទេ។\n• រក្សា QR ទាំងមូលនៅក្នុងរូបភាព រួមទាំងគែមភ្លឺជុំវិញវា។\n• ត្រូវប្រាកដថា QR ច្បាស់ មានពន្លឺគ្រប់គ្រាន់ មិនតូចពេក ហើយថតពីខាងមុខ។\n• ជៀសវាងការចាំងពន្លឺ ស្នាមបត់ និងផ្ទៃកោង។\nQR ខ្លះមិនអាចអានបាន៖ QR ដែលខូច ឬតុបតែងខ្លាំង (ឡូហ្គោធំ កម្រិតពណ៌ទាប) ប្រភេទតូចៗដូចជា Micro QR និង QR រាងចតុកោណកែង QR ដែលបែងចែកជាផ្នែកច្រើនភ្ជាប់គ្នា និងបាកូដប្រភេទផ្សេងទៀត។</string>
+    <string name="capture_barcode_tips_title">ការអានបាកូដ</string>
+    <string name="capture_barcode_tips_body">បាកូដត្រូវបានអាននៅលើឧបករណ៍នេះពីរូបភាពរបស់អ្នក។ ដើម្បីទទួលបានលទ្ធផលល្អបំផុត៖\n• ថតរូបបាកូដតែមួយប៉ុណ្ណោះ។ ប្រសិនបើរូបភាពមានបាកូដច្រើនផ្សេងៗគ្នា នឹងមិនអានណាមួយទេ។\n• រក្សាបាកូដទាំងមូលនៅក្នុងរូបភាព រួមទាំងគែមទំនេរភ្លឺនៅចុងទាំងពីរ។\n• កាន់កាមេរ៉ាឱ្យត្រង់ និងជិតល្មមដើម្បីឱ្យឆ្នូតពេញទទឹងរូបភាពភាគច្រើន ហើយត្រូវប្រាកដថាវាច្បាស់។\n• ជៀសវាងការចាំងពន្លឺ និងផ្ទៃកោង។\nបាកូដខ្លះមិនអាចអានបាន៖ បាកូដដែលខូច ដាច់ ឬតូចខ្លាំង បាកូដជាន់គ្នា និងកូដ 2D ដូចជា QR។</string>
+    <string name="capture_action_save">រក្សាទុក</string>
+    <string name="capture_saved">បានរក្សាទុកកំណត់ត្រា</string>
+    <string name="capture_save_failed">មិនអាចរក្សាទុកកំណត់ត្រាបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="capture_unsaved_title">បោះបង់ការបញ្ចូល?</string>
+    <string name="capture_unsaved_body">កំណត់ត្រានេះមិនទាន់បានរក្សាទុកទេ។ ប្រសិនបើអ្នកចាកចេញឥឡូវ ការបញ្ចូលរបស់អ្នកនឹងបាត់។</string>
+    <string name="capture_unsaved_discard">បោះបង់</string>
+    <string name="capture_unsaved_keep">បន្តកែសម្រួល</string>
+    <string name="capture_draft_resume_text">អ្នកមានកំណត់ត្រាមិនទាន់រក្សាទុកពី %1$s។</string>
+    <string name="capture_draft_resume_changes_text">អ្នកមានការផ្លាស់ប្តូរមិនទាន់រក្សាទុកពី %1$s។</string>
+    <string name="capture_draft_resume">បន្ត</string>
+    <string name="capture_draft_discard">បោះបង់វា</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">រូបថត %1$d ក្នុងចំណោម %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">បន្ថែមរូបថតយ៉ាងហោចណាស់ %d។</item>
+    </plurals>
+    <string name="capture_photo_take">ថតរូប</string>
+    <string name="capture_photo_choose">ជ្រើសរូបថត</string>
+    <string name="capture_photo_description">រូបថត %1$d</string>
+    <string name="capture_attachment_earlier">មុន</string>
+    <string name="capture_attachment_later">ក្រោយ</string>
+    <string name="capture_attachment_remove">ដកចេញ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">ឃ្លីបសំឡេង %1$d ក្នុងចំណោម %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">បន្ថែមឃ្លីបសំឡេងយ៉ាងហោចណាស់ %d។</item>
+    </plurals>
+    <string name="capture_audio_max_duration">រហូតដល់ %1$s ក្នុងមួយឃ្លីប</string>
+    <string name="capture_audio_clip">ឃ្លីប %1$d, %2$s</string>
+    <string name="capture_audio_play">ចាក់</string>
+    <string name="capture_audio_stop_playback">ឈប់</string>
+    <string name="capture_audio_record">ថតសំឡេង</string>
+    <string name="capture_audio_choose">ជ្រើសឯកសារសំឡេង</string>
+    <string name="capture_audio_recording">កំពុងថត %1$s</string>
+    <string name="capture_audio_stop_recording">ឈប់</string>
+    <string name="capture_media_processing">កំពុងដំណើរការ…</string>
+    <string name="capture_microphone_title">មីក្រូហ្វូន</string>
+    <string name="capture_microphone_explanation">ដើម្បីថតឃ្លីបសំឡេង កម្មវិធីនេះត្រូវការចូលប្រើមីក្រូហ្វូន។ វាថតតែពេលអ្នកថតឃ្លីប ហើយរក្សាឃ្លីបនៅលើឧបករណ៍នេះ។</string>
+    <string name="capture_microphone_continue">បន្ត</string>
+    <string name="capture_microphone_off">ការចូលប្រើមីក្រូហ្វូនត្រូវបានបិទសម្រាប់កម្មវិធីនេះ ដូច្នេះវាមិនអាចថតបានទេ។ អ្នកអាចបើកវានៅក្នុងការកំណត់កម្មវិធី ឬបន្ថែមឯកសារសំឡេងជំនួសវិញ។</string>
+    <string name="capture_microphone_settings">បើកការកំណត់</string>
+    <string name="capture_scan_take_picture">ថតរូប</string>
+    <string name="capture_scan_choose_picture">ជ្រើសរូបភាព</string>
+    <string name="capture_scan_not_found">រកមិនឃើញកូដក្នុងរូបភាពទេ។ មើលការណែនាំ ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="capture_scan_several">រូបភាពមានកូដច្រើន។ ថតរូបកូដតែមួយប៉ុណ្ណោះ។</string>
+    <string name="capture_scan_unreadable">មិនអាចអានរូបភាពនេះបានទេ។</string>
+    <string name="capture_photo_limit">កំណត់ត្រាមានរូបថតដល់ចំនួនអតិបរមាហើយ។</string>
+    <string name="capture_photo_unreadable">មិនអាចប្រើរូបថតនេះបានទេ។</string>
+    <string name="capture_audio_limit">កំណត់ត្រាមានឃ្លីបសំឡេងដល់ចំនួនអតិបរមាហើយ។</string>
+    <string name="capture_audio_too_long">ឃ្លីបសំឡេងនេះវែងពេក។</string>
+    <string name="capture_audio_unreadable">មិនអាចប្រើឯកសារសំឡេងនេះបានទេ។</string>
+    <string name="capture_audio_recording_failed">មិនអាចចាប់ផ្តើមថតបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="capture_audio_playback_failed">មិនអាចចាក់ឃ្លីបសំឡេងនេះបានទេ។</string>
+</resources>

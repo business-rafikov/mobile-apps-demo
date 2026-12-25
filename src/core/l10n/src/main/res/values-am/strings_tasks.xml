@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">እስካሁን ምንም ተግባር የለም</string>
+    <string name="tasks_empty_body">የሚያክሏቸው ተግባራት እዚህ ይታያሉ።</string>
+    <string name="tasks_no_match">ከማጣሪያዎ ጋር የሚዛመድ ተግባር የለም።</string>
+    <string name="tasks_new_title">አዲስ ተግባር</string>
+    <string name="tasks_show_done">የተጠናቀቁ ተግባራትን አሳይ</string>
+    <string name="tasks_description_label">መግለጫ</string>
+    <string name="tasks_details_label">ዝርዝሮች</string>
+    <string name="tasks_severity_label">ክብደት</string>
+    <string name="tasks_severity_standard">መደበኛ</string>
+    <string name="tasks_severity_important">አስፈላጊ</string>
+    <string name="tasks_severity_critical">እጅግ አስቸኳይ</string>
+    <string name="tasks_type_task">ተግባር</string>
+    <string name="tasks_type_issue">ችግር</string>
+    <string name="tasks_deadline_label">የማብቂያ ጊዜ</string>
+    <string name="tasks_cost_label">ወጪ</string>
+    <string name="tasks_done_label">ተጠናቋል</string>
+    <string name="tasks_assignee_label">ኃላፊ</string>
+    <string name="tasks_assignee_choose">ኃላፊ ምረጥ</string>
+    <string name="tasks_item_choose">ተግባራትን ምረጥ</string>
+</resources>

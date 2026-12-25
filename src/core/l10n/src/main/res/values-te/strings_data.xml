@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">బ్యాకప్ సృష్టించు</string>
+    <string name="data_backup_content">బ్యాకప్‌లో మీ అన్ని రికార్డ్‌లు, ఫోటోలు, ఆడియో క్లిప్‌లు ఉంటాయి, కానీ సెట్టింగ్‌లు ఉండవు.</string>
+    <string name="data_operation_running">మరో పని ఇంకా జరుగుతోంది. అది పూర్తయ్యే వరకు వేచి ఉండండి.</string>
+    <string name="data_restore">బ్యాకప్ నుండి పునరుద్ధరించు</string>
+    <string name="data_restore_choose">బ్యాకప్ ఫైల్ ఎంచుకోండి</string>
+    <string name="data_restore_wrong_password">పాస్‌వర్డ్ తప్పు</string>
+    <string name="data_restore_not_backup">ఈ ఫైల్ పాడైంది లేదా ఈ యాప్ బ్యాకప్ కాదు.</string>
+    <string name="data_restore_newer">ఈ బ్యాకప్ యాప్ కొత్త వెర్షన్‌తో చేసినది. ముందుగా యాప్‌ను అప్‌డేట్ చేయండి.</string>
+    <string name="data_restore_merge">ఉన్న డేటాకు జోడించు</string>
+    <string name="data_restore_merge_text">రికార్డ్ రెండింటిలోనూ ఉంటే, చివరిగా మార్చిన వెర్షన్ ఉంచబడుతుంది.</string>
+    <string name="data_restore_replace">ఉన్న డేటాను భర్తీ చేయి</string>
+    <string name="data_restore_replace_text">ఇప్పుడు యాప్‌లో ఉన్న డేటా మొత్తం ముందుగా తొలగించబడుతుంది.</string>
+    <string name="data_restore_done">బ్యాకప్ పునరుద్ధరించబడింది.</string>
+    <string name="data_restore_links">ఫోన్ కాంటాక్ట్‌తో ఇక లింక్ లేని పరిచయాలు: %1$d</string>
+    <string name="data_retention_keep">రికార్డ్‌లను ఉంచే కాలం</string>
+    <string name="data_retention_forever">ఎల్లప్పుడూ</string>
+    <string name="data_retention_custom">సొంత రోజుల సంఖ్య</string>
+    <string name="data_retention_interval">గడువు ముగిసిన రికార్డ్‌లను తొలగించు</string>
+    <string name="data_interval_daily">ప్రతిరోజూ</string>
+    <string name="data_interval_weekly">ప్రతి వారం</string>
+    <string name="data_interval_biweekly">ప్రతి 2 వారాలకు</string>
+    <string name="data_interval_monthly">ప్రతి నెలా (30 రోజులు)</string>
+    <string name="data_retention_tasks">గడువు ముగిసిన పనులను తొలగించు</string>
+    <string name="data_retention_count">ఇప్పుడు తొలగించే రికార్డ్‌లు: %1$s</string>
+    <string name="data_retention_count_tasks">ఇప్పుడు తొలగించే పనులు: %1$s</string>
+    <string name="data_retention_notice">చాలా దేశాల్లో పన్ను, అకౌంటింగ్ చట్టాల ప్రకారం వ్యాపార రికార్డ్‌లను కొన్ని సంవత్సరాలు ఉంచాలి. వాటిని పాటించడం మీ బాధ్యత.</string>
+    <string name="data_reminder">బ్యాకప్ రిమైండర్</string>
+    <string name="data_reminder_off">ఆఫ్</string>
+    <string name="data_reminder_text">కొంతకాలంగా బ్యాకప్ చేయలేదు. ఈ పరికరం పోయినా లేదా పాడైనా మీ డేటా కూడా పోతుంది.</string>
+    <string name="data_delete_all">డేటా మొత్తం తొలగించు</string>
+    <string name="data_delete_all_text">ఈ యాప్ డేటా మొత్తం, సెట్టింగ్‌లు ఈ పరికరం నుండి తొలగించబడతాయి. మీరు సేవ్ చేసిన లేదా పంపిన ఫైల్‌లు ఉంటాయి.</string>
+    <string name="data_storage_alert">స్టోరేజ్ దాదాపు నిండింది: %1$s ఖాళీ. ఈ వేగంతో త్వరలో అయిపోవచ్చు. స్థలం ఖాళీ చేయండి, లేదా బ్యాకప్ చేసి పాత రికార్డ్‌లను తొలగించండి లేదా “%2$s” తగ్గించండి.</string>
+    <string name="data_storage_settings">స్టోరేజ్ సెట్టింగ్‌లు</string>
+    <string name="data_settings_open">డేటా సెట్టింగ్‌లు</string>
+    <string name="data_storage_close">మూసివేయండి</string>
+    <string name="data_damaged">ఈ యాప్ డేటా పాడైంది. ఏదీ తొలగించబడలేదు.</string>
+</resources>

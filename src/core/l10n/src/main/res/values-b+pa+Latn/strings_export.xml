@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Saar</string>
+    <string name="export_file_created">Banaya gaya</string>
+    <string name="export_count">Records: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadi table (CSV)</string>
+    <string name="export_format_txt">Parhan yog likhat (TXT)</string>
+    <string name="export_include_photos">Photo shaamil karo</string>
+    <string name="export_include_audio">Audio clip shaamil karo</string>
+    <string name="export_state_protected">Files password naal surakhiat rehngiyan.</string>
+    <string name="export_state_unprotected">Files surakhiat nahin rehngiyan. Jihnu vi file mile oh usnu parh sakda hai, message jaan email service vi.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dikhao</string>
+    <string name="export_password_hide">Password lukao</string>
+    <string name="export_password_generate">Password banao</string>
+    <string name="export_password_too_short">Ghatto-ghatt %1$d akhar vartto.</string>
+    <string name="export_password_weak">Kamzor password</string>
+    <string name="export_password_medium">Darmiaana password</string>
+    <string name="export_password_strong">Mazboot password</string>
+    <string name="export_password_guidance">Password file ton vakhre raah bhejo. Lain wale nu AES naal encrypt ZIP files kholhan wala program chahida hai, jiven 7-Zip, WinRAR jaan Keka.</string>
+    <string name="export_notice_title">Niryaat ton pehlan</string>
+    <string name="export_notice_body">• File is app di surakhia ton baahar chali jaandi hai.\n• Ih kihnu mildi hai ate tusi kiven bhejde ho, ihdi zimmevaari tuhaadi hai.\n• Messenger jaan email raahin bheje nijji data te data surakhia kanoon laagu ho sakda hai.</string>
+    <string name="export_notice_hide">Dubara na dikhao</string>
+    <string name="export_create">File banao</string>
+    <string name="export_phase_preparing">Tiaari ho rahi hai…</string>
+    <string name="export_phase_records">Records likhe ja rahe han…</string>
+    <string name="export_phase_attachments">Photo ate audio clip jorhe ja rahe han…</string>
+    <string name="export_phase_finishing">Poora ho riha hai…</string>
+    <string name="export_failed">File nahin ban saki. Dubara koshish karo.</string>
+    <string name="export_storage_full">Kaafi thaan nahin hai. Ghatto-ghatt %1$s khaali karo ate dubara koshish karo.</string>
+    <string name="export_ready">File tiaar hai.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

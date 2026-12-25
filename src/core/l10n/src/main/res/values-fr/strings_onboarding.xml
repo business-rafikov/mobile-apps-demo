@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Choisissez votre langue</string>
+    <string name="onboarding_continue">Continuer</string>
+    <string name="onboarding_adult_title">Avez-vous 18 ans ou plus ?</string>
+    <string name="onboarding_adult_body">Cette application est réservée aux adultes. Veuillez confirmer que vous avez 18 ans ou plus.</string>
+    <string name="onboarding_adult_yes">Oui, j\'ai 18 ans ou plus</string>
+    <string name="onboarding_adult_no">Non</string>
+    <string name="onboarding_not_adult_title">Réservé aux adultes</string>
+    <string name="onboarding_not_adult_body">Vous devez avoir 18 ans ou plus pour utiliser cette application.</string>
+    <string name="onboarding_close_app">Fermer l\'appli</string>
+    <string name="onboarding_terms_title">Conditions et confidentialité</string>
+    <string name="onboarding_terms_body">Veuillez ouvrir et lire chaque document ci-dessous. En touchant Accepter, vous acceptez les Conditions d\'utilisation et confirmez avoir lu la Politique de confidentialité.</string>
+    <string name="onboarding_terms_updated_title">Conditions mises à jour</string>
+    <string name="onboarding_terms_updated_body">Nos documents juridiques ont changé. Veuillez ouvrir et lire chaque document ci-dessous, puis touchez Accepter pour continuer à utiliser l\'application.</string>
+    <string name="onboarding_terms_opened">Ouvert</string>
+    <string name="onboarding_terms_not_opened">Pas encore ouvert</string>
+    <string name="onboarding_terms_open_hint">Ouvrez chaque document pour activer Accepter.</string>
+    <string name="onboarding_terms_accept">Accepter</string>
+    <string name="onboarding_encryption_title">Vos données et le chiffrement</string>
+    <string name="onboarding_encryption_body">Par défaut, vos données sont stockées sans chiffrement sur cet appareil. Si vous voulez le chiffrement, activez-le avant de saisir des données sensibles : des données stockées une fois sans chiffrement ne peuvent pas être effacées de façon fiable de la mémoire de l\'appareil par la suite.</string>
+    <string name="onboarding_encryption_turn_on">Activer le chiffrement</string>
+    <string name="onboarding_encryption_not_now">Pas maintenant</string>
+    <string name="onboarding_region_title">Pays et devise</string>
+    <string name="onboarding_region_body">Votre pays détermine l\'affichage des nombres, des dates et des numéros de téléphone. La devise sert à tous les montants de l\'application.</string>
+    <string name="onboarding_region_country_label">Pays ou région</string>
+    <string name="onboarding_region_currency_choose">Choisir la devise</string>
+</resources>

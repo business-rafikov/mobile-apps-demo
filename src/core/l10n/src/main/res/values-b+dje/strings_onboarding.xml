@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Ni šenno suuban</string>
+    <string name="onboarding_continue">Soobay</string>
+    <string name="onboarding_adult_title">Ni to jiiri 18 wala ka bisa?</string>
+    <string name="onboarding_adult_body">Aplikasiyoŋ wo ya arwasey wane hinne no. Taare tabbatandi kaŋ ni to jiiri 18 wala ka bisa.</string>
+    <string name="onboarding_adult_yes">Oho, ay to jiiri 18</string>
+    <string name="onboarding_adult_no">Kalaa</string>
+    <string name="onboarding_not_adult_title">Arwasey hinne</string>
+    <string name="onboarding_not_adult_body">Ni ga hima ka to jiiri 18 wala ka bisa hala ni ma goy nda aplikasiyoŋ wo.</string>
+    <string name="onboarding_close_app">Aplikasiyoŋ daabu</string>
+    <string name="onboarding_terms_title">Sariyaŋ da sirri</string>
+    <string name="onboarding_terms_body">Taare tira kul kaŋ go ganda fiti ka caw. Nda ni na Yadda kar, ni yadda Goyandiyan sariyaŋ gaa, ni tabbatandi kaŋ ni na Sirri politiki caw.</string>
+    <string name="onboarding_terms_updated_title">Sariya taagayaŋ</string>
+    <string name="onboarding_terms_updated_body">Iri sariya tirey barmay. Taare tira kul kaŋ go ganda fiti ka caw, gaa no ni ma Yadda kar ka soobay ka goy nda aplikasiyoŋ.</string>
+    <string name="onboarding_terms_opened">I n\'a fiti</string>
+    <string name="onboarding_terms_not_opened">I mana a fiti jina</string>
+    <string name="onboarding_terms_open_hint">Tira kul fiti hala Yadda ma goy.</string>
+    <string name="onboarding_terms_accept">Yadda</string>
+    <string name="onboarding_encryption_title">Ni bayrayey da tugu</string>
+    <string name="onboarding_encryption_body">Sintina ra, ni bayrayey ga gaabu jinay wo ra kaŋ i mana tugu. Nda ni ga tugu baa, a fiti za ni mana bayray kaŋ ga laaru daŋ: bayray kaŋ i gaabu kaŋ i mana tugu sorro folloŋ si hin ka tuusu nda tabbatay jinay gaabuyan nangu ra gaa.</string>
+    <string name="onboarding_encryption_turn_on">Tugu fiti</string>
+    <string name="onboarding_encryption_not_now">Manti sohõ</string>
+    <string name="onboarding_region_title">Laabu nda nooru</string>
+    <string name="onboarding_region_body">Ni laabo no ga cabe mate kaŋ no lanbey, zaarey nda telefon lanbey ga bangay. Nooro wo ga goy porogaramo nooru kulu se.</string>
+    <string name="onboarding_region_country_label">Laabu wala nangu</string>
+    <string name="onboarding_region_currency_choose">Nooru suuban</string>
+</resources>

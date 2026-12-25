@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ha\'e DENSO WAVE INCORPORATED marca registrada.</string>
+    <string name="about_legal_terms">Jeporu rehegua tekorã</string>
+    <string name="about_legal_privacy">Ñemigua rehegua política</string>
+    <string name="about_legal_addendum">Tekorã mbohapyha</string>
+    <string name="about_title">App rehegua</string>
+    <string name="about_contacts">Mboguatahára ndive ñe\'ẽ</string>
+    <string name="about_contacts_subject">Porandu %1$s rehegua</string>
+    <string name="about_contacts_hint">Umi marandu oñemondo app reiporavóva rupive, ha oiporu ipolítica ñemigua. Ani eremondo ambue tapicha dáto.</string>
+    <string name="about_open_failed">Ndaipóri app ikatúva oipe\'a kóva.</string>
+    <string name="about_copy">Monguatia</string>
+    <string name="about_version">App versión</string>
+    <string name="about_copyright">© %1$s %2$s. Opaite derécho oñeñongatu.</string>
+    <string name="about_licences">Licencia código abierto</string>
+    <string name="about_diagnostics_send">Emondo diagnóstico</string>
+    <string name="about_diagnostics_clear">Embogue diagnóstico rehegua</string>
+    <string name="about_diagnostics_preview">Kóva añoite oñemondóta.</string>
+    <string name="about_diagnostics_empty">Nandi oĩ.</string>
+</resources>

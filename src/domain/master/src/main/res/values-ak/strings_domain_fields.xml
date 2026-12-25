@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Asɛmti</string>
+    <string name="domain_fields_description_label">Nkyerɛkyerɛmu</string>
+    <string name="domain_fields_rate_label">Ɔha nkyɛmu</string>
+    <string name="domain_fields_enabled_label">Wɔasɔ</string>
+    <string name="domain_fields_phone_label">Fon</string>
+    <string name="domain_fields_photos_label">Mfonini</string>
+    <string name="domain_fields_voice_notes_label">Nne nkra</string>
+    <string name="domain_fields_reference_qr_label">QR a wɔde kyerɛ</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

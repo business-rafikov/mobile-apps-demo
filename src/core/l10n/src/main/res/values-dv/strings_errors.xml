@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ޑިވައިސްގެ ސްޓޯރޭޖް ފުރިއްޖެ. ކޮންމެވެސް ވަރެއްގެ ޖާގަ ހުސްކޮށް އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="errors_save_failed">ސޭވެއް ނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="errors_settings_unreadable">ސެޓިންގްސް ކިޔޭކަށް ނެތް. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="errors_settings_reset">ސެޓިންގްސް ހަލާކުވެގެން ރީސެޓް ކުރެވިފައިވެއެވެ. އެއަށް ބައްލަވާ.</string>
+</resources>

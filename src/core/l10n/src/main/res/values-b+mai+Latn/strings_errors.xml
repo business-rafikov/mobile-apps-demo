@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Devicek storage bhari gel achhi. Kichhu jagah khaalee karoo aa pher prayaas karoo.</string>
+    <string name="errors_save_failed">Save nahi bha\' sakal. Pher prayaas karoo.</string>
+    <string name="errors_settings_unreadable">Setting padhal nahi jaa sakait achhi. Pher prayaas karoo.</string>
+    <string name="errors_settings_reset">Setting kharaab bha\' gel chhal aa reset ka\' del gel achhi. Okraa jaanchoo.</string>
+</resources>

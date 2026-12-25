@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkesan</string>
+    <string name="export_file_created">Egabay</string>
+    <string name="export_count">Catetan: %1$d</string>
+    <string name="export_format_xlsx">Lembar lako (XLSX)</string>
+    <string name="export_format_csv">Tabel biyasa (CSV)</string>
+    <string name="export_format_txt">Tolèsan sè gampang èbaca (TXT)</string>
+    <string name="export_include_photos">Noro\'aghi foto</string>
+    <string name="export_include_audio">Noro\'aghi klip audio</string>
+    <string name="export_state_protected">Berkas èlindhungi kalabân sandi.</string>
+    <string name="export_state_unprotected">Berkas ta\' èlindhungi. Sapa\'a bhai sè narèma berkas bisa maca, layanan pessen otabâ email keya.</string>
+    <string name="export_password_label">Sandi</string>
+    <string name="export_password_show">Tompoaghi sandi</string>
+    <string name="export_password_hide">Kopèaghi sandi</string>
+    <string name="export_password_generate">Ghabay sandi</string>
+    <string name="export_password_too_short">Ghuna\'aghi paleng sakoni\' %1$d karakter.</string>
+    <string name="export_password_weak">Sandi lemma</string>
+    <string name="export_password_medium">Sandi seddheng</string>
+    <string name="export_password_strong">Sandi koko</string>
+    <string name="export_password_guidance">Kèrèm sandi lèbat jhalan sè bhidhâ dâri berkas. Sè narèma parlo program sè bisa mokka\' berkas ZIP sè èenkripsi AES, akadhi 7-Zip, WinRAR otabâ Keka.</string>
+    <string name="export_notice_title">Sabellunna ngekspor</string>
+    <string name="export_notice_body">• Berkas kalowar dâri palindhungan aplikasi rèya.\n• Bâ\'na sè tanggung jawab sapa sè narèma bân bhâdhâ\'ârâ cara ngèrèm.\n• Data pribadi sè èkèrèm lèbat aplikasi pessen otabâ email bisa kenning hukum palindhungan data.</string>
+    <string name="export_notice_hide">Jhâ\' tompoaghi polè</string>
+    <string name="export_create">Ghabay berkas</string>
+    <string name="export_phase_preparing">Asadiya…</string>
+    <string name="export_phase_records">Nolès catetan…</string>
+    <string name="export_phase_attachments">Nambhâi foto bân klip audio…</string>
+    <string name="export_phase_finishing">Mamarè…</string>
+    <string name="export_failed">Berkas ta\' bisa èghabay. Cobana pole.</string>
+    <string name="export_storage_full">Kennengngan ta\' cokop. Kosongngagi paleng sakoni\' %1$s ban cobana pole.</string>
+    <string name="export_ready">Berkas ella sadiya.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ዕቑር መሳርሒ መሊኡ። ቦታ ኣናጽፍ፡ እንደገና ፈትን።</string>
+    <string name="errors_save_failed">ምዕቃብ ኣይተኻእለን። እንደገና ፈትን።</string>
+    <string name="errors_settings_unreadable">ምድላዋት ክንበብ ኣይከኣልን። እንደገና ፈትን።</string>
+    <string name="errors_settings_reset">ምድላዋት ተበላሽዩ ስለ ዝነበረ ዳግማይ ተዳልዩ ኣሎ። መርምርዎ።</string>
+</resources>

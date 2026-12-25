@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Tɛ̈ de muk në kä-luɔi acï thiäŋ. Nyaai käŋ kɔ̈k ku them ëtëmec.</string>
+    <string name="errors_save_failed">Muɔ̈k acïï lëu. Them ëtëmec.</string>
+    <string name="errors_settings_unreadable">Settings acïï lëu bï kueen. Them ëtëmec.</string>
+    <string name="errors_settings_reset">Settings aake cï riääk ku aacï bɛn dhuk ciin. Caath keek.</string>
+</resources>

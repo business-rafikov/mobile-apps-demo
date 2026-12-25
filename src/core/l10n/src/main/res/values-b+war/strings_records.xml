@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Waray pa rekord</string>
+    <string name="records_empty_body_add">An mga rekord nga imo gindugang makikita dinhi.</string>
+    <string name="records_load_failed">Diri makarga an mga rekord.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Han-ay: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Bisan ano</string>
+    <string name="records_no_match">Waray rekord nga nahiuyon ha imo pamiling o filter.</string>
+    <string name="records_clear_search_and_filters">Panasa an pamiling ngan filter</string>
+    <string name="records_delete_title">Panasa ini nga rekord?</string>
+    <string name="records_delete_body">Mapapanas liwat an iya mga litrato, audio clip, link ngan mga pagbag-o nga waray na-save. Diri na ini mababawi.</string>
+    <string name="records_delete_photos">Litrato: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Panasa an mga ginpili nga rekord?</string>
+    <string name="records_delete_many_body">Mapapanas liwat an ira mga litrato, audio clip, link ngan mga pagbag-o nga waray na-save. Diri na ini mababawi.</string>
+    <string name="records_selected_count">Ginpili: %1$d</string>
+    <string name="records_select_all">Pilia ngatanan</string>
+    <string name="records_delete_failed">Diri napanas. Utroha.</string>
+    <string name="records_missing">Waray na ini nga rekord.</string>
+    <string name="records_item_none">Waray rekord</string>
+    <string name="records_item_choose">Pagpili hin mga rekord</string>
+    <string name="records_filter_more">Dugang nga filter</string>
+    <string name="records_filter_form_body">Ginpapakita an mga rekord nga naangay ha bisan usa nga pinili ha kada grupo nga imo gin-gagamit. An kategorya nahiuupod an mga subkategorya hini.</string>
+    <string name="records_filter_task_types">Mga klase hin buruhaton</string>
+    <string name="records_filter_apply">Ipakita an mga rekord</string>
+</resources>

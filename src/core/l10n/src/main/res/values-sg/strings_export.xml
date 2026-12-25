@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Marä</string>
+    <string name="export_file_summary">Ndurü tënë</string>
+    <string name="export_file_created">A sâra nî</string>
+    <string name="export_count">Ambëtï: %1$d</string>
+    <string name="export_format_xlsx">Mbeti ti kondaye (XLSX)</string>
+    <string name="export_format_csv">Tabelo ti ngangu ape (CSV)</string>
+    <string name="export_format_txt">Mbeti ti dikongo ni (TXT)</string>
+    <string name="export_include_photos">Zia afoto dä</string>
+    <string name="export_include_audio">Zia ago dä</string>
+    <string name="export_state_protected">A yeke bata afishie na mot de passe.</string>
+    <string name="export_state_unprotected">A yeke bata afishie ape. Zo kue so a wara fishie ni alingbi ti diko ni, même kusala ti message wala email.</string>
+    <string name="export_password_label">Mot de passe</string>
+    <string name="export_password_show">Fa mot de passe</string>
+    <string name="export_password_hide">Honde mot de passe</string>
+    <string name="export_password_generate">Sara mot de passe</string>
+    <string name="export_password_too_short">Sara kusala na alettre %1$d wala ahon ni.</string>
+    <string name="export_password_weak">Mot de passe ti woko</string>
+    <string name="export_password_medium">Mot de passe ti be ni</string>
+    <string name="export_password_strong">Mot de passe ti ngangu</string>
+    <string name="export_password_guidance">Tokua mot de passe na mbeni lege nde, na lege ti fishie ni ape. Zo so ayeke wara ni abezoin mbeni programe so azi afishie ZIP so a kanga na AES, tongana 7-Zip, WinRAR wala Keka.</string>
+    <string name="export_notice_title">Kozoni ti sigigi</string>
+    <string name="export_notice_body">• Fishie ni asigi na yâ ti batango ti aplikasion so.\n• Mo la mo yeke na kua ti hinga zo so ayeke wara ni nga na lege so mo tokua ni.\n• Atënë ti zo so a tokua na message wala email alingbi ti duti na gbe ti ndia ti batango atënë.</string>
+    <string name="export_notice_hide">Fa ni ape encore</string>
+    <string name="export_create">Sara fishie</string>
+    <string name="export_phase_preparing">A yeke leke…</string>
+    <string name="export_phase_records">A yeke sû ambëtï…</string>
+    <string name="export_phase_attachments">A yeke zia afoto na ago…</string>
+    <string name="export_phase_finishing">A yeke hunzi…</string>
+    <string name="export_failed">A lingbi ti sara fishie ni ape. Tara ni nga.</string>
+    <string name="export_storage_full">Ndo ayeke ape. Zî %1$s wala ahon ni sï mo tara ni nga.</string>
+    <string name="export_ready">Fishie ni ayeke prêt.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

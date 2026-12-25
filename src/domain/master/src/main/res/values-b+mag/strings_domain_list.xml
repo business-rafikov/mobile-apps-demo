@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">नया पहिले</string>
+    <string name="domain_list_sort_oldest">पुरान पहिले</string>
+    <string name="domain_list_sort_title">सीर्सक A–Z</string>
+</resources>

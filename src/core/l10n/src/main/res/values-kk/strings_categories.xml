@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Әлі санат жоқ</string>
+    <string name="categories_empty_body">Сіз қосқан санаттар осында көрсетіледі. Әр санаттың ішкі санаттары болуы мүмкін.</string>
+    <string name="categories_no_match">Іздеуіңізге сәйкес санат жоқ.</string>
+    <string name="categories_new_title">Жаңа санат</string>
+    <string name="categories_name_label">Атауы</string>
+    <string name="categories_parent_label">Ата санат</string>
+    <string name="categories_parent_none">Жоқ (жоғарғы деңгей)</string>
+    <string name="categories_parent_locked">Бұл санаттың ішкі санаттары бар, сондықтан ол жоғарғы деңгейде қалады.</string>
+    <string name="categories_unsaved_body">Бұл санаттағы өзгерістеріңіз әлі сақталмаған. Қазір шықсаңыз, олар жоғалады.</string>
+    <string name="categories_save_failed">Санатты сақтау мүмкін болмады. Қайталап көріңіз.</string>
+    <string name="categories_missing">Бұл санат енді жоқ.</string>
+    <string name="categories_delete_title">Бұл санатты жою керек пе?</string>
+    <string name="categories_delete_body">Оның ішкі санаттары да жойылады. Жазбалар қалады; олар тек осы санаттардан айырылады. Бұл әрекетті болдырмау мүмкін емес.</string>
+    <string name="categories_delete_subcategories">Ішкі санаттар: %1$d</string>
+    <string name="categories_delete_items">Байланысты жазбалар: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Санат жоқ</string>
+    <string name="categories_item_choose">Санаттарды таңдау</string>
+</resources>

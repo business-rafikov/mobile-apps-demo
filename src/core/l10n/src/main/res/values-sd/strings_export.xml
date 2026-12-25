@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">فارميٽ</string>
+    <string name="export_file_summary">خلاصو</string>
+    <string name="export_file_created">ٺهيل</string>
+    <string name="export_count">رڪارڊ: %1$d</string>
+    <string name="export_format_xlsx">اسپريڊ شيٽ (XLSX)</string>
+    <string name="export_format_csv">سادو جدول (CSV)</string>
+    <string name="export_format_txt">پڙهڻ جوڳو متن (TXT)</string>
+    <string name="export_include_photos">فوٽو شامل ڪريو</string>
+    <string name="export_include_audio">آڊيو ڪلپ شامل ڪريو</string>
+    <string name="export_state_protected">فائلون پاسورڊ سان محفوظ رهنديون.</string>
+    <string name="export_state_unprotected">فائلون محفوظ نه رهنديون. جنهن کي به فائل ملي اهو ان کي پڙهي سگهي ٿو، پيغام يا اي ميل سروس به.</string>
+    <string name="export_password_label">پاسورڊ</string>
+    <string name="export_password_show">پاسورڊ ڏيکاريو</string>
+    <string name="export_password_hide">پاسورڊ لڪايو</string>
+    <string name="export_password_generate">پاسورڊ ٺاهيو</string>
+    <string name="export_password_too_short">گهٽ ۾ گهٽ %1$d اکر استعمال ڪريو.</string>
+    <string name="export_password_weak">ڪمزور پاسورڊ</string>
+    <string name="export_password_medium">وچولو پاسورڊ</string>
+    <string name="export_password_strong">مضبوط پاسورڊ</string>
+    <string name="export_password_guidance">پاسورڊ فائل کان ڌار رستي موڪليو. وٺندڙ کي اهڙو پروگرام گهرجي جيڪو AES سان انڪرپٽ ٿيل ZIP فائلون کولي، جيئن 7-Zip، WinRAR يا Keka.</string>
+    <string name="export_notice_title">برآمد کان اڳ</string>
+    <string name="export_notice_body">• فائل هن ايپ جي حفاظت کان ٻاهر هلي وڃي ٿي.\n• اها ڪنهن کي ملي ٿي ۽ توهان ڪيئن موڪليو ٿا، ان جا ذميوار توهان آهيو.\n• ميسينجر يا اي ميل ذريعي موڪليل ذاتي ڊيٽا تي ڊيٽا تحفظ جو قانون لاڳو ٿي سگهي ٿو.</string>
+    <string name="export_notice_hide">ٻيهر نه ڏيکاريو</string>
+    <string name="export_create">فائل ٺاهيو</string>
+    <string name="export_phase_preparing">تياري ٿي رهي آهي…</string>
+    <string name="export_phase_records">رڪارڊ لکجي رهيا آهن…</string>
+    <string name="export_phase_attachments">فوٽو ۽ آڊيو ڪلپ شامل ٿي رهيا آهن…</string>
+    <string name="export_phase_finishing">مڪمل ٿي رهيو آهي…</string>
+    <string name="export_failed">فائل نه ٺهي سگهي. ٻيهر ڪوشش ڪريو.</string>
+    <string name="export_storage_full">ڪافي جاءِ ناهي. گهٽ ۾ گهٽ %1$s خالي ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
+    <string name="export_ready">فائل تيار آهي.</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

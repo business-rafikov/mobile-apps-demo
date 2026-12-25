@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Rezime</string>
+    <string name="export_file_created">Kree le</string>
+    <string name="export_count">Rezistr: %1$d</string>
+    <string name="export_format_xlsx">Fey kalkil (XLSX)</string>
+    <string name="export_format_csv">Tablo senp (CSV)</string>
+    <string name="export_format_txt">Teks pou lir (TXT)</string>
+    <string name="export_include_photos">Mete bann foto</string>
+    <string name="export_include_audio">Mete bann klip odyo</string>
+    <string name="export_state_protected">Bann fisye pou proteze avek en modpas.</string>
+    <string name="export_state_unprotected">Bann fisye pa pou proteze. Nenport dimoun ki ganny fisye i kapab lir li, enkli servis mesaz oubyen email.</string>
+    <string name="export_password_label">Modpas</string>
+    <string name="export_password_show">Montre modpas</string>
+    <string name="export_password_hide">Kasyet modpas</string>
+    <string name="export_password_generate">Fer en modpas</string>
+    <string name="export_password_too_short">Servi omwen %1$d karakter.</string>
+    <string name="export_password_weak">Modpas feb</string>
+    <string name="export_password_medium">Modpas mwayen</string>
+    <string name="export_password_strong">Modpas for</string>
+    <string name="export_password_guidance">Anvoy modpas dan en lot fason ki fisye. Sa dimoun ki pou resevwar i bezwen en program ki ouver bann fisye ZIP ankripte avek AES, parey 7-Zip, WinRAR oubyen Keka.</string>
+    <string name="export_notice_title">Avan eksporte</string>
+    <string name="export_notice_body">• Fisye i kit proteksyon sa aplikasyon.\n• Ou menm responsab pou ki resevwar li ek ki mannyer ou anvoy li.\n• Bann done personnel anvoye par mesaz oubyen email i kapab tonm anba lalwa lo proteksyon done.</string>
+    <string name="export_notice_hide">Pa montre ankor</string>
+    <string name="export_create">Fer fisye</string>
+    <string name="export_phase_preparing">Pe prepare…</string>
+    <string name="export_phase_records">Pe ekrir bann rezistr…</string>
+    <string name="export_phase_attachments">Pe azout bann foto ek klip odyo…</string>
+    <string name="export_phase_finishing">Pe terminen…</string>
+    <string name="export_failed">Pa\'n kapab fer fisye. Esey ankor.</string>
+    <string name="export_storage_full">Napa ase lplas. Liber omwen %1$s e esey ankor.</string>
+    <string name="export_ready">Fisye i pare.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

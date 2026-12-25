@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Tạo bản sao lưu</string>
+    <string name="data_backup_content">Bản sao lưu chứa tất cả bản ghi, ảnh và đoạn âm thanh của bạn, nhưng không có phần cài đặt.</string>
+    <string name="data_operation_running">Một tác vụ khác vẫn đang chạy. Hãy đợi đến khi hoàn tất.</string>
+    <string name="data_restore">Khôi phục từ bản sao lưu</string>
+    <string name="data_restore_choose">Chọn tệp sao lưu</string>
+    <string name="data_restore_wrong_password">Sai mật khẩu</string>
+    <string name="data_restore_not_backup">Tệp này bị hỏng hoặc không phải là bản sao lưu của ứng dụng này.</string>
+    <string name="data_restore_newer">Bản sao lưu này được tạo bằng phiên bản ứng dụng mới hơn. Hãy cập nhật ứng dụng trước.</string>
+    <string name="data_restore_merge">Thêm vào dữ liệu hiện có</string>
+    <string name="data_restore_merge_text">Nếu một bản ghi có ở cả hai nơi, phiên bản được thay đổi sau cùng sẽ được giữ lại.</string>
+    <string name="data_restore_replace">Thay thế dữ liệu hiện có</string>
+    <string name="data_restore_replace_text">Tất cả dữ liệu hiện có trong ứng dụng sẽ bị xóa trước.</string>
+    <string name="data_restore_done">Đã khôi phục bản sao lưu.</string>
+    <string name="data_restore_links">Liên hệ không còn được liên kết với danh bạ điện thoại: %1$d</string>
+    <string name="data_retention_keep">Thời gian giữ bản ghi</string>
+    <string name="data_retention_forever">Mãi mãi</string>
+    <string name="data_retention_custom">Số ngày tùy chọn</string>
+    <string name="data_retention_interval">Xóa bản ghi hết hạn</string>
+    <string name="data_interval_daily">Hằng ngày</string>
+    <string name="data_interval_weekly">Hằng tuần</string>
+    <string name="data_interval_biweekly">2 tuần một lần</string>
+    <string name="data_interval_monthly">Hằng tháng (30 ngày)</string>
+    <string name="data_retention_tasks">Xóa công việc hết hạn</string>
+    <string name="data_retention_count">Bản ghi sẽ xóa ngay: %1$s</string>
+    <string name="data_retention_count_tasks">Công việc sẽ xóa ngay: %1$s</string>
+    <string name="data_retention_notice">Ở nhiều quốc gia, luật thuế và kế toán yêu cầu lưu giữ hồ sơ kinh doanh trong nhiều năm. Bạn có trách nhiệm tuân thủ các luật đó.</string>
+    <string name="data_reminder">Nhắc sao lưu</string>
+    <string name="data_reminder_off">Tắt</string>
+    <string name="data_reminder_text">Đã một thời gian chưa có bản sao lưu nào. Nếu thiết bị này bị mất hoặc hỏng, dữ liệu của bạn cũng sẽ mất.</string>
+    <string name="data_delete_all">Xóa tất cả dữ liệu</string>
+    <string name="data_delete_all_text">Tất cả dữ liệu và cài đặt của ứng dụng này sẽ bị xóa khỏi thiết bị này. Các tệp bạn đã lưu hoặc gửi vẫn được giữ lại.</string>
+    <string name="data_storage_alert">Bộ nhớ sắp đầy: còn trống %1$s. Với tốc độ hiện tại, bộ nhớ có thể sớm hết. Hãy giải phóng dung lượng, hoặc tạo bản sao lưu rồi xóa bản ghi cũ hoặc rút ngắn “%2$s”.</string>
+    <string name="data_storage_settings">Cài đặt bộ nhớ</string>
+    <string name="data_settings_open">Cài đặt dữ liệu</string>
+    <string name="data_storage_close">Đóng</string>
+    <string name="data_damaged">Dữ liệu của ứng dụng này đã bị hỏng. Chưa có gì bị xóa.</string>
+</resources>

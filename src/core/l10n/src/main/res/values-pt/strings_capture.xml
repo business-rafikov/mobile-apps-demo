@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ler um QR</string>
+    <string name="capture_qr_tips_body">O QR é lido neste dispositivo a partir da sua foto. Para melhores resultados:\n• Fotografe apenas um QR. Se a foto mostrar vários QRs diferentes, nenhum é lido.\n• Mantenha o QR inteiro na foto, incluindo a borda clara ao redor.\n• O QR deve estar nítido, bem iluminado, não muito pequeno e fotografado de frente.\n• Evite reflexos, dobras e superfícies curvas.\nAlguns QRs não podem ser lidos: os danificados ou muito estilizados (logotipos grandes, pouco contraste), variantes pequenas como Micro QR e QR retangular, QRs divididos em vários códigos ligados e outros tipos de códigos de barras.</string>
+    <string name="capture_barcode_tips_title">Ler um código de barras</string>
+    <string name="capture_barcode_tips_body">O código de barras é lido neste dispositivo a partir da sua foto. Para melhores resultados:\n• Fotografe apenas um código de barras. Se a foto mostrar vários códigos de barras diferentes, nenhum é lido.\n• Mantenha o código de barras inteiro na foto, incluindo as margens claras nas duas pontas.\n• Segure a câmera reta e perto o suficiente para que as barras ocupem boa parte da largura da foto, e confira se estão nítidas.\n• Evite reflexos e superfícies curvas.\nAlguns códigos de barras não podem ser lidos: os danificados, cortados ou muito pequenos, os códigos de barras empilhados e os códigos 2D como os QRs.</string>
+    <string name="capture_action_save">Salvar</string>
+    <string name="capture_saved">Registro salvo</string>
+    <string name="capture_save_failed">Não foi possível salvar o registro. Tente novamente.</string>
+    <string name="capture_unsaved_title">Descartar os dados?</string>
+    <string name="capture_unsaved_body">Este registro ainda não foi salvo. Se sair agora, os dados digitados serão perdidos.</string>
+    <string name="capture_unsaved_discard">Descartar</string>
+    <string name="capture_unsaved_keep">Continuar editando</string>
+    <string name="capture_draft_resume_text">Há um registro não salvo de %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Há alterações não salvas de %1$s.</string>
+    <string name="capture_draft_resume">Continuar</string>
+    <string name="capture_draft_discard">Descartá-lo</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d de %2$d foto</item>
+        <item quantity="many">%1$d de %2$d fotos</item>
+        <item quantity="other">%1$d de %2$d fotos</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Adicione pelo menos %d foto.</item>
+        <item quantity="many">Adicione pelo menos %d fotos.</item>
+        <item quantity="other">Adicione pelo menos %d fotos.</item>
+    </plurals>
+    <string name="capture_photo_take">Tirar foto</string>
+    <string name="capture_photo_choose">Escolher fotos</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Antes</string>
+    <string name="capture_attachment_later">Depois</string>
+    <string name="capture_attachment_remove">Remover</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d de %2$d clipe de áudio</item>
+        <item quantity="many">%1$d de %2$d clipes de áudio</item>
+        <item quantity="other">%1$d de %2$d clipes de áudio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Adicione pelo menos %d clipe de áudio.</item>
+        <item quantity="many">Adicione pelo menos %d clipes de áudio.</item>
+        <item quantity="other">Adicione pelo menos %d clipes de áudio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Até %1$s por clipe</string>
+    <string name="capture_audio_clip">Clipe %1$d, %2$s</string>
+    <string name="capture_audio_play">Reproduzir</string>
+    <string name="capture_audio_stop_playback">Parar</string>
+    <string name="capture_audio_record">Gravar</string>
+    <string name="capture_audio_choose">Escolher áudios</string>
+    <string name="capture_audio_recording">Gravando %1$s</string>
+    <string name="capture_audio_stop_recording">Parar</string>
+    <string name="capture_media_processing">Processando…</string>
+    <string name="capture_microphone_title">Microfone</string>
+    <string name="capture_microphone_explanation">Para gravar clipes de áudio, este app precisa de acesso ao microfone. Ele só grava enquanto você grava um clipe e guarda os clipes neste dispositivo.</string>
+    <string name="capture_microphone_continue">Continuar</string>
+    <string name="capture_microphone_off">O acesso ao microfone está desativado para este app, então ele não pode gravar. Você pode ativá-lo nas configurações do app ou adicionar arquivos de áudio.</string>
+    <string name="capture_microphone_settings">Abrir configurações</string>
+    <string name="capture_scan_take_picture">Tirar foto</string>
+    <string name="capture_scan_choose_picture">Escolher foto</string>
+    <string name="capture_scan_not_found">Nenhum código encontrado na foto. Veja as dicas e tente novamente.</string>
+    <string name="capture_scan_several">A foto mostra vários códigos. Fotografe apenas um código.</string>
+    <string name="capture_scan_unreadable">Esta foto não pode ser lida.</string>
+    <string name="capture_photo_limit">O registro já tem o máximo de fotos permitido.</string>
+    <string name="capture_photo_unreadable">Esta foto não pode ser usada.</string>
+    <string name="capture_audio_limit">O registro já tem o máximo de clipes de áudio permitido.</string>
+    <string name="capture_audio_too_long">Este clipe de áudio é longo demais.</string>
+    <string name="capture_audio_unreadable">Este arquivo de áudio não pode ser usado.</string>
+    <string name="capture_audio_recording_failed">Não foi possível iniciar a gravação. Tente novamente.</string>
+    <string name="capture_audio_playback_failed">Este clipe de áudio não pode ser reproduzido.</string>
+</resources>

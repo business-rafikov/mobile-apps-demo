@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Lokuvamile</string>
+    <string name="settings_section_data">Idatha</string>
+    <string name="settings_language">Lulwimi lwe-app</string>
+    <string name="settings_system_default">Kwesistimu</string>
+    <string name="settings_region">Ifomethi yesigodzi</string>
+    <string name="settings_theme">Indikimba</string>
+    <string name="settings_theme_light">Lokukhanyako</string>
+    <string name="settings_theme_dark">Lokumnyama</string>
+    <string name="settings_currency_change">Timali lesetifakiwe tihlala tinetinombolo letifanako, tikhonjiswa kuphela ngemali lensha.</string>
+    <string name="settings_icon_style">Sitayela setithonjana</string>
+    <string name="settings_icon_multicolored">Imibala leminyenti</string>
+    <string name="settings_icon_black_white">Lokumnyama nalokumhlophe</string>
+    <string name="settings_export_format">Ifomethi yendlalelo</string>
+    <string name="settings_export_delimiter">Sehlukanisi se-CSV</string>
+    <string name="settings_delimiter_region">Ngekwesigodzi</string>
+    <string name="settings_delimiter_comma">Ikhoma (,)</string>
+    <string name="settings_delimiter_semicolon">Isemikholoni (;)</string>
+    <string name="settings_delimiter_tab">Ithebhu</string>
+    <string name="settings_export_language">Lulwimi lwekukhipha</string>
+    <string name="settings_same_as_app">Njenge-app</string>
+    <string name="settings_export_region">Ifomethi yesigodzi yekukhipha</string>
+    <string name="settings_export_machine">Yemakhompyutha (ISO)</string>
+    <string name="settings_export_value_keys">Faka emakhodi emanani</string>
+    <string name="settings_export_recipient">Umemukeli we-imeyili wendlalelo</string>
+    <string name="settings_export_subject">Sihloko se-imeyili</string>
+    <string name="settings_export_notice">Khombisa satiso sebumfihlo ngaphambi kwekukhipha</string>
+    <string name="settings_search_accents">Kusesha akunaki timphawu telivi</string>
+</resources>

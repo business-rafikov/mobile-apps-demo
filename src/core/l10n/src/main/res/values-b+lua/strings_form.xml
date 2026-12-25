@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Eyi ki nomba wa telefone mulelela to. Mulongolole, anyi sungula ditunga diende ne umbusha manomba a bungi.</string>
+    <string name="form_phone_country_choose">Sungula ditunga</string>
+    <string name="form_phone_country_title">Ditunga dia nomba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Biakenza mudimu katataka</string>
+    <string name="form_phone_country_all">Matunga ne bitupa bionso</string>
+    <string name="form_error_required">Bidi bikengedibue</string>
+    <string name="form_error_not_a_number">Bueja nomba.</string>
+    <string name="form_error_ambiguous_number">Nomba eu kena mumvuike bimpe to. Enza mudimu ne %1$s bua décimale, kuteki bimanyinu bia binunu to.</string>
+    <string name="form_error_format">Mufundilu kena muakane to.</string>
+    <string name="form_error_below_min">Bidi bikengela bikale bia muinshi %1$s.</string>
+    <string name="form_error_above_max">Kabiena bikengela kupita %1$s to.</string>
+    <string name="form_error_phone_characters">Enza mudimu patupu ne manomba, +, mitantshi, tiret ne parenthèse.</string>
+    <string name="form_error_email">Bueja adresse wa email bu dina@example.com.</string>
+    <string name="form_error_no_currency">Kakuena mfranga muteka to. Sungula umue mu Ma-paramètre.</string>
+    <string name="form_error_scan">Code eu kena mua kuenza mudimu to. Umubale kabidi.</string>
+    <string name="form_error_value">Tshintu etshi katshiena mua kuenza mudimu to. Tshibueja kabidi.</string>
+    <string name="form_error_messenger_no_phone">Service eu kena ukeba bantu ku nomba wa telefone to. Bueja dina dia muntu.</string>
+    <string name="form_error_messenger_username">Dina edi anyi ID eu kabiena biakane bua service eu to.</string>
+    <string name="form_error_messenger_link">Lien eu ki lien wa profil wa service eu to.</string>
+    <string name="form_error_messenger_workspace">Bueja dina dia workspace didi mu adresse wende (dina.slack.com).</string>
+    <string name="form_error_messenger_name">Bueja dina dia messenger (too ne mêyi 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Bueja bia muinshi mêyi %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Kupitshi mêyi %d to.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Kupitshi ma-décimale %d to.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Sungula bia muinshi malu %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Kusunguludi malu apite %d to.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Kabiena biteka to</string>
+    <string name="form_boolean_yes">Eyowa</string>
+    <string name="form_boolean_no">Tòo</string>
+    <string name="form_action_clear">Umbusha</string>
+    <string name="form_time_title">Sungula dîba</string>
+    <string name="form_currency_title">Mfranga</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomba wa telefone</string>
+    <string name="form_messenger_kind_username">Dina dia muntu</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID wa muena tshisumbu</string>
+    <string name="form_scan_none">Kabena babale tshintu to</string>
+    <string name="form_scan_read">Bala mu foto</string>
+    <string name="form_scan_read_again">Bala kabidi</string>
+    <string name="form_scan_format">Mushindu: %1$s</string>
+    <string name="form_photos_label">Bafoto</string>
+    <string name="form_clips_label">Mêyi</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR oʻqish</string>
+    <string name="capture_qr_tips_body">QR shu qurilmada rasmingizdan oʻqiladi. Eng yaxshi natija uchun:\n• Faqat bitta QR suratga oling. Rasmda bir nechta turli QR boʻlsa, hech biri oʻqilmaydi.\n• QR rasmda toʻliq boʻlsin, atrofidagi och rangli chetlari bilan birga.\n• QR aniq, yaxshi yoritilgan, juda kichik emas va old tomondan olinganiga ishonch hosil qiling.\n• Aks etish, bukilgan joylar va egri sirtlardan saqlaning.\nBaʼzi QR oʻqilmaydi: shikastlangan yoki haddan tashqari bezatilgan (katta logotip, past kontrast), Micro QR va toʻgʻri burchakli QR kabi kichik turlari, bir nechta bogʻlangan qismga boʻlingan QR va shtrix-kodning boshqa turlari.</string>
+    <string name="capture_barcode_tips_title">Shtrix-kodni oʻqish</string>
+    <string name="capture_barcode_tips_body">Shtrix-kod shu qurilmada rasmingizdan oʻqiladi. Eng yaxshi natija uchun:\n• Faqat bitta shtrix-kodni suratga oling. Rasmda bir nechta turli shtrix-kod boʻlsa, hech biri oʻqilmaydi.\n• Shtrix-kod rasmda toʻliq boʻlsin, ikki chetidagi och rangli boʻshliqlar bilan birga.\n• Kamerani toʻgʻri va yetarlicha yaqin tuting, chiziqlar rasm kengligining katta qismini egallasin va aniq boʻlsin.\n• Aks etish va egri sirtlardan saqlaning.\nBaʼzi shtrix-kodlar oʻqilmaydi: shikastlangan, kesilgan yoki juda kichik, koʻp qatorli shtrix-kodlar va QR kabi 2D kodlar.</string>
+    <string name="capture_action_save">Saqlash</string>
+    <string name="capture_saved">Yozuv saqlandi</string>
+    <string name="capture_save_failed">Yozuvni saqlab boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="capture_unsaved_title">Kiritilganlar oʻchirilsinmi?</string>
+    <string name="capture_unsaved_body">Bu yozuv hali saqlanmagan. Hozir chiqsangiz, kiritganlaringiz yoʻqoladi.</string>
+    <string name="capture_unsaved_discard">Oʻchirish</string>
+    <string name="capture_unsaved_keep">Tahrirlashga qaytish</string>
+    <string name="capture_draft_resume_text">Sizda %1$s dagi saqlanmagan yozuv bor.</string>
+    <string name="capture_draft_resume_changes_text">Sizda %1$s dagi saqlanmagan oʻzgarishlar bor.</string>
+    <string name="capture_draft_resume">Davom etish</string>
+    <string name="capture_draft_discard">Uni oʻchirish</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d / %2$d ta rasm</item>
+        <item quantity="other">%1$d / %2$d ta rasm</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kamida %d ta rasm qoʻshing.</item>
+        <item quantity="other">Kamida %d ta rasm qoʻshing.</item>
+    </plurals>
+    <string name="capture_photo_take">Suratga olish</string>
+    <string name="capture_photo_choose">Rasm tanlash</string>
+    <string name="capture_photo_description">Rasm %1$d</string>
+    <string name="capture_attachment_earlier">Yuqoriga</string>
+    <string name="capture_attachment_later">Pastga</string>
+    <string name="capture_attachment_remove">Olib tashlash</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d / %2$d ta audioklip</item>
+        <item quantity="other">%1$d / %2$d ta audioklip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kamida %d ta audioklip qoʻshing.</item>
+        <item quantity="other">Kamida %d ta audioklip qoʻshing.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har bir klip %1$s gacha</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ijro etish</string>
+    <string name="capture_audio_stop_playback">Toʻxtatish</string>
+    <string name="capture_audio_record">Yozib olish</string>
+    <string name="capture_audio_choose">Audiofayl tanlash</string>
+    <string name="capture_audio_recording">Yozilmoqda %1$s</string>
+    <string name="capture_audio_stop_recording">Toʻxtatish</string>
+    <string name="capture_media_processing">Qayta ishlanmoqda…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Audioklip yozib olish uchun bu ilovaga mikrofonga ruxsat kerak. U faqat siz klip yozayotganingizda yozadi va kliplarni shu qurilmada saqlaydi.</string>
+    <string name="capture_microphone_continue">Davom etish</string>
+    <string name="capture_microphone_off">Bu ilova uchun mikrofonga ruxsat oʻchirilgan, shuning uchun u yoza olmaydi. Uni ilova sozlamalarida yoqishingiz yoki oʻrniga audiofayl qoʻshishingiz mumkin.</string>
+    <string name="capture_microphone_settings">Sozlamalarni ochish</string>
+    <string name="capture_scan_take_picture">Suratga olish</string>
+    <string name="capture_scan_choose_picture">Rasm tanlash</string>
+    <string name="capture_scan_not_found">Rasmda kod topilmadi. Maslahatlarni koʻrib, qayta urinib koʻring.</string>
+    <string name="capture_scan_several">Rasmda bir nechta kod bor. Faqat bitta kodni suratga oling.</string>
+    <string name="capture_scan_unreadable">Bu rasmni oʻqib boʻlmaydi.</string>
+    <string name="capture_photo_limit">Yozuvda ruxsat etilgan eng koʻp rasm bor.</string>
+    <string name="capture_photo_unreadable">Bu rasmdan foydalanib boʻlmaydi.</string>
+    <string name="capture_audio_limit">Yozuvda ruxsat etilgan eng koʻp audioklip bor.</string>
+    <string name="capture_audio_too_long">Bu audioklip juda uzun.</string>
+    <string name="capture_audio_unreadable">Bu audiofayldan foydalanib boʻlmaydi.</string>
+    <string name="capture_audio_recording_failed">Yozishni boshlab boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="capture_audio_playback_failed">Bu audioklipni ijro etib boʻlmaydi.</string>
+</resources>

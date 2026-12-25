@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Thalakkettu</string>
+    <string name="domain_fields_description_label">Vivaranam</string>
+    <string name="domain_fields_rate_label">Nirakku</string>
+    <string name="domain_fields_enabled_label">Onaanu</string>
+    <string name="domain_fields_phone_label">Phone</string>
+    <string name="domain_fields_photos_label">Photokal</string>
+    <string name="domain_fields_voice_notes_label">Voysu nottukal</string>
+    <string name="domain_fields_reference_qr_label">Rapharansu QR</string>
+    <string name="domain_fields_barcode_label">Barcodeu</string>
+</resources>

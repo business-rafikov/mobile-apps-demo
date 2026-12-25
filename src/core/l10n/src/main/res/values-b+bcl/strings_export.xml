@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Sumaryo</string>
+    <string name="export_file_created">Ginibo</string>
+    <string name="export_count">Mga rekord: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Simpleng tabla (CSV)</string>
+    <string name="export_format_txt">Tekstong nababasa (TXT)</string>
+    <string name="export_include_photos">Ibali an mga litrato</string>
+    <string name="export_include_audio">Ibali an mga audio clip</string>
+    <string name="export_state_protected">Poprotektaran nin password an mga file.</string>
+    <string name="export_state_unprotected">Dai poprotektaran an mga file. Siisay man na makakua kan file pwedeng basahon ini, pati an serbisyo nin mensahe o email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ipahiling an password</string>
+    <string name="export_password_hide">Itago an password</string>
+    <string name="export_password_generate">Maggibo nin password</string>
+    <string name="export_password_too_short">Gumamit nin dai mababa sa %1$d karakter.</string>
+    <string name="export_password_weak">Maluyang password</string>
+    <string name="export_password_medium">Katamtamang password</string>
+    <string name="export_password_strong">Makusog na password</string>
+    <string name="export_password_guidance">Ipadara an password sa ibang paagi kisa sa file. Kaipuhan kan maako an sarong programa na nagbubukas nin ZIP file na naka-encrypt sa AES, arog kan 7-Zip, WinRAR o Keka.</string>
+    <string name="export_notice_title">Bago mag-export</string>
+    <string name="export_notice_body">• Mahali an file sa proteksyon kaining app.\n• Ika an may paninimbagan kun siisay an makakaako kaini asin kun pano mo ipapadara.\n• An personal na datos na ipinadara sa messenger o email pwedeng sakop nin batas sa proteksyon nin datos.</string>
+    <string name="export_notice_hide">Dai na ipahiling giraray</string>
+    <string name="export_create">Gibohon an file</string>
+    <string name="export_phase_preparing">Nag-aandam…</string>
+    <string name="export_phase_records">Isinusurat an mga rekord…</string>
+    <string name="export_phase_attachments">Idinudugang an mga litrato asin audio clip…</string>
+    <string name="export_phase_finishing">Tinatapos…</string>
+    <string name="export_failed">Dai nagibo an file. Probaran giraray.</string>
+    <string name="export_storage_full">Kulang an espasyo. Magpaluwag nin dai mababa sa %1$s asin probaran giraray.</string>
+    <string name="export_ready">Andam na an file.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Sängö</string>
+    <string name="languages_group_africa_european">Afrîka – yângâ ti Europe</string>
+    <string name="languages_group_europe">Europe</string>
+    <string name="languages_group_africa_indigenous">Afrîka – yângâ ti kodro</string>
+    <string name="languages_group_central_asia">Bêngbï ti Asie</string>
+    <string name="languages_group_east_asia">Asie ti tö</string>
+    <string name="languages_group_south_asia">Inde, Pakistan na akodro so angbâ ndurü</string>
+    <string name="languages_group_latin_america">Amerîka latîni</string>
+    <string name="languages_group_middle_east">Bêngbï ti tö</string>
+    <string name="languages_group_southeast_asia">Asie ti mbongo-tö</string>
+    <string name="languages_country_section">Ayângâ ti %1$s</string>
+    <string name="languages_country_section_unknown">Ayângâ so a mû wango na ndö ni</string>
+</resources>

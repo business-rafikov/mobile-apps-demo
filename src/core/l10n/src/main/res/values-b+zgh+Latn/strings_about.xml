@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code d tamatart tazenzat yettwaskelsen n DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Tiwtilin n useqdec</string>
+    <string name="about_legal_privacy">Tasertit n tbaḍnit</string>
+    <string name="about_legal_addendum">Tiwtilin timernanin</string>
+    <string name="about_title">Xf tsnsi</string>
+    <string name="about_contacts">Imyawaḍen n usbuɣlu</string>
+    <string name="about_contacts_subject">Asqsi xf %1$s</string>
+    <string name="about_contacts_hint">Ar ttyazannt tuzinin s tsnsi nna tstid, d tsrtit nnes n tbaḍnit ayd illan. Ad ur tazned isefka imnanen n medden yaḍen.</string>
+    <string name="about_open_failed">Ur telli tsnsi nna izmern ad terẓem aya.</string>
+    <string name="about_copy">Snɣl</string>
+    <string name="about_version">Tunɣilt n tsnsi</string>
+    <string name="about_copyright">© %1$s %2$s. Akkʷ izerfan ttuḥrazen.</string>
+    <string name="about_licences">Turagin n uɣbalu irẓmen</string>
+    <string name="about_diagnostics_send">Azen asafu</string>
+    <string name="about_diagnostics_clear">Sfeḍ aɣmis n usafu</string>
+    <string name="about_diagnostics_preview">Aya nit ad ra ittyazan.</string>
+    <string name="about_diagnostics_empty">Aɣmis ixwa.</string>
+</resources>

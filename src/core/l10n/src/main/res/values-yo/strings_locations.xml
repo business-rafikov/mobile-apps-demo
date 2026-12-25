@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Kò sí ibi kankan síbẹ̀</string>
+    <string name="locations_no_match">Kò sí ibi tó bá àsẹ́ rẹ mu.</string>
+    <string name="locations_new_title">Ibi tuntun</string>
+    <string name="locations_coordinates_label">Àwọn ìbátan ibi</string>
+    <string name="locations_coordinates_get">Gba àwọn ìbátan ibi</string>
+    <string name="locations_latitude">Látítúdù</string>
+    <string name="locations_longitude">Lọ́ńgítúdù</string>
+    <string name="locations_accuracy">Ìpéye</string>
+    <string name="locations_accuracy_meters">Ìpéye (m)</string>
+    <string name="locations_measured">Àkókò ìwọ̀n</string>
+    <string name="locations_coordinates_explanation">Áàpù náà ń ka ibi tí ẹ̀rọ yìí wà fún ìṣẹ́jú-àáyá 30 ó pọ̀ jù, ó sì ń tọ́jú èsì tó péye jù.</string>
+    <string name="locations_precise">Pípéye</string>
+    <string name="locations_approximate">Ìfojúbù</string>
+    <string name="locations_failed">A kò lè mọ ibi tó wà.</string>
+    <string name="locations_off">A ti pa ibi-ìwà lórí ẹ̀rọ yìí.</string>
+    <string name="locations_permission_off">Áàpù náà kò lè lo ibi tí ẹ̀rọ yìí wà. O lè fàyè gbà á nínú ètò.</string>
+    <string name="locations_item_choose">Yan àwọn ibi</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Chi hrang a la awm lo</string>
+    <string name="categories_empty_body">I chi hrang belhte hi hetah hian a lang ang. Chi hrang tinin chi hrang tê an nei thei.</string>
+    <string name="categories_no_match">I zawnna nen inmil chi hrang a awm lo.</string>
+    <string name="categories_new_title">Chi hrang thar</string>
+    <string name="categories_name_label">Hming</string>
+    <string name="categories_parent_label">Chi hrang lian</string>
+    <string name="categories_parent_none">Awm lo (chung ber)</string>
+    <string name="categories_parent_locked">He chi hrang hian chi hrang tê a nei a, chuvangin chung berah a awm reng ang.</string>
+    <string name="categories_unsaved_body">He chi hrangah i thlak danglamna te hi vawn a la ni lo. Tunah i chhuah chuan an bo ang.</string>
+    <string name="categories_save_failed">Chi hrang vawn theih a ni lo. Tum leh rawh.</string>
+    <string name="categories_missing">He chi hrang hi a awm tawh lo.</string>
+    <string name="categories_delete_title">He chi hrang hi paih em?</string>
+    <string name="categories_delete_body">A chi hrang tê te pawh paih a ni ang. Record te chu a awm reng ang; he chi hrang te hi chauh an hloh ang. Hei hi tihlet theih a ni lo.</string>
+    <string name="categories_delete_subcategories">Chi hrang tê: %1$d</string>
+    <string name="categories_delete_items">Inzawm record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Chi hrang a awm lo</string>
+    <string name="categories_item_choose">Chi hrang thlang rawh</string>
+</resources>

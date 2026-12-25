@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Умумӣ</string>
+    <string name="settings_section_data">Маълумот</string>
+    <string name="settings_language">Забони барнома</string>
+    <string name="settings_system_default">Пешфарзи система</string>
+    <string name="settings_region">Формати минтақа</string>
+    <string name="settings_theme">Мавзӯъ</string>
+    <string name="settings_theme_light">Равшан</string>
+    <string name="settings_theme_dark">Торик</string>
+    <string name="settings_currency_change">Рақами маблағҳои воридшуда тағйир намеёбад, онҳо танҳо бо асъори нав нишон дода мешаванд.</string>
+    <string name="settings_icon_style">Услуби нишонаҳо</string>
+    <string name="settings_icon_multicolored">Рангоранг</string>
+    <string name="settings_icon_black_white">Сиёҳу сафед</string>
+    <string name="settings_export_format">Формати пешфарз</string>
+    <string name="settings_export_delimiter">Ҷудокунандаи CSV</string>
+    <string name="settings_delimiter_region">Аз рӯи минтақа</string>
+    <string name="settings_delimiter_comma">Вергул (,)</string>
+    <string name="settings_delimiter_semicolon">Нуқта-вергул (;)</string>
+    <string name="settings_delimiter_tab">Табулятсия</string>
+    <string name="settings_export_language">Забони содирот</string>
+    <string name="settings_same_as_app">Мисли барнома</string>
+    <string name="settings_export_region">Формати минтақаи содирот</string>
+    <string name="settings_export_machine">Барои компютерҳо (ISO)</string>
+    <string name="settings_export_value_keys">Илова кардани рамзҳои қиматҳо</string>
+    <string name="settings_export_recipient">Гирандаи пешфарзи почта</string>
+    <string name="settings_export_subject">Мавзӯи нома</string>
+    <string name="settings_export_notice">Намоиши огоҳии махфият пеш аз содирот</string>
+    <string name="settings_search_accents">Ҷустуҷӯ аломатҳои задаро ба назар намегирад</string>
+</resources>

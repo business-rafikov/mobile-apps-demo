@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Артка</string>
+    <string name="common_busy">Аткарылууда…</string>
+    <string name="common_busy_still_working">Дагы эле аткарылууда. Бул бир аз убакыт алышы мүмкүн.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Жокко чыгаруу</string>
+    <string name="common_search_label">Издөө</string>
+    <string name="common_search_nothing_found">Эч нерсе табылган жок</string>
+    <string name="common_action_retry">Кайталоо</string>
+    <string name="common_action_home">Башкы бет</string>
+    <string name="common_action_filter">Чыпка</string>
+    <string name="common_action_add_new">Жаңы кошуу</string>
+    <string name="common_action_delete">Өчүрүү</string>
+    <string name="common_action_done">Даяр</string>
+    <string name="common_action_export">Экспорттоо</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Жокко чыгарылууда…</string>
+    <string name="common_progress_cancel_title">Азыр токтотулсунбу?</string>
+    <string name="common_progress_cancel_body">Ушул убакка чейин жасалганы өчүрүлөт.</string>
+    <string name="common_progress_cancel_confirm">Токтотуу</string>
+    <string name="common_progress_cancel_keep">Улантуу</string>
+</resources>

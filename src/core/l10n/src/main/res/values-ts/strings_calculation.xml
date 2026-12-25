@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Ku avanyisa hi noto</string>
+    <string name="calculation_error_overflow">Nomboro yi kulu ngopfu</string>
+    <string name="calculation_error_invalid_input">Leswi nghenisiweke a swi faneleki</string>
+    <string name="calculation_verify_results">Tiyisisa mimbuyelo u nga si yi tirhisa ximfumo.</string>
+</resources>

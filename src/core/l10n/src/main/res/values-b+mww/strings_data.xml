@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Tsim backup</string>
+    <string name="data_backup_content">Lub backup muaj tag nrho koj cov ntaub ntawv, duab thiab suab, tab sis tsis muaj chaw teeb tsa.</string>
+    <string name="data_operation_running">Tseem muaj lwm txoj haujlwm khiav. Tos kom txog thaum nws tiav.</string>
+    <string name="data_restore">Rov qab los ntawm backup</string>
+    <string name="data_restore_choose">Xaiv cov ntaub ntawv backup</string>
+    <string name="data_restore_wrong_password">Password tsis yog</string>
+    <string name="data_restore_not_backup">Cov ntaub ntawv no puas lawm lossis tsis yog backup ntawm app no.</string>
+    <string name="data_restore_newer">Lub backup no tsim los ntawm app tus version tshiab dua. Hloov kho app ua ntej.</string>
+    <string name="data_restore_merge">Ntxiv rau cov ntaub ntawv uas muaj</string>
+    <string name="data_restore_merge_text">Yog cov ntaub ntawv muaj nyob ob qho tib si, yuav khaws tus uas hloov zaum kawg.</string>
+    <string name="data_restore_replace">Hloov cov ntaub ntawv uas muaj</string>
+    <string name="data_restore_replace_text">Yuav rho tag nrho cov ntaub ntawv tam sim no hauv app ua ntej.</string>
+    <string name="data_restore_done">Twb rov qab tau lub backup lawm.</string>
+    <string name="data_restore_links">Cov neeg sib cuag uas tsis txuas nrog cov hauv xov tooj lawm: %1$d</string>
+    <string name="data_retention_keep">Khaws cov ntaub ntawv li</string>
+    <string name="data_retention_forever">Mus ib txhis</string>
+    <string name="data_retention_custom">Tus naj npawb hnub uas koj xaiv</string>
+    <string name="data_retention_interval">Rho cov ntaub ntawv tag sijhawm</string>
+    <string name="data_interval_daily">Txhua hnub</string>
+    <string name="data_interval_weekly">Txhua lub lis piam</string>
+    <string name="data_interval_biweekly">Txhua 2 lub lis piam</string>
+    <string name="data_interval_monthly">Txhua hli (30 hnub)</string>
+    <string name="data_retention_tasks">Rho cov hauj lwm tag sijhawm</string>
+    <string name="data_retention_count">Ntaub ntawv yuav rho tam sim no: %1$s</string>
+    <string name="data_retention_count_tasks">Hauj lwm yuav rho tam sim no: %1$s</string>
+    <string name="data_retention_notice">Hauv ntau lub teb chaws, cov cai se thiab nyiaj txiag kom khaws cov ntaub ntawv lag luam ntau xyoo. Koj yog tus lub luag hauj lwm ua raws.</string>
+    <string name="data_reminder">Kev nco txog backup</string>
+    <string name="data_reminder_off">Kaw</string>
+    <string name="data_reminder_text">Tau ib ntus tsis tau tsim backup. Yog lub cuab yeej no ploj lossis puas, koj cov ntaub ntawv kuj yuav ploj.</string>
+    <string name="data_delete_all">Rho tag nrho cov ntaub ntawv</string>
+    <string name="data_delete_all_text">Tag nrho cov ntaub ntawv thiab chaw teeb tsa ntawm app no yuav raug rho ntawm lub cuab yeej no. Cov file uas koj tau khaws lossis xa yuav nyob.</string>
+    <string name="data_storage_alert">Chaw cia yuav luag puv: tshuav %1$s. Yog mus li no, tej zaum yuav tag sai sai. Tshem kom muaj chaw, lossis tsim backup thiab rho cov ntaub ntawv qub lossis txo “%2$s”.</string>
+    <string name="data_storage_settings">Chaw teeb tsa chaw cia</string>
+    <string name="data_settings_open">Chaw teeb tsa ntaub ntawv</string>
+    <string name="data_storage_close">Kaw</string>
+    <string name="data_damaged">App no cov ntaub ntawv puas lawm. Tsis muaj dab tsi raug rho tawm.</string>
+</resources>

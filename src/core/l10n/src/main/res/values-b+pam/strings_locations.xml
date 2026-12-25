@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ala pang lugal</string>
+    <string name="locations_no_match">Alang lugal a tutugma king filter mu.</string>
+    <string name="locations_new_title">Bayung lugal</string>
+    <string name="locations_coordinates_label">Deng koordinadu</string>
+    <string name="locations_coordinates_get">Kunan la deng koordinadu</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longhitud</string>
+    <string name="locations_accuracy">Katamaan</string>
+    <string name="locations_accuracy_meters">Katamaan (m)</string>
+    <string name="locations_measured">Oras ning pamanyukat</string>
+    <string name="locations_coordinates_explanation">Babasan na ning app ing lugal na niting aparatu anggang 30 segundu at isalikut na ing pekatamang resulta.</string>
+    <string name="locations_precise">Eksaktu</string>
+    <string name="locations_approximate">Malapit</string>
+    <string name="locations_failed">E abalu ing lugal.</string>
+    <string name="locations_off">Makapate ya ing lokasyun king aparatung ini.</string>
+    <string name="locations_permission_off">E na magamit ning app ing lokasyun na niting aparatu. Malyari mung payagan king settings.</string>
+    <string name="locations_item_choose">Mamili lugal</string>
+</resources>

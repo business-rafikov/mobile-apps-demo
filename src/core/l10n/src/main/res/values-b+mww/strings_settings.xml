@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Dav dhau</string>
+    <string name="settings_section_data">Cov ntaub ntawv</string>
+    <string name="settings_language">App hom lus</string>
+    <string name="settings_system_default">Raws li lub tshuab</string>
+    <string name="settings_region">Hom qauv cheeb tsam</string>
+    <string name="settings_theme">Qauv</string>
+    <string name="settings_theme_light">Kaj</string>
+    <string name="settings_theme_dark">Tsaus</string>
+    <string name="settings_currency_change">Cov nyiaj uas twb sau lawm tseem yog tib tug lej, tsuas yog qhia ua cov nyiaj tshiab xwb.</string>
+    <string name="settings_icon_style">Hom icon</string>
+    <string name="settings_icon_multicolored">Ntau xim</string>
+    <string name="settings_icon_black_white">Dub thiab dawb</string>
+    <string name="settings_export_format">Hom qauv siv ua ntej</string>
+    <string name="settings_export_delimiter">Lub cim cais CSV</string>
+    <string name="settings_delimiter_region">Raws cheeb tsam</string>
+    <string name="settings_delimiter_comma">Lub cim (,)</string>
+    <string name="settings_delimiter_semicolon">Lub cim (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Hom lus rau export</string>
+    <string name="settings_same_as_app">Ib yam li app</string>
+    <string name="settings_export_region">Hom qauv cheeb tsam rau export</string>
+    <string name="settings_export_machine">Rau computer (ISO)</string>
+    <string name="settings_export_value_keys">Suav cov lej cim nqi</string>
+    <string name="settings_export_recipient">Tus txais email ua ntej</string>
+    <string name="settings_export_subject">Email lub ntsiab</string>
+    <string name="settings_export_notice">Qhia lus ceeb toom ntiag tug ua ntej export</string>
+    <string name="settings_search_accents">Kev nrhiav tsis suav cov cim suab</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">এখনো কোনো বিভাগ নেই</string>
+    <string name="categories_empty_body">আপনার যোগ করা বিভাগগুলি এখানে দেখা যাবে। প্রতিটি বিভাগের উপবিভাগ থাকতে পারে।</string>
+    <string name="categories_no_match">আপনার অনুসন্ধানের সাথে কোনো বিভাগ মেলে না।</string>
+    <string name="categories_new_title">নতুন বিভাগ</string>
+    <string name="categories_name_label">নাম</string>
+    <string name="categories_parent_label">মূল বিভাগ</string>
+    <string name="categories_parent_none">কোনোটি নয় (শীর্ষ স্তর)</string>
+    <string name="categories_parent_locked">এই বিভাগের উপবিভাগ আছে, তাই এটি শীর্ষ স্তরেই থাকে।</string>
+    <string name="categories_unsaved_body">এই বিভাগে আপনার পরিবর্তন এখনো সংরক্ষিত হয়নি। এখন বেরিয়ে গেলে সেগুলো হারিয়ে যাবে।</string>
+    <string name="categories_save_failed">বিভাগ সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="categories_missing">এই বিভাগটি আর নেই।</string>
+    <string name="categories_delete_title">এই বিভাগটি মুছবেন?</string>
+    <string name="categories_delete_body">এর উপবিভাগগুলিও মুছে যাবে। রেকর্ডগুলি থাকবে; সেগুলো শুধু এই বিভাগগুলি হারাবে। এটি আর ফেরানো যাবে না।</string>
+    <string name="categories_delete_subcategories">উপবিভাগ: %1$d</string>
+    <string name="categories_delete_items">যুক্ত রেকর্ড: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">কোনো বিভাগ নেই</string>
+    <string name="categories_item_choose">বিভাগ নির্বাচন করুন</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Can aya kategori</string>
+    <string name="categories_empty_body">Kategori anu ditambahkeun ku anjeun bakal némbongan di dieu. Unggal kategori bisa boga subkategori.</string>
+    <string name="categories_no_match">Teu aya kategori anu cocog jeung pamilarian anjeun.</string>
+    <string name="categories_new_title">Kategori anyar</string>
+    <string name="categories_name_label">Ngaran</string>
+    <string name="categories_parent_label">Kategori induk</string>
+    <string name="categories_parent_none">Euweuh (tingkat pangluhurna)</string>
+    <string name="categories_parent_locked">Kategori ieu boga subkategori, jadi tetep di tingkat pangluhurna.</string>
+    <string name="categories_unsaved_body">Parobahan anjeun dina kategori ieu can disimpen. Lamun anjeun kaluar ayeuna, parobahan bakal leungit.</string>
+    <string name="categories_save_failed">Kategori teu bisa disimpen. Cobian deui.</string>
+    <string name="categories_missing">Kategori ieu tos teu aya.</string>
+    <string name="categories_delete_title">Pupus kategori ieu?</string>
+    <string name="categories_delete_body">Subkategorina ogé bakal dipupus. Catetan tetep aya; ngan leungit tina kategori ieu. Ieu teu bisa dibolaykeun.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Catetan anu nyambung: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Euweuh kategori</string>
+    <string name="categories_item_choose">Pilih kategori</string>
+</resources>

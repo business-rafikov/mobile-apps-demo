@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Mbola tsy misy sokajy</string>
+    <string name="categories_empty_body">Hiseho eto ireo sokajy ampianao. Ny sokajy tsirairay dia mety hanana zana-tsokajy.</string>
+    <string name="categories_no_match">Tsy misy sokajy mifanaraka amin\'ny fikarohanao.</string>
+    <string name="categories_new_title">Sokajy vaovao</string>
+    <string name="categories_name_label">Anarana</string>
+    <string name="categories_parent_label">Sokajy ray</string>
+    <string name="categories_parent_none">Tsy misy (ambony indrindra)</string>
+    <string name="categories_parent_locked">Manana zana-tsokajy ity sokajy ity, ka mijanona eo ambony indrindra.</string>
+    <string name="categories_unsaved_body">Mbola tsy voatahiry ny fanovana nataonao tamin\'ity sokajy ity. Raha miala ianao izao dia ho very izy ireo.</string>
+    <string name="categories_save_failed">Tsy voatahiry ny sokajy. Andramo indray.</string>
+    <string name="categories_missing">Tsy misy intsony ity sokajy ity.</string>
+    <string name="categories_delete_title">Hofafana ity sokajy ity?</string>
+    <string name="categories_delete_body">Ho voafafa koa ny zana-tsokajiny. Hijanona ny firaketana; ireo sokajy ireo ihany no ho very aminy. Tsy azo averina izany.</string>
+    <string name="categories_delete_subcategories">Zana-tsokajy: %1$d</string>
+    <string name="categories_delete_items">Firaketana mifandray: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Tsy misy sokajy</string>
+    <string name="categories_item_choose">Mifidiana sokajy</string>
+</resources>

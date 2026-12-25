@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Tagba</string>
+    <string name="domain_fields_description_label">Tinmɛ</string>
+    <string name="domain_fields_rate_label">Kanweko</string>
+    <string name="domain_fields_enabled_label">È hun</string>
+    <string name="domain_fields_phone_label">Telefɔnu</string>
+    <string name="domain_fields_photos_label">Foto lɛ</string>
+    <string name="domain_fields_voice_notes_label">Gbe sín wɛn lɛ</string>
+    <string name="domain_fields_reference_qr_label">QR ayidonugo tɔn</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

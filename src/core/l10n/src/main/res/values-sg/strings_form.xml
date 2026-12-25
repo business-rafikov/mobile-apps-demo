@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nömörö ti telefôni so ayeke nzönî pëpe. Leke ni, wala soro kodro ti lo sï mo zî anömörö so ahon ndö ni.</string>
+    <string name="form_phone_country_choose">Soro kodro</string>
+    <string name="form_phone_country_title">Kodro ti nömörö ni</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">So mo sâra kua na ni ândö kêtê</string>
+    <string name="form_phone_country_all">Akodro na amara kûê</string>
+    <string name="form_error_required">A lingbi a sû ni</string>
+    <string name="form_error_not_a_number">Sû mbênî nömörö.</string>
+    <string name="form_error_ambiguous_number">Nömörö so ayeke polêlê pëpe. Sâra kua na %1$s teti adécimale, sï mo zîa ye ti kängbingö asaki pëpe.</string>
+    <string name="form_error_format">Lege ti sûngö ni ayeke nzönî pëpe.</string>
+    <string name="form_error_below_min">A lingbi ayeke %1$s, kêtê ahon so pëpe.</string>
+    <string name="form_error_above_max">A lingbi ahon %1$s pëpe.</string>
+    <string name="form_error_phone_characters">Sâra kua gï na anömörö, +, ndo so ayeke senge, tiret na parenthèse.</string>
+    <string name="form_error_email">Sû mbênî adresse ti email tongana ïrï@example.com.</string>
+    <string name="form_error_no_currency">A zîa marä ti nginza oko pëpe. Soro ôko na yâ ti Aparamètre.</string>
+    <string name="form_error_scan">A lîngbi ti sâra kua na code so pëpe. Dîko ni ngâ.</string>
+    <string name="form_error_value">A lîngbi ti sâra kua na ye so pëpe. Sû ni ngâ.</string>
+    <string name="form_error_messenger_no_phone">Service so ayeke gi azo na nömörö ti telefôni pëpe. Sû ïrï ti lo.</string>
+    <string name="form_error_messenger_username">Ïrï so wala ID so ayeke nzönî teti service so pëpe.</string>
+    <string name="form_error_messenger_link">Lien so ayeke lien ti profil ti service so pëpe.</string>
+    <string name="form_error_messenger_workspace">Sû ïrï ti workspace so ayeke na yâ ti adresse ti lo (ïrï.slack.com).</string>
+    <string name="form_error_messenger_name">Sû ïrï ti messenger (juska alëta 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Sû alëta %d, kêtê ahon so pëpe.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Sâra kua na alëta so ahon %d pëpe.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Zîa anömörö so ahon %d pëpe na pekô ti virgule.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Soro aye %d, kêtê ahon so pëpe.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Soro aye so ahon %d pëpe.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">A zîa ni pëpe</string>
+    <string name="form_boolean_yes">Ëe</string>
+    <string name="form_boolean_no">Ën-ën</string>
+    <string name="form_action_clear">Zî ni</string>
+    <string name="form_time_title">Soro ngbonga</string>
+    <string name="form_currency_title">Marä ti nginza</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nömörö ti telefôni</string>
+    <string name="form_messenger_kind_username">Ïrï ti zo</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ti membre</string>
+    <string name="form_scan_none">A dîko ye oko ape</string>
+    <string name="form_scan_read">Dîko na yâ ti foto</string>
+    <string name="form_scan_read_again">Dîko ni ngâ</string>
+    <string name="form_scan_format">Marä: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Go</string>
+</resources>

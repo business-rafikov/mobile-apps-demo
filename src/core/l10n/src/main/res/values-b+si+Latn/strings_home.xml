@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ayithama</string>
+    <string name="home_section_tasks">Kaarya</string>
+    <string name="home_section_contacts">Sambandhatha</string>
+    <string name="home_section_groups">Kandayam</string>
+    <string name="home_section_categories">Pravarga</string>
+    <string name="home_section_locations">Sthaana</string>
+    <string name="home_section_settings">Saekaseem</string>
+    <string name="home_action_new_item">Nawa ayithamaya</string>
+</resources>

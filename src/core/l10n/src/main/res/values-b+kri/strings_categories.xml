@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Nɔ kayn nɔ de yet</string>
+    <string name="categories_empty_body">Di kayn dɛn we yu ad go sho ya. Ɛni kayn kin gɛt smɔl kayn dɛn.</string>
+    <string name="categories_no_match">Nɔ kayn nɔ mach wetin yu de luk fɔ.</string>
+    <string name="categories_new_title">Nyu kayn</string>
+    <string name="categories_name_label">Nem</string>
+    <string name="categories_parent_label">Big kayn</string>
+    <string name="categories_parent_none">Natin (ɔp ɔp)</string>
+    <string name="categories_parent_locked">Dis kayn gɛt smɔl kayn dɛn, so i de ɔp ɔp.</string>
+    <string name="categories_unsaved_body">Yu chenj dɛn pan dis kayn nɔ sev yet. If yu kɔmɔt naw, dɛn go lɔs.</string>
+    <string name="categories_save_failed">Di kayn nɔ ebul sev. Tray bak.</string>
+    <string name="categories_missing">Dis kayn nɔ de igen.</string>
+    <string name="categories_delete_title">Dilit dis kayn?</string>
+    <string name="categories_delete_body">I smɔl kayn dɛn go dilit bak. Di rɛkɔd dɛn go de; na jɔs dɛn kayn ya dɛn go lɔs. Yu nɔ go ebul tɔn dis bak.</string>
+    <string name="categories_delete_subcategories">Smɔl kayn dɛn: %1$d</string>
+    <string name="categories_delete_items">Rɛkɔd dɛn we jɔyn: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Nɔ kayn</string>
+    <string name="categories_item_choose">Pik kayn dɛn</string>
+</resources>

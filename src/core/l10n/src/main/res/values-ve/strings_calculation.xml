@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">U kovhekanya nga noto</string>
+    <string name="calculation_error_overflow">Nomboro ndi khulu vhukuma</string>
+    <string name="calculation_error_invalid_input">Zwo dzheniswaho a zwo ngo luga</string>
+    <string name="calculation_verify_results">Khwaṱhisedzani mvelelo ni sa athu u dzi shumisa zwa tshiofisi.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ga go na direkoto</string>
+    <string name="records_empty_body_add">Direkoto tse o di okeditseng di tla bonala fano.</string>
+    <string name="records_load_failed">Direkoto ga di a kgona go tsenngwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Rulaganya: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Epe fela</string>
+    <string name="records_no_match">Ga go na direkoto tse di dumalanang le patlo kgotsa difiletara tsa gago.</string>
+    <string name="records_clear_search_and_filters">Phimola patlo le difiletara</string>
+    <string name="records_delete_title">Phimola rekoto e?</string>
+    <string name="records_delete_body">Ditshwantsho tsa yone, medumo, dikgolagano le diphetogo tse di sa bolokwang le tsone di tla phimolwa. Se ga se kgone go busediwa morago.</string>
+    <string name="records_delete_photos">Ditshwantsho: %1$d</string>
+    <string name="records_delete_clips">Medumo: %1$d</string>
+    <string name="records_delete_many_title">Phimola direkoto tse di tlhophilweng?</string>
+    <string name="records_delete_many_body">Ditshwantsho tsa tsone, medumo, dikgolagano le diphetogo tse di sa bolokwang le tsone di tla phimolwa. Se ga se kgone go busediwa morago.</string>
+    <string name="records_selected_count">Tse di tlhophilweng: %1$d</string>
+    <string name="records_select_all">Tlhopha tsotlhe</string>
+    <string name="records_delete_failed">Go phimola go paletse. Leka gape.</string>
+    <string name="records_missing">Rekoto e ga e sa tlhole e le teng.</string>
+    <string name="records_item_none">Ga go na direkoto</string>
+    <string name="records_item_choose">Tlhopha direkoto</string>
+    <string name="records_filter_more">Disefe tse dingwe</string>
+    <string name="records_filter_form_body">E bontsha direkoto tse di tsamaelanang le bonnye tlhopho e le nngwe mo setlhopheng sengwe le sengwe se o se dirisang. Karolo e akaretsa dikarolwana tsa yona.</string>
+    <string name="records_filter_task_types">Mefuta ya ditiro</string>
+    <string name="records_filter_apply">Bontsha direkoto</string>
+</resources>

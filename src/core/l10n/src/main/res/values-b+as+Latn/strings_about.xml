@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code haise DENSO WAVE INCORPORATED-r panjeeyanabhukt trademark.</string>
+    <string name="about_legal_terms">Byawahaarar sartaawalee</string>
+    <string name="about_legal_privacy">Gopaneeyataa neeti</string>
+    <string name="about_legal_addendum">Atirikt sartaawalee</string>
+    <string name="about_title">Appor bixaye</string>
+    <string name="about_contacts">Bikaaxkartaar jogaajog</string>
+    <string name="about_contacts_subject">%1$s xamparke praxna</string>
+    <string name="about_contacts_hint">Aapuni baasani karaa appor jariyate baartaa pathowaa hay aaru xei appor gopaniyataa niti prajojya hay. Aan lokor byaktigat data napathiyaab.</string>
+    <string name="about_open_failed">Kono appe eito khulib nowaare.</string>
+    <string name="about_copy">Copy karak</string>
+    <string name="about_version">Appor xanskaran</string>
+    <string name="about_copyright">© %1$s %2$s. Xarbaswatva xangrakhyita.</string>
+    <string name="about_licences">Open-source anugyaapatra</string>
+    <string name="about_diagnostics_send">Diagnostics pathiyaaok</string>
+    <string name="about_diagnostics_clear">Diagnostics log masak</string>
+    <string name="about_diagnostics_preview">Thik eikhiniyei pathowaa hobo.</string>
+    <string name="about_diagnostics_empty">Logto khaalee.</string>
+</resources>

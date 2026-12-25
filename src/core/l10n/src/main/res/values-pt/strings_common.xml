@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Voltar</string>
+    <string name="common_busy">Processando…</string>
+    <string name="common_busy_still_working">Ainda em andamento. Isso pode levar um momento.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Cancelar</string>
+    <string name="common_search_label">Pesquisar</string>
+    <string name="common_search_nothing_found">Nada encontrado</string>
+    <string name="common_action_retry">Tentar novamente</string>
+    <string name="common_action_home">Início</string>
+    <string name="common_action_filter">Filtrar</string>
+    <string name="common_action_add_new">Adicionar novo</string>
+    <string name="common_action_delete">Excluir</string>
+    <string name="common_action_done">Concluído</string>
+    <string name="common_action_export">Exportar</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Cancelando…</string>
+    <string name="common_progress_cancel_title">Parar agora?</string>
+    <string name="common_progress_cancel_body">O que foi feito até agora será descartado.</string>
+    <string name="common_progress_cancel_confirm">Parar</string>
+    <string name="common_progress_cancel_keep">Continuar</string>
+</resources>

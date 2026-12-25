@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Mayo pang kategorya</string>
+    <string name="categories_empty_body">Digdi maluwas an mga kategorya na idinadagdag mo. An kada kategorya puwedeng may mga subkategorya.</string>
+    <string name="categories_no_match">Mayong kategorya na kaagid kan saimong hinahanap.</string>
+    <string name="categories_new_title">Bagong kategorya</string>
+    <string name="categories_name_label">Pangaran</string>
+    <string name="categories_parent_label">Magurang na kategorya</string>
+    <string name="categories_parent_none">Mayo (pinakaitaas na lebel)</string>
+    <string name="categories_parent_locked">May mga subkategorya ining kategorya, kaya duman sana ini sa pinakaitaas na lebel.</string>
+    <string name="categories_unsaved_body">Dai pa na-save an saimong mga pagbabago sa kategoryang ini. Kun mahale ka ngonyan, mawawara ini.</string>
+    <string name="categories_save_failed">Dai na-save an kategorya. Probaran giraray.</string>
+    <string name="categories_missing">Mayo na an kategoryang ini.</string>
+    <string name="categories_delete_title">Pahiron an kategoryang ini?</string>
+    <string name="categories_delete_body">Mapahiro man an saiyang mga subkategorya. Maaanan an mga rekord; mawawaraan sana sinda kan mga kategoryang ini. Dai na ini mabawi.</string>
+    <string name="categories_delete_subcategories">Mga subkategorya: %1$d</string>
+    <string name="categories_delete_items">Mga konektadong rekord: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Mayong kategorya</string>
+    <string name="categories_item_choose">Pumili nin mga kategorya</string>
+</resources>

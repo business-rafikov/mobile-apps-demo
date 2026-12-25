@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imayl</string>
+    <string name="sharing_target_more">Uggar…</string>
+    <string name="sharing_target_save">Ḥḍu g wallal</string>
+    <string name="sharing_subject">%1$s – assufeɣ n isefka, %2$s</string>
+    <string name="sharing_body">Afaylu yeddan: %2$s, iseklasen: %1$d</string>
+    <string name="sharing_large_file">Afaylu ad meqqur (%1$s). Kigan n tnufa n imayl da ttagyen ifayluten yugren 20 MB.</string>
+    <string name="sharing_app_missing">Tasnsi ad ur tennurẓem. Sti tayaḍ.</string>
+    <string name="sharing_file_expired">Afaylu ur sul illi. Snulfu t daɣ.</string>
+    <string name="sharing_saved">Afaylu ittuḥḍa</string>
+    <string name="sharing_save_failed">Afaylu ur ittuḥḍi. Ɛreḍ daɣ.</string>
+    <string name="sharing_history_title">Ifuyla yettwasifḍen d yettwabḍan</string>
+    <string name="sharing_history_empty">Ulac ifuyla yakan</string>
+    <string name="sharing_history_note">Talgamt ad ur ar tesmal is yuweḍ ufaylu.</string>
+    <string name="sharing_history_other_app">Tasnsi yaḍn</string>
+    <string name="sharing_history_encrypted">Ittwawgelhen</string>
+</resources>

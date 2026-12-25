@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Unwan</string>
+    <string name="domain_fields_description_label">Tafseel</string>
+    <string name="domain_fields_rate_label">Sharah</string>
+    <string name="domain_fields_enabled_label">Faal</string>
+    <string name="domain_fields_phone_label">Phone</string>
+    <string name="domain_fields_photos_label">Photos</string>
+    <string name="domain_fields_voice_notes_label">Voice notes</string>
+    <string name="domain_fields_reference_qr_label">Reference QR</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

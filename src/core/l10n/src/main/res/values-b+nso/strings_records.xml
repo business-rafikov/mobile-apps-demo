@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ga go na direkhoto</string>
+    <string name="records_empty_body_add">Direkhoto tše o di okeditšego di tla tšwelela mo.</string>
+    <string name="records_load_failed">Direkhoto ga di a kgona go laišwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Beakanya: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Efe goba efe</string>
+    <string name="records_no_match">Ga go na direkhoto tše di sepelelanago le nyakišišo goba difiltara tša gago.</string>
+    <string name="records_clear_search_and_filters">Phumola nyakišišo le difiltara</string>
+    <string name="records_delete_title">Phumola rekhoto ye?</string>
+    <string name="records_delete_body">Diswantšho tša yona, medumo, dikgokagano le diphetogo tše di sa bolokwago le tšona di tla phumolwa. Se ga se kgone go bušetšwa morago.</string>
+    <string name="records_delete_photos">Diswantšho: %1$d</string>
+    <string name="records_delete_clips">Medumo: %1$d</string>
+    <string name="records_delete_many_title">Phumola direkhoto tše di kgethilwego?</string>
+    <string name="records_delete_many_body">Diswantšho tša tšona, medumo, dikgokagano le diphetogo tše di sa bolokwago le tšona di tla phumolwa. Se ga se kgone go bušetšwa morago.</string>
+    <string name="records_selected_count">Tše di kgethilwego: %1$d</string>
+    <string name="records_select_all">Kgetha tšohle</string>
+    <string name="records_delete_failed">Go phumola go paletšwe. Leka gape.</string>
+    <string name="records_missing">Rekhoto ye ga e sa le gona.</string>
+    <string name="records_item_none">Ga go na direkhoto</string>
+    <string name="records_item_choose">Kgetha direkhoto</string>
+    <string name="records_filter_more">Disefa tše dingwe</string>
+    <string name="records_filter_form_body">E bontšha direkhoto tše di sepelelanago le bonyane kgetho e tee ka sehlopheng se sengwe le se sengwe seo o se šomišago. Legoro le akaretša magorwana a lona.</string>
+    <string name="records_filter_task_types">Mehuta ya mešomo</string>
+    <string name="records_filter_apply">Bontšha direkhoto</string>
+</resources>

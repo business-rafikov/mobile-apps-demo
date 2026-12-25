@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">సాధారణం</string>
+    <string name="settings_section_data">డేటా</string>
+    <string name="settings_language">యాప్ భాష</string>
+    <string name="settings_system_default">సిస్టమ్ డిఫాల్ట్</string>
+    <string name="settings_region">ప్రాంత ఫార్మాట్</string>
+    <string name="settings_theme">థీమ్</string>
+    <string name="settings_theme_light">లేత</string>
+    <string name="settings_theme_dark">ముదురు</string>
+    <string name="settings_currency_change">ఇప్పటికే నమోదు చేసిన మొత్తాల అంకెలు అలాగే ఉంటాయి, కొత్త కరెన్సీలో మాత్రమే చూపబడతాయి.</string>
+    <string name="settings_icon_style">ఐకాన్ శైలి</string>
+    <string name="settings_icon_multicolored">బహుళ రంగులు</string>
+    <string name="settings_icon_black_white">నలుపు మరియు తెలుపు</string>
+    <string name="settings_export_format">డిఫాల్ట్ ఫార్మాట్</string>
+    <string name="settings_export_delimiter">CSV విభాజకం</string>
+    <string name="settings_delimiter_region">ప్రాంతం ప్రకారం</string>
+    <string name="settings_delimiter_comma">కామా (,)</string>
+    <string name="settings_delimiter_semicolon">సెమికోలన్ (;)</string>
+    <string name="settings_delimiter_tab">ట్యాబ్</string>
+    <string name="settings_export_language">ఎగుమతి భాష</string>
+    <string name="settings_same_as_app">యాప్ లాగే</string>
+    <string name="settings_export_region">ఎగుమతి ప్రాంత ఫార్మాట్</string>
+    <string name="settings_export_machine">కంప్యూటర్ల కోసం (ISO)</string>
+    <string name="settings_export_value_keys">విలువ కోడ్‌లను చేర్చండి</string>
+    <string name="settings_export_recipient">డిఫాల్ట్ ఇమెయిల్ గ్రహీత</string>
+    <string name="settings_export_subject">ఇమెయిల్ విషయం</string>
+    <string name="settings_export_notice">ఎగుమతికి ముందు గోప్యతా ప్రకటన చూపించు</string>
+    <string name="settings_search_accents">వెతుకులాట స్వర గుర్తులను పట్టించుకోదు</string>
+</resources>

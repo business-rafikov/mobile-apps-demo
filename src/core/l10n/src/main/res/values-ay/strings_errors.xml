@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Aparaton memoriapax phuqhatawa. Mä juk\'a chiq ch\'usachasin wasitat yant\'am.</string>
+    <string name="errors_save_failed">Janiw imañjamäkiti. Wasitat yant\'am.</string>
+    <string name="errors_settings_unreadable">Ajustenakax janiw ullañjamäkiti. Wasitat yant\'am.</string>
+    <string name="errors_settings_reset">Ajustenakax wali jan walt\'atänwa ukat wasitat qalltatawa. Uñakipt\'am.</string>
+</resources>

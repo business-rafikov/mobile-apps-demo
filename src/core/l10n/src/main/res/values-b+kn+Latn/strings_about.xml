@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code enbudu DENSO WAVE INCORPORATED na nondaayita trademark aagide.</string>
+    <string name="about_legal_terms">Balakeya niyamagalu</string>
+    <string name="about_legal_privacy">Gaupyataa neeti</string>
+    <string name="about_legal_addendum">Hechchuvari niyamagalu</string>
+    <string name="about_title">App bagge</string>
+    <string name="about_contacts">Developer samparka</string>
+    <string name="about_contacts_subject">%1$s bagge prashne</string>
+    <string name="about_contacts_hint">Neevu aarisida app moolaka sandeshagalannu kaluhisalaaguttade mattu aa appna gaupyataa neeti anvayisuttade. Itarara vaiyaktika data kaluhisabedi.</string>
+    <string name="about_open_failed">Yaavude app idannu tereyalaaradu.</string>
+    <string name="about_copy">Copy maadi</string>
+    <string name="about_version">App aavritti</string>
+    <string name="about_copyright">© %1$s %2$s. Ella hakkugalannu kaadirisalaagide.</string>
+    <string name="about_licences">Open-source paravaanagigalu</string>
+    <string name="about_diagnostics_send">Diagnostics kaluhisi</string>
+    <string name="about_diagnostics_clear">Diagnostics log alisi</string>
+    <string name="about_diagnostics_preview">Nikharavaagi idanne kaluhisalaaguttade.</string>
+    <string name="about_diagnostics_empty">Log khaali ide.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ica ce marca tlen DENSO WAVE INCORPORATED quitlalijtoc.</string>
+    <string name="about_legal_terms">Tlanahuatilli tlen tlatequipanolistli</string>
+    <string name="about_legal_privacy">Tlanahuatilli tlen ichtacayotl</string>
+    <string name="about_legal_addendum">Occequin tlanahuatilli</string>
+    <string name="about_title">Itechpa app</string>
+    <string name="about_contacts">Itlachihuihcauh app</string>
+    <string name="about_contacts_subject">Tlahtlaniliztli itechpa %1$s</string>
+    <string name="about_contacts_hint">Tlahtolli moihua ica app tlen ticpehpena, ihuan itlanahuatil tlen ichtacayotl motequitiltia. Amo xictitlani oc cequintin intlamachilliz.</string>
+    <string name="about_open_failed">Ayac app huelis quitlapoz inin.</string>
+    <string name="about_copy">Xiccopiaro</string>
+    <string name="about_version">App versión</string>
+    <string name="about_copyright">© %1$s %2$s. Mochi tlamahuizotl mopiya.</string>
+    <string name="about_licences">Licencias open-source</string>
+    <string name="about_diagnostics_send">Xictitlani diagnóstico</string>
+    <string name="about_diagnostics_clear">Xiquixpolo log diagnóstico</string>
+    <string name="about_diagnostics_preview">Zan inin motitlaniz.</string>
+    <string name="about_diagnostics_empty">Log cactoc.</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ტელეფონის ნომერი არასწორია. შეასწორეთ, ან აირჩიეთ მისი ქვეყანა და წაშალეთ ზედმეტი ციფრები.</string>
+    <string name="form_phone_country_choose">ქვეყნის არჩევა</string>
+    <string name="form_phone_country_title">ნომრის ქვეყანა</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ბოლოს გამოყენებული</string>
+    <string name="form_phone_country_all">ყველა ქვეყანა და რეგიონი</string>
+    <string name="form_error_required">სავალდებულოა</string>
+    <string name="form_error_not_a_number">შეიყვანეთ რიცხვი.</string>
+    <string name="form_error_ambiguous_number">ეს რიცხვი გაუგებარია. ათწილადისთვის გამოიყენეთ %1$s და ათასების გამყოფები არ დაწეროთ.</string>
+    <string name="form_error_format">ფორმატი არასწორია.</string>
+    <string name="form_error_below_min">უნდა იყოს მინიმუმ %1$s.</string>
+    <string name="form_error_above_max">უნდა იყოს მაქსიმუმ %1$s.</string>
+    <string name="form_error_phone_characters">გამოიყენეთ მხოლოდ ციფრები, +, ჰარები, ტირეები და ფრჩხილები.</string>
+    <string name="form_error_email">შეიყვანეთ ელფოსტა, მაგ. name@example.com.</string>
+    <string name="form_error_no_currency">ვალუტა არ არის მითითებული. აირჩიეთ პარამეტრებში.</string>
+    <string name="form_error_scan">ამ კოდის გამოყენება შეუძლებელია. წაიკითხეთ ხელახლა.</string>
+    <string name="form_error_value">ამ მნიშვნელობის გამოყენება შეუძლებელია. შეიყვანეთ ხელახლა.</string>
+    <string name="form_error_messenger_no_phone">ეს სერვისი ადამიანებს ტელეფონის ნომრით არ ეძებს. შეიყვანეთ მომხმარებლის სახელი.</string>
+    <string name="form_error_messenger_username">ეს მომხმარებლის სახელი ან ID ამ სერვისისთვის არასწორია.</string>
+    <string name="form_error_messenger_link">ეს ბმული ამ სერვისის პროფილის ბმული არ არის.</string>
+    <string name="form_error_messenger_workspace">შეიყვანეთ სამუშაო სივრცის სახელი მისი მისამართიდან (name.slack.com).</string>
+    <string name="form_error_messenger_name">შეიყვანეთ მესენჯერის სახელი (მაქს. 50 სიმბოლო).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">შეიყვანეთ მინიმუმ %d სიმბოლო.</item>
+        <item quantity="other">შეიყვანეთ მინიმუმ %d სიმბოლო.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">გამოიყენეთ მაქსიმუმ %d სიმბოლო.</item>
+        <item quantity="other">გამოიყენეთ მაქსიმუმ %d სიმბოლო.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">გამოიყენეთ მაქსიმუმ %d ათწილადი ნიშანი.</item>
+        <item quantity="other">გამოიყენეთ მაქსიმუმ %d ათწილადი ნიშანი.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">აირჩიეთ მინიმუმ %d ვარიანტი.</item>
+        <item quantity="other">აირჩიეთ მინიმუმ %d ვარიანტი.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">აირჩიეთ მაქსიმუმ %d ვარიანტი.</item>
+        <item quantity="other">აირჩიეთ მაქსიმუმ %d ვარიანტი.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">არ არის მითითებული</string>
+    <string name="form_boolean_yes">დიახ</string>
+    <string name="form_boolean_no">არა</string>
+    <string name="form_action_clear">გასუფთავება</string>
+    <string name="form_time_title">აირჩიეთ დრო</string>
+    <string name="form_currency_title">ვალუტა</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ტელეფონის ნომერი</string>
+    <string name="form_messenger_kind_username">მომხმ. სახელი</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">მესენჯერი</string>
+    <string name="form_messenger_workspace_label">სამუშაო სივრცე</string>
+    <string name="form_messenger_member_id_label">წევრის ID</string>
+    <string name="form_scan_none">ჯერ არაფერია წაკითხული</string>
+    <string name="form_scan_read">სურათიდან წაკითხვა</string>
+    <string name="form_scan_read_again">ხელახლა წაკითხვა</string>
+    <string name="form_scan_format">ფორმატი: %1$s</string>
+    <string name="form_photos_label">ფოტოები</string>
+    <string name="form_clips_label">აუდიოჩანაწერები</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Tlaxeloliztli ica ahtle</string>
+    <string name="calculation_error_overflow">Tlapohualli cenca huey</string>
+    <string name="calculation_error_invalid_input">Tlacuilolli amo cualli</string>
+    <string name="calculation_verify_results">Xiquitta in tlen oquiz achtopa ic ticuiz oficial.</string>
+</resources>

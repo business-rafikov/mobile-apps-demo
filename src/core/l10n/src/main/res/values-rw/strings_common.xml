@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Subira inyuma</string>
+    <string name="common_busy">Birakorwa…</string>
+    <string name="common_busy_still_working">Biracyakorwa. Bishobora gutwara akanya.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Hagarika</string>
+    <string name="common_search_label">Shakisha</string>
+    <string name="common_search_nothing_found">Nta cyabonetse</string>
+    <string name="common_action_retry">Ongera ugerageze</string>
+    <string name="common_action_home">Ahabanza</string>
+    <string name="common_action_filter">Shungura</string>
+    <string name="common_action_add_new">Ongeraho igishya</string>
+    <string name="common_action_delete">Siba</string>
+    <string name="common_action_done">Byarangiye</string>
+    <string name="common_action_export">Sohora</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Birahagarikwa…</string>
+    <string name="common_progress_cancel_title">Uhagarike nonaha?</string>
+    <string name="common_progress_cancel_body">Ibimaze gukorwa birajugunywa.</string>
+    <string name="common_progress_cancel_confirm">Hagarika</string>
+    <string name="common_progress_cancel_keep">Komeza</string>
+</resources>

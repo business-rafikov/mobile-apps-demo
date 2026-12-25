@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Samanya</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App chi bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Pradeshache format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Fikat</string>
+    <string name="settings_theme_dark">Gadad</string>
+    <string name="settings_currency_change">Aadhi bharlelya rakmanche aakde tech rahtat, fakt navin chalnat dakhavle jatat.</string>
+    <string name="settings_icon_style">Icon chi shaili</string>
+    <string name="settings_icon_multicolored">Bahurangi</string>
+    <string name="settings_icon_black_white">Kala ani pandhra</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV vibhajak</string>
+    <string name="settings_delimiter_region">Pradeshanusar</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Niryatichi bhasha</string>
+    <string name="settings_same_as_app">App sarkhe</string>
+    <string name="settings_export_region">Niryatiche pradesh format</string>
+    <string name="settings_export_machine">Sanganakansathi (ISO)</string>
+    <string name="settings_export_value_keys">Mulyanche code samil kara</string>
+    <string name="settings_export_recipient">Default email prapt karnara</string>
+    <string name="settings_export_subject">Email cha vishay</string>
+    <string name="settings_export_notice">Niryatipurvi gopniyata suchna dakhva</string>
+    <string name="settings_search_accents">Shodhat accent durlakshit hotat</string>
+</resources>

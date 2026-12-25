@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">제목</string>
+    <string name="domain_fields_description_label">설명</string>
+    <string name="domain_fields_rate_label">비율</string>
+    <string name="domain_fields_enabled_label">사용</string>
+    <string name="domain_fields_phone_label">전화</string>
+    <string name="domain_fields_photos_label">사진</string>
+    <string name="domain_fields_voice_notes_label">음성 메모</string>
+    <string name="domain_fields_reference_qr_label">참조 QR</string>
+    <string name="domain_fields_barcode_label">바코드</string>
+</resources>

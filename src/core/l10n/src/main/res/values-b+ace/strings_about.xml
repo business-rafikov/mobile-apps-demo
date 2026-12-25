@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code nakeuh mereuek dagang nyang ka teudaftar le DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Ketentuan Ngui</string>
+    <string name="about_legal_privacy">Kebijakan Privasi</string>
+    <string name="about_legal_addendum">Ketentuan tambahan</string>
+    <string name="about_title">Bhah aplikasi</string>
+    <string name="about_contacts">Kontak peuncipta</string>
+    <string name="about_contacts_subject">Teunanyong bhah %1$s</string>
+    <string name="about_contacts_hint">Peusan geukirém ngon aplikasi nyang neupiléh, dan aturan privasi aplikasi nyan nyang meulaku. Bek neukirém data pribadi ureuëng la\'én.</string>
+    <string name="about_open_failed">Hana aplikasi nyang jeuet peuhah nyoe.</string>
+    <string name="about_copy">Salén</string>
+    <string name="about_version">Versi aplikasi</string>
+    <string name="about_copyright">© %1$s %2$s. Mandum hak geulindong.</string>
+    <string name="about_licences">Lisensi sumber teubuka</string>
+    <string name="about_diagnostics_send">Kirém diagnostik</string>
+    <string name="about_diagnostics_clear">Sampôh log diagnostik</string>
+    <string name="about_diagnostics_preview">Nyoe that nyang geukirém.</string>
+    <string name="about_diagnostics_empty">Log soh.</string>
+</resources>

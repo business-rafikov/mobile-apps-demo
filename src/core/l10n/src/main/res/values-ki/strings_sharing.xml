@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Ingĩ…</string>
+    <string name="sharing_target_save">Iga kĩĩndũ-inĩ</string>
+    <string name="sharing_subject">%1$s – kũruta ũhoro nja, %2$s</string>
+    <string name="sharing_body">Faili ĩrĩa yohanĩtio: %2$s, rekodi: %1$d</string>
+    <string name="sharing_large_file">Faili ĩno nĩ nene (%1$s). Kambuni nyingĩ cia email nĩiregaga faili iria ikĩrĩte 20 MB.</string>
+    <string name="sharing_app_missing">App ĩno ndĩnahingũka. Thuura ĩngĩ.</string>
+    <string name="sharing_file_expired">Faili ndĩrĩ ho rĩngĩ. Mĩthondeke rĩngĩ.</string>
+    <string name="sharing_saved">Faili nĩyaigwo</string>
+    <string name="sharing_save_failed">Faili ndĩnaigĩka. Geria rĩngĩ.</string>
+    <string name="sharing_history_title">Faili iria itũmĩtwo na igaanĩtwo</string>
+    <string name="sharing_history_empty">Gũtirĩ faili</string>
+    <string name="sharing_history_note">Mũtaratara ũyũ ndũronania kana faili nĩĩkinyĩte.</string>
+    <string name="sharing_history_other_app">App ĩngĩ</string>
+    <string name="sharing_history_encrypted">Nĩhithĩtwo</string>
+</resources>

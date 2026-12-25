@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR කියවීම</string>
+    <string name="capture_qr_tips_body">QR ඔබගේ ඡායාරූපයෙන් මෙම උපාංගයේම කියවනු ලැබේ. හොඳ ප්‍රතිඵලයක් සඳහා:\n• එක් QR එකක පමණක් ඡායාරූපයක් ගන්න. ඡායාරූපයේ වෙනස් QR කිහිපයක් ඇත්නම්, කිසිවක් කියවනු නොලැබේ.\n• වටේ ඇති ලා දාරය ද ඇතුළුව සම්පූර්ණ QR එක ඡායාරූපයේ තබන්න.\n• QR එක පැහැදිලි, හොඳ ආලෝකයේ, ඉතා කුඩා නොවන සහ ඉදිරියෙන් ගත් එකක් බව තහවුරු කරගන්න.\n• දිලිසීම්, නැමීම් සහ වක්‍ර මතුපිට වළක්වන්න.\nසමහර QR කියවිය නොහැක: හානි වූ හෝ බොහෝ සරසා ඇති (විශාල ලාංඡන, අඩු වෙනස), Micro QR සහ සෘජුකෝණාස්‍රාකාර QR වැනි කුඩා වර්ග, සම්බන්ධිත කේත කිහිපයකට බෙදූ QR, සහ වෙනත් බාර්කෝඩ් වර්ග.</string>
+    <string name="capture_barcode_tips_title">බාර්කෝඩ් කියවීම</string>
+    <string name="capture_barcode_tips_body">බාර්කෝඩ් එක ඔබගේ ඡායාරූපයෙන් මෙම උපාංගයේම කියවනු ලැබේ. හොඳ ප්‍රතිඵලයක් සඳහා:\n• එක් බාර්කෝඩ් එකක පමණක් ඡායාරූපයක් ගන්න. ඡායාරූපයේ වෙනස් බාර්කෝඩ් කිහිපයක් ඇත්නම්, කිසිවක් කියවනු නොලැබේ.\n• අග දෙකේ ලා කොටස් ද ඇතුළුව සම්පූර්ණ බාර්කෝඩ් එක ඡායාරූපයේ තබන්න.\n• කැමරාව කෙළින් සහ ඉරි ඡායාරූපයේ පළලින් වැඩි කොටසක් පුරවන තරමට ළඟින් අල්ලන්න, ඒවා පැහැදිලි බව තහවුරු කරගන්න.\n• දිලිසීම් සහ වක්‍ර මතුපිට වළක්වන්න.\nසමහර බාර්කෝඩ් කියවිය නොහැක: හානි වූ, කැපුණු හෝ ඉතා කුඩා ඒවා, එකක් මත එකක් තැබූ බාර්කෝඩ්, සහ QR වැනි 2D කේත.</string>
+    <string name="capture_action_save">සුරකින්න</string>
+    <string name="capture_saved">වාර්තාව සුරකින ලදී</string>
+    <string name="capture_save_failed">වාර්තාව සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="capture_unsaved_title">ඇතුළත් කළ දේ ඉවත් කරන්නද?</string>
+    <string name="capture_unsaved_body">මෙම වාර්තාව තවම සුරැකී නැත. දැන් ඉවත් වුවහොත්, ඔබ ඇතුළත් කළ දේ නැති වේ.</string>
+    <string name="capture_unsaved_discard">ඉවත් කරන්න</string>
+    <string name="capture_unsaved_keep">සංස්කරණය දිගටම</string>
+    <string name="capture_draft_resume_text">%1$s සිට ඔබට සුරැකී නැති වාර්තාවක් ඇත.</string>
+    <string name="capture_draft_resume_changes_text">%1$s සිට ඔබට සුරැකී නැති වෙනස්කම් ඇත.</string>
+    <string name="capture_draft_resume">ඉදිරියට යන්න</string>
+    <string name="capture_draft_discard">එය ඉවත් කරන්න</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d න් %1$d ඡායාරූප</item>
+        <item quantity="other">%2$d න් %1$d ඡායාරූප</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">අවම වශයෙන් ඡායාරූප %d ක් එක් කරන්න.</item>
+        <item quantity="other">අවම වශයෙන් ඡායාරූප %d ක් එක් කරන්න.</item>
+    </plurals>
+    <string name="capture_photo_take">ඡායාරූපයක් ගන්න</string>
+    <string name="capture_photo_choose">ඡායාරූප තෝරන්න</string>
+    <string name="capture_photo_description">ඡායාරූපය %1$d</string>
+    <string name="capture_attachment_earlier">ඉදිරියට</string>
+    <string name="capture_attachment_later">පසුපසට</string>
+    <string name="capture_attachment_remove">ඉවත් කරන්න</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d න් %1$d ඕඩියෝ ක්ලිප්</item>
+        <item quantity="other">%2$d න් %1$d ඕඩියෝ ක්ලිප්</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">අවම වශයෙන් ඕඩියෝ ක්ලිප් %d ක් එක් කරන්න.</item>
+        <item quantity="other">අවම වශයෙන් ඕඩියෝ ක්ලිප් %d ක් එක් කරන්න.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">එක් ක්ලිප් එකකට උපරිම %1$s</string>
+    <string name="capture_audio_clip">ක්ලිප් %1$d, %2$s</string>
+    <string name="capture_audio_play">වාදනය කරන්න</string>
+    <string name="capture_audio_stop_playback">නවත්වන්න</string>
+    <string name="capture_audio_record">පටිගත කරන්න</string>
+    <string name="capture_audio_choose">ඕඩියෝ ගොනු තෝරන්න</string>
+    <string name="capture_audio_recording">පටිගත වෙමින් %1$s</string>
+    <string name="capture_audio_stop_recording">නවත්වන්න</string>
+    <string name="capture_media_processing">සකසමින්…</string>
+    <string name="capture_microphone_title">මයික්‍රෆෝනය</string>
+    <string name="capture_microphone_explanation">ඕඩියෝ ක්ලිප් පටිගත කිරීමට මෙම ඇප් එකට මයික්‍රෆෝනය අවශ්‍යයි. ඔබ ක්ලිප් එකක් පටිගත කරන විට පමණක් එය පටිගත කරන අතර, ක්ලිප් මෙම උපාංගයේම තබා ගනී.</string>
+    <string name="capture_microphone_continue">ඉදිරියට යන්න</string>
+    <string name="capture_microphone_off">මෙම ඇප් එකට මයික්‍රෆෝන අවසරය අක්‍රියයි, එබැවින් එයට පටිගත කළ නොහැක. ඔබට එය ඇප් සැකසීම්වල සක්‍රිය කළ හැක, නැතහොත් ඒ වෙනුවට ඕඩියෝ ගොනු එක් කළ හැක.</string>
+    <string name="capture_microphone_settings">සැකසීම් විවෘත කරන්න</string>
+    <string name="capture_scan_take_picture">ඡායාරූපයක් ගන්න</string>
+    <string name="capture_scan_choose_picture">ඡායාරූපයක් තෝරන්න</string>
+    <string name="capture_scan_not_found">ඡායාරූපයේ කිසිදු කේතයක් හමු නොවීය. උපදෙස් බලා නැවත උත්සාහ කරන්න.</string>
+    <string name="capture_scan_several">ඡායාරූපයේ කේත කිහිපයක් ඇත. එක් කේතයක පමණක් ඡායාරූපයක් ගන්න.</string>
+    <string name="capture_scan_unreadable">මෙම ඡායාරූපය කියවිය නොහැක.</string>
+    <string name="capture_photo_limit">වාර්තාවේ දැනටමත් උපරිම ඡායාරූප ඇත.</string>
+    <string name="capture_photo_unreadable">මෙම ඡායාරූපය භාවිත කළ නොහැක.</string>
+    <string name="capture_audio_limit">වාර්තාවේ දැනටමත් උපරිම ඕඩියෝ ක්ලිප් ඇත.</string>
+    <string name="capture_audio_too_long">මෙම ඕඩියෝ ක්ලිප් එක ඉතා දිගයි.</string>
+    <string name="capture_audio_unreadable">මෙම ඕඩියෝ ගොනුව භාවිත කළ නොහැක.</string>
+    <string name="capture_audio_recording_failed">පටිගත කිරීම ආරම්භ කළ නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="capture_audio_playback_failed">මෙම ඕඩියෝ ක්ලිප් එක වාදනය කළ නොහැක.</string>
+</resources>

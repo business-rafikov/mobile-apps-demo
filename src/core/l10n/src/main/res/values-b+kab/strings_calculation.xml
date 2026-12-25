@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Beṭṭu ɣef ulac</string>
+    <string name="calculation_error_overflow">Amḍan meqqer aṭas</string>
+    <string name="calculation_error_invalid_input">Anekcum d armeɣtu</string>
+    <string name="calculation_verify_results">Senqed igmaḍ uqbel aseqdec unṣib.</string>
+</resources>

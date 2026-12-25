@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ⵉⴼⵔⴷⵉⵙⵏ</string>
+    <string name="home_section_tasks">ⵜⵉⵡⵓⵔⵉⵡⵉⵏ</string>
+    <string name="home_section_contacts">ⵉⵏⵎⵢⴰⵡⴰⴹⵏ</string>
+    <string name="home_section_groups">ⵜⵉⵔⴰⴱⴱⵓⵜⵉⵏ</string>
+    <string name="home_section_categories">ⵜⴰⴳⴳⴰⵢⵉⵏ</string>
+    <string name="home_section_locations">ⵉⴷⵖⴰⵔⵏ</string>
+    <string name="home_section_settings">ⵉⵖⵡⵡⴰⵔⵏ</string>
+    <string name="home_action_new_item">ⴰⴼⵔⴷⵉⵙ ⴰⵎⴰⵢⵏⵓ</string>
+</resources>

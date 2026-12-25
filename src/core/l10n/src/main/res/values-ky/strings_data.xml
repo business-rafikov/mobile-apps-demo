@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Камдык көчүрмө түзүү</string>
+    <string name="data_backup_content">Камдык көчүрмөдө бардык жазууларыңыз, сүрөттөрүңүз жана аудиоклиптериңиз бар, бирок жөндөөлөр жок.</string>
+    <string name="data_operation_running">Башка тапшырма дагы эле аткарылууда. Ал бүткөнчө күтүңүз.</string>
+    <string name="data_restore">Камдык көчүрмөдөн калыбына келтирүү</string>
+    <string name="data_restore_choose">Камдык көчүрмө файлын тандоо</string>
+    <string name="data_restore_wrong_password">Сырсөз туура эмес</string>
+    <string name="data_restore_not_backup">Бул файл бузулган же бул колдонмонун камдык көчүрмөсү эмес.</string>
+    <string name="data_restore_newer">Бул камдык көчүрмө колдонмонун жаңыраак версиясында түзүлгөн. Адегенде колдонмону жаңыртыңыз.</string>
+    <string name="data_restore_merge">Бар маалыматка кошуу</string>
+    <string name="data_restore_merge_text">Жазуу экөөндө тең болсо, акыркы өзгөртүлгөн версиясы сакталат.</string>
+    <string name="data_restore_replace">Бар маалыматты алмаштыруу</string>
+    <string name="data_restore_replace_text">Адегенде колдонмодогу азыркы бардык маалымат өчүрүлөт.</string>
+    <string name="data_restore_done">Камдык көчүрмө калыбына келтирилди.</string>
+    <string name="data_restore_links">Телефондогу байланыш менен мындан ары байланышпаган байланыштар: %1$d</string>
+    <string name="data_retention_keep">Жазууларды сактоо мөөнөтү</string>
+    <string name="data_retention_forever">Түбөлүк</string>
+    <string name="data_retention_custom">Өзүңүз тандаган күн саны</string>
+    <string name="data_retention_interval">Мөөнөтү өткөн жазууларды өчүрүү</string>
+    <string name="data_interval_daily">Күн сайын</string>
+    <string name="data_interval_weekly">Апта сайын</string>
+    <string name="data_interval_biweekly">2 апта сайын</string>
+    <string name="data_interval_monthly">Ай сайын (30 күн)</string>
+    <string name="data_retention_tasks">Мөөнөтү өткөн тапшырмаларды өчүрүү</string>
+    <string name="data_retention_count">Азыр өчүрүлө турган жазуулар: %1$s</string>
+    <string name="data_retention_count_tasks">Азыр өчүрүлө турган тапшырмалар: %1$s</string>
+    <string name="data_retention_notice">Көп өлкөлөрдө салык жана бухгалтердик эсеп мыйзамдары ишкердик жазууларды бир нече жыл сактоону талап кылат. Аларды аткаруу жоопкерчилиги Сизде.</string>
+    <string name="data_reminder">Камдык көчүрмөнү эскертүү</string>
+    <string name="data_reminder_off">Өчүк</string>
+    <string name="data_reminder_text">Бир топ убакыттан бери камдык көчүрмө түзүлгөн жок. Бул түзмөк жоголсо же бузулса, маалыматыңыз да жоголот.</string>
+    <string name="data_delete_all">Бардык маалыматты өчүрүү</string>
+    <string name="data_delete_all_text">Бул колдонмонун бардык маалыматы жана жөндөөлөрү бул түзмөктөн өчүрүлөт. Сиз сактаган же жөнөткөн файлдар калат.</string>
+    <string name="data_storage_alert">Сактагыч дээрлик толду: %1$s бош. Ушул темп менен ал жакында түгөнүшү мүмкүн. Орун бошотуңуз же камдык көчүрмө түзүп, эски жазууларды өчүрүңүз же «%2$s» мөөнөтүн кыскартыңыз.</string>
+    <string name="data_storage_settings">Сактагыч жөндөөлөрү</string>
+    <string name="data_settings_open">Маалымат жөндөөлөрү</string>
+    <string name="data_storage_close">Жабуу</string>
+    <string name="data_damaged">Бул колдонмонун маалыматы бузулган. Эч нерсе өчүрүлгөн жок.</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ennamba y\'essimu si ntuufu. Gitereeze, oba londa ensi yaayo oggyemu ennamba ezisukkiridde.</string>
+    <string name="form_phone_country_choose">Londa ensi</string>
+    <string name="form_phone_country_title">Ensi y\'ennamba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ezakozesebwa gyebuvuddeko</string>
+    <string name="form_phone_country_all">Ensi zonna n\'ebitundu</string>
+    <string name="form_error_required">Kyetaagisa</string>
+    <string name="form_error_not_a_number">Yingiza ennamba.</string>
+    <string name="form_error_ambiguous_number">Ennamba eno tetegeerekeka. Kozesa %1$s ku desimali era toteekamu bwawula bwa nkumi.</string>
+    <string name="form_error_format">Enkola si ntuufu.</string>
+    <string name="form_error_below_min">Kirina okuba waakiri %1$s.</string>
+    <string name="form_error_above_max">Tekirina kusukka %1$s.</string>
+    <string name="form_error_phone_characters">Kozesa ennamba, +, ebbanga, obusittale n\'obukomera byokka.</string>
+    <string name="form_error_email">Yingiza endagiriro ya email nga erinnya@example.com.</string>
+    <string name="form_error_no_currency">Tewali ssente ezitereddwawo. Londa emu mu Nteekateeka.</string>
+    <string name="form_error_scan">Koodi eno tesobola kukozesebwa. Ddamu ogisome.</string>
+    <string name="form_error_value">Omuwendo guno tegusobola kukozesebwa. Ddamu oguyingize.</string>
+    <string name="form_error_messenger_no_phone">Empeereza eno tenoonya bantu na nnamba ya ssimu. Yingiza erinnya ly\'omukozesa.</string>
+    <string name="form_error_messenger_username">Erinnya ly\'omukozesa lino oba ID si ntuufu ku mpeereza eno.</string>
+    <string name="form_error_messenger_link">Link eno si link ya profile y\'empeereza eno.</string>
+    <string name="form_error_messenger_workspace">Yingiza erinnya lya workspace okuva mu ndagiriro yaayo (erinnya.slack.com).</string>
+    <string name="form_error_messenger_name">Yingiza erinnya lya app y\'obubaka (okutuuka ku nnukuta 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Yingiza waakiri ennukuta %d.</item>
+        <item quantity="other">Yingiza waakiri ennukuta %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Tosukka nnukuta %d.</item>
+        <item quantity="other">Tosukka nnukuta %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Tosukka desimali %d.</item>
+        <item quantity="other">Tosukka desimali %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Londa waakiri eky\'okulondako %d.</item>
+        <item quantity="other">Londa waakiri eby\'okulondako %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Tolonda kusukka %d.</item>
+        <item quantity="other">Tolonda kusukka %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Tekitereddwawo</string>
+    <string name="form_boolean_yes">Yee</string>
+    <string name="form_boolean_no">Nedda</string>
+    <string name="form_action_clear">Ggyamu</string>
+    <string name="form_time_title">Londa essaawa</string>
+    <string name="form_currency_title">Ssente</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Ennamba y\'essimu</string>
+    <string name="form_messenger_kind_username">Erinnya ly\'omukozesa</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App y\'obubaka</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID y\'omukungu</string>
+    <string name="form_scan_none">Tewali kisomeddwa</string>
+    <string name="form_scan_read">Soma okuva mu kifaananyi</string>
+    <string name="form_scan_read_again">Ddamu osome</string>
+    <string name="form_scan_format">Enkola: %1$s</string>
+    <string name="form_photos_label">Ebifaananyi</string>
+    <string name="form_clips_label">Amaloboozi</string>
+</resources>

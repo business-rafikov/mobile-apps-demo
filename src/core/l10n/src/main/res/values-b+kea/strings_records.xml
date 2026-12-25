@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Inda ka ten rejistu</string>
+    <string name="records_empty_body_add">Rejistus ki bu djunta ta parse li.</string>
+    <string name="records_load_failed">Ka foi posível karega rejistus.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Orden: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kualker</string>
+    <string name="records_no_match">Nenhun rejistu ka ta kombina ku bu buska o filtru.</string>
+    <string name="records_clear_search_and_filters">Limpa buska y filtru</string>
+    <string name="records_delete_title">Apaga es rejistu?</string>
+    <string name="records_delete_body">Se fotus, klips di áudiu, ligasons y mudansas ki inda ka guardadu ta apagadu tanbe. Kel-li ka ta podi disfazedu.</string>
+    <string name="records_delete_photos">Fotus: %1$d</string>
+    <string name="records_delete_clips">Klips di áudiu: %1$d</string>
+    <string name="records_delete_many_title">Apaga rejistus skodjidu?</string>
+    <string name="records_delete_many_body">Ses fotus, klips di áudiu, ligasons y mudansas ki inda ka guardadu ta apagadu tanbe. Kel-li ka ta podi disfazedu.</string>
+    <string name="records_selected_count">Skodjidu: %1$d</string>
+    <string name="records_select_all">Skodje tudu</string>
+    <string name="records_delete_failed">Ka foi posível apaga. Tenta otu bes.</string>
+    <string name="records_missing">Es rejistu dja ka ta izisti.</string>
+    <string name="records_item_none">Ninhun rejistu</string>
+    <string name="records_item_choose">Skodje rejistus</string>
+    <string name="records_filter_more">Más filtru</string>
+    <string name="records_filter_form_body">Ta mostra rejistus ki ta kumbina ku pelu menus un skodja na kada grupu ki bu ta uza. Un katigoria ta inklui se subkatigorias.</string>
+    <string name="records_filter_task_types">Tipus di tarefa</string>
+    <string name="records_filter_apply">Mostra rejistus</string>
+</resources>

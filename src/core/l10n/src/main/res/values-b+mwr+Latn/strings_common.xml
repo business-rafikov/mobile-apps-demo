@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Paachha</string>
+    <string name="common_busy">Kaam ho riyo hai…</string>
+    <string name="common_busy_still_working">Haal kaam chaal riyo hai. Inmein thodo bagat laag sakai.</string>
+    <string name="common_action_ok">Theek</string>
+    <string name="common_action_cancel">Radd karo</string>
+    <string name="common_search_label">Sodho</string>
+    <string name="common_search_nothing_found">Keen neen milyo</string>
+    <string name="common_action_retry">Paachho koshish karo</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Noovo jodo</string>
+    <string name="common_action_delete">Mitaavo</string>
+    <string name="common_action_done">Ho gyo</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd huy raiyo hai…</string>
+    <string name="common_progress_cancel_title">Abaar rokano hai?</string>
+    <string name="common_progress_cancel_body">Ab taain kariyodo kaam hata diyo jaasi.</string>
+    <string name="common_progress_cancel_confirm">Roko</string>
+    <string name="common_progress_cancel_keep">Jaari raakho</string>
+</resources>

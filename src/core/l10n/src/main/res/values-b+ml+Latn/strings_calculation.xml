@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Poojyam kondulla haranam</string>
+    <string name="calculation_error_overflow">Samkhya valare valuthaanu</string>
+    <string name="calculation_error_invalid_input">Asaadhuvaaya vivaram</string>
+    <string name="calculation_verify_results">Audyogika upayogathinu munpu phalangal parishodhikkuka.</string>
+</resources>

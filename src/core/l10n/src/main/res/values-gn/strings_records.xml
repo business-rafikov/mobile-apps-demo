@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ndaipóri gueteri jehai</string>
+    <string name="records_empty_body_add">Jehai remoĩvéva ojehecháta ko\'ápe.</string>
+    <string name="records_load_failed">Ndaikatúi oñemyenyhẽ jehaikuéra.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ñemohenda: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Oimeraẽ</string>
+    <string name="records_no_match">Ndaipóri jehai ojoguáva ne jeheka térã filtro ndive.</string>
+    <string name="records_clear_search_and_filters">Emopotĩ jeheka ha filtro</string>
+    <string name="records_delete_title">¿Ojepe\'ápa ko jehai?</string>
+    <string name="records_delete_body">Oñembogue avei ita\'ãnga, iaudio, joaju ha ñemoambue ndoñeñongatúiva. Kóva ndaikatúi oñemboguejey.</string>
+    <string name="records_delete_photos">Ta\'ãnga: %1$d</string>
+    <string name="records_delete_clips">Audio: %1$d</string>
+    <string name="records_delete_many_title">¿Ojepe\'ápa umi jehai poravopyre?</string>
+    <string name="records_delete_many_body">Oñembogue avei ita\'ãnga, iaudio, joaju ha ñemoambue ndoñeñongatúiva. Kóva ndaikatúi oñemboguejey.</string>
+    <string name="records_selected_count">Poravopyre: %1$d</string>
+    <string name="records_select_all">Poravo opaite</string>
+    <string name="records_delete_failed">Ndaikatúi oñemboguete. Eha\'ã jey.</string>
+    <string name="records_missing">Ko jehai ndaipóri véima.</string>
+    <string name="records_item_none">Ndaipóri jehai</string>
+    <string name="records_item_choose">Eiporavo jehai</string>
+    <string name="records_filter_more">Ambue mbogua</string>
+    <string name="records_filter_form_body">Ohechauka umi jehai ojojáva peteĩ jeporavo ndive jepe opaite aty reiporúvape. Peteĩ ñemohenda oguereko iñemohenda michĩvéva.</string>
+    <string name="records_filter_task_types">Tembiapo ichagua</string>
+    <string name="records_filter_apply">Ehechauka jehai</string>
+</resources>

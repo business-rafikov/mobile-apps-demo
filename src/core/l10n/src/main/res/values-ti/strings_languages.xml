@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ትግርኛ</string>
+    <string name="languages_group_africa_european">ኣፍሪቃ – ቋንቋታት ኤውሮጳ</string>
+    <string name="languages_group_europe">ኤውሮጳ</string>
+    <string name="languages_group_africa_indigenous">ኣፍሪቃ – ናይ ዓዲ ቋንቋታት</string>
+    <string name="languages_group_central_asia">ማእከላይ እስያ</string>
+    <string name="languages_group_east_asia">ምብራቕ እስያ</string>
+    <string name="languages_group_south_asia">ህንዲ፡ ፓኪስታንን ጎረባብቲ ሃገራትን</string>
+    <string name="languages_group_latin_america">ላቲን ኣመሪካ</string>
+    <string name="languages_group_middle_east">ማእከላይ ምብራቕ</string>
+    <string name="languages_group_southeast_asia">ደቡብ ምብራቕ እስያ</string>
+    <string name="languages_country_section">ቋንቋታት %1$s</string>
+    <string name="languages_country_section_unknown">ዝተመኽሩ ቋንቋታት</string>
+</resources>

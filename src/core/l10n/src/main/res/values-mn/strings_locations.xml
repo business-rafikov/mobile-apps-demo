@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Байршил алга байна</string>
+    <string name="locations_no_match">Таны шүүлтүүрт тохирох байршил алга.</string>
+    <string name="locations_new_title">Шинэ байршил</string>
+    <string name="locations_coordinates_label">Координат</string>
+    <string name="locations_coordinates_get">Координат авах</string>
+    <string name="locations_latitude">Өргөрөг</string>
+    <string name="locations_longitude">Уртраг</string>
+    <string name="locations_accuracy">Нарийвчлал</string>
+    <string name="locations_accuracy_meters">Нарийвчлал (м)</string>
+    <string name="locations_measured">Хэмжсэн цаг</string>
+    <string name="locations_coordinates_explanation">Апп энэ төхөөрөмжийн байрлалыг 30 секунд хүртэл уншиж, хамгийн нарийвчлалтай үр дүнг хадгална.</string>
+    <string name="locations_precise">Нарийвчилсан</string>
+    <string name="locations_approximate">Ойролцоо</string>
+    <string name="locations_failed">Байрлалыг тогтоож чадсангүй.</string>
+    <string name="locations_off">Энэ төхөөрөмж дээр байршил унтраалттай байна.</string>
+    <string name="locations_permission_off">Апп энэ төхөөрөмжийн байршлыг ашиглах боломжгүй. Та тохиргоонд зөвшөөрч болно.</string>
+    <string name="locations_item_choose">Байршил сонгох</string>
+</resources>

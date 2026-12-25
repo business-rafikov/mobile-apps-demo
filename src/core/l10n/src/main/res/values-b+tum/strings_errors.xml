@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Malo gha kusungira pa chipangizo ghazura. Wuskani vinyake ndipo yezganiso.</string>
+    <string name="errors_save_failed">Kusunga kwatondeka. Yezganiso.</string>
+    <string name="errors_settings_unreadable">Masetingi ghakutondeka kuŵazgika. Yezganiso.</string>
+    <string name="errors_settings_reset">Masetingi ghakanangika ndipo ghawezgekera pakwamba. Ghawoneni.</string>
+</resources>

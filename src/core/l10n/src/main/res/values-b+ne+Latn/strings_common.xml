@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Pachhaadi</string>
+    <string name="common_busy">Kaam hundaichh…</string>
+    <string name="common_busy_still_working">Ajhai kaam hundaichh. Yasamaa kehee samay laagn sakchh.</string>
+    <string name="common_action_ok">Thik chha</string>
+    <string name="common_action_cancel">Radd garnuhos</string>
+    <string name="common_search_label">Khojnuhos</string>
+    <string name="common_search_nothing_found">Kehee bhetien</string>
+    <string name="common_action_retry">Pheri prayaas</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nayaan thapnuhos</string>
+    <string name="common_action_delete">Metaaunuhos</string>
+    <string name="common_action_done">Bhayo</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd hundaichha…</string>
+    <string name="common_progress_cancel_title">Ahile roknuhunchha?</string>
+    <string name="common_progress_cancel_body">Ahilesammako kaam hataainechha.</string>
+    <string name="common_progress_cancel_confirm">Roknuhos</string>
+    <string name="common_progress_cancel_keep">Jaaree raakhnuhos</string>
+</resources>

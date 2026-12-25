@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Heading of the note on the screen where the user takes or picks a picture of a QR. Never write "QR code"; use "QR" only (claude/main/architecture.md). Max 40 characters. -->
+    <string name="capture_qr_tips_title">Reading a QR</string>
+    <!-- Note on the QR capture screen about the technical limits of the on-device QR reader. Shown as one block; keep the line breaks and bullets. Never write "QR code"; use "QR" only. Max 700 characters. -->
+    <string name="capture_qr_tips_body">The QR is read on this device from your picture. For best results:\n• Take a picture of one QR only. If the picture shows several different QRs, none is read.\n• Keep the whole QR in the picture, including the light border around it.\n• Make sure the QR is sharp, well lit, not too small and photographed from the front.\n• Avoid reflections, creases and curved surfaces.\nSome QRs cannot be read: damaged or heavily styled ones (large logos, low contrast), small variants such as Micro QR and rectangular QR, QRs split across several linked codes, and other barcode types.</string>
+    <!-- Heading of the note on the screen where the user takes or picks a picture of a barcode (the striped kind on products and labels). Max 40 characters. -->
+    <string name="capture_barcode_tips_title">Reading a barcode</string>
+    <!-- Note on the barcode capture screen about the technical limits of the on-device barcode reader. Shown as one block; keep the line breaks and bullets. Never write "QR code"; use "QR" only. Max 700 characters. -->
+    <string name="capture_barcode_tips_body">The barcode is read on this device from your picture. For best results:\n• Take a picture of one barcode only. If the picture shows several different barcodes, none is read.\n• Keep the whole barcode in the picture, including the light margins at both ends.\n• Hold the camera straight and close enough that the bars fill much of the picture width, and make sure they are sharp.\n• Avoid reflections and curved surfaces.\nSome barcodes cannot be read: damaged, cut-off or very small ones, stacked barcodes, and 2D codes such as QRs.</string>
+    <!-- Button that saves the new record. Max 20 characters. -->
+    <string name="capture_action_save">Save</string>
+    <!-- Short message after a record was saved; the form is then empty for the next record. Max 40 characters. -->
+    <string name="capture_saved">Record saved</string>
+    <!-- Short message when saving the record failed (e.g., storage problem). The entries are kept. Max 80 characters. -->
+    <string name="capture_save_failed">The record could not be saved. Try again.</string>
+    <!-- Title of the dialog shown when the user leaves the form with entries that are not saved. Max 40 characters. -->
+    <string name="capture_unsaved_title">Discard entries?</string>
+    <!-- Text of the dialog shown when the user leaves the form with entries that are not saved. Max 120 characters. -->
+    <string name="capture_unsaved_body">This record is not saved yet. If you leave now, your entries are lost.</string>
+    <!-- Button of the unsaved-entries dialog that throws the entries away and leaves. Max 20 characters. -->
+    <string name="capture_unsaved_discard">Discard</string>
+    <!-- Button of the unsaved-entries dialog that returns to the form. Max 20 characters. -->
+    <string name="capture_unsaved_keep">Keep editing</string>
+    <!-- Note above the form when an unsaved record from an earlier visit was kept. %1$s = date and time of its last change, already formatted. Max 120 characters. -->
+    <string name="capture_draft_resume_text">You have an unsaved record from %1$s.</string>
+    <!-- Note above the form of a saved record when unsaved changes from an earlier visit were kept. %1$s = date and time of their last change, already formatted. Max 120 characters. -->
+    <string name="capture_draft_resume_changes_text">You have unsaved changes from %1$s.</string>
+    <!-- Button that continues the unsaved record from an earlier visit. Max 20 characters. -->
+    <string name="capture_draft_resume">Continue</string>
+    <!-- Button that deletes the unsaved record from an earlier visit. Max 20 characters. -->
+    <string name="capture_draft_discard">Discard it</string>
+    <!-- Photos of a record: how many there are out of the maximum. %1$d = number of photos, %2$d = maximum. The plural form follows the maximum. -->
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d of %2$d photo</item>
+        <item quantity="other">%1$d of %2$d photos</item>
+    </plurals>
+    <!-- Error when a record needs more photos before it can be saved. %d = the minimum number of photos. -->
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Add at least %d photo.</item>
+        <item quantity="other">Add at least %d photos.</item>
+    </plurals>
+    <!-- Button that opens the camera to take a photo for the record. Max 25 characters. -->
+    <string name="capture_photo_take">Take photo</string>
+    <!-- Button that opens the system photo picker to add photos to the record. Max 25 characters. -->
+    <string name="capture_photo_choose">Choose photos</string>
+    <!-- Screen reader description of a photo of the record. %1$d = its position (1, 2, 3…). Max 30 characters. -->
+    <string name="capture_photo_description">Photo %1$d</string>
+    <!-- Button that moves a photo or audio clip one place earlier in the record's order. Max 15 characters. -->
+    <string name="capture_attachment_earlier">Earlier</string>
+    <!-- Button that moves a photo or audio clip one place later in the record's order. Max 15 characters. -->
+    <string name="capture_attachment_later">Later</string>
+    <!-- Button that removes a photo or audio clip from the record. Max 15 characters. -->
+    <string name="capture_attachment_remove">Remove</string>
+    <!-- Audio clips of a record: how many there are out of the maximum. %1$d = number of clips, %2$d = maximum. The plural form follows the maximum. -->
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d of %2$d audio clip</item>
+        <item quantity="other">%1$d of %2$d audio clips</item>
+    </plurals>
+    <!-- Error when a record needs more audio clips before it can be saved. %d = the minimum number of clips. -->
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Add at least %d audio clip.</item>
+        <item quantity="other">Add at least %d audio clips.</item>
+    </plurals>
+    <!-- Note under the audio clips: the longest clip allowed. %1$s = a duration, already formatted, e.g. "2 minutes". Max 50 characters. -->
+    <string name="capture_audio_max_duration">Up to %1$s per clip</string>
+    <!-- One audio clip of the record. %1$d = its position (1, 2, 3…), %2$s = its length, e.g. "1:05". Max 30 characters. -->
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <!-- Button that plays an audio clip. Max 15 characters. -->
+    <string name="capture_audio_play">Play</string>
+    <!-- Button that stops playing an audio clip. Max 15 characters. -->
+    <string name="capture_audio_stop_playback">Stop</string>
+    <!-- Button that starts recording an audio clip with the microphone. Max 20 characters. -->
+    <string name="capture_audio_record">Record</string>
+    <!-- Button that opens the system file picker to add audio files to the record. Max 25 characters. -->
+    <string name="capture_audio_choose">Choose audio files</string>
+    <!-- Shown while recording, next to a red dot. %1$s = elapsed time, e.g. "0:42". Max 30 characters. -->
+    <string name="capture_audio_recording">Recording %1$s</string>
+    <!-- Button that ends the recording; the clip recorded so far is kept. Max 15 characters. -->
+    <string name="capture_audio_stop_recording">Stop</string>
+    <!-- Shown while a photo or audio clip is being processed or a code is being read. Max 30 characters. -->
+    <string name="capture_media_processing">Processing…</string>
+    <!-- Title of the dialogs about microphone access. Max 30 characters. -->
+    <string name="capture_microphone_title">Microphone</string>
+    <!-- Explanation before Android asks for microphone access, shown when the user taps Record for the first time. Max 200 characters. -->
+    <string name="capture_microphone_explanation">To record audio clips, this app needs access to the microphone. It records only while you record a clip, and keeps the clips on this device.</string>
+    <!-- Button that continues to Android's microphone permission question. Max 20 characters. -->
+    <string name="capture_microphone_continue">Continue</string>
+    <!-- Shown when microphone access was denied for good. Choosing audio files still works. Max 200 characters. -->
+    <string name="capture_microphone_off">Microphone access is turned off for this app, so it cannot record. You can turn it on in the app settings, or add audio files instead.</string>
+    <!-- Button that opens this app's page in the Android settings. Max 25 characters. -->
+    <string name="capture_microphone_settings">Open settings</string>
+    <!-- Button in the code-reading dialog that opens the camera. Max 25 characters. -->
+    <string name="capture_scan_take_picture">Take picture</string>
+    <!-- Button in the code-reading dialog that opens the photo picker. Max 25 characters. -->
+    <string name="capture_scan_choose_picture">Choose picture</string>
+    <!-- Short message when no code was found in the picture. Never write "QR code"; use "QR" only. Max 80 characters. -->
+    <string name="capture_scan_not_found">No code found in the picture. See the tips and try again.</string>
+    <!-- Short message when the picture shows several different codes. Max 80 characters. -->
+    <string name="capture_scan_several">The picture shows several codes. Take a picture of one code only.</string>
+    <!-- Short message when the picture could not be read at all. Max 80 characters. -->
+    <string name="capture_scan_unreadable">This picture cannot be read.</string>
+    <!-- Short message when the record already has the maximum number of photos. Max 80 characters. -->
+    <string name="capture_photo_limit">The record already has the most photos allowed.</string>
+    <!-- Short message when a photo could not be read or processed. Max 80 characters. -->
+    <string name="capture_photo_unreadable">This photo cannot be used.</string>
+    <!-- Short message when the record already has the maximum number of audio clips. Max 80 characters. -->
+    <string name="capture_audio_limit">The record already has the most audio clips allowed.</string>
+    <!-- Short message when a chosen audio file is longer than allowed. Max 80 characters. -->
+    <string name="capture_audio_too_long">This audio clip is too long.</string>
+    <!-- Short message when an audio file could not be read or converted. Max 80 characters. -->
+    <string name="capture_audio_unreadable">This audio file cannot be used.</string>
+    <!-- Short message when recording could not start (e.g., another app uses the microphone). Max 80 characters. -->
+    <string name="capture_audio_recording_failed">Recording could not start. Try again.</string>
+    <!-- Short message when an audio clip could not be played. Max 80 characters. -->
+    <string name="capture_audio_playback_failed">This audio clip cannot be played.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Alun ado kategori</string>
+    <string name="categories_empty_body">Kategori nan Sanak tambahan ka tampak di siko. Satiok kategori dapek punyo subkategori.</string>
+    <string name="categories_no_match">Indak ado kategori nan cocok jo pancarian Sanak.</string>
+    <string name="categories_new_title">Kategori baru</string>
+    <string name="categories_name_label">Namo</string>
+    <string name="categories_parent_label">Kategori induak</string>
+    <string name="categories_parent_none">Indak ado (tingkek paliang ateh)</string>
+    <string name="categories_parent_locked">Kategori iko punyo subkategori, jadi tatap di tingkek paliang ateh.</string>
+    <string name="categories_unsaved_body">Parubahan Sanak di kategori iko alun disimpan. Kalau Sanak kalua kini, parubahan ka hilang.</string>
+    <string name="categories_save_failed">Kategori indak dapek disimpan. Cubo baliak.</string>
+    <string name="categories_missing">Kategori iko alah indak ado lai.</string>
+    <string name="categories_delete_title">Hapuih kategori iko?</string>
+    <string name="categories_delete_body">Subkategorinyo juo ka dihapuih. Catatan tatap ado; hanyo kailangan kategori iko. Iko indak dapek dibatalan.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Catatan nan tahubuang: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Indak ado kategori</string>
+    <string name="categories_item_choose">Piliah kategori</string>
+</resources>

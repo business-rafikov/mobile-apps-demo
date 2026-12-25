@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">వెనక్కి</string>
+    <string name="common_busy">పని జరుగుతోంది…</string>
+    <string name="common_busy_still_working">ఇంకా పని జరుగుతోంది. దీనికి కొంత సమయం పట్టవచ్చు.</string>
+    <string name="common_action_ok">సరే</string>
+    <string name="common_action_cancel">రద్దు చేయండి</string>
+    <string name="common_search_label">వెతకండి</string>
+    <string name="common_search_nothing_found">ఏమీ కనిపించలేదు</string>
+    <string name="common_action_retry">మళ్లీ ప్రయత్నించండి</string>
+    <string name="common_action_home">హోమ్</string>
+    <string name="common_action_filter">ఫిల్టర్</string>
+    <string name="common_action_add_new">కొత్తది జోడించండి</string>
+    <string name="common_action_delete">తొలగించండి</string>
+    <string name="common_action_done">అయిపోయింది</string>
+    <string name="common_action_export">ఎగుమతి</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">రద్దవుతోంది…</string>
+    <string name="common_progress_cancel_title">ఇప్పుడు ఆపాలా?</string>
+    <string name="common_progress_cancel_body">ఇప్పటివరకు చేసినది తొలగించబడుతుంది.</string>
+    <string name="common_progress_cancel_confirm">ఆపండి</string>
+    <string name="common_progress_cancel_keep">కొనసాగించండి</string>
+</resources>

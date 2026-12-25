@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">پنٕنۍ زبان ژٲرِو</string>
+    <string name="onboarding_continue">جاری تھٲوِو</string>
+    <string name="onboarding_adult_title">کیا تُہٕنز عُمر چھےٚ 18 ؤری یا زیادٕ؟</string>
+    <string name="onboarding_adult_body">یہِ ایپ چھےٚ صرف بالغن خٲطرٕ۔ مہربٲنی کٔرِتھ کٔرِو تصدیق زِ تُہٕنز عُمر چھےٚ 18 ؤری یا امہِ کھوتہٕ زیادٕ۔</string>
+    <string name="onboarding_adult_yes">آ، میٲنز عُمر چھےٚ 18+</string>
+    <string name="onboarding_adult_no">نہٕ</string>
+    <string name="onboarding_not_adult_title">صرف بالغن خٲطرٕ</string>
+    <string name="onboarding_not_adult_body">یہِ ایپ استعمال کرنہٕ خٲطرٕ گژھہِ تُہٕنز عُمر 18 ؤری یا امہِ کھوتہٕ زیادٕ آسٕنۍ۔</string>
+    <string name="onboarding_close_app">ایپ بنٛد کٔرِو</string>
+    <string name="onboarding_terms_title">شرٔط تہٕ رازداری</string>
+    <string name="onboarding_terms_body">مہربٲنی کٔرِتھ کھولِو تہٕ پٔرِو بۄنہِ کُن پرٛتھ دستاویز۔ قبوٗل کٔرِو پیٹھ ٹیپ کٔرِتھ چھِو توٚہۍ استعمالٕکٮ۪ن شرطن سٟتۍ متفق تہٕ چھِو تصدیق کران زِ توٚہۍ پٔرِو رازداری پالیسی۔</string>
+    <string name="onboarding_terms_updated_title">تازٕ شرٔط</string>
+    <string name="onboarding_terms_updated_body">سٲنۍ قانوٗنی دستاویز چھِ بدلیمٕتۍ۔ مہربٲنی کٔرِتھ کھولِو تہٕ پٔرِو بۄنہِ کُن پرٛتھ دستاویز، پتہٕ کٔرِو ایپ استعمال جاری تھاونہٕ خٲطرٕ قبوٗل کٔرِو پیٹھ ٹیپ۔</string>
+    <string name="onboarding_terms_opened">کھولنہٕ آو</string>
+    <string name="onboarding_terms_not_opened">وُنہِ چھُ نہٕ کھولنہٕ آمُت</string>
+    <string name="onboarding_terms_open_hint">قبوٗل کٔرِو چالو کرنہٕ خٲطرٕ کھولِو پرٛتھ دستاویز۔</string>
+    <string name="onboarding_terms_accept">قبوٗل کٔرِو</string>
+    <string name="onboarding_encryption_title">تُہٕنز ڈیٹا تہٕ اِنکرپشن</string>
+    <string name="onboarding_encryption_body">ڈیفالٹ طور چھےٚ تُہٕنز ڈیٹا یتھ ڈِوایسس پیٹھ بغیر اِنکرپشن تھاونہٕ یِوان۔ اگر توٚہۍ اِنکرپشن یژھِو، تیٚلہِ کٔرِو یہِ حساس ڈیٹا درج کرنہٕ برونٛہہ چالو: یُس ڈیٹا اکہِ لٹہِ بغیر اِنکرپشن تھاونہٕ آو، سُہ ہیٚکہِ نہٕ پتہٕ ڈِوایسٕچہِ سٹوریجہِ پیٹھٕ بھروسہٕ سان مِٹٲوِتھ۔</string>
+    <string name="onboarding_encryption_turn_on">اِنکرپشن چالو کٔرِو</string>
+    <string name="onboarding_encryption_not_now">وۄنۍ نہٕ</string>
+    <string name="onboarding_region_title">مُلک تہٕ کرنسی</string>
+    <string name="onboarding_region_body">تُہُنٛد مُلک چھُ طَے کران زِ عدد، تٲریٖخ تہٕ فون نمبر کِتھٕ پٲٹھؠ یِن ہاونہٕ۔ کرنسی چھِ ایپس منٛز سارِنٕے رقمَن خٲطرٕ۔</string>
+    <string name="onboarding_region_country_label">مُلک یا علاقہٕ</string>
+    <string name="onboarding_region_currency_choose">کرنسی ژٲرِو</string>
+</resources>

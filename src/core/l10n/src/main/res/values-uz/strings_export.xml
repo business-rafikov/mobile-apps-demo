@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Xulosa</string>
+    <string name="export_file_created">Yaratilgan</string>
+    <string name="export_count">Yozuvlar: %1$d</string>
+    <string name="export_format_xlsx">Elektron jadval (XLSX)</string>
+    <string name="export_format_csv">Oddiy jadval (CSV)</string>
+    <string name="export_format_txt">Oʻqish uchun matn (TXT)</string>
+    <string name="export_include_photos">Rasmlarni qoʻshish</string>
+    <string name="export_include_audio">Audiokliplarni qoʻshish</string>
+    <string name="export_state_protected">Fayllar parol bilan himoyalanadi.</string>
+    <string name="export_state_unprotected">Fayllar himoyalanmaydi. Faylni olgan har kim, jumladan xabar yoki email xizmati ham, uni oʻqiy oladi.</string>
+    <string name="export_password_label">Parol</string>
+    <string name="export_password_show">Parolni koʻrsatish</string>
+    <string name="export_password_hide">Parolni yashirish</string>
+    <string name="export_password_generate">Parol yaratish</string>
+    <string name="export_password_too_short">Kamida %1$d ta belgi kiriting.</string>
+    <string name="export_password_weak">Kuchsiz parol</string>
+    <string name="export_password_medium">Oʻrtacha parol</string>
+    <string name="export_password_strong">Kuchli parol</string>
+    <string name="export_password_guidance">Parolni fayldan boshqa yoʻl bilan yuboring. Qabul qiluvchiga AES bilan shifrlangan ZIP fayllarni ochadigan dastur kerak, masalan 7-Zip, WinRAR yoki Keka.</string>
+    <string name="export_notice_title">Eksport qilishdan oldin</string>
+    <string name="export_notice_body">• Fayl bu ilova himoyasidan chiqadi.\n• Uni kim olishi va qanday yuborishingiz uchun siz javobgarsiz.\n• Messenjer yoki email orqali yuborilgan shaxsiy maʼlumotlarga maʼlumotlarni himoya qilish qonuni tatbiq etilishi mumkin.</string>
+    <string name="export_notice_hide">Boshqa koʻrsatilmasin</string>
+    <string name="export_create">Fayl yaratish</string>
+    <string name="export_phase_preparing">Tayyorlanmoqda…</string>
+    <string name="export_phase_records">Yozuvlar yozilmoqda…</string>
+    <string name="export_phase_attachments">Rasmlar va audiokliplar qoʻshilmoqda…</string>
+    <string name="export_phase_finishing">Yakunlanmoqda…</string>
+    <string name="export_failed">Fayl yaratilmadi. Qayta urinib koʻring.</string>
+    <string name="export_storage_full">Joy yetarli emas. Kamida %1$s joy boʻshatib, qayta urinib koʻring.</string>
+    <string name="export_ready">Fayl tayyor.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

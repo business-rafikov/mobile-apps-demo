@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Mosusu…</string>
+    <string name="sharing_target_save">Bomba na esaleli</string>
+    <string name="sharing_subject">%1$s – kobimisa makambo, %2$s</string>
+    <string name="sharing_body">Fisye oyo ebakisami: %2$s, mikanda: %1$d</string>
+    <string name="sharing_large_file">Fisye oyo ezali monene (%1$s). Misala mingi ya email eboyaka bafisye oyo eleki 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasyo oyo efungwamaki te. Poná mosusu.</string>
+    <string name="sharing_file_expired">Fisye ezali lisusu te. Salá yango lisusu.</string>
+    <string name="sharing_saved">Fisye ebombami</string>
+    <string name="sharing_save_failed">Fisye ekokaki kobombama te. Meká lisusu.</string>
+    <string name="sharing_history_title">Bafisyé etindami mpe ekabolami</string>
+    <string name="sharing_history_empty">Fisyé moko te naino</string>
+    <string name="sharing_history_note">Liste oyo elakisaka te soki fisyé ekomi.</string>
+    <string name="sharing_history_other_app">Aplikasyo mosusu</string>
+    <string name="sharing_history_encrypted">Ebombami na sekele</string>
+</resources>

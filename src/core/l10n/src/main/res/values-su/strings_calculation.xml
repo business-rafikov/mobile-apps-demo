@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Dibagi ku nol</string>
+    <string name="calculation_error_overflow">Angka badag teuing</string>
+    <string name="calculation_error_invalid_input">Eusian teu valid</string>
+    <string name="calculation_verify_results">Pariksa hasilna saméméh dipaké sacara resmi.</string>
+</resources>

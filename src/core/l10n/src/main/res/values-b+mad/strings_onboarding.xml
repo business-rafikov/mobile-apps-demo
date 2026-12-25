@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pele basa sampeyan</string>
+    <string name="onboarding_continue">Terrosaghi</string>
+    <string name="onboarding_adult_title">Ompor sampeyan 18 taon otaba lebbi?</string>
+    <string name="onboarding_adult_body">Aplikasi reya kaangguy oreng dhibasa beih. Tolong pastiyagi ompor sampeyan 18 taon otaba lebbi.</string>
+    <string name="onboarding_adult_yes">Enggi, ompor kaula 18 otaba lebbi</string>
+    <string name="onboarding_adult_no">Bunten</string>
+    <string name="onboarding_not_adult_title">Kaangguy oreng dhibasa beih</string>
+    <string name="onboarding_not_adult_body">Ompor sampeyan kodhu 18 taon otaba lebbi kaangguy ngangguy aplikasi reya.</string>
+    <string name="onboarding_close_app">Totop aplikasi</string>
+    <string name="onboarding_terms_title">Katentowan ban privasi</string>
+    <string name="onboarding_terms_body">Tolong bukka\' ban baca saban dokumen e baba. Kalaban mencet Tarema, sampeyan setuju ka Katentowan Panganggu ban ngako\' la maca Kabijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Katentowan anyar</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukum kaula la aobah. Tolong bukka\' ban baca saban dokumen e baba, saellana pencet Tarema kaangguy terros ngangguy aplikasi.</string>
+    <string name="onboarding_terms_opened">La ebukka\'</string>
+    <string name="onboarding_terms_not_opened">Gi\' ta\' ebukka\'</string>
+    <string name="onboarding_terms_open_hint">Bukka\' saban dokumen sopaja Tarema bisa epencet.</string>
+    <string name="onboarding_terms_accept">Tarema</string>
+    <string name="onboarding_encryption_title">Data sampeyan ban enkripsi</string>
+    <string name="onboarding_encryption_body">Sacara bawaan, data sampeyan esimpen ta\' taenkripsi e parangkat reya. Mon sampeyan terro enkripsi, odhi\'aghi sabellunna alebbhagi data sensitif: data se tao esimpen ta\' taenkripsi ta\' bisa eilangngagi kalaban pasti dhari panyimpenan parangkat budiyan.</string>
+    <string name="onboarding_encryption_turn_on">Odhi\'aghi enkripsi</string>
+    <string name="onboarding_encryption_not_now">Banne samangken</string>
+    <string name="onboarding_region_title">Naghara ban mata pesse</string>
+    <string name="onboarding_region_body">Naghara sampeyan nantowaghi baramma angka, tanggal, ban nomer telepon epatangale. Mata pesse eangguy kaangguy sadaja jumlah e aplikasi.</string>
+    <string name="onboarding_region_country_label">Naghara otaba wilayah</string>
+    <string name="onboarding_region_currency_choose">Pele mata pesse</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଶ୍ରେଣୀ ନାହିଁ</string>
+    <string name="categories_empty_body">ଆପଣ ଯୋଡ଼ିଥିବା ଶ୍ରେଣୀ ଏଠାରେ ଦେଖାଯିବ। ପ୍ରତ୍ୟେକ ଶ୍ରେଣୀର ଉପ-ଶ୍ରେଣୀ ରହିପାରେ।</string>
+    <string name="categories_no_match">ଆପଣଙ୍କ ଖୋଜ ସହ କୌଣସି ଶ୍ରେଣୀ ମିଳୁନାହିଁ।</string>
+    <string name="categories_new_title">ନୂଆ ଶ୍ରେଣୀ</string>
+    <string name="categories_name_label">ନାମ</string>
+    <string name="categories_parent_label">ମୂଳ ଶ୍ରେଣୀ</string>
+    <string name="categories_parent_none">କିଛି ନାହିଁ (ସବୁଠୁ ଉପରେ)</string>
+    <string name="categories_parent_locked">ଏହି ଶ୍ରେଣୀର ଉପ-ଶ୍ରେଣୀ ଅଛି, ତେଣୁ ଏହା ସବୁଠୁ ଉପରେ ରହେ।</string>
+    <string name="categories_unsaved_body">ଏହି ଶ୍ରେଣୀରେ ଆପଣଙ୍କ ପରିବର୍ତ୍ତନ ଏପର୍ଯ୍ୟନ୍ତ ସେଭ୍ ହୋଇନାହିଁ। ଏବେ ବାହାରିଲେ ସେଗୁଡ଼ିକ ହରାଇଯିବ।</string>
+    <string name="categories_save_failed">ଶ୍ରେଣୀ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="categories_missing">ଏହି ଶ୍ରେଣୀ ଆଉ ନାହିଁ।</string>
+    <string name="categories_delete_title">ଏହି ଶ୍ରେଣୀ ଡିଲିଟ୍ କରିବେ କି?</string>
+    <string name="categories_delete_body">ଏହାର ଉପ-ଶ୍ରେଣୀ ମଧ୍ୟ ଡିଲିଟ୍ ହେବ। ରେକର୍ଡ ରହିବ; ସେଗୁଡ଼ିକ କେବଳ ଏହି ଶ୍ରେଣୀ ହରାଇବେ। ଏହାକୁ ଫେରାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="categories_delete_subcategories">ଉପ-ଶ୍ରେଣୀ: %1$d</string>
+    <string name="categories_delete_items">ସଂଯୁକ୍ତ ରେକର୍ଡ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">କୌଣସି ଶ୍ରେଣୀ ନାହିଁ</string>
+    <string name="categories_item_choose">ଶ୍ରେଣୀ ଚୟନ କରନ୍ତୁ</string>
+</resources>

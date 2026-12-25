@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">এখনো কোনো রেকর্ড নেই</string>
+    <string name="records_empty_body_add">আপনার যোগ করা রেকর্ড এখানে দেখা যায়।</string>
+    <string name="records_load_failed">রেকর্ড লোড করা যায়নি।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ক্রম: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">যেকোনো</string>
+    <string name="records_no_match">আপনার খোঁজ বা ফিল্টারের সঙ্গে কোনো রেকর্ড মেলেনি।</string>
+    <string name="records_clear_search_and_filters">খোঁজ ও ফিল্টার মুছুন</string>
+    <string name="records_delete_title">এই রেকর্ডটি মুছবেন?</string>
+    <string name="records_delete_body">এর ছবি, অডিও ক্লিপ, লিংক ও অসংরক্ষিত পরিবর্তনও মুছে যাবে। এটি আর ফেরানো যাবে না।</string>
+    <string name="records_delete_photos">ছবি: %1$d</string>
+    <string name="records_delete_clips">অডিও ক্লিপ: %1$d</string>
+    <string name="records_delete_many_title">নির্বাচিত রেকর্ডগুলি মুছবেন?</string>
+    <string name="records_delete_many_body">সেগুলির ছবি, অডিও ক্লিপ, লিংক ও অসংরক্ষিত পরিবর্তনও মুছে যাবে। এটি আর ফেরানো যাবে না।</string>
+    <string name="records_selected_count">নির্বাচিত: %1$d</string>
+    <string name="records_select_all">সব নির্বাচন করুন</string>
+    <string name="records_delete_failed">মোছা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="records_missing">এই রেকর্ডটি আর নেই।</string>
+    <string name="records_item_none">কোনো রেকর্ড নেই</string>
+    <string name="records_item_choose">রেকর্ড বাছুন</string>
+    <string name="records_filter_more">আরও ফিল্টার</string>
+    <string name="records_filter_form_body">আপনার ব্যবহার করা প্রতিটি দলে অন্তত একটি পছন্দের সঙ্গে মেলে এমন রেকর্ড দেখায়। বিভাগে তার উপবিভাগও অন্তর্ভুক্ত।</string>
+    <string name="records_filter_task_types">কাজের ধরন</string>
+    <string name="records_filter_apply">রেকর্ড দেখান</string>
+</resources>

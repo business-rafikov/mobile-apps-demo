@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ndo ti batängö ye na yâ ti telefôni asï awe. Zî ambênî ye sï mo tara ni ngâ.</string>
+    <string name="errors_save_failed">Batango ni amû yâ ni pëpe. Tara ni ngâ.</string>
+    <string name="errors_settings_unreadable">A lingbi ti dîko aparamètre ni ape. Tara ni ngâ.</string>
+    <string name="errors_settings_reset">Aparamètre ni abuba na a kîri a leke ni. Bâa ni.</string>
+</resources>

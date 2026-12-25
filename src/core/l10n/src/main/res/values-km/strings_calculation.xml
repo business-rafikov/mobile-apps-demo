@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ចែកនឹងសូន្យ</string>
+    <string name="calculation_error_overflow">លេខធំពេក</string>
+    <string name="calculation_error_invalid_input">ទិន្នន័យមិនត្រឹមត្រូវ</string>
+    <string name="calculation_verify_results">សូមផ្ទៀងផ្ទាត់លទ្ធផលមុនប្រើជាផ្លូវការ។</string>
+</resources>

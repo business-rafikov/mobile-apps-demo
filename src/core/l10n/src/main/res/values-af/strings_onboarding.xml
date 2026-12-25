@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Kies jou taal</string>
+    <string name="onboarding_continue">Gaan voort</string>
+    <string name="onboarding_adult_title">Is jy 18 of ouer?</string>
+    <string name="onboarding_adult_body">Hierdie app is net vir volwassenes. Bevestig asseblief dat jy 18 jaar of ouer is.</string>
+    <string name="onboarding_adult_yes">Ja, ek is 18 of ouer</string>
+    <string name="onboarding_adult_no">Nee</string>
+    <string name="onboarding_not_adult_title">Net vir volwassenes</string>
+    <string name="onboarding_not_adult_body">Jy moet 18 of ouer wees om hierdie app te gebruik.</string>
+    <string name="onboarding_close_app">Maak app toe</string>
+    <string name="onboarding_terms_title">Voorwaardes en privaatheid</string>
+    <string name="onboarding_terms_body">Maak asseblief elke dokument hieronder oop en lees dit. Deur Aanvaar te tik, stem jy in tot die Gebruiksvoorwaardes en bevestig jy dat jy die Privaatheidsbeleid gelees het.</string>
+    <string name="onboarding_terms_updated_title">Bygewerkte voorwaardes</string>
+    <string name="onboarding_terms_updated_body">Ons regsdokumente het verander. Maak asseblief elke dokument hieronder oop en lees dit, en tik dan Aanvaar om die app verder te gebruik.</string>
+    <string name="onboarding_terms_opened">Oopgemaak</string>
+    <string name="onboarding_terms_not_opened">Nog nie oopgemaak nie</string>
+    <string name="onboarding_terms_open_hint">Maak elke dokument oop om Aanvaar te aktiveer.</string>
+    <string name="onboarding_terms_accept">Aanvaar</string>
+    <string name="onboarding_encryption_title">Jou data en enkripsie</string>
+    <string name="onboarding_encryption_body">Jou data word by verstek ongeënkripteer op hierdie toestel gestoor. As jy enkripsie wil hê, skakel dit aan voordat jy sensitiewe data invoer: data wat eens ongeënkripteer gestoor is, kan later nie betroubaar van die toestel se berging uitgevee word nie.</string>
+    <string name="onboarding_encryption_turn_on">Skakel enkripsie aan</string>
+    <string name="onboarding_encryption_not_now">Nie nou nie</string>
+    <string name="onboarding_region_title">Land en geldeenheid</string>
+    <string name="onboarding_region_body">Jou land bepaal hoe getalle, datums en telefoonnommers gewys word. Die geldeenheid geld vir alle bedrae in die app.</string>
+    <string name="onboarding_region_country_label">Land of streek</string>
+    <string name="onboarding_region_currency_choose">Kies geldeenheid</string>
+</resources>

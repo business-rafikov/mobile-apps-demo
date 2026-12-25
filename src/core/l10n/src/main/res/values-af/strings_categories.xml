@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Nog geen kategorieë nie</string>
+    <string name="categories_empty_body">Kategorieë wat jy byvoeg, verskyn hier. Elke kategorie kan subkategorieë hê.</string>
+    <string name="categories_no_match">Geen kategorieë pas by jou soektog nie.</string>
+    <string name="categories_new_title">Nuwe kategorie</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Ouerkategorie</string>
+    <string name="categories_parent_none">Geen (boonste vlak)</string>
+    <string name="categories_parent_locked">Hierdie kategorie het subkategorieë, so dit bly op die boonste vlak.</string>
+    <string name="categories_unsaved_body">Jou veranderinge aan hierdie kategorie is nog nie gestoor nie. As jy nou weggaan, gaan hulle verlore.</string>
+    <string name="categories_save_failed">Die kategorie kon nie gestoor word nie. Probeer weer.</string>
+    <string name="categories_missing">Hierdie kategorie bestaan nie meer nie.</string>
+    <string name="categories_delete_title">Vee hierdie kategorie uit?</string>
+    <string name="categories_delete_body">Sy subkategorieë word ook uitgevee. Die rekords bly; hulle verloor net hierdie kategorieë. Dit kan nie ontdoen word nie.</string>
+    <string name="categories_delete_subcategories">Subkategorieë: %1$d</string>
+    <string name="categories_delete_items">Gekoppelde rekords: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Geen kategorieë nie</string>
+    <string name="categories_item_choose">Kies kategorieë</string>
+</resources>

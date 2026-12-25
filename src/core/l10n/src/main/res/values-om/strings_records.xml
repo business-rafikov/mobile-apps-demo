@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ammallee galmeen hin jiru</string>
+    <string name="records_empty_body_add">Galmeewwan isin dabaltan asitti mul\'atu.</string>
+    <string name="records_load_failed">Galmeewwan fe\'amuu hin dandeenye.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tartiiba: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kamiyyuu</string>
+    <string name="records_no_match">Galmeen barbaacha ykn calaltuu keessanii wajjin walsimu hin jiru.</string>
+    <string name="records_clear_search_and_filters">Barbaacha fi calaltuu haqi</string>
+    <string name="records_delete_title">Galmee kana haqii?</string>
+    <string name="records_delete_body">Suuraaleen isaa, kutaaleen sagalee, hidhattoonni fi jijjiiramni hin olkaa\'amne ni haqamu. Kun deebi\'uu hin danda\'u.</string>
+    <string name="records_delete_photos">Suuraalee: %1$d</string>
+    <string name="records_delete_clips">Kutaa sagalee: %1$d</string>
+    <string name="records_delete_many_title">Galmeewwan filataman haqii?</string>
+    <string name="records_delete_many_body">Suuraaleen isaanii, kutaaleen sagalee, hidhattoonni fi jijjiiramni hin olkaa\'amne ni haqamu. Kun deebi\'uu hin danda\'u.</string>
+    <string name="records_selected_count">Filatame: %1$d</string>
+    <string name="records_select_all">Hunda fili</string>
+    <string name="records_delete_failed">Haquun hin milkoofne. Irra deebi\'aa yaalaa.</string>
+    <string name="records_missing">Galmeen kun kana booda hin jiru.</string>
+    <string name="records_item_none">Galmeen hin jiru</string>
+    <string name="records_item_choose">Galmeewwan fili</string>
+    <string name="records_filter_more">Calaltuu dabalataa</string>
+    <string name="records_filter_form_body">Galmeewwan garee ati fayyadamtu hunda keessatti yoo xiqqaate filannoo tokko waliin wal siman agarsiisa. Ramaddiin ramaddii xixiqqaa ishee ni dabalata.</string>
+    <string name="records_filter_task_types">Gosoota hojii</string>
+    <string name="records_filter_apply">Galmeewwan agarsiisi</string>
+</resources>

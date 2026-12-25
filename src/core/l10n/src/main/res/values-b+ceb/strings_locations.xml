@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Wala pay mga lokasyon</string>
+    <string name="locations_no_match">Walay lokasyon nga mohaom sa imong filter.</string>
+    <string name="locations_new_title">Bag-ong lokasyon</string>
+    <string name="locations_coordinates_label">Mga koordinado</string>
+    <string name="locations_coordinates_get">Kuhaa ang mga koordinado</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longhitud</string>
+    <string name="locations_accuracy">Katukma</string>
+    <string name="locations_accuracy_meters">Katukma (m)</string>
+    <string name="locations_measured">Oras sa pagsukod</string>
+    <string name="locations_coordinates_explanation">Basahon sa app ang lokasyon niining device hangtod 30 segundos ug tipigan ang labing tukma nga resulta.</string>
+    <string name="locations_precise">Tukma</string>
+    <string name="locations_approximate">Gibanabana</string>
+    <string name="locations_failed">Wala mahibaloi ang lokasyon.</string>
+    <string name="locations_off">Gipalong ang lokasyon niining device.</string>
+    <string name="locations_permission_off">Dili makagamit ang app sa lokasyon niining device. Mahimo nimo kining tugotan sa settings.</string>
+    <string name="locations_item_choose">Pagpili og mga lokasyon</string>
+</resources>

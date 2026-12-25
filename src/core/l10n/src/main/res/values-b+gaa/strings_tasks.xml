@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Nitsumɔ ko bɛ kɛbɛ</string>
+    <string name="tasks_empty_body">Nitsumɔi ni ofata he lɛ baajie kpo yɛ biɛ.</string>
+    <string name="tasks_no_match">Nitsumɔ ko kɛ otaomɔ lɛ kpãaa gbee.</string>
+    <string name="tasks_new_title">Nitsumɔ hee</string>
+    <string name="tasks_show_done">Tsɔɔ nitsumɔi ni agbe naa</string>
+    <string name="tasks_description_label">Etsɔɔmɔ</string>
+    <string name="tasks_details_label">Saji fitsofitso</string>
+    <string name="tasks_severity_label">Hiamɔ</string>
+    <string name="tasks_severity_standard">Daa nɔ</string>
+    <string name="tasks_severity_important">He hiaa</string>
+    <string name="tasks_severity_critical">He hiaa waa</string>
+    <string name="tasks_type_task">Nitsumɔ</string>
+    <string name="tasks_type_issue">Naagba</string>
+    <string name="tasks_deadline_label">Be ni abaagbe naa</string>
+    <string name="tasks_cost_label">Shika</string>
+    <string name="tasks_done_label">Agbe naa</string>
+    <string name="tasks_assignee_label">Mɔ ni tsuɔ</string>
+    <string name="tasks_assignee_choose">Hala mɔ ni tsuɔ</string>
+    <string name="tasks_item_choose">Hala nitsumɔi</string>
+</resources>

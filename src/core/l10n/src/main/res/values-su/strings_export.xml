@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkesan</string>
+    <string name="export_file_created">Dijieun</string>
+    <string name="export_count">Catetan: %1$d</string>
+    <string name="export_format_xlsx">Lambar gawé (XLSX)</string>
+    <string name="export_format_csv">Tabél basajan (CSV)</string>
+    <string name="export_format_txt">Téks nu gampang dibaca (TXT)</string>
+    <string name="export_include_photos">Sertakeun poto</string>
+    <string name="export_include_audio">Sertakeun klip audio</string>
+    <string name="export_state_protected">File bakal ditangtayungan ku sandi.</string>
+    <string name="export_state_unprotected">File moal ditangtayungan. Saha waé nu meunang file bisa maca, kaasup layanan pesen atawa surélék.</string>
+    <string name="export_password_label">Sandi</string>
+    <string name="export_password_show">Témbongkeun sandi</string>
+    <string name="export_password_hide">Sumputkeun sandi</string>
+    <string name="export_password_generate">Jieun sandi</string>
+    <string name="export_password_too_short">Paké sahenteuna %1$d karakter.</string>
+    <string name="export_password_weak">Sandi hengker</string>
+    <string name="export_password_medium">Sandi sedeng</string>
+    <string name="export_password_strong">Sandi kuat</string>
+    <string name="export_password_guidance">Kirim sandi ngaliwatan jalur nu béda ti file. Nu narima butuh program nu bisa muka file ZIP nu dienkripsi AES, saperti 7-Zip, WinRAR atawa Keka.</string>
+    <string name="export_notice_title">Saméméh ngékspor</string>
+    <string name="export_notice_body">• File kaluar tina panangtayungan aplikasi ieu.\n• Anjeun nu tanggung jawab saha nu narima jeung kumaha ngirimna.\n• Data pribadi nu dikirim ngaliwatan aplikasi pesen atawa surélék bisa kaasup kana hukum panangtayungan data.</string>
+    <string name="export_notice_hide">Ulah ditémbongkeun deui</string>
+    <string name="export_create">Jieun file</string>
+    <string name="export_phase_preparing">Keur nyiapkeun…</string>
+    <string name="export_phase_records">Keur nulis catetan…</string>
+    <string name="export_phase_attachments">Keur nambahkeun poto jeung klip audio…</string>
+    <string name="export_phase_finishing">Keur ngaréngsékeun…</string>
+    <string name="export_failed">File teu bisa dijieun. Cobian deui.</string>
+    <string name="export_storage_full">Rohangan teu cukup. Kosongkeun sahenteuna %1$s sarta cobian deui.</string>
+    <string name="export_ready">File geus siap.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Angat hich kaar nest</string>
+    <string name="tasks_empty_body">Shumay gesh kutageen kaar idda pesh daarant.</string>
+    <string name="tasks_no_match">Shumay filter e hamraah hich kaar dar na boot.</string>
+    <string name="tasks_new_title">Nokeen kaar</string>
+    <string name="tasks_show_done">Sarjam butageen kaaran pesh bidaar</string>
+    <string name="tasks_description_label">Bayaan</string>
+    <string name="tasks_details_label">Tafseel</string>
+    <string name="tasks_severity_label">Ahmiyat</string>
+    <string name="tasks_severity_standard">Saadah</string>
+    <string name="tasks_severity_important">Almi</string>
+    <string name="tasks_severity_critical">Sak almi</string>
+    <string name="tasks_type_task">Kaar</string>
+    <string name="tasks_type_issue">Janjaal</string>
+    <string name="tasks_deadline_label">Guddi wahd</string>
+    <string name="tasks_cost_label">Harch</string>
+    <string name="tasks_done_label">Sarjam</string>
+    <string name="tasks_assignee_label">Zimmawaar</string>
+    <string name="tasks_assignee_choose">Zimmawaar gachin bikanit</string>
+    <string name="tasks_item_choose">Kaar gachin bikanit</string>
+</resources>

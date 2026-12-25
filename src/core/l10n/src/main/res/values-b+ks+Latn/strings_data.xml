@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup banaaviv</string>
+    <string name="data_backup_content">Backupas manz chhe tuhindi saeri record, photo te audio clip, magar settings chhe ne.</string>
+    <string name="data_operation_running">Byaakh kaem chhe wuni jaeri. Mukamal gatshnas taam praariv.</string>
+    <string name="data_restore">Backup peth bahaal kariv</string>
+    <string name="data_restore_choose">Backup file chaariv</string>
+    <string name="data_restore_wrong_password">Password chhu galat</string>
+    <string name="data_restore_not_backup">Yi file chhe kharaab ya yi chhu ne yath app hund backup.</string>
+    <string name="data_restore_newer">Yi backup chhu app hindi navi version seet banomut. God app update kariv.</string>
+    <string name="data_restore_merge">Maujood datahas manz ralaaviv</string>
+    <string name="data_restore_merge_text">Agar record doshvuni manz aasi, teli yiyi aakhri badlaavne aamut version thaavne.</string>
+    <string name="data_restore_replace">Maujood data badlaaviv</string>
+    <string name="data_restore_replace_text">App manz wuny maujood soruy data yiyi god mitaavne.</string>
+    <string name="data_restore_done">Backup aav bahaal karne.</string>
+    <string name="data_restore_links">Phoneke raabtas seet wuny ne gandith raabte: %1$d</string>
+    <string name="data_retention_keep">Record thavnuk waqt</string>
+    <string name="data_retention_forever">Hamesha</string>
+    <string name="data_retention_custom">Panin dohan hund tedaad</string>
+    <string name="data_retention_interval">Waqt mokleemit record mitaaviv</string>
+    <string name="data_interval_daily">Prath doh</string>
+    <string name="data_interval_weekly">Prath hafte</string>
+    <string name="data_interval_biweekly">Prath 2 hafte</string>
+    <string name="data_interval_monthly">Prath ryeth (30 doh)</string>
+    <string name="data_retention_tasks">Waqt mokleemit kaam mitaaviv</string>
+    <string name="data_retention_count">Wuny mitaavne yin wael record: %1$s</string>
+    <string name="data_retention_count_tasks">Wuny mitaavne yin wael kaam: %1$s</string>
+    <string name="data_retention_notice">Vaaryahan mulkan manz chhe tax te hisaab kitaabik qaanoon karobaar record kenh vari thavnuk hukum divaan. Timan peth amal karun chhe tuhinz zimmedaari.</string>
+    <string name="data_reminder">Backup yaad dihaeni</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Kenh kaale pethe chhu ne backup banaavne aamut. Agar yi device raavi ya kharaab gatshi, tuhund data ti raavi.</string>
+    <string name="data_delete_all">Soruy data mitaaviv</string>
+    <string name="data_delete_all_text">Yami appuk soruy data te settings yiyi ami device pethe mitaavne. Tuhinz save kermits ya soozmits file rozan.</string>
+    <string name="data_storage_alert">Storage chhe taqreeban bharith: %1$s khaali. Yami raftaar saet hekyi jaldi khatam gatshith. Jaay khaali kariv, ya backup banaavith praen record mitaaviv ya “%2$s” kam kariv.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Band kariv</string>
+    <string name="data_damaged">Yami appuk data chhu kharaab gomut. Kenh ti chhu ne mitaavne aamut.</string>
+</resources>

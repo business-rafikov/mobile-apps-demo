@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ga go na ditiro</string>
+    <string name="tasks_empty_body">Ditiro tse o di okelelang di tla tlhaga fa.</string>
+    <string name="tasks_no_match">Ga go na tiro e e tsamaelanang le sefe ya gago.</string>
+    <string name="tasks_new_title">Tiro e ntšhwa</string>
+    <string name="tasks_show_done">Bontsha ditiro tse di weditsweng</string>
+    <string name="tasks_description_label">Tlhaloso</string>
+    <string name="tasks_details_label">Dintlha</string>
+    <string name="tasks_severity_label">Botlhokwa</string>
+    <string name="tasks_severity_standard">E e tlwaelegileng</string>
+    <string name="tasks_severity_important">E e botlhokwa</string>
+    <string name="tasks_severity_critical">E e botlhokwa thata</string>
+    <string name="tasks_type_task">Tiro</string>
+    <string name="tasks_type_issue">Bothata</string>
+    <string name="tasks_deadline_label">Nako ya bofelo</string>
+    <string name="tasks_cost_label">Tlhwatlhwa</string>
+    <string name="tasks_done_label">E weditswe</string>
+    <string name="tasks_assignee_label">Modiri</string>
+    <string name="tasks_assignee_choose">Tlhopha modiri</string>
+    <string name="tasks_item_choose">Tlhopha ditiro</string>
+</resources>

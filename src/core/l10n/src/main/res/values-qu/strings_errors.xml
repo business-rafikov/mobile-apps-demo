@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Aparatopa memorian hunt\'asqa. Huk chikan kitita ch\'usaqyachispa watiqmanta ruway.</string>
+    <string name="errors_save_failed">Manam waqaychayta atikurqanchu. Watiqmanta ruway.</string>
+    <string name="errors_settings_unreadable">Ajustestaqa manam ñawinchayta atikunchu. Watiqmanta ruway.</string>
+    <string name="errors_settings_reset">Ajusteskuna waqllisqa karqan, musuqmanta churasqam. Qhaway.</string>
+</resources>

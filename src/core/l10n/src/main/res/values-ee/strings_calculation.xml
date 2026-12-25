@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Mama kple ɖekeo</string>
+    <string name="calculation_error_overflow">Xexlẽdzesia lolo akpa</string>
+    <string name="calculation_error_invalid_input">Nu si woŋlɔ mesɔ o</string>
+    <string name="calculation_verify_results">Lé ŋku ɖe emetsonuwo ŋu hafi nàzã wo le dziɖuɖudɔwo me.</string>
+</resources>

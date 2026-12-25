@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">अजें कोई श्रेणी नेईं</string>
+    <string name="categories_empty_body">तुंदियां जोड़ी दियां श्रेणियां इत्थें दिक्खन। हर श्रेणी दियां उप-श्रेणियां होई सकदियां न।</string>
+    <string name="categories_no_match">तुंदी खोज कन्नै कोई श्रेणी नेईं मिलदी।</string>
+    <string name="categories_new_title">नमीं श्रेणी</string>
+    <string name="categories_name_label">नां</string>
+    <string name="categories_parent_label">मूल श्रेणी</string>
+    <string name="categories_parent_none">कोई नेईं (सारें शा उप्पर)</string>
+    <string name="categories_parent_locked">इस श्रेणी दियां उप-श्रेणियां न, इस करी एह् सारें शा उप्पर रौंह्दी ऐ।</string>
+    <string name="categories_unsaved_body">इस श्रेणी च तुंदे बदलाऽ अजें सेव नेईं होए। जेकर तुस हुनै चली जाओ, तां एह् गुआची जाङन।</string>
+    <string name="categories_save_failed">श्रेणी सेव नेईं होई सकी। फ्ही कोशश करो।</string>
+    <string name="categories_missing">एह् श्रेणी हून नेईं ऐ।</string>
+    <string name="categories_delete_title">एह् श्रेणी मटानी ऐ?</string>
+    <string name="categories_delete_body">इसदियां उप-श्रेणियां बी मटी जाङन। रिकार्ड बने रौह्ङन; उंदे शा बस एह् श्रेणियां हटी जाङन। इसगी बापस नेईं कीता जाई सकदा।</string>
+    <string name="categories_delete_subcategories">उप-श्रेणियां: %1$d</string>
+    <string name="categories_delete_items">जुड़े दे रिकार्ड: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">कोई श्रेणी नेईं</string>
+    <string name="categories_item_choose">श्रेणियां चुनो</string>
+</resources>

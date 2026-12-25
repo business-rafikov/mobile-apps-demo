@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Akulandawo okwamanje</string>
+    <string name="locations_no_match">Akulandawo ehambelana lesihlungi sakho.</string>
+    <string name="locations_new_title">Indawo entsha</string>
+    <string name="locations_coordinates_label">Amakhodinethi</string>
+    <string name="locations_coordinates_get">Thola amakhodinethi</string>
+    <string name="locations_latitude">I-latitude</string>
+    <string name="locations_longitude">I-longitude</string>
+    <string name="locations_accuracy">Ukuqonda</string>
+    <string name="locations_accuracy_meters">Ukuqonda (m)</string>
+    <string name="locations_measured">Isikhathi sokulinganisa</string>
+    <string name="locations_coordinates_explanation">Uhlelo lubala indawo yedivayisi le okwemizuzwana engaba ngu-30 lugcine impumela eqonde kakhulu.</string>
+    <string name="locations_precise">Eqondileyo</string>
+    <string name="locations_approximate">Elinganiselweyo</string>
+    <string name="locations_failed">Indawo ayitholakalanga.</string>
+    <string name="locations_off">Indawo icinyiwe kudivayisi le.</string>
+    <string name="locations_permission_off">Uhlelo alungeke lusebenzise indawo yedivayisi le. Ungakuvumela kuzilungiselelo.</string>
+    <string name="locations_item_choose">Khetha izindawo</string>
+</resources>

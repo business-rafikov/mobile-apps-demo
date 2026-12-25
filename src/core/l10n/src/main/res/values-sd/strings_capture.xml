@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR پڙهڻ</string>
+    <string name="capture_qr_tips_body">QR اوهان جي فوٽو مان هن ئي ڊوائيس تي پڙهيو ويندو آهي. سٺي نتيجي لاءِ:\n• رڳو هڪ QR جو فوٽو ڪڍو. جيڪڏهن فوٽو ۾ ڪيترائي مختلف QR هجن، ته ڪوبه نه پڙهيو ويندو.\n• سڄو QR فوٽو ۾ رکو، ان جي چوڌاري هلڪي ڪناري سميت.\n• پڪ ڪريو ته QR صاف، سٺي روشني ۾، گهڻو ننڍو نه ۽ سامهون کان ڪڍيل هجي.\n• چمڪ، ورن ۽ مڙيل سطحن کان بچو.\nڪجهه QR پڙهي نٿا سگهجن: خراب يا گهڻا سينگاريل (وڏا لوگو، گهٽ ڪنٽراسٽ)، Micro QR ۽ مستطيل QR جهڙا ننڍا قسم، ڪيترن ڳنڍيل ڪوڊن ۾ ورهايل QR، ۽ بارڪوڊ جا ٻيا قسم.</string>
+    <string name="capture_barcode_tips_title">بارڪوڊ پڙهڻ</string>
+    <string name="capture_barcode_tips_body">بارڪوڊ اوهان جي فوٽو مان هن ئي ڊوائيس تي پڙهيو ويندو آهي. سٺي نتيجي لاءِ:\n• رڳو هڪ بارڪوڊ جو فوٽو ڪڍو. جيڪڏهن فوٽو ۾ ڪيترائي مختلف بارڪوڊ هجن، ته ڪوبه نه پڙهيو ويندو.\n• سڄو بارڪوڊ فوٽو ۾ رکو، ٻنهي پاسن جي هلڪن حصن سميت.\n• ڪئميرا سڌو ۽ ايترو ويجهو رکو جو ليڪون فوٽو جي ويڪر جو گهڻو حصو ڀري ڇڏين، ۽ پڪ ڪريو ته اهي صاف هجن.\n• چمڪ ۽ مڙيل سطحن کان بچو.\nڪجهه بارڪوڊ پڙهي نٿا سگهجن: خراب، ڪٽيل يا گهڻا ننڍا، هڪ ٻئي مٿان رکيل بارڪوڊ، ۽ QR جهڙا 2D ڪوڊ.</string>
+    <string name="capture_action_save">محفوظ ڪريو</string>
+    <string name="capture_saved">رڪارڊ محفوظ ٿي ويو</string>
+    <string name="capture_save_failed">رڪارڊ محفوظ نه ٿي سگهيو. ٻيهر ڪوشش ڪريو.</string>
+    <string name="capture_unsaved_title">داخل ڪيل معلومات هٽايو؟</string>
+    <string name="capture_unsaved_body">هي رڪارڊ اڃا محفوظ نه ٿيو آهي. جيڪڏهن هاڻي ٻاهر نڪرندا ته اوهان جي داخل ڪيل معلومات وڃائجي ويندي.</string>
+    <string name="capture_unsaved_discard">هٽايو</string>
+    <string name="capture_unsaved_keep">ترميم جاري رکو</string>
+    <string name="capture_draft_resume_text">اوهان وٽ %1$s جو هڪ غير محفوظ رڪارڊ آهي.</string>
+    <string name="capture_draft_resume_changes_text">اوهان وٽ %1$s جون غير محفوظ تبديليون آهن.</string>
+    <string name="capture_draft_resume">جاري رکو</string>
+    <string name="capture_draft_discard">ان کي هٽايو</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d مان %1$d فوٽو</item>
+        <item quantity="other">%2$d مان %1$d فوٽو</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">گهٽ ۾ گهٽ %d فوٽو شامل ڪريو.</item>
+        <item quantity="other">گهٽ ۾ گهٽ %d فوٽو شامل ڪريو.</item>
+    </plurals>
+    <string name="capture_photo_take">فوٽو ڪڍو</string>
+    <string name="capture_photo_choose">فوٽو چونڊيو</string>
+    <string name="capture_photo_description">فوٽو %1$d</string>
+    <string name="capture_attachment_earlier">اڳ ۾</string>
+    <string name="capture_attachment_later">پوءِ</string>
+    <string name="capture_attachment_remove">هٽايو</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d مان %1$d آڊيو ڪلپ</item>
+        <item quantity="other">%2$d مان %1$d آڊيو ڪلپ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">گهٽ ۾ گهٽ %d آڊيو ڪلپ شامل ڪريو.</item>
+        <item quantity="other">گهٽ ۾ گهٽ %d آڊيو ڪلپ شامل ڪريو.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">هر ڪلپ وڌ ۾ وڌ %1$s</string>
+    <string name="capture_audio_clip">ڪلپ %1$d، %2$s</string>
+    <string name="capture_audio_play">هلايو</string>
+    <string name="capture_audio_stop_playback">روڪيو</string>
+    <string name="capture_audio_record">رڪارڊ ڪريو</string>
+    <string name="capture_audio_choose">آڊيو فائلون چونڊيو</string>
+    <string name="capture_audio_recording">رڪارڊ ٿي رهيو آهي %1$s</string>
+    <string name="capture_audio_stop_recording">روڪيو</string>
+    <string name="capture_media_processing">پروسيس ٿي رهيو آهي…</string>
+    <string name="capture_microphone_title">مائڪروفون</string>
+    <string name="capture_microphone_explanation">آڊيو ڪلپ رڪارڊ ڪرڻ لاءِ هن ايپ کي مائڪروفون جي ضرورت آهي. اها رڳو تڏهن رڪارڊ ڪندي آهي جڏهن اوهان ڪلپ رڪارڊ ڪندا آهيو، ۽ ڪلپ هن ئي ڊوائيس تي رکندي آهي.</string>
+    <string name="capture_microphone_continue">جاري رکو</string>
+    <string name="capture_microphone_off">هن ايپ لاءِ مائڪروفون جي اجازت بند آهي، تنهن ڪري اها رڪارڊ نٿي ڪري سگهي. اوهان ان کي ايپ جي سيٽنگن ۾ چالو ڪري سگهو ٿا، يا ان جي بدران آڊيو فائلون شامل ڪري سگهو ٿا.</string>
+    <string name="capture_microphone_settings">سيٽنگون کوليو</string>
+    <string name="capture_scan_take_picture">فوٽو ڪڍو</string>
+    <string name="capture_scan_choose_picture">فوٽو چونڊيو</string>
+    <string name="capture_scan_not_found">فوٽو ۾ ڪوبه ڪوڊ نه مليو. صلاحون ڏسو ۽ ٻيهر ڪوشش ڪريو.</string>
+    <string name="capture_scan_several">فوٽو ۾ ڪيترائي ڪوڊ آهن. رڳو هڪ ڪوڊ جو فوٽو ڪڍو.</string>
+    <string name="capture_scan_unreadable">هي فوٽو پڙهي نٿو سگهجي.</string>
+    <string name="capture_photo_limit">رڪارڊ ۾ اڳ ۾ ئي وڌ ۾ وڌ فوٽو آهن.</string>
+    <string name="capture_photo_unreadable">هي فوٽو استعمال نٿو ٿي سگهي.</string>
+    <string name="capture_audio_limit">رڪارڊ ۾ اڳ ۾ ئي وڌ ۾ وڌ آڊيو ڪلپ آهن.</string>
+    <string name="capture_audio_too_long">هي آڊيو ڪلپ تمام ڊگهي آهي.</string>
+    <string name="capture_audio_unreadable">هي آڊيو فائل استعمال نٿي ٿي سگهي.</string>
+    <string name="capture_audio_recording_failed">رڪارڊنگ شروع نه ٿي سگهي. ٻيهر ڪوشش ڪريو.</string>
+    <string name="capture_audio_playback_failed">هي آڊيو ڪلپ هلائي نٿي سگهجي.</string>
+</resources>

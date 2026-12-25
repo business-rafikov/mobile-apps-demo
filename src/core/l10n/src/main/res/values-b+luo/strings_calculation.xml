@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pogo gi nono</string>
+    <string name="calculation_error_overflow">Namba duong\' ahinya</string>
+    <string name="calculation_error_invalid_input">Gima oketi ok kare</string>
+    <string name="calculation_verify_results">Non duoko kapok iti kodgi e yor sirkal.</string>
+</resources>

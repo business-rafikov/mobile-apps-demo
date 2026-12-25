@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Gawa kang backup</string>
+    <string name="data_backup_content">Atiu king backup ngan deng rekord, litratu at audio clip mu, oneng ala deng settings.</string>
+    <string name="data_operation_running">Atin pang aliwang gagawan a mamalakad. Panayan meng mayari.</string>
+    <string name="data_restore">Ibalik manibat king backup</string>
+    <string name="data_restore_choose">Mamili kang backup file</string>
+    <string name="data_restore_wrong_password">Maling password</string>
+    <string name="data_restore_not_backup">Siraya ing file a ini o e ya backup na ning app a ini.</string>
+    <string name="data_restore_newer">Megawa ya ing backup a ini king mas bayung bersyun ning app. I-update me pa ing app.</string>
+    <string name="data_restore_merge">Idagdag king atin nang data</string>
+    <string name="data_restore_merge_text">Nung ing rekord atiu king adua, ing tauling mebayung bersyun ing masinup.</string>
+    <string name="data_restore_replace">Alilan ing atin nang data</string>
+    <string name="data_restore_replace_text">Mabura ya pa ing eganaganang data a atiu ngeni king app.</string>
+    <string name="data_restore_done">Mibalik ne ing backup.</string>
+    <string name="data_restore_links">Deng kontak a e na makakabit king kontak ning telepunu: %1$d</string>
+    <string name="data_retention_keep">Isinup la reng rekord king lub ning</string>
+    <string name="data_retention_forever">Anggang kapilan man</string>
+    <string name="data_retention_custom">Sariling bilang da reng aldo</string>
+    <string name="data_retention_interval">Buran la reng milabas nang rekord</string>
+    <string name="data_interval_daily">Aldo-aldo</string>
+    <string name="data_interval_weekly">Balang parominggu</string>
+    <string name="data_interval_biweekly">Balang 2 parominggu</string>
+    <string name="data_interval_monthly">Balang bulan (30 aldo)</string>
+    <string name="data_retention_tasks">Buran la reng milabas nang obra</string>
+    <string name="data_retention_count">Deng rekord a mabura ngeni: %1$s</string>
+    <string name="data_retention_count_tasks">Deng obra a mabura ngeni: %1$s</string>
+    <string name="data_retention_notice">King dakal a bangsa, kailangan da reng batas king buwis at accounting a isinup la reng rekord ning negosyu king mapilan a banua. Ika ing maki panimbagan king pamagsunud kareti.</string>
+    <string name="data_reminder">Paganaka king backup</string>
+    <string name="data_reminder_off">Patay</string>
+    <string name="data_reminder_text">Mabilis neng makalabas a alang megawang backup. Nung mawala o masira iting device, mawala ya mu rin ing data mu.</string>
+    <string name="data_delete_all">Buran ing eganaganang data</string>
+    <string name="data_delete_all_text">Mabura ing eganaganang data at settings na niting app king device a ini. Manatili la reng file a sinimpan o pinarala mu.</string>
+    <string name="data_storage_alert">Halus mitmu ne ing storage: %1$s ing bakanti. King ngeni nang bilis, malyari yang maubus king madaling panaun. Magluwag ka, o gawa kang backup at buran la reng matwang rekord o pakuyad me ing “%2$s”.</string>
+    <string name="data_storage_settings">Settings ning storage</string>
+    <string name="data_settings_open">Settings ning data</string>
+    <string name="data_storage_close">Isara</string>
+    <string name="data_damaged">Mesira ya ing data na niting app. Alang mebura.</string>
+</resources>

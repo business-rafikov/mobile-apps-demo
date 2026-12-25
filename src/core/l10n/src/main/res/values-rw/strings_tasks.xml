@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Nta mirimo irimo</string>
+    <string name="tasks_empty_body">Imirimo wongeyeho izagaragara hano.</string>
+    <string name="tasks_no_match">Nta murimo uhuye n\'akayunguruzo kawe.</string>
+    <string name="tasks_new_title">Umurimo mushya</string>
+    <string name="tasks_show_done">Erekana imirimo yarangiye</string>
+    <string name="tasks_description_label">Ibisobanuro</string>
+    <string name="tasks_details_label">Ibisobanuro birambuye</string>
+    <string name="tasks_severity_label">Uburemere</string>
+    <string name="tasks_severity_standard">Usanzwe</string>
+    <string name="tasks_severity_important">Ingenzi</string>
+    <string name="tasks_severity_critical">Ingenzi cyane</string>
+    <string name="tasks_type_task">Umurimo</string>
+    <string name="tasks_type_issue">Ikibazo</string>
+    <string name="tasks_deadline_label">Igihe ntarengwa</string>
+    <string name="tasks_cost_label">Ikiguzi</string>
+    <string name="tasks_done_label">Warangiye</string>
+    <string name="tasks_assignee_label">Ubishinzwe</string>
+    <string name="tasks_assignee_choose">Hitamo ubishinzwe</string>
+    <string name="tasks_item_choose">Hitamo imirimo</string>
+</resources>

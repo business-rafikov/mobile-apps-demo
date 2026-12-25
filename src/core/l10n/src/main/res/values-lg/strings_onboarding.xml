@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Londa olulimi lwo</string>
+    <string name="onboarding_continue">Weeyongereyo</string>
+    <string name="onboarding_adult_title">Olina emyaka 18 oba okusingawo?</string>
+    <string name="onboarding_adult_body">App eno ya bakulu bokka. Bambi kakasa nti olina emyaka 18 oba okusingawo.</string>
+    <string name="onboarding_adult_yes">Yee, nnina emyaka 18+</string>
+    <string name="onboarding_adult_no">Nedda</string>
+    <string name="onboarding_not_adult_title">Bakulu bokka</string>
+    <string name="onboarding_not_adult_body">Olina okuba n\'emyaka 18 oba okusingawo okukozesa app eno.</string>
+    <string name="onboarding_close_app">Ggalawo app</string>
+    <string name="onboarding_terms_title">Obukwakkulizo n\'ebyama</string>
+    <string name="onboarding_terms_body">Bambi ggulawo osome buli kiwandiiko wansi. Bw\'onyiga Kkiriza, okkiriza Obukwakkulizo bw\'Okukozesa era okakasa nti osomye Enkola y\'Ebyama.</string>
+    <string name="onboarding_terms_updated_title">Obukwakkulizo obupya</string>
+    <string name="onboarding_terms_updated_body">Ebiwandiiko byaffe eby\'amateeka bikyuse. Bambi ggulawo osome buli kiwandiiko wansi, oluvannyuma onyige Kkiriza okweyongera okukozesa app.</string>
+    <string name="onboarding_terms_opened">Kiguddwawo</string>
+    <string name="onboarding_terms_not_opened">Tekinnaggulwawo</string>
+    <string name="onboarding_terms_open_hint">Ggulawo buli kiwandiiko okusobozesa Kkiriza.</string>
+    <string name="onboarding_terms_accept">Kkiriza</string>
+    <string name="onboarding_encryption_title">Data yo n\'okukweka</string>
+    <string name="onboarding_encryption_body">Mu ngeri eya bulijjo, data yo eterekebwa nga tekwekeddwa ku kyuma kino. Bw\'oba oyagala okukweka, kuggulewo nga tonnayingiza data ey\'ekyama: data eyaterekebwa nga tekwekeddwa omulundi gumu tesobola kusangulwamu ddala mu kifo eky\'okuterekamu oluvannyuma.</string>
+    <string name="onboarding_encryption_turn_on">Ggulawo okukweka</string>
+    <string name="onboarding_encryption_not_now">Si kati</string>
+    <string name="onboarding_region_title">Ensi ne ssente</string>
+    <string name="onboarding_region_body">Ensi yo y\'esalawo engeri ennamba, ennaku n\'ennamba z\'essimu gye ziragibwa. Ssente zikozesebwa ku miwendo gyonna mu app.</string>
+    <string name="onboarding_region_country_label">Ensi oba ekitundu</string>
+    <string name="onboarding_region_currency_choose">Londa ssente</string>
+</resources>

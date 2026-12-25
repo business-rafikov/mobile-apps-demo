@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Aucune fiche</string>
+    <string name="records_empty_body_add">Les fiches que vous ajoutez apparaissent ici.</string>
+    <string name="records_load_failed">Les fiches n\'ont pas pu être chargées.</string>
+    <string name="records_list_field">%1$s : %2$s</string>
+    <string name="records_sort_label">Tri : %1$s</string>
+    <string name="records_filter_value">%1$s : %2$s</string>
+    <string name="records_filter_any">Tous</string>
+    <string name="records_no_match">Aucune fiche ne correspond à votre recherche ou à vos filtres.</string>
+    <string name="records_clear_search_and_filters">Effacer recherche et filtres</string>
+    <string name="records_delete_title">Supprimer cette fiche ?</string>
+    <string name="records_delete_body">Ses photos, clips audio, liens et modifications non enregistrées seront aussi supprimés. Cette action est irréversible.</string>
+    <string name="records_delete_photos">Photos : %1$d</string>
+    <string name="records_delete_clips">Clips audio : %1$d</string>
+    <string name="records_delete_many_title">Supprimer les fiches sélectionnées ?</string>
+    <string name="records_delete_many_body">Leurs photos, clips audio, liens et modifications non enregistrées seront aussi supprimés. Cette action est irréversible.</string>
+    <string name="records_selected_count">Sélection : %1$d</string>
+    <string name="records_select_all">Tout sélectionner</string>
+    <string name="records_delete_failed">La suppression a échoué. Réessayez.</string>
+    <string name="records_missing">Cette fiche n\'existe plus.</string>
+    <string name="records_item_none">Aucune fiche</string>
+    <string name="records_item_choose">Choisir des fiches</string>
+    <string name="records_filter_more">Plus de filtres</string>
+    <string name="records_filter_form_body">Affiche les fiches qui correspondent à au moins un choix dans chaque groupe utilisé. Une catégorie comprend ses sous-catégories.</string>
+    <string name="records_filter_task_types">Types de tâche</string>
+    <string name="records_filter_apply">Afficher les fiches</string>
+</resources>

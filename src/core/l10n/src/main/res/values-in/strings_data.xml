@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Buat cadangan</string>
+    <string name="data_backup_content">Cadangan berisi semua catatan, foto, dan klip audio Anda, tetapi tidak termasuk setelan.</string>
+    <string name="data_operation_running">Tugas lain masih berjalan. Tunggu sampai selesai.</string>
+    <string name="data_restore">Pulihkan dari cadangan</string>
+    <string name="data_restore_choose">Pilih file cadangan</string>
+    <string name="data_restore_wrong_password">Kata sandi salah</string>
+    <string name="data_restore_not_backup">File ini rusak atau bukan cadangan aplikasi ini.</string>
+    <string name="data_restore_newer">Cadangan ini dibuat dengan versi aplikasi yang lebih baru. Perbarui aplikasi terlebih dahulu.</string>
+    <string name="data_restore_merge">Tambahkan ke data yang ada</string>
+    <string name="data_restore_merge_text">Jika catatan ada di keduanya, versi yang terakhir diubah akan disimpan.</string>
+    <string name="data_restore_replace">Ganti data yang ada</string>
+    <string name="data_restore_replace_text">Semua data yang sekarang ada di aplikasi dihapus terlebih dahulu.</string>
+    <string name="data_restore_done">Cadangan telah dipulihkan.</string>
+    <string name="data_restore_links">Kontak yang tidak lagi tertaut ke kontak ponsel: %1$d</string>
+    <string name="data_retention_keep">Simpan catatan selama</string>
+    <string name="data_retention_forever">Selamanya</string>
+    <string name="data_retention_custom">Jumlah hari khusus</string>
+    <string name="data_retention_interval">Hapus catatan kedaluwarsa</string>
+    <string name="data_interval_daily">Setiap hari</string>
+    <string name="data_interval_weekly">Setiap minggu</string>
+    <string name="data_interval_biweekly">Setiap 2 minggu</string>
+    <string name="data_interval_monthly">Setiap bulan (30 hari)</string>
+    <string name="data_retention_tasks">Hapus tugas kedaluwarsa</string>
+    <string name="data_retention_count">Catatan yang dihapus sekarang: %1$s</string>
+    <string name="data_retention_count_tasks">Tugas yang dihapus sekarang: %1$s</string>
+    <string name="data_retention_notice">Di banyak negara, undang-undang pajak dan akuntansi mewajibkan catatan usaha disimpan selama beberapa tahun. Anda bertanggung jawab untuk mematuhinya.</string>
+    <string name="data_reminder">Pengingat cadangan</string>
+    <string name="data_reminder_off">Nonaktif</string>
+    <string name="data_reminder_text">Sudah lama tidak ada cadangan yang dibuat. Jika perangkat ini hilang atau rusak, data Anda juga akan hilang.</string>
+    <string name="data_delete_all">Hapus semua data</string>
+    <string name="data_delete_all_text">Semua data dan setelan aplikasi ini akan dihapus dari perangkat ini. File yang telah Anda simpan atau kirim tetap ada.</string>
+    <string name="data_storage_alert">Penyimpanan hampir penuh: tersisa %1$s. Dengan laju saat ini, ruang bisa segera habis. Kosongkan ruang, atau buat cadangan lalu hapus catatan lama atau persingkat “%2$s”.</string>
+    <string name="data_storage_settings">Setelan penyimpanan</string>
+    <string name="data_settings_open">Setelan data</string>
+    <string name="data_storage_close">Tutup</string>
+    <string name="data_damaged">Data aplikasi ini rusak. Tidak ada yang dihapus.</string>
+</resources>

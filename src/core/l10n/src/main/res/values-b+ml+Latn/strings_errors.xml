@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Upakarana storageu nirannu. Kurachchu idam ozhivaakki veentum shramikkuka.</string>
+    <string name="errors_save_failed">Save cheyyaanaayilla. Veentum shramikkuka.</string>
+    <string name="errors_settings_unreadable">Settings vaayikkaan kazhiyunnilla. Veentum shramikkuka.</string>
+    <string name="errors_settings_reset">Settings kedaayirunnu, reset cheythittundu. Ava parishodhikkuka.</string>
+</resources>

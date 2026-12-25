@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Innoo sthalagalilla</string>
+    <string name="locations_no_match">Nimma filterge hondaaguva sthalagalilla.</string>
+    <string name="locations_new_title">Hosa sthala</string>
+    <string name="locations_coordinates_label">Nirdeshaankagalu</string>
+    <string name="locations_coordinates_get">Nirdeshaankagalannu padeyiri</string>
+    <string name="locations_latitude">Akshaamsha</string>
+    <string name="locations_longitude">Rekhaamsha</string>
+    <string name="locations_accuracy">Nikharate</string>
+    <string name="locations_accuracy_meters">Nikharate (m)</string>
+    <string name="locations_measured">Alateya samaya</string>
+    <string name="locations_coordinates_explanation">App ee saadhanada sthaanavannu 30 secondugalavarege odi atyanta nikhara phalitaamshavannu ittukolluttade.</string>
+    <string name="locations_precise">Nikhara</string>
+    <string name="locations_approximate">Andaaju</string>
+    <string name="locations_failed">Sthaanavannu tiliyalu saadhyavaagalilla.</string>
+    <string name="locations_off">Ee saadhanadalli location off aagide.</string>
+    <string name="locations_permission_off">App ee saadhanada locationannu balasuvantilla. Neevu settingsnalli anumatisabahudu.</string>
+    <string name="locations_item_choose">Sthalagalannu aayke maadi</string>
+</resources>

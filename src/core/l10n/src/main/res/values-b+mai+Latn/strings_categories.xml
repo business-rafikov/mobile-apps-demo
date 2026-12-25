@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ekhan dhari kono shreni nahi</string>
+    <string name="categories_empty_body">Ahaank jodal shreni etay dekhaaet. Pratyek shrenik up-shreni bha\' sakait achhi.</string>
+    <string name="categories_no_match">Ahaank khojasan kono shreni nahi milal.</string>
+    <string name="categories_new_title">Nav shreni</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Kono nahi (sabhasan oopar)</string>
+    <string name="categories_parent_locked">Ehi shrenik up-shreni achhi, ten ee sabhasan oopar rahait achhi.</string>
+    <string name="categories_unsaved_body">Ehi shrenime ahaank badalaav ekhan dhari save nahi bhel achhi. Ekhan baahar gelaasan ee heraa jaaet.</string>
+    <string name="categories_save_failed">Shreni save nahi bha\' sakal. Pher prayaas karoo.</string>
+    <string name="categories_missing">Ee shreni aab nahi achhi.</string>
+    <string name="categories_delete_title">Ee shreni metaabee?</string>
+    <string name="categories_delete_body">Ekar up-shreni seho metaa jaaet. Record banal rahat; okaraasan maatr ee shreni hati jaaet. Ekaraa vaapas nahi kael jaa sakait achhi.</string>
+    <string name="categories_delete_subcategories">Up-shreni: %1$d</string>
+    <string name="categories_delete_items">Judal record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kono shreni nahi</string>
+    <string name="categories_item_choose">Shreni chunoo</string>
+</resources>

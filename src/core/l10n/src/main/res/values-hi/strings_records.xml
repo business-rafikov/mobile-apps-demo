@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अभी कोई रिकॉर्ड नहीं</string>
+    <string name="records_empty_body_add">आपके जोड़े गए रिकॉर्ड यहाँ दिखते हैं।</string>
+    <string name="records_load_failed">रिकॉर्ड लोड नहीं हो सके।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कोई भी</string>
+    <string name="records_no_match">आपकी खोज या फ़िल्टर से कोई रिकॉर्ड मेल नहीं खाता।</string>
+    <string name="records_clear_search_and_filters">खोज और फ़िल्टर हटाएँ</string>
+    <string name="records_delete_title">यह रिकॉर्ड हटाएँ?</string>
+    <string name="records_delete_body">इसकी फ़ोटो, ऑडियो क्लिप, लिंक और बिना सेव किए बदलाव भी हट जाएँगे। इसे वापस नहीं किया जा सकता।</string>
+    <string name="records_delete_photos">फ़ोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">चुने गए रिकॉर्ड हटाएँ?</string>
+    <string name="records_delete_many_body">उनकी फ़ोटो, ऑडियो क्लिप, लिंक और बिना सेव किए बदलाव भी हट जाएँगे। इसे वापस नहीं किया जा सकता।</string>
+    <string name="records_selected_count">चुने गए: %1$d</string>
+    <string name="records_select_all">सभी चुनें</string>
+    <string name="records_delete_failed">हटाया नहीं जा सका। फिर से कोशिश करें।</string>
+    <string name="records_missing">यह रिकॉर्ड अब मौजूद नहीं है।</string>
+    <string name="records_item_none">कोई रिकॉर्ड नहीं</string>
+    <string name="records_item_choose">रिकॉर्ड चुनें</string>
+    <string name="records_filter_more">और फ़िल्टर</string>
+    <string name="records_filter_form_body">आपके इस्तेमाल किए हर समूह में कम से कम एक चुनाव से मेल खाने वाले रिकॉर्ड दिखाता है। श्रेणी में उसकी उपश्रेणियाँ भी शामिल हैं।</string>
+    <string name="records_filter_task_types">कार्य के प्रकार</string>
+    <string name="records_filter_apply">रिकॉर्ड दिखाएँ</string>
+</resources>

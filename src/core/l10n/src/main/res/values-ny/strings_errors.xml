@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Malo osungira a chipangizo adzaza. Chotsani zinthu zina ndipo yesaninso.</string>
+    <string name="errors_save_failed">Kusunga kwalephera. Yesaninso.</string>
+    <string name="errors_settings_unreadable">Makonzedwe sangawerengedwe. Yesaninso.</string>
+    <string name="errors_settings_reset">Makonzedwe anawonongeka ndipo abwezeretsedwa koyambirira. Awoneni.</string>
+</resources>

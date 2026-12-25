@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Imisango</string>
+    <string name="export_file_summary">Mu bwipi</string>
+    <string name="export_file_created">Fyapangilwe</string>
+    <string name="export_count">Ifilembwa: %1$d</string>
+    <string name="export_format_xlsx">Icipepala ca mpendwa (XLSX)</string>
+    <string name="export_format_csv">Itebulo lyayanguka (CSV)</string>
+    <string name="export_format_txt">Amashiwi yakubelenga (TXT)</string>
+    <string name="export_include_photos">Bikamo ifikope</string>
+    <string name="export_include_audio">Bikamo amashiwi yaikatwa</string>
+    <string name="export_state_protected">Amafailo yalacingililwa na password.</string>
+    <string name="export_state_unprotected">Amafailo tayacingililwe. Uuli onse uukasanga ifailo kuti alibelenga, na bakampani ba mameseji nelyo email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Langa password</string>
+    <string name="export_password_hide">Fisa password</string>
+    <string name="export_password_generate">Panga password</string>
+    <string name="export_password_too_short">Bomfya ifilembo %1$d nelyo ukucilapo.</string>
+    <string name="export_password_weak">Password yanaka</string>
+    <string name="export_password_medium">Password ya pakati</string>
+    <string name="export_password_strong">Password yakosa</string>
+    <string name="export_password_guidance">Tumeni password mu nshila imbi iishili ya failo. Uukupokelela alefwaya programu iisula amafailo ya ZIP ayafisama na AES, pamo nga 7-Zip, WinRAR nelyo Keka.</string>
+    <string name="export_notice_title">Ilyo tamulafumya</string>
+    <string name="export_notice_body">• Ifailo lyafuma mu cicingililo ca iyi app.\n• Ni mwebo mwakwata umulimo pali uo ukalipokelela na ifyo mulelituma.\n• Ifya bantu ifyatumwa pali meseji nelyo email kuti fyaba mwisamba lya mafunde ya kucingilila ifyebo.</string>
+    <string name="export_notice_hide">Wilalangapo na kabili</string>
+    <string name="export_create">Panga ifailo</string>
+    <string name="export_phase_preparing">Tulepekanya…</string>
+    <string name="export_phase_records">Tulelemba ifilembwa…</string>
+    <string name="export_phase_attachments">Tulelundako ifikope na mashiwi…</string>
+    <string name="export_phase_finishing">Tulepwisha…</string>
+    <string name="export_failed">Ifailo talyapangwa. Esheni na kabili.</string>
+    <string name="export_storage_full">Incende tailingene. Fumyeniko %1$s nelyo ukucila no kwesha na kabili.</string>
+    <string name="export_ready">Ifailo lyapekanishiwa.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

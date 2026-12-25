@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ibi ìpamọ́ ẹ̀rọ ti kún. Ṣe àyè díẹ̀ kí o sì tún gbìyànjú.</string>
+    <string name="errors_save_failed">Pípamọ́ kò ṣeé ṣe. Tún gbìyànjú.</string>
+    <string name="errors_settings_unreadable">A kò lè ka ètò náà. Tún gbìyànjú.</string>
+    <string name="errors_settings_reset">Ètò náà bàjẹ́, a sì ti tún un tò. Yẹ̀ ẹ́ wò.</string>
+</resources>

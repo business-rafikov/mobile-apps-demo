@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Can aya lokasi</string>
+    <string name="locations_no_match">Teu aya lokasi anu cocog jeung saringan anjeun.</string>
+    <string name="locations_new_title">Lokasi anyar</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Candak koordinat</string>
+    <string name="locations_latitude">Garis lintang</string>
+    <string name="locations_longitude">Garis bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Waktu ngukur</string>
+    <string name="locations_coordinates_explanation">Aplikasi maca posisi alat ieu nepi ka 30 detik sarta nyimpen hasil anu pangakuratna.</string>
+    <string name="locations_precise">Akurat</string>
+    <string name="locations_approximate">Kira-kira</string>
+    <string name="locations_failed">Posisi teu bisa ditangtukeun.</string>
+    <string name="locations_off">Lokasi dipareuman dina alat ieu.</string>
+    <string name="locations_permission_off">Aplikasi teu meunang ngagunakeun lokasi alat ieu. Anjeun bisa ngidinan dina setélan.</string>
+    <string name="locations_item_choose">Pilih lokasi</string>
+</resources>

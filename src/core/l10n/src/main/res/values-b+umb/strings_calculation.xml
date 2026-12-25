@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Oku tepa la ziro</string>
+    <string name="calculation_error_overflow">Onumbulu ya velapo oku kula</string>
+    <string name="calculation_error_invalid_input">Evi vianyihiwa ka via sungulukile</string>
+    <string name="calculation_verify_results">Kũlĩhĩsa apa a tunda osimbu ku vi talavaya kupange wuviali.</string>
+</resources>

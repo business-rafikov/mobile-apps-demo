@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ابھی کوئی زمرہ نہیں</string>
+    <string name="categories_empty_body">آپ کے شامل کردہ زمرے یہاں نظر آئیں گے۔ ہر زمرے کے ذیلی زمرے ہو سکتے ہیں۔</string>
+    <string name="categories_no_match">آپ کی تلاش سے کوئی زمرہ میل نہیں کھاتا۔</string>
+    <string name="categories_new_title">نیا زمرہ</string>
+    <string name="categories_name_label">نام</string>
+    <string name="categories_parent_label">بنیادی زمرہ</string>
+    <string name="categories_parent_none">کوئی نہیں (سب سے اوپر)</string>
+    <string name="categories_parent_locked">اس زمرے کے ذیلی زمرے ہیں، اس لیے یہ سب سے اوپر رہتا ہے۔</string>
+    <string name="categories_unsaved_body">اس زمرے میں آپ کی تبدیلیاں ابھی محفوظ نہیں ہوئیں۔ ابھی باہر جانے پر یہ ضائع ہو جائیں گی۔</string>
+    <string name="categories_save_failed">زمرہ محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="categories_missing">یہ زمرہ اب موجود نہیں۔</string>
+    <string name="categories_delete_title">کیا یہ زمرہ حذف کریں؟</string>
+    <string name="categories_delete_body">اس کے ذیلی زمرے بھی حذف ہو جائیں گے۔ ریکارڈ باقی رہیں گے؛ ان سے صرف یہ زمرے ہٹ جائیں گے۔ اسے واپس نہیں کیا جا سکتا۔</string>
+    <string name="categories_delete_subcategories">ذیلی زمرے: %1$d</string>
+    <string name="categories_delete_items">منسلک ریکارڈ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">کوئی زمرہ نہیں</string>
+    <string name="categories_item_choose">زمرے منتخب کریں</string>
+</resources>

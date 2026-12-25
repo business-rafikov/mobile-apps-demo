@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Panyimpanan parangkat sudah hibak. Kosongakan wadah wan cuba pulang.</string>
+    <string name="errors_save_failed">Manyimpan kada kawa. Cuba pulang.</string>
+    <string name="errors_settings_unreadable">Pangaturan kada kawa dibaca. Cuba pulang.</string>
+    <string name="errors_settings_reset">Pangaturan rusak wan sudah diatur ulang. Pariksa pulang.</string>
+</resources>

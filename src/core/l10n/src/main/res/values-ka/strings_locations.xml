@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ჯერ ადგილები არ არის</string>
+    <string name="locations_no_match">თქვენს ფილტრს არცერთი ადგილი არ ემთხვევა.</string>
+    <string name="locations_new_title">ახალი ადგილი</string>
+    <string name="locations_coordinates_label">კოორდინატები</string>
+    <string name="locations_coordinates_get">კოორდინატების მიღება</string>
+    <string name="locations_latitude">განედი</string>
+    <string name="locations_longitude">გრძედი</string>
+    <string name="locations_accuracy">სიზუსტე</string>
+    <string name="locations_accuracy_meters">სიზუსტე (m)</string>
+    <string name="locations_measured">გაზომვის დრო</string>
+    <string name="locations_coordinates_explanation">აპი ამ მოწყობილობის მდებარეობას 30 წამამდე კითხულობს და ყველაზე ზუსტ შედეგს ინახავს.</string>
+    <string name="locations_precise">ზუსტი</string>
+    <string name="locations_approximate">მიახლოებითი</string>
+    <string name="locations_failed">მდებარეობის განსაზღვრა ვერ მოხერხდა.</string>
+    <string name="locations_off">მდებარეობა ამ მოწყობილობაზე გამორთულია.</string>
+    <string name="locations_permission_off">აპს არ შეუძლია ამ მოწყობილობის მდებარეობის გამოყენება. ნებართვის მიცემა პარამეტრებში შეგიძლიათ.</string>
+    <string name="locations_item_choose">ადგილების არჩევა</string>
+</resources>

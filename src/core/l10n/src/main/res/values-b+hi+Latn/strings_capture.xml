@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR padhna</string>
+    <string name="capture_qr_tips_body">QR aapki photo se isi device par padha jata hai. Achhe nateeje ke liye:\n• Sirf ek QR ki photo lein. Agar photo mein kai alag-alag QR hon, to koi bhi nahin padha jata.\n• Poora QR photo mein rakhein, uske charon or ka halka kinara bhi.\n• Dhyan dein ki QR saaf ho, achhi roshni mein ho, bahut chhota na ho aur saamne se liya gaya ho.\n• Chamak, silvaton aur mudi hui satahon se bachein.\nKuchh QR nahin padhe ja sakte: kharab ya bahut sajaye gaye (bade logo, kam contrast), Micro QR aur aayatakar QR jaise chhote prakar, kai jude hue codes mein bante QR, aur doosre prakar ke barcode.</string>
+    <string name="capture_barcode_tips_title">Barcode padhna</string>
+    <string name="capture_barcode_tips_body">Barcode aapki photo se isi device par padha jata hai. Achhe nateeje ke liye:\n• Sirf ek barcode ki photo lein. Agar photo mein kai alag-alag barcode hon, to koi bhi nahin padha jata.\n• Poora barcode photo mein rakhein, donon siron ke halke hisse bhi.\n• Camera seedha aur itna paas rakhein ki lines photo ki zyadatar chaudai bhar dein, aur dhyan dein ki ve saaf hon.\n• Chamak aur mudi hui satahon se bachein.\nKuchh barcode nahin padhe ja sakte: kharab, kate hue ya bahut chhote, ek ke upar ek rakhe barcode, aur QR jaise 2D codes.</string>
+    <string name="capture_action_save">Save karein</string>
+    <string name="capture_saved">Record save ho gaya</string>
+    <string name="capture_save_failed">Record save nahin ho saka. Phir se koshish karein.</string>
+    <string name="capture_unsaved_title">Bhari hui jaankari hatayein?</string>
+    <string name="capture_unsaved_body">Yeh record abhi save nahin hua hai. Abhi bahar jaane par aapki bhari hui jaankari kho jayegi.</string>
+    <string name="capture_unsaved_discard">Hatayein</string>
+    <string name="capture_unsaved_keep">Badlav jaari rakhein</string>
+    <string name="capture_draft_resume_text">%1$s ka ek bina save kiya record aapke paas hai.</string>
+    <string name="capture_draft_resume_changes_text">%1$s ke bina save kiye badlaav aapke paas hain.</string>
+    <string name="capture_draft_resume">Jaari rakhein</string>
+    <string name="capture_draft_discard">Ise hatayein</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d mein se %1$d photo</item>
+        <item quantity="other">%2$d mein se %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kam se kam %d photo jodein.</item>
+        <item quantity="other">Kam se kam %d photo jodein.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo lein</string>
+    <string name="capture_photo_choose">Photo chunein</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Pehle</string>
+    <string name="capture_attachment_later">Baad mein</string>
+    <string name="capture_attachment_remove">Hatayein</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d mein se %1$d audio clip</item>
+        <item quantity="other">%2$d mein se %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kam se kam %d audio clip jodein.</item>
+        <item quantity="other">Kam se kam %d audio clip jodein.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip zyada se zyada %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalayein</string>
+    <string name="capture_audio_stop_playback">Rokein</string>
+    <string name="capture_audio_record">Record karein</string>
+    <string name="capture_audio_choose">Audio files chunein</string>
+    <string name="capture_audio_recording">Record ho raha hai %1$s</string>
+    <string name="capture_audio_stop_recording">Rokein</string>
+    <string name="capture_media_processing">Process ho raha hai…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karne ke liye is app ko microphone ki zaroorat hai. Yeh sirf tabhi record karta hai jab aap clip record karte hain, aur clips isi device par rakhta hai.</string>
+    <string name="capture_microphone_continue">Jaari rakhein</string>
+    <string name="capture_microphone_off">Is app ke liye microphone ki anumati band hai, isliye yeh record nahin kar sakta. Aap ise app ki settings mein chalu kar sakte hain, ya iski jagah audio files jod sakte hain.</string>
+    <string name="capture_microphone_settings">Settings kholein</string>
+    <string name="capture_scan_take_picture">Photo lein</string>
+    <string name="capture_scan_choose_picture">Photo chunein</string>
+    <string name="capture_scan_not_found">Photo mein koi code nahin mila. Sujhav dekhein aur phir se koshish karein.</string>
+    <string name="capture_scan_several">Photo mein kai codes hain. Sirf ek code ki photo lein.</string>
+    <string name="capture_scan_unreadable">Yeh photo padhi nahin ja sakti.</string>
+    <string name="capture_photo_limit">Record mein pehle se hi zyada se zyada photos hain.</string>
+    <string name="capture_photo_unreadable">Yeh photo istemal nahin ki ja sakti.</string>
+    <string name="capture_audio_limit">Record mein pehle se hi zyada se zyada audio clips hain.</string>
+    <string name="capture_audio_too_long">Yeh audio clip bahut lambi hai.</string>
+    <string name="capture_audio_unreadable">Yeh audio file istemal nahin ki ja sakti.</string>
+    <string name="capture_audio_recording_failed">Recording shuru nahin ho saki. Phir se koshish karein.</string>
+    <string name="capture_audio_playback_failed">Yeh audio clip chalayi nahin ja sakti.</string>
+</resources>

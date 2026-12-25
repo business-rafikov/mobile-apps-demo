@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Mee bhaashanu enchukondi</string>
+    <string name="onboarding_continue">Konasaaginchandi</string>
+    <string name="onboarding_adult_title">Mee vayassu 18 ledaa antakante ekkuvaa?</string>
+    <string name="onboarding_adult_body">Ee app peddalaku maatrame. Dayachesi mee vayassu 18 sanvatsaraalu ledaa antakante ekkuva ani nirdhaarinchandi.</string>
+    <string name="onboarding_adult_yes">Avunu, naaku 18+ ellu</string>
+    <string name="onboarding_adult_no">Kaadu</string>
+    <string name="onboarding_not_adult_title">Peddalaku maatrame</string>
+    <string name="onboarding_not_adult_body">Ee appnu upayoginchadaaniki mee vayassu 18 ledaa antakante ekkuva undaali.</string>
+    <string name="onboarding_close_app">App moosiveyandi</string>
+    <string name="onboarding_terms_title">Nibandhanalu mariyu gopyata</string>
+    <string name="onboarding_terms_body">Dayachesi kinda unna prati patraanni terichi chadavandi. Angeekarinchu nokkadan dvaaraa meeru viniyoga nibandhanalaku angeekaristunnaaru mariyu gopyataa vidhaanaanni chadivinatlu nirdhaaristunnaaru.</string>
+    <string name="onboarding_terms_updated_title">Naveekarinchina nibandhanalu</string>
+    <string name="onboarding_terms_updated_body">Maa chattaparamaina patraalu maaraayi. Dayachesi kinda unna prati patraanni terichi chadavandi, aapai appnu upayoginchadan konasaaginchadaaniki angeekarinchu nokkandi.</string>
+    <string name="onboarding_terms_opened">Terichaaru</string>
+    <string name="onboarding_terms_not_opened">Inkaa teravaledu</string>
+    <string name="onboarding_terms_open_hint">Angeekarinchu on cheyadaaniki prati patraanni teravandi.</string>
+    <string name="onboarding_terms_accept">Angeekarinchu</string>
+    <string name="onboarding_encryption_title">Mee data mariyu encryption</string>
+    <string name="onboarding_encryption_body">Defaultgaa mee data ee parikaranlo encryption lekundaa nilva avutundi. Meeku encryption kaavaalante, sunnitamaina data namodu chese munde daanni on cheyandi: Okasaari encryption lekundaa nilva ayina datanu tarvaata parikara nilva nundi vishvasaneeyangaa tudichiveyalemu.</string>
+    <string name="onboarding_encryption_turn_on">Encryption on cheyandi</string>
+    <string name="onboarding_encryption_not_now">Ippudu kaadu</string>
+    <string name="onboarding_region_title">Desham mariyu karensee</string>
+    <string name="onboarding_region_body">Sankhyalu, tedeelu, phone nambarlu elaa kanipinchaalo mee desham nirnayistundi. Yaaploni anni mottaalaku ee karensee vaadabadutundi.</string>
+    <string name="onboarding_region_country_label">Desham ledaa praantam</string>
+    <string name="onboarding_region_currency_choose">Karenseeni enchukondi</string>
+</resources>

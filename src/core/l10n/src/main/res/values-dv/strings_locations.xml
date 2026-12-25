@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">އަދި އެއްވެސް ތަނެއް ނެތް</string>
+    <string name="locations_no_match">ތިޔަބޭފުޅާގެ ފިލްޓަރާ ގުޅޭ ތަނެއް ނެތެވެ.</string>
+    <string name="locations_new_title">އާ ތަނެއް</string>
+    <string name="locations_coordinates_label">ކޯޑިނޭޓްސް</string>
+    <string name="locations_coordinates_get">ކޯޑިނޭޓްސް ހޯދާ</string>
+    <string name="locations_latitude">އަރުޟުބަލަދު</string>
+    <string name="locations_longitude">ޠޫލުބަލަދު</string>
+    <string name="locations_accuracy">ސައްޙަކަން</string>
+    <string name="locations_accuracy_meters">ސައްޙަކަން (m)</string>
+    <string name="locations_measured">މިންކުރި ވަގުތު</string>
+    <string name="locations_coordinates_explanation">އެޕުން މި ޑިވައިސްގެ ތަން 30 ސިކުންތާއި ހަމައަށް ކިޔައި، އެންމެ ސައްޙަ ނަތީޖާ ރައްކާކުރެއެވެ.</string>
+    <string name="locations_precise">ސައްޙަ</string>
+    <string name="locations_approximate">ގާތްގަނޑަކަށް</string>
+    <string name="locations_failed">ތަން އެނގޭގޮތެއް ނުވިއެވެ.</string>
+    <string name="locations_off">މި ޑިވައިސްގައި ލޮކޭޝަން ނިއްވާފައިވެއެވެ.</string>
+    <string name="locations_permission_off">އެޕަކަށް މި ޑިވައިސްގެ ލޮކޭޝަން ބޭނުމެއް ނުކުރެވޭނެއެވެ. ސެޓިންގްސްއިން ހުއްދަ ދެއްވިދާނެއެވެ.</string>
+    <string name="locations_item_choose">ތަންތަން ޚިޔާރުކުރޭ</string>
+</resources>

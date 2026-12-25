@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Yenta sipele</string>
+    <string name="data_backup_content">Sipele sinawo onkhe emarekhodi akho, titfombe nemisindvo, kodvwa hhayi emasethingi.</string>
+    <string name="data_operation_running">Lomunye umsebenti usachubeka. Lindza uze uphele.</string>
+    <string name="data_restore">Buyisela esipeleni</string>
+    <string name="data_restore_choose">Khetsa lifayela lesipele</string>
+    <string name="data_restore_wrong_password">Iphasiwedi ayikalungi</string>
+    <string name="data_restore_not_backup">Leli fayela lonakele nobe akusiso sipele sale app.</string>
+    <string name="data_restore_newer">Lesi sipele sentiwe ngenguculo lensha ye-app. Buyeketa i-app kucala.</string>
+    <string name="data_restore_merge">Engeta kudatha lekhona</string>
+    <string name="data_restore_merge_text">Nangabe lirekhodi likuko kokubili, kugcinwa inguculo legucuke kamuva.</string>
+    <string name="data_restore_replace">Shintja idatha lekhona</string>
+    <string name="data_restore_replace_text">Yonkhe idatha lekhona nyalo ku-app iyasuswa kucala.</string>
+    <string name="data_restore_done">Sipele sibuyiselwe.</string>
+    <string name="data_restore_links">Labo uchumana nabo labangasahlanganiswanga nemuntfu wocingo: %1$d</string>
+    <string name="data_retention_keep">Gcina emarekhodi sikhatsi lesi</string>
+    <string name="data_retention_forever">Phakadze</string>
+    <string name="data_retention_custom">Linani lemalanga lolitikhetsela lona</string>
+    <string name="data_retention_interval">Susa emarekhodi laphelelwe sikhatsi</string>
+    <string name="data_interval_daily">Onkhe malanga</string>
+    <string name="data_interval_weekly">Onkhe maviki</string>
+    <string name="data_interval_biweekly">Njalo ngemaviki la-2</string>
+    <string name="data_interval_monthly">Ngenyanga (emalanga la-30)</string>
+    <string name="data_retention_tasks">Susa imisebenti lephelelwe sikhatsi</string>
+    <string name="data_retention_count">Emarekhodi latawususwa nyalo: %1$s</string>
+    <string name="data_retention_count_tasks">Imisebenti letawususwa nyalo: %1$s</string>
+    <string name="data_retention_notice">Emaveni lamanyenti, imitsetfo yemtselo neyetimali ifuna kutsi emarekhodi elibhizinisi agcinwe iminyaka leminyenti. Kungumtfwalo wakho kuyilandzela.</string>
+    <string name="data_reminder">Sikhumbuto sesipele</string>
+    <string name="data_reminder_off">Kucishiwe</string>
+    <string name="data_reminder_text">Sekunesikhatsi kute sipele lesentiwe. Nangabe lesisetjentiswa silahleka nobe sonakala, nedatha yakho itawulahleka.</string>
+    <string name="data_delete_all">Susa yonkhe idatha</string>
+    <string name="data_delete_all_text">Yonkhe idatha nemasethingi ale-app kutawususwa kulesisetjentiswa. Emafayela lowagcinile nobe lowatfumele atawusala.</string>
+    <string name="data_storage_alert">Indzawo yekugcina seyitawugcwala: kusele %1$s. Ngalesivinini, ingaphela masinyane. Khulula sikhala, nobe wente sipele ususe emarekhodi lamadzala nobe unciphise “%2$s”.</string>
+    <string name="data_storage_settings">Emasethingi endzawo yekugcina</string>
+    <string name="data_settings_open">Emasethingi edatha</string>
+    <string name="data_storage_close">Vala</string>
+    <string name="data_damaged">Idatha yale-app yonakele. Kute lokususiwe.</string>
+</resources>

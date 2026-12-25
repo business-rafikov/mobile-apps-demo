@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code علامت تجارتی ثبت‌شده DENSO WAVE INCORPORATED است.</string>
+    <string name="about_legal_terms">شرایط استفاده</string>
+    <string name="about_legal_privacy">پالیسی حریم خصوصی</string>
+    <string name="about_legal_addendum">شرایط اضافی</string>
+    <string name="about_title">دربارهٔ برنامه</string>
+    <string name="about_contacts">تماس با سازنده</string>
+    <string name="about_contacts_subject">سؤال دربارهٔ %1$s</string>
+    <string name="about_contacts_hint">پیام‌ها از طریق برنامه‌ای که انتخاب می‌کنید فرستاده می‌شود و پالیسی حریم خصوصی همان برنامه اعمال می‌شود. معلومات شخصی دیگران را نفرستید.</string>
+    <string name="about_open_failed">هیچ برنامه‌ای این را باز کرده نمی‌تواند.</string>
+    <string name="about_copy">کاپی</string>
+    <string name="about_version">نسخهٔ برنامه</string>
+    <string name="about_copyright">© %1$s %2$s. تمام حقوق محفوظ است.</string>
+    <string name="about_licences">جوازهای متن‌باز</string>
+    <string name="about_diagnostics_send">فرستادن معلومات عیب‌یابی</string>
+    <string name="about_diagnostics_clear">پاک‌کردن گزارش عیب‌یابی</string>
+    <string name="about_diagnostics_preview">دقیقاً همین فرستاده می‌شود.</string>
+    <string name="about_diagnostics_empty">گزارش خالی است.</string>
+</resources>

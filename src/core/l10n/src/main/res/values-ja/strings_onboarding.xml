@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">言語を選択</string>
+    <string name="onboarding_continue">続ける</string>
+    <string name="onboarding_adult_title">18 歳以上ですか？</string>
+    <string name="onboarding_adult_body">このアプリは成人専用です。18 歳以上であることを確認してください。</string>
+    <string name="onboarding_adult_yes">はい、18 歳以上です</string>
+    <string name="onboarding_adult_no">いいえ</string>
+    <string name="onboarding_not_adult_title">成人専用</string>
+    <string name="onboarding_not_adult_body">このアプリを使用するには 18 歳以上である必要があります。</string>
+    <string name="onboarding_close_app">アプリを閉じる</string>
+    <string name="onboarding_terms_title">規約とプライバシー</string>
+    <string name="onboarding_terms_body">以下の各文書を開いてお読みください。「同意する」をタップすると、利用規約に同意し、プライバシーポリシーを読んだことを確認したことになります。</string>
+    <string name="onboarding_terms_updated_title">規約の更新</string>
+    <string name="onboarding_terms_updated_body">法的文書が変更されました。以下の各文書を開いてお読みのうえ、アプリを引き続き使用するには「同意する」をタップしてください。</string>
+    <string name="onboarding_terms_opened">開封済み</string>
+    <string name="onboarding_terms_not_opened">未開封</string>
+    <string name="onboarding_terms_open_hint">各文書を開くと「同意する」を押せるようになります。</string>
+    <string name="onboarding_terms_accept">同意する</string>
+    <string name="onboarding_encryption_title">データと暗号化</string>
+    <string name="onboarding_encryption_body">初期設定では、データはこの端末に暗号化されずに保存されます。暗号化する場合は、機密データを入力する前にオンにしてください。一度暗号化せずに保存されたデータは、後から端末のストレージから確実に消去することはできません。</string>
+    <string name="onboarding_encryption_turn_on">暗号化をオンにする</string>
+    <string name="onboarding_encryption_not_now">後で</string>
+    <string name="onboarding_region_title">国と通貨</string>
+    <string name="onboarding_region_body">数字、日付、電話番号の表示方法は国によって決まります。通貨はアプリ内のすべての金額に使われます。</string>
+    <string name="onboarding_region_country_label">国または地域</string>
+    <string name="onboarding_region_currency_choose">通貨を選択</string>
+</resources>

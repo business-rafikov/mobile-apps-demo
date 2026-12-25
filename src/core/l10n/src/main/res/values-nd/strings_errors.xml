@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Isitoreji sedivayisi sigcwele. Khulula isikhala bese uzama futhi.</string>
+    <string name="errors_save_failed">Ukulondoloza kwehlulekile. Zama futhi.</string>
+    <string name="errors_settings_unreadable">Amasethingi kawabaleki. Zama futhi.</string>
+    <string name="errors_settings_reset">Amasethingi abonakele njalo asebuyiselwe ekuqaleni. Wahlole.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Maage</string>
+    <string name="common_busy">Kaam suroo aahe…</string>
+    <string name="common_busy_still_working">Ajoonahee kaam suroo aahe. Yaalaa thodaa vel laagoo shakato.</string>
+    <string name="common_action_ok">Theek aahe</string>
+    <string name="common_action_cancel">Radd karaa</string>
+    <string name="common_search_label">Shodhaa</string>
+    <string name="common_search_nothing_found">Kaaheehee saapadale naahee</string>
+    <string name="common_action_retry">Punhaa prayatn karaa</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Naveen joda</string>
+    <string name="common_action_delete">Hatavaa</string>
+    <string name="common_action_done">Jhaale</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd hot aahe…</string>
+    <string name="common_progress_cancel_title">Aataa thaambavaayache?</string>
+    <string name="common_progress_cancel_body">Aataaparyant kelele kaam taakoon dile jaaeel.</string>
+    <string name="common_progress_cancel_confirm">Thaambavaa</string>
+    <string name="common_progress_cancel_keep">Suroo thevaa</string>
+</resources>

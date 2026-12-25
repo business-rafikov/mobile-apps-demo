@@ -1,0 +1,21 @@
+# Overrides on top of detekt's default configuration (buildUponDefaultConfig = true).
+# Fix findings rather than suppressing them (architecture.md → Coding conventions).
+
+naming:
+  FunctionNaming:
+    # Composables are PascalCase by convention.
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+
+complexity:
+  LongParameterList:
+    # Composables take many hoisted-state parameters.
+    ignoreAnnotated: ['Composable']
+
+style:
+  MagicNumber:
+    # Theme colour and typography tokens are literal by nature.
+    excludes: ['**/core/ui/theme/**', '**/test/**', '**/androidTest/**']
+  UnusedPrivateFunction:
+    ignoreAnnotated: ['Preview']

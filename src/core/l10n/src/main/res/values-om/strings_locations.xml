@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ammallee bakki hin jiru</string>
+    <string name="locations_no_match">Bakki calaltuu kee waliin wal simu hin jiru.</string>
+    <string name="locations_new_title">Bakka haaraa</string>
+    <string name="locations_coordinates_label">Koordineetota</string>
+    <string name="locations_coordinates_get">Koordineetota fudhadhu</string>
+    <string name="locations_latitude">Laatitiyuudii</string>
+    <string name="locations_longitude">Loonjitiyuudii</string>
+    <string name="locations_accuracy">Qulqullina</string>
+    <string name="locations_accuracy_meters">Qulqullina (m)</string>
+    <string name="locations_measured">Yeroo safaramee</string>
+    <string name="locations_coordinates_explanation">Appichi bakka meeshaan kun jiru hanga sekondii 30tti dubbisee bu\'aa sirrii ta\'e olkaa\'a.</string>
+    <string name="locations_precise">Sirrii</string>
+    <string name="locations_approximate">Tilmaama</string>
+    <string name="locations_failed">Bakki beekamuu hin dandeenye.</string>
+    <string name="locations_off">Meeshaa kana irratti bakki cufameera.</string>
+    <string name="locations_permission_off">Appichi bakka meeshaa kanaa fayyadamuu hin danda\'u. Qindaa\'ina keessatti eeyyamuu dandeessa.</string>
+    <string name="locations_item_choose">Bakkeewwan fili</string>
+</resources>

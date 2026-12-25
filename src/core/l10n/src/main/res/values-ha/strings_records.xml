@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Babu rikodi tukuna</string>
+    <string name="records_empty_body_add">Rikodin da ka ƙara za su bayyana a nan.</string>
+    <string name="records_load_failed">Ba a iya loda rikodi ba.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Jeri: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kowane</string>
+    <string name="records_no_match">Babu rikodin da ya dace da bincikenka ko matatun.</string>
+    <string name="records_clear_search_and_filters">Share bincike da matatu</string>
+    <string name="records_delete_title">A share wannan rikodin?</string>
+    <string name="records_delete_body">Za a share hotunansa, sautukansa, haɗe-haɗensa da canje-canjen da ba a ajiye ba ma. Ba za a iya mayar da wannan ba.</string>
+    <string name="records_delete_photos">Hotuna: %1$d</string>
+    <string name="records_delete_clips">Sautuka: %1$d</string>
+    <string name="records_delete_many_title">A share rikodin da aka zaɓa?</string>
+    <string name="records_delete_many_body">Za a share hotunansu, sautukansu, haɗe-haɗensu da canje-canjen da ba a ajiye ba ma. Ba za a iya mayar da wannan ba.</string>
+    <string name="records_selected_count">An zaɓa: %1$d</string>
+    <string name="records_select_all">Zaɓi duka</string>
+    <string name="records_delete_failed">Ba a iya sharewa ba. Sake gwadawa.</string>
+    <string name="records_missing">Wannan rikodin ba ya nan kuma.</string>
+    <string name="records_item_none">Babu rikodi</string>
+    <string name="records_item_choose">Zaɓi rikodi</string>
+    <string name="records_filter_more">Ƙarin tacewa</string>
+    <string name="records_filter_form_body">Yana nuna rikodin da suka dace da aƙalla zaɓi ɗaya a kowane rukuni da ka yi amfani da shi. Nau\'i ya haɗa da ƙananan nau\'o\'insa.</string>
+    <string name="records_filter_task_types">Nau\'o\'in aiki</string>
+    <string name="records_filter_apply">Nuna rikodi</string>
+</resources>

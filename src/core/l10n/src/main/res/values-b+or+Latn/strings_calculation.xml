@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Shunya dwaaraa bhaag</string>
+    <string name="calculation_error_overflow">Sankhyaa bahut bada</string>
+    <string name="calculation_error_invalid_input">Bhul tathya</string>
+    <string name="calculation_verify_results">Sarkaaree byabahaara purbaru phalaaphala jaancha karantu.</string>
+</resources>

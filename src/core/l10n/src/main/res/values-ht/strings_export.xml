@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fòma</string>
+    <string name="export_file_summary">Rezime</string>
+    <string name="export_file_created">Kreye</string>
+    <string name="export_count">Anrejistreman: %1$d</string>
+    <string name="export_format_xlsx">Fèy kalkil (XLSX)</string>
+    <string name="export_format_csv">Tablo senp (CSV)</string>
+    <string name="export_format_txt">Tèks fasil pou li (TXT)</string>
+    <string name="export_include_photos">Mete foto yo</string>
+    <string name="export_include_audio">Mete klip odyo yo</string>
+    <string name="export_state_protected">Fichye yo ap pwoteje ak yon modpas.</string>
+    <string name="export_state_unprotected">Fichye yo pa p pwoteje. Nenpòt moun ki jwenn fichye a ka li l, menm sèvis mesaj oswa imèl la.</string>
+    <string name="export_password_label">Modpas</string>
+    <string name="export_password_show">Montre modpas</string>
+    <string name="export_password_hide">Kache modpas</string>
+    <string name="export_password_generate">Kreye modpas</string>
+    <string name="export_password_too_short">Sèvi ak omwen %1$d karaktè.</string>
+    <string name="export_password_weak">Modpas fèb</string>
+    <string name="export_password_medium">Modpas mwayen</string>
+    <string name="export_password_strong">Modpas solid</string>
+    <string name="export_password_guidance">Voye modpas la nan yon lòt chemen ki pa menm ak fichye a. Moun k ap resevwa a bezwen yon pwogram ki louvri fichye ZIP chifre ak AES, tankou 7-Zip, WinRAR oswa Keka.</string>
+    <string name="export_notice_title">Anvan ou ekspòte</string>
+    <string name="export_notice_body">• Fichye a soti nan pwoteksyon aplikasyon sa a.\n• Se ou ki responsab moun ki resevwa l ak fason ou voye l.\n• Done pèsonèl ou voye pa mesaj oswa imèl ka tonbe anba lwa sou pwoteksyon done.</string>
+    <string name="export_notice_hide">Pa montre ankò</string>
+    <string name="export_create">Kreye fichye</string>
+    <string name="export_phase_preparing">Ap prepare…</string>
+    <string name="export_phase_records">Ap ekri anrejistreman yo…</string>
+    <string name="export_phase_attachments">Ap ajoute foto ak klip odyo…</string>
+    <string name="export_phase_finishing">Ap fini…</string>
+    <string name="export_failed">Nou pa t ka kreye fichye a. Eseye ankò.</string>
+    <string name="export_storage_full">Pa gen ase espas. Libere omwen %1$s epi eseye ankò.</string>
+    <string name="export_ready">Fichye a pare.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Morao</string>
+    <string name="common_busy">E a sebetsa…</string>
+    <string name="common_busy_still_working">E sa ntse e sebetsa. Sena se ka nka nako e nyenyane.</string>
+    <string name="common_action_ok">Ho lokile</string>
+    <string name="common_action_cancel">Hlakola</string>
+    <string name="common_search_label">Batla</string>
+    <string name="common_search_nothing_found">Ha ho letho le fumanweng</string>
+    <string name="common_action_retry">Leka hape</string>
+    <string name="common_action_home">Lehae</string>
+    <string name="common_action_filter">Sefa</string>
+    <string name="common_action_add_new">Kenya e ntjha</string>
+    <string name="common_action_delete">Hlakola</string>
+    <string name="common_action_done">Ho phethilwe</string>
+    <string name="common_action_export">Ntsha</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">E a hlakola…</string>
+    <string name="common_progress_cancel_title">E emiswe hona jwale?</string>
+    <string name="common_progress_cancel_body">Se entsweng ho fihlela jwale se tla lahlwa.</string>
+    <string name="common_progress_cancel_confirm">Emisa</string>
+    <string name="common_progress_cancel_keep">Tswela pele</string>
+</resources>

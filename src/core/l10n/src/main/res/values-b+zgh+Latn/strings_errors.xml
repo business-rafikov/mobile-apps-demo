@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Aḥraz n wallal yeččur. Sali kra n tallunt syin ɛreḍ tikkelt nniḍen.</string>
+    <string name="errors_save_failed">Aḥṭṭu ur yuddi. Ɛreḍ tikkelt nniḍen.</string>
+    <string name="errors_settings_unreadable">Iɣewwaren ur zmiren ad ttuɣren. Ɛreḍ tikkelt nniḍen.</string>
+    <string name="errors_settings_reset">Iɣewwaren xesren, ttuskren daɣ. Ssiqqel sersen.</string>
+</resources>

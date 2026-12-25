@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Divizon pa zéru</string>
+    <string name="calculation_error_overflow">Númeru grandi dimás</string>
+    <string name="calculation_error_invalid_input">Dadu inválidu</string>
+    <string name="calculation_verify_results">Verifika rezultadus antis di uzu ofisial.</string>
+</resources>

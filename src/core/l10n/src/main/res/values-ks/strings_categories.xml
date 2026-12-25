@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">وُنہِ چھُ نہٕ کانٛہہ زمرہٕ</string>
+    <string name="categories_empty_body">یِم زمرٕ تۄہہِ شامِل کٔرِو، تِم یِن یتیٚ نظر۔ پرٛتھ اکِس زمرس ہیٚکہِ ذیلی زمرٕ آسِتھ۔</string>
+    <string name="categories_no_match">تُہٕنٛزِ تلاشہِ سٕتۍ چھُ نہٕ کانٛہہ زمرہٕ مِلان۔</string>
+    <string name="categories_new_title">نوٚو زمرہٕ</string>
+    <string name="categories_name_label">ناو</string>
+    <string name="categories_parent_label">بوٚڈ زمرہٕ</string>
+    <string name="categories_parent_none">کانٛہہ نہٕ (ووتھمُت درجہٕ)</string>
+    <string name="categories_parent_locked">یتھ زمرس چھِ ذیلی زمرٕ، امہِ کِنۍ چھُ یہِ ووتھمِس درجس پیٚٹھ روزان۔</string>
+    <string name="categories_unsaved_body">یتھ زمرس منٛز تُہٕنٛز تبدیلی چھِ نہٕ وُنہِ محفوظ۔ اگر تۄہہِ وۄنۍ نیبر نیرِو، تِم گژھن رٲوِتھ۔</string>
+    <string name="categories_save_failed">زمرہٕ ہیوٚک نہٕ محفوظ سپدِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="categories_missing">یہِ زمرہٕ چھُ نہٕ وُنہِ موجود۔</string>
+    <string name="categories_delete_title">یہِ زمرہٕ مِٹاوُن؟</string>
+    <string name="categories_delete_body">اَمِچ ذیلی زمرٕ تِہ مِٹَن۔ ریکارڈ روزَن؛ تِمَن گژھن صِرف یِم زمرٕ رٲوِتھ۔ یہِ ہیٚکہِ نہٕ واپس سپدِتھ۔</string>
+    <string name="categories_delete_subcategories">ذیلی زمرٕ: %1$d</string>
+    <string name="categories_delete_items">جوڑمٕتۍ ریکارڈ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">کانٛہہ زمرہٕ نہٕ</string>
+    <string name="categories_item_choose">زمرٕ ژارِو</string>
+</resources>

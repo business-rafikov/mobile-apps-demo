@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nsoniki mosi ve ntete</string>
+    <string name="records_empty_body_add">Ba nsoniki yina nge kotisaka ta monika awa.</string>
+    <string name="records_load_failed">Ba nsoniki kunatamaka ve.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ndonga: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Konso</string>
+    <string name="records_no_match">Nsoniki mosi ve ke wakana ti nsosa na nge to ba filtre.</string>
+    <string name="records_clear_search_and_filters">Kombola nsosa mpi ba filtre</string>
+    <string name="records_delete_title">Kombola nsoniki yai?</string>
+    <string name="records_delete_body">Bifwani na yo, bandinga na yo, bangwizani na yo mpi bansoba yina bumbamaka ve ta kombolama mpi. Yai lenda vutuka ve.</string>
+    <string name="records_delete_photos">Bifwani: %1$d</string>
+    <string name="records_delete_clips">Bandinga: %1$d</string>
+    <string name="records_delete_many_title">Kombola nsoniki yina nge sobolaka?</string>
+    <string name="records_delete_many_body">Bifwani na yo, bandinga na yo, bangwizani na yo mpi bansoba yina bumbamaka ve ta kombolama mpi. Yai lenda vutuka ve.</string>
+    <string name="records_selected_count">Me sobolama: %1$d</string>
+    <string name="records_select_all">Sobola yonso</string>
+    <string name="records_delete_failed">Kukombola mesalama ve. Meka diaka.</string>
+    <string name="records_missing">Nsoniki yai kele diaka ve.</string>
+    <string name="records_item_none">Bansoniki ve</string>
+    <string name="records_item_choose">Sobola bansoniki</string>
+    <string name="records_filter_more">Bafiltre ya nkaka</string>
+    <string name="records_filter_form_body">Yo kesonga bansoniki yina me wakana ti ata kima mosi ya nge me sobola na konso kimvuka yina nge kesadila. Kategori kevandaka ti bakategori na yandi ya fioti.</string>
+    <string name="records_filter_task_types">Mitindu ya bisalu</string>
+    <string name="records_filter_apply">Songa bansoniki</string>
+</resources>

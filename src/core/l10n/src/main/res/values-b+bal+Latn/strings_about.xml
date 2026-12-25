@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code, DENSO WAVE INCORPORATED e registered trademark int.</string>
+    <string name="about_legal_terms">Karmarz e shart</string>
+    <string name="about_legal_privacy">Razdari e policy</string>
+    <string name="about_legal_addendum">Gesheen shart</string>
+    <string name="about_title">App e baarawa</string>
+    <string name="about_contacts">Jorh kanok e raabeta</string>
+    <string name="about_contacts_subject">%1$s e baarawa sawaal</string>
+    <string name="about_contacts_hint">Paigaam hama app e waseela dem deyag bant ke shoma gechen kanit, o hama app e privacy policy kaar kant. Dega mardomani zaati data dem madeyit.</string>
+    <string name="about_open_failed">Hech app eshia pach kot na kant.</string>
+    <string name="about_copy">Copy bikanit</string>
+    <string name="about_version">App e version</string>
+    <string name="about_copyright">© %1$s %2$s. Drosten hakk mahfuz ant.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics dem bedeyit</string>
+    <string name="about_diagnostics_clear">Diagnostics log paak bikanit</string>
+    <string name="about_diagnostics_preview">Bas hame dem deyag bit.</string>
+    <string name="about_diagnostics_empty">Log haalig int.</string>
+</resources>

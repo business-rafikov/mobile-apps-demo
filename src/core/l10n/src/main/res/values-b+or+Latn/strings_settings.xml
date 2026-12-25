@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Sadharana</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App ra bhasa</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Anchala format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Halka</string>
+    <string name="settings_theme_dark">Gadha</string>
+    <string name="settings_currency_change">Purbaru bhara jaithiba rashira sankhya samana rahe, kebala nua mudrare dekhajae.</string>
+    <string name="settings_icon_style">Icon shaili</string>
+    <string name="settings_icon_multicolored">Bahurangi</string>
+    <string name="settings_icon_black_white">Kala o dhala</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV bibhajaka</string>
+    <string name="settings_delimiter_region">Anchala anusare</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Raptani bhasa</string>
+    <string name="settings_same_as_app">App bhali</string>
+    <string name="settings_export_region">Raptani anchala format</string>
+    <string name="settings_export_machine">Computer pain (ISO)</string>
+    <string name="settings_export_value_keys">Mulya code samila karantu</string>
+    <string name="settings_export_recipient">Default email prapaka</string>
+    <string name="settings_export_subject">Email bisaya</string>
+    <string name="settings_export_notice">Raptani purbaru gopaniyata suchana dekhantu</string>
+    <string name="settings_search_accents">Khojare accent ku anadekha kare</string>
+</resources>

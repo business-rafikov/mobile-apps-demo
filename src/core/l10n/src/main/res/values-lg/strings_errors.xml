@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ekifo eky\'okuterekamu ku kyuma kijjudde. Ggyamu ebimu oddemu ogezeeko.</string>
+    <string name="errors_save_failed">Okutereka tekusobodde. Ddamu ogezeeko.</string>
+    <string name="errors_settings_unreadable">Enteekateeka tezisobola kusomebwa. Ddamu ogezeeko.</string>
+    <string name="errors_settings_reset">Enteekateeka zaayonooneka era zizziddwawo buto. Zikebere.</string>
+</resources>

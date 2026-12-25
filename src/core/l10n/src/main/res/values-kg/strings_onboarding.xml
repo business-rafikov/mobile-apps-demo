@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pona ndinga na nge</string>
+    <string name="onboarding_continue">Landa</string>
+    <string name="onboarding_adult_title">Nge kele ti bamvula 18 to kuluta?</string>
+    <string name="onboarding_adult_body">Application yai kele kaka sambu na bambuta. Beto ke lomba nge ndima nde nge kele ti bamvula 18 to kuluta.</string>
+    <string name="onboarding_adult_yes">Ee, mono kele ti bamvula 18 to kuluta</string>
+    <string name="onboarding_adult_no">Ve</string>
+    <string name="onboarding_not_adult_title">Kaka sambu na bambuta</string>
+    <string name="onboarding_not_adult_body">Nge fwete vanda ti bamvula 18 to kuluta sambu na kusadila application yai.</string>
+    <string name="onboarding_close_app">Kanga application</string>
+    <string name="onboarding_terms_title">Bansiku mpi kinsweki</string>
+    <string name="onboarding_terms_body">Beto ke lomba nge kangula mpi tanga mukanda mosi-mosi na nsi. Kana nge me fina Ndima, nge ke ndima Bansiku ya kusadila mpi nge ke ndimisa nde nge me tanga Nsiku ya mambu ya kinsweki.</string>
+    <string name="onboarding_terms_updated_title">Bansiku ya mpa</string>
+    <string name="onboarding_terms_updated_body">Ba mukanda na beto ya nsiku me soba. Beto ke lomba nge kangula mpi tanga mukanda mosi-mosi na nsi, ebuna fina Ndima sambu na kulanda kusadila application.</string>
+    <string name="onboarding_terms_opened">Bo me kangula</string>
+    <string name="onboarding_terms_not_opened">Bo me kangula ntete ve</string>
+    <string name="onboarding_terms_open_hint">Kangula mukanda mosi-mosi sambu Ndima kusala.</string>
+    <string name="onboarding_terms_accept">Ndima</string>
+    <string name="onboarding_encryption_title">Ba nsangu na nge mpi kukanga na nsweki</string>
+    <string name="onboarding_encryption_body">Na kisika ya ntete, ba nsangu na nge ke bumbanaka kukonda kukanga na nsweki na kisadilu yai. Kana nge ke zola kukanga na nsweki, kangula yo ntete ya kukotisa ba nsangu ya mfunu: ba nsangu yina bo bumbisaka kukonda kukanga na nsweki lenda katuka ve mbote na kisika ya kubumbisa ya kisadilu na nima.</string>
+    <string name="onboarding_encryption_turn_on">Kangula kukanga na nsweki</string>
+    <string name="onboarding_encryption_not_now">Ntangu yai ve</string>
+    <string name="onboarding_region_title">Insi mpi mbongo</string>
+    <string name="onboarding_region_body">Insi na nge ke songa mutindu ba ntalu, bilumbu mpi banimero ya telefone ke monana. Mbongo ke sadilaka yo sambu na mbongo yonso na aplikasio.</string>
+    <string name="onboarding_region_country_label">Insi to ndambu</string>
+    <string name="onboarding_region_currency_choose">Pona mbongo</string>
+</resources>

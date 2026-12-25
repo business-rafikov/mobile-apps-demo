@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aur…</string>
+    <string name="sharing_target_save">Device pai sahejau</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Judi file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">I file badi hai (%1$s). Bahut email seva 20 MB se bada attachment naahin let.</string>
+    <string name="sharing_app_missing">I app naahin khuli paava. Doosar chunau.</string>
+    <string name="sharing_file_expired">File ab naahin hai. Phir se banaavau.</string>
+    <string name="sharing_saved">File saheji gai</string>
+    <string name="sharing_save_failed">File naahin saheji jaai saki. Phir se koshish karau.</string>
+    <string name="sharing_history_title">Export aur share file</string>
+    <string name="sharing_history_empty">Abahin kaunau file naahin</string>
+    <string name="sharing_history_note">File pahunchi ki naahin, ee soochi naahin dekhaavat.</string>
+    <string name="sharing_history_other_app">Doosar app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

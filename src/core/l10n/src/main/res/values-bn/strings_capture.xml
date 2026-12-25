@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR পড়া</string>
+    <string name="capture_qr_tips_body">QR আপনার ছবি থেকে এই ডিভাইসেই পড়া হয়। ভালো ফলাফলের জন্য:\n• শুধু একটি QR-এর ছবি তুলুন। ছবিতে একাধিক ভিন্ন QR থাকলে কোনোটিই পড়া হয় না।\n• চারপাশের হালকা কিনারাসহ পুরো QR ছবিতে রাখুন।\n• নিশ্চিত করুন যে QR স্পষ্ট, ভালো আলোতে, খুব ছোট নয় এবং সামনে থেকে তোলা।\n• চকচকে প্রতিফলন, ভাঁজ ও বাঁকা পৃষ্ঠ এড়িয়ে চলুন।\nকিছু QR পড়া যায় না: নষ্ট বা খুব সাজানো (বড় লোগো, কম কনট্রাস্ট), Micro QR ও আয়তাকার QR-এর মতো ছোট ধরন, একাধিক যুক্ত কোডে ভাগ করা QR এবং অন্যান্য ধরনের বারকোড।</string>
+    <string name="capture_barcode_tips_title">বারকোড পড়া</string>
+    <string name="capture_barcode_tips_body">বারকোড আপনার ছবি থেকে এই ডিভাইসেই পড়া হয়। ভালো ফলাফলের জন্য:\n• শুধু একটি বারকোডের ছবি তুলুন। ছবিতে একাধিক ভিন্ন বারকোড থাকলে কোনোটিই পড়া হয় না।\n• দুই প্রান্তের হালকা ফাঁকাসহ পুরো বারকোড ছবিতে রাখুন।\n• ক্যামেরা সোজা এবং এত কাছে ধরুন যাতে রেখাগুলো ছবির প্রস্থের বেশিরভাগ জুড়ে থাকে, আর সেগুলো স্পষ্ট কিনা নিশ্চিত করুন।\n• চকচকে প্রতিফলন ও বাঁকা পৃষ্ঠ এড়িয়ে চলুন।\nকিছু বারকোড পড়া যায় না: নষ্ট, কাটা বা খুব ছোট, একটির ওপর আরেকটি সাজানো বারকোড এবং QR-এর মতো 2D কোড।</string>
+    <string name="capture_action_save">সংরক্ষণ করুন</string>
+    <string name="capture_saved">রেকর্ড সংরক্ষিত হয়েছে</string>
+    <string name="capture_save_failed">রেকর্ড সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="capture_unsaved_title">দেওয়া তথ্য বাদ দেবেন?</string>
+    <string name="capture_unsaved_body">এই রেকর্ড এখনো সংরক্ষিত হয়নি। এখন বেরিয়ে গেলে আপনার দেওয়া তথ্য হারিয়ে যাবে।</string>
+    <string name="capture_unsaved_discard">বাদ দিন</string>
+    <string name="capture_unsaved_keep">সম্পাদনা চালিয়ে যান</string>
+    <string name="capture_draft_resume_text">%1$s তারিখের একটি অসংরক্ষিত রেকর্ড আপনার আছে।</string>
+    <string name="capture_draft_resume_changes_text">%1$s তারিখের অসংরক্ষিত পরিবর্তন আপনার আছে।</string>
+    <string name="capture_draft_resume">চালিয়ে যান</string>
+    <string name="capture_draft_discard">এটি মুছুন</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d টির মধ্যে %1$d টি ছবি</item>
+        <item quantity="other">%2$d টির মধ্যে %1$d টি ছবি</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">অন্তত %d টি ছবি যোগ করুন।</item>
+        <item quantity="other">অন্তত %d টি ছবি যোগ করুন।</item>
+    </plurals>
+    <string name="capture_photo_take">ছবি তুলুন</string>
+    <string name="capture_photo_choose">ছবি বেছে নিন</string>
+    <string name="capture_photo_description">ছবি %1$d</string>
+    <string name="capture_attachment_earlier">আগে</string>
+    <string name="capture_attachment_later">পরে</string>
+    <string name="capture_attachment_remove">সরান</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d টির মধ্যে %1$d টি অডিও ক্লিপ</item>
+        <item quantity="other">%2$d টির মধ্যে %1$d টি অডিও ক্লিপ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">অন্তত %d টি অডিও ক্লিপ যোগ করুন।</item>
+        <item quantity="other">অন্তত %d টি অডিও ক্লিপ যোগ করুন।</item>
+    </plurals>
+    <string name="capture_audio_max_duration">প্রতি ক্লিপ সর্বোচ্চ %1$s</string>
+    <string name="capture_audio_clip">ক্লিপ %1$d, %2$s</string>
+    <string name="capture_audio_play">চালান</string>
+    <string name="capture_audio_stop_playback">থামান</string>
+    <string name="capture_audio_record">রেকর্ড করুন</string>
+    <string name="capture_audio_choose">অডিও ফাইল বেছে নিন</string>
+    <string name="capture_audio_recording">রেকর্ড হচ্ছে %1$s</string>
+    <string name="capture_audio_stop_recording">থামান</string>
+    <string name="capture_media_processing">প্রক্রিয়া চলছে…</string>
+    <string name="capture_microphone_title">মাইক্রোফোন</string>
+    <string name="capture_microphone_explanation">অডিও ক্লিপ রেকর্ড করতে এই অ্যাপের মাইক্রোফোন দরকার। আপনি ক্লিপ রেকর্ড করার সময়ই এটি রেকর্ড করে, আর ক্লিপগুলো এই ডিভাইসেই রাখে।</string>
+    <string name="capture_microphone_continue">চালিয়ে যান</string>
+    <string name="capture_microphone_off">এই অ্যাপের জন্য মাইক্রোফোনের অনুমতি বন্ধ, তাই এটি রেকর্ড করতে পারে না। আপনি অ্যাপের সেটিংসে এটি চালু করতে পারেন, অথবা এর বদলে অডিও ফাইল যোগ করতে পারেন।</string>
+    <string name="capture_microphone_settings">সেটিংস খুলুন</string>
+    <string name="capture_scan_take_picture">ছবি তুলুন</string>
+    <string name="capture_scan_choose_picture">ছবি বেছে নিন</string>
+    <string name="capture_scan_not_found">ছবিতে কোনো কোড পাওয়া যায়নি। পরামর্শগুলো দেখে আবার চেষ্টা করুন।</string>
+    <string name="capture_scan_several">ছবিতে একাধিক কোড আছে। শুধু একটি কোডের ছবি তুলুন।</string>
+    <string name="capture_scan_unreadable">এই ছবিটি পড়া যায় না।</string>
+    <string name="capture_photo_limit">রেকর্ডে ইতিমধ্যে সর্বোচ্চ সংখ্যক ছবি আছে।</string>
+    <string name="capture_photo_unreadable">এই ছবিটি ব্যবহার করা যায় না।</string>
+    <string name="capture_audio_limit">রেকর্ডে ইতিমধ্যে সর্বোচ্চ সংখ্যক অডিও ক্লিপ আছে।</string>
+    <string name="capture_audio_too_long">এই অডিও ক্লিপটি খুব লম্বা।</string>
+    <string name="capture_audio_unreadable">এই অডিও ফাইলটি ব্যবহার করা যায় না।</string>
+    <string name="capture_audio_recording_failed">রেকর্ডিং শুরু করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="capture_audio_playback_failed">এই অডিও ক্লিপটি চালানো যায় না।</string>
+</resources>

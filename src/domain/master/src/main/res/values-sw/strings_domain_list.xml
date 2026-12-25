@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Mpya kwanza</string>
+    <string name="domain_list_sort_oldest">Za zamani kwanza</string>
+    <string name="domain_list_sort_title">Kichwa A–Z</string>
+</resources>

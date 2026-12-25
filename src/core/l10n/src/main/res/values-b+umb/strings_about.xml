@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ocimbaliliso coloneni cisonehiwa ca DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Olocipango viokulikuata</string>
+    <string name="about_legal_privacy">Ocipango cohueli</string>
+    <string name="about_legal_addendum">Olocipango vikuavo</string>
+    <string name="about_title">Catiamẽla ku app</string>
+    <string name="about_contacts">Okuvangula lu wa linga app</string>
+    <string name="about_contacts_subject">Epulilo liatiamẽla ku %1$s</string>
+    <string name="about_contacts_hint">Olosapi vi tumiwa lo app wa nõla, kuenda ovihandeleko viaye vi kuata upange. Ku ka tume olosapi via omanu vakuavo.</string>
+    <string name="about_open_failed">Ka kuli app yi tẽla oku yikula eci.</string>
+    <string name="about_copy">Kopiala</string>
+    <string name="about_version">Versão yo app</string>
+    <string name="about_copyright">© %1$s %2$s. Omoko yosi ya sekiwa.</string>
+    <string name="about_licences">Olicença vio open-source</string>
+    <string name="about_diagnostics_send">Tuma diagnóstico</string>
+    <string name="about_diagnostics_clear">Sukula olog yo diagnóstico</string>
+    <string name="about_diagnostics_preview">Eci muẽle ci ka tumiwa.</string>
+    <string name="about_diagnostics_empty">Olog ka yi kuete cimue.</string>
+</resources>

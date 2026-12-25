@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Դեռ վայրեր չկան</string>
+    <string name="locations_no_match">Ձեր զտիչին համապատասխանող վայր չկա։</string>
+    <string name="locations_new_title">Նոր վայր</string>
+    <string name="locations_coordinates_label">Կոորդինատներ</string>
+    <string name="locations_coordinates_get">Ստանալ կոորդինատները</string>
+    <string name="locations_latitude">Լայնություն</string>
+    <string name="locations_longitude">Երկայնություն</string>
+    <string name="locations_accuracy">Ճշգրտություն</string>
+    <string name="locations_accuracy_meters">Ճշգրտություն (m)</string>
+    <string name="locations_measured">Չափման ժամանակը</string>
+    <string name="locations_coordinates_explanation">Հավելվածը մինչև 30 վայրկյան կարդում է այս սարքի դիրքը և պահում ամենաճշգրիտ արդյունքը։</string>
+    <string name="locations_precise">Ճշգրիտ</string>
+    <string name="locations_approximate">Մոտավոր</string>
+    <string name="locations_failed">Դիրքը հնարավոր չեղավ որոշել։</string>
+    <string name="locations_off">Տեղադրությունն այս սարքում անջատված է։</string>
+    <string name="locations_permission_off">Հավելվածը չի կարող օգտագործել այս սարքի տեղադրությունը։ Կարող եք թույլատրել կարգավորումներում։</string>
+    <string name="locations_item_choose">Ընտրել վայրեր</string>
+</resources>

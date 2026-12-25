@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">isiZulu</string>
+    <string name="languages_group_africa_european">I-Afrika – izilimi zaseYurophu</string>
+    <string name="languages_group_europe">IYurophu</string>
+    <string name="languages_group_africa_indigenous">I-Afrika – izilimi zomdabu</string>
+    <string name="languages_group_central_asia">I-Asia Ephakathi</string>
+    <string name="languages_group_east_asia">I-Asia Esempumalanga</string>
+    <string name="languages_group_south_asia">I-India, iPakistan namazwe angomakhelwane</string>
+    <string name="languages_group_latin_america">ILatin America</string>
+    <string name="languages_group_middle_east">IMpumalanga Ephakathi</string>
+    <string name="languages_group_southeast_asia">I-Asia Eseningizimu-mpumalanga</string>
+    <string name="languages_country_section">Izilimi zase-%1$s</string>
+    <string name="languages_country_section_unknown">Izilimi eziphakanyisiwe</string>
+</resources>

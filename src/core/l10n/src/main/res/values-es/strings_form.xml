@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">No es un número de teléfono válido. Corríjalo, o elija su país y quite los dígitos sobrantes.</string>
+    <string name="form_phone_country_choose">Elegir país</string>
+    <string name="form_phone_country_title">País del número</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Usados recientemente</string>
+    <string name="form_phone_country_all">Todos los países y regiones</string>
+    <string name="form_error_required">Obligatorio</string>
+    <string name="form_error_not_a_number">Ingrese un número.</string>
+    <string name="form_error_ambiguous_number">Este número no está claro. Use %1$s para los decimales y no use separadores de miles.</string>
+    <string name="form_error_format">El formato no es válido.</string>
+    <string name="form_error_below_min">Debe ser al menos %1$s.</string>
+    <string name="form_error_above_max">Debe ser como máximo %1$s.</string>
+    <string name="form_error_phone_characters">Use solo dígitos, +, espacios, guiones y paréntesis.</string>
+    <string name="form_error_email">Ingrese un correo electrónico como nombre@ejemplo.com.</string>
+    <string name="form_error_no_currency">No hay ninguna moneda configurada. Elija una en Ajustes.</string>
+    <string name="form_error_scan">Este código no se puede usar. Léalo de nuevo.</string>
+    <string name="form_error_value">Este valor no se puede usar. Ingréselo de nuevo.</string>
+    <string name="form_error_messenger_no_phone">Este servicio no busca personas por número de teléfono. Ingrese el nombre de usuario.</string>
+    <string name="form_error_messenger_username">Este nombre de usuario o ID no es válido para este servicio.</string>
+    <string name="form_error_messenger_link">Este enlace no es un enlace de perfil de este servicio.</string>
+    <string name="form_error_messenger_workspace">Ingrese el nombre del espacio de trabajo de su dirección (nombre.slack.com).</string>
+    <string name="form_error_messenger_name">Ingrese el nombre de la mensajería (hasta 50 caracteres).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ingrese al menos %d carácter.</item>
+        <item quantity="many">Ingrese al menos %d caracteres.</item>
+        <item quantity="other">Ingrese al menos %d caracteres.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Use como máximo %d carácter.</item>
+        <item quantity="many">Use como máximo %d caracteres.</item>
+        <item quantity="other">Use como máximo %d caracteres.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Use como máximo %d decimal.</item>
+        <item quantity="many">Use como máximo %d decimales.</item>
+        <item quantity="other">Use como máximo %d decimales.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Seleccione al menos %d opción.</item>
+        <item quantity="many">Seleccione al menos %d opciones.</item>
+        <item quantity="other">Seleccione al menos %d opciones.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Seleccione como máximo %d opción.</item>
+        <item quantity="many">Seleccione como máximo %d opciones.</item>
+        <item quantity="other">Seleccione como máximo %d opciones.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Sin definir</string>
+    <string name="form_boolean_yes">Sí</string>
+    <string name="form_boolean_no">No</string>
+    <string name="form_action_clear">Borrar</string>
+    <string name="form_time_title">Elegir la hora</string>
+    <string name="form_currency_title">Moneda</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Número de teléfono</string>
+    <string name="form_messenger_kind_username">Nombre de usuario</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mensajería</string>
+    <string name="form_messenger_workspace_label">Espacio de trabajo</string>
+    <string name="form_messenger_member_id_label">ID de miembro</string>
+    <string name="form_scan_none">Nada leído todavía</string>
+    <string name="form_scan_read">Leer desde una foto</string>
+    <string name="form_scan_read_again">Leer de nuevo</string>
+    <string name="form_scan_format">Formato: %1$s</string>
+    <string name="form_photos_label">Fotos</string>
+    <string name="form_clips_label">Clips de audio</string>
+</resources>

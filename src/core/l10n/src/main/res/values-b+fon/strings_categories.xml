@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Akpáxwé ɖě ko ɖè ǎ</string>
+    <string name="categories_empty_body">Akpáxwé e a na sɔ́ gɔ́ lɛ é na byɔ́ fí. Akpáxwé ɖokpo ɖokpo sixu ɖó akpáxwé kpɛví lɛ.</string>
+    <string name="categories_no_match">Akpáxwé ɖě ɖò nǔ e a ba é jí ǎ.</string>
+    <string name="categories_new_title">Akpáxwé yɔyɔ</string>
+    <string name="categories_name_label">Nyikɔ</string>
+    <string name="categories_parent_label">Akpáxwé daxó</string>
+    <string name="categories_parent_none">Ðě ǎ (ɖò aga)</string>
+    <string name="categories_parent_locked">Akpáxwé élɔ́ ɖó akpáxwé kpɛví lɛ, enɛ wu é na nɔ aga.</string>
+    <string name="categories_unsaved_body">Nǔ ɖiɖɔ̀ e a bló ɖò akpáxwé élɔ́ mɛ lɛ é è ko hɛn ǎ. Enyi a tɔ́n din ɔ, ye na bú.</string>
+    <string name="categories_save_failed">È sixu hɛn akpáxwé ɔ ǎ. Lɛ́ vɔ́ tetɛ́n.</string>
+    <string name="categories_missing">Akpáxwé élɔ́ ɖè ǎ sɔ́.</string>
+    <string name="categories_delete_title">A ná sú akpáxwé élɔ́ à?</string>
+    <string name="categories_delete_body">È ná sú akpáxwé kpɛví tɔn lɛ lɔ. Nǔ wiwlán lɛ na nɔ te; ye na bú akpáxwé élɔ́ lɛ kɛɖɛ. È sixu lɛ́ kɔ ɖò enɛ jí ǎ.</string>
+    <string name="categories_delete_subcategories">Akpáxwé kpɛví lɛ: %1$d</string>
+    <string name="categories_delete_items">Nǔ wiwlán e è kplá lɛ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Akpáxwé ɖě ǎ</string>
+    <string name="categories_item_choose">Sɔ́ akpáxwé lɛ</string>
+</resources>

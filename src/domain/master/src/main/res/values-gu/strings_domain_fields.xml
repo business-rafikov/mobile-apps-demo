@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">શીર્ષક</string>
+    <string name="domain_fields_description_label">વર્ણન</string>
+    <string name="domain_fields_rate_label">દર</string>
+    <string name="domain_fields_enabled_label">ચાલુ</string>
+    <string name="domain_fields_phone_label">ફોન</string>
+    <string name="domain_fields_photos_label">ફોટા</string>
+    <string name="domain_fields_voice_notes_label">વૉઇસ નોંધ</string>
+    <string name="domain_fields_reference_qr_label">સંદર્ભ QR</string>
+    <string name="domain_fields_barcode_label">બારકોડ</string>
+</resources>

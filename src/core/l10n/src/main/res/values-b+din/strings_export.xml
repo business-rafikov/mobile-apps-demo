@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Kë cï cuut</string>
+    <string name="export_file_created">Cäk</string>
+    <string name="export_count">Gɔ̈t: %1$d</string>
+    <string name="export_format_xlsx">Athör akuën (XLSX)</string>
+    <string name="export_format_csv">Tabul puɔlic (CSV)</string>
+    <string name="export_format_txt">Wël kueen (TXT)</string>
+    <string name="export_include_photos">Mat thurɛɛt thïn</string>
+    <string name="export_include_audio">Mat rööl thïn</string>
+    <string name="export_state_protected">Athöör abï gël kek password.</string>
+    <string name="export_state_unprotected">Athöör aacïï bï gël. Raan ëbɛ̈n yök athör alëu bï kueen, ku nɛ̈k kɔc ke atuɔ̈c wɛ̈l aya, ka email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Nyuɔɔth password</string>
+    <string name="export_password_hide">Thiaan password</string>
+    <string name="export_password_generate">Cak password</string>
+    <string name="export_password_too_short">Luɔɔi kek akeer %1$d ka wär.</string>
+    <string name="export_password_weak">Password kɔ̈c</string>
+    <string name="export_password_medium">Password cil</string>
+    <string name="export_password_strong">Password ril</string>
+    <string name="export_password_guidance">Tuɔc password kueer däŋ, acie kueer athör. Raan bï yök akɔɔr program lëu bï athöör ZIP cï thiaan kek AES ŋaany, cïmën 7-Zip, WinRAR ka Keka.</string>
+    <string name="export_notice_title">Ke këc kaŋ bɛ̈ɛ̈i bei</string>
+    <string name="export_notice_body">• Athör abɔ̈ bei tɛ̈n gël app kënë.\n• Yïn mʉk raan bï yök ku kueer tuuc yïn ye.\n• Wël raan cï tuɔ̈c kek atuɔ̈c wɛ̈l ka email aalëu bïk tɔ̈u löŋ gël wɛ̈l yic.</string>
+    <string name="export_notice_hide">Duk bɛ nyuɔɔth</string>
+    <string name="export_create">Cak athör</string>
+    <string name="export_phase_preparing">Aguiir…</string>
+    <string name="export_phase_records">Agät gɔ̈t…</string>
+    <string name="export_phase_attachments">Amat thurɛɛt ku rööl…</string>
+    <string name="export_phase_finishing">Athöl…</string>
+    <string name="export_failed">Athör acïï lëu bï cak. Them ëtëmec.</string>
+    <string name="export_storage_full">Tɛ̈ de muk akoor. Nyaai %1$s ka wär ku them ëtëmec.</string>
+    <string name="export_ready">Athör acï guiir.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Сохтани нусхаи эҳтиётӣ</string>
+    <string name="data_backup_content">Нусхаи эҳтиётӣ ҳамаи сабтҳо, аксҳо ва аудиоклипҳои шуморо дар бар мегирад, вале танзимотро не.</string>
+    <string name="data_operation_running">Вазифаи дигар ҳоло иҷро мешавад. То анҷоми он интизор шавед.</string>
+    <string name="data_restore">Барқарорсозӣ аз нусхаи эҳтиётӣ</string>
+    <string name="data_restore_choose">Интихоби файли нусхаи эҳтиётӣ</string>
+    <string name="data_restore_wrong_password">Пароли нодуруст</string>
+    <string name="data_restore_not_backup">Ин файл вайрон аст ё нусхаи эҳтиётии ин барнома нест.</string>
+    <string name="data_restore_newer">Ин нусхаи эҳтиётӣ бо версияи навтари барнома сохта шудааст. Аввал барномаро навсозӣ кунед.</string>
+    <string name="data_restore_merge">Илова ба маълумоти мавҷуда</string>
+    <string name="data_restore_merge_text">Агар сабт дар ҳарду бошад, версияи охирин тағйирёфта нигоҳ дошта мешавад.</string>
+    <string name="data_restore_replace">Иваз кардани маълумоти мавҷуда</string>
+    <string name="data_restore_replace_text">Аввал ҳамаи маълумоте, ки ҳоло дар барнома ҳаст, нест карда мешавад.</string>
+    <string name="data_restore_done">Нусхаи эҳтиётӣ барқарор шуд.</string>
+    <string name="data_restore_links">Тамосҳое, ки дигар ба тамоси телефон пайваст нестанд: %1$d</string>
+    <string name="data_retention_keep">Муҳлати нигоҳдории сабтҳо</string>
+    <string name="data_retention_forever">Ҳамеша</string>
+    <string name="data_retention_custom">Шумораи рӯзҳои дилхоҳ</string>
+    <string name="data_retention_interval">Нест кардани сабтҳои кӯҳнашуда</string>
+    <string name="data_interval_daily">Ҳар рӯз</string>
+    <string name="data_interval_weekly">Ҳар ҳафта</string>
+    <string name="data_interval_biweekly">Ҳар 2 ҳафта</string>
+    <string name="data_interval_monthly">Ҳар моҳ (30 рӯз)</string>
+    <string name="data_retention_tasks">Нест кардани вазифаҳои кӯҳнашуда</string>
+    <string name="data_retention_count">Сабтҳое, ки ҳоло нест мешаванд: %1$s</string>
+    <string name="data_retention_count_tasks">Вазифаҳое, ки ҳоло нест мешаванд: %1$s</string>
+    <string name="data_retention_notice">Дар бисёр кишварҳо қонунҳои андоз ва муҳосибӣ талаб мекунанд, ки сабтҳои тиҷоратӣ чанд сол нигоҳ дошта шаванд. Масъулияти риояи онҳо бар дӯши Шумост.</string>
+    <string name="data_reminder">Ёдраскунии нусхаи эҳтиётӣ</string>
+    <string name="data_reminder_off">Хомӯш</string>
+    <string name="data_reminder_text">Муддатест, ки нусхаи эҳтиётӣ сохта нашудааст. Агар ин дастгоҳ гум ё вайрон шавад, маълумоти Шумо низ гум мешавад.</string>
+    <string name="data_delete_all">Нест кардани ҳамаи маълумот</string>
+    <string name="data_delete_all_text">Ҳамаи маълумот ва танзимоти ин барнома аз ин дастгоҳ нест карда мешавад. Файлҳое, ки Шумо нигоҳ доштаед ё фиристодаед, мемонанд.</string>
+    <string name="data_storage_alert">Хотира қариб пур аст: %1$s холӣ. Бо ин суръат он метавонад ба зудӣ тамом шавад. Ҷой холӣ кунед ё нусхаи эҳтиётӣ созед ва сабтҳои кӯҳнаро нест кунед ё «%2$s»-ро кӯтоҳ кунед.</string>
+    <string name="data_storage_settings">Танзимоти хотира</string>
+    <string name="data_settings_open">Танзимоти маълумот</string>
+    <string name="data_storage_close">Пӯшидан</string>
+    <string name="data_damaged">Маълумоти ин барнома вайрон шудааст. Ҳеҷ чиз нест карда нашудааст.</string>
+</resources>

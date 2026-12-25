@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Alaa nokkuuje tawo</string>
+    <string name="locations_no_match">Alaa nokku nannduɗo e ko yiylo-ɗaa ko.</string>
+    <string name="locations_new_title">Nokku keso</string>
+    <string name="locations_coordinates_label">Koordineeji</string>
+    <string name="locations_coordinates_get">Heɓ koordineeji</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Goonga</string>
+    <string name="locations_accuracy_meters">Goonga (m)</string>
+    <string name="locations_measured">Waktu ɓetgol</string>
+    <string name="locations_coordinates_explanation">Jaaɓnirgal ngal janngat nokku kaɓirgal ngal haa leƴƴannde 30, ngal mooftat ko ɓuri goongaade.</string>
+    <string name="locations_precise">Goongaaɗum</string>
+    <string name="locations_approximate">Ko ɓadii</string>
+    <string name="locations_failed">Nokku oo waawaa anndeede.</string>
+    <string name="locations_off">Nokku ina uddii e kaɓirgal ngal.</string>
+    <string name="locations_permission_off">Jaaɓnirgal ngal waawaa huutoraade nokku kaɓirgal ngal. Aɗa waawi yamirde e teelte.</string>
+    <string name="locations_item_choose">Suɓo nokkuuje</string>
+</resources>

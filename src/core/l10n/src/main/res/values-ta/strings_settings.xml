@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">பொது</string>
+    <string name="settings_section_data">தரவு</string>
+    <string name="settings_language">ஆப்ஸ் மொழி</string>
+    <string name="settings_system_default">கணினி இயல்புநிலை</string>
+    <string name="settings_region">வட்டார வடிவம்</string>
+    <string name="settings_theme">தீம்</string>
+    <string name="settings_theme_light">வெளிர்</string>
+    <string name="settings_theme_dark">அடர்</string>
+    <string name="settings_currency_change">ஏற்கனவே உள்ளிட்ட தொகைகளின் எண்கள் மாறாது, புதிய நாணயத்தில் மட்டும் காட்டப்படும்.</string>
+    <string name="settings_icon_style">ஐகான் பாணி</string>
+    <string name="settings_icon_multicolored">பல வண்ணம்</string>
+    <string name="settings_icon_black_white">கருப்பு வெள்ளை</string>
+    <string name="settings_export_format">இயல்பு வடிவம்</string>
+    <string name="settings_export_delimiter">CSV பிரிப்பான்</string>
+    <string name="settings_delimiter_region">வட்டாரத்தின்படி</string>
+    <string name="settings_delimiter_comma">காற்புள்ளி (,)</string>
+    <string name="settings_delimiter_semicolon">அரைப்புள்ளி (;)</string>
+    <string name="settings_delimiter_tab">டேப்</string>
+    <string name="settings_export_language">ஏற்றுமதி மொழி</string>
+    <string name="settings_same_as_app">ஆப்ஸ் போலவே</string>
+    <string name="settings_export_region">ஏற்றுமதி வட்டார வடிவம்</string>
+    <string name="settings_export_machine">கணினிகளுக்கு (ISO)</string>
+    <string name="settings_export_value_keys">மதிப்புக் குறியீடுகளைச் சேர்</string>
+    <string name="settings_export_recipient">இயல்பு மின்னஞ்சல் பெறுநர்</string>
+    <string name="settings_export_subject">மின்னஞ்சல் பொருள்</string>
+    <string name="settings_export_notice">ஏற்றுமதிக்கு முன் தனியுரிமை அறிவிப்பைக் காட்டு</string>
+    <string name="settings_search_accents">தேடல் ஒலிக்குறிகளைப் புறக்கணிக்கும்</string>
+</resources>

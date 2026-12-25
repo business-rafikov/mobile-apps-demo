@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">ନୂଆ ଆଗରେ</string>
+    <string name="domain_list_sort_oldest">ପୁରୁଣା ଆଗରେ</string>
+    <string name="domain_list_sort_title">ଶୀର୍ଷକ ଅ–କ୍ଷ</string>
+</resources>

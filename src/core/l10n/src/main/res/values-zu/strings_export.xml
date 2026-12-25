@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ifomethi</string>
+    <string name="export_file_summary">Isifinyezo</string>
+    <string name="export_file_created">Kwenziwe</string>
+    <string name="export_count">Amarekhodi: %1$d</string>
+    <string name="export_format_xlsx">Ispredishithi (XLSX)</string>
+    <string name="export_format_csv">Ithebula elilula (CSV)</string>
+    <string name="export_format_txt">Umbhalo ofundekayo (TXT)</string>
+    <string name="export_include_photos">Faka izithombe</string>
+    <string name="export_include_audio">Faka iziqeshana zomsindo</string>
+    <string name="export_state_protected">Amafayela azovikelwa ngephasiwedi.</string>
+    <string name="export_state_unprotected">Amafayela ngeke avikelwe. Noma ubani othola ifayela angalifunda, kuhlanganise nesevisi yemilayezo noma ye-imeyili.</string>
+    <string name="export_password_label">Iphasiwedi</string>
+    <string name="export_password_show">Bonisa iphasiwedi</string>
+    <string name="export_password_hide">Fihla iphasiwedi</string>
+    <string name="export_password_generate">Yakha iphasiwedi</string>
+    <string name="export_password_too_short">Sebenzisa okungenani izinhlamvu ezingu-%1$d.</string>
+    <string name="export_password_weak">Iphasiwedi ebuthakathaka</string>
+    <string name="export_password_medium">Iphasiwedi emaphakathi</string>
+    <string name="export_password_strong">Iphasiwedi eqinile</string>
+    <string name="export_password_guidance">Thumela iphasiwedi ngenye indlela ehlukile kweyefayela. Umamukeli udinga uhlelo oluvula amafayela e-ZIP abethelwe nge-AES, njenge-7-Zip, WinRAR noma iKeka.</string>
+    <string name="export_notice_title">Ngaphambi kokukhipha</string>
+    <string name="export_notice_body">• Ifayela liyaphuma ekuvikelweni kwale app.\n• Nguwe onesibopho sokuthi ubani olitholayo nokuthi ulithumela kanjani.\n• Idatha yomuntu siqu ethunyelwa nge-app yemilayezo noma nge-imeyili ingaba ngaphansi komthetho wokuvikelwa kwedatha.</string>
+    <string name="export_notice_hide">Ungaphinde ubonise</string>
+    <string name="export_create">Yakha ifayela</string>
+    <string name="export_phase_preparing">Iyalungiselela…</string>
+    <string name="export_phase_records">Ibhala amarekhodi…</string>
+    <string name="export_phase_attachments">Yengeza izithombe nomsindo…</string>
+    <string name="export_phase_finishing">Iyaphothula…</string>
+    <string name="export_failed">Ifayela alikwazanga ukwakhiwa. Zama futhi.</string>
+    <string name="export_storage_full">Isikhala asanele. Khulula okungenani u-%1$s bese uzama futhi.</string>
+    <string name="export_ready">Ifayela selilungile.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

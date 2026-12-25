@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Dilo</string>
+    <string name="home_section_tasks">Mešomo</string>
+    <string name="home_section_contacts">Dikgokagano</string>
+    <string name="home_section_groups">Dihlopha</string>
+    <string name="home_section_categories">Mehuta</string>
+    <string name="home_section_locations">Mafelo</string>
+    <string name="home_section_settings">Dipeakanyo</string>
+    <string name="home_action_new_item">Selo se seswa</string>
+</resources>

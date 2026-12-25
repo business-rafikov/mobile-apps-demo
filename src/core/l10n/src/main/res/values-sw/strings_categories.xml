@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Bado hakuna kategoria</string>
+    <string name="categories_empty_body">Kategoria unazoongeza zitaonekana hapa. Kila kategoria inaweza kuwa na kategoria ndogo.</string>
+    <string name="categories_no_match">Hakuna kategoria inayolingana na utafutaji wako.</string>
+    <string name="categories_new_title">Kategoria mpya</string>
+    <string name="categories_name_label">Jina</string>
+    <string name="categories_parent_label">Kategoria kuu</string>
+    <string name="categories_parent_none">Hakuna (ngazi ya juu)</string>
+    <string name="categories_parent_locked">Kategoria hii ina kategoria ndogo, kwa hivyo inabaki kwenye ngazi ya juu.</string>
+    <string name="categories_unsaved_body">Mabadiliko yako kwenye kategoria hii bado hayajahifadhiwa. Ukiondoka sasa, yatapotea.</string>
+    <string name="categories_save_failed">Imeshindwa kuhifadhi kategoria. Jaribu tena.</string>
+    <string name="categories_missing">Kategoria hii haipo tena.</string>
+    <string name="categories_delete_title">Ungependa kufuta kategoria hii?</string>
+    <string name="categories_delete_body">Kategoria zake ndogo pia zitafutwa. Rekodi zitabaki; zitapoteza kategoria hizi tu. Hili haliwezi kutenduliwa.</string>
+    <string name="categories_delete_subcategories">Kategoria ndogo: %1$d</string>
+    <string name="categories_delete_items">Rekodi zilizounganishwa: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Hakuna kategoria</string>
+    <string name="categories_item_choose">Chagua kategoria</string>
+</resources>

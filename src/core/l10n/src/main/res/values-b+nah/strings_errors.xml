@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Itlapialoyan aparato tentoc. Xicchiquahua achi tlalli ihuan occeppa xicchihua.</string>
+    <string name="errors_save_failed">Amo hueli omopix. Occeppa xicchihua.</string>
+    <string name="errors_settings_unreadable">Amo hueli mopohua in ajustes. Occeppa xicchihua.</string>
+    <string name="errors_settings_reset">In ajustes omihtlacoh ihuan oc ceppa omotlalih. Xiquimitta.</string>
+</resources>

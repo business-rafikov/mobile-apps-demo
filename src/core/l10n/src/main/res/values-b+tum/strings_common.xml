@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kumanyuma</string>
+    <string name="common_busy">Kugwira ntchito…</string>
+    <string name="common_busy_still_working">Tichali kugwira ntchito. Ichi chingatora nyengo.</string>
+    <string name="common_action_ok">Chabwino</string>
+    <string name="common_action_cancel">Lekani</string>
+    <string name="common_search_label">Penjani</string>
+    <string name="common_search_nothing_found">Palije icho chasangika</string>
+    <string name="common_action_retry">Yezganiso</string>
+    <string name="common_action_home">Kunyumba</string>
+    <string name="common_action_filter">Sefa</string>
+    <string name="common_action_add_new">Sazgiraponi chiphya</string>
+    <string name="common_action_delete">Fumiskani</string>
+    <string name="common_action_done">Kwamara</string>
+    <string name="common_action_export">Fumyani</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kuleka…</string>
+    <string name="common_progress_cancel_title">Muleke sono?</string>
+    <string name="common_progress_cancel_body">Ivyo vyachitika mpaka sono vitayikenge.</string>
+    <string name="common_progress_cancel_confirm">Lekani</string>
+    <string name="common_progress_cancel_keep">Lutilizgani</string>
+</resources>

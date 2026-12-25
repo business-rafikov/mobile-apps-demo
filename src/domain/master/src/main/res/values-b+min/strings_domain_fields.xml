@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Judua</string>
+    <string name="domain_fields_description_label">Katarangan</string>
+    <string name="domain_fields_rate_label">Tarif</string>
+    <string name="domain_fields_enabled_label">Aktif</string>
+    <string name="domain_fields_phone_label">Telepon</string>
+    <string name="domain_fields_photos_label">Foto</string>
+    <string name="domain_fields_voice_notes_label">Catatan suaro</string>
+    <string name="domain_fields_reference_qr_label">QR rujuakan</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

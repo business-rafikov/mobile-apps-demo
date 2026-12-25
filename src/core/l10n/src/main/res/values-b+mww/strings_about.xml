@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code yog ib lub cim lag luam uas DENSO WAVE INCORPORATED tau sau npe.</string>
+    <string name="about_legal_terms">Cov Cai Siv</string>
+    <string name="about_legal_privacy">Txoj Cai Tswj Ntiag Tug</string>
+    <string name="about_legal_addendum">Cov cai ntxiv</string>
+    <string name="about_title">Txog lub app</string>
+    <string name="about_contacts">Tiv tauj tus tsim app</string>
+    <string name="about_contacts_subject">Lus nug txog %1$s</string>
+    <string name="about_contacts_hint">Cov lus raug xa los ntawm lub app koj xaiv, thiab lub app ntawd txoj cai tswjfwm tus kheej yuav siv. Tsis txhob xa lwm tus neeg cov ntaub ntawv tus kheej.</string>
+    <string name="about_open_failed">Tsis muaj app qhib tau qhov no.</string>
+    <string name="about_copy">Luam</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Tuav txhua txoj cai.</string>
+    <string name="about_licences">Daim ntawv tso cai open-source</string>
+    <string name="about_diagnostics_send">Xa diagnostics</string>
+    <string name="about_diagnostics_clear">Rho diagnostics log</string>
+    <string name="about_diagnostics_preview">Qhov no yog qhov yuav raug xa tiag tiag.</string>
+    <string name="about_diagnostics_empty">Lub log khoob.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ayamo onca tlaltzintli</string>
+    <string name="locations_no_match">Amo onca tlaltzintli tlen quinamiqui motlatemoliz.</string>
+    <string name="locations_new_title">Yancuic tlaltzintli</string>
+    <string name="locations_coordinates_label">Coordenadas</string>
+    <string name="locations_coordinates_get">Xicana coordenadas</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Melahuac</string>
+    <string name="locations_accuracy_meters">Melahuac (m)</string>
+    <string name="locations_measured">Cahuitl tamachihualiztli</string>
+    <string name="locations_coordinates_explanation">App quitta canin ca inin tepoztli ixquichca 30 segundos huan quipiya tlen achi melahuac.</string>
+    <string name="locations_precise">Melahuac</string>
+    <string name="locations_approximate">Achi melahuac</string>
+    <string name="locations_failed">Amo huelitic momati canin.</string>
+    <string name="locations_off">Ubicación tzauctoc ipan inin tepoztli.</string>
+    <string name="locations_permission_off">App amo hueli quitequiuhtia canin ca inin tepoztli. Hueliz ticcahuiliz ipan configuración.</string>
+    <string name="locations_item_choose">Xiquinpepena tlaltzintli</string>
+</resources>

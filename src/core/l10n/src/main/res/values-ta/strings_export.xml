@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">வடிவம்</string>
+    <string name="export_file_summary">சுருக்கம்</string>
+    <string name="export_file_created">உருவாக்கியது</string>
+    <string name="export_count">பதிவுகள்: %1$d</string>
+    <string name="export_format_xlsx">விரிதாள் (XLSX)</string>
+    <string name="export_format_csv">எளிய அட்டவணை (CSV)</string>
+    <string name="export_format_txt">படிக்கக்கூடிய உரை (TXT)</string>
+    <string name="export_include_photos">புகைப்படங்களைச் சேர்</string>
+    <string name="export_include_audio">ஆடியோ கிளிப்புகளைச் சேர்</string>
+    <string name="export_state_protected">கோப்புகள் கடவுச்சொல்லால் பாதுகாக்கப்படும்.</string>
+    <string name="export_state_unprotected">கோப்புகள் பாதுகாக்கப்படாது. கோப்பைப் பெறும் எவரும், செய்தி அல்லது மின்னஞ்சல் சேவை உட்பட, அதைப் படிக்கலாம்.</string>
+    <string name="export_password_label">கடவுச்சொல்</string>
+    <string name="export_password_show">கடவுச்சொல்லைக் காட்டு</string>
+    <string name="export_password_hide">கடவுச்சொல்லை மறை</string>
+    <string name="export_password_generate">கடவுச்சொல்லை உருவாக்கு</string>
+    <string name="export_password_too_short">குறைந்தது %1$d எழுத்துகள் தேவை.</string>
+    <string name="export_password_weak">பலவீனமான கடவுச்சொல்</string>
+    <string name="export_password_medium">நடுத்தர கடவுச்சொல்</string>
+    <string name="export_password_strong">வலுவான கடவுச்சொல்</string>
+    <string name="export_password_guidance">கடவுச்சொல்லைக் கோப்பை விட வேறு வழியில் அனுப்புங்கள். பெறுநருக்கு 7-Zip, WinRAR அல்லது Keka போன்ற, AES குறியாக்கம் செய்த ZIP கோப்புகளைத் திறக்கும் நிரல் தேவை.</string>
+    <string name="export_notice_title">ஏற்றுமதிக்கு முன்</string>
+    <string name="export_notice_body">• கோப்பு இந்தச் செயலியின் பாதுகாப்பை விட்டு வெளியேறுகிறது.\n• அதை யார் பெறுகிறார், எப்படி அனுப்புகிறீர்கள் என்பதற்கு நீங்களே பொறுப்பு.\n• மெசஞ்சர் அல்லது மின்னஞ்சல் மூலம் அனுப்பும் தனிப்பட்ட தரவு, தரவுப் பாதுகாப்புச் சட்டத்திற்கு உட்படலாம்.</string>
+    <string name="export_notice_hide">மீண்டும் காட்டாதே</string>
+    <string name="export_create">கோப்பை உருவாக்கு</string>
+    <string name="export_phase_preparing">தயாராகிறது…</string>
+    <string name="export_phase_records">பதிவுகள் எழுதப்படுகின்றன…</string>
+    <string name="export_phase_attachments">புகைப்படங்களும் ஆடியோவும் சேர்க்கப்படுகின்றன…</string>
+    <string name="export_phase_finishing">முடிவடைகிறது…</string>
+    <string name="export_failed">கோப்பை உருவாக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="export_storage_full">போதிய இடம் இல்லை. குறைந்தது %1$s காலிசெய்து மீண்டும் முயலுங்கள்.</string>
+    <string name="export_ready">கோப்பு தயார்.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

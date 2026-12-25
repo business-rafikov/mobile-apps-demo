@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umum</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Basa aplikasi</string>
+    <string name="settings_system_default">Gawan sistem</string>
+    <string name="settings_region">Format wilayah</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Padhang</string>
+    <string name="settings_theme_dark">Peteng</string>
+    <string name="settings_currency_change">Jumlah sing wis dilebokake angkane tetep, mung ditampilake nganggo mata uang anyar.</string>
+    <string name="settings_icon_style">Gaya ikon</string>
+    <string name="settings_icon_multicolored">Maneka warna</string>
+    <string name="settings_icon_black_white">Ireng putih</string>
+    <string name="settings_export_format">Format gawan</string>
+    <string name="settings_export_delimiter">Pamisah CSV</string>
+    <string name="settings_delimiter_region">Miturut wilayah</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Titik koma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Basa ekspor</string>
+    <string name="settings_same_as_app">Padha karo aplikasi</string>
+    <string name="settings_export_region">Format wilayah ekspor</string>
+    <string name="settings_export_machine">Kanggo komputer (ISO)</string>
+    <string name="settings_export_value_keys">Lebokake kode nilai</string>
+    <string name="settings_export_recipient">Panampa email gawan</string>
+    <string name="settings_export_subject">Subjek email</string>
+    <string name="settings_export_notice">Tuduhake wara-wara privasi sadurunge ekspor</string>
+    <string name="settings_search_accents">Panggolekan nglirwakake aksen</string>
+</resources>

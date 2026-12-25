@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Itens</string>
+    <string name="home_section_tasks">Tarefas</string>
+    <string name="home_section_contacts">Kontatus</string>
+    <string name="home_section_groups">Grupus</string>
+    <string name="home_section_categories">Katiguria</string>
+    <string name="home_section_locations">Lokal</string>
+    <string name="home_section_settings">Konfigurason</string>
+    <string name="home_action_new_item">Novu item</string>
+</resources>

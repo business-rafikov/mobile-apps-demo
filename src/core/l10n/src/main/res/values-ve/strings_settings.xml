@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Zwothe</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Luambo lwa app</string>
+    <string name="settings_system_default">Zwa sisiṱeme</string>
+    <string name="settings_region">Tshivhumbeo tsha dzingu</string>
+    <string name="settings_theme">Thero</string>
+    <string name="settings_theme_light">Tshedza</string>
+    <string name="settings_theme_dark">Swiswi</string>
+    <string name="settings_currency_change">Masheleni o no dzheniswaho a dzula e nomboro dzi fanaho, a sumbedzwa fhedzi nga tshelede ntswa.</string>
+    <string name="settings_icon_style">Tshitaela tsha aikhono</string>
+    <string name="settings_icon_multicolored">Mivhala minzhi</string>
+    <string name="settings_icon_black_white">Ntswu na tshena</string>
+    <string name="settings_export_format">Tshivhumbeo tsha ḓoweleaho</string>
+    <string name="settings_export_delimiter">Tshifhambanyi tsha CSV</string>
+    <string name="settings_delimiter_region">U ya nga dzingu</string>
+    <string name="settings_delimiter_comma">Khoma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikholoni (;)</string>
+    <string name="settings_delimiter_tab">Thebe</string>
+    <string name="settings_export_language">Luambo lwa u bvisela nnḓa</string>
+    <string name="settings_same_as_app">U fana na app</string>
+    <string name="settings_export_region">Tshivhumbeo tsha dzingu tsha u bvisa</string>
+    <string name="settings_export_machine">Zwa khomphiyutha (ISO)</string>
+    <string name="settings_export_value_keys">Katelani khoudu dza ndeme</string>
+    <string name="settings_export_recipient">Muṱanganedzi wa imeili wa ḓoweleaho</string>
+    <string name="settings_export_subject">Ṱhoho ya imeili</string>
+    <string name="settings_export_notice">Sumbedzani nḓivhadzo ya tshidzumbe phanḓa ha u bvisa</string>
+    <string name="settings_search_accents">U ṱoḓa a hu sedzi maswayo a mubvumo</string>
+</resources>

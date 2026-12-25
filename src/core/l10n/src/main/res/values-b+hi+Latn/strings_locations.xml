@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Abhi koi sthaan nahin</string>
+    <string name="locations_no_match">Aapke filter se koi sthaan mel nahin khaata.</string>
+    <string name="locations_new_title">Naya sthaan</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank lein</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Sateekta</string>
+    <string name="locations_accuracy_meters">Sateekta (m)</string>
+    <string name="locations_measured">Maapne ka samay</string>
+    <string name="locations_coordinates_explanation">App is device ki jagah 30 second tak padhta hai aur sabse sateek nateeja rakhta hai.</string>
+    <string name="locations_precise">Sateek</string>
+    <string name="locations_approximate">Lagbhag</string>
+    <string name="locations_failed">Jagah ka pata nahin chal saka.</string>
+    <string name="locations_off">Is device par location band hai.</string>
+    <string name="locations_permission_off">App is device ki location ka istemaal nahin kar sakta. Aap settings mein anumati de sakte hain.</string>
+    <string name="locations_item_choose">Sthaan chunein</string>
+</resources>

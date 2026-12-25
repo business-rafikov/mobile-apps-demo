@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Tewali biwandiiko</string>
+    <string name="records_empty_body_add">Ebiwandiiko by\'oyongeddeko bijja kulabikira wano.</string>
+    <string name="records_load_failed">Ebiwandiiko tebisobodde kuleetebwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Entegeka: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kyonna</string>
+    <string name="records_no_match">Tewali biwandiiko bikwatagana n\'okunoonya kwo oba ebisengejja.</string>
+    <string name="records_clear_search_and_filters">Ggyamu okunoonya n\'ebisengejja</string>
+    <string name="records_delete_title">Sangulawo ekiwandiiko kino?</string>
+    <string name="records_delete_body">Ebifaananyi byakyo, amaloboozi, enkolagana n\'enkyukakyuka ezitaterekeddwa nabyo bijja kusangulwawo. Kino tekisobola kuzzibwayo.</string>
+    <string name="records_delete_photos">Ebifaananyi: %1$d</string>
+    <string name="records_delete_clips">Amaloboozi: %1$d</string>
+    <string name="records_delete_many_title">Sangulawo ebiwandiiko by\'olonze?</string>
+    <string name="records_delete_many_body">Ebifaananyi byabyo, amaloboozi, enkolagana n\'enkyukakyuka ezitaterekeddwa nabyo bijja kusangulwawo. Kino tekisobola kuzzibwayo.</string>
+    <string name="records_selected_count">Ebirondeddwa: %1$d</string>
+    <string name="records_select_all">Londa byonna</string>
+    <string name="records_delete_failed">Okusangulawo tekusobodde. Ddamu ogezeeko.</string>
+    <string name="records_missing">Ekiwandiiko kino tekikyaliwo.</string>
+    <string name="records_item_none">Tewali biwandiiko</string>
+    <string name="records_item_choose">Londa ebiwandiiko</string>
+    <string name="records_filter_more">Ebisengejja ebirala</string>
+    <string name="records_filter_form_body">Biraga ebiwandiiko ebikwatagana n\'ekimu waakiri ku by\'olonze mu buli kibinja ky\'okozesa. Omuteeko gubaamu n\'obuteeko bwagwo obutono.</string>
+    <string name="records_filter_task_types">Ebika by\'emirimu</string>
+    <string name="records_filter_apply">Laga ebiwandiiko</string>
+</resources>

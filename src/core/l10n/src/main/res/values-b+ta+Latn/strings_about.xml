@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code enpadhu DENSO WAVE INCORPORATED niruvanatthin padhivuseyyappatta vartthaga mutthirai.</string>
+    <string name="about_legal_terms">Payanpaattu vidhimuraigal</string>
+    <string name="about_legal_privacy">Thaniyurimaig kolgai</string>
+    <string name="about_legal_addendum">Koodudhal vidhimuraigal</string>
+    <string name="about_title">Appai patri</string>
+    <string name="about_contacts">Uruvaakkunar thodarbugal</string>
+    <string name="about_contacts_subject">%1$s patriya kelvi</string>
+    <string name="about_contacts_hint">Neengal therndhedukkum app moolam seydhigal anuppappadum; andha appin thaniyurimaik kolgai porundhum. Pirarin thanippatta tharavai anuppa vendaam.</string>
+    <string name="about_open_failed">Endha appaalum idhai thirakka mudiyaadhu.</string>
+    <string name="about_copy">Nagaledu</string>
+    <string name="about_version">App padhippu</string>
+    <string name="about_copyright">© %1$s %2$s. Anaiththu urimaigalum paadhukaakkappattavai.</string>
+    <string name="about_licences">Open-source urimangal</string>
+    <string name="about_diagnostics_send">Diagnostics anuppu</string>
+    <string name="about_diagnostics_clear">Diagnostics log-ai azhi</string>
+    <string name="about_diagnostics_preview">Sariyaaga idhudhaan anuppappadum.</string>
+    <string name="about_diagnostics_empty">Log kaaliyaaga ulladhu.</string>
+</resources>

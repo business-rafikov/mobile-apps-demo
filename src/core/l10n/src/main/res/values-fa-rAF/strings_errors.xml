@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">حافظهٔ دستگاه پر است. کمی جا خالی کنید و دوباره کوشش کنید.</string>
+    <string name="errors_save_failed">ذخیره نشد. دوباره کوشش کنید.</string>
+    <string name="errors_settings_unreadable">تنظیمات خوانده نمی‌شود. دوباره کوشش کنید.</string>
+    <string name="errors_settings_reset">تنظیمات خراب شده بود و دوباره به حالت اولیه تنظیم شد. آن‌ها را بررسی کنید.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Beyi…</string>
+    <string name="sharing_target_save">Deviceas peth save kariv</string>
+    <string name="sharing_subject">%1$s – data baraamad, %2$s</string>
+    <string name="sharing_body">Raleth file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Yi file chhe baed (%1$s). Wariyah email service chhi ne 20 MB kheti bade attachment nivaan.</string>
+    <string name="sharing_app_missing">Yi app hyok ne khulith. Byaakh tsaariv.</string>
+    <string name="sharing_file_expired">File chhe ne wuni dastiyaab. Dobara banaaviv.</string>
+    <string name="sharing_saved">File gayi save</string>
+    <string name="sharing_save_failed">File haech ne save gatshith. Dobara koshish kariv.</string>
+    <string name="sharing_history_title">Export te share filan</string>
+    <string name="sharing_history_empty">Wuni chhu ne kanh file</string>
+    <string name="sharing_history_note">Yi list chhe ne haavaan ze file voats kine ne.</string>
+    <string name="sharing_history_other_app">Byaakh app</string>
+    <string name="sharing_history_encrypted">Encrypt karnae aamets</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">अहिलेसम्म कुनै वर्ग छैन</string>
+    <string name="categories_empty_body">तपाईंले थपेका वर्गहरू यहाँ देखिन्छन्। प्रत्येक वर्गका उप-वर्ग हुन सक्छन्।</string>
+    <string name="categories_no_match">तपाईंको खोजसँग कुनै वर्ग मिल्दैन।</string>
+    <string name="categories_new_title">नयाँ वर्ग</string>
+    <string name="categories_name_label">नाम</string>
+    <string name="categories_parent_label">मूल वर्ग</string>
+    <string name="categories_parent_none">कुनै पनि होइन (सबैभन्दा माथि)</string>
+    <string name="categories_parent_locked">यो वर्गका उप-वर्ग छन्, त्यसैले यो सबैभन्दा माथि रहन्छ।</string>
+    <string name="categories_unsaved_body">यो वर्गमा तपाईंका परिवर्तन अहिले सेभ भएका छैनन्। अहिले बाहिर जानुभयो भने तिनी हराउनेछन्।</string>
+    <string name="categories_save_failed">वर्ग सेभ हुन सकेन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="categories_missing">यो वर्ग अब छैन।</string>
+    <string name="categories_delete_title">यो वर्ग मेटाउने?</string>
+    <string name="categories_delete_body">यसका उप-वर्ग पनि मेटाइनेछन्। रेकर्डहरू रहन्छन्; तिनीहरूले यी वर्ग मात्र गुमाउनेछन्। यसलाई फिर्ता गर्न सकिँदैन।</string>
+    <string name="categories_delete_subcategories">उप-वर्ग: %1$d</string>
+    <string name="categories_delete_items">जोडिएका रेकर्ड: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">कुनै वर्ग छैन</string>
+    <string name="categories_item_choose">वर्ग छान्नुहोस्</string>
+</resources>

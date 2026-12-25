@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">端末のストレージがいっぱいです。空き容量を増やして、もう一度お試しください。</string>
+    <string name="errors_save_failed">保存できませんでした。もう一度お試しください。</string>
+    <string name="errors_settings_unreadable">設定を読み取れません。もう一度お試しください。</string>
+    <string name="errors_settings_reset">設定が破損していたためリセットされました。設定を確認してください。</string>
+</resources>

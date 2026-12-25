@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Tseem tsis tau muaj ntaub ntawv</string>
+    <string name="records_empty_body_add">Cov ntaub ntawv koj ntxiv yuav tshwm ntawm no.</string>
+    <string name="records_load_failed">Thauj tsis tau cov ntaub ntawv.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Teeb raws: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Txhua yam</string>
+    <string name="records_no_match">Tsis muaj ntaub ntawv phim koj qhov nrhiav lossis lim.</string>
+    <string name="records_clear_search_and_filters">Tshem qhov nrhiav thiab lim</string>
+    <string name="records_delete_title">Rho cov ntaub ntawv no tawm?</string>
+    <string name="records_delete_body">Nws cov duab, cov suab, cov txuas thiab cov kev hloov tsis tau khaws yuav raug rho tawm thiab. Qhov no rov qab tsis tau.</string>
+    <string name="records_delete_photos">Duab: %1$d</string>
+    <string name="records_delete_clips">Suab: %1$d</string>
+    <string name="records_delete_many_title">Rho cov ntaub ntawv xaiv lawm tawm?</string>
+    <string name="records_delete_many_body">Lawv cov duab, cov suab, cov txuas thiab cov kev hloov tsis tau khaws yuav raug rho tawm thiab. Qhov no rov qab tsis tau.</string>
+    <string name="records_selected_count">Xaiv lawm: %1$d</string>
+    <string name="records_select_all">Xaiv tag nrho</string>
+    <string name="records_delete_failed">Rho tawm tsis tau. Sim dua.</string>
+    <string name="records_missing">Cov ntaub ntawv no tsis muaj lawm.</string>
+    <string name="records_item_none">Tsis muaj ntaub ntawv</string>
+    <string name="records_item_choose">Xaiv ntaub ntawv</string>
+    <string name="records_filter_more">Lim ntxiv</string>
+    <string name="records_filter_form_body">Qhia cov ntaub ntawv uas phim tsawg kawg ib yam koj xaiv hauv txhua pab pawg koj siv. Ib pawg suav nrog nws cov pawg me.</string>
+    <string name="records_filter_task_types">Hom hauj lwm</string>
+    <string name="records_filter_apply">Qhia ntaub ntawv</string>
+</resources>

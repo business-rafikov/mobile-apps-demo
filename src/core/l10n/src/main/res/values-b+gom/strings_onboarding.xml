@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">तुमची भास वेंचात</string>
+    <string name="onboarding_continue">फुडें वच</string>
+    <string name="onboarding_adult_title">तुमी 18 वर्सां वा ताचे परस चड पिरायेचे आसात?</string>
+    <string name="onboarding_adult_body">हें ॲप फकत व्हडील्ल्यां खातीर. उपकार करून तुमी 18 वर्सां वा ताचे परस चड पिरायेचे आसात हें थारायात.</string>
+    <string name="onboarding_adult_yes">हय, म्हजी पिराय 18 वा चड आसा</string>
+    <string name="onboarding_adult_no">ना</string>
+    <string name="onboarding_not_adult_title">फकत व्हडील्ल्यां खातीर</string>
+    <string name="onboarding_not_adult_body">हें ॲप वापरपाक तुमी 18 वर्सां वा ताचे परस चड पिरायेचे आसूंक जाय.</string>
+    <string name="onboarding_close_app">ॲप बंद कर</string>
+    <string name="onboarding_terms_title">अटी आनी खाजगीपण</string>
+    <string name="onboarding_terms_body">उपकार करून सकयलो दर एक दस्तावेज उगडात आनी वाचात. मान्य दामल्यार तुमी वापराच्यो अटी मान्य करतात आनी खाजगीपण धोरण वाचलां हें थारायतात.</string>
+    <string name="onboarding_terms_updated_title">बदल्ल्यो अटी</string>
+    <string name="onboarding_terms_updated_body">आमचे कायदेशीर दस्तावेज बदल्ल्यात. उपकार करून सकयलो दर एक दस्तावेज उगडात आनी वाचात, मागीर ॲप वापरप चालू दवरपाक मान्य दामात.</string>
+    <string name="onboarding_terms_opened">उगडलो</string>
+    <string name="onboarding_terms_not_opened">अजून उगडूंक ना</string>
+    <string name="onboarding_terms_open_hint">मान्य चालू करपाक दर एक दस्तावेज उगडात.</string>
+    <string name="onboarding_terms_accept">मान्य</string>
+    <string name="onboarding_encryption_title">तुमचो डेटा आनी एन्क्रिप्शन</string>
+    <string name="onboarding_encryption_body">मूळ स्थितींत तुमचो डेटा ह्या डिवायसार एन्क्रिप्शन बगर सांबाळटात. तुमकां एन्क्रिप्शन जाय जाल्यार संवेदनशील डेटा घालचे आदीं तें चालू करात: एक फावट एन्क्रिप्शन बगर सांबाळिल्लो डेटा उपरांत डिवायसाच्या स्टोरेजांतल्यान विस्वासान पुसून उडोवंक मेळना.</string>
+    <string name="onboarding_encryption_turn_on">एन्क्रिप्शन चालू कर</string>
+    <string name="onboarding_encryption_not_now">आतां न्हय</string>
+    <string name="onboarding_region_title">देश आनी चलन</string>
+    <string name="onboarding_region_body">आंकडे, तारखो आनी फोन नंबर कशे दाखोवपाचे तें तुमचो देश थारायता. ॲपांतल्या सगळ्या रकमां खातीर हें चलन वापरतात.</string>
+    <string name="onboarding_region_country_label">देश वा प्रदेश</string>
+    <string name="onboarding_region_currency_choose">चलन वेंच</string>
+</resources>

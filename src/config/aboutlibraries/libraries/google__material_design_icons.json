@@ -1,0 +1,12 @@
+{
+  "uniqueId": "google:material-design-icons",
+  "name": "Material Symbols",
+  "description": "Icons (outlined), copied as vector drawables",
+  "website": "https://github.com/google/material-design-icons",
+  "organization": {
+    "name": "Google"
+  },
+  "licenses": [
+    "Apache-2.0"
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilien ti pagsasaom</string>
+    <string name="onboarding_continue">Ituloy</string>
+    <string name="onboarding_adult_title">Agtawenka kadi iti 18 wenno ad-adu pay?</string>
+    <string name="onboarding_adult_body">Para laeng kadagiti nataengan daytoy nga app. Pangngaasim ta kumpirmaem nga agtawenka iti 18 wenno ad-adu pay.</string>
+    <string name="onboarding_adult_yes">Wen, 18 wenno ad-adu ti tawenko</string>
+    <string name="onboarding_adult_no">Saan</string>
+    <string name="onboarding_not_adult_title">Para laeng kadagiti nataengan</string>
+    <string name="onboarding_not_adult_body">Masapul nga agtawenka iti 18 wenno ad-adu pay tapno mausarmo daytoy nga app.</string>
+    <string name="onboarding_close_app">Irikep ti app</string>
+    <string name="onboarding_terms_title">Termino ken privacy</string>
+    <string name="onboarding_terms_body">Pangngaasim ta lukatam ken basaem ti tunggal dokumento iti baba. No pindutem ti Awaten, umanamongka kadagiti Termino ti Panagusar ken kumpirmaem a nabasam ti Pagannurotan iti Privacy.</string>
+    <string name="onboarding_terms_updated_title">Nabaliwan a termino</string>
+    <string name="onboarding_terms_updated_body">Nagbaliw dagiti legal a dokumentomi. Pangngaasim ta lukatam ken basaem ti tunggal dokumento iti baba, sa pindutem ti Awaten tapno maituloymo ti panagusar iti app.</string>
+    <string name="onboarding_terms_opened">Nalukatan</string>
+    <string name="onboarding_terms_not_opened">Saan pay a nalukatan</string>
+    <string name="onboarding_terms_open_hint">Lukatam ti tunggal dokumento tapno mausar ti Awaten.</string>
+    <string name="onboarding_terms_accept">Awaten</string>
+    <string name="onboarding_encryption_title">Ti datam ken encryption</string>
+    <string name="onboarding_encryption_body">Iti kasisigud, maidulin ti datam a saan a naka-encrypt iti daytoy a device. No kayatmo ti encryption, ilukatmo daytoy sakbay nga agikabilka iti sensitibo a data: ti data a naidulin idi a saan a naka-encrypt ket saanen a mapunas a naan-anay iti storage ti device iti kanito.</string>
+    <string name="onboarding_encryption_turn_on">Ilukat ti encryption</string>
+    <string name="onboarding_encryption_not_now">Saan pay ita</string>
+    <string name="onboarding_region_title">Pagilian ken kuarta</string>
+    <string name="onboarding_region_body">Ti pagiliam ti mangikeddeng no kasano a maiparang dagiti numero, petsa ken numero ti telepono. Ti kuarta ket maus-usar iti amin a gatad iti app.</string>
+    <string name="onboarding_region_country_label">Pagilian wenno rehion</string>
+    <string name="onboarding_region_currency_choose">Agpili iti kuarta</string>
+</resources>

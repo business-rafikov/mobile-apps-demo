@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR پڑھنا</string>
+    <string name="capture_qr_tips_body">QR آپ کی فوٹو سے اسی ڈیوائس پر پڑھا جاتا ہے۔ بہتر نتیجے کے لیے:\n• صرف ایک QR کی فوٹو لیں۔ اگر فوٹو میں کئی مختلف QR ہوں تو کوئی بھی نہیں پڑھا جاتا۔\n• پورا QR فوٹو میں رکھیں، اس کے گرد ہلکا کنارہ بھی۔\n• یقینی بنائیں کہ QR صاف ہو، اچھی روشنی میں ہو، بہت چھوٹا نہ ہو اور سامنے سے لیا گیا ہو۔\n• چمک، شکنوں اور مڑی ہوئی سطحوں سے بچیں۔\nکچھ QR نہیں پڑھے جا سکتے: خراب یا بہت سجائے گئے (بڑے لوگو، کم کنٹراسٹ)، Micro QR اور مستطیل QR جیسی چھوٹی اقسام، کئی جڑے ہوئے کوڈز میں بٹے QR، اور بارکوڈ کی دوسری اقسام۔</string>
+    <string name="capture_barcode_tips_title">بارکوڈ پڑھنا</string>
+    <string name="capture_barcode_tips_body">بارکوڈ آپ کی فوٹو سے اسی ڈیوائس پر پڑھا جاتا ہے۔ بہتر نتیجے کے لیے:\n• صرف ایک بارکوڈ کی فوٹو لیں۔ اگر فوٹو میں کئی مختلف بارکوڈ ہوں تو کوئی بھی نہیں پڑھا جاتا۔\n• پورا بارکوڈ فوٹو میں رکھیں، دونوں سروں کے ہلکے حصے بھی۔\n• کیمرا سیدھا اور اتنا قریب رکھیں کہ لائنیں فوٹو کی زیادہ تر چوڑائی بھر دیں، اور یقینی بنائیں کہ وہ صاف ہوں۔\n• چمک اور مڑی ہوئی سطحوں سے بچیں۔\nکچھ بارکوڈ نہیں پڑھے جا سکتے: خراب، کٹے ہوئے یا بہت چھوٹے، ایک کے اوپر ایک رکھے بارکوڈ، اور QR جیسے 2D کوڈز۔</string>
+    <string name="capture_action_save">محفوظ کریں</string>
+    <string name="capture_saved">ریکارڈ محفوظ ہو گیا</string>
+    <string name="capture_save_failed">ریکارڈ محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="capture_unsaved_title">درج معلومات ہٹائیں؟</string>
+    <string name="capture_unsaved_body">یہ ریکارڈ ابھی محفوظ نہیں ہوا۔ ابھی باہر جانے پر آپ کی درج معلومات ضائع ہو جائیں گی۔</string>
+    <string name="capture_unsaved_discard">ہٹائیں</string>
+    <string name="capture_unsaved_keep">ترمیم جاری رکھیں</string>
+    <string name="capture_draft_resume_text">آپ کے پاس %1$s کا ایک غیر محفوظ ریکارڈ ہے۔</string>
+    <string name="capture_draft_resume_changes_text">آپ کے پاس %1$s کی غیر محفوظ تبدیلیاں ہیں۔</string>
+    <string name="capture_draft_resume">جاری رکھیں</string>
+    <string name="capture_draft_discard">اسے ہٹائیں</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d میں سے %1$d فوٹو</item>
+        <item quantity="other">%2$d میں سے %1$d فوٹو</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">کم از کم %d فوٹو شامل کریں۔</item>
+        <item quantity="other">کم از کم %d فوٹو شامل کریں۔</item>
+    </plurals>
+    <string name="capture_photo_take">فوٹو لیں</string>
+    <string name="capture_photo_choose">فوٹو منتخب کریں</string>
+    <string name="capture_photo_description">فوٹو %1$d</string>
+    <string name="capture_attachment_earlier">پہلے</string>
+    <string name="capture_attachment_later">بعد میں</string>
+    <string name="capture_attachment_remove">ہٹائیں</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d میں سے %1$d آڈیو کلپ</item>
+        <item quantity="other">%2$d میں سے %1$d آڈیو کلپ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">کم از کم %d آڈیو کلپ شامل کریں۔</item>
+        <item quantity="other">کم از کم %d آڈیو کلپ شامل کریں۔</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ہر کلپ زیادہ سے زیادہ %1$s</string>
+    <string name="capture_audio_clip">کلپ %1$d، %2$s</string>
+    <string name="capture_audio_play">چلائیں</string>
+    <string name="capture_audio_stop_playback">روکیں</string>
+    <string name="capture_audio_record">ریکارڈ کریں</string>
+    <string name="capture_audio_choose">آڈیو فائلیں منتخب کریں</string>
+    <string name="capture_audio_recording">ریکارڈ ہو رہا ہے %1$s</string>
+    <string name="capture_audio_stop_recording">روکیں</string>
+    <string name="capture_media_processing">پروسیس ہو رہا ہے…</string>
+    <string name="capture_microphone_title">مائیکروفون</string>
+    <string name="capture_microphone_explanation">آڈیو کلپ ریکارڈ کرنے کے لیے اس ایپ کو مائیکروفون کی ضرورت ہے۔ یہ صرف تب ریکارڈ کرتی ہے جب آپ کلپ ریکارڈ کرتے ہیں، اور کلپس اسی ڈیوائس پر رکھتی ہے۔</string>
+    <string name="capture_microphone_continue">جاری رکھیں</string>
+    <string name="capture_microphone_off">اس ایپ کے لیے مائیکروفون کی اجازت بند ہے، اس لیے یہ ریکارڈ نہیں کر سکتی۔ آپ اسے ایپ کی ترتیبات میں آن کر سکتے ہیں، یا اس کی جگہ آڈیو فائلیں شامل کر سکتے ہیں۔</string>
+    <string name="capture_microphone_settings">ترتیبات کھولیں</string>
+    <string name="capture_scan_take_picture">فوٹو لیں</string>
+    <string name="capture_scan_choose_picture">فوٹو منتخب کریں</string>
+    <string name="capture_scan_not_found">فوٹو میں کوئی کوڈ نہیں ملا۔ تجاویز دیکھیں اور دوبارہ کوشش کریں۔</string>
+    <string name="capture_scan_several">فوٹو میں کئی کوڈز ہیں۔ صرف ایک کوڈ کی فوٹو لیں۔</string>
+    <string name="capture_scan_unreadable">یہ فوٹو پڑھی نہیں جا سکتی۔</string>
+    <string name="capture_photo_limit">ریکارڈ میں پہلے ہی زیادہ سے زیادہ فوٹوز ہیں۔</string>
+    <string name="capture_photo_unreadable">یہ فوٹو استعمال نہیں کی جا سکتی۔</string>
+    <string name="capture_audio_limit">ریکارڈ میں پہلے ہی زیادہ سے زیادہ آڈیو کلپس ہیں۔</string>
+    <string name="capture_audio_too_long">یہ آڈیو کلپ بہت لمبی ہے۔</string>
+    <string name="capture_audio_unreadable">یہ آڈیو فائل استعمال نہیں کی جا سکتی۔</string>
+    <string name="capture_audio_recording_failed">ریکارڈنگ شروع نہیں ہو سکی۔ دوبارہ کوشش کریں۔</string>
+    <string name="capture_audio_playback_failed">یہ آڈیو کلپ چلائی نہیں جا سکتی۔</string>
+</resources>

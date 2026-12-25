@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Famakiana QR</string>
+    <string name="capture_qr_tips_body">Vakiana amin\'ity fitaovana ity avy amin\'ny sarinao ny QR. Mba hahazoana vokatra tsara:\n• Alaivo sary QR iray monja. Raha misy QR maromaro samy hafa ao amin\'ny sary, tsy misy vakiana na dia iray aza.\n• Ataovy ao anaty sary manontolo ny QR, miaraka amin\'ny sisiny mazava manodidina azy.\n• Ataovy azo antoka fa mazava tsara ny QR, ampy hazavana, tsy kely loatra ary nalaina sary avy eo anoloana.\n• Halaviro ny taratra, ny fitampenana ary ny tany miolikolika.\nMisy QR tsy azo vakiana: ireo simba na voaravaka loatra (logo lehibe, loko tsy mifanalavitra), karazany kely toy ny Micro QR sy QR mahitsizoro, QR mizara ho kaody mifandray maromaro, ary karazana kaody tsipika hafa.</string>
+    <string name="capture_barcode_tips_title">Famakiana kaody tsipika</string>
+    <string name="capture_barcode_tips_body">Vakiana amin\'ity fitaovana ity avy amin\'ny sarinao ny kaody tsipika. Mba hahazoana vokatra tsara:\n• Alaivo sary kaody tsipika iray monja. Raha misy kaody tsipika maromaro samy hafa ao amin\'ny sary, tsy misy vakiana na dia iray aza.\n• Ataovy ao anaty sary manontolo ny kaody tsipika, miaraka amin\'ny sisiny mazava amin\'ny lafiny roa.\n• Tazomy mahitsy ny fakantsary ary akaiky tsara mba hamenoan\'ny tsipika ny ankamaroan\'ny sakan\'ny sary, ary ataovy azo antoka fa mazava izy ireo.\n• Halaviro ny taratra sy ny tany miolikolika.\nMisy kaody tsipika tsy azo vakiana: ireo simba, tapaka na kely loatra, kaody tsipika mifanongoa, ary kaody 2D toy ny QR.</string>
+    <string name="capture_action_save">Tehirizo</string>
+    <string name="capture_saved">Voatahiry ny firaketana</string>
+    <string name="capture_save_failed">Tsy voatahiry ny firaketana. Andramo indray.</string>
+    <string name="capture_unsaved_title">Hariana ny voasoratra?</string>
+    <string name="capture_unsaved_body">Mbola tsy voatahiry ity firaketana ity. Raha miala ianao izao dia ho very ny voasoratrao.</string>
+    <string name="capture_unsaved_discard">Hario</string>
+    <string name="capture_unsaved_keep">Tohizo ny fanovana</string>
+    <string name="capture_draft_resume_text">Manana firaketana tsy voatahiry tamin\'ny %1$s ianao.</string>
+    <string name="capture_draft_resume_changes_text">Manana fanovana tsy voatahiry tamin\'ny %1$s ianao.</string>
+    <string name="capture_draft_resume">Tohizo</string>
+    <string name="capture_draft_discard">Fafao</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Sary %1$d amin\'ny %2$d</item>
+        <item quantity="other">Sary %1$d amin\'ny %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ampio sary %d farafahakeliny.</item>
+        <item quantity="other">Ampio sary %d farafahakeliny.</item>
+    </plurals>
+    <string name="capture_photo_take">Haka sary</string>
+    <string name="capture_photo_choose">Hisafidy sary</string>
+    <string name="capture_photo_description">Sary %1$d</string>
+    <string name="capture_attachment_earlier">Aloha</string>
+    <string name="capture_attachment_later">Aoriana</string>
+    <string name="capture_attachment_remove">Esory</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Feo %1$d amin\'ny %2$d</item>
+        <item quantity="other">Feo %1$d amin\'ny %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ampio feo voarakitra %d farafahakeliny.</item>
+        <item quantity="other">Ampio feo voarakitra %d farafahakeliny.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hatramin\'ny %1$s isaky ny feo</string>
+    <string name="capture_audio_clip">Feo %1$d, %2$s</string>
+    <string name="capture_audio_play">Henoy</string>
+    <string name="capture_audio_stop_playback">Ajanony</string>
+    <string name="capture_audio_record">Raketo</string>
+    <string name="capture_audio_choose">Hisafidy rakitra feo</string>
+    <string name="capture_audio_recording">Mandrakitra %1$s</string>
+    <string name="capture_audio_stop_recording">Ajanony</string>
+    <string name="capture_media_processing">Eo am-pikarakarana…</string>
+    <string name="capture_microphone_title">Mikrô</string>
+    <string name="capture_microphone_explanation">Mba handraketana feo dia mila mampiasa ny mikrô ity rindranasa ity. Tsy mandrakitra afa-tsy rehefa mandrakitra feo ianao, ary tehiriziny amin\'ity fitaovana ity ireo feo.</string>
+    <string name="capture_microphone_continue">Tohizo</string>
+    <string name="capture_microphone_off">Voavono ho an\'ity rindranasa ity ny fidirana amin\'ny mikrô, ka tsy afaka mandrakitra izy. Azonao alefa ao amin\'ny fikirana ny rindranasa izany, na manampy rakitra feo ho solony.</string>
+    <string name="capture_microphone_settings">Sokafy ny fikirana</string>
+    <string name="capture_scan_take_picture">Haka sary</string>
+    <string name="capture_scan_choose_picture">Hisafidy sary</string>
+    <string name="capture_scan_not_found">Tsy nahitana kaody tao amin\'ny sary. Jereo ny torohevitra ary andramo indray.</string>
+    <string name="capture_scan_several">Kaody maromaro no hita ao amin\'ny sary. Alaivo sary kaody iray monja.</string>
+    <string name="capture_scan_unreadable">Tsy azo vakiana ity sary ity.</string>
+    <string name="capture_photo_limit">Efa feno ny isan\'ny sary avela amin\'ny firaketana.</string>
+    <string name="capture_photo_unreadable">Tsy azo ampiasaina ity sary ity.</string>
+    <string name="capture_audio_limit">Efa feno ny isan\'ny feo avela amin\'ny firaketana.</string>
+    <string name="capture_audio_too_long">Lava loatra ity feo voarakitra ity.</string>
+    <string name="capture_audio_unreadable">Tsy azo ampiasaina ity rakitra feo ity.</string>
+    <string name="capture_audio_recording_failed">Tsy nanomboka ny fandraketana. Andramo indray.</string>
+    <string name="capture_audio_playback_failed">Tsy azo henoina ity feo voarakitra ity.</string>
+</resources>

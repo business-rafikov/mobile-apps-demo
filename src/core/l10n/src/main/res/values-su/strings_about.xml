@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code nyaéta mérek dagang kadaptar ti DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Katangtuan Pamakéan</string>
+    <string name="about_legal_privacy">Kawijakan Privasi</string>
+    <string name="about_legal_addendum">Katangtuan tambahan</string>
+    <string name="about_title">Ngeunaan</string>
+    <string name="about_contacts">Kontak pamekar</string>
+    <string name="about_contacts_subject">Patarosan ngeunaan %1$s</string>
+    <string name="about_contacts_hint">Pesen dikirim ngaliwatan aplikasi nu dipilih ku anjeun, sarta kawijakan privasi aplikasi éta nu lumaku. Ulah ngirim data pribadi jalma séjén.</string>
+    <string name="about_open_failed">Teu aya aplikasi nu bisa muka ieu.</string>
+    <string name="about_copy">Salin</string>
+    <string name="about_version">Vérsi aplikasi</string>
+    <string name="about_copyright">© %1$s %2$s. Sadaya hak ditangtayungan.</string>
+    <string name="about_licences">Lisénsi sumber kabuka</string>
+    <string name="about_diagnostics_send">Kirim diagnostik</string>
+    <string name="about_diagnostics_clear">Hapus log diagnostik</string>
+    <string name="about_diagnostics_preview">Persis ieu nu bakal dikirim.</string>
+    <string name="about_diagnostics_empty">Log kosong.</string>
+</resources>

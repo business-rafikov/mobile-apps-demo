@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">A ku si va na tinxaka</string>
+    <string name="categories_empty_body">Tinxaka leti u ti engetelaka ti ta humelela laha. Nxaka yin\'wana na yin\'wana yi nga va na tinxakanyana.</string>
+    <string name="categories_no_match">A ku na nxaka leyi fambelanaka ni leswi u swi lavaka.</string>
+    <string name="categories_new_title">Nxaka leyintshwa</string>
+    <string name="categories_name_label">Vito</string>
+    <string name="categories_parent_label">Nxaka lenkulu</string>
+    <string name="categories_parent_none">A ku na (henhla)</string>
+    <string name="categories_parent_locked">Nxaka leyi yi na tinxakanyana, hikwalaho yi tshama henhla.</string>
+    <string name="categories_unsaved_body">Ku cinca ka wena eka nxaka leyi a ku si hlayisiwa. Loko u huma sweswi, ku ta lahleka.</string>
+    <string name="categories_save_failed">Nxaka a yi hlayiseki. Ringeta nakambe.</string>
+    <string name="categories_missing">Nxaka leyi a ya ha ri kona.</string>
+    <string name="categories_delete_title">Sula nxaka leyi?</string>
+    <string name="categories_delete_body">Tinxakanyana ta yona na tona ti ta suriwa. Tirhekhodo ti ta sala; ti ta lahlekeriwa hi tinxaka leti ntsena. Leswi a swi nge tlheriseriwi endzhaku.</string>
+    <string name="categories_delete_subcategories">Tinxakanyana: %1$d</string>
+    <string name="categories_delete_items">Tirhekhodo leti hlanganisiweke: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">A ku na tinxaka</string>
+    <string name="categories_item_choose">Hlawula tinxaka</string>
+</resources>

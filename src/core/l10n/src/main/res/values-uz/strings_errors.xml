@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Qurilma xotirasi toʻla. Joy boʻshatib, qayta urinib koʻring.</string>
+    <string name="errors_save_failed">Saqlab boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="errors_settings_unreadable">Sozlamalarni oʻqib boʻlmayapti. Qayta urinib koʻring.</string>
+    <string name="errors_settings_reset">Sozlamalar buzilgan edi va asl holatiga qaytarildi. Ularni tekshiring.</string>
+</resources>

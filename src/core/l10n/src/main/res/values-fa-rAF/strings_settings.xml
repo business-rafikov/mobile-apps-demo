@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">عمومی</string>
+    <string name="settings_section_data">داده‌ها</string>
+    <string name="settings_language">زبان برنامه</string>
+    <string name="settings_system_default">پیش‌فرض سیستم</string>
+    <string name="settings_region">قالب منطقه</string>
+    <string name="settings_theme">پوسته</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تاریک</string>
+    <string name="settings_currency_change">عدد مبالغ واردشده تغییر نمی‌کند و فقط با واحد پولی جدید نشان داده می‌شود.</string>
+    <string name="settings_icon_style">سبک آیکن‌ها</string>
+    <string name="settings_icon_multicolored">چندرنگ</string>
+    <string name="settings_icon_black_white">سیاه و سفید</string>
+    <string name="settings_export_format">قالب پیش‌فرض</string>
+    <string name="settings_export_delimiter">جداکنندهٔ CSV</string>
+    <string name="settings_delimiter_region">بر اساس منطقه</string>
+    <string name="settings_delimiter_comma">کامه (,)</string>
+    <string name="settings_delimiter_semicolon">نقطه‌کامه (;)</string>
+    <string name="settings_delimiter_tab">تب</string>
+    <string name="settings_export_language">زبان خروجی</string>
+    <string name="settings_same_as_app">مانند برنامه</string>
+    <string name="settings_export_region">قالب منطقهٔ خروجی</string>
+    <string name="settings_export_machine">برای کمپیوترها (ISO)</string>
+    <string name="settings_export_value_keys">شامل کدهای مقادیر</string>
+    <string name="settings_export_recipient">گیرندهٔ پیش‌فرض ایمیل</string>
+    <string name="settings_export_subject">موضوع ایمیل</string>
+    <string name="settings_export_notice">نمایش اطلاعیهٔ حریم خصوصی پیش از خروجی</string>
+    <string name="settings_search_accents">جستجو نشانه‌های آوایی را نادیده می‌گیرد</string>
+</resources>

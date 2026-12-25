@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Eito xuddh phone number nahay. Iyaak xudharaaok, baa iyaar dex baasi atirikt ank aantaraaok.</string>
+    <string name="form_phone_country_choose">Dex baasak</string>
+    <string name="form_phone_country_title">Numberar dex</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Xehateeyaakai byawahrut</string>
+    <string name="form_phone_country_all">Xakalo dex aaru ansal</string>
+    <string name="form_error_required">Aawaxyakeey</string>
+    <string name="form_error_not_a_number">Etaa xankhyaa likhak.</string>
+    <string name="form_error_ambiguous_number">Ei xankhyaato xpaxt nahay. Daxamikar baabe %1$s byawahaar karak aaru haajaarar bibhaajak nidib.</string>
+    <string name="form_error_format">Pharmet xuddh nahay.</string>
+    <string name="form_error_below_min">Antatah %1$s haob laagib.</string>
+    <string name="form_error_above_max">Xarbaadhik %1$s haob laagib.</string>
+    <string name="form_error_phone_characters">Kewal ank, +, khaalee thaai, des aaru bandhanee byawahaar karak.</string>
+    <string name="form_error_email">Name@example.com-r dare etaa imeil thikanaa likhak.</string>
+    <string name="form_error_no_currency">Kono mudraa set karaa naai. Settingsat etaa baasak.</string>
+    <string name="form_error_scan">Ei kaod byawahaar karib nowaari. Punar parhak.</string>
+    <string name="form_error_value">Ei maan byawahaar karib nowaari. Punar likhak.</string>
+    <string name="form_error_messenger_no_phone">Ei xewaai phone numberere maanuh bisaari naapaay. Iujaaranem likhak.</string>
+    <string name="form_error_messenger_username">Ei iujaaranem baa ID ei xewaar baabe xuddh nahay.</string>
+    <string name="form_error_messenger_link">Ei link ei xewaar profile link nahay.</string>
+    <string name="form_error_messenger_workspace">Warkaxpesar naam iyaar thikanaar paraa likhak (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengerr naam likhak (xarbaadhik 50 taa aakhar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Antatah %d taa aakhar likhak.</item>
+        <item quantity="other">Antatah %d taa aakhar likhak.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Xarbaadhik %d taa aakhar byawahaar karak.</item>
+        <item quantity="other">Xarbaadhik %d taa aakhar byawahaar karak.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Daxamikar pisat xarbaadhik %d taa ank byawahaar karak.</item>
+        <item quantity="other">Daxamikar pisat xarbaadhik %d taa ank byawahaar karak.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Antatah %d taa bikalp baasak.</item>
+        <item quantity="other">Antatah %d taa bikalp baasak.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Xarbaadhik %d taa bikalp baasak.</item>
+        <item quantity="other">Xarbaadhik %d taa bikalp baasak.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set karaa naai</string>
+    <string name="form_boolean_yes">Hay</string>
+    <string name="form_boolean_no">Nahay</string>
+    <string name="form_action_clear">Masak</string>
+    <string name="form_time_title">Xamay baasak</string>
+    <string name="form_currency_title">Mudraa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Iujaaranem</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Warkaxpes</string>
+    <string name="form_messenger_member_id_label">Xadaxy ID</string>
+    <string name="form_scan_none">Etiyaalaike eko parhaa howaa naai</string>
+    <string name="form_scan_read">Photor paraa parhak</string>
+    <string name="form_scan_read_again">Punar parhak</string>
+    <string name="form_scan_format">Pharmet: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

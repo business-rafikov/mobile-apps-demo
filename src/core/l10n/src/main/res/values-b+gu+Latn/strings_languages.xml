@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Gujarati (Latin)</string>
+    <string name="languages_group_africa_european">Offrikaa – yuropiyan bhaashaao</string>
+    <string name="languages_group_europe">Yurop</string>
+    <string name="languages_group_africa_indigenous">Offrikaa – sthaanik bhaashaao</string>
+    <string name="languages_group_central_asia">Madhy eshiyaa</string>
+    <string name="languages_group_east_asia">Poorv eshiyaa</string>
+    <string name="languages_group_south_asia">Bhaarat, paakistaan ane padoshee desho</string>
+    <string name="languages_group_latin_america">Letin amerikaa</string>
+    <string name="languages_group_middle_east">Madhya purv</string>
+    <string name="languages_group_southeast_asia">Dakshinapoorv eshiyaa</string>
+    <string name="languages_country_section">%1$s nee bhaashaao</string>
+    <string name="languages_country_section_unknown">Suchavel bhaashaao</string>
+</resources>

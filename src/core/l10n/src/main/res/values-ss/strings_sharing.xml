@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">I-imeyili</string>
+    <string name="sharing_target_more">Lokunye…</string>
+    <string name="sharing_target_save">Gcina kudivayisi</string>
+    <string name="sharing_subject">%1$s – kukhishwa kwemininingwane, %2$s</string>
+    <string name="sharing_body">Lifayela lelinanyatsiselwe: %2$s, emarekhodi: %1$d</string>
+    <string name="sharing_large_file">Lelifayela likhulu (%1$s). Tinsita letinengi te-imeyili tiyala lokungetulu kwa-20 MB.</string>
+    <string name="sharing_app_missing">Le-app ayikhonanga kuvuleka. Khetsa lenye.</string>
+    <string name="sharing_file_expired">Lifayela alisekho. Lakhe futsi.</string>
+    <string name="sharing_saved">Lifayela ligciniwe</string>
+    <string name="sharing_save_failed">Lifayela alikhonanga kugcinwa. Zama futsi.</string>
+    <string name="sharing_history_title">Emafayela latfunyelwe nalabiwe</string>
+    <string name="sharing_history_empty">Kute emafayela okwanyalo</string>
+    <string name="sharing_history_note">Loluhlu alukhombisi kutsi lifayela lifikile yini.</string>
+    <string name="sharing_history_other_app">Lenye i-app</string>
+    <string name="sharing_history_encrypted">Kubetselwe</string>
+</resources>

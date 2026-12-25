@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ابھی کوئی کام نہیں</string>
+    <string name="tasks_empty_body">آپ کے شامل کردہ کام یہاں نظر آئیں گے۔</string>
+    <string name="tasks_no_match">آپ کے فلٹر سے کوئی کام مطابقت نہیں رکھتا۔</string>
+    <string name="tasks_new_title">نیا کام</string>
+    <string name="tasks_show_done">مکمل کام دکھائیں</string>
+    <string name="tasks_description_label">وضاحت</string>
+    <string name="tasks_details_label">تفصیلات</string>
+    <string name="tasks_severity_label">اہمیت</string>
+    <string name="tasks_severity_standard">عام</string>
+    <string name="tasks_severity_important">اہم</string>
+    <string name="tasks_severity_critical">نہایت اہم</string>
+    <string name="tasks_type_task">کام</string>
+    <string name="tasks_type_issue">مسئلہ</string>
+    <string name="tasks_deadline_label">آخری وقت</string>
+    <string name="tasks_cost_label">لاگت</string>
+    <string name="tasks_done_label">مکمل</string>
+    <string name="tasks_assignee_label">ذمہ دار</string>
+    <string name="tasks_assignee_choose">ذمہ دار منتخب کریں</string>
+    <string name="tasks_item_choose">کام منتخب کریں</string>
+</resources>

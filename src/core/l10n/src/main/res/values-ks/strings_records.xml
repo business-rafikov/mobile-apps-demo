@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">وُنہِ چھُ نہٕ کانٛہہ ریکارڈ</string>
+    <string name="records_empty_body_add">توٚہہ شامِل کٔرمٕتۍ ریکارڈ چھِ یتہِ ہاونہٕ یِوان۔</string>
+    <string name="records_load_failed">ریکارڈ ہیٚکۍ نہٕ لوڈ سپدِتھ۔</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتیب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">کانٛہہ تہِ</string>
+    <string name="records_no_match">تُہٕنزِ ژھانڈ یا فِلٹرن سٟتۍ چھُ نہٕ کانٛہہ ریکارڈ مِلان۔</string>
+    <string name="records_clear_search_and_filters">ژھانڈ تہٕ فِلٹر ہٹٲوِو</string>
+    <string name="records_delete_title">یہِ ریکارڈ مِٹاوُن؟</string>
+    <string name="records_delete_body">اَمِچ فوٹوٗ، آڈیو کلِپ، لِنک تہٕ غیر محفوظ تبدیلی تِہ مِٹَن۔ یہِ ہیٚکہِ نہٕ واپس سپدِتھ۔</string>
+    <string name="records_delete_photos">فوٹوٗ: %1$d</string>
+    <string name="records_delete_clips">آڈیو کلِپ: %1$d</string>
+    <string name="records_delete_many_title">ژارِتھ ریکارڈ مِٹاوَن؟</string>
+    <string name="records_delete_many_body">تِمن ہٕنٛز فوٹوٗ، آڈیو کلِپ، لِنک تہٕ غیر محفوظ تبدیلی تِہ مِٹَن۔ یہِ ہیٚکہِ نہٕ واپس سپدِتھ۔</string>
+    <string name="records_selected_count">ژارِتھ: %1$d</string>
+    <string name="records_select_all">سٲری ژارِو</string>
+    <string name="records_delete_failed">مِٹاوُن ہیچ نہٕ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="records_missing">یہِ ریکارڈ چھُ نہٕ وُنہِ موجود۔</string>
+    <string name="records_item_none">کانٛہہ ریکارڈ نہٕ</string>
+    <string name="records_item_choose">ریکارڈ ژارِو</string>
+    <string name="records_filter_more">بیٚیہِ فِلٹر</string>
+    <string name="records_filter_form_body">تِم ریکارڈ ہاوان یِم تُہٕنٛدِس ہر اِستِعمال کرنہٕ آمتِس گروپَس منٛز کم از کم اَکِس اِنتِخابَس سٟتؠ میلان چھِ۔ زٲژ منٛز چھِ تَمِچ ذیلی زٲژ تہِ شٲمِل۔</string>
+    <string name="records_filter_task_types">کامِہ ہٕنٛدؠ قٕسم</string>
+    <string name="records_filter_apply">ریکارڈ ہٲوِو</string>
+</resources>

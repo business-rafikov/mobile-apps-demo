@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">පොදු</string>
+    <string name="settings_section_data">දත්ත</string>
+    <string name="settings_language">යෙදුමේ භාෂාව</string>
+    <string name="settings_system_default">පද්ධතියේ පෙරනිමිය</string>
+    <string name="settings_region">කලාප ආකෘතිය</string>
+    <string name="settings_theme">තේමාව</string>
+    <string name="settings_theme_light">එළිය</string>
+    <string name="settings_theme_dark">අඳුරු</string>
+    <string name="settings_currency_change">දැනටමත් ඇතුළත් කළ මුදල්වල අංක එලෙසම පවතින අතර නව මුදල් ඒකකයෙන් පමණක් පෙන්වයි.</string>
+    <string name="settings_icon_style">නිරූපක විලාසය</string>
+    <string name="settings_icon_multicolored">බහු වර්ණ</string>
+    <string name="settings_icon_black_white">කළු සහ සුදු</string>
+    <string name="settings_export_format">පෙරනිමි ආකෘතිය</string>
+    <string name="settings_export_delimiter">CSV වෙන්කරනය</string>
+    <string name="settings_delimiter_region">කලාපය අනුව</string>
+    <string name="settings_delimiter_comma">කොමාව (,)</string>
+    <string name="settings_delimiter_semicolon">අර්ධ විරාමය (;)</string>
+    <string name="settings_delimiter_tab">ටැබ්</string>
+    <string name="settings_export_language">අපනයන භාෂාව</string>
+    <string name="settings_same_as_app">යෙදුම මෙන්ම</string>
+    <string name="settings_export_region">අපනයන කලාප ආකෘතිය</string>
+    <string name="settings_export_machine">පරිගණක සඳහා (ISO)</string>
+    <string name="settings_export_value_keys">අගය කේත ඇතුළත් කරන්න</string>
+    <string name="settings_export_recipient">පෙරනිමි ඊමේල් ලබන්නා</string>
+    <string name="settings_export_subject">ඊමේල් මාතෘකාව</string>
+    <string name="settings_export_notice">අපනයනයට පෙර පෞද්ගලිකත්ව දැන්වීම පෙන්වන්න</string>
+    <string name="settings_search_accents">සෙවීම උච්චාරණ ලකුණු නොසලකයි</string>
+</resources>

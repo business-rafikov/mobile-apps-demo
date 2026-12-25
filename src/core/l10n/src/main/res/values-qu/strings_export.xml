@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formato</string>
+    <string name="export_file_summary">Pisiyachisqa</string>
+    <string name="export_file_created">Ruwasqa</string>
+    <string name="export_count">Qillqakuna: %1$d</string>
+    <string name="export_format_xlsx">Yupana p\'anqa (XLSX)</string>
+    <string name="export_format_csv">Sasa mana kaq tabla (CSV)</string>
+    <string name="export_format_txt">Ñawinchanapaq qillqa (TXT)</string>
+    <string name="export_include_photos">Fotokunata churay</string>
+    <string name="export_include_audio">Audiokunata churay</string>
+    <string name="export_state_protected">Archivokunaqa pakasqa simiwan waqaychasqa kanqa.</string>
+    <string name="export_state_unprotected">Archivokunaqa mana waqaychasqachu kanqa. Pipas archivota chaskiqqa ñawinchayta atin, willay utaq correo servicio ima.</string>
+    <string name="export_password_label">Pakasqa simi</string>
+    <string name="export_password_show">Pakasqa simita qawachiy</string>
+    <string name="export_password_hide">Pakasqa simita pakay</string>
+    <string name="export_password_generate">Pakasqa simita ruray</string>
+    <string name="export_password_too_short">Aswan pisi %1$d sanampata churay.</string>
+    <string name="export_password_weak">Pisi kallpayuq simi</string>
+    <string name="export_password_medium">Chawpi kallpayuq simi</string>
+    <string name="export_password_strong">Sinchi pakasqa simi</string>
+    <string name="export_password_guidance">Pakasqa simita huk ñanninta apachiy, ama archivohinachu. Chaskiqqa AESwan wichq\'asqa ZIP archivokunata kichaq programata munan, 7-Zip, WinRAR utaq Keka hina.</string>
+    <string name="export_notice_title">Manaraq hurquchkaspa</string>
+    <string name="export_notice_body">• Archivoqa kay aplicacionpa waqaychayninmanta lluqsin.\n• Qammi kanki pi chaskinanmanta, imayna apachinaykimanta ima ruwayniyuq.\n• Runap willakuyninkuna willay aplicacionwan utaq correowan apachisqaqa datos waqaychay kamachiypa uranpi kanman.</string>
+    <string name="export_notice_hide">Amaña qawachiychu</string>
+    <string name="export_create">Archivota ruray</string>
+    <string name="export_phase_preparing">Wakichichkan…</string>
+    <string name="export_phase_records">Qillqakunata qillqachkan…</string>
+    <string name="export_phase_attachments">Fotokunata audiokunatawan yapachkan…</string>
+    <string name="export_phase_finishing">Tukuchkan…</string>
+    <string name="export_failed">Archivoqa mana rurakuyta atirqanchu. Watiqmanta ruway.</string>
+    <string name="export_storage_full">Mana kitichu kan. Aswan pisi %1$s ch\'usaqyachispa watiqmanta ruway.</string>
+    <string name="export_ready">Archivoqa listoña.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

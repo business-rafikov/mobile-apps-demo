@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Kreol Seselwa</string>
+    <string name="languages_group_africa_european">Lafrik – lang Lerop</string>
+    <string name="languages_group_europe">Lerop</string>
+    <string name="languages_group_africa_indigenous">Lafrik – lang endizenn</string>
+    <string name="languages_group_central_asia">Lazi Santral</string>
+    <string name="languages_group_east_asia">Lazi Oryantal</string>
+    <string name="languages_group_south_asia">Lend, Pakistan ek pei vwazen</string>
+    <string name="languages_group_latin_america">Amerik Laten</string>
+    <string name="languages_group_middle_east">Mwayen-Oryan</string>
+    <string name="languages_group_southeast_asia">Lazi di Sid-Es</string>
+    <string name="languages_country_section">Lang %1$s</string>
+    <string name="languages_country_section_unknown">Lang ki ganny sizere</string>
+</resources>

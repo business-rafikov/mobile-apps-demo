@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imelo</string>
+    <string name="sharing_target_more">Zina…</string>
+    <string name="sharing_target_save">Sungani pa chipangizo</string>
+    <string name="sharing_subject">%1$s – kutulutsa zambiri, %2$s</string>
+    <string name="sharing_body">Fayilo yophatikizidwa: %2$s, mbiri: %1$d</string>
+    <string name="sharing_large_file">Fayiloyi ndi yayikulu (%1$s). Makampani ambiri a imelo amakana mafayilo oposa 20 MB.</string>
+    <string name="sharing_app_missing">Pulogalamuyi sinatseguke. Sankhani ina.</string>
+    <string name="sharing_file_expired">Fayilo palibenso. Pangani ina.</string>
+    <string name="sharing_saved">Fayilo yasungidwa</string>
+    <string name="sharing_save_failed">Fayilo sinathe kusungidwa. Yesaninso.</string>
+    <string name="sharing_history_title">Mafayilo otumizidwa kunja ndi ogawana</string>
+    <string name="sharing_history_empty">Palibe mafayilo pano</string>
+    <string name="sharing_history_note">Mndandandawu suwonetsa ngati fayilo yafika.</string>
+    <string name="sharing_history_other_app">Pulogalamu ina</string>
+    <string name="sharing_history_encrypted">Yabisidwa</string>
+</resources>

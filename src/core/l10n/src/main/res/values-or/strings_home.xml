@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ଆଇଟମ୍</string>
+    <string name="home_section_tasks">କାର୍ଯ୍ୟ</string>
+    <string name="home_section_contacts">ଯୋଗାଯୋଗ</string>
+    <string name="home_section_groups">ଗୋଷ୍ଠୀ</string>
+    <string name="home_section_categories">ଶ୍ରେଣୀ</string>
+    <string name="home_section_locations">ସ୍ଥାନ</string>
+    <string name="home_section_settings">ସେଟିଂସ</string>
+    <string name="home_action_new_item">ନୂଆ ଆଇଟମ୍</string>
+</resources>

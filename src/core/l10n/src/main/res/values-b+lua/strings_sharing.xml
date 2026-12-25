@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Bikuabu…</string>
+    <string name="sharing_target_save">Lama mu tshiamu</string>
+    <string name="sharing_subject">%1$s – dipatula dia malu, %2$s</string>
+    <string name="sharing_body">Fishie mutuadija: %2$s, mikanda: %1$d</string>
+    <string name="sharing_large_file">Fishie eu mmunene (%1$s). Midimu ya bungi ya email idi ibenga bifishie bipite 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasion eu kunzuluki to. Sungula mukuabu.</string>
+    <string name="sharing_file_expired">Fishie katshiyiku to. Umuenze tshiakabidi.</string>
+    <string name="sharing_saved">Fishie mmulama</string>
+    <string name="sharing_save_failed">Fishie kalamibu to. Teta kabidi.</string>
+    <string name="sharing_history_title">Ma-fichier matuma ne mabanyangana</string>
+    <string name="sharing_history_empty">Kakuena fichier to</string>
+    <string name="sharing_history_note">Liste eu kena uleja bikala fichier mufike to.</string>
+    <string name="sharing_history_other_app">Aplikasion mukuabu</string>
+    <string name="sharing_history_encrypted">Musokoka</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Nɔ wok nɔ de yet</string>
+    <string name="tasks_empty_body">Di wok dɛn we yu ad go sho ya.</string>
+    <string name="tasks_no_match">Nɔ wok nɔ mach yu filta.</string>
+    <string name="tasks_new_title">Nyu wok</string>
+    <string name="tasks_show_done">Sho wok dɛn we dɔn</string>
+    <string name="tasks_description_label">Diskripshɔn</string>
+    <string name="tasks_details_label">Ditel dɛn</string>
+    <string name="tasks_severity_label">Aw i siriɔs</string>
+    <string name="tasks_severity_standard">Nɔmal</string>
+    <string name="tasks_severity_important">Impɔtant</string>
+    <string name="tasks_severity_critical">Siriɔs bad</string>
+    <string name="tasks_type_task">Wok</string>
+    <string name="tasks_type_issue">Prɔblɛm</string>
+    <string name="tasks_deadline_label">Las tɛm</string>
+    <string name="tasks_cost_label">Kɔst</string>
+    <string name="tasks_done_label">I dɔn</string>
+    <string name="tasks_assignee_label">Pɔsin we de du am</string>
+    <string name="tasks_assignee_choose">Pik pɔsin we go du am</string>
+    <string name="tasks_item_choose">Pik wok dɛn</string>
+</resources>

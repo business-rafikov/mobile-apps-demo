@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button that sends the file with an email app. Max 20 characters. -->
+    <string name="sharing_target_email">Email</string>
+    <!-- Button that opens the list of all apps that can receive the file. Max 20 characters. -->
+    <string name="sharing_target_more">More…</string>
+    <!-- Button that saves the file in a folder the user chooses. Max 30 characters. -->
+    <string name="sharing_target_save">Save to device</string>
+    <!-- Default email subject. %1$s is the app name, %2$s a date. Max 80 characters. -->
+    <string name="sharing_subject">%1$s – data export, %2$s</string>
+    <!-- Email text with an unprotected export file. %1$d is the number of records, %2$s the file format such as XLSX. Max 100 characters. -->
+    <string name="sharing_body">Attached file: %2$s, records: %1$d</string>
+    <!-- Warning above the send buttons. %1$s is the file size. Max 150 characters. -->
+    <string name="sharing_large_file">This file is large (%1$s). Many email services reject attachments over 20 MB.</string>
+    <!-- Error when the chosen app does not open; the list of all apps opens instead. Max 80 characters. -->
+    <string name="sharing_app_missing">This app could not be opened. Choose another one.</string>
+    <!-- Error when the temporary export file was already deleted. Max 80 characters. -->
+    <string name="sharing_file_expired">The file is no longer available. Create it again.</string>
+    <!-- Confirmation after the file was saved on the device. Max 40 characters. -->
+    <string name="sharing_saved">File saved</string>
+    <!-- Error when saving the file on the device failed. Max 80 characters. -->
+    <string name="sharing_save_failed">The file could not be saved. Try again.</string>
+    <!-- Settings entry and page title: every file the user exported, backed up or sent from the app. Max 60 characters. -->
+    <string name="sharing_history_title">Exported and shared files</string>
+    <!-- Shown instead of the list of exported and shared files while it is empty. Max 60 characters. -->
+    <string name="sharing_history_empty">No files yet</string>
+    <!-- Above the list of exported and shared files: the app only knows that it handed a file to another app. Max 150 characters. -->
+    <string name="sharing_history_note">This list does not show whether a file arrived.</string>
+    <!-- Where a file went, when the receiving app is not known. Max 30 characters. -->
+    <string name="sharing_history_other_app">Another app</string>
+    <!-- Whether a listed file was encrypted; followed by a colon and Yes or No. Max 40 characters. -->
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

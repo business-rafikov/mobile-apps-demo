@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup banaavo</string>
+    <string name="data_backup_content">Backupmaan tamaaraa badhaa record, photaa ane audio clip hoy chhe, pan settings naheen.</string>
+    <string name="data_operation_running">Beejun kaam hajee chaale chhe. Te poorun thaay tyaan sudhee raah juo.</string>
+    <string name="data_restore">Backupmaanthee punahsthaapit karo</string>
+    <string name="data_restore_choose">Backup file pasand karo</string>
+    <string name="data_restore_wrong_password">Password khoto chhe</string>
+    <string name="data_restore_not_backup">Aa file bagadelee chhe athavaa aa appno backup nathee.</string>
+    <string name="data_restore_newer">Aa backup appnaa navaa versionthee banelo chhe. Pahelaan app update karo.</string>
+    <string name="data_restore_merge">Haalnaa datamaan umero</string>
+    <string name="data_restore_merge_text">Jo record bannemaan hoy, to chhelle badalaayelun version rakhaay chhe.</string>
+    <string name="data_restore_replace">Haalno data badalo</string>
+    <string name="data_restore_replace_text">Appmaan atyaare rahelo badho data pahelaan dileet thaay chhe.</string>
+    <string name="data_restore_done">Backup punahsthaapit thayo.</string>
+    <string name="data_restore_links">Phonenaa sampark saathe have na jodaayelaa samparko: %1$d</string>
+    <string name="data_retention_keep">Record raakhvaano samay</string>
+    <string name="data_retention_forever">Kaayam</string>
+    <string name="data_retention_custom">Potaanaa divaso ni sankhyaa</string>
+    <string name="data_retention_interval">Muddat puree thayelaa record dileet karo</string>
+    <string name="data_interval_daily">Daroj</string>
+    <string name="data_interval_weekly">Dar athvaadiye</string>
+    <string name="data_interval_biweekly">Dar 2 athvaadiye</string>
+    <string name="data_interval_monthly">Dar mahine (30 divas)</string>
+    <string name="data_retention_tasks">Muddat puree thayelaa kaam dileet karo</string>
+    <string name="data_retention_count">Hamnaan dileet thanaaraa record: %1$s</string>
+    <string name="data_retention_count_tasks">Hamnaan dileet thanaaraa kaam: %1$s</string>
+    <string name="data_retention_notice">Ghanaa deshomaan kar ane hisaabee kaaydaa pramaane vyavsaaynaa record ghanaan varsho sudhee raakhvaa pade chhe. Tenu paalan karvaanee javaabdaaree tamaaree chhe.</string>
+    <string name="data_reminder">Backupnu reminder</string>
+    <string name="data_reminder_off">Bandh</string>
+    <string name="data_reminder_text">Thodaa samaythee backup banaavyu nathee. Jo aa device khovaai jaay ke bagde, to tamaaro data pan khovaai jashe.</string>
+    <string name="data_delete_all">Badho data dileet karo</string>
+    <string name="data_delete_all_text">Aa appno badho data ane settings aa devicemaanthee dileet thashe. Tame save karelee ke mokalelee file raheshe.</string>
+    <string name="data_storage_alert">Storage lagabhag bharaaee gayun chhe: %1$s khaalee. Aa gatie te jaldee pooroon thaee shake chhe. Jagyaa khaalee karo, athavaa backup banaavee joonaa record dileet karo ke “%2$s” ghataado.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Bandh karo</string>
+    <string name="data_damaged">Aa appno data bagadee gayo chhe. Kashun dileet thayun nathee.</string>
+</resources>

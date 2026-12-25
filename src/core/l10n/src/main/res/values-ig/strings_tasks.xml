@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Enweghị ọrụ ọ bụla</string>
+    <string name="tasks_empty_body">Ọrụ ndị ị tinyere ga-apụta ebe a.</string>
+    <string name="tasks_no_match">Enweghị ọrụ dabara na nzacha gị.</string>
+    <string name="tasks_new_title">Ọrụ ọhụrụ</string>
+    <string name="tasks_show_done">Gosi ọrụ ndị emechara</string>
+    <string name="tasks_description_label">Nkọwa</string>
+    <string name="tasks_details_label">Nkọwa zuru ezu</string>
+    <string name="tasks_severity_label">Ịdị mkpa</string>
+    <string name="tasks_severity_standard">Nkịtị</string>
+    <string name="tasks_severity_important">Dị mkpa</string>
+    <string name="tasks_severity_critical">Dị oke mkpa</string>
+    <string name="tasks_type_task">Ọrụ</string>
+    <string name="tasks_type_issue">Nsogbu</string>
+    <string name="tasks_deadline_label">Oge njedebe</string>
+    <string name="tasks_cost_label">Ego</string>
+    <string name="tasks_done_label">Emechara</string>
+    <string name="tasks_assignee_label">Onye na-arụ ya</string>
+    <string name="tasks_assignee_choose">Họrọ onye ga-arụ ya</string>
+    <string name="tasks_item_choose">Họrọ ọrụ</string>
+</resources>

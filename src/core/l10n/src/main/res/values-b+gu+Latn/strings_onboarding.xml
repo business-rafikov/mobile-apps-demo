@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Tamaaree bhaashaa pasand karo</string>
+    <string name="onboarding_continue">Chaalu raakho</string>
+    <string name="onboarding_adult_title">Shun tamaaree unmar 18 ke vadhu chhe?</string>
+    <string name="onboarding_adult_body">Aa app maatr pukht vayanaa loko maate chhe. Krupaa kareene khaataree karo ke tamaaree unmar 18 varsh ke tethee vadhu chhe.</string>
+    <string name="onboarding_adult_yes">Haa, maaree unmar 18+ chhe</string>
+    <string name="onboarding_adult_no">Naa</string>
+    <string name="onboarding_not_adult_title">Maatr pukht vayanaa loko maate</string>
+    <string name="onboarding_not_adult_body">Aa app vaaparavaa maate tamaaree unmar 18 varsh ke tethee vadhu hovee joee.</string>
+    <string name="onboarding_close_app">App bandh karo</string>
+    <string name="onboarding_terms_title">Sharato ane gopaneeyataa</string>
+    <string name="onboarding_terms_body">Krupaa kareene neecheno darek dastaavej kholeene vaancho. Sveekaaro par tep kareene tame upayoganee sharato saathe sanmat thaao chho ane khaataree aapo chho ke tame gopaneeyataa neeti vaanchee chhe.</string>
+    <string name="onboarding_terms_updated_title">Update karelee sharato</string>
+    <string name="onboarding_terms_updated_body">Amaaraa kaanoonee dastaavejo badalaayaa chhe. Krupaa kareene neecheno darek dastaavej kholeene vaancho, pachhee app vaaparavaanun chaalu raakhavaa sveekaaro par tep karo.</string>
+    <string name="onboarding_terms_opened">Kholyun</string>
+    <string name="onboarding_terms_not_opened">Hajee kholyun nathee</string>
+    <string name="onboarding_terms_open_hint">Sveekaaro chaalu karavaa maate darek dastaavej kholo.</string>
+    <string name="onboarding_terms_accept">Sveekaaro</string>
+    <string name="onboarding_encryption_title">Tamaaro data ane encryption</string>
+    <string name="onboarding_encryption_body">Default reete tamaaro data aa device par encryption vinaa raakhavaamaan aave chhe. Jo tamaare encryption joee, to sanvedanasheel data daakhal karataa pahelaan te chaalu karo: Ekavaar encryption vinaa raakhelo data pachheethee devicenaa storagemaanthee bharosaapaatr reete bhoonsee shakaato nathee.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaalu karo</string>
+    <string name="onboarding_encryption_not_now">Hamanaan naheen</string>
+    <string name="onboarding_region_title">Desh ane chalan</string>
+    <string name="onboarding_region_body">Sankhyaao, taareekho ane phone nambar kevee reete dekhaay te tamaaro desh nakkee kare chhe. Chalan appnee badhee rakam maate vaparaay chhe.</string>
+    <string name="onboarding_region_country_label">Desh athavaa pradesh</string>
+    <string name="onboarding_region_currency_choose">Chalan pasand karo</string>
+</resources>

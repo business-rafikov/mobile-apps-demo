@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Hor…</string>
+    <string name="sharing_target_save">Device te save karo</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Naththi file: %2$s, records: %1$d</string>
+    <string name="sharing_large_file">Ih file vaddi hai (%1$s). Kai email services 20 MB ton vadde attachment nahin laindiyan.</string>
+    <string name="sharing_app_missing">Ih app nahin khulh saki. Koi hor chuno.</string>
+    <string name="sharing_file_expired">File hun nahin hai. Dubara banao.</string>
+    <string name="sharing_saved">File save ho gayi</string>
+    <string name="sharing_save_failed">File save nahin ho saki. Dubara koshish karo.</string>
+    <string name="sharing_history_title">Export ate share kitiyan filan</string>
+    <string name="sharing_history_empty">Haale koi file nahin</string>
+    <string name="sharing_history_note">File pahunchi ja nahin, ih list nahin dassdi.</string>
+    <string name="sharing_history_other_app">Koi hor app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

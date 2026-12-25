@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ga se nomoro ya mogala ye e nepagetšego. E lokiše, goba o kgethe naga ya yona o tloše dinomoro tše di okeditšwego.</string>
+    <string name="form_phone_country_choose">Kgetha naga</string>
+    <string name="form_phone_country_title">Naga ya nomoro</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Tše di šomišitšwego morago bjale</string>
+    <string name="form_phone_country_all">Dinaga le dilete ka moka</string>
+    <string name="form_error_required">Go a nyakega</string>
+    <string name="form_error_not_a_number">Tsenya nomoro.</string>
+    <string name="form_error_ambiguous_number">Nomoro ye ga e kwagale gabotse. Šomiša %1$s go didesimale o se tsenye dikarologanyi tša dikete.</string>
+    <string name="form_error_format">Sebopego ga se sa nepagala.</string>
+    <string name="form_error_below_min">E swanetše go ba bonyane %1$s.</string>
+    <string name="form_error_above_max">Ga e swanele go feta %1$s.</string>
+    <string name="form_error_phone_characters">Šomiša dinomoro, +, dikgoba, mešetwana le masaka feela.</string>
+    <string name="form_error_email">Tsenya aterese ya imeile go swana le leina@example.com.</string>
+    <string name="form_error_no_currency">Ga go tšhelete ye e beilwego. Kgetha ye nngwe go Dipeakanyo.</string>
+    <string name="form_error_scan">Khoutu ye ga e šomišege. E bale gape.</string>
+    <string name="form_error_value">Boleng bjo ga bo šomišege. Bo tsenye gape.</string>
+    <string name="form_error_messenger_no_phone">Tirelo ye ga e nyake batho ka nomoro ya mogala. Tsenya leina la mošomiši.</string>
+    <string name="form_error_messenger_username">Leina le la mošomiši goba ID ga di nepagale tirelong ye.</string>
+    <string name="form_error_messenger_link">Linki ye ga se linki ya phrofaele ya tirelo ye.</string>
+    <string name="form_error_messenger_workspace">Tsenya leina la workspace go tšwa atereseng ya yona (leina.slack.com).</string>
+    <string name="form_error_messenger_name">Tsenya leina la app ya melaetša (go fihla ditlhaka tše 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Tsenya bonyane tlhaka e %d.</item>
+        <item quantity="other">Tsenya bonyane ditlhaka tše %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">O se fete tlhaka e %d.</item>
+        <item quantity="other">O se fete ditlhaka tše %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">O se fete desimale e %d.</item>
+        <item quantity="other">O se fete didesimale tše %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kgetha bonyane kgetho e %d.</item>
+        <item quantity="other">Kgetha bonyane dikgetho tše %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">O se kgethe go feta %d.</item>
+        <item quantity="other">O se kgethe go feta %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ga e a bewa</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Aowa</string>
+    <string name="form_action_clear">Phumola</string>
+    <string name="form_time_title">Kgetha nako</string>
+    <string name="form_currency_title">Tšhelete</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomoro ya mogala</string>
+    <string name="form_messenger_kind_username">Leina la mošomiši</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App ya melaetša</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya leloko</string>
+    <string name="form_scan_none">Ga go se se badilwego</string>
+    <string name="form_scan_read">Bala go tšwa seswantšhong</string>
+    <string name="form_scan_read_again">Bala gape</string>
+    <string name="form_scan_format">Sebopego: %1$s</string>
+    <string name="form_photos_label">Diswantšho</string>
+    <string name="form_clips_label">Medumo</string>
+</resources>

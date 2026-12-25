@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ڈیوائس دی سٹوریج بھر ڳئی ہے۔ کجھ جاہ خالی کرو تے ولا کوشش کرو۔</string>
+    <string name="errors_save_failed">محفوظ نہیں تھی سڳیا۔ ولا کوشش کرو۔</string>
+    <string name="errors_settings_unreadable">سیٹنگ پڑھی نہیں ون٘ڄ سڳدی۔ ولا کوشش کرو۔</string>
+    <string name="errors_settings_reset">سیٹنگ خراب تھی ڳئی ہئی تے ری سیٹ کر ݙتی ڳئی ہے۔ اوں کوں چیک کرو۔</string>
+</resources>

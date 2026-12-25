@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pembagian dengan nol</string>
+    <string name="calculation_error_overflow">Angka terlalu besar</string>
+    <string name="calculation_error_invalid_input">Input tidak valid</string>
+    <string name="calculation_verify_results">Periksa hasilnya sebelum digunakan secara resmi.</string>
+</resources>

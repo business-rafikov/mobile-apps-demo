@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Apa kusunga pa cipangilwa paisula. Fumyeniko ifintu kabili esheni na kabili.</string>
+    <string name="errors_save_failed">Ukusunga takwacitike. Esheni na kabili.</string>
+    <string name="errors_settings_unreadable">Ifyakupanga tafileibelengwa. Esheni na kabili.</string>
+    <string name="errors_settings_reset">Ifyakupanga fyalonaike kabili fyabwelela kuntendekelo. Fipitulukeni.</string>
+</resources>

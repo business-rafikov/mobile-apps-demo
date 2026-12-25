@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Cheez</string>
+    <string name="home_section_tasks">Kaam</string>
+    <string name="home_section_contacts">Raabt</string>
+    <string name="home_section_groups">Group</string>
+    <string name="home_section_categories">Zumre</string>
+    <string name="home_section_locations">Jaay</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Nov cheez</string>
+</resources>

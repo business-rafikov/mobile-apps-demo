@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ਪੰਜਾਬੀ</string>
+    <string name="languages_group_africa_european">ਅਫ਼ਰੀਕਾ – ਯੂਰਪੀ ਭਾਸ਼ਾਵਾਂ</string>
+    <string name="languages_group_europe">ਯੂਰਪ</string>
+    <string name="languages_group_africa_indigenous">ਅਫ਼ਰੀਕਾ – ਸਥਾਨਕ ਭਾਸ਼ਾਵਾਂ</string>
+    <string name="languages_group_central_asia">ਮੱਧ ਏਸ਼ੀਆ</string>
+    <string name="languages_group_east_asia">ਪੂਰਬੀ ਏਸ਼ੀਆ</string>
+    <string name="languages_group_south_asia">ਭਾਰਤ, ਪਾਕਿਸਤਾਨ ਅਤੇ ਗੁਆਂਢੀ ਦੇਸ਼</string>
+    <string name="languages_group_latin_america">ਲਾਤੀਨੀ ਅਮਰੀਕਾ</string>
+    <string name="languages_group_middle_east">ਮੱਧ ਪੂਰਬ</string>
+    <string name="languages_group_southeast_asia">ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ</string>
+    <string name="languages_country_section">%1$s ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ</string>
+    <string name="languages_country_section_unknown">ਸੁਝਾਈਆਂ ਭਾਸ਼ਾਵਾਂ</string>
+</resources>

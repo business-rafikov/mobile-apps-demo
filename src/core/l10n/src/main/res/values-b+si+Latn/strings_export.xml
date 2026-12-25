@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Aakruthiya</string>
+    <string name="export_file_summary">Saaraanshaya</string>
+    <string name="export_file_created">Saedoo dinaya</string>
+    <string name="export_count">Waarthaa: %1$d</string>
+    <string name="export_format_xlsx">Paethurumpatha (XLSX)</string>
+    <string name="export_format_csv">Sarala waguwa (CSV)</string>
+    <string name="export_format_txt">Kiyawiya haeki paeta (TXT)</string>
+    <string name="export_include_photos">Chhaayaaroopa aethulath karanna</string>
+    <string name="export_include_audio">Audio clip aethulath karanna</string>
+    <string name="export_state_protected">Gonu murapadayakin aarakshaa kerae.</string>
+    <string name="export_state_unprotected">Gonu aarakshaa nowae. Gonuwa laebena ona kenekuta eya kiyawiya haeka, paniwida ho email sewaawatath.</string>
+    <string name="export_password_label">Murapadaya</string>
+    <string name="export_password_show">Murapadaya penwanna</string>
+    <string name="export_password_hide">Murapadaya sangawanna</string>
+    <string name="export_password_generate">Murapadayak saadanna</string>
+    <string name="export_password_too_short">Awama wasayen akuru %1$dk yodanna.</string>
+    <string name="export_password_weak">Durwala murapadaya</string>
+    <string name="export_password_medium">Madhyama murapadaya</string>
+    <string name="export_password_strong">Shakthimath murapadaya</string>
+    <string name="export_password_guidance">Murapadaya gonuwata wadaa wenas maargayakin yawanna. Labannaata AES sankethanaya kala ZIP gonu harina waedasatahanak awashyayi, udaaharana 7-Zip, WinRAR ho Keka.</string>
+    <string name="export_notice_title">Apanayanayata pera</string>
+    <string name="export_notice_body">• Gonuwa mema app eke aarakshaawen ivath wae.\n• Eya laebenne kaatada, oba yawanne kesedha yana wagakeema obatayi.\n• Messenger ho email magin yawana paudgalika daththa sandahaa daththa aarakshana neethiya adaala wiya haeka.</string>
+    <string name="export_notice_hide">Naewatha penwanna epaa</string>
+    <string name="export_create">Gonuwa saadanna</string>
+    <string name="export_phase_preparing">Soodaanam wemin…</string>
+    <string name="export_phase_records">Waarthaa liyamin…</string>
+    <string name="export_phase_attachments">Chhaayaaroopa haa audio clip ekathu karamin…</string>
+    <string name="export_phase_finishing">Awasan karamin…</string>
+    <string name="export_failed">Gonuwa saadeemata nohaeki wiya. Naewatha uthsaaha karanna.</string>
+    <string name="export_storage_full">Pramaanawath ida naetha. Awama %1$sk nidahas kara naewatha uthsaaha karanna.</string>
+    <string name="export_ready">Gonuwa soodaanam.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

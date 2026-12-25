@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device storage a khat tawh. Hmun tihlawn la tum leh rawh.</string>
+    <string name="errors_save_failed">Vawn theih a ni lo. Tum leh rawh.</string>
+    <string name="errors_settings_unreadable">Settings chhiar theih a ni lo. Tum leh rawh.</string>
+    <string name="errors_settings_reset">Settings a chhia a, siam that a ni ta. En rawh.</string>
+</resources>

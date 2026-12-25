@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Mayo pang rekord</string>
+    <string name="records_empty_body_add">An mga rekord na idinugang mo mahihiling digdi.</string>
+    <string name="records_load_failed">Dai nakarga an mga rekord.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ayos: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Maski ano</string>
+    <string name="records_no_match">Mayong rekord na kaagid kan saimong hinahanap o filter.</string>
+    <string name="records_clear_search_and_filters">Pahiron an paghanap asin filter</string>
+    <string name="records_delete_title">Pahiron an rekord na ini?</string>
+    <string name="records_delete_body">Mapahiro man an mga litrato, audio clip, link asin mga pagbabago kaini na dai pa na-save. Dai na ini mabawi.</string>
+    <string name="records_delete_photos">Litrato: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Pahiron an mga piniling rekord?</string>
+    <string name="records_delete_many_body">Mapahiro man an saindang mga litrato, audio clip, link asin mga pagbabago na dai pa na-save. Dai na ini mabawi.</string>
+    <string name="records_selected_count">Pinili: %1$d</string>
+    <string name="records_select_all">Pilion gabos</string>
+    <string name="records_delete_failed">Dai nakapahiro. Probaran giraray.</string>
+    <string name="records_missing">Mayo na an rekord na ini.</string>
+    <string name="records_item_none">Mayong rekord</string>
+    <string name="records_item_choose">Pumili nin mga rekord</string>
+    <string name="records_filter_more">Dagdag na filter</string>
+    <string name="records_filter_form_body">Ipinapahiling an mga rekord na tugma sa dai mababa sa sarong pinili sa kada grupong ginagamit mo. An kategorya kabali an mga subkategorya kaini.</string>
+    <string name="records_filter_task_types">Mga klase nin gibohon</string>
+    <string name="records_filter_apply">Ipahiling an mga rekord</string>
+</resources>

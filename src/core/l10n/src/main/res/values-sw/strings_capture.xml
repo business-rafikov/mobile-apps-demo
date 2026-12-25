@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kusoma QR</string>
+    <string name="capture_qr_tips_body">QR inasomwa kwenye kifaa hiki kutoka kwenye picha yako. Kwa matokeo bora:\n• Piga picha ya QR moja tu. Picha ikionyesha QR kadhaa tofauti, hakuna inayosomwa.\n• Weka QR yote ndani ya picha, pamoja na ukingo mweupe unaoizunguka.\n• Hakikisha QR inaonekana wazi, ina mwanga wa kutosha, si ndogo sana na imepigwa picha kutoka mbele.\n• Epuka mng\'ao, mikunjo na sehemu zilizopinda.\nBaadhi ya QR haziwezi kusomwa: zilizoharibika au zenye mapambo mengi (nembo kubwa, utofautishaji mdogo), aina ndogo kama Micro QR na QR ya mstatili, QR zilizogawanywa katika misimbo kadhaa iliyounganishwa, na aina nyingine za msimbopau.</string>
+    <string name="capture_barcode_tips_title">Kusoma msimbopau</string>
+    <string name="capture_barcode_tips_body">Msimbopau unasomwa kwenye kifaa hiki kutoka kwenye picha yako. Kwa matokeo bora:\n• Piga picha ya msimbopau mmoja tu. Picha ikionyesha misimbopau kadhaa tofauti, hakuna unaosomwa.\n• Weka msimbopau wote ndani ya picha, pamoja na nafasi nyeupe kwenye ncha zote mbili.\n• Shika kamera wima na karibu vya kutosha ili mistari ijaze sehemu kubwa ya upana wa picha, na hakikisha inaonekana wazi.\n• Epuka mng\'ao na sehemu zilizopinda.\nBaadhi ya misimbopau haiwezi kusomwa: iliyoharibika, iliyokatika au midogo sana, misimbopau iliyorundikwa, na misimbo ya 2D kama QR.</string>
+    <string name="capture_action_save">Hifadhi</string>
+    <string name="capture_saved">Rekodi imehifadhiwa</string>
+    <string name="capture_save_failed">Rekodi haikuweza kuhifadhiwa. Jaribu tena.</string>
+    <string name="capture_unsaved_title">Futa ulichoingiza?</string>
+    <string name="capture_unsaved_body">Rekodi hii bado haijahifadhiwa. Ukiondoka sasa, ulichoingiza kitapotea.</string>
+    <string name="capture_unsaved_discard">Futa</string>
+    <string name="capture_unsaved_keep">Endelea kuhariri</string>
+    <string name="capture_draft_resume_text">Una rekodi ambayo haijahifadhiwa ya %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Una mabadiliko ambayo hayajahifadhiwa ya %1$s.</string>
+    <string name="capture_draft_resume">Endelea</string>
+    <string name="capture_draft_discard">Ifute</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Picha %1$d kati ya %2$d</item>
+        <item quantity="other">Picha %1$d kati ya %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ongeza angalau picha %d.</item>
+        <item quantity="other">Ongeza angalau picha %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Piga picha</string>
+    <string name="capture_photo_choose">Chagua picha</string>
+    <string name="capture_photo_description">Picha ya %1$d</string>
+    <string name="capture_attachment_earlier">Mbele</string>
+    <string name="capture_attachment_later">Nyuma</string>
+    <string name="capture_attachment_remove">Ondoa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Klipu ya sauti %1$d kati ya %2$d</item>
+        <item quantity="other">Klipu za sauti %1$d kati ya %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ongeza angalau klipu %d ya sauti.</item>
+        <item quantity="other">Ongeza angalau klipu %d za sauti.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hadi %1$s kwa kila klipu</string>
+    <string name="capture_audio_clip">Klipu ya %1$d, %2$s</string>
+    <string name="capture_audio_play">Cheza</string>
+    <string name="capture_audio_stop_playback">Simamisha</string>
+    <string name="capture_audio_record">Rekodi</string>
+    <string name="capture_audio_choose">Chagua faili za sauti</string>
+    <string name="capture_audio_recording">Inarekodi %1$s</string>
+    <string name="capture_audio_stop_recording">Simamisha</string>
+    <string name="capture_media_processing">Inachakata…</string>
+    <string name="capture_microphone_title">Maikrofoni</string>
+    <string name="capture_microphone_explanation">Ili kurekodi klipu za sauti, programu hii inahitaji ruhusa ya kutumia maikrofoni. Inarekodi tu unaporekodi klipu, na huhifadhi klipu kwenye kifaa hiki.</string>
+    <string name="capture_microphone_continue">Endelea</string>
+    <string name="capture_microphone_off">Ruhusa ya maikrofoni imezimwa kwa programu hii, kwa hiyo haiwezi kurekodi. Unaweza kuiwasha kwenye mipangilio ya programu, au kuongeza faili za sauti badala yake.</string>
+    <string name="capture_microphone_settings">Fungua mipangilio</string>
+    <string name="capture_scan_take_picture">Piga picha</string>
+    <string name="capture_scan_choose_picture">Chagua picha</string>
+    <string name="capture_scan_not_found">Hakuna msimbo uliopatikana kwenye picha. Soma vidokezo na ujaribu tena.</string>
+    <string name="capture_scan_several">Picha inaonyesha misimbo kadhaa. Piga picha ya msimbo mmoja tu.</string>
+    <string name="capture_scan_unreadable">Picha hii haiwezi kusomwa.</string>
+    <string name="capture_photo_limit">Rekodi tayari ina idadi ya juu ya picha inayoruhusiwa.</string>
+    <string name="capture_photo_unreadable">Picha hii haiwezi kutumika.</string>
+    <string name="capture_audio_limit">Rekodi tayari ina idadi ya juu ya klipu za sauti inayoruhusiwa.</string>
+    <string name="capture_audio_too_long">Klipu hii ya sauti ni ndefu mno.</string>
+    <string name="capture_audio_unreadable">Faili hii ya sauti haiwezi kutumika.</string>
+    <string name="capture_audio_recording_failed">Kurekodi hakukuweza kuanza. Jaribu tena.</string>
+    <string name="capture_audio_playback_failed">Klipu hii ya sauti haiwezi kuchezwa.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Xicuepa</string>
+    <string name="common_busy">Motequipanohua…</string>
+    <string name="common_busy_still_working">Noja motequipanohua. Hueli quiquixtis achi tiempo.</string>
+    <string name="common_action_ok">Quema</string>
+    <string name="common_action_cancel">Xiccahua</string>
+    <string name="common_search_label">Xictemo</string>
+    <string name="common_search_nothing_found">Amo tlen moahsic</string>
+    <string name="common_action_retry">Occeppa</string>
+    <string name="common_action_home">Calli</string>
+    <string name="common_action_filter">Xicpehpena</string>
+    <string name="common_action_add_new">Xictlalli yancuic</string>
+    <string name="common_action_delete">Xiquixpolo</string>
+    <string name="common_action_done">Ye otlan</string>
+    <string name="common_action_export">Xicquixti</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Mocauhticah…</string>
+    <string name="common_progress_cancel_title">¿Moquetzaz axcan?</string>
+    <string name="common_progress_cancel_body">Tlen omochiuh axcan motlazaz.</string>
+    <string name="common_progress_cancel_confirm">Xicquetza</string>
+    <string name="common_progress_cancel_keep">Xictoquili</string>
+</resources>

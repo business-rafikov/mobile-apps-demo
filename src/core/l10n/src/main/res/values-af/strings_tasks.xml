@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Nog geen take nie</string>
+    <string name="tasks_empty_body">Take wat jy byvoeg, verskyn hier.</string>
+    <string name="tasks_no_match">Geen take pas by jou filter nie.</string>
+    <string name="tasks_new_title">Nuwe taak</string>
+    <string name="tasks_show_done">Wys voltooide take</string>
+    <string name="tasks_description_label">Beskrywing</string>
+    <string name="tasks_details_label">Besonderhede</string>
+    <string name="tasks_severity_label">Erns</string>
+    <string name="tasks_severity_standard">Standaard</string>
+    <string name="tasks_severity_important">Belangrik</string>
+    <string name="tasks_severity_critical">Kritiek</string>
+    <string name="tasks_type_task">Taak</string>
+    <string name="tasks_type_issue">Probleem</string>
+    <string name="tasks_deadline_label">Sperdatum</string>
+    <string name="tasks_cost_label">Koste</string>
+    <string name="tasks_done_label">Voltooi</string>
+    <string name="tasks_assignee_label">Verantwoordelike</string>
+    <string name="tasks_assignee_choose">Kies verantwoordelike</string>
+    <string name="tasks_item_choose">Kies take</string>
+</resources>

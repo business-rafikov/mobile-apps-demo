@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code، DENSO WAVE INCORPORATED جو رجسٽرڊ ٽريڊمارڪ آهي.</string>
+    <string name="about_legal_terms">استعمال جون شرطون</string>
+    <string name="about_legal_privacy">رازداري پاليسي</string>
+    <string name="about_legal_addendum">اضافي شرطون</string>
+    <string name="about_title">ايپ بابت</string>
+    <string name="about_contacts">ڊولپر سان رابطو</string>
+    <string name="about_contacts_subject">%1$s بابت سوال</string>
+    <string name="about_contacts_hint">پيغام اوهان جي چونڊيل ايپ ذريعي موڪليا وڃن ٿا ۽ ان ايپ جي رازداري پاليسي لاڳو ٿئي ٿي. ٻين ماڻهن جو ذاتي ڊيٽا نه موڪليو.</string>
+    <string name="about_open_failed">ڪا به ايپ هن کي کولي نٿي سگهي.</string>
+    <string name="about_copy">ڪاپي ڪريو</string>
+    <string name="about_version">ايپ جو نسخو</string>
+    <string name="about_copyright">© %1$s %2$s. سڀ حق محفوظ آهن.</string>
+    <string name="about_licences">اوپن سورس لائسنس</string>
+    <string name="about_diagnostics_send">تشخيصي معلومات موڪليو</string>
+    <string name="about_diagnostics_clear">تشخيصي لاگ صاف ڪريو</string>
+    <string name="about_diagnostics_preview">بلڪل اهو ئي موڪليو ويندو.</string>
+    <string name="about_diagnostics_empty">لاگ خالي آهي.</string>
+</resources>

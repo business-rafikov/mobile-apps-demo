@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Takuli ifilembwa</string>
+    <string name="records_empty_body_add">Ifilembwa ifyo mulundako fikalamoneka pano.</string>
+    <string name="records_load_failed">Ifilembwa tafyaletelwe.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Bikeni: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Icili conse</string>
+    <string name="records_no_match">Takuli icilembwa icilinga ne fyo mulefwaya nangu ama-filter.</string>
+    <string name="records_clear_search_and_filters">Fumyapo ukufwaya na ma-filter</string>
+    <string name="records_delete_title">Fumyapo icilembwa ici?</string>
+    <string name="records_delete_body">Ifikope fyaciko, amashiwi, ukulundana no kwaluka ukushasungilwe nafyo fikafumyapo. Ici tekuti cibweshiwe.</string>
+    <string name="records_delete_photos">Ifikope: %1$d</string>
+    <string name="records_delete_clips">Amashiwi: %1$d</string>
+    <string name="records_delete_many_title">Fumyapo ifilembwa mwasala?</string>
+    <string name="records_delete_many_body">Ifikope fyafiko, amashiwi, ukulundana no kwaluka ukushasungilwe nafyo fikafumyapo. Ici tekuti cibweshiwe.</string>
+    <string name="records_selected_count">Ifyasalwa: %1$d</string>
+    <string name="records_select_all">Saleni fyonse</string>
+    <string name="records_delete_failed">Ukufumyapo takwacitike. Esheni na kabili.</string>
+    <string name="records_missing">Icilembwa ici tacicipo.</string>
+    <string name="records_item_none">Takuli ifilembwa</string>
+    <string name="records_item_choose">Saleni ifilembwa</string>
+    <string name="records_filter_more">Fyakusalilako fimbi</string>
+    <string name="records_filter_form_body">Cilelanga ifilembwa ifilingene ne cisalilwe cimo nangu ukucilapo mwibumba lyonse ilyo mulebomfya. Umusango walisanshamo ne misango iinono.</string>
+    <string name="records_filter_task_types">Imisango ya milimo</string>
+    <string name="records_filter_apply">Langeni ifilembwa</string>
+</resources>

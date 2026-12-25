@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">தலைப்பு</string>
+    <string name="domain_fields_description_label">விளக்கம்</string>
+    <string name="domain_fields_rate_label">விகிதம்</string>
+    <string name="domain_fields_enabled_label">இயக்கத்தில்</string>
+    <string name="domain_fields_phone_label">தொலைபேசி</string>
+    <string name="domain_fields_photos_label">படங்கள்</string>
+    <string name="domain_fields_voice_notes_label">குரல் குறிப்புகள்</string>
+    <string name="domain_fields_reference_qr_label">குறிப்பு QR</string>
+    <string name="domain_fields_barcode_label">பார்கோடு</string>
+</resources>

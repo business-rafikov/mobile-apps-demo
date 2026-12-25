@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR वाचप</string>
+    <string name="capture_qr_tips_body">QR ह्या डिवायसार तुमच्या फोटोंतल्यान वाचतात. बरे निकाल मेळपाक:\n• फकत एका QR चो फोटो काडात. फोटोंत जायते वेगवेगळे QR दिसले जाल्यार एकूय वाचचो ना.\n• पुराय QR फोटोंत दवरात, ताच्या भोंवतणच्या उजवाडी कांठा सयत.\n• QR स्पश्ट आसा, उजवाड पुरो आसा, खूब ल्हान ना आनी मुखावेल्यान फोटो काडला हें पळयात.\n• चकचकाट, घडयो आनी बाकी पृश्ठभाग टाळात.\nकांय QR वाचूंक मेळनात: मोडिल्ले वा खूब सजयल्ले (व्हडले लोगो, उणो कॉन्ट्रास्ट), ल्हान प्रकार जशे Micro QR आनी आयताकार QR, जायत्या जोडिल्ल्या code मदीं वांटिल्ले QR, आनी हेर प्रकारचे barcode.</string>
+    <string name="capture_barcode_tips_title">barcode वाचप</string>
+    <string name="capture_barcode_tips_body">barcode ह्या डिवायसार तुमच्या फोटोंतल्यान वाचतात. बरे निकाल मेळपाक:\n• फकत एका barcode चो फोटो काडात. फोटोंत जायते वेगवेगळे barcode दिसले जाल्यार एकूय वाचचो ना.\n• पुराय barcode फोटोंत दवरात, दोनूय तोंकांच्या उजवाडी कांठा सयत.\n• कॅमेरा सरळ धरात आनी इतलो लागीं दवरात की रेशा फोटोच्या रुंदायेचो व्हडलो भाग भरतात, आनी त्यो स्पश्ट आसात हें पळयात.\n• चकचकाट आनी बाकी पृश्ठभाग टाळात.\nकांय barcode वाचूंक मेळनात: मोडिल्ले, कापिल्ले वा खूब ल्हान, एकामेकांवयर दवरिल्ले barcode, आनी 2D code जशे QR.</string>
+    <string name="capture_action_save">सांबाळ</string>
+    <string name="capture_saved">नोंद सांबाळ्ळी</string>
+    <string name="capture_save_failed">नोंद सांबाळूंक जाली ना. परत यत्न करात.</string>
+    <string name="capture_unsaved_title">भरिल्लें काडून उडोवचें?</string>
+    <string name="capture_unsaved_body">ही नोंद अजून सांबाळूंक ना. तुमी आतां भायर सरले जाल्यार तुमी भरिल्लें सगळें ना जातलें.</string>
+    <string name="capture_unsaved_discard">काडून उडय</string>
+    <string name="capture_unsaved_keep">बदल चालू दवर</string>
+    <string name="capture_draft_resume_text">तुमचे कडेन %1$s ची एक सांबाळूंक नाशिल्ली नोंद आसा.</string>
+    <string name="capture_draft_resume_changes_text">तुमचे कडेन %1$s चे सांबाळूंक नाशिल्ले बदल आसात.</string>
+    <string name="capture_draft_resume">चालू दवर</string>
+    <string name="capture_draft_discard">ती काडून उडय</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d पयकीं %1$d फोटो</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">उणेंत उणे %d फोटो जोडात.</item>
+    </plurals>
+    <string name="capture_photo_take">फोटो काड</string>
+    <string name="capture_photo_choose">फोटो वेंच</string>
+    <string name="capture_photo_description">फोटो %1$d</string>
+    <string name="capture_attachment_earlier">आदीं</string>
+    <string name="capture_attachment_later">उपरांत</string>
+    <string name="capture_attachment_remove">काड</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d पयकीं %1$d ऑडियो क्लिप</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">उणेंत उणे %d ऑडियो क्लिप जोडात.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">दर एका क्लिपाक %1$s मेरेन</string>
+    <string name="capture_audio_clip">क्लिप %1$d, %2$s</string>
+    <string name="capture_audio_play">चालू कर</string>
+    <string name="capture_audio_stop_playback">थांबय</string>
+    <string name="capture_audio_record">रेकॉर्ड कर</string>
+    <string name="capture_audio_choose">ऑडियो फायली वेंच</string>
+    <string name="capture_audio_recording">रेकॉर्डिंग %1$s</string>
+    <string name="capture_audio_stop_recording">थांबय</string>
+    <string name="capture_media_processing">प्रक्रिया चालू आसा…</string>
+    <string name="capture_microphone_title">मायक्रोफोन</string>
+    <string name="capture_microphone_explanation">ऑडियो क्लिप रेकॉर्ड करपाक ह्या ॲपाक मायक्रोफोनाचो प्रवेश जाय. तुमी क्लिप रेकॉर्ड करतात तेन्नाच तो रेकॉर्ड करता, आनी क्लिप ह्या डिवायसार दवरता.</string>
+    <string name="capture_microphone_continue">फुडें वच</string>
+    <string name="capture_microphone_off">ह्या ॲपा खातीर मायक्रोफोनाचो प्रवेश बंद आसा, देखून तो रेकॉर्ड करूंक शकना. तुमी ॲप सेटिंगांनी तो चालू करूंक शकतात, वा ऑडियो फायली जोडूंक शकतात.</string>
+    <string name="capture_microphone_settings">सेटिंग उगडात</string>
+    <string name="capture_scan_take_picture">फोटो काड</string>
+    <string name="capture_scan_choose_picture">फोटो वेंच</string>
+    <string name="capture_scan_not_found">फोटोंत खंयचोच code मेळूंक ना. सुचोवण्यो पळयात आनी परत यत्न करात.</string>
+    <string name="capture_scan_several">फोटोंत जायते code आसात. फकत एका code चो फोटो काडात.</string>
+    <string name="capture_scan_unreadable">हो फोटो वाचूंक मेळना.</string>
+    <string name="capture_photo_limit">नोंदींत आदींच चड करून परवानगी आशिल्ले फोटो आसात.</string>
+    <string name="capture_photo_unreadable">हो फोटो वापरूंक मेळना.</string>
+    <string name="capture_audio_limit">नोंदींत आदींच चड करून परवानगी आशिल्ल्यो ऑडियो क्लिप आसात.</string>
+    <string name="capture_audio_too_long">ही ऑडियो क्लिप खूब लांब आसा.</string>
+    <string name="capture_audio_unreadable">ही ऑडियो फायल वापरूंक मेळना.</string>
+    <string name="capture_audio_recording_failed">रेकॉर्डिंग सुरू जावंक ना. परत यत्न करात.</string>
+    <string name="capture_audio_playback_failed">ही ऑडियो क्लिप चालू जायना.</string>
+</resources>

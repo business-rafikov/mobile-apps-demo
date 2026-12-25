@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Ստեղծել պահուստ</string>
+    <string name="data_backup_content">Պահուստը պարունակում է Ձեր բոլոր գրառումները, լուսանկարներն ու ձայնագրությունները, բայց ոչ կարգավորումները։</string>
+    <string name="data_operation_running">Մեկ այլ գործողություն դեռ ընթացքի մեջ է։ Սպասեք, մինչև այն ավարտվի։</string>
+    <string name="data_restore">Վերականգնել պահուստից</string>
+    <string name="data_restore_choose">Ընտրել պահուստի ֆայլը</string>
+    <string name="data_restore_wrong_password">Սխալ գաղտնաբառ</string>
+    <string name="data_restore_not_backup">Այս ֆայլը վնասված է կամ այս հավելվածի պահուստը չէ։</string>
+    <string name="data_restore_newer">Այս պահուստը ստեղծվել է հավելվածի ավելի նոր տարբերակով։ Նախ թարմացրեք հավելվածը։</string>
+    <string name="data_restore_merge">Ավելացնել առկա տվյալներին</string>
+    <string name="data_restore_merge_text">Եթե գրառումը կա երկուսում էլ, պահվում է վերջին փոփոխված տարբերակը։</string>
+    <string name="data_restore_replace">Փոխարինել առկա տվյալները</string>
+    <string name="data_restore_replace_text">Նախ ջնջվում են հավելվածում այժմ եղած բոլոր տվյալները։</string>
+    <string name="data_restore_done">Պահուստը վերականգնվեց։</string>
+    <string name="data_restore_links">Հեռախոսի կոնտակտի հետ այլևս չկապված կոնտակտներ՝ %1$d</string>
+    <string name="data_retention_keep">Գրառումների պահպանման ժամկետը</string>
+    <string name="data_retention_forever">Ընդմիշտ</string>
+    <string name="data_retention_custom">Օրերի Ձեր թիվը</string>
+    <string name="data_retention_interval">Ջնջել ժամկետանց գրառումները</string>
+    <string name="data_interval_daily">Ամեն օր</string>
+    <string name="data_interval_weekly">Ամեն շաբաթ</string>
+    <string name="data_interval_biweekly">2 շաբաթը մեկ</string>
+    <string name="data_interval_monthly">Ամեն ամիս (30 օր)</string>
+    <string name="data_retention_tasks">Ջնջել ժամկետանց առաջադրանքները</string>
+    <string name="data_retention_count">Հիմա ջնջվող գրառումներ՝ %1$s</string>
+    <string name="data_retention_count_tasks">Հիմա ջնջվող առաջադրանքներ՝ %1$s</string>
+    <string name="data_retention_notice">Շատ երկրներում հարկային և հաշվապահական օրենքները պահանջում են գործարար գրառումները պահել մի քանի տարի։ Դրանց պահպանման պատասխանատուն Դուք եք։</string>
+    <string name="data_reminder">Պահուստի հիշեցում</string>
+    <string name="data_reminder_off">Անջատված</string>
+    <string name="data_reminder_text">Որոշ ժամանակ է՝ պահուստ չի ստեղծվել։ Եթե այս սարքը կորչի կամ փչանա, Ձեր տվյալները նույնպես կկորչեն։</string>
+    <string name="data_delete_all">Ջնջել բոլոր տվյալները</string>
+    <string name="data_delete_all_text">Այս հավելվածի բոլոր տվյալներն ու կարգավորումները կջնջվեն այս սարքից։ Ձեր պահած կամ ուղարկած ֆայլերը կմնան։</string>
+    <string name="data_storage_alert">Հիշողությունը գրեթե լի է․ ազատ է %1$s։ Այս տեմպով այն շուտով կարող է սպառվել։ Ազատեք տեղ, կամ պահուստ ստեղծեք և ջնջեք հին գրառումները կամ կրճատեք «%2$s»-ը։</string>
+    <string name="data_storage_settings">Հիշողության կարգավորումներ</string>
+    <string name="data_settings_open">Տվյալների կարգավորումներ</string>
+    <string name="data_storage_close">Փակել</string>
+    <string name="data_damaged">Այս հավելվածի տվյալները վնասված են։ Ոչինչ չի ջնջվել։</string>
+</resources>

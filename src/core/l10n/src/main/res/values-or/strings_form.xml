@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ଏହା ଠିକ୍ ଫୋନ୍ ନମ୍ବର ନୁହେଁ। ଏହାକୁ ସୁଧାରନ୍ତୁ, କିମ୍ବା ଏହାର ଦେଶ ବାଛି ଅତିରିକ୍ତ ଅଙ୍କ ହଟାନ୍ତୁ।</string>
+    <string name="form_phone_country_choose">ଦେଶ ବାଛନ୍ତୁ</string>
+    <string name="form_phone_country_title">ନମ୍ବରର ଦେଶ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ନିକଟରେ ବ୍ୟବହୃତ</string>
+    <string name="form_phone_country_all">ସମସ୍ତ ଦେଶ ଓ ଅଞ୍ଚଳ</string>
+    <string name="form_error_required">ଆବଶ୍ୟକ</string>
+    <string name="form_error_not_a_number">ଗୋଟିଏ ସଂଖ୍ୟା ଦିଅନ୍ତୁ।</string>
+    <string name="form_error_ambiguous_number">ଏହି ସଂଖ୍ୟା ସ୍ପଷ୍ଟ ନୁହେଁ। ଦଶମିକ ପାଇଁ %1$s ବ୍ୟବହାର କରନ୍ତୁ ଏବଂ ହଜାର ବିଭାଜକ ଦିଅନ୍ତୁ ନାହିଁ।</string>
+    <string name="form_error_format">ଫର୍ମାଟ୍ ଠିକ୍ ନୁହେଁ।</string>
+    <string name="form_error_below_min">ଅତି କମରେ %1$s ହେବା ଆବଶ୍ୟକ।</string>
+    <string name="form_error_above_max">ସର୍ବାଧିକ %1$s ହେବା ଆବଶ୍ୟକ।</string>
+    <string name="form_error_phone_characters">କେବଳ ଅଙ୍କ, +, ସ୍ପେସ୍, ଡ୍ୟାସ୍ ଓ ବନ୍ଧନୀ ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="form_error_email">name@example.com ଭଳି ଇମେଲ୍ ଠିକଣା ଦିଅନ୍ତୁ।</string>
+    <string name="form_error_no_currency">କୌଣସି ମୁଦ୍ରା ସେଟ୍ ହୋଇନାହିଁ। ସେଟିଂସରେ ଗୋଟିଏ ବାଛନ୍ତୁ।</string>
+    <string name="form_error_scan">ଏହି କୋଡ୍ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ। ପୁଣି ପଢ଼ନ୍ତୁ।</string>
+    <string name="form_error_value">ଏହି ମୂଲ୍ୟ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ। ପୁଣି ଦିଅନ୍ତୁ।</string>
+    <string name="form_error_messenger_no_phone">ଏହି ସେବା ଫୋନ୍ ନମ୍ବରରେ ଲୋକଙ୍କୁ ଖୋଜେ ନାହିଁ। ୟୁଜରନେମ୍ ଦିଅନ୍ତୁ।</string>
+    <string name="form_error_messenger_username">ଏହି ୟୁଜରନେମ୍ ବା ID ଏହି ସେବା ପାଇଁ ଠିକ୍ ନୁହେଁ।</string>
+    <string name="form_error_messenger_link">ଏହି ଲିଙ୍କ୍ ଏହି ସେବାର ପ୍ରୋଫାଇଲ୍ ଲିଙ୍କ୍ ନୁହେଁ।</string>
+    <string name="form_error_messenger_workspace">ୱର୍କସ୍ପେସ୍‌ର ନାମ ଏହାର ଠିକଣାରୁ ଦିଅନ୍ତୁ (name.slack.com)।</string>
+    <string name="form_error_messenger_name">ମେସେଞ୍ଜରର ନାମ ଦିଅନ୍ତୁ (ସର୍ବାଧିକ 50 ଅକ୍ଷର)।</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">ଅତି କମରେ %d ଅକ୍ଷର ଦିଅନ୍ତୁ।</item>
+        <item quantity="other">ଅତି କମରେ %d ଅକ୍ଷର ଦିଅନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">ସର୍ବାଧିକ %d ଅକ୍ଷର ବ୍ୟବହାର କରନ୍ତୁ।</item>
+        <item quantity="other">ସର୍ବାଧିକ %d ଅକ୍ଷର ବ୍ୟବହାର କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">ଦଶମିକ ପରେ ସର୍ବାଧିକ %d ଅଙ୍କ ବ୍ୟବହାର କରନ୍ତୁ।</item>
+        <item quantity="other">ଦଶମିକ ପରେ ସର୍ବାଧିକ %d ଅଙ୍କ ବ୍ୟବହାର କରନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">ଅତି କମରେ %d ବିକଳ୍ପ ବାଛନ୍ତୁ।</item>
+        <item quantity="other">ଅତି କମରେ %d ବିକଳ୍ପ ବାଛନ୍ତୁ।</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">ସର୍ବାଧିକ %d ବିକଳ୍ପ ବାଛନ୍ତୁ।</item>
+        <item quantity="other">ସର୍ବାଧିକ %d ବିକଳ୍ପ ବାଛନ୍ତୁ।</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">ସେଟ୍ ନାହିଁ</string>
+    <string name="form_boolean_yes">ହଁ</string>
+    <string name="form_boolean_no">ନା</string>
+    <string name="form_action_clear">ସଫା କରନ୍ତୁ</string>
+    <string name="form_time_title">ସମୟ ବାଛନ୍ତୁ</string>
+    <string name="form_currency_title">ମୁଦ୍ରା</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ଫୋନ୍ ନମ୍ବର</string>
+    <string name="form_messenger_kind_username">ୟୁଜରନେମ୍</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">ମେସେଞ୍ଜର</string>
+    <string name="form_messenger_workspace_label">ୱର୍କସ୍ପେସ୍</string>
+    <string name="form_messenger_member_id_label">ମେମ୍ବର ID</string>
+    <string name="form_scan_none">ଏପର୍ଯ୍ୟନ୍ତ କିଛି ପଢ଼ାଯାଇନାହିଁ</string>
+    <string name="form_scan_read">ଫଟୋରୁ ପଢ଼ନ୍ତୁ</string>
+    <string name="form_scan_read_again">ପୁଣି ପଢ଼ନ୍ତୁ</string>
+    <string name="form_scan_format">ଫର୍ମାଟ୍: %1$s</string>
+    <string name="form_photos_label">ଫଟୋ</string>
+    <string name="form_clips_label">ଅଡିଓ କ୍ଲିପ୍</string>
+</resources>

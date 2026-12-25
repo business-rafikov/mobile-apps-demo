@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">លេខទូរស័ព្ទមិនត្រឹមត្រូវ។ សូមកែវា ឬជ្រើសប្រទេសរបស់វា ហើយលុបខ្ទង់លើស។</string>
+    <string name="form_phone_country_choose">ជ្រើសប្រទេស</string>
+    <string name="form_phone_country_title">ប្រទេសនៃលេខ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">បានប្រើថ្មីៗ</string>
+    <string name="form_phone_country_all">ប្រទេស និងតំបន់ទាំងអស់</string>
+    <string name="form_error_required">ត្រូវតែបំពេញ</string>
+    <string name="form_error_not_a_number">បញ្ចូលលេខ។</string>
+    <string name="form_error_ambiguous_number">លេខនេះមិនច្បាស់ទេ។ ប្រើ %1$s សម្រាប់ទសភាគ ហើយកុំដាក់សញ្ញាបំបែកខ្ទង់រាយ។</string>
+    <string name="form_error_format">ទម្រង់មិនត្រឹមត្រូវ។</string>
+    <string name="form_error_below_min">ត្រូវតែយ៉ាងហោចណាស់ %1$s។</string>
+    <string name="form_error_above_max">ត្រូវតែមិនលើស %1$s។</string>
+    <string name="form_error_phone_characters">ប្រើតែខ្ទង់លេខ + ដកឃ្លា សញ្ញាដាច់ និងវង់ក្រចក។</string>
+    <string name="form_error_email">បញ្ចូលអាសយដ្ឋានអ៊ីមែល ដូចជា name@example.com។</string>
+    <string name="form_error_no_currency">មិនទាន់កំណត់រូបិយប័ណ្ណទេ។ ជ្រើសវានៅក្នុងការកំណត់។</string>
+    <string name="form_error_scan">មិនអាចប្រើកូដនេះបានទេ។ សូមអានវាម្តងទៀត។</string>
+    <string name="form_error_value">មិនអាចប្រើតម្លៃនេះបានទេ។ សូមបញ្ចូលម្តងទៀត។</string>
+    <string name="form_error_messenger_no_phone">សេវានេះមិនស្វែងរកមនុស្សតាមលេខទូរស័ព្ទទេ។ សូមបញ្ចូលឈ្មោះអ្នកប្រើ។</string>
+    <string name="form_error_messenger_username">ឈ្មោះអ្នកប្រើ ឬ ID នេះមិនត្រឹមត្រូវសម្រាប់សេវានេះទេ។</string>
+    <string name="form_error_messenger_link">តំណនេះមិនមែនជាតំណប្រវត្តិរូបនៃសេវានេះទេ។</string>
+    <string name="form_error_messenger_workspace">បញ្ចូលឈ្មោះ workspace ពីអាសយដ្ឋានរបស់វា (name.slack.com)។</string>
+    <string name="form_error_messenger_name">បញ្ចូលឈ្មោះកម្មវិធីផ្ញើសារ (មិនលើស 50 តួអក្សរ)។</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">បញ្ចូលយ៉ាងហោចណាស់ %d តួអក្សរ។</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">ប្រើមិនលើស %d តួអក្សរ។</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">ប្រើខ្ទង់ទសភាគមិនលើស %d។</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">ជ្រើសយ៉ាងហោចណាស់ %d ជម្រើស។</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">ជ្រើសមិនលើស %d ជម្រើស។</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">មិនបានកំណត់</string>
+    <string name="form_boolean_yes">បាទ/ចាស</string>
+    <string name="form_boolean_no">ទេ</string>
+    <string name="form_action_clear">សម្អាត</string>
+    <string name="form_time_title">ជ្រើសម៉ោង</string>
+    <string name="form_currency_title">រូបិយប័ណ្ណ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">លេខទូរស័ព្ទ</string>
+    <string name="form_messenger_kind_username">ឈ្មោះអ្នកប្រើ</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">កម្មវិធីផ្ញើសារ</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID សមាជិក</string>
+    <string name="form_scan_none">មិនទាន់បានអានទេ</string>
+    <string name="form_scan_read">អានពីរូបភាព</string>
+    <string name="form_scan_read_again">អានម្តងទៀត</string>
+    <string name="form_scan_format">ទម្រង់៖ %1$s</string>
+    <string name="form_photos_label">រូបថត</string>
+    <string name="form_clips_label">ឃ្លីបសំឡេង</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Thalaippu</string>
+    <string name="domain_fields_description_label">Vilakkam</string>
+    <string name="domain_fields_rate_label">Vigidham</string>
+    <string name="domain_fields_enabled_label">Iyakkatthil</string>
+    <string name="domain_fields_phone_label">Tholaipesi</string>
+    <string name="domain_fields_photos_label">Padangal</string>
+    <string name="domain_fields_voice_notes_label">Kural kurippugal</string>
+    <string name="domain_fields_reference_qr_label">Kurippu QR</string>
+    <string name="domain_fields_barcode_label">Paargodu</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device ki storage bhar gayi hai. Kuchh jagah khaali karein aur phir se koshish karein.</string>
+    <string name="errors_save_failed">Save nahin ho saka. Phir se koshish karein.</string>
+    <string name="errors_settings_unreadable">Settings padhi nahin ja saktin. Phir se koshish karein.</string>
+    <string name="errors_settings_reset">Settings kharab ho gayi thin aur reset kar di gayi hain. Unhein jaanch lein.</string>
+</resources>

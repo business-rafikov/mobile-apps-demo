@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kutiy</string>
+    <string name="common_busy">Ruwachkan…</string>
+    <string name="common_busy_still_working">Ruwachkallanraqmi. Kayqa huk chikan unayta atin.</string>
+    <string name="common_action_ok">Arí</string>
+    <string name="common_action_cancel">Saqiy</string>
+    <string name="common_search_label">Maskay</string>
+    <string name="common_search_nothing_found">Manam imapas tarikunchu</string>
+    <string name="common_action_retry">Watiqmanta</string>
+    <string name="common_action_home">Wasi</string>
+    <string name="common_action_filter">Akllay</string>
+    <string name="common_action_add_new">Musuqta yapay</string>
+    <string name="common_action_delete">Qichuy</string>
+    <string name="common_action_done">Tukusqa</string>
+    <string name="common_action_export">Hurquy</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Saqichkan…</string>
+    <string name="common_progress_cancel_title">Kunan sayachiychu?</string>
+    <string name="common_progress_cancel_body">Kunankama rurasqaqa wikch\'usqa kanqa.</string>
+    <string name="common_progress_cancel_confirm">Sayachiy</string>
+    <string name="common_progress_cancel_keep">Qatichiy</string>
+</resources>

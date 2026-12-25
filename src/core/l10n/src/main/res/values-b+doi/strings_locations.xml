@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">अजें कोई थाहर नेईं</string>
+    <string name="locations_no_match">तुंदे फ़िल्टर कन्नै कोई थाहर नेईं मिलेआ।</string>
+    <string name="locations_new_title">नमां थाहर</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक लैओ</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">देशांतर</string>
+    <string name="locations_accuracy">सटीकता</string>
+    <string name="locations_accuracy_meters">सटीकता (m)</string>
+    <string name="locations_measured">नापने दा समां</string>
+    <string name="locations_coordinates_explanation">ऐप इस डिवाइस दी थाहर 30 सकिंटें तगर पढ़दा ऐ ते सारें थमां सटीक नतीजा रखदा ऐ।</string>
+    <string name="locations_precise">सटीक</string>
+    <string name="locations_approximate">अंदाजन</string>
+    <string name="locations_failed">थाहर दा पता नेईं लग्गी सकेआ।</string>
+    <string name="locations_off">इस डिवाइस पर लोकेशन बंद ऐ।</string>
+    <string name="locations_permission_off">ऐप इस डिवाइस दी लोकेशन नेईं बरती सकदा। तुस सैटिंगें च इजाजत देई सकदे ओ।</string>
+    <string name="locations_item_choose">थाहर चुनो</string>
+</resources>

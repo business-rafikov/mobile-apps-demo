@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ahilesamm kunai shreni chhain</string>
+    <string name="categories_empty_body">Tapaaeenle thapeka shreniharoo yahaan dekhinchhan. Pratyek shrenika up-shreni hun sakchhan.</string>
+    <string name="categories_no_match">Tapaaeenko khojasang kunai shreni mildaina.</string>
+    <string name="categories_new_title">Nayaan shreni</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Kunai pani hoina (sabaibhandaa maathi)</string>
+    <string name="categories_parent_locked">Yo shrenika up-shreni chhan, tyasaile yo sabaibhandaa maathi rahanchha.</string>
+    <string name="categories_unsaved_body">Yo shrenimaa tapaaeenkaa parivartan ahile save bhaekaa chhainan. Ahile baahira jaanubhayo bhane tini haraaunechhan.</string>
+    <string name="categories_save_failed">Shreni save hun sakena. Pheri prayaas garnuhos.</string>
+    <string name="categories_missing">Yo shreni ab chhaina.</string>
+    <string name="categories_delete_title">Yo shreni metaaune?</string>
+    <string name="categories_delete_body">Yasakaa up-shreni pani metaaine chhan. Recordharu rahanchhan; tiniharule yi shreni maatra gumaaunechhan. Yasalaaee phirtaa garn sakindain.</string>
+    <string name="categories_delete_subcategories">Up-shreni: %1$d</string>
+    <string name="categories_delete_items">Jodieka record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kunai shreni chhaina</string>
+    <string name="categories_item_choose">Shreni chhaannuhos</string>
+</resources>

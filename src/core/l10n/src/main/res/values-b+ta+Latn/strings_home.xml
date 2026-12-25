@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Porutkal</string>
+    <string name="home_section_tasks">Panigal</string>
+    <string name="home_section_contacts">Thodarbugal</string>
+    <string name="home_section_groups">Kuzhukkal</string>
+    <string name="home_section_categories">Vagaigal</string>
+    <string name="home_section_locations">Idangal</string>
+    <string name="home_section_settings">Amaippugal</string>
+    <string name="home_action_new_item">Pudhiya porul</string>
+</resources>

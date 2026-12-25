@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device di storage bhar gayi hai. Kujh thaan khaali karo ate dubara koshish karo.</string>
+    <string name="errors_save_failed">Save nahin ho sakia. Dubara koshish karo.</string>
+    <string name="errors_settings_unreadable">Settings parhian nahin ja sakdian. Dubara koshish karo.</string>
+    <string name="errors_settings_reset">Settings kharab ho gaian san ate reset kar dittian gaian han. Uhnan di jaanch karo.</string>
+</resources>

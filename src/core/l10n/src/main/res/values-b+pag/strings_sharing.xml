@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Arum ni…</string>
+    <string name="sharing_target_save">I-save ed device</string>
+    <string name="sharing_subject">%1$s – export na datos, %2$s</string>
+    <string name="sharing_body">Akalaktip a file: %2$s, saray rekord: %1$d</string>
+    <string name="sharing_large_file">Baleg iyan file (%1$s). Dakel a serbisyo na email so ag mangaawat na attachment ya masulok ed 20 MB.</string>
+    <string name="sharing_app_missing">Ag nalukasan iyan app. Manpili na arum.</string>
+    <string name="sharing_file_expired">Anggapo la so file. Gawaen lamet.</string>
+    <string name="sharing_saved">Na-save so file</string>
+    <string name="sharing_save_failed">Ag na-save so file. Pasubokan lamet.</string>
+    <string name="sharing_history_title">Saray in-export tan inbingay a file</string>
+    <string name="sharing_history_empty">Anggapo ni so file</string>
+    <string name="sharing_history_note">Ag ipapanengneng na sayan listaan no sinmabi so file.</string>
+    <string name="sharing_history_other_app">Arum a app</string>
+    <string name="sharing_history_encrypted">Naka-encrypt</string>
+</resources>

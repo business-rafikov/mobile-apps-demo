@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Aucun lieu</string>
+    <string name="locations_no_match">Aucun lieu ne correspond à votre filtre.</string>
+    <string name="locations_new_title">Nouveau lieu</string>
+    <string name="locations_coordinates_label">Coordonnées</string>
+    <string name="locations_coordinates_get">Obtenir les coordonnées</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Précision</string>
+    <string name="locations_accuracy_meters">Précision (m)</string>
+    <string name="locations_measured">Heure de mesure</string>
+    <string name="locations_coordinates_explanation">L\'application lit la position de cet appareil pendant 30 secondes au maximum et garde le résultat le plus précis.</string>
+    <string name="locations_precise">Précise</string>
+    <string name="locations_approximate">Approximative</string>
+    <string name="locations_failed">La position n\'a pas pu être déterminée.</string>
+    <string name="locations_off">La localisation est désactivée sur cet appareil.</string>
+    <string name="locations_permission_off">L\'application ne peut pas utiliser la position de cet appareil. Vous pouvez l\'autoriser dans les paramètres.</string>
+    <string name="locations_item_choose">Choisir des lieux</string>
+</resources>

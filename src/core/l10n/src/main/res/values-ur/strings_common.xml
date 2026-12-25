@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">واپس</string>
+    <string name="common_busy">کام جاری ہے…</string>
+    <string name="common_busy_still_working">ابھی بھی کام جاری ہے۔ اس میں تھوڑا وقت لگ سکتا ہے۔</string>
+    <string name="common_action_ok">ٹھیک ہے</string>
+    <string name="common_action_cancel">منسوخ کریں</string>
+    <string name="common_search_label">تلاش کریں</string>
+    <string name="common_search_nothing_found">کچھ نہیں ملا</string>
+    <string name="common_action_retry">دوبارہ کوشش کریں</string>
+    <string name="common_action_home">ہوم</string>
+    <string name="common_action_filter">فلٹر</string>
+    <string name="common_action_add_new">نیا شامل کریں</string>
+    <string name="common_action_delete">حذف کریں</string>
+    <string name="common_action_done">ہو گیا</string>
+    <string name="common_action_export">برآمد کریں</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">منسوخ ہو رہا ہے…</string>
+    <string name="common_progress_cancel_title">ابھی روکیں؟</string>
+    <string name="common_progress_cancel_body">اب تک کا کام ضائع کر دیا جائے گا۔</string>
+    <string name="common_progress_cancel_confirm">روکیں</string>
+    <string name="common_progress_cancel_keep">جاری رکھیں</string>
+</resources>

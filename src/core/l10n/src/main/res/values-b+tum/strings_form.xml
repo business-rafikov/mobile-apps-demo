@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Iyi ni nambala ya foni yakwenelera yayi. Yinozgani, panji sankhani charu chake ndipo wuskani manambala ghakujumpha.</string>
+    <string name="form_phone_country_choose">Sankhani charu</string>
+    <string name="form_phone_country_title">Charu cha nambala</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ivyo vyagwiriskika ntchito sonosono</string>
+    <string name="form_phone_country_all">Vyaru vyose na vigaŵa</string>
+    <string name="form_error_required">Chikukhumbikwa</string>
+    <string name="form_error_not_a_number">Lembani nambala.</string>
+    <string name="form_error_ambiguous_number">Nambala iyi yikuwoneka makora yayi. Gwiriskirani ntchito %1$s pa desimolo ndipo mungagwiriskiranga ntchito vimanyikwiro vya vikwi yayi.</string>
+    <string name="form_error_format">Kalembero kakwenelera yayi.</string>
+    <string name="form_error_below_min">Kukwenera kuŵa %1$s pachoko.</string>
+    <string name="form_error_above_max">Kukwenera kujumpha %1$s yayi.</string>
+    <string name="form_error_phone_characters">Gwiriskirani ntchito manambala, +, malo, mizere yichoko na mabulaketi pera.</string>
+    <string name="form_error_email">Lembani email nga ni name@example.com.</string>
+    <string name="form_error_no_currency">Palije ndalama iyo yasankhika. Sankhani yimoza mu Masetingi.</string>
+    <string name="form_error_scan">Code iyi yikugwiriskika ntchito yayi. Yiŵazganiso.</string>
+    <string name="form_error_value">Ichi chikugwiriskika ntchito yayi. Lembaniso.</string>
+    <string name="form_error_messenger_no_phone">Uteŵeti uwu ukupenja ŵanthu na nambala ya foni yayi. Lembani zina la wakugwiriskira ntchito.</string>
+    <string name="form_error_messenger_username">Zina la wakugwiriskira ntchito panji ID iyi yikwenelera yayi pa uteŵeti uwu.</string>
+    <string name="form_error_messenger_link">Link iyi ni link ya profile ya uteŵeti uwu yayi.</string>
+    <string name="form_error_messenger_workspace">Lembani zina la workspace kufuma ku adilesi yake (name.slack.com).</string>
+    <string name="form_error_messenger_name">Lembani zina la messenger (mpaka malembo 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Lembani malembo %d pachoko.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Gwiriskirani ntchito malembo ghambura kujumpha %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Gwiriskirani ntchito manambala gha desimolo ghambura kujumpha %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Sankhani vinthu %d pachoko.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Sankhani vinthu vyambura kujumpha %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ntchakuŵikika yayi</string>
+    <string name="form_boolean_yes">Enya</string>
+    <string name="form_boolean_no">Yayi</string>
+    <string name="form_action_clear">Wuskani</string>
+    <string name="form_time_title">Sankhani nyengo</string>
+    <string name="form_currency_title">Ndalama</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nambala ya foni</string>
+    <string name="form_messenger_kind_username">Zina la wakugwiriskira ntchito</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Palije icho chaŵazgika</string>
+    <string name="form_scan_read">Ŵazgani kufuma ku chithuzi</string>
+    <string name="form_scan_read_again">Ŵazganiso</string>
+    <string name="form_scan_format">Kalembero: %1$s</string>
+    <string name="form_photos_label">Vithuzi</string>
+    <string name="form_clips_label">Mazgu</string>
+</resources>

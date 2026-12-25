@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">સામાન્ય</string>
+    <string name="settings_section_data">ડેટા</string>
+    <string name="settings_language">ઍપની ભાષા</string>
+    <string name="settings_system_default">સિસ્ટમ ડિફૉલ્ટ</string>
+    <string name="settings_region">પ્રદેશનું ફૉર્મેટ</string>
+    <string name="settings_theme">થીમ</string>
+    <string name="settings_theme_light">આછી</string>
+    <string name="settings_theme_dark">ઘેરી</string>
+    <string name="settings_currency_change">પહેલેથી લખેલી રકમના આંકડા એ જ રહે છે, ફક્ત નવા ચલણમાં બતાવાય છે.</string>
+    <string name="settings_icon_style">આઇકનની શૈલી</string>
+    <string name="settings_icon_multicolored">બહુરંગી</string>
+    <string name="settings_icon_black_white">કાળું અને સફેદ</string>
+    <string name="settings_export_format">ડિફૉલ્ટ ફૉર્મેટ</string>
+    <string name="settings_export_delimiter">CSV વિભાજક</string>
+    <string name="settings_delimiter_region">પ્રદેશ પ્રમાણે</string>
+    <string name="settings_delimiter_comma">અલ્પવિરામ (,)</string>
+    <string name="settings_delimiter_semicolon">અર્ધવિરામ (;)</string>
+    <string name="settings_delimiter_tab">ટૅબ</string>
+    <string name="settings_export_language">નિકાસની ભાષા</string>
+    <string name="settings_same_as_app">ઍપ જેવું જ</string>
+    <string name="settings_export_region">નિકાસનું પ્રદેશ ફૉર્મેટ</string>
+    <string name="settings_export_machine">કમ્પ્યુટર માટે (ISO)</string>
+    <string name="settings_export_value_keys">મૂલ્યના કોડ ઉમેરો</string>
+    <string name="settings_export_recipient">ડિફૉલ્ટ ઇમેઇલ પ્રાપ્તકર્તા</string>
+    <string name="settings_export_subject">ઇમેઇલનો વિષય</string>
+    <string name="settings_export_notice">નિકાસ પહેલાં ગોપનીયતા સૂચના બતાવો</string>
+    <string name="settings_search_accents">શોધ સ્વરચિહ્નોને અવગણે છે</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">暂无地点</string>
+    <string name="locations_no_match">没有符合筛选条件的地点。</string>
+    <string name="locations_new_title">新建地点</string>
+    <string name="locations_coordinates_label">坐标</string>
+    <string name="locations_coordinates_get">获取坐标</string>
+    <string name="locations_latitude">纬度</string>
+    <string name="locations_longitude">经度</string>
+    <string name="locations_accuracy">精度</string>
+    <string name="locations_accuracy_meters">精度 (m)</string>
+    <string name="locations_measured">测量时间</string>
+    <string name="locations_coordinates_explanation">应用会读取此设备的位置（最长 30 秒），并保留最准确的结果。</string>
+    <string name="locations_precise">精确</string>
+    <string name="locations_approximate">大致</string>
+    <string name="locations_failed">无法确定位置。</string>
+    <string name="locations_off">此设备的定位功能已关闭。</string>
+    <string name="locations_permission_off">应用无权使用此设备的位置信息。您可以在设置中允许。</string>
+    <string name="locations_item_choose">选择地点</string>
+</resources>

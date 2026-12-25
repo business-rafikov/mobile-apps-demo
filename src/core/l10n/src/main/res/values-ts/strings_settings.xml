@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Hinkwaswo</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Ririmi ra app</string>
+    <string name="settings_system_default">Swa sisiteme</string>
+    <string name="settings_region">Xivumbeko xa ndhawu</string>
+    <string name="settings_theme">Nkongomelo</string>
+    <string name="settings_theme_light">Ku vonakala</string>
+    <string name="settings_theme_dark">Munyama</string>
+    <string name="settings_currency_change">Mali leyi se yi ngheniseke yi tshama yi ri tinomboro leti fanaka, yi kombisiwa ntsena hi mali leyintshwa.</string>
+    <string name="settings_icon_style">Xitayele xa swifaniso</string>
+    <string name="settings_icon_multicolored">Mivala yo tala</string>
+    <string name="settings_icon_black_white">Ntima na ku basa</string>
+    <string name="settings_export_format">Xivumbeko xa ntolovelo</string>
+    <string name="settings_export_delimiter">Xihambanisi xa CSV</string>
+    <string name="settings_delimiter_region">Hi ku ya hi ndhawu</string>
+    <string name="settings_delimiter_comma">Khoma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikholoni (;)</string>
+    <string name="settings_delimiter_tab">Thebe</string>
+    <string name="settings_export_language">Ririmi ro rhumela ehandle</string>
+    <string name="settings_same_as_app">Ku fana na app</string>
+    <string name="settings_export_region">Xivumbeko xa ndhawu xo rhumela ehandle</string>
+    <string name="settings_export_machine">Swa tikhompyuta (ISO)</string>
+    <string name="settings_export_value_keys">Nghenisa tikhodi ta mimpimo</string>
+    <string name="settings_export_recipient">Muamukeri wa imeyili wa ntolovelo</string>
+    <string name="settings_export_subject">Nhlokomhaka ya imeyili</string>
+    <string name="settings_export_notice">Kombisa xitiviso xa vuxiri u nga si rhumela ehandle</string>
+    <string name="settings_search_accents">Ku lava a ku languti mimfungho ya mpfumawulo</string>
+</resources>

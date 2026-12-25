@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Hili ita-nia lian</string>
+    <string name="onboarding_continue">Kontinua</string>
+    <string name="onboarding_adult_title">Ita-nia idade 18 ka liu?</string>
+    <string name="onboarding_adult_body">Aplikasaun ida-ne\'e ba ema adultu de\'it. Favór konfirma katak ita-nia idade 18 ka liu.</string>
+    <string name="onboarding_adult_yes">Sin, ha\'u-nia idade 18 ka liu</string>
+    <string name="onboarding_adult_no">Lae</string>
+    <string name="onboarding_not_adult_title">Ba adultu de\'it</string>
+    <string name="onboarding_not_adult_body">Ita tenke iha idade 18 ka liu atu uza aplikasaun ida-ne\'e.</string>
+    <string name="onboarding_close_app">Taka aplikasaun</string>
+    <string name="onboarding_terms_title">Termu no privasidade</string>
+    <string name="onboarding_terms_body">Favór loke no lee dokumentu ida-idak iha okos. Bainhira ita baku Simu, ita konkorda ho Termu Uzu nian no konfirma katak ita lee ona Polítika Privasidade.</string>
+    <string name="onboarding_terms_updated_title">Termu atualizadu</string>
+    <string name="onboarding_terms_updated_body">Ami-nia dokumentu legál muda ona. Favór loke no lee dokumentu ida-idak iha okos, depois baku Simu atu kontinua uza aplikasaun.</string>
+    <string name="onboarding_terms_opened">Loke ona</string>
+    <string name="onboarding_terms_not_opened">Seidauk loke</string>
+    <string name="onboarding_terms_open_hint">Loke dokumentu ida-idak atu bele baku Simu.</string>
+    <string name="onboarding_terms_accept">Simu</string>
+    <string name="onboarding_encryption_title">Ita-nia dadus no enkriptasaun</string>
+    <string name="onboarding_encryption_body">Iha padraun, ita-nia dadus rai la ho enkriptasaun iha ekipamentu ida-ne\'e. Se ita hakarak enkriptasaun, loke uluk antes ita hatama dadus sensível: dadus ne\'ebé rai ona la ho enkriptasaun labele hamoos ho seguru husi armazenamentu ekipamentu nian depois.</string>
+    <string name="onboarding_encryption_turn_on">Loke enkriptasaun</string>
+    <string name="onboarding_encryption_not_now">La\'ós agora</string>
+    <string name="onboarding_region_title">Nasaun no moeda</string>
+    <string name="onboarding_region_body">Ita-nia nasaun mak define oinsá númeru, data no númeru telefone sei hatudu. Moeda uza ba montante hotu iha aplikasaun.</string>
+    <string name="onboarding_region_country_label">Nasaun ka rejiaun</string>
+    <string name="onboarding_region_currency_choose">Hili moeda</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Aapri bhaasa chuno</string>
+    <string name="onboarding_continue">Aagai badho</string>
+    <string name="onboarding_adult_title">Kaain thaari umar 18 baras ya besi hai?</string>
+    <string name="onboarding_adult_body">O app phagat baalig logaan saaroo hai. Kirpa kar pakko karo kai thaari umar 18 baras ya besi hai.</string>
+    <string name="onboarding_adult_yes">Haan, mhaari umar 18 ya besi hai</string>
+    <string name="onboarding_adult_no">Neen</string>
+    <string name="onboarding_not_adult_title">Phagat baaligaan saaroo</string>
+    <string name="onboarding_not_adult_body">In app nai bartan saaroo thaari umar 18 baras ya besi huvni chaaeejai.</string>
+    <string name="onboarding_close_app">App band karo</string>
+    <string name="onboarding_terms_title">Sartaan ar gopniyata</string>
+    <string name="onboarding_terms_body">Kirpa kar neechai ro har dastaavej kholo ar padho. Manjoor dabaayaan the bartaav ri sartaan soon saimat huvo ar pakko karo kai the gopniyata niti padh li hai.</string>
+    <string name="onboarding_terms_updated_title">Badlyodi sartaan</string>
+    <string name="onboarding_terms_updated_body">Mhaanra kaanooni dastaavej badalgya hai. Kirpa kar neechai ro har dastaavej kholo ar padho, pachhai app bartata raivan saaroo Manjoor dabaavo.</string>
+    <string name="onboarding_terms_opened">Khulyo</string>
+    <string name="onboarding_terms_not_opened">Haal neen khulyo</string>
+    <string name="onboarding_terms_open_hint">Manjoor chaalu karan saaroo har dastaavej kholo.</string>
+    <string name="onboarding_terms_accept">Manjoor</string>
+    <string name="onboarding_encryption_title">Thaaro data ar encryption</string>
+    <string name="onboarding_encryption_body">Shuruaat soon thaaro data in device maathai bina encryption saheejai. Je the encryption chaavo, to samvedansheel data bharan soon paili innai chaalu karo: jiko data ek baar bina encryption saheejgyo, vo pachhai device rai storage soon bharosai soon neen mitaaeej sakai.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaalu karo</string>
+    <string name="onboarding_encryption_not_now">Haal neen</string>
+    <string name="onboarding_region_title">Des ar mudra</string>
+    <string name="onboarding_region_body">Thaaro des tay karai kai sankhya, taareekh ar phone number kiyaan deeksi. Mudra app ri sagli rakamaan khaatar hai.</string>
+    <string name="onboarding_region_country_label">Des ya ilaako</string>
+    <string name="onboarding_region_currency_choose">Mudra chuno</string>
+</resources>

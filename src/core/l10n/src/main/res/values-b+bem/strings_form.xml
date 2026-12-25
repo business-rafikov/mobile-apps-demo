@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Iyi te namba ya foni iyalungama. Ilungikeni, nangu mosale icalo cayo no kufumyapo inamba ishalundwa.</string>
+    <string name="form_phone_country_choose">Saleni icalo</string>
+    <string name="form_phone_country_title">Icalo ca namba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ifyabomfiwa nomba line</string>
+    <string name="form_phone_country_all">Ifyalo ne fitungu fyonse</string>
+    <string name="form_error_required">Calikabilwa</string>
+    <string name="form_error_not_a_number">Ingisheni namba.</string>
+    <string name="form_error_ambiguous_number">Iyi namba taileumfwika. Bomfyeni %1$s pa desimali kabili mwilaingisha ifyakupaatulula ama-thauzandi.</string>
+    <string name="form_error_format">Imisango tailungeme.</string>
+    <string name="form_error_below_min">Ifwile ukuba %1$s panono.</string>
+    <string name="form_error_above_max">Tayafwile ukucila %1$s.</string>
+    <string name="form_error_phone_characters">Bomfyeni fye inamba, +, imyanya, imilalo na mabulaketi.</string>
+    <string name="form_error_email">Ingisheni email nga ishina@example.com.</string>
+    <string name="form_error_no_currency">Takuli indalama iyabikwapo. Saleni imo mu Fyakupanga.</string>
+    <string name="form_error_scan">Iyi code taibomfiwa. Iibelengeni na kabili.</string>
+    <string name="form_error_value">Ici cintu tacibomfiwa. Ciingisheni na kabili.</string>
+    <string name="form_error_messenger_no_phone">Uyu mulimo taufwaya abantu ku namba ya foni. Ingisheni ishina lya kubomfya.</string>
+    <string name="form_error_messenger_username">Ili shina lya kubomfya nangu ID talilungeme kuli uyu mulimo.</string>
+    <string name="form_error_messenger_link">Ili link te link lya profile lya uyu mulimo.</string>
+    <string name="form_error_messenger_workspace">Ingisheni ishina lya workspace ukufuma ku adresi yaiko (ishina.slack.com).</string>
+    <string name="form_error_messenger_name">Ingisheni ishina lya app ya mashiwi (ukufika ku filembo 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ingisheni icilembo %d panono.</item>
+        <item quantity="other">Ingisheni ifilembo %d panono.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Mwilacila icilembo %d.</item>
+        <item quantity="other">Mwilacila ifilembo %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Mwilacila desimali %d.</item>
+        <item quantity="other">Mwilacila ama-desimali %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Saleni icakusala %d panono.</item>
+        <item quantity="other">Saleni ifyakusala %d panono.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Mwilasala ukucila %d.</item>
+        <item quantity="other">Mwilasala ukucila %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Tacabikwapo</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Awe</string>
+    <string name="form_action_clear">Fumyapo</string>
+    <string name="form_time_title">Saleni inshita</string>
+    <string name="form_currency_title">Indalama</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Namba ya foni</string>
+    <string name="form_messenger_kind_username">Ishina lya kubomfya</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App ya mashiwi</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya cilundwa</string>
+    <string name="form_scan_none">Takuli icabelengwa</string>
+    <string name="form_scan_read">Belenga ku cikope</string>
+    <string name="form_scan_read_again">Belenga na kabili</string>
+    <string name="form_scan_format">Imisango: %1$s</string>
+    <string name="form_photos_label">Ifikope</string>
+    <string name="form_clips_label">Amashiwi</string>
+</resources>

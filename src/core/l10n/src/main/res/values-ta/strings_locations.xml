@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">இன்னும் இடங்கள் இல்லை</string>
+    <string name="locations_no_match">உங்கள் வடிகட்டிக்குப் பொருந்தும் இடங்கள் இல்லை.</string>
+    <string name="locations_new_title">புதிய இடம்</string>
+    <string name="locations_coordinates_label">ஆயத்தொலைவுகள்</string>
+    <string name="locations_coordinates_get">ஆயத்தொலைவுகளைப் பெறு</string>
+    <string name="locations_latitude">அட்சரேகை</string>
+    <string name="locations_longitude">தீர்க்கரேகை</string>
+    <string name="locations_accuracy">துல்லியம்</string>
+    <string name="locations_accuracy_meters">துல்லியம் (m)</string>
+    <string name="locations_measured">அளந்த நேரம்</string>
+    <string name="locations_coordinates_explanation">ஆப்ஸ் இந்தச் சாதனத்தின் இருப்பிடத்தை 30 விநாடிகள் வரை படித்து, மிகத் துல்லியமான முடிவை வைத்துக்கொள்ளும்.</string>
+    <string name="locations_precise">துல்லியமான</string>
+    <string name="locations_approximate">தோராயமான</string>
+    <string name="locations_failed">இருப்பிடத்தைக் கண்டறிய முடியவில்லை.</string>
+    <string name="locations_off">இந்தச் சாதனத்தில் இருப்பிடம் முடக்கப்பட்டுள்ளது.</string>
+    <string name="locations_permission_off">ஆப்ஸால் இந்தச் சாதனத்தின் இருப்பிடத்தைப் பயன்படுத்த முடியாது. அமைப்புகளில் நீங்கள் அனுமதிக்கலாம்.</string>
+    <string name="locations_item_choose">இடங்களைத் தேர்வுசெய்</string>
+</resources>

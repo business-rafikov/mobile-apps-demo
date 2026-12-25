@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Devicenun storage bharaaee gayun chhe. Thodee jagyaa khaalee karo ane pharee prayaas karo.</string>
+    <string name="errors_save_failed">Save thaee shakyun naheen. Pharee prayaas karo.</string>
+    <string name="errors_settings_unreadable">Settings vaanchee shakaatee nathee. Pharee prayaas karo.</string>
+    <string name="errors_settings_reset">Settings bagadee gaee hatee ane reset karavaamaan aavee chhe. Te tapaaso.</string>
+</resources>

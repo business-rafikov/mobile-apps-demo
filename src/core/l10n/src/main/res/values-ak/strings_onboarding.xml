@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Yi wo kasa</string>
+    <string name="onboarding_continue">Toa so</string>
+    <string name="onboarding_adult_title">Wadi mfeɛ 18 anaa boro saa?</string>
+    <string name="onboarding_adult_body">Saa app yi wɔ mpanimfoɔ nko ara. Yɛsrɛ wo, si so dua sɛ wadi mfeɛ 18 anaa boro saa.</string>
+    <string name="onboarding_adult_yes">Aane, madi mfeɛ 18</string>
+    <string name="onboarding_adult_no">Daabi</string>
+    <string name="onboarding_not_adult_title">Mpanimfoɔ nko ara</string>
+    <string name="onboarding_not_adult_body">Ɛsɛ sɛ wodi mfeɛ 18 anaa boro saa ansa na wode saa app yi adi dwuma.</string>
+    <string name="onboarding_close_app">To app no mu</string>
+    <string name="onboarding_terms_title">Mmara ne kokoamsɛm</string>
+    <string name="onboarding_terms_body">Yɛsrɛ wo, bue na kenkan krataa biara a ɛwɔ aseɛ ha. Sɛ wopia Gye tom a, wopene Mmara a Ɛfa Dwumadi Ho so na wosi so dua sɛ woakenkan Kokoamsɛm Ho Nhyehyɛe.</string>
+    <string name="onboarding_terms_updated_title">Mmara foforɔ</string>
+    <string name="onboarding_terms_updated_body">Yɛn mmara nkrataa asesa. Yɛsrɛ wo, bue na kenkan krataa biara a ɛwɔ aseɛ ha, na afei pia Gye tom na toa so de app no di dwuma.</string>
+    <string name="onboarding_terms_opened">Wɔabue</string>
+    <string name="onboarding_terms_not_opened">Wɔmmuee</string>
+    <string name="onboarding_terms_open_hint">Bue krataa biara na Gye tom ayɛ adwuma.</string>
+    <string name="onboarding_terms_accept">Gye tom</string>
+    <string name="onboarding_encryption_title">Wo data ne encryption</string>
+    <string name="onboarding_encryption_body">Mfiaseɛ no, wɔkora wo data so a encryption nni mu wɔ saa mfidie yi so. Sɛ wopɛ encryption a, sɔ no ansa na wode data a ɛho hia hyɛ mu: data a wɔkoraa so pɛnkoro a encryption nni mu no, wɔrentumi mpopa no koraa mfi mfidie no koraeɛ mu akyire yi.</string>
+    <string name="onboarding_encryption_turn_on">Sɔ encryption</string>
+    <string name="onboarding_encryption_not_now">Ɛnyɛ seesei</string>
+    <string name="onboarding_region_title">Ɔman ne sika</string>
+    <string name="onboarding_region_body">Wo man na ɛkyerɛ sɛnea nɔma, da ne fon nɔma bɛda adi. Sika no na wɔde bɛyɛ app no mu sika nyinaa.</string>
+    <string name="onboarding_region_country_label">Ɔman anaa ɔmantam</string>
+    <string name="onboarding_region_currency_choose">Yi sika</string>
+</resources>

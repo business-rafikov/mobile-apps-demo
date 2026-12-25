@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Алдымен жаңалары</string>
+    <string name="domain_list_sort_oldest">Алдымен ескілері</string>
+    <string name="domain_list_sort_title">Атауы А–Я</string>
+</resources>

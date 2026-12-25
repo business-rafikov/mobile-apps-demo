@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Bintu</string>
+    <string name="home_section_tasks">Midimu</string>
+    <string name="home_section_contacts">Bantu ba kumanyangana nabu</string>
+    <string name="home_section_groups">Bisumbu</string>
+    <string name="home_section_categories">Mishindu</string>
+    <string name="home_section_locations">Miaba</string>
+    <string name="home_section_settings">Ma-paramètre</string>
+    <string name="home_action_new_item">Tshintu tshipiatshipia</string>
+</resources>

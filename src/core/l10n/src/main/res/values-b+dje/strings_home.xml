@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Jinayey</string>
+    <string name="home_section_tasks">Goyey</string>
+    <string name="home_section_contacts">Ciyaŋey</string>
+    <string name="home_section_groups">Jamayey</string>
+    <string name="home_section_categories">Kanandiyey</string>
+    <string name="home_section_locations">Nungey</string>
+    <string name="home_section_settings">Parameterey</string>
+    <string name="home_action_new_item">Jinay taaga</string>
+</resources>

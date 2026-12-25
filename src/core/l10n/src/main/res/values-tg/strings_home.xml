@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ашёҳо</string>
+    <string name="home_section_tasks">Вазифаҳо</string>
+    <string name="home_section_contacts">Тамосҳо</string>
+    <string name="home_section_groups">Гурӯҳҳо</string>
+    <string name="home_section_categories">Категорияҳо</string>
+    <string name="home_section_locations">Ҷойҳо</string>
+    <string name="home_section_settings">Танзимот</string>
+    <string name="home_action_new_item">Ашёи нав</string>
+</resources>

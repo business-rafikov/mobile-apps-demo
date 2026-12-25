@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Fren tutlayt-ik</string>
+    <string name="onboarding_continue">Kemmel</string>
+    <string name="onboarding_adult_title">Tesɛiḍ 18 n yiseggasen neɣ ugar?</string>
+    <string name="onboarding_adult_body">Asnas-a i yimeqqranen kan. Ttxil-k sentem belli tesɛiḍ 18 n yiseggasen neɣ ugar.</string>
+    <string name="onboarding_adult_yes">Ih, sɛiɣ 18 neɣ ugar</string>
+    <string name="onboarding_adult_no">Ala</string>
+    <string name="onboarding_not_adult_title">I yimeqqranen kan</string>
+    <string name="onboarding_not_adult_body">Ilaq ad tesɛuḍ 18 n yiseggasen neɣ ugar akken ad tesqedceḍ asnas-a.</string>
+    <string name="onboarding_close_app">Mdel asnas</string>
+    <string name="onboarding_terms_title">Tiwtilin d tbaḍnit</string>
+    <string name="onboarding_terms_body">Ttxil-k ldi u ɣer yal isemli ddaw-a. Mi ara tsiteḍ ɣef Qbel, ad tqebleḍ Tiwtilin n useqdec u ad tsentmeḍ belli teɣriḍ Tasertit n tbaḍnit.</string>
+    <string name="onboarding_terms_updated_title">Tiwtilin yettwaleqmen</string>
+    <string name="onboarding_terms_updated_body">Isemliyen-nneɣ n uzref beddlen. Ttxil-k ldi u ɣer yal isemli ddaw-a, sinna sit ɣef Qbel akken ad tkemmleḍ aseqdec n usnas.</string>
+    <string name="onboarding_terms_opened">Yettwaldi</string>
+    <string name="onboarding_terms_not_opened">Mazal ur yettwaldi ara</string>
+    <string name="onboarding_terms_open_hint">Ldi yal isemli akken ad yermed Qbel.</string>
+    <string name="onboarding_terms_accept">Qbel</string>
+    <string name="onboarding_encryption_title">Isefka-k d uwgelhen</string>
+    <string name="onboarding_encryption_body">S wudem amezwer, isefka-k ttwaskelsen war awgelhen deg yibenk-a. Ma tebɣiḍ awgelhen, sermed-it send ad tsekcmeḍ isefka uḥsisen: isefka yettwaseklesen yiwet n tikkelt war awgelhen ur ttwakkasen ara s tidet seg uklas n yibenk mbeɛd.</string>
+    <string name="onboarding_encryption_turn_on">Sermed awgelhen</string>
+    <string name="onboarding_encryption_not_now">Mačči tura</string>
+    <string name="onboarding_region_title">Tamurt d tedrimt</string>
+    <string name="onboarding_region_body">Tamurt-ik tettguccul amek ara d-banen yimḍanen, izemzen d wuṭṭunen n tiliɣri. Tadrimt tettuseqdac i yal azal deg usnas.</string>
+    <string name="onboarding_region_country_label">Tamurt neɣ tamnaḍt</string>
+    <string name="onboarding_region_currency_choose">Fren tadrimt</string>
+</resources>

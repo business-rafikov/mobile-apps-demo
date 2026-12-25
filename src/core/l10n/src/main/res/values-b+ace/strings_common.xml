@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Woe</string>
+    <string name="common_busy">Teungoh buet…</string>
+    <string name="common_busy_still_working">Mantong teungoh buet. Nyoe jeuet treb bacut.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Batai</string>
+    <string name="common_search_label">Mita</string>
+    <string name="common_search_nothing_found">Hana nyang meureumpok</string>
+    <string name="common_action_retry">Cuba lom</string>
+    <string name="common_action_home">Beranda</string>
+    <string name="common_action_filter">Saréng</string>
+    <string name="common_action_add_new">Tamah barô</string>
+    <string name="common_action_delete">Sampôh</string>
+    <string name="common_action_done">Seuleuseh</string>
+    <string name="common_action_export">Peuteubiet</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Teungoh geupeubatai…</string>
+    <string name="common_progress_cancel_title">Peupiyôh jinoe?</string>
+    <string name="common_progress_cancel_body">Peue nyang ka geupeubuet geuböh.</string>
+    <string name="common_progress_cancel_confirm">Peupiyôh</string>
+    <string name="common_progress_cancel_keep">Peulanjut</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Hay kulu</string>
+    <string name="settings_section_data">Bayhayey</string>
+    <string name="settings_language">App ciine</string>
+    <string name="settings_system_default">Sistemo wano</string>
+    <string name="settings_region">Laabu fasalo</string>
+    <string name="settings_theme">Takayaŋ</string>
+    <string name="settings_theme_light">Kaari</string>
+    <string name="settings_theme_dark">Kubay</string>
+    <string name="settings_currency_change">Nooru kaŋ n\'i jin ka hantum si barmay, nooru taaga ra hinne no i g\'a cabe.</string>
+    <string name="settings_icon_style">Biiyo dumi</string>
+    <string name="settings_icon_multicolored">Noone boobo</string>
+    <string name="settings_icon_black_white">Bi nda kwaaray</string>
+    <string name="settings_export_format">Fasalo kaŋ go no</string>
+    <string name="settings_export_delimiter">CSV fayyanko</string>
+    <string name="settings_delimiter_region">Laabu boŋ</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Kaataray ciine</string>
+    <string name="settings_same_as_app">Sanda app</string>
+    <string name="settings_export_region">Kaataray laabu fasalo</string>
+    <string name="settings_export_machine">Ordinateer se (ISO)</string>
+    <string name="settings_export_value_keys">Darza koodey daŋ</string>
+    <string name="settings_export_recipient">Email duukwa kaŋ go no</string>
+    <string name="settings_export_subject">Email boŋ sanni</string>
+    <string name="settings_export_notice">Sutura bayrandiyaŋ cabe za mana kaataray</string>
+    <string name="settings_search_accents">Ceeciyaŋ si jinde seeday laasaabu</string>
+</resources>

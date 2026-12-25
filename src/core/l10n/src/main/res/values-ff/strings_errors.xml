@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ndesgu kaɓirgol ngol heewii. Woɗɗin nokku, fuɗɗito.</string>
+    <string name="errors_save_failed">Danndugol waawaa. Fuɗɗito.</string>
+    <string name="errors_settings_unreadable">Teelte ɗee mbaawaa jangeede. Fuɗɗito.</string>
+    <string name="errors_settings_reset">Teelte ɗee bonno, ɗe ndartinaama. Ƴeewee ɗe.</string>
+</resources>

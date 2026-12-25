@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup srushtinchu</string>
+    <string name="data_backup_content">Backuplo mee anni recordlu, photolu, audio cliplu untaayi, kaanee settinglu undavu.</string>
+    <string name="data_operation_running">Maro pani inkaa jarugutondi. Adi poortayye varaku vechi undandi.</string>
+    <string name="data_restore">Backup nundi punaruddharinchu</string>
+    <string name="data_restore_choose">Backup file enchukondi</string>
+    <string name="data_restore_wrong_password">Password tappu</string>
+    <string name="data_restore_not_backup">Ee file paadaindi leda ee app backup kaadu.</string>
+    <string name="data_restore_newer">Ee backup app kotta versionto chesinadi. Mundugaa appnu update cheyandi.</string>
+    <string name="data_restore_merge">Unna dataku jodinchu</string>
+    <string name="data_restore_merge_text">Record rendintiloonoo unte, chivarigaa maarchina version unchabadutundi.</string>
+    <string name="data_restore_replace">Unna datanu bhartee cheyi</string>
+    <string name="data_restore_replace_text">Ippudu applo unna data mottam mundugaa tolaginchabadutundi.</string>
+    <string name="data_restore_done">Backup punaruddharinchabadindi.</string>
+    <string name="data_restore_links">Phone contactto ika link leni contactlu: %1$d</string>
+    <string name="data_retention_keep">Recordlanu unche kaalam</string>
+    <string name="data_retention_forever">Ellappudoo</string>
+    <string name="data_retention_custom">Swantha rojula sankhya</string>
+    <string name="data_retention_interval">Gaduvu mugisina recordlanu tolaginchandi</string>
+    <string name="data_interval_daily">Rojoo</string>
+    <string name="data_interval_weekly">Prati vaaram</string>
+    <string name="data_interval_biweekly">Prati 2 vaaraalaku</string>
+    <string name="data_interval_monthly">Prati nela (30 rojulu)</string>
+    <string name="data_retention_tasks">Gaduvu mugisina panulanu tolaginchandi</string>
+    <string name="data_retention_count">Ippudu tolaginche recordlu: %1$s</string>
+    <string name="data_retention_count_tasks">Ippudu tolaginche panulu: %1$s</string>
+    <string name="data_retention_notice">Chaalaa deshaallo pannu, accounting chattaala prakaaram vyaapaara recordlanu konni samvatsaraalu unchaali. Vaatini paatinchadam mee baadhyata.</string>
+    <string name="data_reminder">Backup gurtu</string>
+    <string name="data_reminder_off">Off</string>
+    <string name="data_reminder_text">Kontakaalamgaa backup cheyaledu. Ee device poyinaa leda paadainaa mee data kooda potundi.</string>
+    <string name="data_delete_all">Data mottam tolaginchandi</string>
+    <string name="data_delete_all_text">Ee app data mottam, settinglu ee device nundi tolaginchabadataayi. Meeru save chesina leda pampina filelu untaayi.</string>
+    <string name="data_storage_alert">Storage daadaapu nindindi: %1$s khaalee. Ee vegamto twaralo ayipovachchu. Sthalam khaalee cheyandi, leda backup chesi paata recordlanu tolaginchandi leda “%2$s” tagginchandi.</string>
+    <string name="data_storage_settings">Storage settinglu</string>
+    <string name="data_settings_open">Data settinglu</string>
+    <string name="data_storage_close">Mooseyandi</string>
+    <string name="data_damaged">Ee app data paadaindi. Edee tolaginchabadaledu.</string>
+</resources>

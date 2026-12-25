@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR wanag</string>
+    <string name="capture_qr_tips_body">QR shumay photo a cha hamay device a sara wanag bit. Gehtareen nateeja e wasta:\n• Tahna yak QR e photo bigiret. Agan photo a baaz juda judaayen QR hast, hich yake wanag na bit.\n• Sajjeen QR a gon chap o chagird e roshneen lamb a photo a bidaarit.\n• Diljami bikanit ke QR saap, shareen rozhnaayi a, baaz kasaank na o dem a cha giptag bebit.\n• Chamak, gandag o terhi sathan cha parhez bikanit.\nLahteen QR wanag na bant: harabeen ya baaz singar kutageen (mazaneen logo, kameen contrast), Micro QR o charkandeen QR paimeen kasaaneen rang, baaz gon yakdomi a bandokeen codan bahr kutageen QR, o barcode e dige rang.</string>
+    <string name="capture_barcode_tips_title">Barcode wanag</string>
+    <string name="capture_barcode_tips_body">Barcode shumay photo a cha hamay device a sara wanag bit. Gehtareen nateeja e wasta:\n• Tahna yak barcode e photo bigiret. Agan photo a baaz juda judaayen barcode hast, hich yake wanag na bit.\n• Sajjeen barcode a gon doeen nemgaani roshneen bahran photo a bidaarit.\n• Camera a raast o ancho nazik bidaarit ke lakeer photo e parahi e gesh tareen bahr a pur bikanant, o diljami bikanit ke aa saap ant.\n• Chamak o terhi sathan cha parhez bikanit.\nLahteen barcode wanag na bant: harabeen, burtageen ya baaz kasaaneen, yake domi e sara er kutageen barcode, o QR paimeen 2D code.</string>
+    <string name="capture_action_save">Save bikanit</string>
+    <string name="capture_saved">Record save but</string>
+    <string name="capture_save_failed">Record save kanag na but. Padha jahd bikanit.</string>
+    <string name="capture_unsaved_title">Pur kutageen itlahan dar kanit?</string>
+    <string name="capture_unsaved_body">Ay record angat save na butag. Agan nun dar bait, shumay pur kutageen itlah gaar bant.</string>
+    <string name="capture_unsaved_discard">Dar kanit</string>
+    <string name="capture_unsaved_keep">Tek bidaarit</string>
+    <string name="capture_draft_resume_text">Shumay karra %1$s e yak save nakutageen record hast.</string>
+    <string name="capture_draft_resume_changes_text">Shumay karra %1$s e save nakutageen badli hast.</string>
+    <string name="capture_draft_resume">Tek bidaarit</string>
+    <string name="capture_draft_discard">Ishi a dar kanit</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d a cha %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Kam cha kam %d photo gesh bikanit.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo bigiret</string>
+    <string name="capture_photo_choose">Photo gichin bikanit</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Peser</string>
+    <string name="capture_attachment_later">Rand</string>
+    <string name="capture_attachment_remove">Dar kanit</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d a cha %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Kam cha kam %d audio clip gesh bikanit.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip gesh cha gesh %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalait</string>
+    <string name="capture_audio_stop_playback">Bidaarit</string>
+    <string name="capture_audio_record">Record bikanit</string>
+    <string name="capture_audio_choose">Audio file gichin bikanit</string>
+    <string name="capture_audio_recording">Record bohag a int %1$s</string>
+    <string name="capture_audio_stop_recording">Bidaarit</string>
+    <string name="capture_media_processing">Process bohag a int…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record kanag e wasta ay app a microphone e zalurat int. Ay tahna hama wahda record kant ke shuma clip record kanag a it, o clipan hamay device a sara dart.</string>
+    <string name="capture_microphone_continue">Tek bidaarit</string>
+    <string name="capture_microphone_off">Ay app e wasta microphone e ijazat band int, pameshka ay record kurt na kant. Shuma ishi a app e settings a chalu kurt kanit, ya ishi e badal a audio file gesh kurt kanit.</string>
+    <string name="capture_microphone_settings">Settings pach bikanit</string>
+    <string name="capture_scan_take_picture">Photo bigiret</string>
+    <string name="capture_scan_choose_picture">Photo gichin bikanit</string>
+    <string name="capture_scan_not_found">Photo a hich code dast na kapt. Soj bicharit o padha jahd bikanit.</string>
+    <string name="capture_scan_several">Photo a baaz code hast. Tahna yak code e photo bigiret.</string>
+    <string name="capture_scan_unreadable">Ay photo wanag na bit.</string>
+    <string name="capture_photo_limit">Record a pesara gesh cha gesh photo hast.</string>
+    <string name="capture_photo_unreadable">Ay photo karmarz kanag na bit.</string>
+    <string name="capture_audio_limit">Record a pesara gesh cha gesh audio clip hast.</string>
+    <string name="capture_audio_too_long">Ay audio clip baaz daraaj int.</string>
+    <string name="capture_audio_unreadable">Ay audio file karmarz kanag na bit.</string>
+    <string name="capture_audio_recording_failed">Recording bena na but. Padha jahd bikanit.</string>
+    <string name="capture_audio_playback_failed">Ay audio clip chalaing na bit.</string>
+</resources>

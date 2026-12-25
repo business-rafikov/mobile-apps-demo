@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nomer telpon ta\' sah. Bagusi, otaba pele naghara\'na ban ilangngagi angka se lebbi.</string>
+    <string name="form_phone_country_choose">Pele naghara</string>
+    <string name="form_phone_country_title">Naghara nomer</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Anyar eangguy</string>
+    <string name="form_phone_country_all">Sadaja naghara ban wilayah</string>
+    <string name="form_error_required">Wajib</string>
+    <string name="form_error_not_a_number">Lebbhagi angka.</string>
+    <string name="form_error_ambiguous_number">Angka reya ta\' jelas. Angguy %1$s kaangguy desimal ban ja\' ngangguy pamisah ebuwan.</string>
+    <string name="form_error_format">Formatta ta\' sah.</string>
+    <string name="form_error_below_min">Paleng sakone\' %1$s.</string>
+    <string name="form_error_above_max">Paleng bannya\' %1$s.</string>
+    <string name="form_error_phone_characters">Angguy angka, +, spasi, tanda hubung ban kurung beih.</string>
+    <string name="form_error_email">Lebbhagi alamat email akadi name@example.com.</string>
+    <string name="form_error_no_currency">Gi\' ta\' badha mata pesse se eatur. Pele e Pangaturan.</string>
+    <string name="form_error_scan">Code reya ta\' bisa eangguy. Baca pole.</string>
+    <string name="form_error_value">Nilai reya ta\' bisa eangguy. Lebbhagi pole.</string>
+    <string name="form_error_messenger_no_phone">Layanan reya ta\' nyare oreng kalaban nomer telpon. Lebbhagi nyama panganggu.</string>
+    <string name="form_error_messenger_username">Nyama panganggu otaba ID reya ta\' sah kaangguy layanan reya.</string>
+    <string name="form_error_messenger_link">Tautan reya banne tautan profil layanan reya.</string>
+    <string name="form_error_messenger_workspace">Lebbhagi nyama workspace dhari alamatta (name.slack.com).</string>
+    <string name="form_error_messenger_name">Lebbhagi nyama messenger (paleng bannya\' 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Lebbhagi paleng sakone\' %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Angguy paleng bannya\' %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Angguy paleng bannya\' %d angka desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pele paleng sakone\' %d pele\'an.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pele paleng bannya\' %d pele\'an.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Gi\' ta\' eatur</string>
+    <string name="form_boolean_yes">Enggi</string>
+    <string name="form_boolean_no">Bunten</string>
+    <string name="form_action_clear">Ilangngagi</string>
+    <string name="form_time_title">Pele bakto</string>
+    <string name="form_currency_title">Mata pesse</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomer telpon</string>
+    <string name="form_messenger_kind_username">Nyama panganggu</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID anggota</string>
+    <string name="form_scan_none">Gi\' ta\' badha se ebaca</string>
+    <string name="form_scan_read">Baca dhari gambar</string>
+    <string name="form_scan_read_again">Baca pole</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip audio</string>
+</resources>

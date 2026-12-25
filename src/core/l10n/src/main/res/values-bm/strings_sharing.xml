@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imɛli</string>
+    <string name="sharing_target_more">Wɛrɛw…</string>
+    <string name="sharing_target_save">A mara minɛn kɔnɔ</string>
+    <string name="sharing_subject">%1$s – kunnafoniw labɔli, %2$s</string>
+    <string name="sharing_body">Fili min b\'a la: %2$s, sɛbɛnw: %1$d</string>
+    <string name="sharing_large_file">Nin fili ka bon (%1$s). Imɛli baarakɛla caman bɛ ban filiw la minnu tɛmɛna 20 MB kan.</string>
+    <string name="sharing_app_missing">Nin porogaramu ma se ka da wuli. Dɔ wɛrɛ sugandi.</string>
+    <string name="sharing_file_expired">Fili tɛ yen tuguni. A dilan kokura.</string>
+    <string name="sharing_saved">Fili marala</string>
+    <string name="sharing_save_failed">Fili ma se ka mara. A lajɛ tugun.</string>
+    <string name="sharing_history_title">Ficiye bɔlenw ni tilalenw</string>
+    <string name="sharing_history_empty">Ficiye si tɛ yen fɔlɔ</string>
+    <string name="sharing_history_note">Nin lisi in t\'a jira ni ficiye sera.</string>
+    <string name="sharing_history_other_app">Porogaramu wɛrɛ</string>
+    <string name="sharing_history_encrypted">Dogolen</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">More…</string>
+    <string name="sharing_target_save">Save for device</string>
+    <string name="sharing_subject">%1$s – data export, %2$s</string>
+    <string name="sharing_body">File wey dey inside: %2$s, records: %1$d</string>
+    <string name="sharing_large_file">This file big (%1$s). Plenty email services no dey gree take file wey pass 20 MB.</string>
+    <string name="sharing_app_missing">This app no fit open. Choose another one.</string>
+    <string name="sharing_file_expired">The file no dey again. Make am again.</string>
+    <string name="sharing_saved">File don save</string>
+    <string name="sharing_save_failed">The file no fit save. Try again.</string>
+    <string name="sharing_history_title">Files weh dem export and share</string>
+    <string name="sharing_history_empty">No file yet</string>
+    <string name="sharing_history_note">This list no dey show if file don reach.</string>
+    <string name="sharing_history_other_app">Another app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

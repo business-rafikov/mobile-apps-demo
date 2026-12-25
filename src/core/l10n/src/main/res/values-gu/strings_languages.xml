@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ગુજરાતી</string>
+    <string name="languages_group_africa_european">આફ્રિકા – યુરોપિયન ભાષાઓ</string>
+    <string name="languages_group_europe">યુરોપ</string>
+    <string name="languages_group_africa_indigenous">આફ્રિકા – સ્થાનિક ભાષાઓ</string>
+    <string name="languages_group_central_asia">મધ્ય એશિયા</string>
+    <string name="languages_group_east_asia">પૂર્વ એશિયા</string>
+    <string name="languages_group_south_asia">ભારત, પાકિસ્તાન અને પડોશી દેશો</string>
+    <string name="languages_group_latin_america">લેટિન અમેરિકા</string>
+    <string name="languages_group_middle_east">મધ્ય પૂર્વ</string>
+    <string name="languages_group_southeast_asia">દક્ષિણપૂર્વ એશિયા</string>
+    <string name="languages_country_section">%1$s ની ભાષાઓ</string>
+    <string name="languages_country_section_unknown">સૂચવેલી ભાષાઓ</string>
+</resources>

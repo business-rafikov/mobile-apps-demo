@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Хондани QR</string>
+    <string name="capture_qr_tips_body">QR дар ҳамин дастгоҳ аз расми шумо хонда мешавад. Барои беҳтарин натиҷа:\n• Танҳо як QR-ро акс гиред. Агар дар расм якчанд QR-и гуногун бошад, ҳеҷ кадоме хонда намешавад.\n• Тамоми QR дар расм бошад, бо ҳошияи равшани атрофаш.\n• Боварӣ ҳосил кунед, ки QR равшан, хуб рӯшноӣ дода шуда, на хеле хурд ва аз пеш акс гирифта шудааст.\n• Аз инъикос, қатшавӣ ва сатҳҳои каҷ худдорӣ кунед.\nБаъзе QR хонда намешаванд: вайроншуда ё аз ҳад зиёд ороишёфта (логотипи калон, контрасти паст), навъҳои хурд ба монанди Micro QR ва QR-и росткунҷа, QR-ҳое, ки ба якчанд қисми пайваст тақсим шудаанд, ва дигар навъҳои штрих-код.</string>
+    <string name="capture_barcode_tips_title">Хондани штрих-код</string>
+    <string name="capture_barcode_tips_body">Штрих-код дар ҳамин дастгоҳ аз расми шумо хонда мешавад. Барои беҳтарин натиҷа:\n• Танҳо як штрих-кодро акс гиред. Агар дар расм якчанд штрих-коди гуногун бошад, ҳеҷ кадоме хонда намешавад.\n• Тамоми штрих-код дар расм бошад, бо ҳошияҳои равшан дар ҳарду канор.\n• Камераро рост ва ба қадри кофӣ наздик нигоҳ доред, то хатҳо қисми зиёди паҳнои расмро гиранд ва равшан бошанд.\n• Аз инъикос ва сатҳҳои каҷ худдорӣ кунед.\nБаъзе штрих-кодҳо хонда намешаванд: вайроншуда, буридашуда ё хеле хурд, штрих-кодҳои қабат-қабат ва кодҳои 2D ба монанди QR.</string>
+    <string name="capture_action_save">Нигоҳ доштан</string>
+    <string name="capture_saved">Сабт нигоҳ дошта шуд</string>
+    <string name="capture_save_failed">Сабтро нигоҳ доштан нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="capture_unsaved_title">Воридшударо партоед?</string>
+    <string name="capture_unsaved_body">Ин сабт ҳанӯз нигоҳ дошта нашудааст. Агар ҳозир бароед, воридкардаҳоятон гум мешаванд.</string>
+    <string name="capture_unsaved_discard">Партофтан</string>
+    <string name="capture_unsaved_keep">Идомаи таҳрир</string>
+    <string name="capture_draft_resume_text">Шумо сабти нигоҳнадоштае аз %1$s доред.</string>
+    <string name="capture_draft_resume_changes_text">Шумо тағйироти нигоҳнадоштае аз %1$s доред.</string>
+    <string name="capture_draft_resume">Идома додан</string>
+    <string name="capture_draft_discard">Онро партофтан</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d аз %2$d акс</item>
+        <item quantity="other">%1$d аз %2$d акс</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ақаллан %d акс илова кунед.</item>
+        <item quantity="other">Ақаллан %d акс илова кунед.</item>
+    </plurals>
+    <string name="capture_photo_take">Акс гирифтан</string>
+    <string name="capture_photo_choose">Интихоби акс</string>
+    <string name="capture_photo_description">Акси %1$d</string>
+    <string name="capture_attachment_earlier">Боло</string>
+    <string name="capture_attachment_later">Поён</string>
+    <string name="capture_attachment_remove">Хориҷ кардан</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d аз %2$d аудиоклип</item>
+        <item quantity="other">%1$d аз %2$d аудиоклип</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ақаллан %d аудиоклип илова кунед.</item>
+        <item quantity="other">Ақаллан %d аудиоклип илова кунед.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">То %1$s барои ҳар клип</string>
+    <string name="capture_audio_clip">Клипи %1$d, %2$s</string>
+    <string name="capture_audio_play">Пахш</string>
+    <string name="capture_audio_stop_playback">Қатъ</string>
+    <string name="capture_audio_record">Сабт кардан</string>
+    <string name="capture_audio_choose">Интихоби файли аудио</string>
+    <string name="capture_audio_recording">Сабт шуда истодааст %1$s</string>
+    <string name="capture_audio_stop_recording">Қатъ</string>
+    <string name="capture_media_processing">Коркард шуда истодааст…</string>
+    <string name="capture_microphone_title">Микрофон</string>
+    <string name="capture_microphone_explanation">Барои сабти аудиоклипҳо ин барнома ба микрофон дастрасӣ лозим дорад. Он танҳо ҳангоме сабт мекунад, ки шумо клип сабт мекунед, ва клипҳоро дар ҳамин дастгоҳ нигоҳ медорад.</string>
+    <string name="capture_microphone_continue">Идома додан</string>
+    <string name="capture_microphone_off">Дастрасӣ ба микрофон барои ин барнома хомӯш аст, бинобар ин он сабт карда наметавонад. Шумо метавонед онро дар танзимоти барнома фаъол кунед ё ба ҷояш файлҳои аудио илова кунед.</string>
+    <string name="capture_microphone_settings">Кушодани танзимот</string>
+    <string name="capture_scan_take_picture">Акс гирифтан</string>
+    <string name="capture_scan_choose_picture">Интихоби расм</string>
+    <string name="capture_scan_not_found">Дар расм код ёфт нашуд. Маслиҳатҳоро бинед ва аз нав кӯшиш кунед.</string>
+    <string name="capture_scan_several">Дар расм якчанд код ҳаст. Танҳо як кодро акс гиред.</string>
+    <string name="capture_scan_unreadable">Ин расмро хондан ғайриимкон аст.</string>
+    <string name="capture_photo_limit">Сабт аллакай шумораи ҳадди акси иҷозатдодашударо дорад.</string>
+    <string name="capture_photo_unreadable">Ин аксро истифода бурдан ғайриимкон аст.</string>
+    <string name="capture_audio_limit">Сабт аллакай шумораи ҳадди аудиоклипи иҷозатдодашударо дорад.</string>
+    <string name="capture_audio_too_long">Ин аудиоклип хеле дароз аст.</string>
+    <string name="capture_audio_unreadable">Ин файли аудиоро истифода бурдан ғайриимкон аст.</string>
+    <string name="capture_audio_recording_failed">Сабтро оғоз кардан нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="capture_audio_playback_failed">Ин аудиоклипро пахш кардан ғайриимкон аст.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Атауы</string>
+    <string name="domain_fields_description_label">Сипаттама</string>
+    <string name="domain_fields_rate_label">Пайыз</string>
+    <string name="domain_fields_enabled_label">Қосулы</string>
+    <string name="domain_fields_phone_label">Телефон</string>
+    <string name="domain_fields_photos_label">Фотолар</string>
+    <string name="domain_fields_voice_notes_label">Дауыстық жазбалар</string>
+    <string name="domain_fields_reference_qr_label">Анықтамалық QR</string>
+    <string name="domain_fields_barcode_label">Штрихкод</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Դեռ գրառումներ չկան</string>
+    <string name="records_empty_body_add">Ձեր ավելացրած գրառումները կհայտնվեն այստեղ։</string>
+    <string name="records_load_failed">Գրառումները հնարավոր չեղավ բեռնել։</string>
+    <string name="records_list_field">%1$s՝ %2$s</string>
+    <string name="records_sort_label">Դասավորում՝ %1$s</string>
+    <string name="records_filter_value">%1$s՝ %2$s</string>
+    <string name="records_filter_any">Ցանկացած</string>
+    <string name="records_no_match">Ոչ մի գրառում չի համապատասխանում Ձեր որոնմանը կամ զտիչներին։</string>
+    <string name="records_clear_search_and_filters">Մաքրել որոնումը և զտիչները</string>
+    <string name="records_delete_title">Ջնջե՞լ այս գրառումը։</string>
+    <string name="records_delete_body">Կջնջվեն նաև դրա լուսանկարները, ձայնագրությունները, կապերը և չպահված փոփոխությունները։ Այս գործողությունը հնարավոր չէ հետարկել։</string>
+    <string name="records_delete_photos">Լուսանկարներ՝ %1$d</string>
+    <string name="records_delete_clips">Ձայնագրություններ՝ %1$d</string>
+    <string name="records_delete_many_title">Ջնջե՞լ ընտրված գրառումները։</string>
+    <string name="records_delete_many_body">Կջնջվեն նաև դրանց լուսանկարները, ձայնագրությունները, կապերը և չպահված փոփոխությունները։ Այս գործողությունը հնարավոր չէ հետարկել։</string>
+    <string name="records_selected_count">Ընտրված՝ %1$d</string>
+    <string name="records_select_all">Ընտրել բոլորը</string>
+    <string name="records_delete_failed">Չհաջողվեց ջնջել։ Կրկին փորձեք։</string>
+    <string name="records_missing">Այս գրառումն այլևս գոյություն չունի։</string>
+    <string name="records_item_none">Գրառումներ չկան</string>
+    <string name="records_item_choose">Ընտրել գրառումներ</string>
+    <string name="records_filter_more">Այլ զտիչներ</string>
+    <string name="records_filter_form_body">Ցույց է տալիս այն գրառումները, որոնք համապատասխանում են առնվազն մեկ ընտրության ձեր օգտագործած յուրաքանչյուր խմբում։ Կատեգորիան ներառում է իր ենթակատեգորիաները։</string>
+    <string name="records_filter_task_types">Առաջադրանքի տեսակներ</string>
+    <string name="records_filter_apply">Ցույց տալ գրառումները</string>
+</resources>

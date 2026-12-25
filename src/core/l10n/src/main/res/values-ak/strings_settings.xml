@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Nea ɛfa ne nyinaa ho</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App no kasa</string>
+    <string name="settings_system_default">Sɛnea mfiri no teɛ</string>
+    <string name="settings_region">Mantam nhyehyɛe</string>
+    <string name="settings_theme">Nsɛso</string>
+    <string name="settings_theme_light">Hann</string>
+    <string name="settings_theme_dark">Sum</string>
+    <string name="settings_currency_change">Sika dodow a woakyerɛw dedaw no nsesa, wɔde sika foforo no na ɛbɛkyerɛ kɛkɛ.</string>
+    <string name="settings_icon_style">Mfonini nketewa su</string>
+    <string name="settings_icon_multicolored">Ahosu pii</string>
+    <string name="settings_icon_black_white">Tuntum ne fitaa</string>
+    <string name="settings_export_format">Fɔmat a ɛda hɔ dada</string>
+    <string name="settings_export_delimiter">CSV ntetemu</string>
+    <string name="settings_delimiter_region">Sɛnea mantam no te</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Kasa a wɔde yi fi adi</string>
+    <string name="settings_same_as_app">Te sɛ app no</string>
+    <string name="settings_export_region">Mantam nhyehyɛe a wɔde yi fi adi</string>
+    <string name="settings_export_machine">Ma kɔmputa (ISO)</string>
+    <string name="settings_export_value_keys">Fa botae kɔd ka ho</string>
+    <string name="settings_export_recipient">Email gyefo a ɛda hɔ dada</string>
+    <string name="settings_export_subject">Email asɛmti</string>
+    <string name="settings_export_notice">Kyerɛ kokoam nsɛm bɔ kɔkɔ ansa na woayi afi adi</string>
+    <string name="settings_search_accents">Hwehwɛ a ɛmfa nne agyirae nyɛ hwee</string>
+</resources>

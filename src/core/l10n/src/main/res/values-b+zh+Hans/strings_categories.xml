@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">暂无类别</string>
+    <string name="categories_empty_body">您添加的类别会显示在这里。每个类别都可以有子类别。</string>
+    <string name="categories_no_match">没有与您的搜索匹配的类别。</string>
+    <string name="categories_new_title">新建类别</string>
+    <string name="categories_name_label">名称</string>
+    <string name="categories_parent_label">上级类别</string>
+    <string name="categories_parent_none">无（顶层）</string>
+    <string name="categories_parent_locked">此类别有子类别，因此保留在顶层。</string>
+    <string name="categories_unsaved_body">您对此类别的更改尚未保存。如果现在离开，更改将丢失。</string>
+    <string name="categories_save_failed">无法保存类别。请重试。</string>
+    <string name="categories_missing">此类别已不存在。</string>
+    <string name="categories_delete_title">删除此类别？</string>
+    <string name="categories_delete_body">其子类别也将一并删除。记录会保留，只是不再属于这些类别。此操作无法撤消。</string>
+    <string name="categories_delete_subcategories">子类别：%1$d</string>
+    <string name="categories_delete_items">关联记录：%1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">无类别</string>
+    <string name="categories_item_choose">选择类别</string>
+</resources>

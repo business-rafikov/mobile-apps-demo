@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code – DENSO WAVE INCORPORATED kompaniyasining roʻyxatdan oʻtgan savdo belgisi.</string>
+    <string name="about_legal_terms">Foydalanish shartlari</string>
+    <string name="about_legal_privacy">Maxfiylik siyosati</string>
+    <string name="about_legal_addendum">Qoʻshimcha shartlar</string>
+    <string name="about_title">Ilova haqida</string>
+    <string name="about_contacts">Dasturchi bilan aloqa</string>
+    <string name="about_contacts_subject">%1$s haqida savol</string>
+    <string name="about_contacts_hint">Xabarlar siz tanlagan ilova orqali yuboriladi va uning maxfiylik siyosati amal qiladi. Boshqa odamlarning shaxsiy maʼlumotlarini yubormang.</string>
+    <string name="about_open_failed">Buni ocha oladigan ilova yoʻq.</string>
+    <string name="about_copy">Nusxalash</string>
+    <string name="about_version">Ilova versiyasi</string>
+    <string name="about_copyright">© %1$s %2$s. Barcha huquqlar himoyalangan.</string>
+    <string name="about_licences">Ochiq kod litsenziyalari</string>
+    <string name="about_diagnostics_send">Diagnostikani yuborish</string>
+    <string name="about_diagnostics_clear">Diagnostika jurnalini tozalash</string>
+    <string name="about_diagnostics_preview">Aynan shu yuboriladi.</string>
+    <string name="about_diagnostics_empty">Jurnal boʻsh.</string>
+</resources>

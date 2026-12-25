@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Panyimpenan piranti sampun bek. Puyungang genah tur cobin malih.</string>
+    <string name="errors_save_failed">Nyimpen nenten prasida. Cobin malih.</string>
+    <string name="errors_settings_unreadable">Pangaturan nenten prasida kawacén. Cobin malih.</string>
+    <string name="errors_settings_reset">Pangaturan usak tur sampun kaatur ulang. Cingak malih.</string>
+</resources>

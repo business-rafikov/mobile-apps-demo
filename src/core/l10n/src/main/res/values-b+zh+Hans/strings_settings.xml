@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">常规</string>
+    <string name="settings_section_data">数据</string>
+    <string name="settings_language">应用语言</string>
+    <string name="settings_system_default">跟随系统</string>
+    <string name="settings_region">区域格式</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_currency_change">已输入的金额数字保持不变，只是以新货币显示。</string>
+    <string name="settings_icon_style">图标样式</string>
+    <string name="settings_icon_multicolored">彩色</string>
+    <string name="settings_icon_black_white">黑白</string>
+    <string name="settings_export_format">默认格式</string>
+    <string name="settings_export_delimiter">CSV 分隔符</string>
+    <string name="settings_delimiter_region">按区域</string>
+    <string name="settings_delimiter_comma">逗号 (,)</string>
+    <string name="settings_delimiter_semicolon">分号 (;)</string>
+    <string name="settings_delimiter_tab">制表符</string>
+    <string name="settings_export_language">导出语言</string>
+    <string name="settings_same_as_app">与应用相同</string>
+    <string name="settings_export_region">导出区域格式</string>
+    <string name="settings_export_machine">供计算机使用 (ISO)</string>
+    <string name="settings_export_value_keys">包含值代码</string>
+    <string name="settings_export_recipient">默认电子邮件收件人</string>
+    <string name="settings_export_subject">电子邮件主题</string>
+    <string name="settings_export_notice">导出前显示隐私提示</string>
+    <string name="settings_search_accents">搜索忽略重音符号</string>
+</resources>

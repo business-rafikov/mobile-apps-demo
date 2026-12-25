@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Lain nomer telepon anu valid. Omean, atawa pilih nagarana sarta hapus angka anu kaleuwihan.</string>
+    <string name="form_phone_country_choose">Pilih nagara</string>
+    <string name="form_phone_country_title">Nagara nomer ieu</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Anyar dipaké</string>
+    <string name="form_phone_country_all">Sadaya nagara jeung wilayah</string>
+    <string name="form_error_required">Wajib dieusian</string>
+    <string name="form_error_not_a_number">Asupkeun angka.</string>
+    <string name="form_error_ambiguous_number">Angka ieu teu jelas. Paké %1$s pikeun désimal sarta ulah maké pamisah rébuan.</string>
+    <string name="form_error_format">Formatna teu valid.</string>
+    <string name="form_error_below_min">Kudu sahenteuna %1$s.</string>
+    <string name="form_error_above_max">Kudu pangloba %1$s.</string>
+    <string name="form_error_phone_characters">Paké ngan angka, +, spasi, tanda strip jeung kurung.</string>
+    <string name="form_error_email">Asupkeun alamat email saperti ngaran@example.com.</string>
+    <string name="form_error_no_currency">Can aya mata uang anu disetél. Pilih hiji dina Setélan.</string>
+    <string name="form_error_scan">Kode ieu teu bisa dipaké. Baca deui.</string>
+    <string name="form_error_value">Niléy ieu teu bisa dipaké. Asupkeun deui.</string>
+    <string name="form_error_messenger_no_phone">Layanan ieu teu néangan jalma ku nomer telepon. Asupkeun ngaran pamaké.</string>
+    <string name="form_error_messenger_username">Ngaran pamaké atawa ID ieu teu valid pikeun layanan ieu.</string>
+    <string name="form_error_messenger_link">Tumbu ieu lain tumbu profil layanan ieu.</string>
+    <string name="form_error_messenger_workspace">Asupkeun ngaran workspace tina alamatna (ngaran.slack.com).</string>
+    <string name="form_error_messenger_name">Asupkeun ngaran aplikasi pesen (nepi ka 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Asupkeun sahenteuna %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Paké pangloba %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Paké pangloba %d angka désimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pilih sahenteuna %d pilihan.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pilih pangloba %d pilihan.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Can disetél</string>
+    <string name="form_boolean_yes">Enya</string>
+    <string name="form_boolean_no">Henteu</string>
+    <string name="form_action_clear">Kosongkeun</string>
+    <string name="form_time_title">Pilih waktos</string>
+    <string name="form_currency_title">Mata uang</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomer telepon</string>
+    <string name="form_messenger_kind_username">Ngaran pamaké</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Aplikasi pesen</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID anggota</string>
+    <string name="form_scan_none">Can aya anu dibaca</string>
+    <string name="form_scan_read">Baca tina gambar</string>
+    <string name="form_scan_read_again">Baca deui</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Poto</string>
+    <string name="form_clips_label">Klip sora</string>
+</resources>

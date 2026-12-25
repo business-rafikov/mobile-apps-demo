@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilih basan ragane</string>
+    <string name="onboarding_continue">Lanturang</string>
+    <string name="onboarding_adult_title">Napi yusan ragane 18 warsa utawi langkungan?</string>
+    <string name="onboarding_adult_body">Aplikasi puniki wantah anggen anak sane sampun duur. Durusang pastiang yusan ragane 18 warsa utawi langkungan.</string>
+    <string name="onboarding_adult_yes">Inggih, yusan tiang 18 utawi langkungan</string>
+    <string name="onboarding_adult_no">Nenten</string>
+    <string name="onboarding_not_adult_title">Wantah anggen anak duur</string>
+    <string name="onboarding_not_adult_body">Yusan ragane patut 18 warsa utawi langkungan anggen nganggen aplikasi puniki.</string>
+    <string name="onboarding_close_app">Tutup aplikasi</string>
+    <string name="onboarding_terms_title">Katentuan miwah privasi</string>
+    <string name="onboarding_terms_body">Durusang ungkab tur wacen sabilang dokumen ring sor. Antuk nyetet Tampi, ragane setuju ring Katentuan Panganggen tur nyinahang sampun ngwacen Kawicaksanan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Katentuan anyar</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukum titiang sampun mauwah. Durusang ungkab tur wacen sabilang dokumen ring sor, raris setet Tampi anggen nglanturang nganggen aplikasi.</string>
+    <string name="onboarding_terms_opened">Sampun kaungkab</string>
+    <string name="onboarding_terms_not_opened">Durung kaungkab</string>
+    <string name="onboarding_terms_open_hint">Ungkab sabilang dokumen mangda Tampi prasida kasetet.</string>
+    <string name="onboarding_terms_accept">Tampi</string>
+    <string name="onboarding_encryption_title">Data ragane miwah enkripsi</string>
+    <string name="onboarding_encryption_body">Sacara bawaan, data ragane kasimpen nenten taenkripsi ring piranti puniki. Yening ragane meled enkripsi, idupang sadurung ngranjingang data sensitif: data sane naenin kasimpen nenten taenkripsi nenten prasida kailangang pastika saking panyimpenan piranti ring pungkuran.</string>
+    <string name="onboarding_encryption_turn_on">Idupang enkripsi</string>
+    <string name="onboarding_encryption_not_now">Nenten mangkin</string>
+    <string name="onboarding_region_title">Negara miwah jinah</string>
+    <string name="onboarding_region_body">Negaran ragane nentuang sapunapi angka, tanggal, miwah nomor telepon kacihnayang. Jinahe kaanggen ring makasami jumlah ring aplikasi.</string>
+    <string name="onboarding_region_country_label">Negara utawi wewidangan</string>
+    <string name="onboarding_region_currency_choose">Pilih jinah</string>
+</resources>

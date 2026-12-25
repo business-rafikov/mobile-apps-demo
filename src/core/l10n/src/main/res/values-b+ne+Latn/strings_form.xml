@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Yo sahee phone number hoin. Yasalaaee sachyaaunuhos, vaa yasako desh chhaaner badhee ank hataaunuhos.</string>
+    <string name="form_phone_country_choose">Desh chhaannuhos</string>
+    <string name="form_phone_country_title">Numberako desh</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Haalai prayog gariekaa</string>
+    <string name="form_phone_country_all">Sabai desh ra kshetr</string>
+    <string name="form_error_required">Aavashyak</string>
+    <string name="form_error_not_a_number">Eutaa sankhyaa lekhnuhos.</string>
+    <string name="form_error_ambiguous_number">Yo sankhyaa prast chhain. Dashamalavakaa laagi %1$s prayog garnuhos ra hajaarako vibhaajak naraakhnuhos.</string>
+    <string name="form_error_format">Dhaanchaa sahee chhain.</string>
+    <string name="form_error_below_min">Kamteemaa %1$s hunuparchh.</string>
+    <string name="form_error_above_max">Badheemaa %1$s hunuparchh.</string>
+    <string name="form_error_phone_characters">Ank, +, khaalee thaaun, dyaas ra koshth maatr prayog garnuhos.</string>
+    <string name="form_error_email">Name@example.com jasto email thegaanaa lekhnuhos.</string>
+    <string name="form_error_no_currency">Kunai mudraa set garieko chhain. Settingamaa eutaa chhaannuhos.</string>
+    <string name="form_error_scan">Yo kod prayog garn sakindain. Pheri padhnuhos.</string>
+    <string name="form_error_value">Yo maan prayog garn sakindain. Pheri lekhnuhos.</string>
+    <string name="form_error_messenger_no_phone">Yo sevaale phone numberabaat maanchhe khojdain. Prayogakartaa naam lekhnuhos.</string>
+    <string name="form_error_messenger_username">Yo prayogakartaa naam vaa ID yo sevaakaa laagi sahee chhain.</string>
+    <string name="form_error_messenger_link">Yo link yo sevaako profile link hoin.</string>
+    <string name="form_error_messenger_workspace">Workspaceko naam yasako thegaanaabaat lekhnuhos (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengerko naam lekhnuhos (badheemaa 50 akshar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kamteemaa %d akshar lekhnuhos.</item>
+        <item quantity="other">Kamteemaa %d akshar lekhnuhos.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Badheemaa %d akshar prayog garnuhos.</item>
+        <item quantity="other">Badheemaa %d akshar prayog garnuhos.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashamalavapachhi badheemaa %d ank prayog garnuhos.</item>
+        <item quantity="other">Dashamalavapachhi badheemaa %d ank prayog garnuhos.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kamteemaa %d vikalp chhaannuhos.</item>
+        <item quantity="other">Kamteemaa %d vikalp chhaannuhos.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Badheemaa %d vikalp chhaannuhos.</item>
+        <item quantity="other">Badheemaa %d vikalp chhaannuhos.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set garieko chhain</string>
+    <string name="form_boolean_yes">Ho</string>
+    <string name="form_boolean_no">Hoin</string>
+    <string name="form_action_clear">Khaalee garnuhos</string>
+    <string name="form_time_title">Samay chhaannuhos</string>
+    <string name="form_currency_title">Mudraa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Prayogakartaa naam</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Sadasy ID</string>
+    <string name="form_scan_none">Ahilesamm kehee padhieko chhain</string>
+    <string name="form_scan_read">Photobaat padhnuhos</string>
+    <string name="form_scan_read_again">Pheri padhnuhos</string>
+    <string name="form_scan_format">Dhaanchaa: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Swilo</string>
+    <string name="home_section_tasks">Mintirho</string>
+    <string name="home_section_contacts">Lava u vulavulaka na vona</string>
+    <string name="home_section_groups">Mintlawa</string>
+    <string name="home_section_categories">Tinxaka</string>
+    <string name="home_section_locations">Tindhawu</string>
+    <string name="home_section_settings">Swiyimiso</string>
+    <string name="home_action_new_item">Nchumu lowuntshwa</string>
+</resources>

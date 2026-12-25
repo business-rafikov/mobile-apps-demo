@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Telefon raqami notoʻgʻri. Uni tuzating yoki mamlakatini tanlab, ortiqcha raqamlarni oʻchiring.</string>
+    <string name="form_phone_country_choose">Mamlakatni tanlash</string>
+    <string name="form_phone_country_title">Raqam mamlakati</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yaqinda ishlatilgan</string>
+    <string name="form_phone_country_all">Barcha mamlakatlar va hududlar</string>
+    <string name="form_error_required">Majburiy</string>
+    <string name="form_error_not_a_number">Son kiriting.</string>
+    <string name="form_error_ambiguous_number">Bu son tushunarsiz. Kasr uchun %1$s ishlating va minglik ajratgichlarni qoʻymang.</string>
+    <string name="form_error_format">Format notoʻgʻri.</string>
+    <string name="form_error_below_min">Kamida %1$s boʻlishi kerak.</string>
+    <string name="form_error_above_max">Koʻpi bilan %1$s boʻlishi kerak.</string>
+    <string name="form_error_phone_characters">Faqat raqamlar, +, boʻsh joy, chiziqcha va qavslardan foydalaning.</string>
+    <string name="form_error_email">name@example.com kabi email manzilini kiriting.</string>
+    <string name="form_error_no_currency">Valyuta belgilanmagan. Uni Sozlamalarda tanlang.</string>
+    <string name="form_error_scan">Bu koddan foydalanib boʻlmaydi. Qayta oʻqing.</string>
+    <string name="form_error_value">Bu qiymatdan foydalanib boʻlmaydi. Qayta kiriting.</string>
+    <string name="form_error_messenger_no_phone">Bu xizmat odamlarni telefon raqami orqali qidirmaydi. Foydalanuvchi nomini kiriting.</string>
+    <string name="form_error_messenger_username">Bu foydalanuvchi nomi yoki ID bu xizmat uchun yaroqsiz.</string>
+    <string name="form_error_messenger_link">Bu havola ushbu xizmatning profil havolasi emas.</string>
+    <string name="form_error_messenger_workspace">Workspace nomini uning manzilidan kiriting (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenjer nomini kiriting (50 belgigacha).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kamida %d ta belgi kiriting.</item>
+        <item quantity="other">Kamida %d ta belgi kiriting.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Koʻpi bilan %d ta belgi ishlating.</item>
+        <item quantity="other">Koʻpi bilan %d ta belgi ishlating.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Kasr qismida koʻpi bilan %d ta raqam.</item>
+        <item quantity="other">Kasr qismida koʻpi bilan %d ta raqam.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kamida %d ta variant tanlang.</item>
+        <item quantity="other">Kamida %d ta variant tanlang.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Koʻpi bilan %d ta variant tanlang.</item>
+        <item quantity="other">Koʻpi bilan %d ta variant tanlang.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Belgilanmagan</string>
+    <string name="form_boolean_yes">Ha</string>
+    <string name="form_boolean_no">Yoʻq</string>
+    <string name="form_action_clear">Tozalash</string>
+    <string name="form_time_title">Vaqtni tanlash</string>
+    <string name="form_currency_title">Valyuta</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefon raqami</string>
+    <string name="form_messenger_kind_username">Foydalanuvchi nomi</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenjer</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Aʼzo ID</string>
+    <string name="form_scan_none">Hali hech narsa oʻqilmadi</string>
+    <string name="form_scan_read">Rasmdan oʻqish</string>
+    <string name="form_scan_read_again">Qayta oʻqish</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Rasmlar</string>
+    <string name="form_clips_label">Audiokliplar</string>
+</resources>

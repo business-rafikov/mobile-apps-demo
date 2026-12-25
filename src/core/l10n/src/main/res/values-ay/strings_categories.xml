@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Janiw kastanakax utjkiti</string>
+    <string name="categories_empty_body">Kastanak yapxatkta ukanakax akan uñstani. Sapa kastax juk\'a kastanakanïspawa.</string>
+    <string name="categories_no_match">Janiw kuna kastas thaqhatamarjam utjkiti.</string>
+    <string name="categories_new_title">Machaq kasta</string>
+    <string name="categories_name_label">Suti</string>
+    <string name="categories_parent_label">Nayra kasta</string>
+    <string name="categories_parent_none">Janiw (patxa)</string>
+    <string name="categories_parent_locked">Aka kastax juk\'a kastanakaniwa, ukatwa patxan qhiparaski.</string>
+    <string name="categories_unsaved_body">Aka kastan mayjt\'awinakamax janiw imatäkiti. Jichhax miststa ukhax chhaqtaniwa.</string>
+    <string name="categories_save_failed">Janiw kastax imaskaspati. Wasitat yant\'am.</string>
+    <string name="categories_missing">Aka kastax janiw juk\'amp utjkiti.</string>
+    <string name="categories_delete_title">¿Aka kasta chhaqtayañati?</string>
+    <string name="categories_delete_body">Juk\'a kastanakapas chhaqtayatäniwa. Qillqatanakax qhiparaniwa; aka kastanakakiw chhaqtani. Akax janiw kutt\'ayasiskaspati.</string>
+    <string name="categories_delete_subcategories">Juk\'a kastanaka: %1$d</string>
+    <string name="categories_delete_items">Mayachat qillqatanaka: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Janiw kastanakax utjkiti</string>
+    <string name="categories_item_choose">Kastanak ajlliña</string>
+</resources>

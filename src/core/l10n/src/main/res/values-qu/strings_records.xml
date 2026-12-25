@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Manaraq qillqa kanchu</string>
+    <string name="records_empty_body_add">Yapasqayki qillqakuna kaypi rikhurinqa.</string>
+    <string name="records_load_failed">Manam qillqakunata apamuyta atikurqanchu.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ñiqichay: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Mayqinpas</string>
+    <string name="records_no_match">Manam qillqa maskasqaykiman utaq filtrokunaman tupanchu.</string>
+    <string name="records_clear_search_and_filters">Maskayta filtrokunatapas pichay</string>
+    <string name="records_delete_title">¿Kay qillqata pichanaychu?</string>
+    <string name="records_delete_body">Fotonkuna, audionkuna, tinkiykunan, mana waqaychasqa tikraykunanpas pichasqa kanqa. Kayqa manam kutichikunmanchu.</string>
+    <string name="records_delete_photos">Fotokuna: %1$d</string>
+    <string name="records_delete_clips">Audiokuna: %1$d</string>
+    <string name="records_delete_many_title">¿Akllasqa qillqakunata pichanaychu?</string>
+    <string name="records_delete_many_body">Fotonkuna, audionkuna, tinkiykunan, mana waqaychasqa tikraykunanpas pichasqa kanqa. Kayqa manam kutichikunmanchu.</string>
+    <string name="records_selected_count">Akllasqa: %1$d</string>
+    <string name="records_select_all">Llapanta akllay</string>
+    <string name="records_delete_failed">Manam pichayta atikurqanchu. Watiqmanta ruway.</string>
+    <string name="records_missing">Kay qillqaqa manañam kanchu.</string>
+    <string name="records_item_none">Mana qillqakunachu</string>
+    <string name="records_item_choose">Qillqakunata akllay</string>
+    <string name="records_filter_more">Aswan suysunakuna</string>
+    <string name="records_filter_form_body">Sapa huñu llamk\'achisqaykipi huk akllasqaykiwan tupaq qillqakunata rikuchin. Huk rak\'iqa uchuy rak\'inkunatapas hap\'in.</string>
+    <string name="records_filter_task_types">Llamk\'ay laya</string>
+    <string name="records_filter_apply">Qillqakunata rikuchiy</string>
+</resources>

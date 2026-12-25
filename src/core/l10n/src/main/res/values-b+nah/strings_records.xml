@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ayamo onca tlahcuilolli</string>
+    <string name="records_empty_body_add">Tlahcuilolli tlen ticcentlaliz nican nesizque.</string>
+    <string name="records_load_failed">Amo hueli mohuicac tlahcuilolli.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tecpantli: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Zazo tlen</string>
+    <string name="records_no_match">Amo onca tlahcuilolli tlen monamiqui ica motemoliz noso filtros.</string>
+    <string name="records_clear_search_and_filters">Xicchipahua temoliztli ihuan filtros</string>
+    <string name="records_delete_title">¿Xiquixpolo inin tlahcuilolli?</string>
+    <string name="records_delete_body">No mopolozque iixcopincayo, iaudio, itlazalolhuan ihuan itlapatlaliz tlen amo mopixtoc. Inin amo hueli mocuepas.</string>
+    <string name="records_delete_photos">Ixcopincayotl: %1$d</string>
+    <string name="records_delete_clips">Audio: %1$d</string>
+    <string name="records_delete_many_title">¿Xiquixpolo tlahcuilolli tlen otiquinpepen?</string>
+    <string name="records_delete_many_body">No mopolozque inixcopincayo, inaudio, intlazalolhuan ihuan intlapatlaliz tlen amo mopixtoc. Inin amo hueli mocuepas.</string>
+    <string name="records_selected_count">Otiquinpepen: %1$d</string>
+    <string name="records_select_all">Xiquinpepena mochi</string>
+    <string name="records_delete_failed">Amo hueli omopolo. Occeppa xicchihua.</string>
+    <string name="records_missing">Inin tlahcuilolli ayocmo onca.</string>
+    <string name="records_item_none">Amo onca tlahcuilolli</string>
+    <string name="records_item_choose">Xicpehpena tlahcuilolli</string>
+    <string name="records_filter_more">Occequi tlatemoliztli</string>
+    <string name="records_filter_form_body">Quinextia tlahcuilolli tlen quinamiqui ce tlapehpenalli ipan sehsen olochtli tlen tictequiuhtia. Ce tlamantli quipia itlamantzitzin.</string>
+    <string name="records_filter_task_types">Tequitl tlamantli</string>
+    <string name="records_filter_apply">Xicnexti tlahcuilolli</string>
+</resources>

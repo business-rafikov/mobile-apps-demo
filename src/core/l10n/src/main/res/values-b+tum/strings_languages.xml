@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Chitumbuka</string>
+    <string name="languages_group_africa_european">Africa – vineneso vya ku Europe</string>
+    <string name="languages_group_europe">Europe</string>
+    <string name="languages_group_africa_indigenous">Africa – vineneso vya ku charu</string>
+    <string name="languages_group_central_asia">Pakati pa Asia</string>
+    <string name="languages_group_east_asia">Asia ya kuvuma</string>
+    <string name="languages_group_south_asia">India, Pakistan na vyaru vyakuzingilizga</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Pakati pa Kuvuma</string>
+    <string name="languages_group_southeast_asia">Asia ya kumwera kwa kuvuma</string>
+    <string name="languages_country_section">Vineneso vya %1$s</string>
+    <string name="languages_country_section_unknown">Vineneso ivyo vikupangizgika</string>
+</resources>

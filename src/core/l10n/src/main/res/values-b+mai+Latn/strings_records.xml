@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ekhan dhari kono record nahi</string>
+    <string name="records_empty_body_add">Ahaan jodal record etay dekhaait achhi.</string>
+    <string name="records_load_failed">Record load nahi bha\' sakal.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kono</string>
+    <string name="records_no_match">Ahaank khoj vaa filtersan kono record mel nahi khaait achhi.</string>
+    <string name="records_clear_search_and_filters">Khoj aa filter hataau</string>
+    <string name="records_delete_title">Ee record metaabee?</string>
+    <string name="records_delete_body">Ekar photo, audio clip, link aa binaa save kael badalaav seho metaa jaaet. Ekaraa vaapas nahi kael jaa sakait achhi.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Chunal record metaabee?</string>
+    <string name="records_delete_many_body">Okar photo, audio clip, link aa binaa save kael badalaav seho metaa jaaet. Ekaraa vaapas nahi kael jaa sakait achhi.</string>
+    <string name="records_selected_count">Chunal: %1$d</string>
+    <string name="records_select_all">Sabh chunoo</string>
+    <string name="records_delete_failed">Metaael nahi jaa sakal. Pher prayaas karoo.</string>
+    <string name="records_missing">Ee record aab nahi achhi.</string>
+    <string name="records_item_none">Kono record nahi</string>
+    <string name="records_item_choose">Record chunoo</string>
+    <string name="records_filter_more">Aaor filter</string>
+    <string name="records_filter_form_body">Ahaank prayog kael pratyek samoohme kamsan kam ek chayansan mel khaait record dekhbait achhi. Shreneeme okar upshrenee seho shaamil achhi.</string>
+    <string name="records_filter_task_types">Kaajak prakaar</string>
+    <string name="records_filter_apply">Record dekhaau</string>
+</resources>

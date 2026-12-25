@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">لا هېڅ کټګوري نشته</string>
+    <string name="categories_empty_body">هغه کټګورۍ چې تاسو یې زیاتوئ، دلته به ښکاري. هره کټګوري کولی شي فرعي کټګورۍ ولري.</string>
+    <string name="categories_no_match">هېڅ کټګوري ستاسو له لټون سره سمون نه خوري.</string>
+    <string name="categories_new_title">نوې کټګوري</string>
+    <string name="categories_name_label">نوم</string>
+    <string name="categories_parent_label">مور کټګوري</string>
+    <string name="categories_parent_none">هېڅ (پورته کچه)</string>
+    <string name="categories_parent_locked">دا کټګوري فرعي کټګورۍ لري، نو په پورته کچه کې پاتې کېږي.</string>
+    <string name="categories_unsaved_body">په دې کټګوري کې ستاسو بدلونونه لا نه دي ساتل شوي. که اوس لاړ شئ، له منځه به ولاړ شي.</string>
+    <string name="categories_save_failed">کټګوري ونه ساتل شوه. بیا هڅه وکړئ.</string>
+    <string name="categories_missing">دا کټګوري نوره نشته.</string>
+    <string name="categories_delete_title">دا کټګوري ړنګه کړئ؟</string>
+    <string name="categories_delete_body">د دې فرعي کټګورۍ به هم ړنګې شي. ریکارډونه پاتې کېږي؛ یوازې دا کټګورۍ له لاسه ورکوي. دا کار بېرته نه راګرځي.</string>
+    <string name="categories_delete_subcategories">فرعي کټګورۍ: %1$d</string>
+    <string name="categories_delete_items">تړلي ریکارډونه: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">هېڅ کټګوري نشته</string>
+    <string name="categories_item_choose">کټګورۍ وټاکئ</string>
+</resources>

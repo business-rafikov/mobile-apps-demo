@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">San kɔ</string>
+    <string name="common_busy">Ɛreyɛ adwuma…</string>
+    <string name="common_busy_still_working">Ɛda so reyɛ adwuma. Ebia ɛbɛgye berɛ kakra.</string>
+    <string name="common_action_ok">Yoo</string>
+    <string name="common_action_cancel">Gyae</string>
+    <string name="common_search_label">Hwehwɛ</string>
+    <string name="common_search_nothing_found">Wɔanhunu hwee</string>
+    <string name="common_action_retry">San sɔ hwɛ</string>
+    <string name="common_action_home">Fie</string>
+    <string name="common_action_filter">Yiyi</string>
+    <string name="common_action_add_new">Fa foforɔ ka ho</string>
+    <string name="common_action_delete">Popa</string>
+    <string name="common_action_done">Awie</string>
+    <string name="common_action_export">Yi kɔ abɔnten</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ɛregyae…</string>
+    <string name="common_progress_cancel_title">Gyae seesei?</string>
+    <string name="common_progress_cancel_body">Wɔbɛtow nea wɔayɛ dedaw no agu.</string>
+    <string name="common_progress_cancel_confirm">Gyae</string>
+    <string name="common_progress_cancel_keep">Kɔ so</string>
+</resources>

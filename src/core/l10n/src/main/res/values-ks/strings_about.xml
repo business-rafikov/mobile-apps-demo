@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code چھُ DENSO WAVE INCORPORATED ہُند رجسٹرڈ ٹریڈمارک۔</string>
+    <string name="about_legal_terms">استعمالُک شرٔط</string>
+    <string name="about_legal_privacy">رازداری پالیسی</string>
+    <string name="about_legal_addendum">اضافی شرٔط</string>
+    <string name="about_title">ایپ مُتلِق</string>
+    <string name="about_contacts">ڈیولپر سٕنٛد رٲبطہٕ</string>
+    <string name="about_contacts_subject">%1$s مُتلِق سَوال</string>
+    <string name="about_contacts_hint">پیغام چھِ تَتھ ایپہِ ذٔریعہٕ یِوان سوزنہٕ یۄس توٚہۍ ژٲرِو، تہٕ تَمی ایپٕچ رازداری پالیسی چھےٚ لاگوٗ۔ باقٕے لُکن ہُنٛد ذٲتی ڈیٹا مَہ سوٗزِو۔</string>
+    <string name="about_open_failed">کانٛہہ ایپ ہیٚکہِ نہٕ یہِ کھُلِتھ۔</string>
+    <string name="about_copy">کاپی کٔرِو</string>
+    <string name="about_version">ایپُک وَرجن</string>
+    <string name="about_copyright">© %1$s %2$s. سٲری حقوٗق محفوٗظ۔</string>
+    <string name="about_licences">اوپن سورس لایسنس</string>
+    <string name="about_diagnostics_send">تشخیٖصی مَعلوٗمات سوٗزِو</string>
+    <string name="about_diagnostics_clear">تشخیٖصی لاگ صاف کٔرِو</string>
+    <string name="about_diagnostics_preview">بِلکُل یِہے یِیہِ سوزنہٕ۔</string>
+    <string name="about_diagnostics_empty">لاگ چھُ خٲلی۔</string>
+</resources>

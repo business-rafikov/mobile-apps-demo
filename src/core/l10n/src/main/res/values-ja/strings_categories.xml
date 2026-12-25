@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">カテゴリはまだありません</string>
+    <string name="categories_empty_body">追加したカテゴリはここに表示されます。各カテゴリにはサブカテゴリを作成できます。</string>
+    <string name="categories_no_match">検索に一致するカテゴリはありません。</string>
+    <string name="categories_new_title">新しいカテゴリ</string>
+    <string name="categories_name_label">名前</string>
+    <string name="categories_parent_label">親カテゴリ</string>
+    <string name="categories_parent_none">なし（最上位）</string>
+    <string name="categories_parent_locked">このカテゴリにはサブカテゴリがあるため、最上位のままになります。</string>
+    <string name="categories_unsaved_body">このカテゴリへの変更はまだ保存されていません。今移動すると、変更は失われます。</string>
+    <string name="categories_save_failed">カテゴリを保存できませんでした。もう一度お試しください。</string>
+    <string name="categories_missing">このカテゴリはもう存在しません。</string>
+    <string name="categories_delete_title">このカテゴリを削除しますか？</string>
+    <string name="categories_delete_body">サブカテゴリも削除されます。記録は残り、これらのカテゴリが外れるだけです。この操作は元に戻せません。</string>
+    <string name="categories_delete_subcategories">サブカテゴリ：%1$d</string>
+    <string name="categories_delete_items">関連する記録：%1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">カテゴリなし</string>
+    <string name="categories_item_choose">カテゴリを選択</string>
+</resources>

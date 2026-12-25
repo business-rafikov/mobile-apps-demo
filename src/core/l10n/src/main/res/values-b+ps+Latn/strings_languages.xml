@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Pashto (Latin)</string>
+    <string name="languages_group_africa_european">Afriqa – Europayi zhabe</string>
+    <string name="languages_group_europe">Europa</string>
+    <string name="languages_group_africa_indigenous">Afriqa – Simayiza zhabe</string>
+    <string name="languages_group_central_asia">Mandzanai Asia</string>
+    <string name="languages_group_east_asia">Khatiza Asia</string>
+    <string name="languages_group_south_asia">Hind, Pakistan aw gawandi hewadona</string>
+    <string name="languages_group_latin_america">Latina America</string>
+    <string name="languages_group_middle_east">Manzani Khatiz</string>
+    <string name="languages_group_southeast_asia">Swel khatiza Asia</string>
+    <string name="languages_country_section">Da %1$s zhabe</string>
+    <string name="languages_country_section_unknown">Wraandiz shawi zhabe</string>
+</resources>

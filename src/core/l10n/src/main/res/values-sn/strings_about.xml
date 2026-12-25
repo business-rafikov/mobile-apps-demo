@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code chiratidzo chekutengeserana chakanyoreswa cheDENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Mitemo Yekushandisa</string>
+    <string name="about_legal_privacy">Mutemo Wezvakavanzika</string>
+    <string name="about_legal_addendum">Mitemo yekuwedzera</string>
+    <string name="about_title">Nezve app</string>
+    <string name="about_contacts">Kubata mugadziri</string>
+    <string name="about_contacts_subject">Mubvunzo nezve %1$s</string>
+    <string name="about_contacts_hint">Mameseji anotumirwa neapp yamasarudza, uye mutemo wayo wezvakavanzika ndiwo unoshanda. Musatumire data revamwe vanhu.</string>
+    <string name="about_open_failed">Hapana app inogona kuvhura izvi.</string>
+    <string name="about_copy">Kopa</string>
+    <string name="about_version">Vhezheni yeapp</string>
+    <string name="about_copyright">© %1$s %2$s. Kodzero dzose dzakachengetedzwa.</string>
+    <string name="about_licences">Marezinesi eopen-source</string>
+    <string name="about_diagnostics_send">Tumira diagnostics</string>
+    <string name="about_diagnostics_clear">Dzima log yediagnostics</string>
+    <string name="about_diagnostics_preview">Izvi ndizvo chaizvo zvichatumirwa.</string>
+    <string name="about_diagnostics_empty">Log haina chinhu.</string>
+</resources>

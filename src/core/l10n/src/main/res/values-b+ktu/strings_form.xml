@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nimero ya telefone kele ya mbote ve. Yidika yo, to pona insi na yo mpi katula ba nimero ya kuluta.</string>
+    <string name="form_phone_country_choose">Pona insi</string>
+    <string name="form_phone_country_title">Insi ya nimero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yina bo sadilaka ntama fyoti</string>
+    <string name="form_phone_country_all">Bainsi yonso mpi bisika yonso</string>
+    <string name="form_error_required">Kele mfunu</string>
+    <string name="form_error_not_a_number">Kotisa nimero.</string>
+    <string name="form_error_ambiguous_number">Nimero yai kele pwelele ve. Sadila %1$s sambu na desimal mpi kutula ve kikabudi ya mafunda.</string>
+    <string name="form_error_format">Mutindu kele ya mbote ve.</string>
+    <string name="form_error_below_min">Fweti vanda ata %1$s.</string>
+    <string name="form_error_above_max">Fweti luta ve %1$s.</string>
+    <string name="form_error_phone_characters">Sadila kaka ba nimero, +, bisika ya mpamba, ba trait mpi ba parenthèse.</string>
+    <string name="form_error_email">Kotisa adresi ya email bonso zina@example.com.</string>
+    <string name="form_error_no_currency">Mbongo mosi ve ponamaka. Pona mosi na Ba paramètre.</string>
+    <string name="form_error_scan">Kode yai lenda sadila ve. Tanga yo diaka.</string>
+    <string name="form_error_value">Ntalu yai lenda sadila ve. Kotisa yo diaka.</string>
+    <string name="form_error_messenger_no_phone">Kisalu yai ke sosaka ve bantu na nimero ya telefone. Kotisa zina ya muntu ke sadila.</string>
+    <string name="form_error_messenger_username">Zina yai ya muntu ke sadila to ID kele ya mbote ve sambu na kisalu yai.</string>
+    <string name="form_error_messenger_link">Lien yai kele ve lien ya profil ya kisalu yai.</string>
+    <string name="form_error_messenger_workspace">Kotisa zina ya workspace na adresi na yo (zina.slack.com).</string>
+    <string name="form_error_messenger_name">Kotisa zina ya aplikasio ya bansangu (tii bisono 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Kotisa ata bisono %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Kuluta ve bisono %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Kuluta ve ba desimal %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pona ata ba choix %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Kuluta ve ba choix %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Bo tulaka ve</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Ve</string>
+    <string name="form_action_clear">Kombola</string>
+    <string name="form_time_title">Pona ntangu</string>
+    <string name="form_currency_title">Mbongo</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nimero ya telefone</string>
+    <string name="form_messenger_kind_username">Zina ya muntu</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Aplikasio ya bansangu</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya membre</string>
+    <string name="form_scan_none">Kima mosi ve tangamaka</string>
+    <string name="form_scan_read">Tanga na kifwani</string>
+    <string name="form_scan_read_again">Tanga diaka</string>
+    <string name="form_scan_format">Mutindu: %1$s</string>
+    <string name="form_photos_label">Bifwani</string>
+    <string name="form_clips_label">Bandinga</string>
+</resources>

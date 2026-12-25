@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Gik moko</string>
+    <string name="home_section_tasks">Tije</string>
+    <string name="home_section_contacts">Jo ma inyalo tudori kodgi</string>
+    <string name="home_section_groups">Grube</string>
+    <string name="home_section_categories">Pogruok</string>
+    <string name="home_section_locations">Kuonde</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Gimanyien</string>
+</resources>

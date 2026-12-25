@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nta nyandiko irabikwa</string>
+    <string name="records_empty_body_add">Inyandiko wongeyeho zigaragara hano.</string>
+    <string name="records_load_failed">Inyandiko ntizashoboye gufungurwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Gutondeka: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Byose</string>
+    <string name="records_no_match">Nta nyandiko ihuye n\'ibyo washakishije cyangwa n\'iyungurura.</string>
+    <string name="records_clear_search_and_filters">Siba ishakisha n\'iyungurura</string>
+    <string name="records_delete_title">Gusiba iyi nyandiko?</string>
+    <string name="records_delete_body">Amafoto yayo, amajwi, amahuza n\'impinduka zitarabitswe na byo bizasibwa. Ibi ntibishobora gusubizwa inyuma.</string>
+    <string name="records_delete_photos">Amafoto: %1$d</string>
+    <string name="records_delete_clips">Amajwi: %1$d</string>
+    <string name="records_delete_many_title">Gusiba inyandiko zatoranyijwe?</string>
+    <string name="records_delete_many_body">Amafoto yazo, amajwi, amahuza n\'impinduka zitarabitswe na byo bizasibwa. Ibi ntibishobora gusubizwa inyuma.</string>
+    <string name="records_selected_count">Zatoranyijwe: %1$d</string>
+    <string name="records_select_all">Hitamo zose</string>
+    <string name="records_delete_failed">Gusiba ntibyashobotse. Ongera ugerageze.</string>
+    <string name="records_missing">Iyi nyandiko ntikiriho.</string>
+    <string name="records_item_none">Nta nyandiko</string>
+    <string name="records_item_choose">Hitamo inyandiko</string>
+    <string name="records_filter_more">Utundi tuyunguruzo</string>
+    <string name="records_filter_form_body">Yerekana inyandiko zihuye nibura n\'ihitamo rimwe muri buri tsinda ukoresha. Icyiciro kirimo n\'ibyiciro byacyo bito.</string>
+    <string name="records_filter_task_types">Ubwoko bw\'imirimo</string>
+    <string name="records_filter_apply">Erekana inyandiko</string>
+</resources>

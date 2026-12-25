@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">इमेल</string>
+    <string name="sharing_target_more">थप…</string>
+    <string name="sharing_target_save">डिभाइसमा सेभ गर्नुहोस्</string>
+    <string name="sharing_subject">%1$s – डेटा निर्यात, %2$s</string>
+    <string name="sharing_body">संलग्न फाइल: %2$s, रेकर्ड: %1$d</string>
+    <string name="sharing_large_file">यो फाइल ठूलो छ (%1$s)। धेरै इमेल सेवाले 20 MB भन्दा ठूला एट्याचमेन्ट स्वीकार गर्दैनन्।</string>
+    <string name="sharing_app_missing">यो एप खुल्न सकेन। अर्को छान्नुहोस्।</string>
+    <string name="sharing_file_expired">फाइल अब उपलब्ध छैन। फेरि बनाउनुहोस्।</string>
+    <string name="sharing_saved">फाइल सेभ भयो</string>
+    <string name="sharing_save_failed">फाइल सेभ गर्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="sharing_history_title">निर्यात र सेयर गरिएका फाइल</string>
+    <string name="sharing_history_empty">अहिलेसम्म कुनै फाइल छैन</string>
+    <string name="sharing_history_note">फाइल पुग्यो कि पुगेन भन्ने यो सूचीले देखाउँदैन।</string>
+    <string name="sharing_history_other_app">अर्को एप</string>
+    <string name="sharing_history_encrypted">इन्क्रिप्ट गरिएको</string>
+</resources>

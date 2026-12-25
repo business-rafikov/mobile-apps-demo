@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Zinthu</string>
+    <string name="home_section_tasks">Ntchito</string>
+    <string name="home_section_contacts">Olumikizana nawo</string>
+    <string name="home_section_groups">Magulu</string>
+    <string name="home_section_categories">Mitundu</string>
+    <string name="home_section_locations">Malo</string>
+    <string name="home_section_settings">Makonzedwe</string>
+    <string name="home_action_new_item">Chinthu chatsopano</string>
+</resources>

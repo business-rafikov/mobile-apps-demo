@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">پدا</string>
+    <string name="common_busy">کار بوھگءَ اِنت…</string>
+    <string name="common_busy_still_working">انگت کار بوھگءَ اِنت. اِشیءَ کمّے وہد لگیت.</string>
+    <string name="common_action_ok">شر اِنت</string>
+    <string name="common_action_cancel">منسوخ بکنیت</string>
+    <string name="common_search_label">شوہاز بکنیت</string>
+    <string name="common_search_nothing_found">ہچ دست نہ کپت</string>
+    <string name="common_action_retry">پدا جہد بکنیت</string>
+    <string name="common_action_home">ہوم</string>
+    <string name="common_action_filter">فلٹر</string>
+    <string name="common_action_add_new">نوکیں اضافہ بکنیت</string>
+    <string name="common_action_delete">گار بکنیت</string>
+    <string name="common_action_done">ہلاس</string>
+    <string name="common_action_export">در کنگ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">منسوخ بیت…</string>
+    <string name="common_progress_cancel_title">نوں بداریت؟</string>
+    <string name="common_progress_cancel_body">تا نوں کتگیں کار دور دئیگ بیت.</string>
+    <string name="common_progress_cancel_confirm">بداریت</string>
+    <string name="common_progress_cancel_keep">برجم دار</string>
+</resources>

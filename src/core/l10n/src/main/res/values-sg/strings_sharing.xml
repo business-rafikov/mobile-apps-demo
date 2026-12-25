@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Ambeni…</string>
+    <string name="sharing_target_save">Bata na telefoni</string>
+    <string name="sharing_subject">%1$s – sigigi ti atënë, %2$s</string>
+    <string name="sharing_body">Fishie so ayeke dä: %2$s, ambëtï: %1$d</string>
+    <string name="sharing_large_file">Fishie so akono (%1$s). Akusala ti email mingi ayeda na ye so ahon 20 MB ape.</string>
+    <string name="sharing_app_missing">Aplikasion so azi ape. Soro mbeni nde.</string>
+    <string name="sharing_file_expired">Fishie ni ayeke dä encore ape. Sara ni nga.</string>
+    <string name="sharing_saved">A bata fishie ni awe</string>
+    <string name="sharing_save_failed">A lingbi ti bata fishie ni ape. Tara ni nga.</string>
+    <string name="sharing_history_title">Afichier so a tokua na so a kangbi</string>
+    <string name="sharing_history_empty">Fichier oko ayeke ape</string>
+    <string name="sharing_history_note">Liste so afa ape wala fichier asi.</string>
+    <string name="sharing_history_other_app">Mbeni aplikasion</string>
+    <string name="sharing_history_encrypted">A chiffrer</string>
+</resources>

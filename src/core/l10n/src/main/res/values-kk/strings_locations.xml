@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Әлі орын жоқ</string>
+    <string name="locations_no_match">Сүзгіңізге сәйкес орын жоқ.</string>
+    <string name="locations_new_title">Жаңа орын</string>
+    <string name="locations_coordinates_label">Координаттар</string>
+    <string name="locations_coordinates_get">Координаттарды алу</string>
+    <string name="locations_latitude">Ендік</string>
+    <string name="locations_longitude">Бойлық</string>
+    <string name="locations_accuracy">Дәлдік</string>
+    <string name="locations_accuracy_meters">Дәлдік (м)</string>
+    <string name="locations_measured">Өлшенген уақыты</string>
+    <string name="locations_coordinates_explanation">Қолданба осы құрылғының орнын 30 секундқа дейін оқып, ең дәл нәтижені сақтайды.</string>
+    <string name="locations_precise">Дәл</string>
+    <string name="locations_approximate">Шамамен</string>
+    <string name="locations_failed">Орынды анықтау мүмкін болмады.</string>
+    <string name="locations_off">Бұл құрылғыда геолокация өшірулі.</string>
+    <string name="locations_permission_off">Қолданба осы құрылғының геолокациясын пайдалана алмайды. Параметрлерде рұқсат бере аласыз.</string>
+    <string name="locations_item_choose">Орындарды таңдау</string>
+</resources>

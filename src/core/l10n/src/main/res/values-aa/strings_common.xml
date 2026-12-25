@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Gacit</string>
+    <string name="common_busy">Taamitah…</string>
+    <string name="common_busy_still_working">Taamita sugta. Ta xiqqi wakti beytam dudda.</string>
+    <string name="common_action_ok">Yeey</string>
+    <string name="common_action_cancel">Cab</string>
+    <string name="common_search_label">Gurral</string>
+    <string name="common_search_nothing_found">Maca-inaay mageytimiyo</string>
+    <string name="common_action_retry">Qaagidih gid</string>
+    <string name="common_action_home">Buxa</string>
+    <string name="common_action_filter">Kalaa</string>
+    <string name="common_action_add_new">Qusba osis</string>
+    <string name="common_action_delete">Baxxis</string>
+    <string name="common_action_done">Tekkeh</string>
+    <string name="common_action_export">Iroh bey</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Bayissa…</string>
+    <string name="common_progress_cancel_title">Away soolissoo?</string>
+    <string name="common_progress_cancel_body">A saaku fanah abteemih taama cabsimele.</string>
+    <string name="common_progress_cancel_confirm">Soolis</string>
+    <string name="common_progress_cancel_keep">Sadsa hay</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">নতুনগুলো আগে</string>
+    <string name="domain_list_sort_oldest">পুরোনোগুলো আগে</string>
+    <string name="domain_list_sort_title">শিরোনাম অ–ঔ</string>
+</resources>

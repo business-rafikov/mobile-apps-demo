@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Yépp</string>
+    <string name="settings_section_data">Done</string>
+    <string name="settings_language">Làkku app bi</string>
+    <string name="settings_system_default">Ni sistem bi def</string>
+    <string name="settings_region">Melokaanu gox bi</string>
+    <string name="settings_theme">Melokaan</string>
+    <string name="settings_theme_light">Leer</string>
+    <string name="settings_theme_dark">Lëndëm</string>
+    <string name="settings_currency_change">Xaalis bi ñu bind ba noppi du soppi ay lim, dañu koy wone rekk ci xaalis bu bees bi.</string>
+    <string name="settings_icon_style">Melokaanu màndarga yi</string>
+    <string name="settings_icon_multicolored">Melo yu bari</string>
+    <string name="settings_icon_black_white">Ñuul ak weex</string>
+    <string name="settings_export_format">Melokaan bi mu jëkk</string>
+    <string name="settings_export_delimiter">Xàjjalekaay CSV</string>
+    <string name="settings_delimiter_region">Ni gox bi def</string>
+    <string name="settings_delimiter_comma">Wirgul (,)</string>
+    <string name="settings_delimiter_semicolon">Tomb-wirgul (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Làkku génne</string>
+    <string name="settings_same_as_app">Ni app bi</string>
+    <string name="settings_export_region">Melokaanu gox ngir génne</string>
+    <string name="settings_export_machine">Ngir ordinaatër yi (ISO)</string>
+    <string name="settings_export_value_keys">Boole kodu njëg yi</string>
+    <string name="settings_export_recipient">Jotkatu email bi mu jëkk</string>
+    <string name="settings_export_subject">Mbirum email bi</string>
+    <string name="settings_export_notice">Wone yégle sutura bala génne</string>
+    <string name="settings_search_accents">Seet du xool màndarga baat yi</string>
+</resources>

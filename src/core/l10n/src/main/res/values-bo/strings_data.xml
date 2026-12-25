@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">གྲབས་ཉར་བཟོ།</string>
+    <string name="data_backup_content">གྲབས་ཉར་ནང་ཁྱེད་ཀྱི་ཟིན་ཐོ་དང་པར། སྒྲ་ཆ་ཚང་མ་ཡོད། འོན་ཀྱང་སྒྲིག་འགོད་མེད།</string>
+    <string name="data_operation_running">ལས་ཀ་གཞན་ཞིག་ད་དུང་འཁོར་བཞིན་འདུག མ་ཚར་བར་དུ་སྒུག་རོགས།</string>
+    <string name="data_restore">གྲབས་ཉར་ནས་སླར་གསོ།</string>
+    <string name="data_restore_choose">གྲབས་ཉར་ཡིག་ཆ་འདེམས།</string>
+    <string name="data_restore_wrong_password">གསང་ཚིག་ནོར་འདུག</string>
+    <string name="data_restore_not_backup">ཡིག་ཆ་འདི་སྐྱོན་ཤོར་འདུག ཡང་ན་མཉེན་ཆས་འདིའི་གྲབས་ཉར་མ་རེད།</string>
+    <string name="data_restore_newer">གྲབས་ཉར་འདི་མཉེན་ཆས་ཀྱི་པར་གཞི་གསར་བས་བཟོས་པ་རེད། སྔོན་ལ་མཉེན་ཆས་གསར་བསྒྱུར་བྱོས།</string>
+    <string name="data_restore_merge">ཡོད་པའི་གཞི་གྲངས་ལ་སྣོན།</string>
+    <string name="data_restore_merge_text">ཟིན་ཐོ་གཉིས་ཀའི་ནང་ཡོད་ན། མཐའ་མར་བསྒྱུར་བའི་པར་གཞི་ཉར་གྱི་རེད།</string>
+    <string name="data_restore_replace">ཡོད་པའི་གཞི་གྲངས་བརྗེ།</string>
+    <string name="data_restore_replace_text">ད་ལྟ་མཉེན་ཆས་ནང་ཡོད་པའི་གཞི་གྲངས་ཚང་མ་སྔོན་ལ་སུབ་ཀྱི་རེད།</string>
+    <string name="data_restore_done">གྲབས་ཉར་སླར་གསོ་བྱས་ཟིན།</string>
+    <string name="data_restore_links">ཁ་པར་གྱི་འབྲེལ་གཏུགས་དང་མཐུད་མེད་པའི་འབྲེལ་བ། %1$d</string>
+    <string name="data_retention_keep">ཟིན་ཐོ་ཉར་ཡུན།</string>
+    <string name="data_retention_forever">དུས་རྟག་ཏུ།</string>
+    <string name="data_retention_custom">རང་གིས་བདམས་པའི་ཉིན་གྲངས།</string>
+    <string name="data_retention_interval">དུས་ཡོལ་ཟིན་ཐོ་བསུབ།</string>
+    <string name="data_interval_daily">ཉིན་རེར།</string>
+    <string name="data_interval_weekly">བདུན་རེར།</string>
+    <string name="data_interval_biweekly">བདུན་ཕྲག་ 2 རེར།</string>
+    <string name="data_interval_monthly">ཟླ་རེར། (ཉིན་ 30)</string>
+    <string name="data_retention_tasks">དུས་ཡོལ་ལས་འགན་བསུབ།</string>
+    <string name="data_retention_count">ད་ལྟ་བསུབ་རྒྱུའི་ཟིན་ཐོ། %1$s</string>
+    <string name="data_retention_count_tasks">ད་ལྟ་བསུབ་རྒྱུའི་ལས་འགན། %1$s</string>
+    <string name="data_retention_notice">རྒྱལ་ཁབ་མང་པོར་དཔྱ་ཁྲལ་དང་རྩིས་གཉེར་ཁྲིམས་ལུགས་ཀྱིས་ཚོང་ལས་ཟིན་ཐོ་ལོ་ཤས་རིང་ཉར་དགོས། དེ་དག་བརྩི་སྲུང་བྱ་རྒྱུ་ནི་ཁྱེད་ཀྱི་འགན་ཡིན།</string>
+    <string name="data_reminder">གྲབས་ཉར་དྲན་སྐུལ།</string>
+    <string name="data_reminder_off">སྒོ་བརྒྱབ།</string>
+    <string name="data_reminder_text">དུས་ཡུན་ཞིག་གྲབས་ཉར་བཟོས་མེད། སྒྲིག་ཆས་འདི་བོར་བའམ་སྐྱོན་ཤོར་ན་ཁྱེད་ཀྱི་གཞི་གྲངས་ཀྱང་བོར་ངེས།</string>
+    <string name="data_delete_all">གཞི་གྲངས་ཚང་མ་བསུབ།</string>
+    <string name="data_delete_all_text">མཉེན་ཆས་འདིའི་གཞི་གྲངས་དང་སྒྲིག་འགོད་ཚང་མ་སྒྲིག་ཆས་འདི་ནས་བསུབ་ངེས། ཁྱེད་ཀྱིས་ཉར་བའམ་བསྐུར་བའི་ཡིག་ཆ་རྣམས་ལྷག་གནས་ཡོད།</string>
+    <string name="data_storage_alert">གསོག་ཉར་ཕལ་ཆེར་གང་འདུག ལྷག་མ་ %1$s། མགྱོགས་ཚད་འདིས་མགྱོགས་པོ་རྫོགས་སྲིད། ས་སྟོང་བཟོས། ཡང་ན་གྲབས་ཉར་བཟོས་ནས་ཟིན་ཐོ་རྙིང་པ་བསུབས་པའམ་“%2$s”ཐུང་དུ་ཐོངས།</string>
+    <string name="data_storage_settings">གསོག་ཉར་སྒྲིག་འགོད།</string>
+    <string name="data_settings_open">གཞི་གྲངས་སྒྲིག་འགོད།</string>
+    <string name="data_storage_close">སྒོ་རྒྱག</string>
+    <string name="data_damaged">མཉེན་ཆས་འདིའི་གཞི་གྲངས་སྐྱོན་ཤོར་འདུག ཅི་ཡང་བསུབ་མེད།</string>
+</resources>

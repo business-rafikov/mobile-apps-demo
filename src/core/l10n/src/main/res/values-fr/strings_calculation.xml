@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Division par zéro</string>
+    <string name="calculation_error_overflow">Nombre trop grand</string>
+    <string name="calculation_error_invalid_input">Saisie non valide</string>
+    <string name="calculation_verify_results">Vérifiez les résultats avant toute utilisation officielle.</string>
+</resources>

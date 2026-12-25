@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Kakaretso</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Puo ya app</string>
+    <string name="settings_system_default">Ya tsamaiso</string>
+    <string name="settings_region">Popego ya kgaolo</string>
+    <string name="settings_theme">Morero</string>
+    <string name="settings_theme_light">Lesedi</string>
+    <string name="settings_theme_dark">Lefifi</string>
+    <string name="settings_currency_change">Madi a a setseng a tsentswe a nna dinomoro tse di tshwanang, a bontshiwa fela ka madi a masha.</string>
+    <string name="settings_icon_style">Setaele sa diaekhone</string>
+    <string name="settings_icon_multicolored">Mebala e mentsi</string>
+    <string name="settings_icon_black_white">Bontsho le bosweu</string>
+    <string name="settings_export_format">Popego ya tlwaelo</string>
+    <string name="settings_export_delimiter">Searoganyi sa CSV</string>
+    <string name="settings_delimiter_region">Go ya ka kgaolo</string>
+    <string name="settings_delimiter_comma">Phegelwana (,)</string>
+    <string name="settings_delimiter_semicolon">Phegelwana-khutlo (;)</string>
+    <string name="settings_delimiter_tab">Thebo</string>
+    <string name="settings_export_language">Puo ya go romela ntle</string>
+    <string name="settings_same_as_app">E e tshwanang le app</string>
+    <string name="settings_export_region">Popego ya kgaolo ya go romela ntle</string>
+    <string name="settings_export_machine">Ya dikhomphiutha (ISO)</string>
+    <string name="settings_export_value_keys">Tsenya dikhoutu tsa boleng</string>
+    <string name="settings_export_recipient">Moamogedi wa imeile wa tlwaelo</string>
+    <string name="settings_export_subject">Setlhogo sa imeile</string>
+    <string name="settings_export_notice">Bontsha kitsiso ya sephiri pele ga go romela ntle</string>
+    <string name="settings_search_accents">Patlo e itlhokomolosa matshwao a segalo</string>
+</resources>

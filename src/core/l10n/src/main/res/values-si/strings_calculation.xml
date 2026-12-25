@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ශුන්‍යයෙන් බෙදීම</string>
+    <string name="calculation_error_overflow">අංකය ඉතා විශාලයි</string>
+    <string name="calculation_error_invalid_input">වලංගු නොවන ආදානය</string>
+    <string name="calculation_verify_results">නිල භාවිතයට පෙර ප්‍රතිඵල තහවුරු කරගන්න.</string>
+</resources>

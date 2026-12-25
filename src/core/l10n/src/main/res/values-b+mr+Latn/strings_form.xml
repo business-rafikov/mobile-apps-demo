@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Haa yogy phone number naahee. To durust karaa, kinvaa tyaachaa desh nivadaa aani jaasteeche ank kaadhaa.</string>
+    <string name="form_phone_country_choose">Desh nivadaa</string>
+    <string name="form_phone_country_title">Numberachaa desh</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Aleekade vaaparalele</string>
+    <string name="form_phone_country_all">Sarv desh aani pradesh</string>
+    <string name="form_error_required">Aavashyak</string>
+    <string name="form_error_not_a_number">Sankhyaa taakaa.</string>
+    <string name="form_error_ambiguous_number">Hee sankhyaa spasht naahee. Dashaanshaasaathee %1$s vaaparaa aani hajaaraanche vibhaajak vaaparoo nakaa.</string>
+    <string name="form_error_format">Phoramet yogy naahee.</string>
+    <string name="form_error_below_min">Kimaan %1$s asane aavashyak aahe.</string>
+    <string name="form_error_above_max">Jaasteet jaast %1$s asane aavashyak aahe.</string>
+    <string name="form_error_phone_characters">Phakt ank, +, spes, desh aani kans vaaparaa.</string>
+    <string name="form_error_email">Name@example.com saarakhaa email pattaa taakaa.</string>
+    <string name="form_error_no_currency">Konatehee chalan set naahee. Settingsamadhye ek nivadaa.</string>
+    <string name="form_error_scan">Haa kod vaaparataa yet naahee. To punhaa vaachaa.</string>
+    <string name="form_error_value">He mooly vaaparataa yet naahee. Te punhaa taakaa.</string>
+    <string name="form_error_messenger_no_phone">Hee sevaa lokaannaa phone numberane shodhat naahee. Username taakaa.</string>
+    <string name="form_error_messenger_username">He username kinvaa ID yaa sevesaathee yogy naahee.</string>
+    <string name="form_error_messenger_link">Hee link yaa sevechyaa profilechee link naahee.</string>
+    <string name="form_error_messenger_workspace">Workspaceche naav tyaachyaa pattyaavaroon taakaa (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengerche naav taakaa (jaasteet jaast 50 akshare).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kimaan %d akshar taakaa.</item>
+        <item quantity="other">Kimaan %d akshare taakaa.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Jaasteet jaast %d akshar vaaparaa.</item>
+        <item quantity="other">Jaasteet jaast %d akshare vaaparaa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashaanshaanantar jaasteet jaast %d ank vaaparaa.</item>
+        <item quantity="other">Dashaanshaanantar jaasteet jaast %d ank vaaparaa.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kimaan %d paryaay nivadaa.</item>
+        <item quantity="other">Kimaan %d paryaay nivadaa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Jaasteet jaast %d paryaay nivadaa.</item>
+        <item quantity="other">Jaasteet jaast %d paryaay nivadaa.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set naahee</string>
+    <string name="form_boolean_yes">Ho</string>
+    <string name="form_boolean_no">Naahee</string>
+    <string name="form_action_clear">Saaph karaa</string>
+    <string name="form_time_title">Vel nivadaa</string>
+    <string name="form_currency_title">Chalan</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Menbar ID</string>
+    <string name="form_scan_none">Ajoon kaaheehee vaachale naahee</string>
+    <string name="form_scan_read">Photomadhoon vaachaa</string>
+    <string name="form_scan_read_again">Punhaa vaachaa</string>
+    <string name="form_scan_format">Phoramet: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

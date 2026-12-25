@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Jikelele</string>
+    <string name="settings_section_data">Idatha</string>
+    <string name="settings_language">Ulwimi lwe-app</string>
+    <string name="settings_system_default">Okwenkqubo</string>
+    <string name="settings_region">Ifomathi yengingqi</string>
+    <string name="settings_theme">Umxholo</string>
+    <string name="settings_theme_light">Okukhanyayo</string>
+    <string name="settings_theme_dark">Okumnyama</string>
+    <string name="settings_currency_change">Izixa-mali esele zifakiwe zihlala zinamanani afanayo, ziboniswa kuphela ngemali entsha.</string>
+    <string name="settings_icon_style">Isimbo see-ayikhoni</string>
+    <string name="settings_icon_multicolored">Imibala emininzi</string>
+    <string name="settings_icon_black_white">Emnyama nemhlophe</string>
+    <string name="settings_export_format">Ifomathi emiselweyo</string>
+    <string name="settings_export_delimiter">Isahluli se-CSV</string>
+    <string name="settings_delimiter_region">Ngokwengingqi</string>
+    <string name="settings_delimiter_comma">Ikoma (,)</string>
+    <string name="settings_delimiter_semicolon">Isemikoloni (;)</string>
+    <string name="settings_delimiter_tab">Ithebhu</string>
+    <string name="settings_export_language">Ulwimi lokuthumela ngaphandle</string>
+    <string name="settings_same_as_app">Ngokufanayo ne-app</string>
+    <string name="settings_export_region">Ifomathi yengingqi yokuthumela</string>
+    <string name="settings_export_machine">Yeekhompyutha (ISO)</string>
+    <string name="settings_export_value_keys">Bandakanya iikhowudi zamaxabiso</string>
+    <string name="settings_export_recipient">Umamkeli we-imeyile omiselweyo</string>
+    <string name="settings_export_subject">Umxholo we-imeyile</string>
+    <string name="settings_export_notice">Bonisa isaziso sabucala phambi kokuthumela ngaphandle</string>
+    <string name="settings_search_accents">Ukukhangela akuzihoyi iimpawu zesandi</string>
+</resources>

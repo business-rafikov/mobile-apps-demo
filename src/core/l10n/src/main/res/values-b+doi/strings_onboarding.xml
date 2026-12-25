@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">अपनी भाशा चुनो</string>
+    <string name="onboarding_continue">अग्गें बधो</string>
+    <string name="onboarding_adult_title">क्या तुंदी उमर 18 साल जां इस शा मती ऐ?</string>
+    <string name="onboarding_adult_body">एह् ऐप सिर्फ बालिगें आस्तै ऐ। किरपा करियै पक्का करो जे तुंदी उमर 18 साल जां इस शा मती ऐ।</string>
+    <string name="onboarding_adult_yes">हां, मेरी उमर 18 जां मती ऐ</string>
+    <string name="onboarding_adult_no">नेईं</string>
+    <string name="onboarding_not_adult_title">सिर्फ बालिगें आस्तै</string>
+    <string name="onboarding_not_adult_body">इस ऐप गी बरतने आस्तै तुंदी उमर 18 साल जां इस शा मती होनी चाहिदी ऐ।</string>
+    <string name="onboarding_close_app">ऐप बंद करो</string>
+    <string name="onboarding_terms_title">शर्तां ते गोपनीयता</string>
+    <string name="onboarding_terms_body">किरपा करियै खल्ल हर दस्तावेज खोल्लो ते पढ़ो। मंजूर दबाने कन्नै तुस बरतने दियां शर्तें कन्नै सैह्‌मत होंदे ओ ते पक्का करदे ओ जे तुसें गोपनीयता नीति पढ़ी लेई ऐ।</string>
+    <string name="onboarding_terms_updated_title">बदलियां दियां शर्तां</string>
+    <string name="onboarding_terms_updated_body">साढ़े कनूनी दस्तावेज बदली गेदे न। किरपा करियै खल्ल हर दस्तावेज खोल्लो ते पढ़ो, फ्ही ऐप बरतदे रौह्‌ने आस्तै मंजूर दबाओ।</string>
+    <string name="onboarding_terms_opened">खुल्ली गेआ</string>
+    <string name="onboarding_terms_not_opened">अजें नेईं खुल्लेआ</string>
+    <string name="onboarding_terms_open_hint">मंजूर चालू करने आस्तै हर दस्तावेज खोल्लो।</string>
+    <string name="onboarding_terms_accept">मंजूर</string>
+    <string name="onboarding_encryption_title">तुंदा डेटा ते एन्क्रिप्शन</string>
+    <string name="onboarding_encryption_body">शुरू थमां तुंदा डेटा इस डिवाइस उप्पर बिना एन्क्रिप्शन दे सेव कीता जंदा ऐ। जेकर तुस एन्क्रिप्शन चांह्‌दे ओ, तां संवेदनशील डेटा भरने शा पैह्‌लें इसगी चालू करो: जेह्‌ड़ा डेटा इक्क बारी बिना एन्क्रिप्शन दे सेव होई गेआ, ओह् बाद च डिवाइस दे स्टोरेज थमां भरोसे कन्नै नेईं मटाया जाई सकदा।</string>
+    <string name="onboarding_encryption_turn_on">एन्क्रिप्शन चालू करो</string>
+    <string name="onboarding_encryption_not_now">हुनै नेईं</string>
+    <string name="onboarding_region_title">देश ते मुद्रा</string>
+    <string name="onboarding_region_body">तुंदा देश तैह् करदा ऐ जे नंबर, तरीकां ते फोन नंबर किʼयां दस्से जांगन। मुद्रा ऐप दी सारी रकमें आस्तै ऐ।</string>
+    <string name="onboarding_region_country_label">देश जां इलाका</string>
+    <string name="onboarding_region_currency_choose">मुद्रा चुनो</string>
+</resources>

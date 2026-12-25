@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">పరికర నిల్వ నిండిపోయింది. కొంత స్థలం ఖాళీ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="errors_save_failed">సేవ్ చేయడం విఫలమైంది. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="errors_settings_unreadable">సెట్టింగ్‌లను చదవలేకపోతున్నాము. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="errors_settings_reset">సెట్టింగ్‌లు పాడయ్యాయి, రీసెట్ చేయబడ్డాయి. వాటిని తనిఖీ చేయండి.</string>
+</resources>

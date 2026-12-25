@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Memwa aparèy la plen. Libere yon ti espas epi eseye ankò.</string>
+    <string name="errors_save_failed">Anrejistreman an echwe. Eseye ankò.</string>
+    <string name="errors_settings_unreadable">Nou pa ka li paramèt yo. Eseye ankò.</string>
+    <string name="errors_settings_reset">Paramèt yo te domaje epi yo reyinisyalize. Verifye yo.</string>
+</resources>

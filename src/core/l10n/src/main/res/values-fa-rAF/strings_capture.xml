@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">خواندن QR</string>
+    <string name="capture_qr_tips_body">QR از عکس شما روی همین دستگاه خوانده می‌شود. برای نتیجهٔ بهتر:\n• تنها از یک QR عکس بگیرید. اگر در عکس چند QR مختلف باشد، هیچ‌کدام خوانده نمی‌شود.\n• تمام QR را با حاشیهٔ روشن دور آن در عکس نگه دارید.\n• مطمئن شوید که QR واضح، در روشنی خوب، نه خیلی کوچک و از روبه‌رو گرفته شده باشد.\n• از بازتاب نور، چین‌خوردگی و سطح‌های خمیده دوری کنید.\nبعضی QRها خوانده نمی‌شوند: خراب‌شده یا خیلی تزئین‌شده (لوگوی بزرگ، تضاد کم)، انواع کوچک مانند Micro QR و QR مستطیلی، QRهایی که بین چند کد پیوسته تقسیم شده‌اند، و انواع دیگر بارکود.</string>
+    <string name="capture_barcode_tips_title">خواندن بارکود</string>
+    <string name="capture_barcode_tips_body">بارکود از عکس شما روی همین دستگاه خوانده می‌شود. برای نتیجهٔ بهتر:\n• تنها از یک بارکود عکس بگیرید. اگر در عکس چند بارکود مختلف باشد، هیچ‌کدام خوانده نمی‌شود.\n• تمام بارکود را با حاشیه‌های روشن دو طرف آن در عکس نگه دارید.\n• کمره را راست و آن‌قدر نزدیک بگیرید که خط‌ها بیشتر عرض عکس را پر کنند، و مطمئن شوید که واضح هستند.\n• از بازتاب نور و سطح‌های خمیده دوری کنید.\nبعضی بارکودها خوانده نمی‌شوند: خراب، بریده یا خیلی کوچک، بارکودهای روی هم چیده‌شده، و کدهای دوبعدی مانند QR.</string>
+    <string name="capture_action_save">ذخیره</string>
+    <string name="capture_saved">سابقه ذخیره شد</string>
+    <string name="capture_save_failed">سابقه ذخیره نشد. دوباره کوشش کنید.</string>
+    <string name="capture_unsaved_title">معلومات واردشده حذف شود؟</string>
+    <string name="capture_unsaved_body">این سابقه هنوز ذخیره نشده است. اگر حالا بیرون شوید، معلومات واردشدهٔ شما از بین می‌رود.</string>
+    <string name="capture_unsaved_discard">حذف</string>
+    <string name="capture_unsaved_keep">ادامهٔ ویرایش</string>
+    <string name="capture_draft_resume_text">یک سابقهٔ ذخیره‌نشده از %1$s دارید.</string>
+    <string name="capture_draft_resume_changes_text">تغییرات ذخیره‌نشده‌ای از %1$s دارید.</string>
+    <string name="capture_draft_resume">ادامه</string>
+    <string name="capture_draft_discard">حذف آن</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d از %2$d عکس</item>
+        <item quantity="other">%1$d از %2$d عکس</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">دست‌کم %d عکس اضافه کنید.</item>
+        <item quantity="other">دست‌کم %d عکس اضافه کنید.</item>
+    </plurals>
+    <string name="capture_photo_take">گرفتن عکس</string>
+    <string name="capture_photo_choose">انتخاب عکس‌ها</string>
+    <string name="capture_photo_description">عکس %1$d</string>
+    <string name="capture_attachment_earlier">پیش‌تر</string>
+    <string name="capture_attachment_later">پس‌تر</string>
+    <string name="capture_attachment_remove">حذف</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d از %2$d فایل صوتی</item>
+        <item quantity="other">%1$d از %2$d فایل صوتی</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">دست‌کم %d فایل صوتی اضافه کنید.</item>
+        <item quantity="other">دست‌کم %d فایل صوتی اضافه کنید.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">هر فایل حداکثر %1$s</string>
+    <string name="capture_audio_clip">فایل %1$d، %2$s</string>
+    <string name="capture_audio_play">پخش</string>
+    <string name="capture_audio_stop_playback">توقف</string>
+    <string name="capture_audio_record">ثبت صدا</string>
+    <string name="capture_audio_choose">انتخاب فایل‌های صوتی</string>
+    <string name="capture_audio_recording">در حال ثبت صدا %1$s</string>
+    <string name="capture_audio_stop_recording">توقف</string>
+    <string name="capture_media_processing">در حال پردازش…</string>
+    <string name="capture_microphone_title">مایکروفون</string>
+    <string name="capture_microphone_explanation">برای ثبت فایل‌های صوتی، این برنامه به مایکروفون نیاز دارد. تنها وقتی صدا ثبت می‌کند که شما فایل صوتی ثبت می‌کنید، و فایل‌ها را روی همین دستگاه نگه می‌دارد.</string>
+    <string name="capture_microphone_continue">ادامه</string>
+    <string name="capture_microphone_off">دسترسی به مایکروفون برای این برنامه خاموش است، بنابراین نمی‌تواند صدا ثبت کند. می‌توانید آن را در تنظیمات برنامه روشن کنید، یا به جای آن فایل صوتی اضافه کنید.</string>
+    <string name="capture_microphone_settings">باز کردن تنظیمات</string>
+    <string name="capture_scan_take_picture">گرفتن عکس</string>
+    <string name="capture_scan_choose_picture">انتخاب عکس</string>
+    <string name="capture_scan_not_found">هیچ کدی در عکس پیدا نشد. رهنمایی‌ها را ببینید و دوباره کوشش کنید.</string>
+    <string name="capture_scan_several">در عکس چند کد است. تنها از یک کد عکس بگیرید.</string>
+    <string name="capture_scan_unreadable">این عکس خوانده نمی‌شود.</string>
+    <string name="capture_photo_limit">این سابقه حداکثر تعداد مجاز عکس را دارد.</string>
+    <string name="capture_photo_unreadable">از این عکس استفاده شده نمی‌تواند.</string>
+    <string name="capture_audio_limit">این سابقه حداکثر تعداد مجاز فایل صوتی را دارد.</string>
+    <string name="capture_audio_too_long">این فایل صوتی خیلی طولانی است.</string>
+    <string name="capture_audio_unreadable">از این فایل صوتی استفاده شده نمی‌تواند.</string>
+    <string name="capture_audio_recording_failed">ثبت صدا شروع نشد. دوباره کوشش کنید.</string>
+    <string name="capture_audio_playback_failed">این فایل صوتی پخش شده نمی‌تواند.</string>
+</resources>

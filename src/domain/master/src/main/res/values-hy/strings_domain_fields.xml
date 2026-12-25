@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Վերնագիր</string>
+    <string name="domain_fields_description_label">Նկարագրություն</string>
+    <string name="domain_fields_rate_label">Դրույք</string>
+    <string name="domain_fields_enabled_label">Միացված</string>
+    <string name="domain_fields_phone_label">Հեռախոս</string>
+    <string name="domain_fields_photos_label">Լուսանկարներ</string>
+    <string name="domain_fields_voice_notes_label">Ձայնային նշումներ</string>
+    <string name="domain_fields_reference_qr_label">Հղման QR</string>
+    <string name="domain_fields_barcode_label">Շտրիխ կոդ</string>
+</resources>

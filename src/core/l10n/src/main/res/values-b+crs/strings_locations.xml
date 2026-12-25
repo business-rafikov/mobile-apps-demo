@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Pa ankor annan landrwa</string>
+    <string name="locations_no_match">Okenn landrwa pa koresponn avek ou filt.</string>
+    <string name="locations_new_title">Nouvo landrwa</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Pran koordinat</string>
+    <string name="locations_latitude">Latitid</string>
+    <string name="locations_longitude">Lonzitid</string>
+    <string name="locations_accuracy">Presizyon</string>
+    <string name="locations_accuracy_meters">Presizyon (m)</string>
+    <string name="locations_measured">Ler mezire</string>
+    <string name="locations_coordinates_explanation">Laplikasyon i lir pozisyon sa laparey ziska 30 segonn e i gard rezilta pli presi.</string>
+    <string name="locations_precise">Presi</string>
+    <string name="locations_approximate">Apepre</string>
+    <string name="locations_failed">Pozisyon pa\'n kapab ganny determinen.</string>
+    <string name="locations_off">Lokalizasyon i of lo sa laparey.</string>
+    <string name="locations_permission_off">Laplikasyon pa kapab servi lokalizasyon sa laparey. Ou kapab otoriz li dan reglaz.</string>
+    <string name="locations_item_choose">Swazir bann landrwa</string>
+</resources>

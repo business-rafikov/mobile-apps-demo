@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Xaiv koj hom lus</string>
+    <string name="onboarding_continue">Mus ntxiv</string>
+    <string name="onboarding_adult_title">Koj muaj 18 xyoo lossis laus dua?</string>
+    <string name="onboarding_adult_body">Daim app no tsuas yog rau cov neeg laus xwb. Thov lees tias koj muaj 18 xyoo lossis laus dua.</string>
+    <string name="onboarding_adult_yes">Yog, kuv muaj 18 xyoo lossis laus dua</string>
+    <string name="onboarding_adult_no">Tsis yog</string>
+    <string name="onboarding_not_adult_title">Rau neeg laus xwb</string>
+    <string name="onboarding_not_adult_body">Koj yuav tsum muaj 18 xyoo lossis laus dua thiaj siv tau daim app no.</string>
+    <string name="onboarding_close_app">Kaw daim app</string>
+    <string name="onboarding_terms_title">Cov cai thiab ntiag tug</string>
+    <string name="onboarding_terms_body">Thov qhib thiab nyeem txhua daim ntawv hauv qab no. Thaum koj nias Txais, koj pom zoo rau Cov Cai Siv thiab lees tias koj tau nyeem Txoj Cai Tswj Ntiag Tug.</string>
+    <string name="onboarding_terms_updated_title">Cov cai hloov tshiab</string>
+    <string name="onboarding_terms_updated_body">Peb cov ntaub ntawv txoj cai tau hloov lawm. Thov qhib thiab nyeem txhua daim ntawv hauv qab no, ces nias Txais kom siv daim app ntxiv.</string>
+    <string name="onboarding_terms_opened">Qhib lawm</string>
+    <string name="onboarding_terms_not_opened">Tseem tsis tau qhib</string>
+    <string name="onboarding_terms_open_hint">Qhib txhua daim ntawv kom nias tau Txais.</string>
+    <string name="onboarding_terms_accept">Txais</string>
+    <string name="onboarding_encryption_title">Koj cov ntaub ntawv thiab kev xauv</string>
+    <string name="onboarding_encryption_body">Raws li qub, koj cov ntaub ntawv raug khaws tsis tau xauv rau ntawm lub cuab yeej no. Yog koj xav xauv, qhib nws ua ntej koj sau cov ntaub ntawv tseem ceeb: cov ntaub ntawv uas tau khaws tsis xauv lawm yuav tshem tsis tau kom huv tiag ntawm lub cuab yeej qhov chaw khaws tom qab.</string>
+    <string name="onboarding_encryption_turn_on">Qhib kev xauv</string>
+    <string name="onboarding_encryption_not_now">Tsis yog tam sim no</string>
+    <string name="onboarding_region_title">Teb chaws thiab nyiaj</string>
+    <string name="onboarding_region_body">Koj lub teb chaws txiav txim seb yuav qhia cov lej, hnub tim, thiab xov tooj li cas. Hom nyiaj no siv rau txhua tus nqi hauv lub app.</string>
+    <string name="onboarding_region_country_label">Teb chaws los yog cheeb tsam</string>
+    <string name="onboarding_region_currency_choose">Xaiv hom nyiaj</string>
+</resources>

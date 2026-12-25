@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Poko gen kote</string>
+    <string name="locations_no_match">Pa gen kote ki koresponn ak filt ou a.</string>
+    <string name="locations_new_title">Nouvo kote</string>
+    <string name="locations_coordinates_label">Kowòdone</string>
+    <string name="locations_coordinates_get">Pran kowòdone yo</string>
+    <string name="locations_latitude">Latitid</string>
+    <string name="locations_longitude">Lonjitid</string>
+    <string name="locations_accuracy">Presizyon</string>
+    <string name="locations_accuracy_meters">Presizyon (m)</string>
+    <string name="locations_measured">Lè mezi a</string>
+    <string name="locations_coordinates_explanation">Aplikasyon an li pozisyon aparèy sa a pandan 30 segonn omaksimòm epi li kenbe rezilta ki pi egzak la.</string>
+    <string name="locations_precise">Egzak</string>
+    <string name="locations_approximate">Apeprè</string>
+    <string name="locations_failed">Nou pa t kapab jwenn pozisyon an.</string>
+    <string name="locations_off">Lokalizasyon an fèmen sou aparèy sa a.</string>
+    <string name="locations_permission_off">Aplikasyon an pa ka itilize pozisyon aparèy sa a. Ou ka pèmèt sa nan paramèt yo.</string>
+    <string name="locations_item_choose">Chwazi kote</string>
+</resources>

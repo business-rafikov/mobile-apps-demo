@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">U qaybin eber</string>
+    <string name="calculation_error_overflow">Lambarku aad buu u weyn yahay</string>
+    <string name="calculation_error_invalid_input">Xogta la geliyay sax maaha</string>
+    <string name="calculation_verify_results">Hubi natiijooyinka ka hor isticmaalka rasmiga ah.</string>
+</resources>

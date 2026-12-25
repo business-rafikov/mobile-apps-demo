@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ga go na mešomo</string>
+    <string name="tasks_empty_body">Mešomo ye o e okeditšego e tla tšwelela mo.</string>
+    <string name="tasks_no_match">Ga go na mošomo wo o sepelelanago le sefa sa gago.</string>
+    <string name="tasks_new_title">Mošomo wo moswa</string>
+    <string name="tasks_show_done">Bontšha mešomo ye e feditšwego</string>
+    <string name="tasks_description_label">Tlhalošo</string>
+    <string name="tasks_details_label">Dintlha</string>
+    <string name="tasks_severity_label">Bohlokwa</string>
+    <string name="tasks_severity_standard">Ya ka mehla</string>
+    <string name="tasks_severity_important">Bohlokwa</string>
+    <string name="tasks_severity_critical">Bohlokwa kudu</string>
+    <string name="tasks_type_task">Mošomo</string>
+    <string name="tasks_type_issue">Bothata</string>
+    <string name="tasks_deadline_label">Nako ya mafelelo</string>
+    <string name="tasks_cost_label">Tshenyegelo</string>
+    <string name="tasks_done_label">E feditšwe</string>
+    <string name="tasks_assignee_label">Mošomi</string>
+    <string name="tasks_assignee_choose">Kgetha mošomi</string>
+    <string name="tasks_item_choose">Kgetha mešomo</string>
+</resources>

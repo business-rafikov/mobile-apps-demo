@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Kò sí ẹ̀ka kankan síbẹ̀</string>
+    <string name="categories_empty_body">Àwọn ẹ̀ka tí o fi kún yóò hàn níbí. Ẹ̀ka kọ̀ọ̀kan lè ní àwọn ẹ̀ka kékeré.</string>
+    <string name="categories_no_match">Kò sí ẹ̀ka tó bá ohun tí o ń wá mu.</string>
+    <string name="categories_new_title">Ẹ̀ka tuntun</string>
+    <string name="categories_name_label">Orúkọ</string>
+    <string name="categories_parent_label">Ẹ̀ka òbí</string>
+    <string name="categories_parent_none">Kò sí (ìpele òkè)</string>
+    <string name="categories_parent_locked">Ẹ̀ka yìí ní àwọn ẹ̀ka kékeré, nítorí náà ó wà ní ìpele òkè.</string>
+    <string name="categories_unsaved_body">A kò tíì fi àwọn àyípadà rẹ sí ẹ̀ka yìí pamọ́. Tí o bá jáde báyìí, wọn yóò sọnù.</string>
+    <string name="categories_save_failed">A kò lè fi ẹ̀ka náà pamọ́. Tún gbìyànjú.</string>
+    <string name="categories_missing">Ẹ̀ka yìí kò sí mọ́.</string>
+    <string name="categories_delete_title">Pa ẹ̀ka yìí rẹ́?</string>
+    <string name="categories_delete_body">A ó pa àwọn ẹ̀ka kékeré rẹ̀ rẹ́ pẹ̀lú. Àwọn àkọsílẹ̀ yóò wà; wọn yóò pàdánù àwọn ẹ̀ka wọ̀nyí nìkan. A kò lè dá èyí padà.</string>
+    <string name="categories_delete_subcategories">Àwọn ẹ̀ka kékeré: %1$d</string>
+    <string name="categories_delete_items">Àwọn àkọsílẹ̀ tí a so pọ̀: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kò sí ẹ̀ka</string>
+    <string name="categories_item_choose">Yan àwọn ẹ̀ka</string>
+</resources>

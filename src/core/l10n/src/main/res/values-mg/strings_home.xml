@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Zavatra</string>
+    <string name="home_section_tasks">Asa</string>
+    <string name="home_section_contacts">Fifandraisana</string>
+    <string name="home_section_groups">Vondrona</string>
+    <string name="home_section_categories">Sokajy</string>
+    <string name="home_section_locations">Toerana</string>
+    <string name="home_section_settings">Fikirana</string>
+    <string name="home_action_new_item">Zavatra vaovao</string>
+</resources>

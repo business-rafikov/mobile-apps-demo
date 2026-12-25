@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">항목</string>
+    <string name="home_section_tasks">작업</string>
+    <string name="home_section_contacts">연락처</string>
+    <string name="home_section_groups">그룹</string>
+    <string name="home_section_categories">카테고리</string>
+    <string name="home_section_locations">위치</string>
+    <string name="home_section_settings">설정</string>
+    <string name="home_action_new_item">새 항목</string>
+</resources>

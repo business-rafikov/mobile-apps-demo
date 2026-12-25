@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kîri na pekô</string>
+    <string name="common_busy">A yeke sâra kua…</string>
+    <string name="common_busy_still_working">A yeke sâra kua ngâ. A lîngbi ti mû ngoi kêtê.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Zîa ni</string>
+    <string name="common_search_label">Gi</string>
+    <string name="common_search_nothing_found">A wara ye oko pëpe</string>
+    <string name="common_action_retry">Tara ni ngâ</string>
+    <string name="common_action_home">Da</string>
+    <string name="common_action_filter">Soro</string>
+    <string name="common_action_add_new">Zia fini</string>
+    <string name="common_action_delete">Hûnzi</string>
+    <string name="common_action_done">A hunzi</string>
+    <string name="common_action_export">Sigigi</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">A yeke kanga…</string>
+    <string name="common_progress_cancel_title">Kanga fadeso?</string>
+    <string name="common_progress_cancel_body">Ye so a sara ni juska fadeso a yeke bi ni.</string>
+    <string name="common_progress_cancel_confirm">Kanga</string>
+    <string name="common_progress_cancel_keep">Gue na li ni</string>
+</resources>

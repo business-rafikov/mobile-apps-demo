@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Vikuavo…</string>
+    <string name="sharing_target_save">Lunda vocikuata</string>
+    <string name="sharing_subject">%1$s – oku tundisa olondaka, %2$s</string>
+    <string name="sharing_body">Alikivu ya kapiwako: %2$s, ovisonehua: %1$d</string>
+    <string name="sharing_large_file">Alikivu eyi ya lua (%1$s). Ovopange alua o email ka a tava ovialikivu vi pitahala 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasau eyi ka ya yikukile. Nõla yikuavo.</string>
+    <string name="sharing_file_expired">Alikivu ka yi kasi vali. Panga vali.</string>
+    <string name="sharing_saved">Alikivu ya lundiwa</string>
+    <string name="sharing_save_failed">Alikivu ka ya lundiwile. Eca vali.</string>
+    <string name="sharing_history_title">Ovikanda via tumiwa kuenda via tepiwa</string>
+    <string name="sharing_history_empty">Ka kuli ovikanda</string>
+    <string name="sharing_history_note">Olista eyi ka yi lekisa nda ocikanda ca pitila.</string>
+    <string name="sharing_history_other_app">Aplikasau yikuavo</string>
+    <string name="sharing_history_encrypted">Ca suamisiwa</string>
+</resources>

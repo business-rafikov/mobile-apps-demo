@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Correo</string>
+    <string name="sharing_target_more">Más…</string>
+    <string name="sharing_target_save">Guardar en dispositivo</string>
+    <string name="sharing_subject">%1$s – exportación de datos, %2$s</string>
+    <string name="sharing_body">Archivo adjunto: %2$s, registros: %1$d</string>
+    <string name="sharing_large_file">Este archivo es grande (%1$s). Muchos servicios de correo rechazan adjuntos de más de 20 MB.</string>
+    <string name="sharing_app_missing">No se pudo abrir esta aplicación. Elija otra.</string>
+    <string name="sharing_file_expired">El archivo ya no está disponible. Créelo de nuevo.</string>
+    <string name="sharing_saved">Archivo guardado</string>
+    <string name="sharing_save_failed">No se pudo guardar el archivo. Inténtelo de nuevo.</string>
+    <string name="sharing_history_title">Archivos exportados y compartidos</string>
+    <string name="sharing_history_empty">Aún no hay archivos</string>
+    <string name="sharing_history_note">Esta lista no muestra si un archivo llegó.</string>
+    <string name="sharing_history_other_app">Otra aplicación</string>
+    <string name="sharing_history_encrypted">Cifrado</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Muaba wa kulamina malu mu tshiamu mmuule. Umbusha malu makuabo, pashishe teta kabidi.</string>
+    <string name="errors_save_failed">Kulama kakuenzeka to. Teta kabidi.</string>
+    <string name="errors_settings_unreadable">Ma-paramètre kaena mua kubadika to. Teta kabidi.</string>
+    <string name="errors_settings_reset">Ma-paramètre avua manyanguke ne mmapingaja ku ntuadijilu. Akonkonona.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup banaao</string>
+    <string name="data_backup_content">Backup ch tunde saare record, photo te audio clip honde n, par setting nei.</string>
+    <string name="data_operation_running">Dooa kamm ajen chala karda ai. Ohde poora hone tagar balgo.</string>
+    <string name="data_restore">Backup thamaan baapas lei aao</string>
+    <string name="data_restore_choose">Backup file chuno</string>
+    <string name="data_restore_wrong_password">Password galat ai</string>
+    <string name="data_restore_not_backup">Eh file kharaab ai jaan is app da backup nei ai.</string>
+    <string name="data_restore_newer">Eh backup app de namen version kannai bane da ai. Pailen app update karo.</string>
+    <string name="data_restore_merge">Majooda data ch jodo</string>
+    <string name="data_restore_merge_text">Jekar record daunen ch ai, taan aakhri baari badlea version rakhea janda ai.</string>
+    <string name="data_restore_replace">Majooda data badlo</string>
+    <string name="data_restore_replace_text">App ch hoon majood saara data pailen mataaya janda ai.</string>
+    <string name="data_restore_done">Backup baapas aai gea.</string>
+    <string name="data_restore_links">Phone de sampark kannai hoon nei jude de sampark: %1$d</string>
+    <string name="data_retention_keep">Record rakkhne da samaan</string>
+    <string name="data_retention_forever">Hamesha</string>
+    <string name="data_retention_custom">Apne dinen di gintari</string>
+    <string name="data_retention_interval">Myaad mukke de record matao</string>
+    <string name="data_interval_daily">Roj</string>
+    <string name="data_interval_weekly">Har hafte</string>
+    <string name="data_interval_biweekly">Har 2 hafte</string>
+    <string name="data_interval_monthly">Har mheenai (30 din)</string>
+    <string name="data_retention_tasks">Myaad mukke de kamm matao</string>
+    <string name="data_retention_count">Hoon mataae jaane aahle record: %1$s</string>
+    <string name="data_retention_count_tasks">Hoon mataae jaane aahle kamm: %1$s</string>
+    <string name="data_retention_notice">Mate saare deshen ch tax te lekha kanoon kaarobaari record kein saal rakkhne aastai aakhde n. Inda paalan karne di jimmedaari tundi ai.</string>
+    <string name="data_reminder">Backup da cheta</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Kish samen thamaan backup nei baneya. Jekar eh device guaachi ja jaan kharaab hoi ja, taan tunda data bi guaachi jaahg.</string>
+    <string name="data_delete_all">Saara data matao</string>
+    <string name="data_delete_all_text">Is app da saara data te setting is device thamaan mataai ditti jaahg. Tundi save keeti diyaan jaan bheji diyaan filaan rauhngan.</string>
+    <string name="data_storage_alert">Storage lagbhag bharoi gei ai: %1$s khaalli. Issai raftaar kanne taule mukki sakdi ai. Thaahr khaalli karo, jaan backup banaaiyai paraane record matao jaan “%2$s” ghatao.</string>
+    <string name="data_storage_settings">Storage setting</string>
+    <string name="data_settings_open">Data setting</string>
+    <string name="data_storage_close">Band karo</string>
+    <string name="data_damaged">Is app da data kharab hoi geda ai. Kish bi mataaya nein geda.</string>
+</resources>

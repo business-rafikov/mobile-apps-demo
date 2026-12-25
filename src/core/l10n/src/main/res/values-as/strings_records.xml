@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">এতিয়ালৈকে কোনো ৰেকৰ্ড নাই</string>
+    <string name="records_empty_body_add">আপুনি যোগ কৰা ৰেকৰ্ড ইয়াত দেখা যায়।</string>
+    <string name="records_load_failed">ৰেকৰ্ড ল\'ড কৰিব পৰা নগ\'ল।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ক্ৰম: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">যিকোনো</string>
+    <string name="records_no_match">আপোনাৰ সন্ধান বা ফিল্টাৰৰ সৈতে কোনো ৰেকৰ্ড নিমিলে।</string>
+    <string name="records_clear_search_and_filters">সন্ধান আৰু ফিল্টাৰ মচক</string>
+    <string name="records_delete_title">এই ৰেকৰ্ডটো মচিবনে?</string>
+    <string name="records_delete_body">ইয়াৰ ফটো, অডিঅ\' ক্লিপ, সংযোগ আৰু ছেভ নকৰা সালসলনিও মচা হ\'ব। এইটো উভতাব নোৱাৰি।</string>
+    <string name="records_delete_photos">ফটো: %1$d</string>
+    <string name="records_delete_clips">অডিঅ\' ক্লিপ: %1$d</string>
+    <string name="records_delete_many_title">বাছনি কৰা ৰেকৰ্ডবোৰ মচিবনে?</string>
+    <string name="records_delete_many_body">সেইবোৰৰ ফটো, অডিঅ\' ক্লিপ, সংযোগ আৰু ছেভ নকৰা সালসলনিও মচা হ\'ব। এইটো উভতাব নোৱাৰি।</string>
+    <string name="records_selected_count">বাছনি কৰা: %1$d</string>
+    <string name="records_select_all">সকলো বাছক</string>
+    <string name="records_delete_failed">মচিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="records_missing">এই ৰেকৰ্ডটো আৰু নাই।</string>
+    <string name="records_item_none">কোনো ৰেকৰ্ড নাই</string>
+    <string name="records_item_choose">ৰেকৰ্ড বাছক</string>
+    <string name="records_filter_more">অধিক ফিল্টাৰ</string>
+    <string name="records_filter_form_body">আপুনি ব্যৱহাৰ কৰা প্ৰতিটো গোটৰ অতি কমেও এটা বাছনিৰ সৈতে মিলা ৰেকৰ্ড দেখুৱায়। শ্ৰেণীত ইয়াৰ উপশ্ৰেণীও অন্তৰ্ভুক্ত।</string>
+    <string name="records_filter_task_types">কামৰ প্ৰকাৰ</string>
+    <string name="records_filter_apply">ৰেকৰ্ড দেখুৱাওক</string>
+</resources>

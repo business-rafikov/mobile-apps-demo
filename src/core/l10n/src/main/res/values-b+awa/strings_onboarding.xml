@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">आपन भासा चुनौ</string>
+    <string name="onboarding_continue">आगे बढ़ौ</string>
+    <string name="onboarding_adult_title">का तोहार उमर 18 साल या ओसे जादा है?</string>
+    <string name="onboarding_adult_body">इ ऐप बस बालिग लोगन के लिए है। किरपा कइके पक्का करौ कि तोहार उमर 18 साल या ओसे जादा है।</string>
+    <string name="onboarding_adult_yes">हाँ, हमार उमर 18 या जादा है</string>
+    <string name="onboarding_adult_no">नाहीं</string>
+    <string name="onboarding_not_adult_title">बस बालिग लोगन के लिए</string>
+    <string name="onboarding_not_adult_body">इ ऐप इस्तेमाल करै के लिए तोहार उमर 18 साल या ओसे जादा होय का चाही।</string>
+    <string name="onboarding_close_app">ऐप बंद करौ</string>
+    <string name="onboarding_terms_title">सर्तैं अउर गोपनीयता</string>
+    <string name="onboarding_terms_body">किरपा कइके नीचे कै हर दस्तावेज खोलौ अउर पढ़ौ। मंजूर दबाए से तू इस्तेमाल कै सर्तन से सहमत होत हौ अउर पक्का करत हौ कि तू गोपनीयता नीति पढ़ि लिहे हौ।</string>
+    <string name="onboarding_terms_updated_title">बदली सर्तैं</string>
+    <string name="onboarding_terms_updated_body">हमार कानूनी दस्तावेज बदलि गे हैं। किरपा कइके नीचे कै हर दस्तावेज खोलौ अउर पढ़ौ, फिर ऐप इस्तेमाल करत रहै के लिए मंजूर दबावौ।</string>
+    <string name="onboarding_terms_opened">खोला गा</string>
+    <string name="onboarding_terms_not_opened">अबहीं नाहीं खोला गा</string>
+    <string name="onboarding_terms_open_hint">मंजूर चालू करै के लिए हर दस्तावेज खोलौ।</string>
+    <string name="onboarding_terms_accept">मंजूर</string>
+    <string name="onboarding_encryption_title">तोहार डेटा अउर एन्क्रिप्सन</string>
+    <string name="onboarding_encryption_body">सुरू से तोहार डेटा इहै डिवाइस पै बिना एन्क्रिप्सन के सहेजा जात है। अगर तू एन्क्रिप्सन चाहत हौ, तौ संवेदनसील डेटा डारै से पहिले एका चालू करौ: जउन डेटा एक बार बिना एन्क्रिप्सन के सहेजा गा, उ बाद मा डिवाइस कै स्टोरेज से भरोसे से नाहीं मिटावा जाइ सकत।</string>
+    <string name="onboarding_encryption_turn_on">एन्क्रिप्सन चालू करौ</string>
+    <string name="onboarding_encryption_not_now">अबहीं नाहीं</string>
+    <string name="onboarding_region_title">देस अउर मुद्रा</string>
+    <string name="onboarding_region_body">तोहार देस तय करत है कि संख्या, तारीख अउर फोन नंबर कइसे देखाई देइहैं। मुद्रा ऐप के सब रकम खातिर है।</string>
+    <string name="onboarding_region_country_label">देस या इलाका</string>
+    <string name="onboarding_region_currency_choose">मुद्रा चुनौ</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Dira backup</string>
+    <string name="data_backup_content">Backup e na le direkhoto tša gago ka moka, diswantšho le medumo, eupša e sego dipeakanyo.</string>
+    <string name="data_operation_running">Modiro o mongwe o sa šoma. Leta go fihla o fela.</string>
+    <string name="data_restore">Bušetša go tšwa go backup</string>
+    <string name="data_restore_choose">Kgetha faele ya backup</string>
+    <string name="data_restore_wrong_password">Phasewete e fošagetše</string>
+    <string name="data_restore_not_backup">Faele ye e senyegile goba ga se backup ya app ye.</string>
+    <string name="data_restore_newer">Backup ye e dirilwe ka mofuta o moswa wa app. Mpshafatša app pele.</string>
+    <string name="data_restore_merge">Oketša go datha ye e lego gona</string>
+    <string name="data_restore_merge_text">Ge rekhoto e le go bobedi, go bolokwa mofuta wo o fetotšwego mafelelong.</string>
+    <string name="data_restore_replace">Tšeela datha ye e lego gona legato</string>
+    <string name="data_restore_replace_text">Datha ka moka ye e lego ka go app bjale e phumolwa pele.</string>
+    <string name="data_restore_done">Backup e bušeditšwe.</string>
+    <string name="data_restore_links">Dikgokagano tšeo di se sa kgokagantšwego le ya mogala: %1$d</string>
+    <string name="data_retention_keep">Boloka direkhoto lebaka la</string>
+    <string name="data_retention_forever">Go ya go ile</string>
+    <string name="data_retention_custom">Palo ya matšatši ya gago</string>
+    <string name="data_retention_interval">Phumola direkhoto tše di fetilego</string>
+    <string name="data_interval_daily">Letšatši ka letšatši</string>
+    <string name="data_interval_weekly">Beke ka beke</string>
+    <string name="data_interval_biweekly">Dibeke tše 2 ka moka</string>
+    <string name="data_interval_monthly">Ka kgwedi (matšatši a 30)</string>
+    <string name="data_retention_tasks">Phumola mešomo ye e fetilego</string>
+    <string name="data_retention_count">Direkhoto tše di tlago phumolwa bjale: %1$s</string>
+    <string name="data_retention_count_tasks">Mešomo ye e tlago phumolwa bjale: %1$s</string>
+    <string name="data_retention_notice">Dinageng tše ntši, melao ya motšhelo le ya diakhaonthe e nyaka gore direkhoto tša kgwebo di bolokwe mengwaga ye mmalwa. Ke maikarabelo a gago go e latela.</string>
+    <string name="data_reminder">Kgopotšo ya backup</string>
+    <string name="data_reminder_off">E timilwe</string>
+    <string name="data_reminder_text">Go fetile nako backup e se ya dirwa. Ge sedirišwa se se lahlega goba se senyega, datha ya gago le yona e tla lahlega.</string>
+    <string name="data_delete_all">Phumola datha ka moka</string>
+    <string name="data_delete_all_text">Datha ka moka le dipeakanyo tša app ye di tla phumolwa sedirišweng se. Difaele tše o di bolokilego goba o di rometšego di tla šala.</string>
+    <string name="data_storage_alert">Bobolokelo bo kgauswi le go tlala: %1$s e šetšego. Ka lebelo le, bo ka fela kgauswinyane. Lokolla sebaka, goba dira backup o phumole direkhoto tša kgale goba o fokotše “%2$s”.</string>
+    <string name="data_storage_settings">Dipeakanyo tša bobolokelo</string>
+    <string name="data_settings_open">Dipeakanyo tša datha</string>
+    <string name="data_storage_close">Tswalela</string>
+    <string name="data_damaged">Datha ya app ye e senyegile. Ga go selo seo se phumotšwego.</string>
+</resources>

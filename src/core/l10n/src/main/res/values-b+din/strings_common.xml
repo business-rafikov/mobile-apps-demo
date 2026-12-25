@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Dhuk ciɛɛn</string>
+    <string name="common_busy">Ye luɔi…</string>
+    <string name="common_busy_still_working">Ke ye luɔi. Kënë alëu bï nɔŋ thaa thiin.</string>
+    <string name="common_action_ok">Apieth</string>
+    <string name="common_action_cancel">Puɔ̈l</string>
+    <string name="common_search_label">Kɔɔr</string>
+    <string name="common_search_nothing_found">Acïn kë cï yök</string>
+    <string name="common_action_retry">Them ëtëmec</string>
+    <string name="common_action_home">Paan</string>
+    <string name="common_action_filter">Lɔc</string>
+    <string name="common_action_add_new">Mat kë ë yam</string>
+    <string name="common_action_delete">Nyaai</string>
+    <string name="common_action_done">Acï thök</string>
+    <string name="common_action_export">Bɛ̈ɛ̈i bei</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Aapuɔ̈l…</string>
+    <string name="common_progress_cancel_title">Bï kɔ̈ɔ̈c ënɔɔnë?</string>
+    <string name="common_progress_cancel_body">Kë cï looi abï cuat wei.</string>
+    <string name="common_progress_cancel_confirm">Kɔ̈ɔ̈c</string>
+    <string name="common_progress_cancel_keep">Lɔ tueŋ</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ชื่อเรื่อง</string>
+    <string name="domain_fields_description_label">คำอธิบาย</string>
+    <string name="domain_fields_rate_label">อัตรา</string>
+    <string name="domain_fields_enabled_label">เปิดใช้งาน</string>
+    <string name="domain_fields_phone_label">โทรศัพท์</string>
+    <string name="domain_fields_photos_label">รูปภาพ</string>
+    <string name="domain_fields_voice_notes_label">บันทึกเสียง</string>
+    <string name="domain_fields_reference_qr_label">QR อ้างอิง</string>
+    <string name="domain_fields_barcode_label">บาร์โค้ด</string>
+</resources>

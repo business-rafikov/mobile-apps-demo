@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Rin</string>
+    <string name="domain_fields_description_label">Lɛ̈k</string>
+    <string name="domain_fields_rate_label">Percent</string>
+    <string name="domain_fields_enabled_label">Acï lɔ̈ŋ</string>
+    <string name="domain_fields_phone_label">Telepun</string>
+    <string name="domain_fields_photos_label">Thura</string>
+    <string name="domain_fields_voice_notes_label">Wël ke rööl</string>
+    <string name="domain_fields_reference_qr_label">QR de tïŋ</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

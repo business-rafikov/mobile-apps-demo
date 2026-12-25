@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilion an saimong tataramon</string>
+    <string name="onboarding_continue">Padagos</string>
+    <string name="onboarding_adult_title">18 anyos ka na o mas gurang pa?</string>
+    <string name="onboarding_adult_body">An app na ini para sana sa mga adulto. Ipaseguro tabi na 18 anyos ka na o mas gurang pa.</string>
+    <string name="onboarding_adult_yes">Iyo, 18 anyos na ako o mas gurang pa</string>
+    <string name="onboarding_adult_no">Dai</string>
+    <string name="onboarding_not_adult_title">Para sana sa adulto</string>
+    <string name="onboarding_not_adult_body">Dapat 18 anyos ka o mas gurang pa tanganing magamit an app na ini.</string>
+    <string name="onboarding_close_app">Sarado an app</string>
+    <string name="onboarding_terms_title">Termino asin privacy</string>
+    <string name="onboarding_terms_body">Bukasan tabi asin basahon an kada dokumento sa ibaba. Kun pindoton mo an Akuon, nag-uuyon ka sa Mga Termino nin Paggamit asin pinapaseguro mo na nabasa mo an Palisiya sa Privacy.</string>
+    <string name="onboarding_terms_updated_title">Binagong termino</string>
+    <string name="onboarding_terms_updated_body">Nagbago an samuyang mga legal na dokumento. Bukasan tabi asin basahon an kada dokumento sa ibaba, dangan pindoton an Akuon tanganing padagos na magamit an app.</string>
+    <string name="onboarding_terms_opened">Nabukasan</string>
+    <string name="onboarding_terms_not_opened">Dai pa nabukasan</string>
+    <string name="onboarding_terms_open_hint">Bukasan an kada dokumento tanganing magamit an Akuon.</string>
+    <string name="onboarding_terms_accept">Akuon</string>
+    <string name="onboarding_encryption_title">An saimong data asin encryption</string>
+    <string name="onboarding_encryption_body">Sa default, an saimong data itinatagong dai naka-encrypt sa device na ini. Kun gusto mo nin encryption, bukasan ini bago ka maglaag nin sensitibong data: an data na itinago kaidto na dai naka-encrypt dai na masisigurong mapapara sa storage kan device sa huri.</string>
+    <string name="onboarding_encryption_turn_on">Bukasan an encryption</string>
+    <string name="onboarding_encryption_not_now">Dai pa ngonyan</string>
+    <string name="onboarding_region_title">Nasyon asin kwarta</string>
+    <string name="onboarding_region_body">An saimong nasyon an nagtatao kun pano ipapahiling an mga numero, petsa asin numero nin telepono. An kwarta ginagamit sa gabos na kantidad sa app.</string>
+    <string name="onboarding_region_country_label">Nasyon o rehiyon</string>
+    <string name="onboarding_region_currency_choose">Magpili nin kwarta</string>
+</resources>

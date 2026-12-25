@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imel</string>
+    <string name="sharing_target_more">Mɔ…</string>
+    <string name="sharing_target_save">Sev na di fon</string>
+    <string name="sharing_subject">%1$s – data we sɛn kɔmɔt, %2$s</string>
+    <string name="sharing_body">Fayl we de insay: %2$s, rɛkɔd dɛn: %1$d</string>
+    <string name="sharing_large_file">Dis fayl big (%1$s). Bɔku imel savis nɔ de tek fayl we pas 20 MB.</string>
+    <string name="sharing_app_missing">Dis ap nɔ ebul opin. Pik ɔda wan.</string>
+    <string name="sharing_file_expired">Di fayl nɔ de igen. Mek am bak.</string>
+    <string name="sharing_saved">Fayl dɔn sev</string>
+    <string name="sharing_save_failed">Di fayl nɔ ebul sev. Tray bak.</string>
+    <string name="sharing_history_title">Fayl dɛn we dɛn ɛkspɔt ɛn sheb</string>
+    <string name="sharing_history_empty">Nɔ fayl nɔ de yet</string>
+    <string name="sharing_history_note">Dis list nɔ de sho if fayl dɔn rich.</string>
+    <string name="sharing_history_other_app">Ɔda ap</string>
+    <string name="sharing_history_encrypted">Ɛnkript</string>
+</resources>

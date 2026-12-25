@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Tshiab tshaj ua ntej</string>
+    <string name="domain_list_sort_oldest">Qub tshaj ua ntej</string>
+    <string name="domain_list_sort_title">Lub npe A–Z</string>
+</resources>

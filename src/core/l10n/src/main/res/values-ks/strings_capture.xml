@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR پَرُن</string>
+    <string name="capture_qr_tips_body">QR چھُ تُہٕنزِ فوٹوٗ پیٹھٕ یتھۍ ڈِوایسس پیٹھ پرنہٕ یِوان۔ بہتر نتیجہٕ خٲطرٕ:\n• صرف اکھ QR ہُند فوٹوٗ ہیٚیِو۔ اگر فوٹوٗ منٛز واریاہ الگ QR آسن، کانٛہہ تہِ پرنہٕ یِیہِ نہٕ۔\n• پوٗرٕ QR تھٲوِو فوٹوٗ منٛز، تَمہِ کُن ہلکہِ کِنارہٕ سٟتۍ۔\n• یقین کٔرِو زِ QR آسہِ صاف، رٕتہِ گاشس منٛز، زیادٕ لۄکُٹ نہٕ تہٕ برونٛہہ کنہِ ہیوٚتمُت۔\n• چمکہِ، ونٛتہِ تہٕ مُڑمٕتہِ سطحہِ نِشہِ بچِو۔\nکینٛہہ QR ہیٚکن نہٕ پرنہٕ یِتھ: خراب یا زیادٕ سجٲوِتھ (بٔڈۍ لوگو، کم کنٹراسٹ)، Micro QR تہٕ مستطیل QR ہِوۍ لۄکٕٹۍ قسم، واریاہن جُڑمٕتین کوڈن منٛز بٲگرِتھ QR، تہٕ بارکوڈٕچ باقی قسم۔</string>
+    <string name="capture_barcode_tips_title">بارکوڈ پَرُن</string>
+    <string name="capture_barcode_tips_body">بارکوڈ چھُ تُہٕنزِ فوٹوٗ پیٹھٕ یتھۍ ڈِوایسس پیٹھ پرنہٕ یِوان۔ بہتر نتیجہٕ خٲطرٕ:\n• صرف اکھ بارکوڈ ہُند فوٹوٗ ہیٚیِو۔ اگر فوٹوٗ منٛز واریاہ الگ بارکوڈ آسن، کانٛہہ تہِ پرنہٕ یِیہِ نہٕ۔\n• پوٗرٕ بارکوڈ تھٲوِو فوٹوٗ منٛز، دۄشوٚنۍ طرفن ہٕندۍ ہلکۍ حِصہٕ سٟتۍ۔\n• کیمرا تھٲوِو سیود تہٕ تیوٗت نزدیٖک زِ لکیرہٕ گژھن فوٹوٗ ہٕنزِ کھولاوِ ہُند زیادٕ حِصہٕ بَرُن، تہٕ یقین کٔرِو زِ تِم آسن صاف۔\n• چمکہِ تہٕ مُڑمٕتہِ سطحہِ نِشہِ بچِو۔\nکینٛہہ بارکوڈ ہیٚکن نہٕ پرنہٕ یِتھ: خراب، ژٹمٕتۍ یا زیادٕ لۄکٕٹۍ، اکھ أکِس پیٹھ تھٲوِتھ بارکوڈ، تہٕ QR ہِوۍ 2D کوڈ۔</string>
+    <string name="capture_action_save">محفوظ کٔرِو</string>
+    <string name="capture_saved">ریکارڈ گوٚو محفوظ</string>
+    <string name="capture_save_failed">ریکارڈ ہیوٚک نہٕ محفوظ سپدِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="capture_unsaved_title">درج کٔرمٕژ معلومات ہٹٲوِو؟</string>
+    <string name="capture_unsaved_body">یہِ ریکارڈ چھُ نہٕ وُنہِ محفوظ گومُت۔ اگر توٚہۍ وۄنۍ نیٚبر نیرِو، تُہٕنز درج کٔرمٕژ معلومات گژھہِ رٲوِتھ۔</string>
+    <string name="capture_unsaved_discard">ہٹٲوِو</string>
+    <string name="capture_unsaved_keep">ترمیم جاری تھٲوِو</string>
+    <string name="capture_draft_resume_text">تُہٕندِ نِش چھُ %1$s ہُند اکھ غیر محفوظ ریکارڈ۔</string>
+    <string name="capture_draft_resume_changes_text">تُہٕندِ نِش چھِ %1$s ہٕنٛز غیر محفوظ تبدیلی۔</string>
+    <string name="capture_draft_resume">جاری تھٲوِو</string>
+    <string name="capture_draft_discard">یہِ ہٹٲوِو</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d منٛزٕ %1$d فوٹوٗ</item>
+        <item quantity="other">%2$d منٛزٕ %1$d فوٹوٗ</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">کم از کم %d فوٹوٗ شٲمِل کٔرِو۔</item>
+        <item quantity="other">کم از کم %d فوٹوٗ شٲمِل کٔرِو۔</item>
+    </plurals>
+    <string name="capture_photo_take">فوٹوٗ ہیٚیِو</string>
+    <string name="capture_photo_choose">فوٹوٗ ژٲرِو</string>
+    <string name="capture_photo_description">فوٹوٗ %1$d</string>
+    <string name="capture_attachment_earlier">برونٛہہ</string>
+    <string name="capture_attachment_later">پَتہٕ</string>
+    <string name="capture_attachment_remove">ہٹٲوِو</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d منٛزٕ %1$d آڈیو کلِپ</item>
+        <item quantity="other">%2$d منٛزٕ %1$d آڈیو کلِپ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">کم از کم %d آڈیو کلِپ شٲمِل کٔرِو۔</item>
+        <item quantity="other">کم از کم %d آڈیو کلِپ شٲمِل کٔرِو۔</item>
+    </plurals>
+    <string name="capture_audio_max_duration">پرٛتھ کلِپ زیادٕ کھوتہٕ زیادٕ %1$s</string>
+    <string name="capture_audio_clip">کلِپ %1$d، %2$s</string>
+    <string name="capture_audio_play">چلٲوِو</string>
+    <string name="capture_audio_stop_playback">رُکٲوِو</string>
+    <string name="capture_audio_record">ریکارڈ کٔرِو</string>
+    <string name="capture_audio_choose">آڈیو فایل ژٲرِو</string>
+    <string name="capture_audio_recording">ریکارڈ گژھان %1$s</string>
+    <string name="capture_audio_stop_recording">رُکٲوِو</string>
+    <string name="capture_media_processing">پروسیس گژھان…</string>
+    <string name="capture_microphone_title">مایکروفون</string>
+    <string name="capture_microphone_explanation">آڈیو کلِپ ریکارڈ کرنہٕ خٲطرٕ چھےٚ یتھ ایپس مایکروفونُک ضرورت۔ یہِ چھےٚ صرف تیلہِ ریکارڈ کران ییلہِ توٚہۍ کلِپ ریکارڈ کران چھِو، تہٕ کلِپ چھےٚ یتھۍ ڈِوایسس پیٹھ تھاوان۔</string>
+    <string name="capture_microphone_continue">جاری تھٲوِو</string>
+    <string name="capture_microphone_off">یتھ ایپس خٲطرٕ چھےٚ مایکروفونٕچ اجازت بنٛد، امہِ موجوٗب ہیٚکہِ نہٕ یہِ ریکارڈ کٔرِتھ۔ توٚہۍ ہیٚکِو یہِ ایپٕچہِ سیٹِنگ منٛز چالو کٔرِتھ، یا امہِ بدلہٕ آڈیو فایل شٲمِل کٔرِتھ۔</string>
+    <string name="capture_microphone_settings">سیٹِنگ کھولِو</string>
+    <string name="capture_scan_take_picture">فوٹوٗ ہیٚیِو</string>
+    <string name="capture_scan_choose_picture">فوٹوٗ ژٲرِو</string>
+    <string name="capture_scan_not_found">فوٹوٗ منٛز میوٗل نہٕ کانٛہہ کوڈ۔ مشورٕ وُچھِو تہٕ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="capture_scan_several">فوٹوٗ منٛز چھِ واریاہ کوڈ۔ صرف اکھ کوڈ ہُند فوٹوٗ ہیٚیِو۔</string>
+    <string name="capture_scan_unreadable">یہِ فوٹوٗ ہیٚکہِ نہٕ پرنہٕ یِتھ۔</string>
+    <string name="capture_photo_limit">ریکارڈس منٛز چھِ گۄڈے زیادٕ کھوتہٕ زیادٕ فوٹوٗ۔</string>
+    <string name="capture_photo_unreadable">یہِ فوٹوٗ ہیٚکہِ نہٕ استعمال سپدِتھ۔</string>
+    <string name="capture_audio_limit">ریکارڈس منٛز چھِ گۄڈے زیادٕ کھوتہٕ زیادٕ آڈیو کلِپ۔</string>
+    <string name="capture_audio_too_long">یہِ آڈیو کلِپ چھےٚ واریاہ زیٖٹھ۔</string>
+    <string name="capture_audio_unreadable">یہِ آڈیو فایل ہیٚکہِ نہٕ استعمال سپدِتھ۔</string>
+    <string name="capture_audio_recording_failed">ریکارڈنگ ہیچ نہٕ شروٗع سپدِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="capture_audio_playback_failed">یہِ آڈیو کلِپ ہیٚکہِ نہٕ چلنہٕ یِتھ۔</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ahilesamm kunai sthaan chhaina</string>
+    <string name="locations_no_match">Tapaaeenko filtersanga kunai sthaan milena.</string>
+    <string name="locations_new_title">Nayaan sthaan</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank linuhos</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Shuddhataa</string>
+    <string name="locations_accuracy_meters">Shuddhataa (m)</string>
+    <string name="locations_measured">Napeko samaya</string>
+    <string name="locations_coordinates_explanation">App le yo device ko sthaan 30 secondsamma padhchha ra sabaibhandaa sahi natijaa raakhchha.</string>
+    <string name="locations_precise">Sahi</string>
+    <string name="locations_approximate">Anumaanit</string>
+    <string name="locations_failed">Sthaan thaahaa paauna sakiena.</string>
+    <string name="locations_off">Yo devicemaa location banda chha.</string>
+    <string name="locations_permission_off">App le yo device ko location prayog garna sakdaina. Tapaaeen settingsmaa anumati dina saknuhunchha.</string>
+    <string name="locations_item_choose">Sthaan chhaannuhos</string>
+</resources>

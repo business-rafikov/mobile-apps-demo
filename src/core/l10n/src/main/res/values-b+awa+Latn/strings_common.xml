@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Paachhe</string>
+    <string name="common_busy">Kaam hot hai…</string>
+    <string name="common_busy_still_working">Abahin kaam chalat hai. Ehma thoda time laagi sakat hai.</string>
+    <string name="common_action_ok">Theek</string>
+    <string name="common_action_cancel">Radd karau</string>
+    <string name="common_search_label">Khojau</string>
+    <string name="common_search_nothing_found">Kuchhu naahin mila</string>
+    <string name="common_action_retry">Phir se koshish karau</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nawa jodau</string>
+    <string name="common_action_delete">Mitaavau</string>
+    <string name="common_action_done">Hoi ga</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd hot ahai…</string>
+    <string name="common_progress_cancel_title">Abahin roki?</string>
+    <string name="common_progress_cancel_body">Ab tak keen kaam hataai deen jaai.</string>
+    <string name="common_progress_cancel_confirm">Rokau</string>
+    <string name="common_progress_cancel_keep">Jaari rakhau</string>
+</resources>

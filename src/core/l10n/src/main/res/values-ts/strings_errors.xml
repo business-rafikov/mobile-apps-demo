@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Vuhlayiselo bya xitirhisiwa byi tele. Ntshunxa ndhawu yin\'wana u ringeta nakambe.</string>
+    <string name="errors_save_failed">Ku hlayisa a ku humelelanga. Ringeta nakambe.</string>
+    <string name="errors_settings_unreadable">Swiyimiso a swi hlayeki. Ringeta nakambe.</string>
+    <string name="errors_settings_reset">Swiyimiso a swi onhakile naswona swi vuyiseriwile eku sunguleni. Swi kambele.</string>
+</resources>

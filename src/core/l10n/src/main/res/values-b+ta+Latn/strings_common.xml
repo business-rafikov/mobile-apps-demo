@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Pinjel</string>
+    <string name="common_busy">Velai nadakkiradhu…</string>
+    <string name="common_busy_still_working">Innum velai nadakkiradhu. Idharkus siridhu neram aagalaam.</string>
+    <string name="common_action_ok">Sari</string>
+    <string name="common_action_cancel">Ratthusey</string>
+    <string name="common_search_label">Thedu</string>
+    <string name="common_search_nothing_found">Edhuvum kidaikkavillai</string>
+    <string name="common_action_retry">Meendum muyal</string>
+    <string name="common_action_home">Mugappu</string>
+    <string name="common_action_filter">Vadikattu</string>
+    <string name="common_action_add_new">Pudhidhaaga serkka</string>
+    <string name="common_action_delete">Neekku</string>
+    <string name="common_action_done">Mudindhadhu</string>
+    <string name="common_action_export">Etrumadhi</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ratthaagiradhu…</string>
+    <string name="common_progress_cancel_title">Ippodhu nirutthavaa?</string>
+    <string name="common_progress_cancel_body">Idhuvarai seydhavai neekkappadum.</string>
+    <string name="common_progress_cancel_confirm">Nirutthu</string>
+    <string name="common_progress_cancel_keep">Thodar</string>
+</resources>

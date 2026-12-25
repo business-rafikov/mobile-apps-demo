@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Элементтер</string>
+    <string name="home_section_tasks">Тапсырмалар</string>
+    <string name="home_section_contacts">Контактілер</string>
+    <string name="home_section_groups">Топтар</string>
+    <string name="home_section_categories">Санаттар</string>
+    <string name="home_section_locations">Орындар</string>
+    <string name="home_section_settings">Параметрлер</string>
+    <string name="home_action_new_item">Жаңа элемент</string>
+</resources>

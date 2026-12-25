@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Apni zabaan chunein</string>
+    <string name="onboarding_continue">Jaari rakhein</string>
+    <string name="onboarding_adult_title">Kya aapki umar 18 saal ya zyada hai?</string>
+    <string name="onboarding_adult_body">Yeh app sirf baalighon ke liye hai. Barah-e-karam tasdeeq karein ki aapki umar 18 saal ya usse zyada hai.</string>
+    <string name="onboarding_adult_yes">Haan, meri umar 18+ hai</string>
+    <string name="onboarding_adult_no">Nahin</string>
+    <string name="onboarding_not_adult_title">Sirf baalighon ke liye</string>
+    <string name="onboarding_not_adult_body">Is app ka istemal karne ke liye aapki umar 18 saal ya usse zyada honi chahiye.</string>
+    <string name="onboarding_close_app">App band karein</string>
+    <string name="onboarding_terms_title">Sharait aur raazdari</string>
+    <string name="onboarding_terms_body">Barah-e-karam neeche diya har dastavez kholkar padhein. Qubool karein par tap karke aap istemal ki sharait se muttafiq hote hain aur tasdeeq karte hain ki aapne raazdari ki policy padh li hai.</string>
+    <string name="onboarding_terms_updated_title">Nayi sharait</string>
+    <string name="onboarding_terms_updated_body">Hamare qanooni dastavez badal gaye hain. Barah-e-karam neeche diya har dastavez kholkar padhein, phir app istemal karte rehne ke liye Qubool karein par tap karein.</string>
+    <string name="onboarding_terms_opened">Khola gaya</string>
+    <string name="onboarding_terms_not_opened">Abhi nahin khola gaya</string>
+    <string name="onboarding_terms_open_hint">Qubool karein on karne ke liye har dastavez kholein.</string>
+    <string name="onboarding_terms_accept">Qubool karein</string>
+    <string name="onboarding_encryption_title">Aapka data aur encryption</string>
+    <string name="onboarding_encryption_body">Default tor par aapka data is device par bina encryption ke rakha jata hai. Agar aap encryption chahte hain, to hassas data darj karne se pehle ise on karein: jo data ek baar bina encryption ke rakha gaya ho, use baad mein device ki storage se qabil-e-aitmad tareeke se mitaya nahin ja sakta.</string>
+    <string name="onboarding_encryption_turn_on">Encryption on karein</string>
+    <string name="onboarding_encryption_not_now">Abhi nahin</string>
+    <string name="onboarding_region_title">Mulk aur currency</string>
+    <string name="onboarding_region_body">Aap ka mulk tay karta hai ke adad, taareekhein aur phone number kaise dikhaye jayein. Currency app ki tamam raqoom ke liye istemaal hoti hai.</string>
+    <string name="onboarding_region_country_label">Mulk ya ilaqa</string>
+    <string name="onboarding_region_currency_choose">Currency chunein</string>
+</resources>

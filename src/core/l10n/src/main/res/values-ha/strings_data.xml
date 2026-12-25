@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Ƙirƙiri ajiyar baya</string>
+    <string name="data_backup_content">Ajiyar baya tana ɗauke da duk rikodinka, hotuna da sautukanka, amma ban da saituna.</string>
+    <string name="data_operation_running">Wani aiki yana gudana har yanzu. Jira har ya ƙare.</string>
+    <string name="data_restore">Maido daga ajiyar baya</string>
+    <string name="data_restore_choose">Zaɓi fayil ɗin ajiyar baya</string>
+    <string name="data_restore_wrong_password">Kalmar sirri ba daidai ba ce</string>
+    <string name="data_restore_not_backup">Wannan fayil ya lalace ko ba ajiyar baya ta wannan manhajar ba ce.</string>
+    <string name="data_restore_newer">An yi wannan ajiyar baya da sabuwar sigar manhajar. Sabunta manhajar da farko.</string>
+    <string name="data_restore_merge">Ƙara cikin bayanan da ke akwai</string>
+    <string name="data_restore_merge_text">Idan rikodi yana cikin duka biyun, ana ajiye sigar da aka canza ta ƙarshe.</string>
+    <string name="data_restore_replace">Maye gurbin bayanan da ke akwai</string>
+    <string name="data_restore_replace_text">Ana goge duk bayanan da ke cikin manhajar yanzu da farko.</string>
+    <string name="data_restore_done">An maido da ajiyar baya.</string>
+    <string name="data_restore_links">Lambobin sadarwa da ba su da alaƙa da lambar waya kuma: %1$d</string>
+    <string name="data_retention_keep">Ajiye rikodi har</string>
+    <string name="data_retention_forever">Har abada</string>
+    <string name="data_retention_custom">Adadin kwanaki na kanka</string>
+    <string name="data_retention_interval">Goge rikodin da suka wuce lokaci</string>
+    <string name="data_interval_daily">Kullum</string>
+    <string name="data_interval_weekly">Kowane mako</string>
+    <string name="data_interval_biweekly">Kowane mako 2</string>
+    <string name="data_interval_monthly">Kowane wata (kwana 30)</string>
+    <string name="data_retention_tasks">Goge ayyukan da suka wuce lokaci</string>
+    <string name="data_retention_count">Rikodin da za a goge yanzu: %1$s</string>
+    <string name="data_retention_count_tasks">Ayyukan da za a goge yanzu: %1$s</string>
+    <string name="data_retention_notice">A ƙasashe da yawa, dokokin haraji da na lissafi suna buƙatar a ajiye rikodin kasuwanci tsawon shekaru da yawa. Bin su alhakinku ne.</string>
+    <string name="data_reminder">Tunatarwar ajiyar baya</string>
+    <string name="data_reminder_off">A kashe</string>
+    <string name="data_reminder_text">An daɗe ba a yi ajiyar baya ba. Idan wannan na\'urar ta ɓace ko ta lalace, bayananku ma za su ɓace.</string>
+    <string name="data_delete_all">Goge duk bayanai</string>
+    <string name="data_delete_all_text">Za a goge duk bayanai da saitunan wannan manhaja daga wannan na\'urar. Fayilolin da kuka adana ko kuka aika za su kasance.</string>
+    <string name="data_storage_alert">Ma\'ajiya ta kusa cika: %1$s ya rage. A wannan saurin, yana iya ƙarewa nan ba da daɗewa ba. Ku \'yantar da wuri, ko ku yi ajiyar baya ku goge tsofaffin rikodin ko ku rage “%2$s”.</string>
+    <string name="data_storage_settings">Saitunan ma\'ajiya</string>
+    <string name="data_settings_open">Saitunan bayanai</string>
+    <string name="data_storage_close">Rufe</string>
+    <string name="data_damaged">Bayanan wannan manhaja sun lalace. Ba a goge kome ba.</string>
+</resources>

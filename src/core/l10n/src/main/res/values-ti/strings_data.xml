@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ቅዳሕ ዕቑር ፍጠር</string>
+    <string name="data_backup_content">እቲ ቅዳሕ ዕቑር ኩሎም መዛግብካ፡ ስእልታትካን ድምጽታትካን ይሕዝ፡ ምድላዋት ግን ኣይሕዝን።</string>
+    <string name="data_operation_running">ካልእ ስራሕ ገና ይካየድ ኣሎ። ክሳብ ዝውድእ ተጸበ።</string>
+    <string name="data_restore">ካብ ቅዳሕ ዕቑር ምምላስ</string>
+    <string name="data_restore_choose">ፋይል ቅዳሕ ዕቑር ምረጽ</string>
+    <string name="data_restore_wrong_password">መሕለፊ ቃል ጌጋ እዩ</string>
+    <string name="data_restore_not_backup">እዚ ፋይል ተበላሽዩ ወይ ናይዚ ኣፕ ቅዳሕ ዕቑር ኣይኮነን።</string>
+    <string name="data_restore_newer">እዚ ቅዳሕ ዕቑር ብሓድሽ ስሪት ናይቲ ኣፕ ዝተሰርሐ እዩ። መጀመርታ ነቲ ኣፕ ኣሐድሶ።</string>
+    <string name="data_restore_merge">ናብ ዘሎ ዳታ ወስኽ</string>
+    <string name="data_restore_merge_text">መዝገብ ኣብ ክልቲኡ እንተሃልዩ፡ ናይ መወዳእታ ዝተቐየረ ስሪት ይዕቀብ።</string>
+    <string name="data_restore_replace">ዘሎ ዳታ ተክእ</string>
+    <string name="data_restore_replace_text">ሕጂ ኣብቲ ኣፕ ዘሎ ኩሉ ዳታ መጀመርታ ይድምሰስ።</string>
+    <string name="data_restore_done">እቲ ቅዳሕ ዕቑር ተመሊሱ።</string>
+    <string name="data_restore_links">ምስ ርክብ ተሌፎን ድሕሪ ሕጂ ዘይተኣሳሰሩ ርክባት፦ %1$d</string>
+    <string name="data_retention_keep">መዛግብቲ ዝዕቀበሉ ግዜ</string>
+    <string name="data_retention_forever">ንዘልኣለም</string>
+    <string name="data_retention_custom">ብዝሒ መዓልታት ባዕልኻ ምረጽ</string>
+    <string name="data_retention_interval">ግዜኦም ዝሓለፈ መዛግብቲ ደምስስ</string>
+    <string name="data_interval_daily">መዓልታዊ</string>
+    <string name="data_interval_weekly">ሰሙናዊ</string>
+    <string name="data_interval_biweekly">ኣብ ነፍሲ ወከፍ 2 ሰሙን</string>
+    <string name="data_interval_monthly">ወርሓዊ (30 መዓልቲ)</string>
+    <string name="data_retention_tasks">ግዜኦም ዝሓለፈ ዕማማት ደምስስ</string>
+    <string name="data_retention_count">ሕጂ ዝድምሰሱ መዛግብቲ፦ %1$s</string>
+    <string name="data_retention_count_tasks">ሕጂ ዝድምሰሱ ዕማማት፦ %1$s</string>
+    <string name="data_retention_notice">ኣብ ብዙሓት ሃገራት፡ ሕግታት ግብርን ሕሳብን መዛግብቲ ንግዲ ንብዙሕ ዓመታት ክዕቀቡ ይጠልብ። ነዚኦም ምኽባር ሓላፍነትኩም እዩ።</string>
+    <string name="data_reminder">መዘኻኸሪ ቅዳሕ ዕቑር</string>
+    <string name="data_reminder_off">ጠፊኡ</string>
+    <string name="data_reminder_text">ንዝተወሰነ ግዜ ቅዳሕ ዕቑር ኣይተፈጥረን። እዚ መሳርሒ እንተጠፊኡ ወይ እንተተበላሽዩ፡ ዳታኹም እውን ይጠፍእ።</string>
+    <string name="data_delete_all">ኩሉ ዳታ ደምስስ</string>
+    <string name="data_delete_all_text">ኩሉ ዳታን ምድላዋትን ናይዚ ኣፕ ካብዚ መሳርሒ ክድምሰስ እዩ። ዝዓቀብኩምዎም ወይ ዝለኣኽኩምዎም ፋይላት ይተርፉ።</string>
+    <string name="data_storage_alert">መኽዘን ክመልእ ቀሪቡ፦ %1$s ነጻ። በዚ ፍጥነት ቀልጢፉ ክውዳእ ይኽእል። ቦታ ኣናጽፉ፡ ወይ ቅዳሕ ዕቑር ፈጢርኩም ኣረጊት መዛግብቲ ደምስሱ ወይ “%2$s” ኣሕጽሩ።</string>
+    <string name="data_storage_settings">ምድላዋት መኽዘን</string>
+    <string name="data_settings_open">ምድላዋት ዳታ</string>
+    <string name="data_storage_close">ዕጸው</string>
+    <string name="data_damaged">ዳታ ናይዚ ኣፕ ተበላሽዩ ኣሎ። ዝተደምሰሰ ነገር የለን።</string>
+</resources>

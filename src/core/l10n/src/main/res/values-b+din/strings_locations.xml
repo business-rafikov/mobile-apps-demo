@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Acïn kɛ̈ɛ̈k</string>
+    <string name="locations_no_match">Acïn ɣän thöŋ kek kän wïc.</string>
+    <string name="locations_new_title">Ɣän yam</string>
+    <string name="locations_coordinates_label">Koordinet</string>
+    <string name="locations_coordinates_get">Nyaai koordinet</string>
+    <string name="locations_latitude">Latitut</string>
+    <string name="locations_longitude">Longitut</string>
+    <string name="locations_accuracy">Lagic</string>
+    <string name="locations_accuracy_meters">Lagic (m)</string>
+    <string name="locations_measured">Thaa cï them</string>
+    <string name="locations_coordinates_explanation">App akuën ɣän de kän telepun ɣet thekond 30 ku muk kë la cök apɛi.</string>
+    <string name="locations_precise">La cök</string>
+    <string name="locations_approximate">Thiääk</string>
+    <string name="locations_failed">Ɣän akëc yök.</string>
+    <string name="locations_off">Lokacän acï liu telepunë yic.</string>
+    <string name="locations_permission_off">App acie lëu bï luui kek lokacän de telepunë. Yïn lëu ba pɛ̈l thetiŋ yiic.</string>
+    <string name="locations_item_choose">Lɔc ɣän</string>
+</resources>

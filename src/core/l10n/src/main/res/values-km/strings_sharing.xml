@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">អ៊ីមែល</string>
+    <string name="sharing_target_more">ច្រើនទៀត…</string>
+    <string name="sharing_target_save">រក្សាទុកក្នុងឧបករណ៍</string>
+    <string name="sharing_subject">%1$s – ការនាំចេញទិន្នន័យ, %2$s</string>
+    <string name="sharing_body">ឯកសារភ្ជាប់៖ %2$s, កំណត់ត្រា៖ %1$d</string>
+    <string name="sharing_large_file">ឯកសារនេះធំ (%1$s)។ សេវាអ៊ីមែលជាច្រើនមិនទទួលឯកសារភ្ជាប់លើសពី 20 MB ទេ។</string>
+    <string name="sharing_app_missing">មិនអាចបើកកម្មវិធីនេះបានទេ។ សូមជ្រើសរើសមួយផ្សេងទៀត។</string>
+    <string name="sharing_file_expired">ឯកសារលែងមានទៀតហើយ។ សូមបង្កើតម្តងទៀត។</string>
+    <string name="sharing_saved">បានរក្សាទុកឯកសារ</string>
+    <string name="sharing_save_failed">មិនអាចរក្សាទុកឯកសារបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="sharing_history_title">ឯកសារដែលនាំចេញ និងចែករំលែក</string>
+    <string name="sharing_history_empty">មិនទាន់មានឯកសារទេ</string>
+    <string name="sharing_history_note">បញ្ជីនេះមិនបង្ហាញថាឯកសារបានទៅដល់ឬអត់ទេ។</string>
+    <string name="sharing_history_other_app">កម្មវិធីផ្សេង</string>
+    <string name="sharing_history_encrypted">បានអ៊ិនគ្រីប</string>
+</resources>

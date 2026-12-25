@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Gon sifra bahr</string>
+    <string name="calculation_error_overflow">Number baaz mazan int</string>
+    <string name="calculation_error_invalid_input">Raden maalumaat</string>
+    <string name="calculation_verify_results">Sarkari kaarmarza pesar aasraan bichaar it.</string>
+</resources>

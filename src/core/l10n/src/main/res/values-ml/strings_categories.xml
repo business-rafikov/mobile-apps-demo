@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ഇതുവരെ വിഭാഗങ്ങളില്ല</string>
+    <string name="categories_empty_body">നിങ്ങൾ ചേർക്കുന്ന വിഭാഗങ്ങൾ ഇവിടെ കാണാം. ഓരോ വിഭാഗത്തിനും ഉപവിഭാഗങ്ങൾ ഉണ്ടാകാം.</string>
+    <string name="categories_no_match">നിങ്ങളുടെ തിരച്ചിലുമായി പൊരുത്തപ്പെടുന്ന വിഭാഗങ്ങളില്ല.</string>
+    <string name="categories_new_title">പുതിയ വിഭാഗം</string>
+    <string name="categories_name_label">പേര്</string>
+    <string name="categories_parent_label">മാതൃ വിഭാഗം</string>
+    <string name="categories_parent_none">ഒന്നുമില്ല (മുകളിലെ തട്ട്)</string>
+    <string name="categories_parent_locked">ഈ വിഭാഗത്തിന് ഉപവിഭാഗങ്ങളുണ്ട്, അതിനാൽ ഇത് മുകളിലെ തട്ടിൽ തന്നെ തുടരും.</string>
+    <string name="categories_unsaved_body">ഈ വിഭാഗത്തിലെ നിങ്ങളുടെ മാറ്റങ്ങൾ ഇതുവരെ സേവ് ചെയ്തിട്ടില്ല. ഇപ്പോൾ പുറത്തുപോയാൽ അവ നഷ്ടപ്പെടും.</string>
+    <string name="categories_save_failed">വിഭാഗം സേവ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="categories_missing">ഈ വിഭാഗം ഇനി നിലവിലില്ല.</string>
+    <string name="categories_delete_title">ഈ വിഭാഗം ഇല്ലാതാക്കണോ?</string>
+    <string name="categories_delete_body">ഇതിന്റെ ഉപവിഭാഗങ്ങളും ഇല്ലാതാകും. റെക്കോർഡുകൾ നിലനിൽക്കും; അവയ്ക്ക് ഈ വിഭാഗങ്ങൾ മാത്രം നഷ്ടപ്പെടും. ഇത് പഴയപടിയാക്കാനാകില്ല.</string>
+    <string name="categories_delete_subcategories">ഉപവിഭാഗങ്ങൾ: %1$d</string>
+    <string name="categories_delete_items">ബന്ധിപ്പിച്ച റെക്കോർഡുകൾ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">വിഭാഗങ്ങളില്ല</string>
+    <string name="categories_item_choose">വിഭാഗങ്ങൾ തിരഞ്ഞെടുക്കുക</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Idi saraina phone number kaadu. Daanni saricheyandi, ledaa daani deshaanni enchukuni adanapu ankelanu teesiveyandi.</string>
+    <string name="form_phone_country_choose">Deshan enchukondi</string>
+    <string name="form_phone_country_title">Number deshan</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Iteevala upayoginchinavi</string>
+    <string name="form_phone_country_all">Anni deshaalu mariyu praantaalu</string>
+    <string name="form_error_required">Avasaran</string>
+    <string name="form_error_not_a_number">Oka sankhyanu namodu cheyandi.</string>
+    <string name="form_error_ambiguous_number">Ee sankhya spashtangaa ledu. Dashaanshaala kosan %1$s upayoginchandi, vela vibhaajakaalu vaadakandi.</string>
+    <string name="form_error_format">Format sarainadi kaadu.</string>
+    <string name="form_error_below_min">Kaneesan %1$s undaali.</string>
+    <string name="form_error_above_max">Garishtangaa %1$s undaali.</string>
+    <string name="form_error_phone_characters">Ankelu, +, khaaleelu, daashlu, braaketlu maatrame upayoginchandi.</string>
+    <string name="form_error_email">name@example.com laanti eemeyil chirunaamaa ivvandi.</string>
+    <string name="form_error_no_currency">Karensee set cheyaledu. Settinglalo okadaanni enchukondi.</string>
+    <string name="form_error_scan">Ee kodnu upayoginchalemu. Daanni mallee chadavandi.</string>
+    <string name="form_error_value">Ee viluvanu upayoginchalemu. Daanni mallee namodu cheyandi.</string>
+    <string name="form_error_messenger_no_phone">Ee seva vyaktulanu phone numberto kanugonadu. Yoojarnem namodu cheyandi.</string>
+    <string name="form_error_messenger_username">Ee yoojarnem ledaa ID ee sevaku sarainadi kaadu.</string>
+    <string name="form_error_messenger_link">Ee link ee seva yokka prophail link kaadu.</string>
+    <string name="form_error_messenger_workspace">Workspace perunu daani chirunaamaa nundi namodu cheyandi (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger peru namodu cheyandi (garishtangaa 50 aksharaalu).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kaneesan %d aksharan namodu cheyandi.</item>
+        <item quantity="other">Kaneesan %d aksharaalu namodu cheyandi.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Garishtangaa %d aksharan upayoginchandi.</item>
+        <item quantity="other">Garishtangaa %d aksharaalu upayoginchandi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashaanshan tarvaata garishtangaa %d anke upayoginchandi.</item>
+        <item quantity="other">Dashaanshan tarvaata garishtangaa %d ankelu upayoginchandi.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kaneesan %d enpika enchukondi.</item>
+        <item quantity="other">Kaneesan %d enpikalu enchukondi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Garishtangaa %d enpika enchukondi.</item>
+        <item quantity="other">Garishtangaa %d enpikalu enchukondi.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set cheyaledu</string>
+    <string name="form_boolean_yes">Avunu</string>
+    <string name="form_boolean_no">Kaadu</string>
+    <string name="form_action_clear">Kliyar cheyandi</string>
+    <string name="form_time_title">Samayan enchukondi</string>
+    <string name="form_currency_title">Karensee</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Yoojarnem</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Menbar ID</string>
+    <string name="form_scan_none">Inkaa emee chadavaledu</string>
+    <string name="form_scan_read">Photo nundi chadavandi</string>
+    <string name="form_scan_read_again">Mallee chadavandi</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photolu</string>
+    <string name="form_clips_label">Audio cliplu</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ndi tshiga tsha mbambadzo tsho ṅwaliswaho tsha DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Milayo ya u Shumisa</string>
+    <string name="about_legal_privacy">Mulayo wa Tshidzumbe</string>
+    <string name="about_legal_addendum">Milayo yo engedzwaho</string>
+    <string name="about_title">Nga ha app</string>
+    <string name="about_contacts">U kwamana na muiti</string>
+    <string name="about_contacts_subject">Mbudziso nga ha %1$s</string>
+    <string name="about_contacts_hint">Milaedza i rumelwa nga app ine na i nanga, nahone mbekanyamaitele yayo ya tshidzumbe i a shuma. Ni songo rumela data ya vhaṅwe vhathu.</string>
+    <string name="about_open_failed">A hu na app ine ya nga vula hezwi.</string>
+    <string name="about_copy">Kopani</string>
+    <string name="about_version">Vesheni ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Pfanelo dzoṱhe dzo tsireledzwa.</string>
+    <string name="about_licences">Dziḽaisentsi dza open-source</string>
+    <string name="about_diagnostics_send">Rumelani diagnostics</string>
+    <string name="about_diagnostics_clear">Bvisani log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Hezwi ndi zwone zwine zwa ḓo rumelwa.</string>
+    <string name="about_diagnostics_empty">Log a i na tshithu.</string>
+</resources>

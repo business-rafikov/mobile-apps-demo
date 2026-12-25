@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Angat hich jaaga nest</string>
+    <string name="locations_no_match">Shumay filter e hamraah hich jaaga dar na boot.</string>
+    <string name="locations_new_title">Nokeen jaaga</string>
+    <string name="locations_coordinates_label">Coordinate</string>
+    <string name="locations_coordinates_get">Coordinate begir</string>
+    <string name="locations_latitude">Arz-ul-balad</string>
+    <string name="locations_longitude">Tool-ul-balad</string>
+    <string name="locations_accuracy">Durusti</string>
+    <string name="locations_accuracy_meters">Durusti (m)</string>
+    <string name="locations_measured">Kasaas e wahd</string>
+    <string name="locations_coordinates_explanation">App e device e jaaga a taan 30 second a waaneet o cha drustaan raasteen nateeja a daareet.</string>
+    <string name="locations_precise">Raast</string>
+    <string name="locations_approximate">Kisaas</string>
+    <string name="locations_failed">Jaaga zaanag na boot.</string>
+    <string name="locations_off">E device a location band ent.</string>
+    <string name="locations_permission_off">App e device e location a kaarmarz kut na kant. Shuma setting a ijaazat daat kanet.</string>
+    <string name="locations_item_choose">Jaaga gachin bikanit</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Yorùbá</string>
+    <string name="languages_group_africa_european">Áfíríkà – àwọn èdè Yúróòpù</string>
+    <string name="languages_group_europe">Yúróòpù</string>
+    <string name="languages_group_africa_indigenous">Áfíríkà – àwọn èdè ìbílẹ̀</string>
+    <string name="languages_group_central_asia">Àárín Gbùngbùn Éṣíà</string>
+    <string name="languages_group_east_asia">Ìlà Oòrùn Éṣíà</string>
+    <string name="languages_group_south_asia">Íńdíà, Pakisitani àti àwọn aládùúgbò</string>
+    <string name="languages_group_latin_america">Látìn Amẹ́ríkà</string>
+    <string name="languages_group_middle_east">Àárín Ìlà Oòrùn</string>
+    <string name="languages_group_southeast_asia">Gúúsù Ìlà Oòrùn Éṣíà</string>
+    <string name="languages_country_section">Àwọn èdè %1$s</string>
+    <string name="languages_country_section_unknown">Àwọn èdè tí a dábàá</string>
+</resources>

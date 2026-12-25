@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">এখনো কোনো কাজ নেই</string>
+    <string name="tasks_empty_body">আপনার যোগ করা কাজ এখানে দেখা যাবে।</string>
+    <string name="tasks_no_match">আপনার ফিল্টারের সঙ্গে কোনো কাজ মেলেনি।</string>
+    <string name="tasks_new_title">নতুন কাজ</string>
+    <string name="tasks_show_done">সম্পন্ন কাজ দেখান</string>
+    <string name="tasks_description_label">বিবরণ</string>
+    <string name="tasks_details_label">বিস্তারিত</string>
+    <string name="tasks_severity_label">গুরুত্ব</string>
+    <string name="tasks_severity_standard">সাধারণ</string>
+    <string name="tasks_severity_important">গুরুত্বপূর্ণ</string>
+    <string name="tasks_severity_critical">অত্যন্ত জরুরি</string>
+    <string name="tasks_type_task">কাজ</string>
+    <string name="tasks_type_issue">সমস্যা</string>
+    <string name="tasks_deadline_label">সময়সীমা</string>
+    <string name="tasks_cost_label">খরচ</string>
+    <string name="tasks_done_label">সম্পন্ন</string>
+    <string name="tasks_assignee_label">দায়িত্বপ্রাপ্ত</string>
+    <string name="tasks_assignee_choose">দায়িত্বপ্রাপ্ত বাছুন</string>
+    <string name="tasks_item_choose">কাজ বাছুন</string>
+</resources>

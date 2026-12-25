@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code เป็นเครื่องหมายการค้าจดทะเบียนของ DENSO WAVE INCORPORATED</string>
+    <string name="about_legal_terms">ข้อกำหนดการใช้งาน</string>
+    <string name="about_legal_privacy">นโยบายความเป็นส่วนตัว</string>
+    <string name="about_legal_addendum">ข้อกำหนดเพิ่มเติม</string>
+    <string name="about_title">เกี่ยวกับแอป</string>
+    <string name="about_contacts">ติดต่อผู้พัฒนา</string>
+    <string name="about_contacts_subject">คำถามเกี่ยวกับ %1$s</string>
+    <string name="about_contacts_hint">ข้อความจะส่งผ่านแอปที่คุณเลือก และเป็นไปตามนโยบายความเป็นส่วนตัวของแอปนั้น โปรดอย่าส่งข้อมูลส่วนบุคคลของผู้อื่น</string>
+    <string name="about_open_failed">ไม่มีแอปที่เปิดรายการนี้ได้</string>
+    <string name="about_copy">คัดลอก</string>
+    <string name="about_version">เวอร์ชันของแอป</string>
+    <string name="about_copyright">© %1$s %2$s. สงวนลิขสิทธิ์</string>
+    <string name="about_licences">ใบอนุญาตโอเพนซอร์ส</string>
+    <string name="about_diagnostics_send">ส่งข้อมูลการวินิจฉัย</string>
+    <string name="about_diagnostics_clear">ล้างบันทึกการวินิจฉัย</string>
+    <string name="about_diagnostics_preview">นี่คือสิ่งที่จะส่งทั้งหมด</string>
+    <string name="about_diagnostics_empty">บันทึกว่างเปล่า</string>
+</resources>

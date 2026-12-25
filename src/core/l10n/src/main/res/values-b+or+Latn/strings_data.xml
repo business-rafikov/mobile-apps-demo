@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup tiaari karantu</string>
+    <string name="data_backup_content">Backupre aapanank samasta record, photo o audio clip thaae, kintu settings nathaae.</string>
+    <string name="data_operation_running">Anya eka kaam ebe bi chaaluchhi. Shesha hebaa parjyanta apekhyaa karantu.</string>
+    <string name="data_restore">Backupru punaruddhaar</string>
+    <string name="data_restore_choose">Backup file baachhantu</string>
+    <string name="data_restore_wrong_password">Password bhul</string>
+    <string name="data_restore_not_backup">Ehi file kharaap kimbaa ehi appra backup nuhen.</string>
+    <string name="data_restore_newer">Ehi backup appra nooaa sanskaranare tiaari. Prathame app update karantu.</string>
+    <string name="data_restore_merge">Thibaa dataare jodantu</string>
+    <string name="data_restore_merge_text">Record ubhayare thile sheshare badalaajaaithibaa sanskaran rakhaajaae.</string>
+    <string name="data_restore_replace">Thibaa dataa badalaantu</string>
+    <string name="data_restore_replace_text">Appre ebe thibaa samasta dataa prathame dilit hue.</string>
+    <string name="data_restore_done">Backup punaruddhaar hoichhi.</string>
+    <string name="data_restore_links">Phone jogajog saha aau jodaa nathibaa jogajog: %1$d</string>
+    <string name="data_retention_keep">Record rakhibaara samaya</string>
+    <string name="data_retention_forever">Sabudina</string>
+    <string name="data_retention_custom">Nijara dina sankhyaa</string>
+    <string name="data_retention_interval">Myaada saribaa record dilit karantu</string>
+    <string name="data_interval_daily">Dainika</string>
+    <string name="data_interval_weekly">Saaptaahika</string>
+    <string name="data_interval_biweekly">Prati 2 saptaahare</string>
+    <string name="data_interval_monthly">Maasika (30 dina)</string>
+    <string name="data_retention_tasks">Myaada saribaa kaam dilit karantu</string>
+    <string name="data_retention_count">Ebe dilit hebaa record: %1$s</string>
+    <string name="data_retention_count_tasks">Ebe dilit hebaa kaam: %1$s</string>
+    <string name="data_retention_notice">Aneka deshare kara o hisaaba aaina anusaare byabasaaya record aneka barsha rakhibaaku pade. Taahaa maaniba aapanankara daayitwa.</string>
+    <string name="data_reminder">Backup smaarak</string>
+    <string name="data_reminder_off">Banda</string>
+    <string name="data_reminder_text">Kichhi samaya hela backup karaajaai naahin. Ehi device hajigale kimbaa kharaapa hele aapananka data madhya hajijiba.</string>
+    <string name="data_delete_all">Samasta data dilit karantu</string>
+    <string name="data_delete_all_text">Ehi appra samasta data o settings ehi devicerum dilit heba. Aapana save karithibaa baa pathaaithibaa file rahiba.</string>
+    <string name="data_storage_alert">Storage praaya bharijaaichhi: %1$s khaali. Ehi gatire ehaa shighra saripaare. Sthaana khaali karantu, kimbaa backup kari purunaa record dilit karantu kimbaa “%2$s” kamaantu.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Dataa settings</string>
+    <string name="data_storage_close">Banda karantu</string>
+    <string name="data_damaged">Ehi appra data kharaap hoijaaichhi. Kichhi dilit hoinaahin.</string>
+</resources>

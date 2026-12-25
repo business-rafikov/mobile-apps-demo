@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">உங்கள் மொழியைத் தேர்வுசெய்யுங்கள்</string>
+    <string name="onboarding_continue">தொடர்</string>
+    <string name="onboarding_adult_title">உங்கள் வயது 18 அல்லது அதற்கு மேலா?</string>
+    <string name="onboarding_adult_body">இந்த ஆப் பெரியவர்களுக்கு மட்டுமே. உங்கள் வயது 18 அல்லது அதற்கு மேல் என்பதை உறுதிப்படுத்துங்கள்.</string>
+    <string name="onboarding_adult_yes">ஆம், எனக்கு 18+ வயது</string>
+    <string name="onboarding_adult_no">இல்லை</string>
+    <string name="onboarding_not_adult_title">பெரியவர்களுக்கு மட்டும்</string>
+    <string name="onboarding_not_adult_body">இந்த ஆப்பைப் பயன்படுத்த உங்கள் வயது 18 அல்லது அதற்கு மேல் இருக்க வேண்டும்.</string>
+    <string name="onboarding_close_app">ஆப்பை மூடு</string>
+    <string name="onboarding_terms_title">விதிமுறைகளும் தனியுரிமையும்</string>
+    <string name="onboarding_terms_body">கீழே உள்ள ஒவ்வொரு ஆவணத்தையும் திறந்து படியுங்கள். ஏற்கிறேன் என்பதைத் தட்டுவதன் மூலம் பயன்பாட்டு விதிமுறைகளை ஏற்கிறீர்கள், தனியுரிமைக் கொள்கையைப் படித்ததை உறுதிப்படுத்துகிறீர்கள்.</string>
+    <string name="onboarding_terms_updated_title">புதுப்பிக்கப்பட்ட விதிமுறைகள்</string>
+    <string name="onboarding_terms_updated_body">எங்கள் சட்ட ஆவணங்கள் மாறியுள்ளன. கீழே உள்ள ஒவ்வொரு ஆவணத்தையும் திறந்து படியுங்கள், பிறகு ஆப்பைத் தொடர்ந்து பயன்படுத்த ஏற்கிறேன் என்பதைத் தட்டுங்கள்.</string>
+    <string name="onboarding_terms_opened">திறக்கப்பட்டது</string>
+    <string name="onboarding_terms_not_opened">இன்னும் திறக்கப்படவில்லை</string>
+    <string name="onboarding_terms_open_hint">ஏற்கிறேன் இயங்க ஒவ்வொரு ஆவணத்தையும் திறங்கள்.</string>
+    <string name="onboarding_terms_accept">ஏற்கிறேன்</string>
+    <string name="onboarding_encryption_title">உங்கள் தரவும் என்க்ரிப்ஷனும்</string>
+    <string name="onboarding_encryption_body">இயல்பாக உங்கள் தரவு இந்தச் சாதனத்தில் என்க்ரிப்ஷன் இல்லாமல் சேமிக்கப்படுகிறது. உங்களுக்கு என்க்ரிப்ஷன் வேண்டுமெனில், உணர்திறன் மிக்க தரவை உள்ளிடும் முன் அதை இயக்குங்கள்: ஒருமுறை என்க்ரிப்ஷன் இல்லாமல் சேமிக்கப்பட்ட தரவை பின்னர் சாதனச் சேமிப்பகத்திலிருந்து நம்பகமாக அழிக்க முடியாது.</string>
+    <string name="onboarding_encryption_turn_on">என்க்ரிப்ஷனை இயக்கு</string>
+    <string name="onboarding_encryption_not_now">இப்போது வேண்டாம்</string>
+    <string name="onboarding_region_title">நாடும் நாணயமும்</string>
+    <string name="onboarding_region_body">எண்கள், தேதிகள், தொலைபேசி எண்கள் எப்படிக் காட்டப்படும் என்பதை உங்கள் நாடு தீர்மானிக்கிறது. செயலியில் உள்ள எல்லாத் தொகைகளுக்கும் இந்த நாணயம் பயன்படும்.</string>
+    <string name="onboarding_region_country_label">நாடு அல்லது பகுதி</string>
+    <string name="onboarding_region_currency_choose">நாணயத்தைத் தேர்வுசெய்</string>
+</resources>

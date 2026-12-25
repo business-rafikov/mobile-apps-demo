@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">La hits zay nishta</string>
+    <string name="locations_no_match">Staaso la filter sara hits zay samoon na khori.</string>
+    <string name="locations_new_title">Naway zay</string>
+    <string name="locations_coordinates_label">Koordinatuna</string>
+    <string name="locations_coordinates_get">Koordinatuna waakhlai</string>
+    <string name="locations_latitude">Arz-ul-balad</string>
+    <string name="locations_longitude">Tool-ul-balad</string>
+    <string name="locations_accuracy">Durusti</string>
+    <string name="locations_accuracy_meters">Durusti (m)</string>
+    <string name="locations_measured">Da kachawalo wakht</string>
+    <string name="locations_coordinates_explanation">App tar 30 saniyo pore da de wasilay zay lwali aw tar tolo durusta paila saati.</string>
+    <string name="locations_precise">Durust</string>
+    <string name="locations_approximate">Takhmini</string>
+    <string name="locations_failed">Zay maloom na shu.</string>
+    <string name="locations_off">Pa de wasila ke location band dai.</string>
+    <string name="locations_permission_off">App da de wasilay location na shi kaarawalay. Taso ye pa settings ke ijaaza warkawalay shai.</string>
+    <string name="locations_item_choose">Zayuna wotakai</string>
+</resources>

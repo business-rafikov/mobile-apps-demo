@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Tseem tsis tau muaj qhov chaw</string>
+    <string name="locations_no_match">Tsis muaj qhov chaw phim koj qhov lim.</string>
+    <string name="locations_new_title">Qhov chaw tshiab</string>
+    <string name="locations_coordinates_label">Cov ntsiab chaw</string>
+    <string name="locations_coordinates_get">Muab cov ntsiab chaw</string>
+    <string name="locations_latitude">Kab tav</string>
+    <string name="locations_longitude">Kab ntsug</string>
+    <string name="locations_accuracy">Qhov raug</string>
+    <string name="locations_accuracy_meters">Qhov raug (m)</string>
+    <string name="locations_measured">Sijhawm ntsuas</string>
+    <string name="locations_coordinates_explanation">Lub app nyeem qhov chaw ntawm lub xov tooj no txog 30 feeb nkoos thiab khaws qhov raug tshaj.</string>
+    <string name="locations_precise">Raug meej</string>
+    <string name="locations_approximate">Kwv yees</string>
+    <string name="locations_failed">Nrhiav tsis tau qhov chaw.</string>
+    <string name="locations_off">Qhov chaw raug kaw hauv lub xov tooj no.</string>
+    <string name="locations_permission_off">Lub app siv tsis tau lub xov tooj no qhov chaw. Koj tso cai tau hauv kev teeb tsa.</string>
+    <string name="locations_item_choose">Xaiv qhov chaw</string>
+</resources>

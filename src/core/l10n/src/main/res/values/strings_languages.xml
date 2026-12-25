@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The name of this language written in the language itself, as the language lists show it in every app language (e.g. "Français", "हिन्दी"). In a Latin transcription: the language's name in Latin script followed by "(Latin)" (e.g. "Hindi (Latin)"). Max 30 characters. -->
+    <string name="languages_own_name">English</string>
+    <!-- Group in the language list: European languages used in Africa (English, French, Portuguese). Max 40 characters. -->
+    <string name="languages_group_africa_european">Africa – European languages</string>
+    <!-- Group in the language list: languages of Europe (English, French, Spanish, Portuguese). Max 40 characters. -->
+    <string name="languages_group_europe">Europe</string>
+    <!-- Group in the language list: languages that originate in Africa (e.g. Swahili, Hausa, Amharic) and Arabic. Max 40 characters. -->
+    <string name="languages_group_africa_indigenous">Africa – Indigenous languages</string>
+    <!-- Group in the language list: languages of Central Asia (Kazakh, Kyrgyz, Uzbek, Tajik). Max 40 characters. -->
+    <string name="languages_group_central_asia">Central Asia</string>
+    <!-- Group in the language list: Chinese, Cantonese, Japanese, Korean, Mongolian, Tibetan. Max 40 characters. -->
+    <string name="languages_group_east_asia">East Asia</string>
+    <!-- Group in the language list: languages of India, Pakistan, Bangladesh, Sri Lanka, Nepal, the Maldives and Afghanistan. Max 50 characters. -->
+    <string name="languages_group_south_asia">India, Pakistan and neighboring countries</string>
+    <!-- Group in the language list: Spanish and Portuguese as used in Latin America. Max 40 characters. -->
+    <string name="languages_group_latin_america">Latin America</string>
+    <!-- Group in the language list: languages of the Middle East (Arabic, Turkish, Armenian, Georgian). Max 40 characters. -->
+    <string name="languages_group_middle_east">Middle East</string>
+    <!-- Group in the language list: Indonesian, Vietnamese, Lao, Khmer, Thai, Filipino, Malay, Javanese, Sundanese, Cebuano, Ilocano, Hmong and others. Max 40 characters. -->
+    <string name="languages_group_southeast_asia">Southeast Asia</string>
+    <!-- Heading above the languages of the user's country, between the search field and the groups of the language list. %1$s = the country's name (e.g. "Kenya"). Max 50 characters. -->
+    <string name="languages_country_section">Languages of %1$s</string>
+    <!-- Heading of the same section when the user's country is unknown; the section then lists only English. Max 50 characters. -->
+    <string name="languages_country_section_unknown">Suggested languages</string>
+</resources>

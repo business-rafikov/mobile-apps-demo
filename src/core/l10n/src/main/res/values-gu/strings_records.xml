@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">હજી કોઈ રેકોર્ડ નથી</string>
+    <string name="records_empty_body_add">તમે ઉમેરેલા રેકોર્ડ અહીં દેખાય છે.</string>
+    <string name="records_load_failed">રેકોર્ડ લોડ થઈ શક્યા નહીં.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ક્રમ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">કોઈ પણ</string>
+    <string name="records_no_match">તમારી શોધ અથવા ફિલ્ટર સાથે કોઈ રેકોર્ડ મેળ ખાતો નથી.</string>
+    <string name="records_clear_search_and_filters">શોધ અને ફિલ્ટર દૂર કરો</string>
+    <string name="records_delete_title">આ રેકોર્ડ ડિલીટ કરવો છે?</string>
+    <string name="records_delete_body">તેના ફોટા, ઑડિયો ક્લિપ, લિંક અને સેવ ન થયેલા ફેરફારો પણ ડિલીટ થશે. આ પાછું ફેરવી શકાતું નથી.</string>
+    <string name="records_delete_photos">ફોટા: %1$d</string>
+    <string name="records_delete_clips">ઑડિયો ક્લિપ: %1$d</string>
+    <string name="records_delete_many_title">પસંદ કરેલા રેકોર્ડ ડિલીટ કરવા છે?</string>
+    <string name="records_delete_many_body">તેમના ફોટા, ઑડિયો ક્લિપ, લિંક અને સેવ ન થયેલા ફેરફારો પણ ડિલીટ થશે. આ પાછું ફેરવી શકાતું નથી.</string>
+    <string name="records_selected_count">પસંદ કરેલા: %1$d</string>
+    <string name="records_select_all">બધા પસંદ કરો</string>
+    <string name="records_delete_failed">ડિલીટ થઈ શક્યું નહીં. ફરી પ્રયાસ કરો.</string>
+    <string name="records_missing">આ રેકોર્ડ હવે અસ્તિત્વમાં નથી.</string>
+    <string name="records_item_none">કોઈ રેકોર્ડ નથી</string>
+    <string name="records_item_choose">રેકોર્ડ પસંદ કરો</string>
+    <string name="records_filter_more">વધુ ફિલ્ટર</string>
+    <string name="records_filter_form_body">તમે વાપરો તે દરેક જૂથમાં ઓછામાં ઓછી એક પસંદગી સાથે મેળ ખાતા રેકોર્ડ બતાવે છે. શ્રેણીમાં તેની પેટાશ્રેણીઓ સામેલ છે.</string>
+    <string name="records_filter_task_types">કાર્યના પ્રકાર</string>
+    <string name="records_filter_apply">રેકોર્ડ બતાવો</string>
+</resources>

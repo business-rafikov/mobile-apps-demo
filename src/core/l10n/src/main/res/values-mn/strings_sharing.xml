@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Имэйл</string>
+    <string name="sharing_target_more">Бусад…</string>
+    <string name="sharing_target_save">Төхөөрөмжид хадгалах</string>
+    <string name="sharing_subject">%1$s – өгөгдлийн экспорт, %2$s</string>
+    <string name="sharing_body">Хавсаргасан файл: %2$s, бичлэг: %1$d</string>
+    <string name="sharing_large_file">Энэ файл том байна (%1$s). Олон имэйл үйлчилгээ 20 MB-аас том хавсралт хүлээж авдаггүй.</string>
+    <string name="sharing_app_missing">Энэ апп нээгдсэнгүй. Өөрийг сонгоно уу.</string>
+    <string name="sharing_file_expired">Файл байхгүй болсон. Дахин үүсгэнэ үү.</string>
+    <string name="sharing_saved">Файл хадгалагдлаа</string>
+    <string name="sharing_save_failed">Файлыг хадгалж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="sharing_history_title">Экспортолсон, хуваалцсан файлууд</string>
+    <string name="sharing_history_empty">Файл алга байна</string>
+    <string name="sharing_history_note">Файл хүрсэн эсэхийг энэ жагсаалт харуулахгүй.</string>
+    <string name="sharing_history_other_app">Өөр апп</string>
+    <string name="sharing_history_encrypted">Шифрлэсэн</string>
+</resources>

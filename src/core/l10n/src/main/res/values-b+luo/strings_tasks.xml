@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Pod onge tije</string>
+    <string name="tasks_empty_body">Tije ma imedo biro nenore ka.</string>
+    <string name="tasks_no_match">Onge tich ma winjore gi gima imanyo.</string>
+    <string name="tasks_new_title">Tich manyien</string>
+    <string name="tasks_show_done">Nyis tije ma oserumo</string>
+    <string name="tasks_description_label">Lero</string>
+    <string name="tasks_details_label">Weche matut</string>
+    <string name="tasks_severity_label">Pek</string>
+    <string name="tasks_severity_standard">Mapile</string>
+    <string name="tasks_severity_important">Maduong\'</string>
+    <string name="tasks_severity_critical">Mapek ahinya</string>
+    <string name="tasks_type_task">Tich</string>
+    <string name="tasks_type_issue">Chandruok</string>
+    <string name="tasks_deadline_label">Giko mar chieng\'</string>
+    <string name="tasks_cost_label">Nengo</string>
+    <string name="tasks_done_label">Oserumo</string>
+    <string name="tasks_assignee_label">Jatich</string>
+    <string name="tasks_assignee_choose">Yier jatich</string>
+    <string name="tasks_item_choose">Yier tije</string>
+</resources>

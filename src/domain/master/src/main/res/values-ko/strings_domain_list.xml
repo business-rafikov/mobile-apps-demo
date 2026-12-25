@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">최신순</string>
+    <string name="domain_list_sort_oldest">오래된순</string>
+    <string name="domain_list_sort_title">제목순</string>
+</resources>

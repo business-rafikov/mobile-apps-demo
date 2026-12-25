@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Wɔde hwee akyɛ mu</string>
+    <string name="calculation_error_overflow">Nɔma no sõ dodo</string>
+    <string name="calculation_error_invalid_input">Nea wɔahyɛ mu no nteɛ</string>
+    <string name="calculation_verify_results">Hwɛ mu yie ansa na wode adi dwuma wɔ aban kwan so.</string>
+</resources>

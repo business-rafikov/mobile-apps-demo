@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Indi husto nga numero sang telepono. Kay-uha ini, ukon pilia ang pungsod sini kag kuhaa ang sobra nga numero.</string>
+    <string name="form_phone_country_choose">Magpili sang pungsod</string>
+    <string name="form_phone_country_title">Pungsod sang numero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Bag-o lang gin-gamit</string>
+    <string name="form_phone_country_all">Tanan nga pungsod kag rehiyon</string>
+    <string name="form_error_required">Kinahanglanon</string>
+    <string name="form_error_not_a_number">Magsulod sang numero.</string>
+    <string name="form_error_ambiguous_number">Indi klaro ini nga numero. Gamita ang %1$s para sa desimal kag indi ilakip ang mga pangbulag sang linibo.</string>
+    <string name="form_error_format">Indi husto ang format.</string>
+    <string name="form_error_below_min">Dapat indi magkubos sa %1$s.</string>
+    <string name="form_error_above_max">Dapat indi maglapaw sa %1$s.</string>
+    <string name="form_error_phone_characters">Numero, +, espasyo, gitling kag bracket lang ang gamita.</string>
+    <string name="form_error_email">Magsulod sang email address subong sang name@example.com.</string>
+    <string name="form_error_no_currency">Wala sang kwarta nga napili. Magpili sa Settings.</string>
+    <string name="form_error_scan">Indi magamit ini nga code. Basaha liwat.</string>
+    <string name="form_error_value">Indi magamit ini nga value. Isulod liwat.</string>
+    <string name="form_error_messenger_no_phone">Ini nga serbisyo indi nagapangita sang tawo paagi sa numero sang telepono. Isulod ang username.</string>
+    <string name="form_error_messenger_username">Indi husto ini nga username ukon ID para sa sini nga serbisyo.</string>
+    <string name="form_error_messenger_link">Indi ini link sang profile sang sini nga serbisyo.</string>
+    <string name="form_error_messenger_workspace">Isulod ang ngalan sang workspace halin sa address sini (name.slack.com).</string>
+    <string name="form_error_messenger_name">Isulod ang ngalan sang messenger (tubtob 50 ka karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Magsulod sang indi magkubos sa %d ka karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Maggamit sang indi maglapaw sa %d ka karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Maggamit sang indi maglapaw sa %d ka desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Magpili sang indi magkubos sa %d ka opsyon.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Magpili sang indi maglapaw sa %d ka opsyon.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Wala gintakda</string>
+    <string name="form_boolean_yes">Huo</string>
+    <string name="form_boolean_no">Indi</string>
+    <string name="form_action_clear">Panasan</string>
+    <string name="form_time_title">Pilia ang oras</string>
+    <string name="form_currency_title">Kwarta</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Numero sang telepono</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Wala pa sang nabasa</string>
+    <string name="form_scan_read">Basaha halin sa litrato</string>
+    <string name="form_scan_read_again">Basaha liwat</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Litrato</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

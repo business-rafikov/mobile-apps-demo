@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkasan</string>
+    <string name="export_file_created">Geupeugot</string>
+    <string name="export_count">Catatan: %1$d</string>
+    <string name="export_format_xlsx">Lembar kerja (XLSX)</string>
+    <string name="export_format_csv">Tabel sederhana (CSV)</string>
+    <string name="export_format_txt">Teks nyang mudah geubaca (TXT)</string>
+    <string name="export_include_photos">Peutamöng foto</string>
+    <string name="export_include_audio">Peutamöng klip audio</string>
+    <string name="export_state_protected">File geulindông ngon kata sandi.</string>
+    <string name="export_state_unprotected">File hana geulindông. Soe mantong nyang teurimong file jeuet geubaca, cit layanan peusan atawa email.</string>
+    <string name="export_password_label">Kata sandi</string>
+    <string name="export_password_show">Peuleumah kata sandi</string>
+    <string name="export_password_hide">Peusom kata sandi</string>
+    <string name="export_password_generate">Peugöt kata sandi</string>
+    <string name="export_password_too_short">Ngui paleng dit %1$d karakter.</string>
+    <string name="export_password_weak">Kata sandi leumoh</string>
+    <string name="export_password_medium">Kata sandi seudang</string>
+    <string name="export_password_strong">Kata sandi teuga</string>
+    <string name="export_password_guidance">Kirém kata sandi rot jalan nyang la\'én nibak file. Soe nyang teurimong peureulée program nyang jeuet peuhah file ZIP nyang geuenkripsi AES, lagèe 7-Zip, WinRAR atawa Keka.</string>
+    <string name="export_notice_title">Sigohlom geupeuteubiet</string>
+    <string name="export_notice_body">• File teubiet nibak peulindôngan aplikasi nyoe.\n• Droeneuh nyang mat tanggông jaweueb soe nyang teurimong ngon pakriban neukirém.\n• Data pribadi nyang neukirém rot aplikasi peusan atawa email jeuet keunöng hukôm peulindôngan data.</string>
+    <string name="export_notice_hide">Bek peuleumah lom</string>
+    <string name="export_create">Peugöt file</string>
+    <string name="export_phase_preparing">Teungoh geupeusiap…</string>
+    <string name="export_phase_records">Teungoh geutuléh catatan…</string>
+    <string name="export_phase_attachments">Teungoh geutamah foto ngon klip audio…</string>
+    <string name="export_phase_finishing">Teungoh geupeuseuleusoe…</string>
+    <string name="export_failed">File h\'an jeuet geupeugöt. Cuba lom.</string>
+    <string name="export_storage_full">Teumpat h\'an sép. Peusoh paleng dit %1$s ngon cuba lom.</string>
+    <string name="export_ready">File ka siap.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Pinnottu</string>
+    <string name="common_busy">Pravartthikkunnu…</string>
+    <string name="common_busy_still_working">Ippozhum pravartthikkunnu. Ithinu kurachchu samayamedutthekkaam.</string>
+    <string name="common_action_ok">Shari</string>
+    <string name="common_action_cancel">Raddaakkuka</string>
+    <string name="common_search_label">Thirayuka</string>
+    <string name="common_search_nothing_found">Onnum kantetthiyilla</string>
+    <string name="common_action_retry">Veentum shramikkuka</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Puthiyathu cherkkuka</string>
+    <string name="common_action_delete">Illaathaakkuka</string>
+    <string name="common_action_done">Poortthiyaayi</string>
+    <string name="common_action_export">Kayattumathi</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Raddaakkunnu…</string>
+    <string name="common_progress_cancel_title">Ippol nirtthano?</string>
+    <string name="common_progress_cancel_body">Ithuvare cheythathu ozhivaakkum.</string>
+    <string name="common_progress_cancel_confirm">Nirtthuka</string>
+    <string name="common_progress_cancel_keep">Thudaruka</string>
+</resources>

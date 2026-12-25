@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Àwọn nǹkan</string>
+    <string name="home_section_tasks">Àwọn iṣẹ́</string>
+    <string name="home_section_contacts">Àwọn olùbásọ̀rọ̀</string>
+    <string name="home_section_groups">Àwọn ẹgbẹ́</string>
+    <string name="home_section_categories">Àwọn ẹ̀ka</string>
+    <string name="home_section_locations">Àwọn ibi</string>
+    <string name="home_section_settings">Ètò</string>
+    <string name="home_action_new_item">Nǹkan tuntun</string>
+</resources>

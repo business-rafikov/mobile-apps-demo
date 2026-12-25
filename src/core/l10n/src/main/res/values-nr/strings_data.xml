@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Yenza i-backup</string>
+    <string name="data_backup_content">I-backup inawo woke amarekhodi, iinthombe neenqopho zakho, kodwana ingasi amasethingi.</string>
+    <string name="data_operation_running">Omunye umsebenzi usaragela phambili. Lindela bewuphele.</string>
+    <string name="data_restore">Buyisela ku-backup</string>
+    <string name="data_restore_choose">Khetha ifayili le-backup</string>
+    <string name="data_restore_wrong_password">Iphasiwedi ayikalungi</string>
+    <string name="data_restore_not_backup">Ifayileli lonakele namkha akusiyo i-backup ye-app le.</string>
+    <string name="data_restore_newer">I-backup le yenziwe ngeversion etja ye-app. Thoma ngokuvuselela i-app.</string>
+    <string name="data_restore_merge">Ngezelela kudatha ekhona</string>
+    <string name="data_restore_merge_text">Nangabe irekhodi likizo zombili, kubulungwa iversion etjhugululwe kokugcina.</string>
+    <string name="data_restore_replace">Jamiselela idatha ekhona</string>
+    <string name="data_restore_replace_text">Yoke idatha ekhona nje ku-app isulwa kokuthoma.</string>
+    <string name="data_restore_done">I-backup ibuyiselwe.</string>
+    <string name="data_restore_links">Abothintana nabo abangasahlanganiswa nomuntu wefowuni: %1$d</string>
+    <string name="data_retention_keep">Bulunga amarekhodi isikhathi esi</string>
+    <string name="data_retention_forever">Ngokungapheliko</string>
+    <string name="data_retention_custom">Inani lamalanga ozikhethela lona</string>
+    <string name="data_retention_interval">Sula amarekhodi aphelelwe sikhathi</string>
+    <string name="data_interval_daily">Qobe langa</string>
+    <string name="data_interval_weekly">Qobe veke</string>
+    <string name="data_interval_biweekly">Qobe ngemva kweemveke ezi-2</string>
+    <string name="data_interval_monthly">Qobe nyanga (amalanga ama-30)</string>
+    <string name="data_retention_tasks">Sula imisebenzi ephelelwe sikhathi</string>
+    <string name="data_retention_count">Amarekhodi azokusulwa nje: %1$s</string>
+    <string name="data_retention_count_tasks">Imisebenzi ezokusulwa nje: %1$s</string>
+    <string name="data_retention_notice">Eenarheni ezinengi, imithetho yomthelo neye-akhawundingi ifuna bona amarekhodi webhizinisi abulungwe iminyaka eminengi. Kusibopho sakho ukuyilandela.</string>
+    <string name="data_reminder">Isikhumbuzo se-backup</string>
+    <string name="data_reminder_off">Kucinyiwe</string>
+    <string name="data_reminder_text">Sekunesikhathi kungakenziwa i-backup. Nengabe isisetjenziswesi siyalahleka namkha siyonakala, idatha yakho nayo izokulahleka.</string>
+    <string name="data_delete_all">Sula yoke idatha</string>
+    <string name="data_delete_all_text">Yoke idatha namasethingi we-app le kuzokusulwa esisetjenzisweni lesi. Amafayili owabulungileko namkha owathumeleko azokusala.</string>
+    <string name="data_storage_alert">Isibulungelo sesizokuzala: kusele %1$s. Ngalelijubane, singaphela msinyana. Khulula isikhala, namkha wenze i-backup usule amarekhodi amadala namkha unciphise “%2$s”.</string>
+    <string name="data_storage_settings">Amasethingi wesibulungelo</string>
+    <string name="data_settings_open">Amasethingi wedatha</string>
+    <string name="data_storage_close">Vala</string>
+    <string name="data_damaged">Idatha ye-app le yonakele. Akunalitho elisuliweko.</string>
+</resources>

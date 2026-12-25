@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Séddale ak tus</string>
+    <string name="calculation_error_overflow">Nimero bi dafa réy lool</string>
+    <string name="calculation_error_invalid_input">Li ñu dugal baaxul</string>
+    <string name="calculation_verify_results">Saytul njariñ yi bala ngaa leen di jëfandikoo ci wàllu nguur.</string>
+</resources>

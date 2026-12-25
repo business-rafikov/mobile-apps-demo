@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Dog chien</string>
+    <string name="common_busy">Tiyo…</string>
+    <string name="common_busy_still_working">Pod tiyo. Mano nyalo kawo kinde matin.</string>
+    <string name="common_action_ok">Kare</string>
+    <string name="common_action_cancel">Juki</string>
+    <string name="common_search_label">Many</string>
+    <string name="common_search_nothing_found">Onge moyudi</string>
+    <string name="common_action_retry">Tem kendo</string>
+    <string name="common_action_home">Dala</string>
+    <string name="common_action_filter">Yier</string>
+    <string name="common_action_add_new">Med manyien</string>
+    <string name="common_action_delete">Ruch</string>
+    <string name="common_action_done">Otieki</string>
+    <string name="common_action_export">Gol oko</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Juko…</string>
+    <string name="common_progress_cancel_title">Chung\' sani?</string>
+    <string name="common_progress_cancel_body">Gik mosetim nyaka sani ibiro wit.</string>
+    <string name="common_progress_cancel_confirm">Chung\'</string>
+    <string name="common_progress_cancel_keep">Dhi nyime</string>
+</resources>

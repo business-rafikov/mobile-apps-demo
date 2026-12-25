@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Pumbyry papapy ndoikói. Emyatyrõ, térã eiporavo tetã ha enohẽ papapy hetavéva.</string>
+    <string name="form_phone_country_choose">Eiporavo tetã</string>
+    <string name="form_phone_country_title">Papapy tetã</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ojepuru ramóva</string>
+    <string name="form_phone_country_all">Opaite tetã ha tendakuéra</string>
+    <string name="form_error_required">Tekotevẽ</string>
+    <string name="form_error_not_a_number">Emoinge papapy.</string>
+    <string name="form_error_ambiguous_number">Ko papapy nahesakãi. Eipuru %1$s decimal-pe g̃uarã ha ani remoĩ separador de miles.</string>
+    <string name="form_error_format">Formato ndoikói.</string>
+    <string name="form_error_below_min">Michĩvéramo %1$s.</string>
+    <string name="form_error_above_max">Hetavéramo %1$s.</string>
+    <string name="form_error_phone_characters">Eipuru papapy, +, pa\'ũ, guion ha paréntesis añónte.</string>
+    <string name="form_error_email">Emoinge email peichagua: name@example.com.</string>
+    <string name="form_error_no_currency">Ndaiporíi viru oñeiporavóva. Eiporavo Ñembohekópe.</string>
+    <string name="form_error_scan">Ndaikatúi ojepuru ko código. Emoñe\'ẽ jey.</string>
+    <string name="form_error_value">Ndaikatúi ojepuru ko mba\'e. Emoinge jey.</string>
+    <string name="form_error_messenger_no_phone">Ko servicio ndohekái tapichápe pumbyry papapýpe. Emoinge usuario réra.</string>
+    <string name="form_error_messenger_username">Ko usuario réra térã ID ndoikói ko servicio-pe g̃uarã.</string>
+    <string name="form_error_messenger_link">Ko enlace ndaha\'éi ko servicio perfil enlace.</string>
+    <string name="form_error_messenger_workspace">Emoinge workspace réra idirección-gui (réra.slack.com).</string>
+    <string name="form_error_messenger_name">Emoinge mensajería réra (50 carácter peve).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Emoinge michĩvéramo %d carácter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Eipuru hetavéramo %d carácter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Eipuru hetavéramo %d decimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Eiporavo michĩvéramo %d opción.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Eiporavo hetavéramo %d opción.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Noñemoĩri</string>
+    <string name="form_boolean_yes">Héẽ</string>
+    <string name="form_boolean_no">Nahániri</string>
+    <string name="form_action_clear">Mopotĩ</string>
+    <string name="form_time_title">Eiporavo aravo</string>
+    <string name="form_currency_title">Viru</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Pumbyry papapy</string>
+    <string name="form_messenger_kind_username">Usuario réra</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mensajería</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Miembro ID</string>
+    <string name="form_scan_none">Noñemoñe\'ẽi gueteri mba\'eve</string>
+    <string name="form_scan_read">Emoñe\'ẽ ta\'ãngagui</string>
+    <string name="form_scan_read_again">Emoñe\'ẽ jey</string>
+    <string name="form_scan_format">Formato: %1$s</string>
+    <string name="form_photos_label">Ta\'ãnga</string>
+    <string name="form_clips_label">Audio</string>
+</resources>

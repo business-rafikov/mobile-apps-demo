@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Deviceche storage bharale aahe. Thodee jaagaa mokalee karaa aani punhaa prayatn karaa.</string>
+    <string name="errors_save_failed">Jatan karataa aale naahee. Punhaa prayatn karaa.</string>
+    <string name="errors_settings_unreadable">Settings vaachataa yet naaheet. Punhaa prayatn karaa.</string>
+    <string name="errors_settings_reset">Settings kharaab jhaalyaa hotyaa aani reset kelyaa aahet. Tyaa tapaasaa.</string>
+</resources>

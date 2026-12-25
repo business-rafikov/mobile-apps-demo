@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">དངོས་པོ།</string>
+    <string name="home_section_tasks">ལས་འགན།</string>
+    <string name="home_section_contacts">འབྲེལ་བ།</string>
+    <string name="home_section_groups">ཚོ་ཁག</string>
+    <string name="home_section_categories">རིགས་ཁག</string>
+    <string name="home_section_locations">ས་གནས།</string>
+    <string name="home_section_settings">སྒྲིག་འགོད།</string>
+    <string name="home_action_new_item">དངོས་པོ་གསར་པ།</string>
+</resources>

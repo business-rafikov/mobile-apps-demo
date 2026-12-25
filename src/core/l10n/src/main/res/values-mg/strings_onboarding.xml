@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Safidio ny fiteninao</string>
+    <string name="onboarding_continue">Tohizo</string>
+    <string name="onboarding_adult_title">Feno 18 taona na mihoatra ve ianao?</string>
+    <string name="onboarding_adult_body">Ho an\'ny olon-dehibe ihany ity rindranasa ity. Azafady, hamafiso fa feno 18 taona na mihoatra ianao.</string>
+    <string name="onboarding_adult_yes">Eny, 18 taona na mihoatra aho</string>
+    <string name="onboarding_adult_no">Tsia</string>
+    <string name="onboarding_not_adult_title">Olon-dehibe ihany</string>
+    <string name="onboarding_not_adult_body">Tsy maintsy feno 18 taona na mihoatra ianao vao afaka mampiasa ity rindranasa ity.</string>
+    <string name="onboarding_close_app">Hidio ny rindranasa</string>
+    <string name="onboarding_terms_title">Fepetra sy fiainana manokana</string>
+    <string name="onboarding_terms_body">Azafady, sokafy sy vakio ny antontan-taratasy tsirairay etsy ambany. Amin\'ny fanindriana Ekeo dia manaiky ny Fepetra fampiasana ianao ary manamafy fa namaky ny Politikan\'ny fiainana manokana.</string>
+    <string name="onboarding_terms_updated_title">Fepetra nohavaozina</string>
+    <string name="onboarding_terms_updated_body">Niova ny antontan-taratasy ara-dalàna. Azafady, sokafy sy vakio ny antontan-taratasy tsirairay etsy ambany, avy eo tsindrio Ekeo mba hanohizana ny fampiasana ny rindranasa.</string>
+    <string name="onboarding_terms_opened">Voasokatra</string>
+    <string name="onboarding_terms_not_opened">Mbola tsy voasokatra</string>
+    <string name="onboarding_terms_open_hint">Sokafy ny antontan-taratasy tsirairay mba hampandehanana ny Ekeo.</string>
+    <string name="onboarding_terms_accept">Ekeo</string>
+    <string name="onboarding_encryption_title">Ny angon-drakitrao sy ny fanafenana</string>
+    <string name="onboarding_encryption_body">Raha tsy ovaina dia voatahiry tsy misy fanafenana amin\'ity fitaovana ity ny angon-drakitrao. Raha mila fanafenana ianao dia alefaso alohan\'ny hampidiranao angon-drakitra saro-pady: ny angon-drakitra efa voatahiry tsy misy fanafenana dia tsy azo fafana amin\'ny fomba azo antoka amin\'ny fitahirizan\'ny fitaovana any aoriana.</string>
+    <string name="onboarding_encryption_turn_on">Alefaso ny fanafenana</string>
+    <string name="onboarding_encryption_not_now">Tsy izao</string>
+    <string name="onboarding_region_title">Firenena sy vola</string>
+    <string name="onboarding_region_body">Ny firenenao no mamaritra ny fomba fisehon\'ny isa, ny daty ary ny laharan-telefaonina. Ny vola dia ampiasaina amin\'ny sandam-bola rehetra ao amin\'ny app.</string>
+    <string name="onboarding_region_country_label">Firenena na faritra</string>
+    <string name="onboarding_region_currency_choose">Hisafidy vola</string>
+</resources>

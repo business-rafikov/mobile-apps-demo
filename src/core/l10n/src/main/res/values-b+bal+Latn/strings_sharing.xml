@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Geshter…</string>
+    <string name="sharing_target_save">Device a save bikanit</string>
+    <string name="sharing_subject">%1$s – data dar kanag, %2$s</string>
+    <string name="sharing_body">Hawaaren file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">E file mazan int (%1$s). Baazen email service cha 20 MB mazanteren attachment na zorant.</string>
+    <string name="sharing_app_missing">E app pach na boot. Degare gechen bikanit.</string>
+    <string name="sharing_file_expired">File noon nest. Padha jor bikanit.</string>
+    <string name="sharing_saved">File save boot</string>
+    <string name="sharing_save_failed">File save na boot. Padha jahd bikanit.</string>
+    <string name="sharing_history_title">Export o share kutagen filan</string>
+    <string name="sharing_history_empty">Angat hich file nest</string>
+    <string name="sharing_history_note">E list pesh na daarit ke file rastag ya na.</string>
+    <string name="sharing_history_other_app">Dega app</string>
+    <string name="sharing_history_encrypted">Encrypt kutagen</string>
+</resources>

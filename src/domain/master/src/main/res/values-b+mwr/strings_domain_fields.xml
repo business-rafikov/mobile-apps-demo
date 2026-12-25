@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">सिरैनांव</string>
+    <string name="domain_fields_description_label">बिगत</string>
+    <string name="domain_fields_rate_label">दर</string>
+    <string name="domain_fields_enabled_label">चालू</string>
+    <string name="domain_fields_phone_label">फोन</string>
+    <string name="domain_fields_photos_label">फोटूवां</string>
+    <string name="domain_fields_voice_notes_label">आवाज नोट</string>
+    <string name="domain_fields_reference_qr_label">संदर्भ QR</string>
+    <string name="domain_fields_barcode_label">barcode</string>
+</resources>

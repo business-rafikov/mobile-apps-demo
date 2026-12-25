@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR पढ़ब</string>
+    <string name="capture_qr_tips_body">QR इहै डिवाइस पै तोहरी फोटो से पढ़ा जात है। बढ़िया नतीजा के लिए:\n• बस एक्कै QR कै फोटो खींचौ। अगर फोटो मा कई अलग-अलग QR देखात हैं, तौ कउनौ नाहीं पढ़ा जाई।\n• पूरा QR फोटो मा रखौ, ओकरे चारिउ ओर कै उजियार किनारा समेत।\n• देखि लेव कि QR साफ होय, रोसनी ठीक होय, बहुत छोट न होय अउर सामने से खींचा गा होय।\n• चमक, सिलवट अउर टेढ़ी सतह से बचौ।\nकुछ QR नाहीं पढ़े जाइ सकत हैं: टूटे या बहुत सजावटी (बड़े लोगो, कम कंट्रास्ट), छोट किसिम जइसे Micro QR अउर आयताकार QR, कई जुड़े code मा बँटे QR, अउर दूसर किसिम कै barcode।</string>
+    <string name="capture_barcode_tips_title">barcode पढ़ब</string>
+    <string name="capture_barcode_tips_body">barcode इहै डिवाइस पै तोहरी फोटो से पढ़ा जात है। बढ़िया नतीजा के लिए:\n• बस एक्कै barcode कै फोटो खींचौ। अगर फोटो मा कई अलग-अलग barcode देखात हैं, तौ कउनौ नाहीं पढ़ा जाई।\n• पूरा barcode फोटो मा रखौ, दुइनौ छोर कै उजियार किनारा समेत।\n• कैमरा सीधा पकड़ौ अउर एतना नगीचे रखौ कि लाइनैं फोटो कै चौड़ाई कै जादा हिस्सा भरि लें, अउर देखि लेव कि उ साफ होंय।\n• चमक अउर टेढ़ी सतह से बचौ।\nकुछ barcode नाहीं पढ़े जाइ सकत हैं: टूटे, कटे या बहुत छोट, एक के ऊपर एक रखे barcode, अउर 2D code जइसे QR।</string>
+    <string name="capture_action_save">सहेजौ</string>
+    <string name="capture_saved">रिकॉर्ड सहेजि गा</string>
+    <string name="capture_save_failed">रिकॉर्ड नाहीं सहेजा जाइ सका। फिर से कोसिस करौ।</string>
+    <string name="capture_unsaved_title">भरी चीजैं हटाई जांय?</string>
+    <string name="capture_unsaved_body">इ रिकॉर्ड अबहीं सहेजा नाहीं गा। अगर अबहीं चला जाबौ, तौ तोहार भरी चीजैं खतम होइ जइहैं।</string>
+    <string name="capture_unsaved_discard">हटावौ</string>
+    <string name="capture_unsaved_keep">बदलाव जारी रखौ</string>
+    <string name="capture_draft_resume_text">तोहरे लगे %1$s कै एक बिना सहेजा रिकॉर्ड है।</string>
+    <string name="capture_draft_resume_changes_text">तोहरे लगे %1$s कै बिना सहेजे बदलाव हैं।</string>
+    <string name="capture_draft_resume">जारी रखौ</string>
+    <string name="capture_draft_discard">एका हटावौ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d मा से %1$d फोटो</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">कम से कम %d फोटो जोड़ौ।</item>
+    </plurals>
+    <string name="capture_photo_take">फोटो खींचौ</string>
+    <string name="capture_photo_choose">फोटो चुनौ</string>
+    <string name="capture_photo_description">फोटो %1$d</string>
+    <string name="capture_attachment_earlier">पहिले</string>
+    <string name="capture_attachment_later">बाद मा</string>
+    <string name="capture_attachment_remove">हटावौ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d मा से %1$d ऑडियो क्लिप</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">कम से कम %d ऑडियो क्लिप जोड़ौ।</item>
+    </plurals>
+    <string name="capture_audio_max_duration">हर क्लिप %1$s तक</string>
+    <string name="capture_audio_clip">क्लिप %1$d, %2$s</string>
+    <string name="capture_audio_play">चलावौ</string>
+    <string name="capture_audio_stop_playback">रोकौ</string>
+    <string name="capture_audio_record">रिकॉर्ड करौ</string>
+    <string name="capture_audio_choose">ऑडियो फाइल चुनौ</string>
+    <string name="capture_audio_recording">रिकॉर्डिंग %1$s</string>
+    <string name="capture_audio_stop_recording">रोकौ</string>
+    <string name="capture_media_processing">प्रोसेस होत है…</string>
+    <string name="capture_microphone_title">माइक्रोफोन</string>
+    <string name="capture_microphone_explanation">ऑडियो क्लिप रिकॉर्ड करै के लिए इ ऐप का माइक्रोफोन कै पहुँच चाही। इ बस तबहीं रिकॉर्ड करत है जब तू क्लिप रिकॉर्ड करत हौ, अउर क्लिप इहै डिवाइस पै रखत है।</string>
+    <string name="capture_microphone_continue">आगे बढ़ौ</string>
+    <string name="capture_microphone_off">इ ऐप के लिए माइक्रोफोन कै पहुँच बंद है, एह से इ रिकॉर्ड नाहीं कइ सकत। तू ऐप सेटिंग मा एका चालू कइ सकत हौ, या ऑडियो फाइल जोड़ि सकत हौ।</string>
+    <string name="capture_microphone_settings">सेटिंग खोलौ</string>
+    <string name="capture_scan_take_picture">फोटो खींचौ</string>
+    <string name="capture_scan_choose_picture">फोटो चुनौ</string>
+    <string name="capture_scan_not_found">फोटो मा कउनौ code नाहीं मिला। सलाह देखौ अउर फिर से कोसिस करौ।</string>
+    <string name="capture_scan_several">फोटो मा कई code हैं। बस एक्कै code कै फोटो खींचौ।</string>
+    <string name="capture_scan_unreadable">इ फोटो नाहीं पढ़ी जाइ सकत।</string>
+    <string name="capture_photo_limit">रिकॉर्ड मा पहिले से सबसे जादा मंजूर फोटो हैं।</string>
+    <string name="capture_photo_unreadable">इ फोटो काम मा नाहीं आइ सकत।</string>
+    <string name="capture_audio_limit">रिकॉर्ड मा पहिले से सबसे जादा मंजूर ऑडियो क्लिप हैं।</string>
+    <string name="capture_audio_too_long">इ ऑडियो क्लिप बहुत लंबी है।</string>
+    <string name="capture_audio_unreadable">इ ऑडियो फाइल काम मा नाहीं आइ सकत।</string>
+    <string name="capture_audio_recording_failed">रिकॉर्डिंग सुरू नाहीं होइ पाई। फिर से कोसिस करौ।</string>
+    <string name="capture_audio_playback_failed">इ ऑडियो क्लिप नाहीं चलि सकत।</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">फॉर्मेट</string>
+    <string name="export_file_summary">सारांश</string>
+    <string name="export_file_created">बनावा गवा</string>
+    <string name="export_count">रिकॉर्ड: %1$d</string>
+    <string name="export_format_xlsx">स्प्रेडशीट (XLSX)</string>
+    <string name="export_format_csv">सादी तालिका (CSV)</string>
+    <string name="export_format_txt">पढ़ै लायक पाठ (TXT)</string>
+    <string name="export_include_photos">फोटो जोड़ौ</string>
+    <string name="export_include_audio">ऑडियो क्लिप जोड़ौ</string>
+    <string name="export_state_protected">फाइल पासवर्ड से सुरक्षित रही।</string>
+    <string name="export_state_unprotected">फाइल सुरक्षित न रही। जेका फाइल मिली ऊ ओका पढ़ि सकत है, मैसेज या ईमेल सेवा भी।</string>
+    <string name="export_password_label">पासवर्ड</string>
+    <string name="export_password_show">पासवर्ड देखावौ</string>
+    <string name="export_password_hide">पासवर्ड छिपावौ</string>
+    <string name="export_password_generate">पासवर्ड बनावौ</string>
+    <string name="export_password_too_short">कम से कम %1$d अच्छर रखौ।</string>
+    <string name="export_password_weak">कमजोर पासवर्ड</string>
+    <string name="export_password_medium">मझोला पासवर्ड</string>
+    <string name="export_password_strong">मजबूत पासवर्ड</string>
+    <string name="export_password_guidance">पासवर्ड फाइल से अलग रस्ता से भेजौ। पावै वाले का AES से एन्क्रिप्ट ZIP फाइल खोलै वाला प्रोग्राम चाही, जइसे 7-Zip, WinRAR या Keka।</string>
+    <string name="export_notice_title">निर्यात से पहिले</string>
+    <string name="export_notice_body">• फाइल इ ऐप की सुरक्षा से बाहर चली जात है।\n• इ केका मिलत है अउर आप कइसे भेजत हौ, एकर जिम्मेदारी आप की है।\n• मैसेंजर या ईमेल से भेजे निजी डेटा पै डेटा सुरक्षा कानून लागू होइ सकत है।</string>
+    <string name="export_notice_hide">फिर न देखावौ</string>
+    <string name="export_create">फाइल बनावौ</string>
+    <string name="export_phase_preparing">तैयारी होत अहै…</string>
+    <string name="export_phase_records">रिकॉर्ड लिखे जात अहैं…</string>
+    <string name="export_phase_attachments">फोटो अउर ऑडियो क्लिप जुड़त अहैं…</string>
+    <string name="export_phase_finishing">पूरा होत अहै…</string>
+    <string name="export_failed">फाइल नाहीं बनि पाई। फिर से कोसिस करौ।</string>
+    <string name="export_storage_full">जगह कम है। कम से कम %1$s खाली करौ अउर फिर से कोसिस करौ।</string>
+    <string name="export_ready">फाइल तैयार है।</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nǔ wiwlán ɖě ko ɖè ǎ</string>
+    <string name="records_empty_body_add">Nǔ wiwlán e a sɔ́ dó lɛ é na jɛ wě fí.</string>
+    <string name="records_load_failed">È sixu hɛn nǔ wiwlán lɛ wá ǎ.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tito: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Ðěbǔ</string>
+    <string name="records_no_match">Nǔ wiwlán ɖě ɖ\'ayi ɖó nǔ e a ba é alǒ filtri towe lɛ jí ǎ.</string>
+    <string name="records_clear_search_and_filters">Sú nǔbaba kpo filtri kpo</string>
+    <string name="records_delete_title">A ná sú nǔ wiwlán élɔ́ à?</string>
+    <string name="records_delete_body">È ná sú foto tɔn lɛ, gbe tɔn lɛ, kán tɔn lɛ kpo nǔ ɖiɖɔ̀ e è ma hɛn ǎ lɛ kpo. È sixu lɛ́ kɔ ɖò enɛ jí ǎ.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Gbe: %1$d</string>
+    <string name="records_delete_many_title">A ná sú nǔ wiwlán e a sɔ́ lɛ à?</string>
+    <string name="records_delete_many_body">È ná sú foto yetɔn lɛ, gbe yetɔn lɛ, kán yetɔn lɛ kpo nǔ ɖiɖɔ̀ e è ma hɛn ǎ lɛ kpo. È sixu lɛ́ kɔ ɖò enɛ jí ǎ.</string>
+    <string name="records_selected_count">A sɔ́: %1$d</string>
+    <string name="records_select_all">Sɔ́ bǐ</string>
+    <string name="records_delete_failed">Sisú ma yí ǎ. Lɛ́ vɔ́ tetɛ́n.</string>
+    <string name="records_missing">Nǔ wiwlán élɔ́ ɖè ǎ sɔ́.</string>
+    <string name="records_item_none">Nǔ wiwlán ɖě ǎ</string>
+    <string name="records_item_choose">Sɔ́ nǔ wiwlán lɛ</string>
+    <string name="records_filter_more">Filtre ɖevo lɛ</string>
+    <string name="records_filter_form_body">É nɔ xlɛ́ nǔ wiwlán e sɔgbe xá nǔ ɖokpo ɖò gbɛ̌ta e a zán lɛ ɖokpo ɖokpo mɛ é. Akpáxwé ɖokpo nɔ bɛ́ akpáxwé kpɛví tɔn lɛ.</string>
+    <string name="records_filter_task_types">Azɔ̌ alɔkpa lɛ</string>
+    <string name="records_filter_apply">Xlɛ́ nǔ wiwlán lɛ</string>
+</resources>

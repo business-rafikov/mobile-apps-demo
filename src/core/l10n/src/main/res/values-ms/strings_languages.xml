@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Bahasa Melayu</string>
+    <string name="languages_group_africa_european">Afrika – bahasa Eropah</string>
+    <string name="languages_group_europe">Eropah</string>
+    <string name="languages_group_africa_indigenous">Afrika – bahasa peribumi</string>
+    <string name="languages_group_central_asia">Asia Tengah</string>
+    <string name="languages_group_east_asia">Asia Timur</string>
+    <string name="languages_group_south_asia">India, Pakistan dan negara jiran</string>
+    <string name="languages_group_latin_america">Amerika Latin</string>
+    <string name="languages_group_middle_east">Timur Tengah</string>
+    <string name="languages_group_southeast_asia">Asia Tenggara</string>
+    <string name="languages_country_section">Bahasa di %1$s</string>
+    <string name="languages_country_section_unknown">Bahasa yang dicadangkan</string>
+</resources>

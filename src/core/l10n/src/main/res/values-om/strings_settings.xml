@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Waliigala</string>
+    <string name="settings_section_data">Deetaa</string>
+    <string name="settings_language">Afaan appii</string>
+    <string name="settings_system_default">Durtii sirnaa</string>
+    <string name="settings_region">Bifa naannoo</string>
+    <string name="settings_theme">Bifa</string>
+    <string name="settings_theme_light">Ifaa</string>
+    <string name="settings_theme_dark">Dukkana</string>
+    <string name="settings_currency_change">Maallaqni duraan galfame lakkoofsuma sanaan hafa, maallaqa haaraan qofa agarsiifama.</string>
+    <string name="settings_icon_style">Akkaataa aayikoonii</string>
+    <string name="settings_icon_multicolored">Halluu hedduu</string>
+    <string name="settings_icon_black_white">Gurraachaa fi adii</string>
+    <string name="settings_export_format">Bifa durtii</string>
+    <string name="settings_export_delimiter">Addaan baasaa CSV</string>
+    <string name="settings_delimiter_region">Akka naannootti</string>
+    <string name="settings_delimiter_comma">Qooduu (,)</string>
+    <string name="settings_delimiter_semicolon">Tuqqooduu (;)</string>
+    <string name="settings_delimiter_tab">Taabii</string>
+    <string name="settings_export_language">Afaan erguu</string>
+    <string name="settings_same_as_app">Akkuma appii</string>
+    <string name="settings_export_region">Bifa naannoo erguu</string>
+    <string name="settings_export_machine">Kompiitaraaf (ISO)</string>
+    <string name="settings_export_value_keys">Koodii gatii dabali</string>
+    <string name="settings_export_recipient">Fudhataa imeelii durtii</string>
+    <string name="settings_export_subject">Mata duree imeelii</string>
+    <string name="settings_export_notice">Erguu dura beeksisa iccitii agarsiisi</string>
+    <string name="settings_search_accents">Barbaachi mallattoo sagalee hin ilaalu</string>
+</resources>

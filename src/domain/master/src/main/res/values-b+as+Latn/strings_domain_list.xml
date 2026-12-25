@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Natunabor aagat</string>
+    <string name="domain_list_sort_oldest">Puranibor aagat</string>
+    <string name="domain_list_sort_title">Xironaam a–au</string>
+</resources>

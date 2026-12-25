@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Bamanankan</string>
+    <string name="languages_group_africa_european">Afiriki – Erɔpu kanw</string>
+    <string name="languages_group_europe">Erɔpu</string>
+    <string name="languages_group_africa_indigenous">Afiriki – jamana kanw</string>
+    <string name="languages_group_central_asia">Azi cɛmancɛ</string>
+    <string name="languages_group_east_asia">Azi kɔrɔn</string>
+    <string name="languages_group_south_asia">Endi, Pakisitan ani u sigiɲɔgɔnw</string>
+    <string name="languages_group_latin_america">Ameriki latin</string>
+    <string name="languages_group_middle_east">Kɔrɔn cɛmancɛ</string>
+    <string name="languages_group_southeast_asia">Azi worodugu-kɔrɔn</string>
+    <string name="languages_country_section">%1$s kanw</string>
+    <string name="languages_country_section_unknown">Kan minnu ladilenna</string>
+</resources>

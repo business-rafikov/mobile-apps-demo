@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Kuusaan meeshaa guuteera. Bakka muraasa duwwaa godhaatii irra deebi\'aa yaalaa.</string>
+    <string name="errors_save_failed">Olkaa\'uun hin milkoofne. Irra deebi\'aa yaalaa.</string>
+    <string name="errors_settings_unreadable">Qindaa\'inni dubbifamuu hin danda\'u. Irra deebi\'aa yaalaa.</string>
+    <string name="errors_settings_reset">Qindaa\'inni miidhamee ture, deebi\'ee qindaa\'eera. Ilaalaa.</string>
+</resources>

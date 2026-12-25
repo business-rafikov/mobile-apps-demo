@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Boŋ maa</string>
+    <string name="domain_fields_description_label">Feeriyan</string>
+    <string name="domain_fields_rate_label">Zangu ra</string>
+    <string name="domain_fields_enabled_label">I n\'a fiti</string>
+    <string name="domain_fields_phone_label">Telefon</string>
+    <string name="domain_fields_photos_label">Biyey</string>
+    <string name="domain_fields_voice_notes_label">Jinde hantumey</string>
+    <string name="domain_fields_reference_qr_label">QR cebeyan</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

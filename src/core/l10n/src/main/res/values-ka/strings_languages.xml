@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ქართული</string>
+    <string name="languages_group_africa_european">აფრიკა – ევროპული ენები</string>
+    <string name="languages_group_europe">ევროპა</string>
+    <string name="languages_group_africa_indigenous">აფრიკა – ადგილობრივი ენები</string>
+    <string name="languages_group_central_asia">ცენტრალური აზია</string>
+    <string name="languages_group_east_asia">აღმოსავლეთ აზია</string>
+    <string name="languages_group_south_asia">ინდოეთი, პაკისტანი და მეზობელი ქვეყნები</string>
+    <string name="languages_group_latin_america">ლათინური ამერიკა</string>
+    <string name="languages_group_middle_east">ახლო აღმოსავლეთი</string>
+    <string name="languages_group_southeast_asia">სამხრეთ-აღმოსავლეთ აზია</string>
+    <string name="languages_country_section">ენები: %1$s</string>
+    <string name="languages_country_section_unknown">შემოთავაზებული ენები</string>
+</resources>

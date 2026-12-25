@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">अजून सुवाती नात</string>
+    <string name="locations_no_match">तुमच्या फिल्टराक जुळपी सुवात ना.</string>
+    <string name="locations_new_title">नवी सुवात</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक मेळयात</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">रेखांश</string>
+    <string name="locations_accuracy">अचूकताय</string>
+    <string name="locations_accuracy_meters">अचूकताय (m)</string>
+    <string name="locations_measured">मेजपाचो वेळ</string>
+    <string name="locations_coordinates_explanation">ॲप ह्या उपकरणाची सुवात 30 सेकंदां मेरेन वाचता आनी सगळ्यांत अचूक निकाल सांबाळटा.</string>
+    <string name="locations_precise">अचूक</string>
+    <string name="locations_approximate">अदमासान</string>
+    <string name="locations_failed">सुवात कळूंक पावली ना.</string>
+    <string name="locations_off">ह्या उपकरणाचेर लोकेशन बंद आसा.</string>
+    <string name="locations_permission_off">ॲप ह्या उपकरणाचें लोकेशन वापरूंक शकना. तुमी सेटिंगांत परवानगी दिवंक शकतात.</string>
+    <string name="locations_item_choose">सुवाती वेंचात</string>
+</resources>

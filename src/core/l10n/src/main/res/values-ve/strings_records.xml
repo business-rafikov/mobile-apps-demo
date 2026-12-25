@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">A hu athu vha na rekhodo</string>
+    <string name="records_empty_body_add">Rekhodo dzine na dzi engedza dzi ḓo bvelela fhano.</string>
+    <string name="records_load_failed">Rekhodo a dzo ngo hwalea.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Dzudzanya: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Naho ndi ifhio</string>
+    <string name="records_no_match">A hu na rekhodo i tshimbilelanaho na tsedzuluso kana zwisengulusi zwaṋu.</string>
+    <string name="records_clear_search_and_filters">Bvisani tsedzuluso na zwisengulusi</string>
+    <string name="records_delete_title">U phumula rekhodo iyi?</string>
+    <string name="records_delete_body">Zwifanyiso zwayo, zwipiḓa zwa mubvumo, vhukwamani na tshanduko dzi sa athu vhulungwa zwi ḓo phumulwa naho. Izwi a zwi vhuyiswi.</string>
+    <string name="records_delete_photos">Zwifanyiso: %1$d</string>
+    <string name="records_delete_clips">Zwipiḓa zwa mubvumo: %1$d</string>
+    <string name="records_delete_many_title">U phumula rekhodo dzo nangwaho?</string>
+    <string name="records_delete_many_body">Zwifanyiso zwadzo, zwipiḓa zwa mubvumo, vhukwamani na tshanduko dzi sa athu vhulungwa zwi ḓo phumulwa naho. Izwi a zwi vhuyiswi.</string>
+    <string name="records_selected_count">Dzo nangwaho: %1$d</string>
+    <string name="records_select_all">Nangani dzoṱhe</string>
+    <string name="records_delete_failed">U phumula a ho ngo bvelela. Lingedzani hafhu.</string>
+    <string name="records_missing">Rekhodo iyi a i tsha vha hone.</string>
+    <string name="records_item_none">A hu na rekhodo</string>
+    <string name="records_item_choose">Nangani rekhodo</string>
+    <string name="records_filter_more">Dziṅwe filithara</string>
+    <string name="records_filter_form_body">I sumbedza rekhodo dzine dza elana na khetho nthihi naho i ifhio kha tshigwada tshiṅwe na tshiṅwe tshine na tshi shumisa. Khethekanyo i katela zwipiḓa zwayo zwiṱuku.</string>
+    <string name="records_filter_task_types">Tshaka dza mishumo</string>
+    <string name="records_filter_apply">Sumbedzani rekhodo</string>
+</resources>

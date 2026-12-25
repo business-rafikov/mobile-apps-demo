@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Waɗ danndaal</string>
+    <string name="data_backup_content">Danndaal ngal ina jogii binndanɗe, nate e hitooji maa fof, kono wonaa teelte.</string>
+    <string name="data_operation_running">Golle goɗɗe ina ndoga tawo. Fad haa ngasa.</string>
+    <string name="data_restore">Ruttin immorde e danndal</string>
+    <string name="data_restore_choose">Suɓo fiilde danndaal</string>
+    <string name="data_restore_wrong_password">Finnde ndee feewaani</string>
+    <string name="data_restore_not_backup">Ndee fiilde ina bonnaa walla wonaa danndaal ngal ndee app.</string>
+    <string name="data_restore_newer">Ngal danndaal waɗaa ko e yamre hesere nde app. Hesɗitin app oo tawo.</string>
+    <string name="data_restore_merge">Ɓeydu e keɓe gonɗe</string>
+    <string name="data_restore_merge_text">So winndannde ina e ɗiɗi fof, yamre wayliraande sakket ndee mooftetee.</string>
+    <string name="data_restore_replace">Lomtin keɓe gonɗe</string>
+    <string name="data_restore_replace_text">Keɓe fof gonɗe e app oo jooni momtete tawo.</string>
+    <string name="data_restore_done">Danndaal ngal ruttinaama.</string>
+    <string name="data_restore_links">Jokkondire ɗe ceŋaaki e jokkondire telefon kadi: %1$d</string>
+    <string name="data_retention_keep">Mooftu binndanɗe haa</string>
+    <string name="data_retention_forever">Haa abada</string>
+    <string name="data_retention_custom">Limoore balɗe nde cuɓi-ɗaa</string>
+    <string name="data_retention_interval">Momtu binndanɗe ɗe happu mum en timmi</string>
+    <string name="data_interval_daily">Ñalnde kala</string>
+    <string name="data_interval_weekly">Yontere kala</string>
+    <string name="data_interval_biweekly">Yonteeji 2 kala</string>
+    <string name="data_interval_monthly">Lewru kala (balɗe 30)</string>
+    <string name="data_retention_tasks">Momtu golle ɗe happu mum en timmi</string>
+    <string name="data_retention_count">Binndanɗe momteteeɗe jooni: %1$s</string>
+    <string name="data_retention_count_tasks">Golle momteteeɗe jooni: %1$s</string>
+    <string name="data_retention_notice">E nder leyɗeele keewɗe, laawɗi lempo e hiisa ina naamndii mooftude binndanɗe njulaagu duuɓi keewɗi. Aan woni jooɗaniiɗo ɗum rewde heen.</string>
+    <string name="data_reminder">Siftinorde danndaal</string>
+    <string name="data_reminder_off">Ñifii</string>
+    <string name="data_reminder_text">Ɓooyii danndaal waɗaaka. So kaɓirgal ngal majjii walla bonii, keɓe maa ne majjat.</string>
+    <string name="data_delete_all">Momtu keɓe fof</string>
+    <string name="data_delete_all_text">Keɓe e teelte app oo fof momtete e kaɓirgal ngal. Fiilde ɗe mooftu-ɗaa walla neldu-ɗaa keddoto.</string>
+    <string name="data_storage_alert">Nokku ina ɓadii heewde: %1$s heddii. So ina yaha nii, ina waawi gasde ko neeɓaani. Rewnu nokku, walla waɗ danndal momtaa binndanɗe kiiɗɗe walla ustu “%2$s”.</string>
+    <string name="data_storage_settings">Teelte nokku</string>
+    <string name="data_settings_open">Teelte keɓe</string>
+    <string name="data_storage_close">Uddu</string>
+    <string name="data_damaged">Keɓe app oo bonii. Hay huunde momtaaka.</string>
+</resources>

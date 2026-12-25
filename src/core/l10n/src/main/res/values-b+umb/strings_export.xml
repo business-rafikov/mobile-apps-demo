@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ovituwa</string>
+    <string name="export_file_summary">Ulandu utito</string>
+    <string name="export_file_created">Via pangiwa</string>
+    <string name="export_count">Ovisonehua: %1$d</string>
+    <string name="export_format_xlsx">Emela lioku tenda (XLSX)</string>
+    <string name="export_format_csv">Otabela ya leluka (CSV)</string>
+    <string name="export_format_txt">Ovisonehua vioku tanga (TXT)</string>
+    <string name="export_include_photos">Kapamo olofoto</string>
+    <string name="export_include_audio">Kapamo olondaka via kuatiwa</string>
+    <string name="export_state_protected">Ovialikivu vi ka teyuiwa lo password.</string>
+    <string name="export_state_unprotected">Ovialikivu ka vi ka teyuiwa. Omunu wosi o tambula alikivu o pondola oku yi tanga, kuenda upange wolondaka ale o email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Lekisa password</string>
+    <string name="export_password_hide">Salamisa password</string>
+    <string name="export_password_generate">Panga password</string>
+    <string name="export_password_too_short">Tiamisila ovindimbu %1$d ale okupitahala.</string>
+    <string name="export_password_weak">Password ka ya pamele</string>
+    <string name="export_password_medium">Password yo pokati</string>
+    <string name="export_password_strong">Password ya pama</string>
+    <string name="export_password_guidance">Tuma password vonjila yikuavo, ka yi kale yo alikivu. U o tambula o yongola oprograma yi yikula ovialikivu vio ZIP via yikiwa lo AES, ndeci 7-Zip, WinRAR ale Keka.</string>
+    <string name="export_notice_title">Osimbu ka wa tundisile</string>
+    <string name="export_notice_body">• Alikivu yi tunda veteyuilo lio aplikasau eyi.\n• Ove o kuete ocikele ca u o yi tambula kuenda ndomo o yi tuma.\n• Olondaka viomunu via tumiwa lo mensajeru ale o email vi pondola oku kala vemehi liocihandeleko ceteyuilo liolondaka.</string>
+    <string name="export_notice_hide">Ku ka lekise vali</string>
+    <string name="export_create">Panga alikivu</string>
+    <string name="export_phase_preparing">Oku lipongiya…</string>
+    <string name="export_phase_records">Oku soneha ovisonehua…</string>
+    <string name="export_phase_attachments">Oku vokiyako olofoto lolondaka…</string>
+    <string name="export_phase_finishing">Oku malusula…</string>
+    <string name="export_failed">Alikivu ka ya pangiwile. Eca vali.</string>
+    <string name="export_storage_full">Ocitumba ka ca tẽlele. Tundisa %1$s ale okupitahala kuenda eca vali.</string>
+    <string name="export_ready">Alikivu ya pongiyiwa.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

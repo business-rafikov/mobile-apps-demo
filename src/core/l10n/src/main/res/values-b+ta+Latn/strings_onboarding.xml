@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Ungal mozhiyaidh thervuseyyungal</string>
+    <string name="onboarding_continue">Thodar</string>
+    <string name="onboarding_adult_title">Ungal vayadhu 18 alladhu adharku melaa?</string>
+    <string name="onboarding_adult_body">Indha app periyavargalukku mattume. Ungal vayadhu 18 alladhu adharku mel enpadhai urudhippadutthungal.</string>
+    <string name="onboarding_adult_yes">Aam, enakku 18+ vayadhu</string>
+    <string name="onboarding_adult_no">Illai</string>
+    <string name="onboarding_not_adult_title">Periyavargalukku mattum</string>
+    <string name="onboarding_not_adult_body">Indha appaip payanpaduttha ungal vayadhu 18 alladhu adharku mel irukka vendum.</string>
+    <string name="onboarding_close_app">Appai moodu</string>
+    <string name="onboarding_terms_title">Vidhimuraigalum thaniyurimaiyum</string>
+    <string name="onboarding_terms_body">Keezhe ulla ovvoru aavanatthaiyum thirandhu padiyungal. Erkiren enpadhaidh thattuvadhan moolam payanpaattu vidhimuraigalai erkireergal, thaniyurimaig kolgaiyaip paditthadhai urudhippadutthugireergal.</string>
+    <string name="onboarding_terms_updated_title">Pudhuppikkappatta vidhimuraigal</string>
+    <string name="onboarding_terms_updated_body">Engal satta aavanangal maariyullana. Keezhe ulla ovvoru aavanatthaiyum thirandhu padiyungal, piragu appaidh thodarndhu payanpaduttha erkiren enpadhaidh thattungal.</string>
+    <string name="onboarding_terms_opened">Thirakkappattadhu</string>
+    <string name="onboarding_terms_not_opened">Innum thirakkappadavillai</string>
+    <string name="onboarding_terms_open_hint">Erkiren iyanga ovvoru aavanatthaiyum thirangal.</string>
+    <string name="onboarding_terms_accept">Erkiren</string>
+    <string name="onboarding_encryption_title">Ungal tharavum encryptionum</string>
+    <string name="onboarding_encryption_body">Iyalpaaga ungal tharavu indhas saadhanatthil encryption illaamal semikkappadugiradhu. Ungalukku encryption vendumenil, unardhiran mikka tharavai ullidum mun adhai iyakkungal: Orumurai encryption illaamal semikkappatta tharavai pinnar saadhanas semippagatthilirundhu nambagamaaga azhikka mudiyaadhu.</string>
+    <string name="onboarding_encryption_turn_on">Encryptioni iyakku</string>
+    <string name="onboarding_encryption_not_now">Ippodhu vendaam</string>
+    <string name="onboarding_region_title">Naadum naanayamum</string>
+    <string name="onboarding_region_body">Engal, thedhigal, tholaipesi engal eppadik kaattappadum enbadhai ungal naadu theermaanikkiradhu. Seyaliyil ulla ella thogaigalukkum indha naanayam payanpadum.</string>
+    <string name="onboarding_region_country_label">Naadu alladhu pagudhi</string>
+    <string name="onboarding_region_currency_choose">Naanayathaidh thervusey</string>
+</resources>

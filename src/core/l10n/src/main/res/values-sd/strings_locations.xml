@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">اڃا ڪا جاءِ ناهي</string>
+    <string name="locations_no_match">اوهان جي فلٽر سان ڪا جاءِ نٿي ملي.</string>
+    <string name="locations_new_title">نئين جاءِ</string>
+    <string name="locations_coordinates_label">ڪوآرڊينيٽس</string>
+    <string name="locations_coordinates_get">ڪوآرڊينيٽس وٺو</string>
+    <string name="locations_latitude">ويڪرائي ڦاڪ</string>
+    <string name="locations_longitude">ڊگهائي ڦاڪ</string>
+    <string name="locations_accuracy">درستگي</string>
+    <string name="locations_accuracy_meters">درستگي (m)</string>
+    <string name="locations_measured">ماپڻ جو وقت</string>
+    <string name="locations_coordinates_explanation">ايپ هن ڊوائيس جي جاءِ 30 سيڪنڊن تائين پڙهي ٿي ۽ سڀ کان درست نتيجو رکي ٿي.</string>
+    <string name="locations_precise">درست</string>
+    <string name="locations_approximate">اندازاً</string>
+    <string name="locations_failed">جاءِ معلوم نه ٿي سگهي.</string>
+    <string name="locations_off">هن ڊوائيس تي لوڪيشن بند آهي.</string>
+    <string name="locations_permission_off">ايپ هن ڊوائيس جي لوڪيشن استعمال نٿي ڪري سگهي. اوهان سيٽنگن ۾ اجازت ڏئي سگهو ٿا.</string>
+    <string name="locations_item_choose">جايون چونڊيو</string>
+</resources>

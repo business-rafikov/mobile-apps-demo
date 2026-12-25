@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Awan pay ti trabaho</string>
+    <string name="tasks_empty_body">Agparang ditoy dagiti trabaho nga inkabilmo.</string>
+    <string name="tasks_no_match">Awan ti trabaho a maitunos iti filtermo.</string>
+    <string name="tasks_new_title">Baro a trabaho</string>
+    <string name="tasks_show_done">Ipakita dagiti nalpasen a trabaho</string>
+    <string name="tasks_description_label">Deskripsion</string>
+    <string name="tasks_details_label">Dagiti detalye</string>
+    <string name="tasks_severity_label">Kinapateg</string>
+    <string name="tasks_severity_standard">Gagangay</string>
+    <string name="tasks_severity_important">Napateg</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Trabaho</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Kamaudianan nga aldaw</string>
+    <string name="tasks_cost_label">Gastos</string>
+    <string name="tasks_done_label">Nalpasen</string>
+    <string name="tasks_assignee_label">Naibaonan</string>
+    <string name="tasks_assignee_choose">Pumili iti naibaonan</string>
+    <string name="tasks_item_choose">Pumili kadagiti trabaho</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Endrika</string>
+    <string name="export_file_summary">Famintinana</string>
+    <string name="export_file_created">Noforonina</string>
+    <string name="export_count">Firaketana: %1$d</string>
+    <string name="export_format_xlsx">Takelaka kajy (XLSX)</string>
+    <string name="export_format_csv">Tabilao tsotra (CSV)</string>
+    <string name="export_format_txt">Lahatsoratra azo vakina (TXT)</string>
+    <string name="export_include_photos">Ampidiro ny sary</string>
+    <string name="export_include_audio">Ampidiro ny feo</string>
+    <string name="export_state_protected">Harovan\'ny tenimiafina ny rakitra.</string>
+    <string name="export_state_unprotected">Tsy ho voaaro ny rakitra. Na iza na iza mahazo azy dia afaka mamaky azy, anisan\'izany ny serivisy hafatra na mailaka.</string>
+    <string name="export_password_label">Tenimiafina</string>
+    <string name="export_password_show">Asehoy ny tenimiafina</string>
+    <string name="export_password_hide">Afeno ny tenimiafina</string>
+    <string name="export_password_generate">Mamorona tenimiafina</string>
+    <string name="export_password_too_short">Mampiasà litera %1$d farafahakeliny.</string>
+    <string name="export_password_weak">Tenimiafina malemy</string>
+    <string name="export_password_medium">Tenimiafina antonony</string>
+    <string name="export_password_strong">Tenimiafina matanjaka</string>
+    <string name="export_password_guidance">Alefaso amin\'ny lalana hafa noho ny an\'ny rakitra ny tenimiafina. Mila rindranasa manokatra rakitra ZIP voaafina amin\'ny AES ny mpandray, toy ny 7-Zip, WinRAR na Keka.</string>
+    <string name="export_notice_title">Alohan\'ny hamoahana</string>
+    <string name="export_notice_body">• Miala amin\'ny fiarovan\'ity rindranasa ity ny rakitra.\n• Ianao no tompon\'andraikitra amin\'izay handray azy sy ny fomba andefasanao azy.\n• Mety ho fehezin\'ny lalàna momba ny fiarovana angona ny angona manokana alefa amin\'ny hafatra na mailaka.</string>
+    <string name="export_notice_hide">Aza aseho intsony</string>
+    <string name="export_create">Mamorona rakitra</string>
+    <string name="export_phase_preparing">Eo am-panomanana…</string>
+    <string name="export_phase_records">Eo am-panoratana ny firaketana…</string>
+    <string name="export_phase_attachments">Eo am-panampiana sary sy feo…</string>
+    <string name="export_phase_finishing">Eo am-pamaranana…</string>
+    <string name="export_failed">Tsy voaforona ny rakitra. Andramo indray.</string>
+    <string name="export_storage_full">Tsy ampy ny toerana. Mamoaha %1$s farafahakeliny ary andramo indray.</string>
+    <string name="export_ready">Vonona ny rakitra.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

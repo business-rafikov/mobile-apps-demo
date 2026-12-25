@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device kai storage bhari ga hai. Kuchhu jagah khaali karau aur phir se koshish karau.</string>
+    <string name="errors_save_failed">Saheja naahin jaai saka. Phir se koshish karau.</string>
+    <string name="errors_settings_unreadable">Setting parhi naahin jaai sakat. Phir se koshish karau.</string>
+    <string name="errors_settings_reset">Setting kharaab hoi gai rahi aur reset kai deen gai hai. Oka jaanchau.</string>
+</resources>

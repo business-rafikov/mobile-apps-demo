@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Da QR lwastal</string>
+    <string name="capture_qr_tips_body">QR staso la anzor tsakha pa hamde wasila lwastal kegi. Da khe payle lpara:\n• Yawazi da yawa QR anzor wakhlai. Ka pa anzor ke tso belabel QR wi, hits yaw na lwastal kegi.\n• Tol QR da shawkhwa rokhana tsande sara pa anzor ke wasatai.\n• Dad tarlasa krai che QR rokhana, pa kha rana ke, der kuchney na aw la makhe akhistal shawey wi.\n• La dzala, gunzo aw kago sathu dada wakrai.\nZini QR na lwastal kegi: kharab shawi ya der khkuli shawi (loy logo, lag tawpir), kuchni dawlona laka Micro QR aw mustatil QR, hagha QR che pa tso taralo codono weshal shawi, aw da barcode nor dawlona.</string>
+    <string name="capture_barcode_tips_title">Da barcode lwastal</string>
+    <string name="capture_barcode_tips_body">Barcode staso la anzor tsakha pa hamde wasila lwastal kegi. Da khe payle lpara:\n• Yawazi da yawa barcode anzor wakhlai. Ka pa anzor ke tso belabel barcodeona wi, hits yaw na lwastal kegi.\n• Tol barcode da dwaro khwawo da rokhana barkho sara pa anzor ke wasatai.\n• Camera sama aw domra nazde wanisai che karkhe da anzor da planwali dera barkha daka kri, aw dad tarlasa krai che rokhana di.\n• La dzala aw kago sathu dada wakrai.\nZini barcodeona na lwastal kegi: kharab, pre shawi ya der kuchni, yaw par bal ikhodal shawi barcodeona, aw 2D codeona laka QR.</string>
+    <string name="capture_action_save">Save</string>
+    <string name="capture_saved">Record save shu</string>
+    <string name="capture_save_failed">Record save na shu. Bya hatsa wakrai.</string>
+    <string name="capture_unsaved_title">Dakhil shawi maloomat lire krai?</string>
+    <string name="capture_unsaved_body">Da record la na dey save shawey. Ka os wawuzai, staso dakhil shawi maloomat ba wrak shi.</string>
+    <string name="capture_unsaved_discard">Lire kawal</string>
+    <string name="capture_unsaved_keep">Saman ta dawam</string>
+    <string name="capture_draft_resume_text">Taso da %1$s yaw na save shawey record larai.</string>
+    <string name="capture_draft_resume_changes_text">Taso da %1$s na save shawi badlunona larai.</string>
+    <string name="capture_draft_resume">Dawam</string>
+    <string name="capture_draft_discard">Lire ye krai</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">La %2$d tsakha %1$d anzor</item>
+        <item quantity="other">La %2$d tsakha %1$d anzorona</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Lag tar laga %d anzor izafa krai.</item>
+        <item quantity="other">Lag tar laga %d anzorona izafa krai.</item>
+    </plurals>
+    <string name="capture_photo_take">Anzor akhistal</string>
+    <string name="capture_photo_choose">Anzorona ghwara kawal</string>
+    <string name="capture_photo_description">Anzor %1$d</string>
+    <string name="capture_attachment_earlier">Makhke</string>
+    <string name="capture_attachment_later">Wrusta</string>
+    <string name="capture_attachment_remove">Lire kawal</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">La %2$d tsakha %1$d audio clip</item>
+        <item quantity="other">La %2$d tsakha %1$d audio clipuna</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Lag tar laga %d audio clip izafa krai.</item>
+        <item quantity="other">Lag tar laga %d audio clipuna izafa krai.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip tar %1$s pore</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ghagawal</string>
+    <string name="capture_audio_stop_playback">Drawal</string>
+    <string name="capture_audio_record">Record kawal</string>
+    <string name="capture_audio_choose">Audio filuna ghwara kawal</string>
+    <string name="capture_audio_recording">Record kegi %1$s</string>
+    <string name="capture_audio_stop_recording">Drawal</string>
+    <string name="capture_media_processing">Process kegi…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Da audio clipuno da record kawalo lpara de app ta microphone pakar dey. Da yawazi hagha wakht record kawi che taso clip record kawai, aw clipuna pa hamde wasila sati.</string>
+    <string name="capture_microphone_continue">Dawam</string>
+    <string name="capture_microphone_off">Da de app lpara da microphone ijazat banda da, no record na shi kawalai. Taso kawalai shai da da app pa settings ke faala krai, ya par zay ye audio filuna izafa krai.</string>
+    <string name="capture_microphone_settings">Settings pranistal</string>
+    <string name="capture_scan_take_picture">Anzor akhistal</string>
+    <string name="capture_scan_choose_picture">Anzor ghwara kawal</string>
+    <string name="capture_scan_not_found">Pa anzor ke hits code wana mondal shu. Larkhowane wagorai aw bya hatsa wakrai.</string>
+    <string name="capture_scan_several">Pa anzor ke tso codeona di. Yawazi da yawa code anzor wakhlai.</string>
+    <string name="capture_scan_unreadable">Da anzor na lwastal kegi.</string>
+    <string name="capture_photo_limit">Record damakha da anzorono azami shmer lari.</string>
+    <string name="capture_photo_unreadable">Da anzor na shi karawal kedai.</string>
+    <string name="capture_audio_limit">Record damakha da audio clipuno azami shmer lari.</string>
+    <string name="capture_audio_too_long">Da audio clip der ugad dey.</string>
+    <string name="capture_audio_unreadable">Da audio file na shi karawal kedai.</string>
+    <string name="capture_audio_recording_failed">Record kawal payl na shu. Bya hatsa wakrai.</string>
+    <string name="capture_audio_playback_failed">Da audio clip na shi ghagawal kedai.</string>
+</resources>

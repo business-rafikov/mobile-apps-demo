@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Wuni chhu ne kanh kaam</string>
+    <string name="tasks_empty_body">Yim kaam tohi shaamil kariv, tim yin yeti nazar.</string>
+    <string name="tasks_no_match">Tuhindis filter seeth myuul ne kanh kaam.</string>
+    <string name="tasks_new_title">Nov kaam</string>
+    <string name="tasks_show_done">Mukammal gaamit kaam haaviv</string>
+    <string name="tasks_description_label">Bayaan</string>
+    <string name="tasks_details_label">Tafseel</string>
+    <string name="tasks_severity_label">Ahmiyat</string>
+    <string name="tasks_severity_standard">Aam</string>
+    <string name="tasks_severity_important">Zaroori</string>
+    <string name="tasks_severity_critical">Setha zaroori</string>
+    <string name="tasks_type_task">Kaam</string>
+    <string name="tasks_type_issue">Masla</string>
+    <string name="tasks_deadline_label">Aakhri waqt</string>
+    <string name="tasks_cost_label">Kharch</string>
+    <string name="tasks_done_label">Mukammal</string>
+    <string name="tasks_assignee_label">Zimmedaar</string>
+    <string name="tasks_assignee_choose">Zimmedaar chaariv</string>
+    <string name="tasks_item_choose">Kaam chaariv</string>
+</resources>

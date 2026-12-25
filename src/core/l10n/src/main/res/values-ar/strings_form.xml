@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">رقم الهاتف غير صالح. صحّحه، أو اختر بلده واحذف الأرقام الزائدة.</string>
+    <string name="form_phone_country_choose">اختيار البلد</string>
+    <string name="form_phone_country_title">بلد الرقم</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">المستخدمة مؤخرًا</string>
+    <string name="form_phone_country_all">كل البلدان والمناطق</string>
+    <string name="form_error_required">مطلوب</string>
+    <string name="form_error_not_a_number">أدخل رقمًا.</string>
+    <string name="form_error_ambiguous_number">هذا الرقم غير واضح. استخدم %1$s للكسور العشرية ولا تستخدم فواصل الآلاف.</string>
+    <string name="form_error_format">التنسيق غير صالح.</string>
+    <string name="form_error_below_min">يجب أن يكون %1$s على الأقل.</string>
+    <string name="form_error_above_max">يجب أن يكون %1$s على الأكثر.</string>
+    <string name="form_error_phone_characters">استخدم الأرقام و+ والمسافات والشرطات والأقواس فقط.</string>
+    <string name="form_error_email">أدخل بريدًا إلكترونيًا مثل name@example.com.</string>
+    <string name="form_error_no_currency">لم يتم تحديد عملة. اختر عملة في الإعدادات.</string>
+    <string name="form_error_scan">لا يمكن استخدام هذا الرمز. اقرأه مرة أخرى.</string>
+    <string name="form_error_value">لا يمكن استخدام هذه القيمة. أدخلها مرة أخرى.</string>
+    <string name="form_error_messenger_no_phone">هذه الخدمة لا تبحث عن الأشخاص برقم الهاتف. أدخل اسم المستخدم.</string>
+    <string name="form_error_messenger_username">اسم المستخدم أو المعرّف هذا غير صالح لهذه الخدمة.</string>
+    <string name="form_error_messenger_link">هذا الرابط ليس رابط ملف شخصي لهذه الخدمة.</string>
+    <string name="form_error_messenger_workspace">أدخل اسم مساحة العمل من عنوانها (name.slack.com).</string>
+    <string name="form_error_messenger_name">أدخل اسم تطبيق المراسلة (50 حرفًا على الأكثر).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="zero">أدخل %d حرف على الأقل.</item>
+        <item quantity="one">أدخل %d حرفًا على الأقل.</item>
+        <item quantity="two">أدخل %d حرفًا على الأقل.</item>
+        <item quantity="few">أدخل %d أحرف على الأقل.</item>
+        <item quantity="many">أدخل %d حرفًا على الأقل.</item>
+        <item quantity="other">أدخل %d حرف على الأقل.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="zero">استخدم %d حرف على الأكثر.</item>
+        <item quantity="one">استخدم %d حرفًا على الأكثر.</item>
+        <item quantity="two">استخدم %d حرفًا على الأكثر.</item>
+        <item quantity="few">استخدم %d أحرف على الأكثر.</item>
+        <item quantity="many">استخدم %d حرفًا على الأكثر.</item>
+        <item quantity="other">استخدم %d حرف على الأكثر.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="zero">استخدم %d منزلة عشرية على الأكثر.</item>
+        <item quantity="one">استخدم %d منزلة عشرية على الأكثر.</item>
+        <item quantity="two">استخدم %d منزلة عشرية على الأكثر.</item>
+        <item quantity="few">استخدم %d منازل عشرية على الأكثر.</item>
+        <item quantity="many">استخدم %d منزلة عشرية على الأكثر.</item>
+        <item quantity="other">استخدم %d منزلة عشرية على الأكثر.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="zero">اختر %d خيار على الأقل.</item>
+        <item quantity="one">اختر %d خيارًا على الأقل.</item>
+        <item quantity="two">اختر %d خيارًا على الأقل.</item>
+        <item quantity="few">اختر %d خيارات على الأقل.</item>
+        <item quantity="many">اختر %d خيارًا على الأقل.</item>
+        <item quantity="other">اختر %d خيار على الأقل.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="zero">اختر %d خيار على الأكثر.</item>
+        <item quantity="one">اختر %d خيارًا على الأكثر.</item>
+        <item quantity="two">اختر %d خيارًا على الأكثر.</item>
+        <item quantity="few">اختر %d خيارات على الأكثر.</item>
+        <item quantity="many">اختر %d خيارًا على الأكثر.</item>
+        <item quantity="other">اختر %d خيار على الأكثر.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">غير محدد</string>
+    <string name="form_boolean_yes">نعم</string>
+    <string name="form_boolean_no">لا</string>
+    <string name="form_action_clear">مسح</string>
+    <string name="form_time_title">اختيار الوقت</string>
+    <string name="form_currency_title">العملة</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">رقم الهاتف</string>
+    <string name="form_messenger_kind_username">اسم المستخدم</string>
+    <string name="form_messenger_kind_id">المعرّف</string>
+    <string name="form_messenger_name_label">تطبيق المراسلة</string>
+    <string name="form_messenger_workspace_label">مساحة العمل</string>
+    <string name="form_messenger_member_id_label">معرّف العضو</string>
+    <string name="form_scan_none">لم تتم قراءة شيء بعد</string>
+    <string name="form_scan_read">قراءة من صورة</string>
+    <string name="form_scan_read_again">قراءة مرة أخرى</string>
+    <string name="form_scan_format">التنسيق: %1$s</string>
+    <string name="form_photos_label">الصور</string>
+    <string name="form_clips_label">المقاطع الصوتية</string>
+</resources>

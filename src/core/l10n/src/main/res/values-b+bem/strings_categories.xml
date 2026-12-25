@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Takuli imisango</string>
+    <string name="categories_empty_body">Imisango mwalundako ikamoneka pano. Umusango onse kuti waba ne misango iinono.</string>
+    <string name="categories_no_match">Takuli umusango uulingene no kufwaya kwenu.</string>
+    <string name="categories_new_title">Umusango upya</string>
+    <string name="categories_name_label">Ishina</string>
+    <string name="categories_parent_label">Umusango mukalamba</string>
+    <string name="categories_parent_none">Takuli (pa muulu)</string>
+    <string name="categories_parent_locked">Uyu musango uli ne misango iinono, eico ushala pa muulu.</string>
+    <string name="categories_unsaved_body">Ukwaluka mwacita pali uyu musango tamulasunga. Nga mwafuma nomba, kukalufya.</string>
+    <string name="categories_save_failed">Umusango tausungilwe. Esheni na kabili.</string>
+    <string name="categories_missing">Uyu musango tauciposo.</string>
+    <string name="categories_delete_title">Fumyapo uyu musango?</string>
+    <string name="categories_delete_body">Imisango iinono iyakwe na yo ikafumyapo. Ifilembwa fikashala; fikalufya fye iyi misango. Ici tekuti cibweshiwe.</string>
+    <string name="categories_delete_subcategories">Imisango iinono: %1$d</string>
+    <string name="categories_delete_items">Ifilembwa ifyakakwa: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Takuli imisango</string>
+    <string name="categories_item_choose">Saleni imisango</string>
+</resources>

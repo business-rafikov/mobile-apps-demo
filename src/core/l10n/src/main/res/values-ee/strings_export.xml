@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ɖoɖo</string>
+    <string name="export_file_summary">Kpuiƒoƒo</string>
+    <string name="export_file_created">Wowɔe</string>
+    <string name="export_count">Nuŋlɔɖiwo: %1$d</string>
+    <string name="export_format_xlsx">Akɔntabugbalẽ (XLSX)</string>
+    <string name="export_format_csv">Kplɔ̃ bɔbɔe (CSV)</string>
+    <string name="export_format_txt">Nuŋɔŋlɔ si woate ŋu axlẽ (TXT)</string>
+    <string name="export_include_photos">Tsɔ fotowo kpe ɖe eŋu</string>
+    <string name="export_include_audio">Tsɔ gbeɖiɖiwo kpe ɖe eŋu</string>
+    <string name="export_state_protected">Woatsɔ password akpɔ failwo ta.</string>
+    <string name="export_state_unprotected">Womakpɔ failwo ta o. Amesiame si su faila si la ate ŋu axlẽe, gbedasi alo email dɔwɔƒe hã.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ɖe password fia</string>
+    <string name="export_password_hide">Ɣla password</string>
+    <string name="export_password_generate">Wɔ password</string>
+    <string name="export_password_too_short">Zã ŋɔŋlɔdzesi %1$d alo wu nenema.</string>
+    <string name="export_password_weak">Password gbɔdzɔ</string>
+    <string name="export_password_medium">Password titina</string>
+    <string name="export_password_strong">Password sesẽ</string>
+    <string name="export_password_guidance">Tsɔ password la to mɔ bubu dzi ɖo ɖa, menye faila ƒe mɔ dzi o. Ame si axɔe la hiã program si ʋua ZIP fail siwo wotsɔ AES tu, abe 7-Zip, WinRAR alo Keka ene.</string>
+    <string name="export_notice_title">Hafi nàɖee ɖe go</string>
+    <string name="export_notice_body">• Faila doa go le app sia ƒe takpɔkpɔ te.\n• Wòe ƒe agbae nye ame si axɔe kple ale si nàɖoe ɖa.\n• Amewo ŋuti nya siwo woɖo ɖa to gbedasi app alo email dzi ate ŋu anɔ nyatakakawo takpɔkpɔ sea te.</string>
+    <string name="export_notice_hide">Mègaɖee fia ake o</string>
+    <string name="export_create">Wɔ fail</string>
+    <string name="export_phase_preparing">Ele dzadzram ɖo…</string>
+    <string name="export_phase_records">Ele nuŋlɔɖiwo ŋlɔm…</string>
+    <string name="export_phase_attachments">Ele fotowo kple gbeɖiɖiwo tsɔm kpe ɖe eŋu…</string>
+    <string name="export_phase_finishing">Ele nuwuwu…</string>
+    <string name="export_failed">Womete ŋu wɔ faila o. Gate kpɔ.</string>
+    <string name="export_storage_full">Teƒe la mesɔ gbɔ o. Ɖe %1$s alo wu nenema ɖa eye nàgate kpɔ.</string>
+    <string name="export_ready">Faila sɔ gbe.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

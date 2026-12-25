@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Đọc QR</string>
+    <string name="capture_qr_tips_body">QR được đọc ngay trên thiết bị này từ ảnh của bạn. Để có kết quả tốt nhất:\n• Chỉ chụp một QR. Nếu ảnh có nhiều QR khác nhau, sẽ không đọc được QR nào.\n• Giữ toàn bộ QR trong ảnh, kể cả viền sáng xung quanh.\n• Đảm bảo QR rõ nét, đủ sáng, không quá nhỏ và được chụp chính diện.\n• Tránh phản chiếu, nếp gấp và bề mặt cong.\nMột số QR không đọc được: QR bị hỏng hoặc trang trí quá nhiều (logo lớn, độ tương phản thấp), các biến thể nhỏ như Micro QR và QR hình chữ nhật, QR được chia thành nhiều mã liên kết, và các loại mã vạch khác.</string>
+    <string name="capture_barcode_tips_title">Đọc mã vạch</string>
+    <string name="capture_barcode_tips_body">Mã vạch được đọc ngay trên thiết bị này từ ảnh của bạn. Để có kết quả tốt nhất:\n• Chỉ chụp một mã vạch. Nếu ảnh có nhiều mã vạch khác nhau, sẽ không đọc được mã nào.\n• Giữ toàn bộ mã vạch trong ảnh, kể cả phần lề sáng ở hai đầu.\n• Cầm máy ảnh thẳng và đủ gần để các vạch chiếm phần lớn chiều rộng ảnh, và đảm bảo chúng rõ nét.\n• Tránh phản chiếu và bề mặt cong.\nMột số mã vạch không đọc được: mã bị hỏng, bị cắt hoặc rất nhỏ, mã vạch xếp chồng, và mã 2D như QR.</string>
+    <string name="capture_action_save">Lưu</string>
+    <string name="capture_saved">Đã lưu bản ghi</string>
+    <string name="capture_save_failed">Không thể lưu bản ghi. Hãy thử lại.</string>
+    <string name="capture_unsaved_title">Bỏ nội dung đã nhập?</string>
+    <string name="capture_unsaved_body">Bản ghi này chưa được lưu. Nếu bạn rời đi bây giờ, nội dung đã nhập sẽ bị mất.</string>
+    <string name="capture_unsaved_discard">Bỏ</string>
+    <string name="capture_unsaved_keep">Tiếp tục sửa</string>
+    <string name="capture_draft_resume_text">Bạn có một bản ghi chưa lưu từ %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Bạn có thay đổi chưa lưu từ %1$s.</string>
+    <string name="capture_draft_resume">Tiếp tục</string>
+    <string name="capture_draft_discard">Xóa bản này</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d/%2$d ảnh</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Thêm ít nhất %d ảnh.</item>
+    </plurals>
+    <string name="capture_photo_take">Chụp ảnh</string>
+    <string name="capture_photo_choose">Chọn ảnh</string>
+    <string name="capture_photo_description">Ảnh %1$d</string>
+    <string name="capture_attachment_earlier">Lên trước</string>
+    <string name="capture_attachment_later">Xuống sau</string>
+    <string name="capture_attachment_remove">Gỡ bỏ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d/%2$d đoạn âm thanh</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Thêm ít nhất %d đoạn âm thanh.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Tối đa %1$s mỗi đoạn</string>
+    <string name="capture_audio_clip">Đoạn %1$d, %2$s</string>
+    <string name="capture_audio_play">Phát</string>
+    <string name="capture_audio_stop_playback">Dừng</string>
+    <string name="capture_audio_record">Ghi âm</string>
+    <string name="capture_audio_choose">Chọn tệp âm thanh</string>
+    <string name="capture_audio_recording">Đang ghi %1$s</string>
+    <string name="capture_audio_stop_recording">Dừng</string>
+    <string name="capture_media_processing">Đang xử lý…</string>
+    <string name="capture_microphone_title">Micrô</string>
+    <string name="capture_microphone_explanation">Để ghi các đoạn âm thanh, ứng dụng này cần quyền truy cập micrô. Ứng dụng chỉ ghi khi bạn ghi một đoạn và lưu các đoạn trên thiết bị này.</string>
+    <string name="capture_microphone_continue">Tiếp tục</string>
+    <string name="capture_microphone_off">Quyền truy cập micrô đã bị tắt cho ứng dụng này nên không thể ghi âm. Bạn có thể bật lại trong phần cài đặt ứng dụng, hoặc thêm tệp âm thanh thay thế.</string>
+    <string name="capture_microphone_settings">Mở cài đặt</string>
+    <string name="capture_scan_take_picture">Chụp ảnh</string>
+    <string name="capture_scan_choose_picture">Chọn ảnh</string>
+    <string name="capture_scan_not_found">Không tìm thấy mã trong ảnh. Xem mẹo và thử lại.</string>
+    <string name="capture_scan_several">Ảnh có nhiều mã. Chỉ chụp một mã.</string>
+    <string name="capture_scan_unreadable">Không thể đọc ảnh này.</string>
+    <string name="capture_photo_limit">Bản ghi đã có số ảnh tối đa.</string>
+    <string name="capture_photo_unreadable">Không thể dùng ảnh này.</string>
+    <string name="capture_audio_limit">Bản ghi đã có số đoạn âm thanh tối đa.</string>
+    <string name="capture_audio_too_long">Đoạn âm thanh này quá dài.</string>
+    <string name="capture_audio_unreadable">Không thể dùng tệp âm thanh này.</string>
+    <string name="capture_audio_recording_failed">Không thể bắt đầu ghi âm. Hãy thử lại.</string>
+    <string name="capture_audio_playback_failed">Không thể phát đoạn âm thanh này.</string>
+</resources>

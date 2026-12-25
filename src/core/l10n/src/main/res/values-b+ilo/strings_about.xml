@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">Ti QR Code ket rehistrado a trademark ti DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Dagiti Termino ti Panagusar</string>
+    <string name="about_legal_privacy">Pagannurotan iti Privacy</string>
+    <string name="about_legal_addendum">Dagiti nayon a termino</string>
+    <string name="about_title">Maipanggep iti app</string>
+    <string name="about_contacts">Dagiti kontak ti developer</string>
+    <string name="about_contacts_subject">Saludsod maipanggep iti %1$s</string>
+    <string name="about_contacts_hint">Maipatulod dagiti mensahe babaen ti app a piliem, ket ti annuroten ti pribasia dayta ti agaplikar. Dika mangipatulod iti personal a data dagiti sabali a tattao.</string>
+    <string name="about_open_failed">Awan ti app a makalukat iti daytoy.</string>
+    <string name="about_copy">Kopiaen</string>
+    <string name="about_version">Bersion ti app</string>
+    <string name="about_copyright">© %1$s %2$s. Nailasin amin a karbengan.</string>
+    <string name="about_licences">Dagiti lisensia nga open-source</string>
+    <string name="about_diagnostics_send">Ipatulod ti diagnostics</string>
+    <string name="about_diagnostics_clear">Dalusan ti diagnostics log</string>
+    <string name="about_diagnostics_preview">Daytoy mismo ti maipatulod.</string>
+    <string name="about_diagnostics_empty">Awan nagyan ti log.</string>
+</resources>

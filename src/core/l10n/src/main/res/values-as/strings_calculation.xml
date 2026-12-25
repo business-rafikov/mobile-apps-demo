@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">শূন্যৰে হৰণ</string>
+    <string name="calculation_error_overflow">সংখ্যাটো বৰ ডাঙৰ</string>
+    <string name="calculation_error_invalid_input">অশুদ্ধ তথ্য</string>
+    <string name="calculation_verify_results">চৰকাৰী ব্যৱহাৰৰ আগতে ফলাফল পৰীক্ষা কৰক।</string>
+</resources>

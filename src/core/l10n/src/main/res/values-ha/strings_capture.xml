@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Karanta QR</string>
+    <string name="capture_qr_tips_body">Ana karanta QR a wannan na\'urar daga hotonka. Don samun sakamako mafi kyau:\n• Ɗauki hoton QR guda ɗaya kawai. Idan hoton yana da QR da yawa daban-daban, ba za a karanta ko ɗaya ba.\n• Sa dukan QR a cikin hoton, har da gefen haske da ke kewaye da shi.\n• Tabbatar QR a bayyane yake, da haske sosai, ba ƙarami sosai ba, kuma an ɗauke shi daga gaba.\n• Ka guji walƙiya, ninki da saman da ya lanƙwasa.\nWasu QR ba za a iya karanta su ba: waɗanda suka lalace ko aka yi musu ado da yawa (babban tambari, ƙarancin bambanci), ƙananan nau\'o\'i kamar Micro QR da QR mai kusurwa huɗu, QR da aka raba zuwa sassa da yawa masu alaƙa, da sauran nau\'o\'in barcode.</string>
+    <string name="capture_barcode_tips_title">Karanta barcode</string>
+    <string name="capture_barcode_tips_body">Ana karanta barcode a wannan na\'urar daga hotonka. Don samun sakamako mafi kyau:\n• Ɗauki hoton barcode guda ɗaya kawai. Idan hoton yana da barcode da yawa daban-daban, ba za a karanta ko ɗaya ba.\n• Sa dukan barcode a cikin hoton, har da gefuna masu haske a ƙarshen biyu.\n• Riƙe kyamara a miƙe kuma kusa sosai har layukan su cika yawancin faɗin hoton, kuma tabbatar suna bayyane.\n• Ka guji walƙiya da saman da ya lanƙwasa.\nWasu barcode ba za a iya karanta su ba: waɗanda suka lalace, aka yanke ko ƙanana sosai, barcode da aka jera kan juna, da lambobin 2D kamar QR.</string>
+    <string name="capture_action_save">Ajiye</string>
+    <string name="capture_saved">An ajiye rikodi</string>
+    <string name="capture_save_failed">Ba a iya ajiye rikodin ba. Sake gwadawa.</string>
+    <string name="capture_unsaved_title">A watsar da shigarwa?</string>
+    <string name="capture_unsaved_body">Ba a ajiye wannan rikodin ba tukuna. Idan ka fita yanzu, shigarwarka za ta ɓace.</string>
+    <string name="capture_unsaved_discard">Watsar</string>
+    <string name="capture_unsaved_keep">Ci gaba da gyara</string>
+    <string name="capture_draft_resume_text">Kana da rikodin da ba a ajiye ba daga %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Kana da canje-canjen da ba a ajiye ba daga %1$s.</string>
+    <string name="capture_draft_resume">Ci gaba</string>
+    <string name="capture_draft_discard">Watsar da shi</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Hoto %1$d cikin %2$d</item>
+        <item quantity="other">Hotuna %1$d cikin %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ƙara aƙalla hoto %d.</item>
+        <item quantity="other">Ƙara aƙalla hotuna %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Ɗauki hoto</string>
+    <string name="capture_photo_choose">Zaɓi hotuna</string>
+    <string name="capture_photo_description">Hoto %1$d</string>
+    <string name="capture_attachment_earlier">Gaba</string>
+    <string name="capture_attachment_later">Baya</string>
+    <string name="capture_attachment_remove">Cire</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Sauti %1$d cikin %2$d</item>
+        <item quantity="other">Sautuka %1$d cikin %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ƙara aƙalla sauti %d.</item>
+        <item quantity="other">Ƙara aƙalla sautuka %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har %1$s kowane sauti</string>
+    <string name="capture_audio_clip">Sauti %1$d, %2$s</string>
+    <string name="capture_audio_play">Kunna</string>
+    <string name="capture_audio_stop_playback">Tsaya</string>
+    <string name="capture_audio_record">Naɗa</string>
+    <string name="capture_audio_choose">Zaɓi fayilolin sauti</string>
+    <string name="capture_audio_recording">Ana naɗawa %1$s</string>
+    <string name="capture_audio_stop_recording">Tsaya</string>
+    <string name="capture_media_processing">Ana sarrafawa…</string>
+    <string name="capture_microphone_title">Makirofo</string>
+    <string name="capture_microphone_explanation">Don naɗa sauti, wannan manhaja tana buƙatar izinin makirofo. Tana naɗawa ne kawai lokacin da kake naɗa sauti, kuma tana ajiye sautukan a wannan na\'urar.</string>
+    <string name="capture_microphone_continue">Ci gaba</string>
+    <string name="capture_microphone_off">An kashe izinin makirofo ga wannan manhaja, don haka ba za ta iya naɗawa ba. Za ka iya kunna shi a saitunan manhajar, ko ka ƙara fayilolin sauti maimakon haka.</string>
+    <string name="capture_microphone_settings">Buɗe saituna</string>
+    <string name="capture_scan_take_picture">Ɗauki hoto</string>
+    <string name="capture_scan_choose_picture">Zaɓi hoto</string>
+    <string name="capture_scan_not_found">Ba a sami lamba a hoton ba. Duba shawarwarin ka sake gwadawa.</string>
+    <string name="capture_scan_several">Hoton yana da lambobi da yawa. Ɗauki hoton lamba ɗaya kawai.</string>
+    <string name="capture_scan_unreadable">Ba a iya karanta wannan hoton ba.</string>
+    <string name="capture_photo_limit">Rikodin ya riga ya kai iyakar hotuna.</string>
+    <string name="capture_photo_unreadable">Ba za a iya amfani da wannan hoton ba.</string>
+    <string name="capture_audio_limit">Rikodin ya riga ya kai iyakar sautuka.</string>
+    <string name="capture_audio_too_long">Wannan sautin ya yi tsayi da yawa.</string>
+    <string name="capture_audio_unreadable">Ba za a iya amfani da wannan fayil ɗin sauti ba.</string>
+    <string name="capture_audio_recording_failed">Ba a iya fara naɗawa ba. Sake gwadawa.</string>
+    <string name="capture_audio_playback_failed">Ba a iya kunna wannan sautin ba.</string>
+</resources>

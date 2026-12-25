@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nuŋlɔɖi aɖeke meli haɖe o</string>
+    <string name="records_empty_body_add">Nuŋlɔɖi siwo nètsɔ kpe ɖe eŋu adze le afii.</string>
+    <string name="records_load_failed">Womete ŋu tsɔ nuŋlɔɖiawo vɛ o.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ɖoɖo: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Ɖesiaɖe</string>
+    <string name="records_no_match">Nuŋlɔɖi aɖeke mesɔ kple wò didi alo filtawo o.</string>
+    <string name="records_clear_search_and_filters">Tutu didi kple filtawo</string>
+    <string name="records_delete_title">Tutu nuŋlɔɖi sia?</string>
+    <string name="records_delete_body">Woatutu eƒe foto, gbe, kadodo kple tɔtrɔ siwo womedzra ɖo o hã. Womate ŋu agbugbɔ esia o.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Gbe: %1$d</string>
+    <string name="records_delete_many_title">Tutu nuŋlɔɖi siwo nètia?</string>
+    <string name="records_delete_many_body">Woatutu woƒe foto, gbe, kadodo kple tɔtrɔ siwo womedzra ɖo o hã. Womate ŋu agbugbɔ esia o.</string>
+    <string name="records_selected_count">Wotia: %1$d</string>
+    <string name="records_select_all">Tia wo katã</string>
+    <string name="records_delete_failed">Tutu mete ŋu dzɔ o. Gate kpɔ.</string>
+    <string name="records_missing">Nuŋlɔɖi sia meli o.</string>
+    <string name="records_item_none">Nuŋlɔɖi aɖeke meli o</string>
+    <string name="records_item_choose">Tia nuŋlɔɖiwo</string>
+    <string name="records_filter_more">Filta bubuwo</string>
+    <string name="records_filter_form_body">Eɖea nuŋlɔɖi siwo sɔ kple nu ɖeka ya teti si nètia le ƒuƒoƒo sia ƒuƒoƒo si nèzã la me fiana. Hatsotso ɖeka ƒe hatsotso suewo hã le eme.</string>
+    <string name="records_filter_task_types">Dɔ ƒomeviwo</string>
+    <string name="records_filter_apply">Ɖe nuŋlɔɖiwo fia</string>
+</resources>

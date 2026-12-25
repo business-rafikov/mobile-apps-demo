@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Sɛɛ</string>
+    <string name="common_busy">Atsuɔ nii…</string>
+    <string name="common_busy_still_working">Agbɛ atsuɔ nii. Ebaanyɛ ahe be fioo.</string>
+    <string name="common_action_ok">Ehiɛ</string>
+    <string name="common_action_cancel">Kpa</string>
+    <string name="common_search_label">Taomɔ</string>
+    <string name="common_search_nothing_found">Ana nɔ ko</string>
+    <string name="common_action_retry">Ka ekoŋŋ</string>
+    <string name="common_action_home">Shĩa</string>
+    <string name="common_action_filter">Mɔ</string>
+    <string name="common_action_add_new">Fɔ ehee kɛfata he</string>
+    <string name="common_action_delete">Jie</string>
+    <string name="common_action_done">Egbe naa</string>
+    <string name="common_action_export">Jie kpo</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Miifo…</string>
+    <string name="common_progress_cancel_title">Ani otsi amrɔ?</string>
+    <string name="common_progress_cancel_body">Abaashɛ nɔ ni afee momo lɛ afɔ̃.</string>
+    <string name="common_progress_cancel_confirm">Tsi</string>
+    <string name="common_progress_cancel_keep">Tee nɔ</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Nǔ bǐ</string>
+    <string name="settings_section_data">Nǔ wlanwlan</string>
+    <string name="settings_language">App ɔ sín gbè</string>
+    <string name="settings_system_default">Lee mɔ̌ ɔ ɖè</string>
+    <string name="settings_region">Tò ɔ sín ali</string>
+    <string name="settings_theme">Ninɔmɛ</string>
+    <string name="settings_theme_light">Weziza</string>
+    <string name="settings_theme_dark">Zinflu</string>
+    <string name="settings_currency_change">Akwɛ e è ko wlan lɛ é nɔ huzu ǎ, akwɛ yɔyɔ ɔ mɛ wɛ è nɔ xlɛ́ ye ɖè.</string>
+    <string name="settings_icon_style">Icon sín alɔkpa</string>
+    <string name="settings_icon_multicolored">Sinmɛ gègě</string>
+    <string name="settings_icon_black_white">Wiwi kpo wéwé kpo</string>
+    <string name="settings_export_format">Alɔkpa e ɖ\'ayǐ é</string>
+    <string name="settings_export_delimiter">Nǔ e nɔ kán CSV é</string>
+    <string name="settings_delimiter_region">Sɔgbe xá tò ɔ</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Gbè e mɛ è na ɖe tɔ́n é</string>
+    <string name="settings_same_as_app">Ɖɔhun app ɔ</string>
+    <string name="settings_export_region">Tò sín ali nú ɖiɖetɔ́n</string>
+    <string name="settings_export_machine">Nú ɔdinatɛɛ lɛ (ISO)</string>
+    <string name="settings_export_value_keys">Bo na d\'axɔ́ sín kɔdu lɛ é</string>
+    <string name="settings_export_recipient">Mɛ e na nɔ yí email é</string>
+    <string name="settings_export_subject">Email sín xota</string>
+    <string name="settings_export_notice">Xlɛ́ nǔglɔnǔglɔ sín wɛn jɛ nukɔn nú è na ɖe tɔ́n</string>
+    <string name="settings_search_accents">Nǔ biba nɔ kpɔ́n gbè sín wuntun lɛ ǎ</string>
+</resources>

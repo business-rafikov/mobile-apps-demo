@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ihe ndị</string>
+    <string name="home_section_tasks">Ọrụ</string>
+    <string name="home_section_contacts">Kọntaktị</string>
+    <string name="home_section_groups">Otu</string>
+    <string name="home_section_categories">Ụdị</string>
+    <string name="home_section_locations">Ebe</string>
+    <string name="home_section_settings">Ntọala</string>
+    <string name="home_action_new_item">Ihe ọhụrụ</string>
+</resources>

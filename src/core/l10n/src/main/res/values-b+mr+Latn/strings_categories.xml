@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ajoon konatehee shreni naahee</string>
+    <string name="categories_empty_body">Tumhee jodalelyaa shreni ithe distil. Pratyek shrenilaa up-shreni asoo shakataat.</string>
+    <string name="categories_no_match">Tumachyaa shodhaashee konatehee shreni julat naahee.</string>
+    <string name="categories_new_title">Navee shreni</string>
+    <string name="categories_name_label">Naav</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Kaaheech naahee (sarvaat varachaa star)</string>
+    <string name="categories_parent_locked">Yaa shrenilaa up-shreni aahet, tyaamule tee sarvaat varachyaa staraavar raahate.</string>
+    <string name="categories_unsaved_body">Yaa shrenitil tumache badal ajoon save jhaalele naaheet. Aataa baaher padalyaas te gamaavale jaatil.</string>
+    <string name="categories_save_failed">Shreni save hoo shakalee naahee. Punhaa prayatn karaa.</string>
+    <string name="categories_missing">Hee shreni aataa astitvaat naahee.</string>
+    <string name="categories_delete_title">Hee shreni hatavaayachee?</string>
+    <string name="categories_delete_body">Tichyaa up-shrenihee hatavalyaa jaateel. Record raahateel; tyaanchyaakadoon fakt yaa shreni jaateel. He poorvavat karataa yet naahee.</string>
+    <string name="categories_delete_subcategories">Up-shreni: %1$d</string>
+    <string name="categories_delete_items">Jodalele record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Konatehee shreni naahee</string>
+    <string name="categories_item_choose">Shreni nivadaa</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Nǔ lɛ</string>
+    <string name="home_section_tasks">Azɔ̌ lɛ</string>
+    <string name="home_section_contacts">Mɛ e è ɖó lɛ</string>
+    <string name="home_section_groups">Akpá lɛ</string>
+    <string name="home_section_categories">Akpáxwé lɛ</string>
+    <string name="home_section_locations">Fí lɛ</string>
+    <string name="home_section_settings">Paramɛtri</string>
+    <string name="home_action_new_item">Nǔ yɔ̌yɔ̌</string>
+</resources>

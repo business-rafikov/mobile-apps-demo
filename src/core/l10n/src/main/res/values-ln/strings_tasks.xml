@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Misala ezali naino te</string>
+    <string name="tasks_empty_body">Misala oyo okobakisa ekomonana awa.</string>
+    <string name="tasks_no_match">Mosala moko te ekokani na filtre na yo.</string>
+    <string name="tasks_new_title">Mosala ya sika</string>
+    <string name="tasks_show_done">Lakisa misala oyo esili</string>
+    <string name="tasks_description_label">Ndimbola</string>
+    <string name="tasks_details_label">Makambo mosusu</string>
+    <string name="tasks_severity_label">Ntina</string>
+    <string name="tasks_severity_standard">Ya mikolo nyonso</string>
+    <string name="tasks_severity_important">Ya ntina</string>
+    <string name="tasks_severity_critical">Ya ntina mingi</string>
+    <string name="tasks_type_task">Mosala</string>
+    <string name="tasks_type_issue">Mokakatano</string>
+    <string name="tasks_deadline_label">Ntango ya nsuka</string>
+    <string name="tasks_cost_label">Ntalo</string>
+    <string name="tasks_done_label">Esili</string>
+    <string name="tasks_assignee_label">Mosali</string>
+    <string name="tasks_assignee_choose">Pona mosali</string>
+    <string name="tasks_item_choose">Pona misala</string>
+</resources>

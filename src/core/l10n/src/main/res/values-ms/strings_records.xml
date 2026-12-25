@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Belum ada rekod</string>
+    <string name="records_empty_body_add">Rekod yang anda tambah dipaparkan di sini.</string>
+    <string name="records_load_failed">Rekod tidak dapat dimuatkan.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Isih: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Mana-mana</string>
+    <string name="records_no_match">Tiada rekod sepadan dengan carian atau penapis anda.</string>
+    <string name="records_clear_search_and_filters">Kosongkan carian dan penapis</string>
+    <string name="records_delete_title">Padam rekod ini?</string>
+    <string name="records_delete_body">Foto, klip audio, pautan dan perubahan yang belum disimpan juga akan dipadam. Tindakan ini tidak boleh dibuat asal.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip audio: %1$d</string>
+    <string name="records_delete_many_title">Padam rekod yang dipilih?</string>
+    <string name="records_delete_many_body">Foto, klip audio, pautan dan perubahan yang belum disimpan juga akan dipadam. Tindakan ini tidak boleh dibuat asal.</string>
+    <string name="records_selected_count">Dipilih: %1$d</string>
+    <string name="records_select_all">Pilih semua</string>
+    <string name="records_delete_failed">Gagal memadam. Cuba lagi.</string>
+    <string name="records_missing">Rekod ini tidak wujud lagi.</string>
+    <string name="records_item_none">Tiada rekod</string>
+    <string name="records_item_choose">Pilih rekod</string>
+    <string name="records_filter_more">Lagi penapis</string>
+    <string name="records_filter_form_body">Menunjukkan rekod yang sepadan dengan sekurang-kurangnya satu pilihan dalam setiap kumpulan yang anda gunakan. Kategori merangkumi subkategorinya.</string>
+    <string name="records_filter_task_types">Jenis tugasan</string>
+    <string name="records_filter_apply">Tunjukkan rekod</string>
+</resources>

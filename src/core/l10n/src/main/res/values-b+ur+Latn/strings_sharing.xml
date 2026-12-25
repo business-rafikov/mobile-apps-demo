@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Mazeed…</string>
+    <string name="sharing_target_save">Device mein mehfooz karein</string>
+    <string name="sharing_subject">%1$s – data baraamad, %2$s</string>
+    <string name="sharing_body">Munsalik file: %2$s, records: %1$d</string>
+    <string name="sharing_large_file">Yeh file bari hai (%1$s). Bohat si email services 20 MB se bari munsalikaat qabool nahin kartin.</string>
+    <string name="sharing_app_missing">Yeh app nahin khul saki. Koi aur muntakhab karein.</string>
+    <string name="sharing_file_expired">File ab dastiyaab nahin. Ise dobara banaayein.</string>
+    <string name="sharing_saved">File mehfooz ho gayi</string>
+    <string name="sharing_save_failed">File mehfooz nahin ho saki. Dobara koshish karein.</string>
+    <string name="sharing_history_title">Export aur share ki gayi files</string>
+    <string name="sharing_history_empty">Abhi koi file nahin</string>
+    <string name="sharing_history_note">Yeh fehrist nahin batati ke file pahunchi ya nahin.</string>
+    <string name="sharing_history_other_app">Koi aur app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

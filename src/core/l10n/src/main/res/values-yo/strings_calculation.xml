@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pípín pẹ̀lú òdo</string>
+    <string name="calculation_error_overflow">Nọ́mbà náà ti tóbi jù</string>
+    <string name="calculation_error_invalid_input">Ohun tí ẹ tẹ̀ kò tọ́</string>
+    <string name="calculation_verify_results">Ẹ yẹ àbájáde wò kí ẹ tó lò ó fún iṣẹ́ ìjọba.</string>
+</resources>

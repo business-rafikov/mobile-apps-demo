@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">อีเมล</string>
+    <string name="sharing_target_more">เพิ่มเติม…</string>
+    <string name="sharing_target_save">บันทึกลงอุปกรณ์</string>
+    <string name="sharing_subject">%1$s – ส่งออกข้อมูล, %2$s</string>
+    <string name="sharing_body">ไฟล์แนบ: %2$s, รายการ: %1$d</string>
+    <string name="sharing_large_file">ไฟล์นี้มีขนาดใหญ่ (%1$s) บริการอีเมลหลายแห่งไม่รับไฟล์แนบที่เกิน 20 MB</string>
+    <string name="sharing_app_missing">เปิดแอปนี้ไม่ได้ โปรดเลือกแอปอื่น</string>
+    <string name="sharing_file_expired">ไม่มีไฟล์นี้แล้ว โปรดสร้างใหม่</string>
+    <string name="sharing_saved">บันทึกไฟล์แล้ว</string>
+    <string name="sharing_save_failed">บันทึกไฟล์ไม่ได้ โปรดลองอีกครั้ง</string>
+    <string name="sharing_history_title">ไฟล์ที่ส่งออกและแชร์</string>
+    <string name="sharing_history_empty">ยังไม่มีไฟล์</string>
+    <string name="sharing_history_note">รายการนี้ไม่ได้แสดงว่าไฟล์ไปถึงแล้วหรือไม่</string>
+    <string name="sharing_history_other_app">แอปอื่น</string>
+    <string name="sharing_history_encrypted">เข้ารหัสแล้ว</string>
+</resources>

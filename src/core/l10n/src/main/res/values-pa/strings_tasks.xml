@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ਹਾਲੇ ਕੋਈ ਕੰਮ ਨਹੀਂ</string>
+    <string name="tasks_empty_body">ਤੁਹਾਡੇ ਜੋੜੇ ਕੰਮ ਇੱਥੇ ਦਿਖਣਗੇ।</string>
+    <string name="tasks_no_match">ਤੁਹਾਡੇ ਫਿਲਟਰ ਨਾਲ ਕੋਈ ਕੰਮ ਨਹੀਂ ਮਿਲਦਾ।</string>
+    <string name="tasks_new_title">ਨਵਾਂ ਕੰਮ</string>
+    <string name="tasks_show_done">ਪੂਰੇ ਹੋਏ ਕੰਮ ਦਿਖਾਓ</string>
+    <string name="tasks_description_label">ਵਰਣਨ</string>
+    <string name="tasks_details_label">ਵੇਰਵਾ</string>
+    <string name="tasks_severity_label">ਗੰਭੀਰਤਾ</string>
+    <string name="tasks_severity_standard">ਸਧਾਰਨ</string>
+    <string name="tasks_severity_important">ਜ਼ਰੂਰੀ</string>
+    <string name="tasks_severity_critical">ਬਹੁਤ ਜ਼ਰੂਰੀ</string>
+    <string name="tasks_type_task">ਕੰਮ</string>
+    <string name="tasks_type_issue">ਸਮੱਸਿਆ</string>
+    <string name="tasks_deadline_label">ਆਖ਼ਰੀ ਸਮਾਂ</string>
+    <string name="tasks_cost_label">ਖ਼ਰਚਾ</string>
+    <string name="tasks_done_label">ਪੂਰਾ</string>
+    <string name="tasks_assignee_label">ਜ਼ਿੰਮੇਵਾਰ</string>
+    <string name="tasks_assignee_choose">ਜ਼ਿੰਮੇਵਾਰ ਚੁਣੋ</string>
+    <string name="tasks_item_choose">ਕੰਮ ਚੁਣੋ</string>
+</resources>

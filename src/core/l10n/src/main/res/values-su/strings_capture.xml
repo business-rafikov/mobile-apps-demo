@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Maca QR</string>
+    <string name="capture_qr_tips_body">QR dibaca dina alat ieu tina gambar anjeun. Supaya hasilna alus:\n• Candak gambar ngan hiji QR. Lamun gambar némbongkeun sababaraha QR anu béda, teu aya hiji ogé anu dibaca.\n• Asupkeun sakabéh QR kana gambar, kaasup wates caang di sabudeureunana.\n• Pastikeun QR jelas, cukup caang, teu leutik teuing jeung dipoto ti hareup.\n• Hindarkeun pantulan, lipetan jeung permukaan anu melengkung.\nSababaraha QR teu bisa dibaca: anu ruksak atawa dihias pisan (logo badag, kontras handap), varian leutik saperti Micro QR jeung QR pasagi panjang, QR anu dibagi jadi sababaraha kode anu nyambung, jeung jenis barcode séjénna.</string>
+    <string name="capture_barcode_tips_title">Maca barcode</string>
+    <string name="capture_barcode_tips_body">Barcode dibaca dina alat ieu tina gambar anjeun. Supaya hasilna alus:\n• Candak gambar ngan hiji barcode. Lamun gambar némbongkeun sababaraha barcode anu béda, teu aya hiji ogé anu dibaca.\n• Asupkeun sakabéh barcode kana gambar, kaasup wates caang di dua tungtungna.\n• Cekel kaméra lempeng jeung cukup deukeut supaya garis-garisna ngeusian lolobana rubak gambar, sarta pastikeun jelas.\n• Hindarkeun pantulan jeung permukaan anu melengkung.\nSababaraha barcode teu bisa dibaca: anu ruksak, kapotong atawa leutik pisan, barcode anu ditumpuk, jeung kode 2D saperti QR.</string>
+    <string name="capture_action_save">Simpen</string>
+    <string name="capture_saved">Catetan disimpen</string>
+    <string name="capture_save_failed">Catetan teu bisa disimpen. Cobian deui.</string>
+    <string name="capture_unsaved_title">Piceun eusian?</string>
+    <string name="capture_unsaved_body">Catetan ieu can disimpen. Lamun anjeun kaluar ayeuna, eusian anjeun bakal leungit.</string>
+    <string name="capture_unsaved_discard">Piceun</string>
+    <string name="capture_unsaved_keep">Teraskeun ngédit</string>
+    <string name="capture_draft_resume_text">Anjeun boga catetan anu can disimpen ti %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Anjeun boga parobahan anu can disimpen ti %1$s.</string>
+    <string name="capture_draft_resume">Teraskeun</string>
+    <string name="capture_draft_discard">Piceun waé</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d tina %2$d poto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahkeun sahenteuna %d poto.</item>
+    </plurals>
+    <string name="capture_photo_take">Candak poto</string>
+    <string name="capture_photo_choose">Pilih poto</string>
+    <string name="capture_photo_description">Poto %1$d</string>
+    <string name="capture_attachment_earlier">Leuwih méméh</string>
+    <string name="capture_attachment_later">Engké</string>
+    <string name="capture_attachment_remove">Hapus</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d tina %2$d klip sora</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahkeun sahenteuna %d klip sora.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Nepi ka %1$s unggal klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Puter</string>
+    <string name="capture_audio_stop_playback">Eureun</string>
+    <string name="capture_audio_record">Rékam</string>
+    <string name="capture_audio_choose">Pilih berkas sora</string>
+    <string name="capture_audio_recording">Ngarékam %1$s</string>
+    <string name="capture_audio_stop_recording">Eureun</string>
+    <string name="capture_media_processing">Keur diolah…</string>
+    <string name="capture_microphone_title">Mikropon</string>
+    <string name="capture_microphone_explanation">Pikeun ngarékam klip sora, aplikasi ieu butuh aksés ka mikropon. Ngan ngarékam nalika anjeun ngarékam klip, sarta nyimpen klip dina alat ieu.</string>
+    <string name="capture_microphone_continue">Teraskeun</string>
+    <string name="capture_microphone_off">Aksés mikropon dipareuman pikeun aplikasi ieu, jadi teu bisa ngarékam. Anjeun bisa ngahurungkeunana dina setélan aplikasi, atawa nambahkeun berkas sora.</string>
+    <string name="capture_microphone_settings">Buka setélan</string>
+    <string name="capture_scan_take_picture">Candak gambar</string>
+    <string name="capture_scan_choose_picture">Pilih gambar</string>
+    <string name="capture_scan_not_found">Teu aya kode dina gambar. Tingali tips sarta cobian deui.</string>
+    <string name="capture_scan_several">Gambar némbongkeun sababaraha kode. Candak gambar ngan hiji kode.</string>
+    <string name="capture_scan_unreadable">Gambar ieu teu bisa dibaca.</string>
+    <string name="capture_photo_limit">Catetan ieu geus boga poto pangloba anu diidinan.</string>
+    <string name="capture_photo_unreadable">Poto ieu teu bisa dipaké.</string>
+    <string name="capture_audio_limit">Catetan ieu geus boga klip sora pangloba anu diidinan.</string>
+    <string name="capture_audio_too_long">Klip sora ieu panjang teuing.</string>
+    <string name="capture_audio_unreadable">Berkas sora ieu teu bisa dipaké.</string>
+    <string name="capture_audio_recording_failed">Rékaman teu bisa dimimitian. Cobian deui.</string>
+    <string name="capture_audio_playback_failed">Klip sora ieu teu bisa diputer.</string>
+</resources>

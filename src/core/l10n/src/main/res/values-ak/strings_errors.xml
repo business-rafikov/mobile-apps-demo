@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Mfidie no koraeɛ ayɛ ma. Yi beaeɛ kakra na san sɔ hwɛ.</string>
+    <string name="errors_save_failed">Kora no anyɛ yie. San sɔ hwɛ.</string>
+    <string name="errors_settings_unreadable">Wontumi nkenkan nhyehyɛe no. San sɔ hwɛ.</string>
+    <string name="errors_settings_reset">Nhyehyɛe no sɛeɛ na wɔasan ahyɛ aseɛ. Hwɛ mu.</string>
+</resources>

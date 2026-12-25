@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Devices storage poornn. Kichhi sthaan khaali kari puni cheshtaa karantu.</string>
+    <string name="errors_save_failed">Save hoipaarilaa naahin. Puni cheshtaa karantu.</string>
+    <string name="errors_settings_unreadable">Settings padhihebaa naahin. Puni cheshtaa karantu.</string>
+    <string name="errors_settings_reset">Settings kharaap hoijaaithilaa o reset karaajaaichhi. Taahaa jaancha karantu.</string>
+</resources>

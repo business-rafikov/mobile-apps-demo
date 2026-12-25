@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ელფოსტა</string>
+    <string name="sharing_target_more">მეტი…</string>
+    <string name="sharing_target_save">მოწყობილობაში შენახვა</string>
+    <string name="sharing_subject">%1$s – მონაცემთა ექსპორტი, %2$s</string>
+    <string name="sharing_body">მიმაგრებული ფაილი: %2$s, ჩანაწერები: %1$d</string>
+    <string name="sharing_large_file">ეს ფაილი დიდია (%1$s). ბევრი ელფოსტის სერვისი არ იღებს 20 მბ-ზე დიდ დანართებს.</string>
+    <string name="sharing_app_missing">ამ აპის გახსნა ვერ მოხერხდა. აირჩიეთ სხვა.</string>
+    <string name="sharing_file_expired">ფაილი აღარ არის ხელმისაწვდომი. შექმენით ხელახლა.</string>
+    <string name="sharing_saved">ფაილი შენახულია</string>
+    <string name="sharing_save_failed">ფაილის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="sharing_history_title">ექსპორტირებული და გაზიარებული ფაილები</string>
+    <string name="sharing_history_empty">ჯერ ფაილები არ არის</string>
+    <string name="sharing_history_note">ეს სია არ აჩვენებს, მივიდა თუ არა ფაილი.</string>
+    <string name="sharing_history_other_app">სხვა აპი</string>
+    <string name="sharing_history_encrypted">დაშიფრული</string>
+</resources>

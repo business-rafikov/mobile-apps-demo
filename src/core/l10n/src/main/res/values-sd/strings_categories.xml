@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">اڃا ڪو قسم ناهي</string>
+    <string name="categories_empty_body">جيڪي قسم اوهان وڌائيندا، سي هتي نظر ايندا. هر قسم جا ذيلي قسم ٿي سگهن ٿا.</string>
+    <string name="categories_no_match">اوهان جي ڳولا سان ڪو قسم ميل نٿو کائي.</string>
+    <string name="categories_new_title">نئون قسم</string>
+    <string name="categories_name_label">نالو</string>
+    <string name="categories_parent_label">اصل قسم</string>
+    <string name="categories_parent_none">ڪو نه (سڀ کان مٿي)</string>
+    <string name="categories_parent_locked">هن قسم جا ذيلي قسم آهن، ان ڪري هي سڀ کان مٿي رهي ٿو.</string>
+    <string name="categories_unsaved_body">هن قسم ۾ اوهان جون تبديليون اڃا محفوظ نه ٿيون آهن. جيڪڏهن هاڻي هليا، ته هي وڃائجي وينديون.</string>
+    <string name="categories_save_failed">قسم محفوظ نه ٿي سگهيو. ٻيهر ڪوشش ڪريو.</string>
+    <string name="categories_missing">هي قسم هاڻي موجود ناهي.</string>
+    <string name="categories_delete_title">هي قسم ڊاهيو؟</string>
+    <string name="categories_delete_body">هن جا ذيلي قسم به ڊهي ويندا. رڪارڊ رهندا؛ انهن کان رڳو هي قسم هٽي ويندا. اهو واپس نٿو ٿي سگهي.</string>
+    <string name="categories_delete_subcategories">ذيلي قسم: %1$d</string>
+    <string name="categories_delete_items">ڳنڍيل رڪارڊ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ڪو قسم ناهي</string>
+    <string name="categories_item_choose">قسم چونڊيو</string>
+</resources>

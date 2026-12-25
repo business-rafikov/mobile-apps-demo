@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup bic</string>
+    <string name="data_backup_content">Backup inkih yan kutbe, sawrooca kee yangayu le, Ciggiile mali.</string>
+    <string name="data_operation_running">Aki taama awayih taamitak tan. Gaba kalta fan qambal.</string>
+    <string name="data_restore">Backupak gacis</string>
+    <string name="data_restore_choose">Backup fayla dooris</string>
+    <string name="data_restore_wrong_password">Cooxi qangara hoxa le</string>
+    <string name="data_restore_not_backup">Ta fayla baysimteh hinnay ta App backup hinna.</string>
+    <string name="data_restore_newer">Ta backup App qusba bictoh bicen. Naharal App qusboysis.</string>
+    <string name="data_restore_merge">Tan xagal osis</string>
+    <string name="data_restore_merge_text">Kutbe namma aracal tenek, ellecaboh milaagitte tet dacayyimta.</string>
+    <string name="data_restore_replace">Tan xaga milaagis</string>
+    <string name="data_restore_replace_text">Away App addal tan inkih xaga naharal duugumta.</string>
+    <string name="data_restore_done">Backup gacsimeh.</string>
+    <string name="data_restore_links">Silki xaganah angaaraw waa xagana: %1$d</string>
+    <string name="data_retention_keep">Xagana dacrisan waqdi</string>
+    <string name="data_retention_forever">Ummaanah</string>
+    <string name="data_retention_custom">Dooritten ayroorih manga</string>
+    <string name="data_retention_interval">Waqdi gexe xagana baxxis</string>
+    <string name="data_interval_daily">Ayro kulli</string>
+    <string name="data_interval_weekly">Ayyaam kulli</string>
+    <string name="data_interval_biweekly">2 ayyaam kulli</string>
+    <string name="data_interval_monthly">Alsa kulli (30 ayro)</string>
+    <string name="data_retention_tasks">Waqdi gexe taamooma baxxis</string>
+    <string name="data_retention_count">Away baxxisaanam xagana: %1$s</string>
+    <string name="data_retention_count_tasks">Away baxxisaanam taamooma: %1$s</string>
+    <string name="data_retention_notice">Maango baaxooxal, gibir kee chisaab madqooqi tellemmoh xagana maango sanat dacrisaanam faxa. Ken bictannam isin dirkitto.</string>
+    <string name="data_reminder">Backup kassiisiyya</string>
+    <string name="data_reminder_off">Alifak</string>
+    <string name="data_reminder_text">Backup daban sugeh aben. A massosu baya hinnay yiggilek, sin xagana lem baytah.</string>
+    <string name="data_delete_all">Xagana inkih baxxis</string>
+    <string name="data_delete_all_text">App xagana inkih kee ciggiile a massosuk duugumta. Dacrissen hinnay ruubten fayla raqta.</string>
+    <string name="data_storage_alert">Dacarsi aracat kibbimah xayih: %1$s raqteh. Tahal gactek xayi waqdil gaba kalta. Arac foyyeis, hinnay backup biciy duma xagana baxxis hinnay “%2$s” uxxurus.</string>
+    <string name="data_storage_settings">Dacarsi ciggiile</string>
+    <string name="data_settings_open">Xagaa ciggiile</string>
+    <string name="data_storage_close">Alif</string>
+    <string name="data_damaged">App data baytehiih tan. Tu ma duugumminna.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Okuvamile</string>
+    <string name="settings_section_data">Idatha</string>
+    <string name="settings_language">Ulimi lohlelo</string>
+    <string name="settings_system_default">Okuzenzakalelayo kwesistimu</string>
+    <string name="settings_region">Ifomethi yesifunda</string>
+    <string name="settings_theme">Itimu</string>
+    <string name="settings_theme_light">Okukhanyayo</string>
+    <string name="settings_theme_dark">Okumnyama</string>
+    <string name="settings_currency_change">Amanani emali asefakiwe ahlala enjalo, akhonjiswa kuphela ngemali entsha.</string>
+    <string name="settings_icon_style">Isitayela sezithonjana</string>
+    <string name="settings_icon_multicolored">Imibala eminingi</string>
+    <string name="settings_icon_black_white">Okumnyama nokumhlophe</string>
+    <string name="settings_export_format">Ifomethi ezenzakalelayo</string>
+    <string name="settings_export_delimiter">Isihlukanisi se-CSV</string>
+    <string name="settings_delimiter_region">Ngokwesifunda</string>
+    <string name="settings_delimiter_comma">Ukhefana (,)</string>
+    <string name="settings_delimiter_semicolon">Isemikholoni (;)</string>
+    <string name="settings_delimiter_tab">Ithebhu</string>
+    <string name="settings_export_language">Ulimi lokuthekelisa</string>
+    <string name="settings_same_as_app">Kufana nohlelo</string>
+    <string name="settings_export_region">Ifomethi yesifunda yokuthekelisa</string>
+    <string name="settings_export_machine">Okwamakhompyutha (ISO)</string>
+    <string name="settings_export_value_keys">Faka amakhodi amanani</string>
+    <string name="settings_export_recipient">Umamukeli we-imeyili ozenzakalelayo</string>
+    <string name="settings_export_subject">Isihloko se-imeyili</string>
+    <string name="settings_export_notice">Bonisa isaziso sobumfihlo ngaphambi kokuthekelisa</string>
+    <string name="settings_search_accents">Ukusesha akuzinaki izimpawu zokuphimisela</string>
+</resources>

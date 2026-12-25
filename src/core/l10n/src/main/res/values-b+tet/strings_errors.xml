@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Armazenamentu ekipamentu nian nakonu. Halo fatin mamuk no koko fali.</string>
+    <string name="errors_save_failed">La konsege rai. Koko fali.</string>
+    <string name="errors_settings_unreadable">La bele lee konfigurasaun. Koko fali.</string>
+    <string name="errors_settings_reset">Konfigurasaun aat ona no hahú fali husi foun. Haree fali.</string>
+</resources>

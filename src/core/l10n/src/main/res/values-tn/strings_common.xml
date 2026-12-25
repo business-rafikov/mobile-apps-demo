@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Morago</string>
+    <string name="common_busy">E a dira…</string>
+    <string name="common_busy_still_working">E sa ntse e dira. Se se ka tsaya nakwana.</string>
+    <string name="common_action_ok">Go siame</string>
+    <string name="common_action_cancel">Khansela</string>
+    <string name="common_search_label">Batla</string>
+    <string name="common_search_nothing_found">Ga go sepe se se bonweng</string>
+    <string name="common_action_retry">Leka gape</string>
+    <string name="common_action_home">Gae</string>
+    <string name="common_action_filter">Sefa</string>
+    <string name="common_action_add_new">Oketsa se sešwa</string>
+    <string name="common_action_delete">Phimola</string>
+    <string name="common_action_done">Go weditswe</string>
+    <string name="common_action_export">Ntsha</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">E a khansela…</string>
+    <string name="common_progress_cancel_title">E emisiwe jaanong?</string>
+    <string name="common_progress_cancel_body">Se se dirilweng go fitlha jaanong se tla latlhiwa.</string>
+    <string name="common_progress_cancel_confirm">Emisa</string>
+    <string name="common_progress_cancel_keep">Tswelela</string>
+</resources>

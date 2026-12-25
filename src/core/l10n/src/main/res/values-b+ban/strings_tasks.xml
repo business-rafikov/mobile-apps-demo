@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Durung wenten pakaryan</string>
+    <string name="tasks_empty_body">Pakaryan sane katambahang olih ragane jagi kaanggen iriki.</string>
+    <string name="tasks_no_match">Nenten wenten pakaryan sane cocok sareng filter ragane.</string>
+    <string name="tasks_new_title">Pakaryan anyar</string>
+    <string name="tasks_show_done">Cihnayang pakaryan sane sampun puput</string>
+    <string name="tasks_description_label">Katerangan</string>
+    <string name="tasks_details_label">Rincian</string>
+    <string name="tasks_severity_label">Kapentingan</string>
+    <string name="tasks_severity_standard">Biasa</string>
+    <string name="tasks_severity_important">Penting</string>
+    <string name="tasks_severity_critical">Penting pisan</string>
+    <string name="tasks_type_task">Pakaryan</string>
+    <string name="tasks_type_issue">Pikobet</string>
+    <string name="tasks_deadline_label">Wates galah</string>
+    <string name="tasks_cost_label">Prabea</string>
+    <string name="tasks_done_label">Puput</string>
+    <string name="tasks_assignee_label">Sane ngambel</string>
+    <string name="tasks_assignee_choose">Pilih sane ngambel</string>
+    <string name="tasks_item_choose">Pilih pakaryan</string>
+</resources>

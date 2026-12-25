@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Yi chhu ne sahi phone number. Yi theek kariv, ya amyuk mulk tsaariv te izafi hindsi hataviv.</string>
+    <string name="form_phone_country_choose">Mulk tsaariv</string>
+    <string name="form_phone_country_title">Numberuk mulk</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Haale istemal karmati</string>
+    <string name="form_phone_country_all">Saeri mulk te ilaqi</string>
+    <string name="form_error_required">Zaroori</string>
+    <string name="form_error_not_a_number">Akh adad darj kariv.</string>
+    <string name="form_error_ambiguous_number">Yi adad chhu ne saaf. Ashariyi khatre kariv %1$s istemal te sasi hindi faasil mi lagaviv.</string>
+    <string name="form_error_format">Format chhu ne sahi.</string>
+    <string name="form_error_below_min">Kam az kam %1$s gatshi aasun.</string>
+    <string name="form_error_above_max">Zyada khoti zyada %1$s gatshi aasun.</string>
+    <string name="form_error_phone_characters">Sirf hindsi, +, khaali jaay, dash te bracket kariv istemal.</string>
+    <string name="form_error_email">name@example.com hishi email pati darj kariv.</string>
+    <string name="form_error_no_currency">Kanh currency chhe ne set. Settings manz tsaariv akh.</string>
+    <string name="form_error_scan">Yi code heki ne istemal sapdith. Yi pariv dobara.</string>
+    <string name="form_error_value">Yi qadar heki ne istemal sapdith. Yi kariv dobara darj.</string>
+    <string name="form_error_messenger_no_phone">Yi service chhe ne lukan phone number zariyi tshandan. Username darj kariv.</string>
+    <string name="form_error_messenger_username">Yi username ya ID chhu ne yith serviceas khatre sahi.</string>
+    <string name="form_error_messenger_link">Yi link chhu ne yith servicech profile link.</string>
+    <string name="form_error_messenger_workspace">Workspaceuk naav darj kariv ami kis patas peth (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengeruk naav darj kariv (zyada khoti zyada 50 harf).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kam az kam %d harf darj kariv.</item>
+        <item quantity="other">Kam az kam %d harf darj kariv.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Zyada khoti zyada %d harf kariv istemal.</item>
+        <item quantity="other">Zyada khoti zyada %d harf kariv istemal.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Ashariyi pati zyada khoti zyada %d hindsi kariv istemal.</item>
+        <item quantity="other">Ashariyi pati zyada khoti zyada %d hindsi kariv istemal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kam az kam %d option tsaariv.</item>
+        <item quantity="other">Kam az kam %d option tsaariv.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Zyada khoti zyada %d option tsaariv.</item>
+        <item quantity="other">Zyada khoti zyada %d option tsaariv.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set ne</string>
+    <string name="form_boolean_yes">Aa</string>
+    <string name="form_boolean_no">Ne</string>
+    <string name="form_action_clear">Saaf kariv</string>
+    <string name="form_time_title">Waq tsaariv</string>
+    <string name="form_currency_title">Currency</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Wuni chhu ne kenh parne aamut</string>
+    <string name="form_scan_read">Photo peth pariv</string>
+    <string name="form_scan_read_again">Dobara pariv</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

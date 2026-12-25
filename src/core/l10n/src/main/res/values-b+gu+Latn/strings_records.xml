@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Hajee koee record nathee</string>
+    <string name="records_empty_body_add">Tame umerelaa record aheen dekhaay chhe.</string>
+    <string name="records_load_failed">Record load thaee shakyaa naheen.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Koee pan</string>
+    <string name="records_no_match">Tamaaree shodh athavaa filter saathe koee record mel khaato nathee.</string>
+    <string name="records_clear_search_and_filters">Shodh ane filter door karo</string>
+    <string name="records_delete_title">Aa record dileet karavo chhe?</string>
+    <string name="records_delete_body">Tenaa photaa, audio clip, link ane sev na thayelaa pheraphaaro pan dileet thashe. Aa paachhun pheravee shakaatun nathee.</string>
+    <string name="records_delete_photos">Photaa: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Pasand karelaa record dileet karavaa chhe?</string>
+    <string name="records_delete_many_body">Temanaa photaa, audio clip, link ane sev na thayelaa pheraphaaro pan dileet thashe. Aa paachhun pheravee shakaatun nathee.</string>
+    <string name="records_selected_count">Pasand karelaa: %1$d</string>
+    <string name="records_select_all">Badhaa pasand karo</string>
+    <string name="records_delete_failed">Dileet thaee shakyun naheen. Pharee prayaas karo.</string>
+    <string name="records_missing">Aa record have astitvamaan nathee.</string>
+    <string name="records_item_none">Koee record nathee</string>
+    <string name="records_item_choose">Record pasand karo</string>
+    <string name="records_filter_more">Vadhu filter</string>
+    <string name="records_filter_form_body">Tame vaaparo te darek jooth maan ochhaamaan ochhee ek pasandgee saathe maltaa record bataave chhe. Shreneemaan tenee petaashreneeo saamel chhe.</string>
+    <string name="records_filter_task_types">Kaamnaa prakaar</string>
+    <string name="records_filter_apply">Record bataavo</string>
+</resources>

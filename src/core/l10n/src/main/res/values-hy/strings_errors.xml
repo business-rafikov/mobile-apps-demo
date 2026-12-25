@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Սարքի հիշողությունը լցված է։ Ազատեք տեղ և կրկին փորձեք։</string>
+    <string name="errors_save_failed">Չհաջողվեց պահել։ Կրկին փորձեք։</string>
+    <string name="errors_settings_unreadable">Հնարավոր չէ կարդալ կարգավորումները։ Կրկին փորձեք։</string>
+    <string name="errors_settings_reset">Կարգավորումները վնասված էին և վերակայվել են։ Ստուգեք դրանք։</string>
+</resources>

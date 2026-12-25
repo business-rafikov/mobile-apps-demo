@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Mímá kpo zeró kpo</string>
+    <string name="calculation_error_overflow">Nɔ́mɛ̌lo ɔ klo tawun</string>
+    <string name="calculation_error_invalid_input">Nǔ e a wlan ɔ sɔgbe ǎ</string>
+    <string name="calculation_verify_results">Kpɔ́n tagba ɔ cobo zán ɖò acɛkpikpa sín azɔ̌ mɛ.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Формат</string>
+    <string name="export_file_summary">Хураангуй</string>
+    <string name="export_file_created">Үүсгэсэн</string>
+    <string name="export_count">Бичлэг: %1$d</string>
+    <string name="export_format_xlsx">Хүснэгтэн файл (XLSX)</string>
+    <string name="export_format_csv">Энгийн хүснэгт (CSV)</string>
+    <string name="export_format_txt">Уншихад хялбар текст (TXT)</string>
+    <string name="export_include_photos">Зураг оруулах</string>
+    <string name="export_include_audio">Аудио клип оруулах</string>
+    <string name="export_state_protected">Файлыг нууц үгээр хамгаална.</string>
+    <string name="export_state_unprotected">Файл хамгаалагдахгүй. Файлыг авсан хэн ч, мөн мессеж эсвэл имэйлийн үйлчилгээ үүнийг унших боломжтой.</string>
+    <string name="export_password_label">Нууц үг</string>
+    <string name="export_password_show">Нууц үгийг харуулах</string>
+    <string name="export_password_hide">Нууц үгийг нуух</string>
+    <string name="export_password_generate">Нууц үг үүсгэх</string>
+    <string name="export_password_too_short">Дор хаяж %1$d тэмдэгт ашиглана уу.</string>
+    <string name="export_password_weak">Сул нууц үг</string>
+    <string name="export_password_medium">Дунд зэргийн нууц үг</string>
+    <string name="export_password_strong">Хүчтэй нууц үг</string>
+    <string name="export_password_guidance">Нууц үгийг файлаас өөр сувгаар илгээнэ үү. Хүлээн авагчид AES-ээр шифрлэсэн ZIP файл нээдэг програм хэрэгтэй, жишээ нь 7-Zip, WinRAR эсвэл Keka.</string>
+    <string name="export_notice_title">Экспортлохын өмнө</string>
+    <string name="export_notice_body">• Файл энэ аппын хамгаалалтаас гарна.\n• Хэн хүлээн авах, хэрхэн илгээхийг та өөрөө хариуцна.\n• Мессенжер эсвэл имэйлээр илгээсэн хувийн мэдээлэлд мэдээлэл хамгаалах хууль үйлчилж болно.</string>
+    <string name="export_notice_hide">Дахин бүү харуул</string>
+    <string name="export_create">Файл үүсгэх</string>
+    <string name="export_phase_preparing">Бэлтгэж байна…</string>
+    <string name="export_phase_records">Бичлэгүүдийг бичиж байна…</string>
+    <string name="export_phase_attachments">Зураг, аудио клип нэмж байна…</string>
+    <string name="export_phase_finishing">Дуусгаж байна…</string>
+    <string name="export_failed">Файл үүсгэж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="export_storage_full">Зай хүрэлцэхгүй байна. Дор хаяж %1$s чөлөөлөөд дахин оролдоно уу.</string>
+    <string name="export_ready">Файл бэлэн боллоо.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

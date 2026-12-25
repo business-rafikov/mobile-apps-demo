@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Shoonyaane bhaagaakaar</string>
+    <string name="calculation_error_overflow">Sankhyaa khoop mothee aahe</string>
+    <string name="calculation_error_invalid_input">Ayogy maahitee</string>
+    <string name="calculation_verify_results">Adhikrut vaaparaapoorvee nikaal tapaasaa.</string>
+</resources>

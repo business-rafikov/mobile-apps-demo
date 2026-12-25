@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସ୍ଥାନ ନାହିଁ</string>
+    <string name="locations_no_match">ଆପଣଙ୍କ ଫିଲ୍ଟର ସହିତ କୌଣସି ସ୍ଥାନ ମେଳ ଖାଉନାହିଁ।</string>
+    <string name="locations_new_title">ନୂଆ ସ୍ଥାନ</string>
+    <string name="locations_coordinates_label">ସ୍ଥାନାଙ୍କ</string>
+    <string name="locations_coordinates_get">ସ୍ଥାନାଙ୍କ ନିଅନ୍ତୁ</string>
+    <string name="locations_latitude">ଅକ୍ଷାଂଶ</string>
+    <string name="locations_longitude">ଦ୍ରାଘିମା</string>
+    <string name="locations_accuracy">ସଠିକତା</string>
+    <string name="locations_accuracy_meters">ସଠିକତା (m)</string>
+    <string name="locations_measured">ମାପ ସମୟ</string>
+    <string name="locations_coordinates_explanation">ଆପ୍ ଏହି ଡିଭାଇସର ଅବସ୍ଥାନ 30 ସେକେଣ୍ଡ ପର୍ଯ୍ୟନ୍ତ ପଢ଼େ ଏବଂ ସବୁଠାରୁ ସଠିକ ଫଳାଫଳ ରଖେ।</string>
+    <string name="locations_precise">ସଠିକ</string>
+    <string name="locations_approximate">ଆନୁମାନିକ</string>
+    <string name="locations_failed">ଅବସ୍ଥାନ ଜଣାପଡ଼ିଲା ନାହିଁ।</string>
+    <string name="locations_off">ଏହି ଡିଭାଇସରେ ଲୋକେସନ ବନ୍ଦ ଅଛି।</string>
+    <string name="locations_permission_off">ଆପ୍ ଏହି ଡିଭାଇସର ଲୋକେସନ ବ୍ୟବହାର କରିପାରିବ ନାହିଁ। ଆପଣ ସେଟିଂସରେ ଅନୁମତି ଦେଇପାରିବେ।</string>
+    <string name="locations_item_choose">ସ୍ଥାନ ଚୟନ କରନ୍ତୁ</string>
+</resources>

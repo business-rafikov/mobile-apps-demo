@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Tin dɛn</string>
+    <string name="home_section_tasks">Wok dɛn</string>
+    <string name="home_section_contacts">Kɔntakt dɛn</string>
+    <string name="home_section_groups">Grup dɛn</string>
+    <string name="home_section_categories">Kayn dɛn</string>
+    <string name="home_section_locations">Ples dɛn</string>
+    <string name="home_section_settings">Sɛtin dɛn</string>
+    <string name="home_action_new_item">Nyu tin</string>
+</resources>

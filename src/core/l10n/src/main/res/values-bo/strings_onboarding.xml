@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ཁྱེད་ཀྱི་སྐད་ཡིག་འདེམས་རོགས།</string>
+    <string name="onboarding_continue">མུ་མཐུད།</string>
+    <string name="onboarding_adult_title">ཁྱེད་ལོ་ 18 འམ་དེ་ལས་ལྷག་ཡིན་ནམ།</string>
+    <string name="onboarding_adult_body">app འདི་ན་སོ་ལོན་པ་ཁོ་ནའི་ཆེད་ཡིན། ཁྱེད་ལོ་ 18 འམ་དེ་ལས་ལྷག་ཡིན་པ་ར་སྤྲོད་བྱེད་རོགས།</string>
+    <string name="onboarding_adult_yes">ཡིན། ང་ལོ་ 18 འམ་དེ་ལས་ལྷག་ཡིན།</string>
+    <string name="onboarding_adult_no">མིན།</string>
+    <string name="onboarding_not_adult_title">ན་སོ་ལོན་པ་ཁོ་ནའི་ཆེད།</string>
+    <string name="onboarding_not_adult_body">app འདི་བེད་སྤྱོད་བྱེད་པར་ཁྱེད་ལོ་ 18 འམ་དེ་ལས་ལྷག་དགོས།</string>
+    <string name="onboarding_close_app">app ཁ་རྒྱག</string>
+    <string name="onboarding_terms_title">ཆ་རྐྱེན་དང་སྒེར་གསང་།</string>
+    <string name="onboarding_terms_body">གཤམ་གྱི་ཡིག་ཆ་རེ་རེ་ཁ་ཕྱེ་ནས་ཀློག་རོགས། དང་ལེན་མནན་ན་ཁྱེད་ཀྱིས་བེད་སྤྱོད་ཀྱི་ཆ་རྐྱེན་ལ་མོས་མཐུན་བྱས་པ་དང་། སྒེར་གསང་སྲིད་ཇུས་བཀླགས་ཟིན་པ་ར་སྤྲོད་བྱས་པ་ཡིན།</string>
+    <string name="onboarding_terms_updated_title">ཆ་རྐྱེན་གསར་བཅོས།</string>
+    <string name="onboarding_terms_updated_body">ང་ཚོའི་ཁྲིམས་ཀྱི་ཡིག་ཆ་བསྒྱུར་བཅོས་བྱུང་ཡོད། གཤམ་གྱི་ཡིག་ཆ་རེ་རེ་ཁ་ཕྱེ་ནས་ཀློག་རོགས། དེ་ནས་ app མུ་མཐུད་བེད་སྤྱོད་ཆེད་དང་ལེན་མནན་རོགས།</string>
+    <string name="onboarding_terms_opened">ཁ་ཕྱེ་ཟིན།</string>
+    <string name="onboarding_terms_not_opened">ད་དུང་ཁ་ཕྱེ་མེད།</string>
+    <string name="onboarding_terms_open_hint">དང་ལེན་སྤྱོད་ཐུབ་པར་ཡིག་ཆ་རེ་རེ་ཁ་ཕྱེ་རོགས།</string>
+    <string name="onboarding_terms_accept">དང་ལེན།</string>
+    <string name="onboarding_encryption_title">ཁྱེད་ཀྱི་གཞི་གྲངས་དང་གསང་སྦས།</string>
+    <string name="onboarding_encryption_body">སྔོན་སྒྲིག་ལྟར་ཁྱེད་ཀྱི་གཞི་གྲངས་སྒྲིག་ཆས་འདིའི་ནང་གསང་སྦས་མེད་པར་ཉར་གྱི་ཡོད། གསང་སྦས་དགོས་ན། གལ་ཆེའི་གཞི་གྲངས་མ་བཅུག་གོང་དེ་ཁ་ཕྱེ་རོགས། གསང་སྦས་མེད་པར་ཉར་ཟིན་པའི་གཞི་གྲངས་དེ་རྗེས་སུ་སྒྲིག་ཆས་ཀྱི་ཉར་ཚགས་ས་ནས་ཡིད་ཆེས་ངང་སུབ་མི་ཐུབ།</string>
+    <string name="onboarding_encryption_turn_on">གསང་སྦས་ཁ་ཕྱེ།</string>
+    <string name="onboarding_encryption_not_now">ད་ལྟ་མིན།</string>
+    <string name="onboarding_region_title">རྒྱལ་ཁབ་དང་དངུལ་ལོར།</string>
+    <string name="onboarding_region_body">ཨང་གྲངས་དང་ཚེས་གྲངས། ཁ་པར་ཨང་གྲངས་བཅས་ཇི་ལྟར་སྟོན་པ་ཁྱེད་ཀྱི་རྒྱལ་ཁབ་ཀྱིས་ཐག་གཅོད། དངུལ་ལོར་འདི་མཉེན་ཆས་ནང་གི་དངུལ་འབོར་ཡོངས་ལ་བེད་སྤྱོད་བྱེད།</string>
+    <string name="onboarding_region_country_label">རྒྱལ་ཁབ་བམ་ས་ཁུལ།</string>
+    <string name="onboarding_region_currency_choose">དངུལ་ལོར་འདེམས།</string>
+</resources>

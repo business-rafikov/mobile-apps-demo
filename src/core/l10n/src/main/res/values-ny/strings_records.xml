@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Palibe mbiri pano</string>
+    <string name="records_empty_body_add">Mbiri zimene mumawonjezera zidzawonekera pano.</string>
+    <string name="records_load_failed">Mbiri sizinathe kutsegulidwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Konzani: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Iliyonse</string>
+    <string name="records_no_match">Palibe mbiri yogwirizana ndi kusaka kwanu kapena zosefera.</string>
+    <string name="records_clear_search_and_filters">Fufutani kusaka ndi zosefera</string>
+    <string name="records_delete_title">Chotsani mbiri iyi?</string>
+    <string name="records_delete_body">Zithunzi zake, mawu, maulalo ndi zosintha zosasungidwa zichotsedwanso. Izi sizingathetsedwe.</string>
+    <string name="records_delete_photos">Zithunzi: %1$d</string>
+    <string name="records_delete_clips">Mawu: %1$d</string>
+    <string name="records_delete_many_title">Chotsani mbiri zosankhidwa?</string>
+    <string name="records_delete_many_body">Zithunzi zawo, mawu, maulalo ndi zosintha zosasungidwa zichotsedwanso. Izi sizingathetsedwe.</string>
+    <string name="records_selected_count">Zosankhidwa: %1$d</string>
+    <string name="records_select_all">Sankhani zonse</string>
+    <string name="records_delete_failed">Kuchotsa kwalephera. Yesaninso.</string>
+    <string name="records_missing">Mbiri iyi kulibenso.</string>
+    <string name="records_item_none">Palibe mbiri</string>
+    <string name="records_item_choose">Sankhani mbiri</string>
+    <string name="records_filter_more">Masefa ena</string>
+    <string name="records_filter_form_body">Imaonetsa mbiri zogwirizana ndi chinthu chimodzi kapena kuposa chomwe mwasankha m\'gulu lililonse lomwe mukugwiritsa ntchito. Gulu limaphatikizapo timagulu take.</string>
+    <string name="records_filter_task_types">Mitundu ya ntchito</string>
+    <string name="records_filter_apply">Onetsani mbiri</string>
+</resources>

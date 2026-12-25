@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Lee QR</string>
+    <string name="capture_qr_tips_body">Ekipamentu ida-ne\'e lee QR husi ita-nia foto. Atu hetan rezultadu di\'ak:\n• Foti foto ba QR ida de\'it. Se foto hatudu QR oioin barak, la lee ida.\n• Tau QR tomak iha foto, inklui ninin naroman iha ninia sorin.\n• Haree katak QR moos, iha naroman natoon, la ki\'ik liu no foti husi oin.\n• Evita refleksaun, kuak no superfísie ne\'ebé kurva.\nIha QR balu ne\'ebé la bele lee: ne\'ebé aat ka ho dekorasaun barak (logo boot, kontraste ki\'ik), tipu ki\'ik hanesan Micro QR no QR retangulár, QR ne\'ebé fahe ba code barak ne\'ebé ligadu, no tipu barcode seluk.</string>
+    <string name="capture_barcode_tips_title">Lee barcode</string>
+    <string name="capture_barcode_tips_body">Ekipamentu ida-ne\'e lee barcode husi ita-nia foto. Atu hetan rezultadu di\'ak:\n• Foti foto ba barcode ida de\'it. Se foto hatudu barcode oioin barak, la lee ida.\n• Tau barcode tomak iha foto, inklui ninin naroman iha rohan rua.\n• Kaer kámara los no besik atu liña sira enxe parte boot husi foto nia luan, no haree katak sira moos.\n• Evita refleksaun no superfísie ne\'ebé kurva.\nIha barcode balu ne\'ebé la bele lee: ne\'ebé aat, kotu ka ki\'ik liu, barcode ne\'ebé tau leten ba malu, no code 2D hanesan QR.</string>
+    <string name="capture_action_save">Rai</string>
+    <string name="capture_saved">Rejistu rai ona</string>
+    <string name="capture_save_failed">La bele rai rejistu. Koko fali.</string>
+    <string name="capture_unsaved_title">Soe buat ne\'ebé hatama?</string>
+    <string name="capture_unsaved_body">Seidauk rai rejistu ida-ne\'e. Se ita sai agora, buat ne\'ebé ita hatama sei lakon.</string>
+    <string name="capture_unsaved_discard">Soe</string>
+    <string name="capture_unsaved_keep">Kontinua edita</string>
+    <string name="capture_draft_resume_text">Ita iha rejistu ida ne\'ebé seidauk rai husi %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ita iha mudansa sira ne\'ebé seidauk rai husi %1$s.</string>
+    <string name="capture_draft_resume">Kontinua</string>
+    <string name="capture_draft_discard">Soe ida-ne\'e</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d husi %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Aumenta pelumenus foto %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Foti foto</string>
+    <string name="capture_photo_choose">Hili foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Uluk liu</string>
+    <string name="capture_attachment_later">Depois liu</string>
+    <string name="capture_attachment_remove">Hasai</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d husi %2$d klipe áudiu</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Aumenta pelumenus klipe áudiu %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">To\'o %1$s kada klipe</string>
+    <string name="capture_audio_clip">Klipe %1$d, %2$s</string>
+    <string name="capture_audio_play">Toka</string>
+    <string name="capture_audio_stop_playback">Para</string>
+    <string name="capture_audio_record">Grava</string>
+    <string name="capture_audio_choose">Hili arkivu áudiu</string>
+    <string name="capture_audio_recording">Grava hela %1$s</string>
+    <string name="capture_audio_stop_recording">Para</string>
+    <string name="capture_media_processing">Prosesa hela…</string>
+    <string name="capture_microphone_title">Mikrofone</string>
+    <string name="capture_microphone_explanation">Atu grava klipe áudiu, aplikasaun ida-ne\'e presiza asesu ba mikrofone. Nia grava de\'it bainhira ita grava klipe, no rai klipe sira iha ekipamentu ida-ne\'e.</string>
+    <string name="capture_microphone_continue">Kontinua</string>
+    <string name="capture_microphone_off">Asesu ba mikrofone taka ona ba aplikasaun ida-ne\'e, tan ne\'e nia la bele grava. Ita bele loke iha konfigurasaun aplikasaun nian, ka aumenta arkivu áudiu.</string>
+    <string name="capture_microphone_settings">Loke konfigurasaun</string>
+    <string name="capture_scan_take_picture">Foti foto</string>
+    <string name="capture_scan_choose_picture">Hili foto</string>
+    <string name="capture_scan_not_found">La hetan code iha foto. Haree dika sira no koko fali.</string>
+    <string name="capture_scan_several">Foto hatudu code barak. Foti foto ba code ida de\'it.</string>
+    <string name="capture_scan_unreadable">La bele lee foto ida-ne\'e.</string>
+    <string name="capture_photo_limit">Rejistu iha ona foto barak liu ne\'ebé permite.</string>
+    <string name="capture_photo_unreadable">La bele uza foto ida-ne\'e.</string>
+    <string name="capture_audio_limit">Rejistu iha ona klipe áudiu barak liu ne\'ebé permite.</string>
+    <string name="capture_audio_too_long">Klipe áudiu ida-ne\'e naruk liu.</string>
+    <string name="capture_audio_unreadable">La bele uza arkivu áudiu ida-ne\'e.</string>
+    <string name="capture_audio_recording_failed">Gravasaun la bele hahú. Koko fali.</string>
+    <string name="capture_audio_playback_failed">La bele toka klipe áudiu ida-ne\'e.</string>
+</resources>

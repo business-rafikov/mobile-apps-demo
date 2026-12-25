@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilia an imo yinaknan</string>
+    <string name="onboarding_continue">Padayon</string>
+    <string name="onboarding_adult_title">18 anyos ka na o labaw pa?</string>
+    <string name="onboarding_adult_body">Ini nga app para la ha mga hamtong. Alayon kumpirmaha nga 18 anyos ka na o labaw pa.</string>
+    <string name="onboarding_adult_yes">Oo, 18 anyos na ako o labaw pa</string>
+    <string name="onboarding_adult_no">Diri</string>
+    <string name="onboarding_not_adult_title">Para la ha hamtong</string>
+    <string name="onboarding_not_adult_body">Kinahanglan 18 anyos ka o labaw pa agud magamit ini nga app.</string>
+    <string name="onboarding_close_app">Sirhi an app</string>
+    <string name="onboarding_terms_title">Termino ngan privacy</string>
+    <string name="onboarding_terms_body">Alayon bukasa ngan basaha an kada dokumento ha ubos. Kon pindutun mo an Karawata, uyon ka ha Mga Termino han Paggamit ngan kumpirmado nga nabasa mo an Polisiya ha Privacy.</string>
+    <string name="onboarding_terms_updated_title">Ginbag-o nga termino</string>
+    <string name="onboarding_terms_updated_body">Nagbag-o an amon legal nga mga dokumento. Alayon bukasa ngan basaha an kada dokumento ha ubos, katapos pinduta an Karawata agud padayon nga magamit an app.</string>
+    <string name="onboarding_terms_opened">Nabuksan</string>
+    <string name="onboarding_terms_not_opened">Waray pa nabuksan</string>
+    <string name="onboarding_terms_open_hint">Bukasa an kada dokumento agud magamit an Karawata.</string>
+    <string name="onboarding_terms_accept">Karawata</string>
+    <string name="onboarding_encryption_title">An imo data ngan encryption</string>
+    <string name="onboarding_encryption_body">Ha default, an imo data gintitipigan nga waray naka-encrypt hini nga device. Kon karuyag mo hin encryption, bukasa ini antes ka magsulod hin sensitibo nga data: an data nga natipigan han una nga waray naka-encrypt diri na masisiguro nga mapapanas ha storage han device ha urhi.</string>
+    <string name="onboarding_encryption_turn_on">Bukasa an encryption</string>
+    <string name="onboarding_encryption_not_now">Diri pa yana</string>
+    <string name="onboarding_region_title">Nasud ngan kwarta</string>
+    <string name="onboarding_region_body">An imo nasud an nagtatapod kon paonan-o ipapakita an mga numero, petsa ngan numero han telepono. An kwarta ginagamit ha ngatanan nga kantidad ha app.</string>
+    <string name="onboarding_region_country_label">Nasud o rehiyon</string>
+    <string name="onboarding_region_currency_choose">Pagpili hin kwarta</string>
+</resources>

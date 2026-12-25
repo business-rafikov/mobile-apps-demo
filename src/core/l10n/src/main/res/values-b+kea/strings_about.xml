@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code é un marka rejistadu di DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Termus di Uzu</string>
+    <string name="about_legal_privacy">Pulítika di Privasidadi</string>
+    <string name="about_legal_addendum">Termus adisional</string>
+    <string name="about_title">Sobri aplikason</string>
+    <string name="about_contacts">Kontatus di dizenvolvedor</string>
+    <string name="about_contacts_subject">Pergunta sobri %1$s</string>
+    <string name="about_contacts_hint">Mensajen ta mandadu ku aplikason ki bu skodje, y se pulítika di privasidadi ta aplika. Ka bu manda dadus pesual di otus pesoa.</string>
+    <string name="about_open_failed">Ninhun aplikason ka ta konsigi abri es.</string>
+    <string name="about_copy">Kopia</string>
+    <string name="about_version">Verson di aplikason</string>
+    <string name="about_copyright">© %1$s %2$s. Tudu direitu rezervadu.</string>
+    <string name="about_licences">Lisensas di kódigu abertu</string>
+    <string name="about_diagnostics_send">Manda diagnóstiku</string>
+    <string name="about_diagnostics_clear">Linpa rejistu di diagnóstiku</string>
+    <string name="about_diagnostics_preview">É es mê ki ta mandadu.</string>
+    <string name="about_diagnostics_empty">Rejistu sta baziu.</string>
+</resources>

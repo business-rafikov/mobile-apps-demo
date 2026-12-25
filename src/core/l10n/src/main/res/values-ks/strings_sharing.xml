@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ای میل</string>
+    <string name="sharing_target_more">بیٚیہِ…</string>
+    <string name="sharing_target_save">ڈِوایسَس پؠٹھ محفوٗظ کٔرِو</string>
+    <string name="sharing_subject">%1$s – ڈیٹا برآمد، %2$s</string>
+    <string name="sharing_body">رَلٲوِتھ فائل: %2$s، ریکارڈ: %1$d</string>
+    <string name="sharing_large_file">یہِ فائل چھےٚ بٔڈ (%1$s)۔ واریاہ ای میل سٔروس چھِ نہٕ 20 MB کھۄتہٕ بٔڈۍ اٹیچمنٹ نِوان۔</string>
+    <string name="sharing_app_missing">یہِ ایپ ہیوٚک نہٕ کھُلِتھ۔ بیاکھ ژٲرِو۔</string>
+    <string name="sharing_file_expired">فائل چھےٚ نہٕ وُنۍ دٔستیاب۔ دوبارٕ بنٲوِو۔</string>
+    <string name="sharing_saved">فائل گٔیہِ محفوٗظ</string>
+    <string name="sharing_save_failed">فائل ہیٚژ نہٕ محفوٗظ گٔژھِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="sharing_history_title">ایکسپورٹ تہٕ شیر فایلہٕ</string>
+    <string name="sharing_history_empty">وُنہِ چھِ نہٕ کانٛہہ فایل</string>
+    <string name="sharing_history_note">یہِ فہرست چھِ نہٕ ہاوان زِ فایل واژ کِنہٕ نہٕ۔</string>
+    <string name="sharing_history_other_app">بیاکھ ایپ</string>
+    <string name="sharing_history_encrypted">اِنکرپٹ کٔرمٕژ</string>
+</resources>

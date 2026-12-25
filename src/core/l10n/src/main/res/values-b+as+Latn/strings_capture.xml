@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR parhaa</string>
+    <string name="capture_qr_tips_body">QR aaponaar photor paraa ei deviceate parhaa hay. Bhaal phalaaphalar baabe:\n• Kewal etaa QR-r photo tolak. Photot keibaataao beleg beleg QR thaakile etaao parhaa nahay.\n• Saariophaalar paatal kaaxere xaite gotei QR photot raakhak.\n• QR xpaxt, bhaal poharat, bar xaru nohowaa aaru xanmukhar paraa tolaa howaato nixsit karak.\n• Sikamikani, bhaanj aaru benkaa pruxth eraai salak.\nKisumaan QR parhib nowaari: Beyaa howaa baa barakai xajowaa (daanar logo, kam kanatraaxt), Micro QR aaru aayataakaar QR-r dare xaru prakaar, keibaataao xanyukt kaodat bhagowaa QR, aaru any prakaarar barcode.</string>
+    <string name="capture_barcode_tips_title">Barcode parhaa</string>
+    <string name="capture_barcode_tips_body">Barcode aaponaar photor paraa ei deviceate parhaa hay. Bhaal phalaaphalar baabe:\n• Kewal etaa barcoder photo tolak. Photot keibaataao beleg beleg barcode thaakile etaao parhaa nahay.\n• Duyotaa moorar paatal anxare xaite gotei barcode photot raakhak.\n• Camera pon aaru imaan osarat dharak yaate rekhaabore photor bahalar besibhaag anx pooraay, aaru xeibor xpaxt howaato nixsit karak.\n• Sikamikani aaru benkaa pruxth eraai salak.\nKisumaan barcode parhib nowaari: Beyaa howaa, kataa baa bar xaru, etaar oparat aanato xajowaa barcode, aaru QR-r dare 2D kaod.</string>
+    <string name="capture_action_save">Save karak</string>
+    <string name="capture_saved">Record save haol</string>
+    <string name="capture_save_failed">Record save karib paraa nagol. Punar sextaa karak.</string>
+    <string name="capture_unsaved_title">Diyaa tathy baad dibane?</string>
+    <string name="capture_unsaved_body">Ei record etiyaao save howaa naai. Etiyaa olaai gaole aapuni diyaa tathy heraai yaab.</string>
+    <string name="capture_unsaved_discard">Baad diyak</string>
+    <string name="capture_unsaved_keep">Xampaadanaa calaok</string>
+    <string name="capture_draft_resume_text">Aaponaar osarat %1$s-r etaa save nakaraa record aase.</string>
+    <string name="capture_draft_resume_changes_text">Aaponaar osarat %1$s-r save nakaraa salsalani aase.</string>
+    <string name="capture_draft_resume">Abyaahat raakhak</string>
+    <string name="capture_draft_discard">Eito aantaraaok</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d taar bhitarat %1$d taa photo</item>
+        <item quantity="other">%2$d taar bhitarat %1$d taa photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Antatah %d taa photo yog karak.</item>
+        <item quantity="other">Antatah %d taa photo yog karak.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo tolak</string>
+    <string name="capture_photo_choose">Photo baasak</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Aagalai</string>
+    <string name="capture_attachment_later">Pisalai</string>
+    <string name="capture_attachment_remove">Aantaraaok</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d taar bhitarat %1$d taa audio clip</item>
+        <item quantity="other">%2$d taar bhitarat %1$d taa audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Antatah %d taa audio clip yog karak.</item>
+        <item quantity="other">Antatah %d taa audio clip yog karak.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Pratito clip xarbaadhik %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Bajaaok</string>
+    <string name="capture_audio_stop_playback">Rakhaaok</string>
+    <string name="capture_audio_record">Record karak</string>
+    <string name="capture_audio_choose">Audio file baasak</string>
+    <string name="capture_audio_recording">Record hai aase %1$s</string>
+    <string name="capture_audio_stop_recording">Rakhaaok</string>
+    <string name="capture_media_processing">Prakriyaa sali aase…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karibalai ei appak microphoner prayojan. Aapuni clip record karontehe i record kare, aaru clipbor ei deviceate raakhe.</string>
+    <string name="capture_microphone_continue">Abyaahat raakhak</string>
+    <string name="capture_microphone_off">Ei appar baabe microphoner anumati bandh aase, xeye i record karib nowaare. Aapuni appar settingsat iyaak on karib paare, baa iyaar xalani audio file yog karib paare.</string>
+    <string name="capture_microphone_settings">Settings kholak</string>
+    <string name="capture_scan_take_picture">Photo tolak</string>
+    <string name="capture_scan_choose_picture">Photo baasak</string>
+    <string name="capture_scan_not_found">Photot kono kaod powaa nagol. Paraamarxabor saai punar sextaa karak.</string>
+    <string name="capture_scan_several">Photot keibaataao kaod aase. Kewal etaa kaodar photo tolak.</string>
+    <string name="capture_scan_unreadable">Ei photo parhib nowaari.</string>
+    <string name="capture_photo_limit">Recordt itimadhye xarbaadhik photo aase.</string>
+    <string name="capture_photo_unreadable">Ei photo byawahaar karib nowaari.</string>
+    <string name="capture_audio_limit">Recordt itimadhye xarbaadhik audio clip aase.</string>
+    <string name="capture_audio_too_long">Ei audio clipto bar deeghal.</string>
+    <string name="capture_audio_unreadable">Ei audio file byawahaar karib nowaari.</string>
+    <string name="capture_audio_recording_failed">Recordin aarambh karib paraa nagol. Punar sextaa karak.</string>
+    <string name="capture_audio_playback_failed">Ei audio clipto bajaab nowaari.</string>
+</resources>

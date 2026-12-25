@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Kute tinhlobo okwanyalo</string>
+    <string name="categories_empty_body">Tinhlobo lotingetako titawuvela lapha. Luhlobo ngalunye lungaba netinhlobonyana.</string>
+    <string name="categories_no_match">Kute luhlobo lolufanana naloko lokufunako.</string>
+    <string name="categories_new_title">Luhlobo lolusha</string>
+    <string name="categories_name_label">Libito</string>
+    <string name="categories_parent_label">Luhlobo lolukhulu</string>
+    <string name="categories_parent_none">Kute (etulu)</string>
+    <string name="categories_parent_locked">Loluhlobo lunetinhlobonyana, ngako luhlala etulu.</string>
+    <string name="categories_unsaved_body">Tinguco takho kuloluhlobo atikagcinwa. Nawuphuma nyalo, titawulahleka.</string>
+    <string name="categories_save_failed">Luhlobo alukhonanga kugcinwa. Zama futsi.</string>
+    <string name="categories_missing">Loluhlobo alusekho.</string>
+    <string name="categories_delete_title">Sula loluhlobo?</string>
+    <string name="categories_delete_body">Tinhlobonyana talo nato titawusulwa. Emarekhodi atawusala; atawulahlekelwa nguletinhlobo kuphela. Loku akukhoni kubuyiselwa emuva.</string>
+    <string name="categories_delete_subcategories">Tinhlobonyana: %1$d</string>
+    <string name="categories_delete_items">Emarekhodi lahlanganisiwe: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kute tinhlobo</string>
+    <string name="categories_item_choose">Khetsa tinhlobo</string>
+</resources>

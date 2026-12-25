@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code kabonero ka bya bizinensi akewandiisibwa aka DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Obukwakkulizo bw\'Okukozesa</string>
+    <string name="about_legal_privacy">Enkola y\'Ebyama</string>
+    <string name="about_legal_addendum">Obukwakkulizo obwongerezeddwako</string>
+    <string name="about_title">Ebikwata ku app</string>
+    <string name="about_contacts">Okutuukirira omukozi wa app</string>
+    <string name="about_contacts_subject">Ekibuuzo ku %1$s</string>
+    <string name="about_contacts_hint">Obubaka busindikibwa mu app gy\'olonze, era enkola yaayo ey\'ebyama y\'ekola. Tosindika bikwata ku bantu balala.</string>
+    <string name="about_open_failed">Tewali app esobola kuggulawo kino.</string>
+    <string name="about_copy">Koppa</string>
+    <string name="about_version">Version ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Eddembe lyonna likuumiddwa.</string>
+    <string name="about_licences">Layisinsi za open-source</string>
+    <string name="about_diagnostics_send">Sindika diagnostics</string>
+    <string name="about_diagnostics_clear">Sangula log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Kino kyennyini kye kijja okusindikibwa.</string>
+    <string name="about_diagnostics_empty">Log njereere.</string>
+</resources>

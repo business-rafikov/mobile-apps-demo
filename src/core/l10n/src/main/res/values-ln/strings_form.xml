@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nimero ya telefone ya malamu te. Bóbongisa yango, to bópona mboka na yango mpe bólongola ba-nimero oyo eleki.</string>
+    <string name="form_phone_country_choose">Kopona mboka</string>
+    <string name="form_phone_country_title">Mboka ya nimero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Esalelami sika</string>
+    <string name="form_phone_country_all">Mikili mpe bitúká nyonso</string>
+    <string name="form_error_required">Esengeli</string>
+    <string name="form_error_not_a_number">Bókotisa nimero.</string>
+    <string name="form_error_ambiguous_number">Nimero oyo ezali polele te. Bósalela %1$s mpo na ba-décimale mpe bósalela te bikaboli ya nkóto.</string>
+    <string name="form_error_format">Lolenge ezali malamu te.</string>
+    <string name="form_error_below_min">Esengeli kozala ata %1$s.</string>
+    <string name="form_error_above_max">Esengeli koleka te %1$s.</string>
+    <string name="form_error_phone_characters">Bósalela kaka ba-nimero, +, bisika pamba, milongo mike mpe ba-parenthèse.</string>
+    <string name="form_error_email">Bókotisa adresi ya e-mail lokola nkombo@ndakisa.com.</string>
+    <string name="form_error_no_currency">Mbongo moko te eponami. Bópona moko na Mibongiseli.</string>
+    <string name="form_error_scan">Code oyo ekoki kosalelama te. Bótánga yango lisusu.</string>
+    <string name="form_error_value">Motuya oyo ekoki kosalelama te. Bókotisa yango lisusu.</string>
+    <string name="form_error_messenger_no_phone">Mosala oyo eyebi koluka bato na nimero ya telefone te. Bókotisa nkombo ya mosaleli.</string>
+    <string name="form_error_messenger_username">Nkombo ya mosaleli to ID oyo ebongi te mpo na mosala oyo.</string>
+    <string name="form_error_messenger_link">Lien oyo ezali lien ya profil ya mosala oyo te.</string>
+    <string name="form_error_messenger_workspace">Bókotisa nkombo ya esika ya mosala uta na adresi na yango (nkombo.slack.com).</string>
+    <string name="form_error_messenger_name">Bókotisa nkombo ya mosala ya bansango (kino ba-lettre 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Bókotisa ata lettre %d.</item>
+        <item quantity="other">Bókotisa ata ba-lettre %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Bósalela lettre koleka te %d.</item>
+        <item quantity="other">Bósalela ba-lettre koleka te %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Bósalela décimale koleka te %d.</item>
+        <item quantity="other">Bósalela ba-décimale koleka te %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Bópona ata eloko %d.</item>
+        <item quantity="other">Bópona ata biloko %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Bópona eloko koleka te %d.</item>
+        <item quantity="other">Bópona biloko koleka te %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Etiami te</string>
+    <string name="form_boolean_yes">Iyo</string>
+    <string name="form_boolean_no">Te</string>
+    <string name="form_action_clear">Longola</string>
+    <string name="form_time_title">Kopona ngonga</string>
+    <string name="form_currency_title">Mbongo</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nimero ya telefone</string>
+    <string name="form_messenger_kind_username">Nkombo ya mosaleli</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mosala ya bansango</string>
+    <string name="form_messenger_workspace_label">Esika ya mosala</string>
+    <string name="form_messenger_member_id_label">ID ya mosangani</string>
+    <string name="form_scan_none">Eloko etángami naino te</string>
+    <string name="form_scan_read">Kotánga na foto</string>
+    <string name="form_scan_read_again">Kotánga lisusu</string>
+    <string name="form_scan_format">Lolenge: %1$s</string>
+    <string name="form_photos_label">Bafoto</string>
+    <string name="form_clips_label">Mingongo</string>
+</resources>

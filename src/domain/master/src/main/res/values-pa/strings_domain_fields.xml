@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ਸਿਰਲੇਖ</string>
+    <string name="domain_fields_description_label">ਵੇਰਵਾ</string>
+    <string name="domain_fields_rate_label">ਦਰ</string>
+    <string name="domain_fields_enabled_label">ਚਾਲੂ</string>
+    <string name="domain_fields_phone_label">ਫ਼ੋਨ</string>
+    <string name="domain_fields_photos_label">ਫ਼ੋਟੋਆਂ</string>
+    <string name="domain_fields_voice_notes_label">ਵੌਇਸ ਨੋਟ</string>
+    <string name="domain_fields_reference_qr_label">ਹਵਾਲਾ QR</string>
+    <string name="domain_fields_barcode_label">ਬਾਰਕੋਡ</string>
+</resources>

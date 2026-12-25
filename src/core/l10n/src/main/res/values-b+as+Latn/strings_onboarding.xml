@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Aaponaar bhaaxaa baasak</string>
+    <string name="onboarding_continue">Abyaahat raakhak</string>
+    <string name="onboarding_adult_title">Aaponaar bayax 18 baa taatakai besine?</string>
+    <string name="onboarding_adult_body">Ei app kewal praaptabayaxkar baabe. Anugrah kari nixsit karak ye aaponaar bayax 18 basar baa taatakai besi.</string>
+    <string name="onboarding_adult_yes">Hay, mor bayax 18+</string>
+    <string name="onboarding_adult_no">Nahay</string>
+    <string name="onboarding_not_adult_title">Kewal praaptabayaxkar baabe</string>
+    <string name="onboarding_not_adult_body">Ei app byawahaar karibalai aaponaar bayax 18 baa taatakai besi haob laagib.</string>
+    <string name="onboarding_close_app">App bandh karak</string>
+    <string name="onboarding_terms_title">Sart aaru gopaneeyataa</string>
+    <string name="onboarding_terms_body">Anugrah kari talar pratikhan nathi khuli parhak. Grahan karak tep kari aapuni byawahaarar sartaawaleet xanmati diye aaru gopaneeyataa neeti parhaato nixsit kare.</string>
+    <string name="onboarding_terms_updated_title">Update karaa sartaawalee</string>
+    <string name="onboarding_terms_updated_body">Aamaar aainee nathi xalani haise. Anugrah kari talar pratikhan nathi khuli parhak, taar pisat app byawahaar abyaahat raakhibalai grahan karak tep karak.</string>
+    <string name="onboarding_terms_opened">Kholaa haol</string>
+    <string name="onboarding_terms_not_opened">Etiyaao kholaa howaa naai</string>
+    <string name="onboarding_terms_open_hint">Grahan karak xakriy karibalai pratikhan nathi kholak.</string>
+    <string name="onboarding_terms_accept">Grahan karak</string>
+    <string name="onboarding_encryption_title">Aaponaar data aaru encryption</string>
+    <string name="onboarding_encryption_body">Defaultbhaawe aaponaar data ei deviceat encryption abihane rakhaa hay. Encryption bisaarile xanbedanaxeel data diyaar aagatei iyaak on karak: Ebaar encryption abihane rakhaa data pisat devicear storager paraa nirbharayogyabhaawe masib nowaari.</string>
+    <string name="onboarding_encryption_turn_on">Encryption on karak</string>
+    <string name="onboarding_encryption_not_now">Etiyaa nahay</string>
+    <string name="onboarding_region_title">Dex aaru mudraa</string>
+    <string name="onboarding_region_body">Xankhyaa, taarikh aaru phone nambar kenekoi dekhuwaa haba xeyaa aaponaar dexe nirdhaaran kare. Mudraato appar xakalo parimaanar baabe byawahaar hay.</string>
+    <string name="onboarding_region_country_label">Dex baa ansal</string>
+    <string name="onboarding_region_currency_choose">Mudraa baasak</string>
+</resources>

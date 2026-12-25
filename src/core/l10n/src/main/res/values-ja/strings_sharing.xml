@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">メール</string>
+    <string name="sharing_target_more">その他…</string>
+    <string name="sharing_target_save">端末に保存</string>
+    <string name="sharing_subject">%1$s – データのエクスポート、%2$s</string>
+    <string name="sharing_body">添付ファイル: %2$s、記録: %1$d</string>
+    <string name="sharing_large_file">このファイルは大きいです（%1$s）。多くのメールサービスは20 MBを超える添付ファイルを受け付けません。</string>
+    <string name="sharing_app_missing">このアプリを開けませんでした。別のアプリを選んでください。</string>
+    <string name="sharing_file_expired">ファイルはもう利用できません。もう一度作成してください。</string>
+    <string name="sharing_saved">ファイルを保存しました</string>
+    <string name="sharing_save_failed">ファイルを保存できませんでした。もう一度お試しください。</string>
+    <string name="sharing_history_title">エクスポート・共有したファイル</string>
+    <string name="sharing_history_empty">ファイルはまだありません</string>
+    <string name="sharing_history_note">この一覧では、ファイルが届いたかどうかはわかりません。</string>
+    <string name="sharing_history_other_app">別のアプリ</string>
+    <string name="sharing_history_encrypted">暗号化</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Musoro</string>
+    <string name="domain_fields_description_label">Tsananguro</string>
+    <string name="domain_fields_rate_label">Muzana</string>
+    <string name="domain_fields_enabled_label">Yakabatidzwa</string>
+    <string name="domain_fields_phone_label">Runhare</string>
+    <string name="domain_fields_photos_label">Mifananidzo</string>
+    <string name="domain_fields_voice_notes_label">Manotsi enzwi</string>
+    <string name="domain_fields_reference_qr_label">QR yereferenzi</string>
+    <string name="domain_fields_barcode_label">Bhakodhi</string>
+</resources>

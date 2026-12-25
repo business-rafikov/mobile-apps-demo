@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ڊوائيس جي اسٽوريج ڀرجي وئي آهي. ڪجهه جاءِ خالي ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
+    <string name="errors_save_failed">محفوظ نه ٿي سگهيو. ٻيهر ڪوشش ڪريو.</string>
+    <string name="errors_settings_unreadable">سيٽنگون پڙهي نٿيون سگهجن. ٻيهر ڪوشش ڪريو.</string>
+    <string name="errors_settings_reset">سيٽنگون خراب ٿي ويون هيون ۽ ري سيٽ ڪيون ويون آهن. انهن کي جانچيو.</string>
+</resources>

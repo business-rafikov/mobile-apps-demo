@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Ichibemba</string>
+    <string name="languages_group_africa_european">Africa – ndimi sha ku Bulaya</string>
+    <string name="languages_group_europe">Bulaya</string>
+    <string name="languages_group_africa_indigenous">Africa – ndimi sha calo</string>
+    <string name="languages_group_central_asia">Asia wa pa kati</string>
+    <string name="languages_group_east_asia">Asia wa ku kabanga</string>
+    <string name="languages_group_south_asia">India, Pakistan ne fyalo ifyapalamina</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Ku kabanga ka pa kati</string>
+    <string name="languages_group_southeast_asia">Asia wa ku kapinda-kabanga</string>
+    <string name="languages_country_section">Ndimi sha %1$s</string>
+    <string name="languages_country_section_unknown">Indimi ishilangwa</string>
+</resources>

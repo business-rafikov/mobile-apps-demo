@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkasan</string>
+    <string name="export_file_created">Dicipta</string>
+    <string name="export_count">Rekod: %1$d</string>
+    <string name="export_format_xlsx">Hamparan (XLSX)</string>
+    <string name="export_format_csv">Jadual ringkas (CSV)</string>
+    <string name="export_format_txt">Teks mudah dibaca (TXT)</string>
+    <string name="export_include_photos">Sertakan foto</string>
+    <string name="export_include_audio">Sertakan klip audio</string>
+    <string name="export_state_protected">Fail akan dilindungi dengan kata laluan.</string>
+    <string name="export_state_unprotected">Fail tidak akan dilindungi. Sesiapa yang mendapat fail boleh membacanya, termasuk perkhidmatan mesej atau e-mel.</string>
+    <string name="export_password_label">Kata laluan</string>
+    <string name="export_password_show">Tunjukkan kata laluan</string>
+    <string name="export_password_hide">Sembunyikan kata laluan</string>
+    <string name="export_password_generate">Jana kata laluan</string>
+    <string name="export_password_too_short">Gunakan sekurang-kurangnya %1$d aksara.</string>
+    <string name="export_password_weak">Kata laluan lemah</string>
+    <string name="export_password_medium">Kata laluan sederhana</string>
+    <string name="export_password_strong">Kata laluan kuat</string>
+    <string name="export_password_guidance">Hantar kata laluan melalui saluran yang berbeza daripada fail. Penerima memerlukan program yang membuka fail ZIP disulitkan dengan AES, seperti 7-Zip, WinRAR atau Keka.</string>
+    <string name="export_notice_title">Sebelum mengeksport</string>
+    <string name="export_notice_body">• Fail keluar daripada perlindungan aplikasi ini.\n• Anda bertanggungjawab atas siapa yang menerimanya dan cara anda menghantarnya.\n• Data peribadi yang dihantar melalui aplikasi mesej atau e-mel mungkin tertakluk kepada undang-undang perlindungan data.</string>
+    <string name="export_notice_hide">Jangan tunjukkan lagi</string>
+    <string name="export_create">Cipta fail</string>
+    <string name="export_phase_preparing">Menyediakan…</string>
+    <string name="export_phase_records">Menulis rekod…</string>
+    <string name="export_phase_attachments">Menambah foto dan klip audio…</string>
+    <string name="export_phase_finishing">Menyelesaikan…</string>
+    <string name="export_failed">Fail tidak dapat dicipta. Cuba lagi.</string>
+    <string name="export_storage_full">Ruang tidak mencukupi. Kosongkan sekurang-kurangnya %1$s dan cuba lagi.</string>
+    <string name="export_ready">Fail sudah sedia.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

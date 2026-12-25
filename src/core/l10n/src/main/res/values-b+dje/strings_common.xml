@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Ye banda</string>
+    <string name="common_busy">A go ga goy…</string>
+    <string name="common_busy_still_working">A go ga goy jina. Woo ga hin ka waati kayna zaa.</string>
+    <string name="common_action_ok">Boori</string>
+    <string name="common_action_cancel">Naŋ</string>
+    <string name="common_search_label">Ceeci</string>
+    <string name="common_search_nothing_found">Hay kulu mana gar</string>
+    <string name="common_action_retry">Ceeci koyne</string>
+    <string name="common_action_home">Fu</string>
+    <string name="common_action_filter">Suuba</string>
+    <string name="common_action_add_new">Tonton taaga</string>
+    <string name="common_action_delete">Tuusu</string>
+    <string name="common_action_done">A ban</string>
+    <string name="common_action_export">Kaa taray</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Goono ga naŋ…</string>
+    <string name="common_progress_cancel_title">Kay sohõ?</string>
+    <string name="common_progress_cancel_body">Haŋ kaŋ teendi hala sohõ ga furu.</string>
+    <string name="common_progress_cancel_confirm">Kay</string>
+    <string name="common_progress_cancel_keep">Koy jina</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ገና ቦታ የለን</string>
+    <string name="locations_no_match">ምስ መጻረዪኹም ዝሰማማዕ ቦታ የለን።</string>
+    <string name="locations_new_title">ሓድሽ ቦታ</string>
+    <string name="locations_coordinates_label">ኮኦርዲኔት</string>
+    <string name="locations_coordinates_get">ኮኦርዲኔት ውሰድ</string>
+    <string name="locations_latitude">ላቲትዩድ</string>
+    <string name="locations_longitude">ሎንጊትዩድ</string>
+    <string name="locations_accuracy">ልክዕነት</string>
+    <string name="locations_accuracy_meters">ልክዕነት (m)</string>
+    <string name="locations_measured">ዝተዓቀነሉ ግዜ</string>
+    <string name="locations_coordinates_explanation">እቲ መተግበሪ ቦታ ናይዚ መሳርሒ ክሳብ 30 ካልኢት የንብብ፣ ነቲ ዝለዓለ ልክዕ ውጽኢት ድማ ይዕቅቦ።</string>
+    <string name="locations_precise">ልክዕ</string>
+    <string name="locations_approximate">ግምታዊ</string>
+    <string name="locations_failed">ቦታ ክፍለጥ ኣይተኻእለን።</string>
+    <string name="locations_off">ኣብዚ መሳርሒ ቦታ ተዓጽዩ ኣሎ።</string>
+    <string name="locations_permission_off">እቲ መተግበሪ ቦታ ናይዚ መሳርሒ ክጥቀም ኣይክእልን። ኣብ ቅጥዕታት ክትፈቕዱ ትኽእሉ ኢኹም።</string>
+    <string name="locations_item_choose">ቦታታት ምረጽ</string>
+</resources>

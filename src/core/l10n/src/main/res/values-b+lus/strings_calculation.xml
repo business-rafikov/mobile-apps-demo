@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Zero-a sem</string>
+    <string name="calculation_error_overflow">Number a lian lutuk</string>
+    <string name="calculation_error_invalid_input">Thil ziah luh a dik lo</string>
+    <string name="calculation_verify_results">Sorkar hnathila hman hmain a rahchhuahte enfiah rawh.</string>
+</resources>

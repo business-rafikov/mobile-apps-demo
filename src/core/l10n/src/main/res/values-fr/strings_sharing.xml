@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">E-mail</string>
+    <string name="sharing_target_more">Plus…</string>
+    <string name="sharing_target_save">Enregistrer sur l\'appareil</string>
+    <string name="sharing_subject">%1$s – export de données, %2$s</string>
+    <string name="sharing_body">Fichier joint : %2$s, fiches : %1$d</string>
+    <string name="sharing_large_file">Ce fichier est volumineux (%1$s). Beaucoup de services d\'e-mail refusent les pièces jointes de plus de 20 Mo.</string>
+    <string name="sharing_app_missing">Cette application n\'a pas pu s\'ouvrir. Choisissez-en une autre.</string>
+    <string name="sharing_file_expired">Le fichier n\'est plus disponible. Créez-le à nouveau.</string>
+    <string name="sharing_saved">Fichier enregistré</string>
+    <string name="sharing_save_failed">Le fichier n\'a pas pu être enregistré. Réessayez.</string>
+    <string name="sharing_history_title">Fichiers exportés et partagés</string>
+    <string name="sharing_history_empty">Aucun fichier</string>
+    <string name="sharing_history_note">Cette liste n\'indique pas si un fichier est arrivé.</string>
+    <string name="sharing_history_other_app">Autre application</string>
+    <string name="sharing_history_encrypted">Chiffré</string>
+</resources>

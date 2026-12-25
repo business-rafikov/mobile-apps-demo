@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">La hits record nishta</string>
+    <string name="records_empty_body_add">Hagha recordona che ye zyatawai, dalta khkari.</string>
+    <string name="records_load_failed">Recordona porta na shwal.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tartib: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Har yaw</string>
+    <string name="records_no_match">Hits record staso la latun ya filterono sara saman na khwari.</string>
+    <string name="records_clear_search_and_filters">Latun aw filterona pakawal</string>
+    <string name="records_delete_title">Daa record rangawalai?</string>
+    <string name="records_delete_body">Da de anzorona, audio clipuna, linkuna aw na save shawi badlunona ba hum rang shi. Da kar berta na ragarzi.</string>
+    <string name="records_delete_photos">Anzorona: %1$d</string>
+    <string name="records_delete_clips">Audio clipuna: %1$d</string>
+    <string name="records_delete_many_title">Takal shawi recorduna rangawalai?</string>
+    <string name="records_delete_many_body">Da duy anzorona, audio clipuna, linkuna aw na save shawi badlunona ba hum rang shi. Da kar berta na ragarzi.</string>
+    <string name="records_selected_count">Takal shawi: %1$d</string>
+    <string name="records_select_all">Tol takal kra</string>
+    <string name="records_delete_failed">Rangawal na shu. Bya hatsa wakrai.</string>
+    <string name="records_missing">Daa record nor nishta.</string>
+    <string name="records_item_none">Hits record nishta</string>
+    <string name="records_item_choose">Recorduna wotakai</string>
+    <string name="records_filter_more">Nor filterona</string>
+    <string name="records_filter_form_body">Hagha recorduna shayi che pa hara dala ke che kaarawai ye, la lag tar laga yawa intikhaab sara samoon khori. Kategori khpale farzi kategorai ham lari.</string>
+    <string name="records_filter_task_types">Da dande dolona</string>
+    <string name="records_filter_apply">Recorduna wukhayai</string>
+</resources>

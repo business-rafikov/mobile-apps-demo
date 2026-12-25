@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code i mfungho wa xiphiqo lowu tsarisiweke wa DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Swiboho swa Matirhisele</string>
+    <string name="about_legal_privacy">Pholisi ya Vuhlayiseki bya Swa Wena</string>
+    <string name="about_legal_addendum">Swiboho swo engeteleka</string>
+    <string name="about_title">Mayelana na app</string>
+    <string name="about_contacts">Ku tihlanganisa na mutumbuluxi</string>
+    <string name="about_contacts_subject">Xivutiso hi %1$s</string>
+    <string name="about_contacts_hint">Marungula ya rhumeriwa hi app leyi u yi hlawulaka, naswona pholisi ya yona ya xihundla ya tirha. U nga rhumeli data ya vanhu van\'wana.</string>
+    <string name="about_open_failed">A ku na app leyi nga pfulaka leswi.</string>
+    <string name="about_copy">Kopa</string>
+    <string name="about_version">Muxaka wa app</string>
+    <string name="about_copyright">© %1$s %2$s. Timfanelo hinkwato ti hlayisiwile.</string>
+    <string name="about_licences">Tilayisense ta open-source</string>
+    <string name="about_diagnostics_send">Rhumela diagnostics</string>
+    <string name="about_diagnostics_clear">Sula log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Leswi hi swona swi nga ta rhumeriwa.</string>
+    <string name="about_diagnostics_empty">Log a yi na nchumu.</string>
+</resources>

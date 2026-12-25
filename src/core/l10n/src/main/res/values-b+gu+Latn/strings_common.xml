@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Paachhal</string>
+    <string name="common_busy">Kaam chaalu chhe…</string>
+    <string name="common_busy_still_working">Hajee kaam chaalu chhe. Temaan thodo samay laagee shake chhe.</string>
+    <string name="common_action_ok">Baraabar</string>
+    <string name="common_action_cancel">Rad karo</string>
+    <string name="common_search_label">Shodho</string>
+    <string name="common_search_nothing_found">Kanee malyun naheen</string>
+    <string name="common_action_retry">Pharee prayaas karo</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Navu umero</string>
+    <string name="common_action_delete">Dileet karo</string>
+    <string name="common_action_done">Thaee gayun</string>
+    <string name="common_action_export">Nikaas</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Rad thaee rahyun chhe…</string>
+    <string name="common_progress_cancel_title">Hamanaan rokavun chhe?</string>
+    <string name="common_progress_cancel_body">Atyaar sudhee thayelun kaam kaadhee nakhaashe.</string>
+    <string name="common_progress_cancel_confirm">Roko</string>
+    <string name="common_progress_cancel_keep">Chaalu raakho</string>
+</resources>

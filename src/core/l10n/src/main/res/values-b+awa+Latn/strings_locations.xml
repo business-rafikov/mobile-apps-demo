@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Abahin kaunau jagah naahin</string>
+    <string name="locations_no_match">Tohre filter se kaunau jagah naahin mili.</string>
+    <string name="locations_new_title">Nai jagah</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank lev</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Sateekta</string>
+    <string name="locations_accuracy_meters">Sateekta (m)</string>
+    <string name="locations_measured">Naapai kai samay</string>
+    <string name="locations_coordinates_explanation">App i device kai jagah 30 second tak padhat hai aur sabse sateek nateeja raakhat hai.</string>
+    <string name="locations_precise">Sateek</string>
+    <string name="locations_approximate">Andaajan</string>
+    <string name="locations_failed">Jagah pata naahin chal paai.</string>
+    <string name="locations_off">I device pai location band hai.</string>
+    <string name="locations_permission_off">App i device kai location naahin lai sakat. Tu setting ma anumati dai sakat hau.</string>
+    <string name="locations_item_choose">Jagah chunau</string>
+</resources>

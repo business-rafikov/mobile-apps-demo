@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">एखन धरि कोनो काज नहि</string>
+    <string name="tasks_empty_body">अहाँक जोड़ल काज एतय देखाएत।</string>
+    <string name="tasks_no_match">अहाँक फ़िल्टर सँ कोनो काज नहि मिलल।</string>
+    <string name="tasks_new_title">नव काज</string>
+    <string name="tasks_show_done">पूरा भेल काज देखाउ</string>
+    <string name="tasks_description_label">विवरण</string>
+    <string name="tasks_details_label">ब्योरा</string>
+    <string name="tasks_severity_label">गंभीरता</string>
+    <string name="tasks_severity_standard">सामान्य</string>
+    <string name="tasks_severity_important">महत्वपूर्ण</string>
+    <string name="tasks_severity_critical">अति गंभीर</string>
+    <string name="tasks_type_task">काज</string>
+    <string name="tasks_type_issue">समस्या</string>
+    <string name="tasks_deadline_label">अंतिम समय</string>
+    <string name="tasks_cost_label">खर्च</string>
+    <string name="tasks_done_label">पूरा</string>
+    <string name="tasks_assignee_label">जिम्मेदार</string>
+    <string name="tasks_assignee_choose">जिम्मेदार चुनू</string>
+    <string name="tasks_item_choose">काज चुनू</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Inda ka ten lokal</string>
+    <string name="locations_no_match">Ninhun lokal ka ta kumbina ku bu filtru.</string>
+    <string name="locations_new_title">Lokal nobu</string>
+    <string name="locations_coordinates_label">Kordenadas</string>
+    <string name="locations_coordinates_get">Toma kordenadas</string>
+    <string name="locations_latitude">Latitudi</string>
+    <string name="locations_longitude">Lonjitudi</string>
+    <string name="locations_accuracy">Prisizon</string>
+    <string name="locations_accuracy_meters">Prisizon (m)</string>
+    <string name="locations_measured">Óra di midison</string>
+    <string name="locations_coordinates_explanation">Aplikason ta le pozison di es dispozitivu ti 30 sigundu i ta guarda rizultadu más prisizu.</string>
+    <string name="locations_precise">Prisizu</string>
+    <string name="locations_approximate">Aprosimadu</string>
+    <string name="locations_failed">Pozison ka pode ser ditirminadu.</string>
+    <string name="locations_off">Lokalizason sta disligadu na es dispozitivu.</string>
+    <string name="locations_permission_off">Aplikason ka pode uza lokalizason di es dispozitivu. Bu pode autoriza na difinisons.</string>
+    <string name="locations_item_choose">Skodje lokal</string>
+</resources>

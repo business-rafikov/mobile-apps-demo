@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Gusoma QR</string>
+    <string name="capture_qr_tips_body">QR isomerwa kuri iki gikoresho uhereye ku ifoto yawe. Kugira ngo bigende neza:\n• Fotora QR imwe gusa. Niba ifoto igaragaza QR nyinshi zitandukanye, nta na imwe isomwa.\n• Shyira QR yose mu ifoto, harimo n\'urubibi rwera ruyizengurutse.\n• Reba ko QR igaragara neza, ifite urumuri ruhagije, itari nto cyane kandi yafotowe uyireba imbere.\n• Irinde urumuri rurabagirana, iminkanyari n\'ubuso bugonda.\nQR zimwe ntizisomeka: izangiritse cyangwa izahinduwe cyane (ibirango binini, amabara adatandukanye), ubwoko buto nka Micro QR na QR y\'urukiramende, QR zigabanyijwe mu bice byinshi bifitanye isano, n\'ubundi bwoko bwa barcode.</string>
+    <string name="capture_barcode_tips_title">Gusoma barcode</string>
+    <string name="capture_barcode_tips_body">Barcode isomerwa kuri iki gikoresho uhereye ku ifoto yawe. Kugira ngo bigende neza:\n• Fotora barcode imwe gusa. Niba ifoto igaragaza barcode nyinshi zitandukanye, nta na imwe isomwa.\n• Shyira barcode yose mu ifoto, harimo n\'imbibi zera ku mpande zombi.\n• Fata kamera ugororotse kandi uyegereze ku buryo imirongo yuzura igice kinini cy\'ubugari bw\'ifoto, kandi urebe ko igaragara neza.\n• Irinde urumuri rurabagirana n\'ubuso bugonda.\nBarcode zimwe ntizisomeka: izangiritse, izaciwe cyangwa nto cyane, barcode zigeretse, na kode za 2D nka QR.</string>
+    <string name="capture_action_save">Bika</string>
+    <string name="capture_saved">Inyandiko yabitswe</string>
+    <string name="capture_save_failed">Inyandiko ntiyashoboye kubikwa. Ongera ugerageze.</string>
+    <string name="capture_unsaved_title">Kureka ibyo wanditse?</string>
+    <string name="capture_unsaved_body">Iyi nyandiko ntirabikwa. Nusohoka ubu, ibyo wanditse birabura.</string>
+    <string name="capture_unsaved_discard">Bireke</string>
+    <string name="capture_unsaved_keep">Komeza wandike</string>
+    <string name="capture_draft_resume_text">Ufite inyandiko itarabitswe yo kuri %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ufite impinduka zitarabitswe zo kuri %1$s.</string>
+    <string name="capture_draft_resume">Komeza</string>
+    <string name="capture_draft_discard">Yisibe</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Amafoto %1$d kuri %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Ongeraho nibura amafoto %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Fata ifoto</string>
+    <string name="capture_photo_choose">Hitamo amafoto</string>
+    <string name="capture_photo_description">Ifoto ya %1$d</string>
+    <string name="capture_attachment_earlier">Imbere</string>
+    <string name="capture_attachment_later">Inyuma</string>
+    <string name="capture_attachment_remove">Kuraho</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Amajwi %1$d kuri %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Ongeraho nibura amajwi %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kugeza kuri %1$s kuri buri jwi</string>
+    <string name="capture_audio_clip">Ijwi rya %1$d, %2$s</string>
+    <string name="capture_audio_play">Umva</string>
+    <string name="capture_audio_stop_playback">Hagarika</string>
+    <string name="capture_audio_record">Fata amajwi</string>
+    <string name="capture_audio_choose">Hitamo dosiye z\'amajwi</string>
+    <string name="capture_audio_recording">Gufata amajwi %1$s</string>
+    <string name="capture_audio_stop_recording">Hagarika</string>
+    <string name="capture_media_processing">Biratunganywa…</string>
+    <string name="capture_microphone_title">Mikoro</string>
+    <string name="capture_microphone_explanation">Kugira ngo ifate amajwi, iyi porogaramu ikeneye uburenganzira kuri mikoro. Ifata amajwi gusa igihe uri gufata ijwi, kandi ibika amajwi kuri iki gikoresho.</string>
+    <string name="capture_microphone_continue">Komeza</string>
+    <string name="capture_microphone_off">Uburenganzira kuri mikoro bwafunzwe kuri iyi porogaramu, bityo ntishobora gufata amajwi. Ushobora kubufungura mu iboneza rya porogaramu, cyangwa ukongeraho dosiye z\'amajwi.</string>
+    <string name="capture_microphone_settings">Fungura iboneza</string>
+    <string name="capture_scan_take_picture">Fata ifoto</string>
+    <string name="capture_scan_choose_picture">Hitamo ifoto</string>
+    <string name="capture_scan_not_found">Nta kode yabonetse mu ifoto. Reba inama wongere ugerageze.</string>
+    <string name="capture_scan_several">Ifoto igaragaza kode nyinshi. Fotora kode imwe gusa.</string>
+    <string name="capture_scan_unreadable">Iyi foto ntishobora gusomwa.</string>
+    <string name="capture_photo_limit">Inyandiko isanzwe ifite amafoto yose yemewe.</string>
+    <string name="capture_photo_unreadable">Iyi foto ntishobora gukoreshwa.</string>
+    <string name="capture_audio_limit">Inyandiko isanzwe ifite amajwi yose yemewe.</string>
+    <string name="capture_audio_too_long">Iri jwi ni rirerire cyane.</string>
+    <string name="capture_audio_unreadable">Iyi dosiye y\'amajwi ntishobora gukoreshwa.</string>
+    <string name="capture_audio_recording_failed">Gufata amajwi ntibyashoboye gutangira. Ongera ugerageze.</string>
+    <string name="capture_audio_playback_failed">Iri jwi ntirishobora kumvwa.</string>
+</resources>

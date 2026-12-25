@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Gi\' ta\' badha catetan</string>
+    <string name="records_empty_body_add">Catetan se etambâ bakal tampa\' e dinna\'.</string>
+    <string name="records_load_failed">Catetan ta\' bisa emuat.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Apa beih</string>
+    <string name="records_no_match">Ta\' badha catetan se cocok bik panyarean otaba filter sampeyan.</string>
+    <string name="records_clear_search_and_filters">Ilangngagi panyarean ban filter</string>
+    <string name="records_delete_title">Ilangngagi catetan reya?</string>
+    <string name="records_delete_body">Foto, klip audio, tautan ban parobaan se gi\' ta\' esimpen jugan bakal eilangngagi. Reya ta\' bisa ebatalaghi.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip audio: %1$d</string>
+    <string name="records_delete_many_title">Ilangngagi catetan se epele?</string>
+    <string name="records_delete_many_body">Foto, klip audio, tautan ban parobaan se gi\' ta\' esimpen jugan bakal eilangngagi. Reya ta\' bisa ebatalaghi.</string>
+    <string name="records_selected_count">Epele: %1$d</string>
+    <string name="records_select_all">Pele kabbhi</string>
+    <string name="records_delete_failed">Ta\' bisa eilangngagi. Cobana pole.</string>
+    <string name="records_missing">Catetan reya la ta\' bada.</string>
+    <string name="records_item_none">Ta\' badha catetan</string>
+    <string name="records_item_choose">Pele catetan</string>
+    <string name="records_filter_more">Filter laen</string>
+    <string name="records_filter_form_body">Nodduwagi catetan se cocog ban paleng sakone\' settong pelean e saban kompolan se eangguy. Kategori kalebbu subkategorina.</string>
+    <string name="records_filter_task_types">Jennis lalakon</string>
+    <string name="records_filter_apply">Patangale catetan</string>
+</resources>

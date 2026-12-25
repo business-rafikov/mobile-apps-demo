@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ⴰⵣⵡⵍ</string>
+    <string name="domain_fields_description_label">ⴰⴳⵍⴰⵎ</string>
+    <string name="domain_fields_rate_label">ⴰⴼⵎⵉⴹⵉ</string>
+    <string name="domain_fields_enabled_label">ⵢⵔⵎⴷ</string>
+    <string name="domain_fields_phone_label">ⵜⵉⵍⵉⵖⵔⵉ</string>
+    <string name="domain_fields_photos_label">ⵜⵉⵡⵍⴰⴼⵉⵏ</string>
+    <string name="domain_fields_voice_notes_label">ⵜⵉⵣⵎⵉⵍⵉⵏ ⵏ ⵜⴰⵖⵛⵜ</string>
+    <string name="domain_fields_reference_qr_label">QR ⵏ ⵜⵎⵓⵖⵍⵉ</string>
+    <string name="domain_fields_barcode_label">ⴰⴱⴰⵔⴽⵓⴷ</string>
+</resources>

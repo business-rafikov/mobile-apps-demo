@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Qaabka</string>
+    <string name="export_file_summary">Soo koobid</string>
+    <string name="export_file_created">La abuuray</string>
+    <string name="export_count">Diiwaannada: %1$d</string>
+    <string name="export_format_xlsx">Xaashi xisaabeed (XLSX)</string>
+    <string name="export_format_csv">Jadwal fudud (CSV)</string>
+    <string name="export_format_txt">Qoraal la akhrin karo (TXT)</string>
+    <string name="export_include_photos">Ku dar sawirrada</string>
+    <string name="export_include_audio">Ku dar codadka</string>
+    <string name="export_state_protected">Faylasha waxaa lagu ilaalin doonaa furaha sirta.</string>
+    <string name="export_state_unprotected">Faylasha lama ilaalin doono. Qof kasta oo hela faylka wuu akhrin karaa, xitaa adeegga fariimaha ama iimaylka.</string>
+    <string name="export_password_label">Furaha sirta</string>
+    <string name="export_password_show">Tus furaha sirta</string>
+    <string name="export_password_hide">Qari furaha sirta</string>
+    <string name="export_password_generate">Samee furaha sirta</string>
+    <string name="export_password_too_short">Isticmaal ugu yaraan %1$d xaraf.</string>
+    <string name="export_password_weak">Fure sir oo daciif ah</string>
+    <string name="export_password_medium">Fure sir oo dhexdhexaad ah</string>
+    <string name="export_password_strong">Fure sir oo xooggan</string>
+    <string name="export_password_guidance">Furaha sirta ku dir waddo ka duwan tan faylka. Qofka helaya wuxuu u baahan yahay barnaamij fura faylasha ZIP ee AES lagu siray, sida 7-Zip, WinRAR ama Keka.</string>
+    <string name="export_notice_title">Ka hor dhoofinta</string>
+    <string name="export_notice_body">• Faylku wuxuu ka baxayaa ilaalinta app-kan.\n• Adiga ayaa mas\'uul ka ah cidda heleysa iyo sida aad u dirto.\n• Xogta shakhsiga ah ee lagu diro app-ka fariimaha ama iimayl waxaa laga yaabaa inuu khuseeyo sharciga ilaalinta xogta.</string>
+    <string name="export_notice_hide">Ha tusin mar dambe</string>
+    <string name="export_create">Samee fayl</string>
+    <string name="export_phase_preparing">Waa la diyaarinayaa…</string>
+    <string name="export_phase_records">Diiwaannada waa la qorayaa…</string>
+    <string name="export_phase_attachments">Sawirro iyo codad ayaa la darayaa…</string>
+    <string name="export_phase_finishing">Waa la dhammaystirayaa…</string>
+    <string name="export_failed">Faylka lama samayn karin. Mar kale isku day.</string>
+    <string name="export_storage_full">Meel kugu filan ma jirto. Bannee ugu yaraan %1$s oo mar kale isku day.</string>
+    <string name="export_ready">Faylku waa diyaar.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

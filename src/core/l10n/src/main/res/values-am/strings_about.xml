@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code የ DENSO WAVE INCORPORATED የተመዘገበ የንግድ ምልክት ነው።</string>
+    <string name="about_legal_terms">የአጠቃቀም ውሎች</string>
+    <string name="about_legal_privacy">የግላዊነት መመሪያ</string>
+    <string name="about_legal_addendum">ተጨማሪ ውሎች</string>
+    <string name="about_title">ስለ መተግበሪያው</string>
+    <string name="about_contacts">የገንቢው አድራሻዎች</string>
+    <string name="about_contacts_subject">ስለ %1$s ጥያቄ</string>
+    <string name="about_contacts_hint">መልእክቶች በመረጡት መተግበሪያ በኩል ይላካሉ፤ የዚያ መተግበሪያ የግላዊነት ፖሊሲ ተፈጻሚ ይሆናል። የሌሎች ሰዎችን የግል ውሂብ አይላኩ።</string>
+    <string name="about_open_failed">ይህን ሊከፍት የሚችል መተግበሪያ የለም።</string>
+    <string name="about_copy">ቅዳ</string>
+    <string name="about_version">የመተግበሪያ ስሪት</string>
+    <string name="about_copyright">© %1$s %2$s. መብቱ በሕግ የተጠበቀ ነው።</string>
+    <string name="about_licences">የክፍት ምንጭ ፈቃዶች</string>
+    <string name="about_diagnostics_send">የምርመራ መረጃ ላክ</string>
+    <string name="about_diagnostics_clear">የምርመራ መዝገብ አጽዳ</string>
+    <string name="about_diagnostics_preview">የሚላከው በትክክል ይህ ነው።</string>
+    <string name="about_diagnostics_empty">መዝገቡ ባዶ ነው።</string>
+</resources>

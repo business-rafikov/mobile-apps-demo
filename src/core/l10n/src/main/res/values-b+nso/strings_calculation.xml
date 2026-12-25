@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Karolo ka lefela</string>
+    <string name="calculation_error_overflow">Nomoro e kgolo kudu</string>
+    <string name="calculation_error_invalid_input">Tšeo di tsentšwego ga se tša nepagala</string>
+    <string name="calculation_verify_results">Netefatša dipoelo pele ga tšhomišo ya semmušo.</string>
+</resources>

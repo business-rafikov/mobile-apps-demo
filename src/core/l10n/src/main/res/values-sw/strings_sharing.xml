@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Barua pepe</string>
+    <string name="sharing_target_more">Zaidi…</string>
+    <string name="sharing_target_save">Hifadhi kwenye kifaa</string>
+    <string name="sharing_subject">%1$s – uhamishaji wa data, %2$s</string>
+    <string name="sharing_body">Faili iliyoambatishwa: %2$s, rekodi: %1$d</string>
+    <string name="sharing_large_file">Faili hii ni kubwa (%1$s). Huduma nyingi za barua pepe hukataa viambatisho vya zaidi ya MB 20.</string>
+    <string name="sharing_app_missing">Programu hii haikuweza kufunguka. Chagua nyingine.</string>
+    <string name="sharing_file_expired">Faili haipatikani tena. Iunde tena.</string>
+    <string name="sharing_saved">Faili imehifadhiwa</string>
+    <string name="sharing_save_failed">Faili haikuweza kuhifadhiwa. Jaribu tena.</string>
+    <string name="sharing_history_title">Faili zilizohamishwa na kushirikiwa</string>
+    <string name="sharing_history_empty">Bado hakuna faili</string>
+    <string name="sharing_history_note">Orodha hii haionyeshi kama faili ilifika.</string>
+    <string name="sharing_history_other_app">Programu nyingine</string>
+    <string name="sharing_history_encrypted">Imesimbwa</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Bwererani</string>
+    <string name="common_busy">Ikugwira ntchito…</string>
+    <string name="common_busy_still_working">Ikugwirabe ntchito. Izi zingatenge kanthawi.</string>
+    <string name="common_action_ok">Chabwino</string>
+    <string name="common_action_cancel">Letsani</string>
+    <string name="common_search_label">Sakani</string>
+    <string name="common_search_nothing_found">Palibe chopezeka</string>
+    <string name="common_action_retry">Yesaninso</string>
+    <string name="common_action_home">Kunyumba</string>
+    <string name="common_action_filter">Sefa</string>
+    <string name="common_action_add_new">Onjezani chatsopano</string>
+    <string name="common_action_delete">Fufutani</string>
+    <string name="common_action_done">Zatha</string>
+    <string name="common_action_export">Tulutsani</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ikuletsa…</string>
+    <string name="common_progress_cancel_title">Muyimitse tsopano?</string>
+    <string name="common_progress_cancel_body">Zomwe zachitika mpaka pano zitayidwa.</string>
+    <string name="common_progress_cancel_confirm">Imitsani</string>
+    <string name="common_progress_cancel_keep">Pitirizani</string>
+</resources>

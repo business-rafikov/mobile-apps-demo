@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">توکي</string>
+    <string name="home_section_tasks">دندې</string>
+    <string name="home_section_contacts">اړيکې</string>
+    <string name="home_section_groups">ډلې</string>
+    <string name="home_section_categories">کټګورۍ</string>
+    <string name="home_section_locations">ځایونه</string>
+    <string name="home_section_settings">ترتیبات</string>
+    <string name="home_action_new_item">نوی توکی</string>
+</resources>

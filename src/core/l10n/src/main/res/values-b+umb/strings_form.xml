@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Onumbulu ya telefone ka ya sungulukile. Yi sungulula, ale nola ofeka yayo kuenda u tundisa olonumbulu via pitãhala.</string>
+    <string name="form_phone_country_choose">Nola ofeka</string>
+    <string name="form_phone_country_title">Ofeka yonumbulu</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Via talamiwa cilo</string>
+    <string name="form_phone_country_all">Olofeka viosi lovitumba</string>
+    <string name="form_error_required">Ci sukilisiwa</string>
+    <string name="form_error_not_a_number">Nyiha onumbulu.</string>
+    <string name="form_error_ambiguous_number">Onumbulu eyi ka ya lekisa ciwa. Talama %1$s ku decimal kuenda ka nyiha ocitepulula colohulukãi.</string>
+    <string name="form_error_format">Ovituwa ka via sungulukile.</string>
+    <string name="form_error_below_min">Ci sukila oku kala ndaño %1$s.</string>
+    <string name="form_error_above_max">Ka ci sukila oku pita %1$s.</string>
+    <string name="form_error_phone_characters">Talama lika olonumbulu, +, ovitumba vimbumbulu, olo traço lolo parênteses.</string>
+    <string name="form_error_email">Nyiha email ndeci onduko@example.com.</string>
+    <string name="form_error_no_currency">Ka kuli olombongo via nolua. Nola yimosi kolo Definição.</string>
+    <string name="form_error_scan">Código eyi ka yi pondola oku talamiwa. Yi tanga vali.</string>
+    <string name="form_error_value">Ocimbaliliso eci ka ci pondola oku talamiwa. Ci nyiha vali.</string>
+    <string name="form_error_messenger_no_phone">Upange u ka sandi omanu lonumbulu ya telefone. Nyiha onduko yu talama.</string>
+    <string name="form_error_messenger_username">Onduko yu talama ale ID eyi ka ya sungulukile kupange u.</string>
+    <string name="form_error_messenger_link">Link eyi ka ya kala link ya perfil yupange u.</string>
+    <string name="form_error_messenger_workspace">Nyiha onduko ya workspace kenderesu yayo (onduko.slack.com).</string>
+    <string name="form_error_messenger_name">Nyiha onduko ya aplicação yolondaka (toke olonaka 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Nyiha olonaka %d ndaño.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Ka pita olonaka %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ka pita olo decimal %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Nola ovina %d ndaño.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Ka nola ovina vi pita %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ka ca nyihiwile</string>
+    <string name="form_boolean_yes">Ewa</string>
+    <string name="form_boolean_no">Sio</string>
+    <string name="form_action_clear">Sukula</string>
+    <string name="form_time_title">Nola otembo</string>
+    <string name="form_currency_title">Olombongo</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Onumbulu ya telefone</string>
+    <string name="form_messenger_kind_username">Onduko yu talama</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Aplicação yolondaka</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID yo membro</string>
+    <string name="form_scan_none">Ka ku tangiwile cimue</string>
+    <string name="form_scan_read">Tanga kufoto</string>
+    <string name="form_scan_read_again">Tanga vali</string>
+    <string name="form_scan_format">Ovituwa: %1$s</string>
+    <string name="form_photos_label">Olofoto</string>
+    <string name="form_clips_label">Olondaka</string>
+</resources>

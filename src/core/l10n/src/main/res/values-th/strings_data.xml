@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">สร้างข้อมูลสำรอง</string>
+    <string name="data_backup_content">ข้อมูลสำรองมีรายการ รูปภาพ และคลิปเสียงทั้งหมดของคุณ แต่ไม่มีการตั้งค่า</string>
+    <string name="data_operation_running">งานอื่นยังทำงานอยู่ โปรดรอจนเสร็จ</string>
+    <string name="data_restore">กู้คืนจากข้อมูลสำรอง</string>
+    <string name="data_restore_choose">เลือกไฟล์ข้อมูลสำรอง</string>
+    <string name="data_restore_wrong_password">รหัสผ่านไม่ถูกต้อง</string>
+    <string name="data_restore_not_backup">ไฟล์นี้เสียหายหรือไม่ใช่ข้อมูลสำรองของแอปนี้</string>
+    <string name="data_restore_newer">ข้อมูลสำรองนี้สร้างด้วยแอปเวอร์ชันใหม่กว่า โปรดอัปเดตแอปก่อน</string>
+    <string name="data_restore_merge">เพิ่มลงในข้อมูลที่มีอยู่</string>
+    <string name="data_restore_merge_text">หากมีรายการเดียวกันทั้งสองที่ จะเก็บเวอร์ชันที่แก้ไขล่าสุดไว้</string>
+    <string name="data_restore_replace">แทนที่ข้อมูลที่มีอยู่</string>
+    <string name="data_restore_replace_text">ข้อมูลทั้งหมดที่อยู่ในแอปตอนนี้จะถูกลบก่อน</string>
+    <string name="data_restore_done">กู้คืนข้อมูลสำรองแล้ว</string>
+    <string name="data_restore_links">รายชื่อติดต่อที่ไม่ได้ลิงก์กับรายชื่อในโทรศัพท์แล้ว: %1$d</string>
+    <string name="data_retention_keep">ระยะเวลาเก็บรายการ</string>
+    <string name="data_retention_forever">ตลอดไป</string>
+    <string name="data_retention_custom">จำนวนวันที่กำหนดเอง</string>
+    <string name="data_retention_interval">ลบรายการที่หมดอายุ</string>
+    <string name="data_interval_daily">ทุกวัน</string>
+    <string name="data_interval_weekly">ทุกสัปดาห์</string>
+    <string name="data_interval_biweekly">ทุก 2 สัปดาห์</string>
+    <string name="data_interval_monthly">ทุกเดือน (30 วัน)</string>
+    <string name="data_retention_tasks">ลบงานที่หมดอายุ</string>
+    <string name="data_retention_count">รายการที่จะลบตอนนี้: %1$s</string>
+    <string name="data_retention_count_tasks">งานที่จะลบตอนนี้: %1$s</string>
+    <string name="data_retention_notice">ในหลายประเทศ กฎหมายภาษีและการบัญชีกำหนดให้เก็บบันทึกทางธุรกิจไว้หลายปี คุณมีหน้าที่รับผิดชอบในการปฏิบัติตาม</string>
+    <string name="data_reminder">การเตือนให้สำรองข้อมูล</string>
+    <string name="data_reminder_off">ปิด</string>
+    <string name="data_reminder_text">ไม่ได้สำรองข้อมูลมาระยะหนึ่งแล้ว หากอุปกรณ์นี้สูญหายหรือเสีย ข้อมูลของคุณจะสูญหายไปด้วย</string>
+    <string name="data_delete_all">ลบข้อมูลทั้งหมด</string>
+    <string name="data_delete_all_text">ข้อมูลและการตั้งค่าทั้งหมดของแอปนี้จะถูกลบออกจากอุปกรณ์นี้ ไฟล์ที่คุณบันทึกหรือส่งแล้วจะยังคงอยู่</string>
+    <string name="data_storage_alert">พื้นที่เก็บข้อมูลใกล้เต็ม: เหลือ %1$s ด้วยอัตรานี้พื้นที่อาจหมดในไม่ช้า โปรดเพิ่มพื้นที่ว่าง หรือสร้างข้อมูลสำรองแล้วลบรายการเก่า หรือลด “%2$s”</string>
+    <string name="data_storage_settings">การตั้งค่าพื้นที่เก็บข้อมูล</string>
+    <string name="data_settings_open">การตั้งค่าข้อมูล</string>
+    <string name="data_storage_close">ปิด</string>
+    <string name="data_damaged">ข้อมูลของแอปนี้เสียหาย ไม่มีอะไรถูกลบ</string>
+</resources>

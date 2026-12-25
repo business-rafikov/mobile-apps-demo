@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ҳанӯз сабт нест</string>
+    <string name="records_empty_body_add">Сабтҳое, ки илова мекунед, дар ин ҷо пайдо мешаванд.</string>
+    <string name="records_load_failed">Сабтҳоро бор кардан нашуд.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Тартиб: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Ҳама</string>
+    <string name="records_no_match">Ягон сабт ба ҷустуҷӯ ё филтрҳо мувофиқ нест.</string>
+    <string name="records_clear_search_and_filters">Тоза кардани ҷустуҷӯ ва филтрҳо</string>
+    <string name="records_delete_title">Ин сабт нест карда шавад?</string>
+    <string name="records_delete_body">Аксҳо, аудиоклипҳо, пайвандҳо ва тағйироти нигоҳнадоштаи он низ нест карда мешаванд. Ин амалро бекор кардан ғайриимкон аст.</string>
+    <string name="records_delete_photos">Аксҳо: %1$d</string>
+    <string name="records_delete_clips">Аудиоклипҳо: %1$d</string>
+    <string name="records_delete_many_title">Сабтҳои интихобшуда нест карда шаванд?</string>
+    <string name="records_delete_many_body">Аксҳо, аудиоклипҳо, пайвандҳо ва тағйироти нигоҳнадоштаи онҳо низ нест карда мешаванд. Ин амалро бекор кардан ғайриимкон аст.</string>
+    <string name="records_selected_count">Интихобшуда: %1$d</string>
+    <string name="records_select_all">Ҳамаро интихоб кардан</string>
+    <string name="records_delete_failed">Нест кардан нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="records_missing">Ин сабт дигар вуҷуд надорад.</string>
+    <string name="records_item_none">Сабт нест</string>
+    <string name="records_item_choose">Интихоби сабтҳо</string>
+    <string name="records_filter_more">Филтрҳои дигар</string>
+    <string name="records_filter_form_body">Сабтҳоеро нишон медиҳад, ки дар ҳар гурӯҳи истифодашуда ҳадди ақал ба як интихоб мувофиқанд. Категория зеркатегорияҳои худро дар бар мегирад.</string>
+    <string name="records_filter_task_types">Навъҳои вазифа</string>
+    <string name="records_filter_apply">Нишон додани сабтҳо</string>
+</resources>

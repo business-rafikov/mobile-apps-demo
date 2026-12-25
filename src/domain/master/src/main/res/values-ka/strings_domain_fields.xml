@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">სათაური</string>
+    <string name="domain_fields_description_label">აღწერა</string>
+    <string name="domain_fields_rate_label">განაკვეთი</string>
+    <string name="domain_fields_enabled_label">ჩართული</string>
+    <string name="domain_fields_phone_label">ტელეფონი</string>
+    <string name="domain_fields_photos_label">ფოტოები</string>
+    <string name="domain_fields_voice_notes_label">ხმოვანი ჩანაწერები</string>
+    <string name="domain_fields_reference_qr_label">საცნობარო QR</string>
+    <string name="domain_fields_barcode_label">შტრიხკოდი</string>
+</resources>

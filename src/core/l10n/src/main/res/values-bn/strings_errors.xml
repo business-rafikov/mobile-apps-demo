@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ডিভাইসের স্টোরেজ পূর্ণ। কিছু জায়গা খালি করে আবার চেষ্টা করুন।</string>
+    <string name="errors_save_failed">সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="errors_settings_unreadable">সেটিংস পড়া যাচ্ছে না। আবার চেষ্টা করুন।</string>
+    <string name="errors_settings_reset">সেটিংস নষ্ট হয়েছিল এবং রিসেট করা হয়েছে। সেগুলো দেখে নিন।</string>
+</resources>

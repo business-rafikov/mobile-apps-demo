@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR parhab</string>
+    <string name="capture_qr_tips_body">QR ahaank photosan ehee device par parhal jaait achhi. Neek parinaamak lel:\n• Maatr ekataa QR ker photo lia. Jan photome kateko bhinn QR hoay, tan kono nahi parhal jaait achhi.\n• Pooraa QR photome raakhoo, okar chaarookaatak halluk kinaaraa sahit.\n• Dhyaan raakhoo je QR saaph hoay, neek ijotame hoay, besee chhot nahi hoay aa sojhaansan lel gel hoay.\n• Chamak, silavat aa mural satahasan bachoo.\nKichhu QR nahi parhal jaa sakait achhi: Kharaab vaa besee sajaaol (paigh logo, kam kantraast), Micro QR aa aayataakaar QR san chhot prakaar, kateko jural kodame baantal QR, aa barcodek aan prakaar.</string>
+    <string name="capture_barcode_tips_title">Barcode parhab</string>
+    <string name="capture_barcode_tips_body">Barcode ahaank photosan ehee device par parhal jaait achhi. Neek parinaamak lel:\n• Maatr ekataa barcodek photo lia. Jan photome kateko bhinn barcode hoay, tan kono nahi parhal jaait achhi.\n• Pooraa barcode photome raakhoo, dunoo chhorak halluk bhaag sahit.\n• Camera sojh aa etek lag raakhoo je rekhaa sabh photok besee chauraai bhari deay, aa dhyaan raakhoo je o saaph hoay.\n• Chamak aa mural satahasan bachoo.\nKichhu barcode nahi parhal jaa sakait achhi: Kharaab, katal vaa besee chhot, ek dosaraa par raakhal barcode, aa QR san 2D kod.</string>
+    <string name="capture_action_save">Save karoo</string>
+    <string name="capture_saved">Record save bha\' gel</string>
+    <string name="capture_save_failed">Record sev nahi bha\' sakal. Pher prayaas karoo.</string>
+    <string name="capture_unsaved_title">Bharal jaanakaaree hataabee?</string>
+    <string name="capture_unsaved_body">Ee record ekhan dhari sev nahi bhel achhi. Ekhan baahar gelaasan ahaank bharal jaanakaaree heraa jaaet.</string>
+    <string name="capture_unsaved_discard">Hataau</string>
+    <string name="capture_unsaved_keep">Badalaav jaaree</string>
+    <string name="capture_draft_resume_text">Ahaan lag %1$s ker ekataa binaa save kael record achhi.</string>
+    <string name="capture_draft_resume_changes_text">Ahaan lag %1$s ker binaa save kael badalaav achhi.</string>
+    <string name="capture_draft_resume">Jaaree raakhoo</string>
+    <string name="capture_draft_discard">Ekaraa hataau</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d mesan %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Kamasan kam %d photo joroo.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo lia</string>
+    <string name="capture_photo_choose">Photo chunoo</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Pahine</string>
+    <string name="capture_attachment_later">Baadame</string>
+    <string name="capture_attachment_remove">Hataau</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d mesan %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Kamasan kam %d audio clip joroo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Pratyek clip beseesan besee %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Bajaau</string>
+    <string name="capture_audio_stop_playback">Rokoo</string>
+    <string name="capture_audio_record">Record karoo</string>
+    <string name="capture_audio_choose">Audio file chunoo</string>
+    <string name="capture_audio_recording">Record bha\' rahal achhi %1$s</string>
+    <string name="capture_audio_stop_recording">Rokoo</string>
+    <string name="capture_media_processing">Proses bha\' rahal achhi…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karabaak lel ehi appaken microphonek aavashyakataa achhi. Ee maatr takhane record karait achhi jakhan ahaan clip record karait chhee, aa clip sabh ehee device par rakhait achhi.</string>
+    <string name="capture_microphone_continue">Jaaree raakhoo</string>
+    <string name="capture_microphone_off">Ehi appak lel microphonek anumati band achhi, ten ee record nahi ka\' sakait achhi. Ahaan ekaraa appak settingsame chaaloo ka\' sakait chhee, vaa ekar badalaame audio file jori sakait chhee.</string>
+    <string name="capture_microphone_settings">Settings kholoo</string>
+    <string name="capture_scan_take_picture">Photo lia</string>
+    <string name="capture_scan_choose_picture">Photo chunoo</string>
+    <string name="capture_scan_not_found">Photome kono kod nahi bhetal. Sujhaav dekhoo aa pher prayaas karoo.</string>
+    <string name="capture_scan_several">Photome kateko kod achhi. Maatr ekataa kodak photo lia.</string>
+    <string name="capture_scan_unreadable">Ee photo nahi parhal jaa sakait achhi.</string>
+    <string name="capture_photo_limit">Recordme pahinesan beseesan besee photo achhi.</string>
+    <string name="capture_photo_unreadable">Ee photo upayog nahi kael jaa sakait achhi.</string>
+    <string name="capture_audio_limit">Recordme pahinesan beseesan besee audio clip achhi.</string>
+    <string name="capture_audio_too_long">Ee audio clip bahut namahar achhi.</string>
+    <string name="capture_audio_unreadable">Ee audio file upayog nahi kael jaa sakait achhi.</string>
+    <string name="capture_audio_recording_failed">Recording shuroo nahi bha\' sakal. Pher prayaas karoo.</string>
+    <string name="capture_audio_playback_failed">Ee audio clip nahi bajaaol jaa sakait achhi.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Zvinhu</string>
+    <string name="home_section_tasks">Mabasa</string>
+    <string name="home_section_contacts">Vanobatwa</string>
+    <string name="home_section_groups">Mapoka</string>
+    <string name="home_section_categories">Mapoka ezvinhu</string>
+    <string name="home_section_locations">Nzvimbo</string>
+    <string name="home_section_settings">Zvirongwa</string>
+    <string name="home_action_new_item">Chinhu chitsva</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Upaangayee gabadaawa piree aetha. Ida tikak nidahas kara naewatha uthsaaha karanna.</string>
+    <string name="errors_save_failed">Suraekeemata nohaeki wiya. Naewatha uthsaaha karanna.</string>
+    <string name="errors_settings_unreadable">Saekaseem kiyaweemata nohaeka. Naewatha uthsaaha karanna.</string>
+    <string name="errors_settings_reset">Saekaseem haani wee thibuna athara naewatha sakasana ladee. Ewaa pareekshaa karanna.</string>
+</resources>

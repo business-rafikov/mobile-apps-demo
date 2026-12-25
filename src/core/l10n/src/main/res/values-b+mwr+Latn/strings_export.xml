@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Saar</string>
+    <string name="export_file_created">Banaayo</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadi taalika (CSV)</string>
+    <string name="export_format_txt">Padhan jog paath (TXT)</string>
+    <string name="export_include_photos">Photo jodo</string>
+    <string name="export_include_audio">Audio clip jodo</string>
+    <string name="export_state_protected">Filaan password soon surakshit raisi.</string>
+    <string name="export_state_unprotected">Filaan surakshit neen raisi. Jinnai file milai bo unnai padh sakai hai, message ya email seva bhi.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dikhao</string>
+    <string name="export_password_hide">Password chhupao</string>
+    <string name="export_password_generate">Password banaao</string>
+    <string name="export_password_too_short">Kam soon kam %1$d aakhar raakho.</string>
+    <string name="export_password_weak">Kamjor password</string>
+    <string name="export_password_medium">Madhyam password</string>
+    <string name="export_password_strong">Majboot password</string>
+    <string name="export_password_guidance">Password file soon alag rasta soon bhejo. Levan waala nai AES soon encrypt ZIP filaan kholan waalo program chaaijai, jiyaan 7-Zip, WinRAR ya Keka.</string>
+    <string name="export_notice_title">Niryaat soon paili</string>
+    <string name="export_notice_body">• File in app ri suraksha soon baarai chali jaavai hai.\n• Aa kinnai milai hai ar the kiyaan bhejo ho, inri jimmedaari thaanri hai.\n• Messenger ya email soon bhejiyoda niji data par data suraksha kaanoon laagu huy sakai hai.</string>
+    <string name="export_notice_hide">Paachho mat dikhao</string>
+    <string name="export_create">File banaao</string>
+    <string name="export_phase_preparing">Tyaari huy raiyi hai…</string>
+    <string name="export_phase_records">Record likheej raiya hai…</string>
+    <string name="export_phase_attachments">Photo ar audio clip jud raiya hai…</string>
+    <string name="export_phase_finishing">Pooro huy raiyo hai…</string>
+    <string name="export_failed">File neen ban saki. Paachho koshish karo.</string>
+    <string name="export_storage_full">Jagaan kam hai. Kam soon kam %1$s khaali karo ar paachho koshish karo.</string>
+    <string name="export_ready">File tyaar hai.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

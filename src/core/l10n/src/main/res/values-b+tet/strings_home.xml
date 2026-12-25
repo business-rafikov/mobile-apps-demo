@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Item</string>
+    <string name="home_section_tasks">Knaar</string>
+    <string name="home_section_contacts">Kontaktu</string>
+    <string name="home_section_groups">Grupu</string>
+    <string name="home_section_categories">Kategoria</string>
+    <string name="home_section_locations">Fatin</string>
+    <string name="home_section_settings">Konfigurasaun</string>
+    <string name="home_action_new_item">Item foun</string>
+</resources>

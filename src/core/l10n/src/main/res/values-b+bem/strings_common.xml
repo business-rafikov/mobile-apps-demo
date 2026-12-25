@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Bwelela</string>
+    <string name="common_busy">Ilebomba…</string>
+    <string name="common_busy_still_working">Icili ilebomba. Ici kuti camanta inshita inono.</string>
+    <string name="common_action_ok">Cawama</string>
+    <string name="common_action_cancel">Leka</string>
+    <string name="common_search_label">Fwaya</string>
+    <string name="common_search_nothing_found">Takuli icasangwa</string>
+    <string name="common_action_retry">Esheni na kabili</string>
+    <string name="common_action_home">Ku ŋanda</string>
+    <string name="common_action_filter">Salulula</string>
+    <string name="common_action_add_new">Lundako icipya</string>
+    <string name="common_action_delete">Fumyapo</string>
+    <string name="common_action_done">Fyapwa</string>
+    <string name="common_action_export">Fumya</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Tulepoosa…</string>
+    <string name="common_progress_cancel_title">Bushe tuleke nomba?</string>
+    <string name="common_progress_cancel_body">Ifyacitwa ukufika nomba fyalaposwa.</string>
+    <string name="common_progress_cancel_confirm">Leka</string>
+    <string name="common_progress_cancel_keep">Twalilila</string>
+</resources>

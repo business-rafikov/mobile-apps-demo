@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Lambar waya ba daidai ba ce. Gyara ta, ko zaɓi ƙasarta ka cire ƙarin lambobi.</string>
+    <string name="form_phone_country_choose">Zaɓi ƙasa</string>
+    <string name="form_phone_country_title">Ƙasar lambar</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Waɗanda aka yi amfani da su kwanan nan</string>
+    <string name="form_phone_country_all">Duk ƙasashe da yankuna</string>
+    <string name="form_error_required">Ana buƙata</string>
+    <string name="form_error_not_a_number">Shigar da lamba.</string>
+    <string name="form_error_ambiguous_number">Wannan lambar ba ta bayyana ba. Yi amfani da %1$s don ɗigo kuma kada ka sa masu raba dubbai.</string>
+    <string name="form_error_format">Tsarin ba daidai ba ne.</string>
+    <string name="form_error_below_min">Dole ne ya zama aƙalla %1$s.</string>
+    <string name="form_error_above_max">Dole ne ya zama mafi yawa %1$s.</string>
+    <string name="form_error_phone_characters">Yi amfani da lambobi, +, sarari, layi da baka kawai.</string>
+    <string name="form_error_email">Shigar da adireshin imel kamar suna@example.com.</string>
+    <string name="form_error_no_currency">Ba a saita kuɗi ba. Zaɓi ɗaya a Saituna.</string>
+    <string name="form_error_scan">Ba za a iya amfani da wannan lambar ba. Sake karanta ta.</string>
+    <string name="form_error_value">Ba za a iya amfani da wannan ƙimar ba. Sake shigar da ita.</string>
+    <string name="form_error_messenger_no_phone">Wannan sabis ɗin ba ya neman mutane da lambar waya. Shigar da sunan mai amfani.</string>
+    <string name="form_error_messenger_username">Wannan sunan mai amfani ko ID ba daidai ba ne ga wannan sabis ɗin.</string>
+    <string name="form_error_messenger_link">Wannan hanyar haɗi ba hanyar bayanin martaba ta wannan sabis ba ce.</string>
+    <string name="form_error_messenger_workspace">Shigar da sunan workspace daga adireshinsa (suna.slack.com).</string>
+    <string name="form_error_messenger_name">Shigar da sunan manhajar saƙo (har haruffa 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Shigar da aƙalla harafi %d.</item>
+        <item quantity="other">Shigar da aƙalla haruffa %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Yi amfani da mafi yawa harafi %d.</item>
+        <item quantity="other">Yi amfani da mafi yawa haruffa %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Mafi yawa lamba %d bayan ɗigo.</item>
+        <item quantity="other">Mafi yawa lambobi %d bayan ɗigo.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Zaɓi aƙalla zaɓi %d.</item>
+        <item quantity="other">Zaɓi aƙalla zaɓuɓɓuka %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Zaɓi mafi yawa zaɓi %d.</item>
+        <item quantity="other">Zaɓi mafi yawa zaɓuɓɓuka %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ba a saita ba</string>
+    <string name="form_boolean_yes">E</string>
+    <string name="form_boolean_no">A\'a</string>
+    <string name="form_action_clear">Share</string>
+    <string name="form_time_title">Zaɓi lokaci</string>
+    <string name="form_currency_title">Kuɗi</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Lambar waya</string>
+    <string name="form_messenger_kind_username">Sunan mai amfani</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Manhajar saƙo</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID na memba</string>
+    <string name="form_scan_none">Ba a karanta komai ba tukuna</string>
+    <string name="form_scan_read">Karanta daga hoto</string>
+    <string name="form_scan_read_again">Sake karantawa</string>
+    <string name="form_scan_format">Tsari: %1$s</string>
+    <string name="form_photos_label">Hotuna</string>
+    <string name="form_clips_label">Sautuka</string>
+</resources>

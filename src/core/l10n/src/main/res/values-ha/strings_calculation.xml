@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Rabawa da sifili</string>
+    <string name="calculation_error_overflow">Lambar ta yi girma da yawa</string>
+    <string name="calculation_error_invalid_input">Bayanin ba daidai ba ne</string>
+    <string name="calculation_verify_results">Tabbatar da sakamakon kafin amfani na hukuma.</string>
+</resources>

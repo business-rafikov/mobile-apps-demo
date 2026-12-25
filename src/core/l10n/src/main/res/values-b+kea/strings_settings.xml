@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Jeral</string>
+    <string name="settings_section_data">Dadus</string>
+    <string name="settings_language">Língua di aplikason</string>
+    <string name="settings_system_default">Padron di sistéma</string>
+    <string name="settings_region">Formatu di rejion</string>
+    <string name="settings_theme">Téma</string>
+    <string name="settings_theme_light">Klaru</string>
+    <string name="settings_theme_dark">Skuru</string>
+    <string name="settings_currency_change">Montantis ki dja sta ta fika ku mésmu númeru, es ta mostradu só na moéda nobu.</string>
+    <string name="settings_icon_style">Stilu di íkoni</string>
+    <string name="settings_icon_multicolored">Txeu kor</string>
+    <string name="settings_icon_black_white">Pretu i branku</string>
+    <string name="settings_export_format">Formatu padron</string>
+    <string name="settings_export_delimiter">Siparador di CSV</string>
+    <string name="settings_delimiter_region">Pa rejion</string>
+    <string name="settings_delimiter_comma">Vírgula (,)</string>
+    <string name="settings_delimiter_semicolon">Pontu i vírgula (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Língua di isportason</string>
+    <string name="settings_same_as_app">Mésmu ki aplikason</string>
+    <string name="settings_export_region">Formatu di rejion di isportason</string>
+    <string name="settings_export_machine">Pa konputador (ISO)</string>
+    <string name="settings_export_value_keys">Inklui kódigus di valor</string>
+    <string name="settings_export_recipient">Distinatáriu padron di email</string>
+    <string name="settings_export_subject">Asuntu di email</string>
+    <string name="settings_export_notice">Mostra avizu di privasidadi antis di isporta</string>
+    <string name="settings_search_accents">Buska ta ignora asentus</string>
+</resources>

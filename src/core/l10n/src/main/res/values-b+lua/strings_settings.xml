@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Bionso</string>
+    <string name="settings_section_data">Malu</string>
+    <string name="settings_language">Muakulu wa app</string>
+    <string name="settings_system_default">Wa sisteme</string>
+    <string name="settings_region">Mumuenekelu wa tshitupa</string>
+    <string name="settings_theme">Tshimuenekelu</string>
+    <string name="settings_theme_light">Bukenke</string>
+    <string name="settings_theme_dark">Mîdima</string>
+    <string name="settings_currency_change">Makuta mafunda kale nashala anu ne nomba imue, nebamuleja anu mu makuta mapiamapia.</string>
+    <string name="settings_icon_style">Mushindu wa bimanyinu</string>
+    <string name="settings_icon_multicolored">Mekala a bungi</string>
+    <string name="settings_icon_black_white">Mufike ne mutoke</string>
+    <string name="settings_export_format">Mushindu wa kumpala</string>
+    <string name="settings_export_delimiter">Tshitapuludi tshia CSV</string>
+    <string name="settings_delimiter_region">Bilondeshile tshitupa</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Muakulu wa kupatula</string>
+    <string name="settings_same_as_app">Muomumue ne app</string>
+    <string name="settings_export_region">Mushindu wa tshitupa wa kupatula</string>
+    <string name="settings_export_machine">Bua ma ordinatere (ISO)</string>
+    <string name="settings_export_value_keys">Kudja ne ma code a valere</string>
+    <string name="settings_export_recipient">Muangatshi wa email wa kumpala</string>
+    <string name="settings_export_subject">Tshiena-bualu tshia email</string>
+    <string name="settings_export_notice">Leja dimanyisha dia malu masokoka kumpala kua kupatula</string>
+    <string name="settings_search_accents">Dikeba kadiena ditangila bimanyinu bia mêyi</string>
+</resources>

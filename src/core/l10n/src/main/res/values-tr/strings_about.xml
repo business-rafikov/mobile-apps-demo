@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code, DENSO WAVE INCORPORATED şirketinin tescilli ticari markasıdır.</string>
+    <string name="about_legal_terms">Kullanım Koşulları</string>
+    <string name="about_legal_privacy">Gizlilik Politikası</string>
+    <string name="about_legal_addendum">Ek koşullar</string>
+    <string name="about_title">Hakkında</string>
+    <string name="about_contacts">Geliştirici iletişim bilgileri</string>
+    <string name="about_contacts_subject">%1$s hakkında soru</string>
+    <string name="about_contacts_hint">İletiler seçtiğiniz uygulamayla gönderilir ve o uygulamanın gizlilik politikası geçerlidir. Başkalarının kişisel verilerini göndermeyin.</string>
+    <string name="about_open_failed">Bunu açabilecek bir uygulama yok.</string>
+    <string name="about_copy">Kopyala</string>
+    <string name="about_version">Uygulama sürümü</string>
+    <string name="about_copyright">© %1$s %2$s. Tüm hakları saklıdır.</string>
+    <string name="about_licences">Açık kaynak lisansları</string>
+    <string name="about_diagnostics_send">Tanılama bilgilerini gönder</string>
+    <string name="about_diagnostics_clear">Tanılama günlüğünü temizle</string>
+    <string name="about_diagnostics_preview">Tam olarak bunlar gönderilecek.</string>
+    <string name="about_diagnostics_empty">Günlük boş.</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">ການອ່ານ QR</string>
+    <string name="capture_qr_tips_body">QR ຖືກອ່ານຢູ່ໃນອຸປະກອນນີ້ຈາກຮູບຂອງທ່ານ. ເພື່ອຜົນທີ່ດີທີ່ສຸດ:\n• ຖ່າຍຮູບ QR ພຽງອັນດຽວ. ຖ້າຮູບມີ QR ຫຼາຍອັນທີ່ແຕກຕ່າງກັນ, ຈະບໍ່ອ່ານອັນໃດເລີຍ.\n• ໃຫ້ QR ທັງໝົດຢູ່ໃນຮູບ, ລວມທັງຂອບສີອ່ອນອ້ອມຮອບ.\n• ໃຫ້ແນ່ໃຈວ່າ QR ຊັດເຈນ, ມີແສງພຽງພໍ, ບໍ່ນ້ອຍເກີນໄປ ແລະ ຖ່າຍຈາກດ້ານໜ້າ.\n• ຫຼີກລ່ຽງແສງສະທ້ອນ, ຮອຍພັບ ແລະ ພື້ນຜິວໂຄ້ງ.\nQR ບາງອັນອ່ານບໍ່ໄດ້: ອັນທີ່ເສຍຫາຍ ຫຼື ຕົບແຕ່ງຫຼາຍ (ໂລໂກ້ໃຫຍ່, ຄວາມຄົມຊັດຕ່ຳ), ແບບນ້ອຍເຊັ່ນ Micro QR ແລະ QR ຮູບສີ່ຫຼ່ຽມສາກ, QR ທີ່ແບ່ງອອກເປັນຫຼາຍສ່ວນເຊື່ອມກັນ, ແລະ ບາໂຄດປະເພດອື່ນ.</string>
+    <string name="capture_barcode_tips_title">ການອ່ານບາໂຄດ</string>
+    <string name="capture_barcode_tips_body">ບາໂຄດຖືກອ່ານຢູ່ໃນອຸປະກອນນີ້ຈາກຮູບຂອງທ່ານ. ເພື່ອຜົນທີ່ດີທີ່ສຸດ:\n• ຖ່າຍຮູບບາໂຄດພຽງອັນດຽວ. ຖ້າຮູບມີບາໂຄດຫຼາຍອັນທີ່ແຕກຕ່າງກັນ, ຈະບໍ່ອ່ານອັນໃດເລີຍ.\n• ໃຫ້ບາໂຄດທັງໝົດຢູ່ໃນຮູບ, ລວມທັງຂອບຫວ່າງສີອ່ອນທັງສອງຂ້າງ.\n• ຖືກ້ອງໃຫ້ຊື່ ແລະ ໃກ້ພໍໃຫ້ແຖບເຕັມຄວາມກວ້າງຂອງຮູບສ່ວນໃຫຍ່, ແລະ ໃຫ້ແນ່ໃຈວ່າຊັດເຈນ.\n• ຫຼີກລ່ຽງແສງສະທ້ອນ ແລະ ພື້ນຜິວໂຄ້ງ.\nບາໂຄດບາງອັນອ່ານບໍ່ໄດ້: ອັນທີ່ເສຍຫາຍ, ຖືກຕັດ ຫຼື ນ້ອຍຫຼາຍ, ບາໂຄດແບບຊ້ອນກັນ, ແລະ ລະຫັດ 2 ມິຕິເຊັ່ນ QR.</string>
+    <string name="capture_action_save">ບັນທຶກ</string>
+    <string name="capture_saved">ບັນທຶກແລ້ວ</string>
+    <string name="capture_save_failed">ບັນທຶກລາຍການບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="capture_unsaved_title">ຖິ້ມຂໍ້ມູນທີ່ປ້ອນ?</string>
+    <string name="capture_unsaved_body">ລາຍການນີ້ຍັງບໍ່ໄດ້ບັນທຶກ. ຖ້າທ່ານອອກດຽວນີ້, ຂໍ້ມູນທີ່ປ້ອນຈະເສຍໄປ.</string>
+    <string name="capture_unsaved_discard">ຖິ້ມ</string>
+    <string name="capture_unsaved_keep">ແກ້ໄຂຕໍ່</string>
+    <string name="capture_draft_resume_text">ທ່ານມີລາຍການທີ່ຍັງບໍ່ໄດ້ບັນທຶກຈາກ %1$s.</string>
+    <string name="capture_draft_resume_changes_text">ທ່ານມີການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກຈາກ %1$s.</string>
+    <string name="capture_draft_resume">ສືບຕໍ່</string>
+    <string name="capture_draft_discard">ຖິ້ມລາຍການນີ້</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">ຮູບ %1$d ຈາກ %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">ເພີ່ມຮູບຢ່າງໜ້ອຍ %d ຮູບ.</item>
+    </plurals>
+    <string name="capture_photo_take">ຖ່າຍຮູບ</string>
+    <string name="capture_photo_choose">ເລືອກຮູບ</string>
+    <string name="capture_photo_description">ຮູບ %1$d</string>
+    <string name="capture_attachment_earlier">ເລື່ອນຂຶ້ນ</string>
+    <string name="capture_attachment_later">ເລື່ອນລົງ</string>
+    <string name="capture_attachment_remove">ເອົາອອກ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">ຄລິບສຽງ %1$d ຈາກ %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">ເພີ່ມຄລິບສຽງຢ່າງໜ້ອຍ %d ຄລິບ.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ສູງສຸດ %1$s ຕໍ່ຄລິບ</string>
+    <string name="capture_audio_clip">ຄລິບ %1$d, %2$s</string>
+    <string name="capture_audio_play">ຫຼິ້ນ</string>
+    <string name="capture_audio_stop_playback">ຢຸດ</string>
+    <string name="capture_audio_record">ອັດສຽງ</string>
+    <string name="capture_audio_choose">ເລືອກໄຟລ໌ສຽງ</string>
+    <string name="capture_audio_recording">ກຳລັງອັດ %1$s</string>
+    <string name="capture_audio_stop_recording">ຢຸດ</string>
+    <string name="capture_media_processing">ກຳລັງປະມວນຜົນ…</string>
+    <string name="capture_microphone_title">ໄມໂຄຣໂຟນ</string>
+    <string name="capture_microphone_explanation">ເພື່ອອັດຄລິບສຽງ, ແອັບນີ້ຕ້ອງການເຂົ້າເຖິງໄມໂຄຣໂຟນ. ແອັບຈະອັດສຽງສະເພາະຕອນທີ່ທ່ານອັດຄລິບ ແລະ ເກັບຄລິບໄວ້ໃນອຸປະກອນນີ້.</string>
+    <string name="capture_microphone_continue">ສືບຕໍ່</string>
+    <string name="capture_microphone_off">ການເຂົ້າເຖິງໄມໂຄຣໂຟນຖືກປິດສຳລັບແອັບນີ້, ຈຶ່ງອັດສຽງບໍ່ໄດ້. ທ່ານສາມາດເປີດໄດ້ໃນການຕັ້ງຄ່າແອັບ, ຫຼື ເພີ່ມໄຟລ໌ສຽງແທນ.</string>
+    <string name="capture_microphone_settings">ເປີດການຕັ້ງຄ່າ</string>
+    <string name="capture_scan_take_picture">ຖ່າຍຮູບ</string>
+    <string name="capture_scan_choose_picture">ເລືອກຮູບ</string>
+    <string name="capture_scan_not_found">ບໍ່ພົບລະຫັດໃນຮູບ. ເບິ່ງຄຳແນະນຳ ແລ້ວລອງໃໝ່.</string>
+    <string name="capture_scan_several">ຮູບມີຫຼາຍລະຫັດ. ຖ່າຍຮູບລະຫັດພຽງອັນດຽວ.</string>
+    <string name="capture_scan_unreadable">ອ່ານຮູບນີ້ບໍ່ໄດ້.</string>
+    <string name="capture_photo_limit">ລາຍການນີ້ມີຮູບຄົບຈຳນວນສູງສຸດແລ້ວ.</string>
+    <string name="capture_photo_unreadable">ໃຊ້ຮູບນີ້ບໍ່ໄດ້.</string>
+    <string name="capture_audio_limit">ລາຍການນີ້ມີຄລິບສຽງຄົບຈຳນວນສູງສຸດແລ້ວ.</string>
+    <string name="capture_audio_too_long">ຄລິບສຽງນີ້ຍາວເກີນໄປ.</string>
+    <string name="capture_audio_unreadable">ໃຊ້ໄຟລ໌ສຽງນີ້ບໍ່ໄດ້.</string>
+    <string name="capture_audio_recording_failed">ເລີ່ມອັດສຽງບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="capture_audio_playback_failed">ຫຼິ້ນຄລິບສຽງນີ້ບໍ່ໄດ້.</string>
+</resources>

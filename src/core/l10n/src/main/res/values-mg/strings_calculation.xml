@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Fizarana amin\'ny aotra</string>
+    <string name="calculation_error_overflow">Lehibe loatra ny isa</string>
+    <string name="calculation_error_invalid_input">Tsy mety ny nampidirina</string>
+    <string name="calculation_verify_results">Hamarino ny vokatra alohan\'ny fampiasana ofisialy.</string>
+</resources>

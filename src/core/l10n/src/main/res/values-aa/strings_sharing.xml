@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Osis…</string>
+    <string name="sharing_target_save">Qalatal dirib</string>
+    <string name="sharing_subject">%1$s – oytih iroh bey, %2$s</string>
+    <string name="sharing_body">Edde yan fayla: %2$s, xaafa: %1$d</string>
+    <string name="sharing_large_file">Ta fayla kaxxa (%1$s). Mango email taama 20 MB-k kaxxa ginam maggoorowta.</string>
+    <string name="sharing_app_missing">Ta app faktam duude waytem. Aki tet doorit.</string>
+    <string name="sharing_file_expired">Fayla away matan. Qagitak gin.</string>
+    <string name="sharing_saved">Fayla diribimteh</string>
+    <string name="sharing_save_failed">Fayla diribaanam duude waytem. Qagitak gab cul.</string>
+    <string name="sharing_history_title">Yeyyaaqeenih kee yengelen faylitte</string>
+    <string name="sharing_history_empty">Faylitte mali</string>
+    <string name="sharing_history_note">Tama listo fayli gufeh inna maybalaysa.</string>
+    <string name="sharing_history_other_app">Aki app</string>
+    <string name="sharing_history_encrypted">Qellisen</string>
+</resources>

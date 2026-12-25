@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Panagbasa iti QR</string>
+    <string name="capture_qr_tips_body">Mabasa ti QR iti daytoy a device manipud iti ladawanmo. Para iti kasayaatan a resulta:\n• Maysa laeng a QR ti iretratom. No adu a nagduduma a QR ti adda iti ladawan, awan ti mabasa.\n• Iraman ti intero a QR iti ladawan, agraman ti nalawag a pingir iti aglawlawna.\n• Siguraduen a nalawag ti QR, umdas ti lawag, saan unay a bassit ken naretrato manipud iti sango.\n• Liklikan ti sileng, dagiti kupin ken dagiti nakurba a rabaw.\nAdda dagiti QR a saan a mabasa: dagiti nadadael wenno nakaro ti dekorasionna (dadakkel a logo, nababa a kontrast), babassit a kita kas iti Micro QR ken rektangulo a QR, dagiti QR a nabingay iti adu a nakonekta a code, ken dadduma a kita ti barcode.</string>
+    <string name="capture_barcode_tips_title">Panagbasa iti barcode</string>
+    <string name="capture_barcode_tips_body">Mabasa ti barcode iti daytoy a device manipud iti ladawanmo. Para iti kasayaatan a resulta:\n• Maysa laeng a barcode ti iretratom. No adu a nagduduma a barcode ti adda iti ladawan, awan ti mabasa.\n• Iraman ti intero a barcode iti ladawan, agraman ti nalawag a pingir iti agsumbangir a murdong.\n• Iiggem a nalinteg ti camera ken umasidegka tapno dagiti linia ket mangpunno iti dakkel a paset ti kaakaba ti ladawan, ken siguraduen a nalawag dagitoy.\n• Liklikan ti sileng ken dagiti nakurba a rabaw.\nAdda dagiti barcode a saan a mabasa: dagiti nadadael, naputed wenno babassit unay, dagiti barcode a nagtitinnabon, ken dagiti 2D code kas iti QR.</string>
+    <string name="capture_action_save">Idulin</string>
+    <string name="capture_saved">Naidulin ti rekord</string>
+    <string name="capture_save_failed">Saan a naidulin ti rekord. Padasem manen.</string>
+    <string name="capture_unsaved_title">Ibelleng dagiti naikabil?</string>
+    <string name="capture_unsaved_body">Saan pay a naidulin daytoy a rekord. No pumanawka ita, mapukaw dagiti inkabilmo.</string>
+    <string name="capture_unsaved_discard">Ibelleng</string>
+    <string name="capture_unsaved_keep">Ituloy ti panag-edit</string>
+    <string name="capture_draft_resume_text">Adda rekord a saan pay a naidulin manipud idi %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Adda dagiti panagbaliw a saan pay a naidulin manipud idi %1$s.</string>
+    <string name="capture_draft_resume">Ituloy</string>
+    <string name="capture_draft_discard">Ibelleng daytoy</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d iti %2$d a ladawan</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Mangikabil iti di kumurang a %d a ladawan.</item>
+    </plurals>
+    <string name="capture_photo_take">Agretrato</string>
+    <string name="capture_photo_choose">Agpili iti ladawan</string>
+    <string name="capture_photo_description">Ladawan %1$d</string>
+    <string name="capture_attachment_earlier">Nasapsapa</string>
+    <string name="capture_attachment_later">Naud-udi</string>
+    <string name="capture_attachment_remove">Ikkaten</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d iti %2$d a audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Mangikabil iti di kumurang a %d a audio clip.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Agingga iti %1$s iti tunggal clip</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Patokaren</string>
+    <string name="capture_audio_stop_playback">Isardeng</string>
+    <string name="capture_audio_record">Agrekord</string>
+    <string name="capture_audio_choose">Agpili iti audio file</string>
+    <string name="capture_audio_recording">Agrekrekord %1$s</string>
+    <string name="capture_audio_stop_recording">Isardeng</string>
+    <string name="capture_media_processing">Maproproseso…</string>
+    <string name="capture_microphone_title">Mikropono</string>
+    <string name="capture_microphone_explanation">Tapno makarekord iti audio clip, kasapulan daytoy nga app ti access iti mikropono. Agrekord laeng no agrekrekordka iti clip, ket idulinna dagiti clip iti daytoy a device.</string>
+    <string name="capture_microphone_continue">Ituloy</string>
+    <string name="capture_microphone_off">Naiddep ti access iti mikropono para iti daytoy nga app, isu a saan a makarekord. Mabalinmo nga ilukat daytoy iti settings ti app, wenno mangikabil ketdi iti audio file.</string>
+    <string name="capture_microphone_settings">Lukatan ti settings</string>
+    <string name="capture_scan_take_picture">Agretrato</string>
+    <string name="capture_scan_choose_picture">Agpili iti ladawan</string>
+    <string name="capture_scan_not_found">Awan ti code a nasarakan iti ladawan. Kitaem dagiti tip ket padasem manen.</string>
+    <string name="capture_scan_several">Adu a code ti adda iti ladawan. Maysa laeng a code ti iretratom.</string>
+    <string name="capture_scan_unreadable">Saan a mabasa daytoy a ladawan.</string>
+    <string name="capture_photo_limit">Adda unay iti kaaduan a ladawan a maipalubos iti rekord.</string>
+    <string name="capture_photo_unreadable">Saan a mausar daytoy a ladawan.</string>
+    <string name="capture_audio_limit">Adda unay iti kaaduan nga audio clip a maipalubos iti rekord.</string>
+    <string name="capture_audio_too_long">Atiddog unay daytoy nga audio clip.</string>
+    <string name="capture_audio_unreadable">Saan a mausar daytoy nga audio file.</string>
+    <string name="capture_audio_recording_failed">Saan a nangrugi ti panagrekord. Padasem manen.</string>
+    <string name="capture_audio_playback_failed">Saan a mapatokar daytoy nga audio clip.</string>
+</resources>

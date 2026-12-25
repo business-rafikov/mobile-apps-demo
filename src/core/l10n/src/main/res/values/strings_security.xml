@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the key-recovery screen, shown at app start when encrypted data can no longer be decrypted on this device. Max 50 characters. -->
+    <string name="security_recovery_title">Encrypted data can\'t be opened</string>
+    <!-- Key-recovery screen: why the encrypted data cannot be read. Neutral, no blame. Max 350 characters. -->
+    <string name="security_recovery_reason">The keys that protect your encrypted data on this device can no longer be used. This can happen if the device\'s secure storage was reset or failed, for example after a faulty system update. The encrypted data cannot be recovered on this device.</string>
+    <!-- Key-recovery screen, when the stored data itself is encrypted: what the cleanup deletes. Keep the line breaks and bullets. Max 350 characters. -->
+    <string name="security_recovery_deletes_data">To keep using the app, the encrypted data must be deleted:\n• all records, contacts, tasks, categories and drafts\n• locations\n• all photos and audio clips\n• the saved export password\nYour acceptance of the terms and the export and sharing history are kept.</string>
+    <!-- Key-recovery screen, when only the saved export password is encrypted: what the cleanup deletes. Max 250 characters. -->
+    <string name="security_recovery_deletes_secrets">To keep using the app, the encrypted saved export password must be deleted. Your records, photos and audio clips are not affected.</string>
+    <!-- Key-recovery screen: hint that a backup can be restored after the cleanup. "Settings", "Data" and "Restore from backup" must match the names of those screens. Max 200 characters. -->
+    <string name="security_recovery_backup_hint">If you have a backup, you can restore it afterwards in Settings → Data → Restore from backup.</string>
+    <!-- Key-recovery screen: required checkbox before the delete button is enabled. Max 100 characters. -->
+    <string name="security_recovery_confirm_checkbox">I understand that this data will be deleted permanently.</string>
+    <!-- Key-recovery screen: button that starts the cleanup (after a confirmation dialog). Max 30 characters. -->
+    <string name="security_recovery_delete">Delete encrypted data</string>
+    <!-- Key-recovery screen: button that closes the app without deleting anything. Max 25 characters. -->
+    <string name="security_recovery_close_app">Close app</string>
+    <!-- Title of the second confirmation dialog of the key-recovery cleanup. Max 40 characters. -->
+    <string name="security_recovery_dialog_title">Delete encrypted data?</string>
+    <!-- Body of the second confirmation dialog of the key-recovery cleanup. Max 100 characters. -->
+    <string name="security_recovery_dialog_body">This cannot be undone.</string>
+    <!-- Confirm button of the key-recovery cleanup dialog. Max 20 characters. -->
+    <string name="security_recovery_dialog_confirm">Delete</string>
+    <!-- Cancel button of the key-recovery cleanup dialog. Max 20 characters. -->
+    <string name="security_recovery_dialog_cancel">Cancel</string>
+    <!-- Key-recovery screen: shown while the encrypted data is being deleted. Max 50 characters. -->
+    <string name="security_recovery_progress">Deleting encrypted data…</string>
+    <!-- Key-recovery screen: error after the cleanup failed. Max 100 characters. -->
+    <string name="security_recovery_failed">The data could not be deleted. Try again.</string>
+    <!-- Title of the always-visible warning about encryption laws, shown above the controls that turn encryption on (Security page and onboarding notice). Legally relevant: TODO(legal-review) final wording. Max 40 characters. -->
+    <string name="security_law_warning_title">Encryption and the law</string>
+    <!-- Body of the warning about encryption laws. Neutral: name no countries and cite no laws. Keep the line breaks and bullets. Legally relevant: TODO(legal-review) final wording. Max 500 characters. -->
+    <string name="security_law_warning_body">• In some countries, the law can require you to decrypt data or hand over passwords or keys when authorities demand it. Refusing, or being unable to do so (for example because you forgot a password), can be punished, including with imprisonment.\n• Check the laws that apply to you before you turn on encryption of stored data, exported files or backups.\n• This app does not give legal advice.</string>
+    <!-- Title of the confirmation dialog of "Allow encryption". Legally relevant: TODO(legal-review) final wording. Max 40 characters. -->
+    <string name="security_allow_dialog_title">Turn on encryption?</string>
+    <!-- Required checkbox in the "Allow encryption" dialog; refers to the warning about encryption laws shown above the control that opened the dialog. Legally relevant: TODO(legal-review) final wording. Max 100 characters. -->
+    <string name="security_allow_dialog_checkbox">I understand the legal consequences shown earlier.</string>
+    <!-- Confirm button of the "Allow encryption" dialog, enabled only while the checkbox is ticked. Max 20 characters. -->
+    <string name="security_allow_dialog_confirm">Turn on</string>
+    <!-- Cancel button of the "Allow encryption" dialog; nothing changes. Max 20 characters. -->
+    <string name="security_allow_dialog_cancel">Cancel</string>
+    <!-- Title of the Security section of the Settings page and of the link that opens it. Max 30 characters. -->
+    <string name="security_title">Security</string>
+    <!-- Security section: explanation above the settings. Max 350 characters. -->
+    <string name="security_device_hint">Encrypted data can only be opened on this device. If the device is reset or the app is removed, only a backup can bring the data back. It is best to turn on encryption before you enter sensitive data.</string>
+    <!-- Setting name: main switch, without which nothing is encrypted. Max 40 characters. -->
+    <string name="security_allow">Allow encryption</string>
+    <!-- Setting name: encrypts everything the app keeps on the device. Also the title of the dialog that turns it on. Max 45 characters. -->
+    <string name="security_stored">Encrypt stored data</string>
+    <!-- Setting name: exported and shared files are protected by a password. Max 60 characters. -->
+    <string name="security_files">Encrypt exported and shared files</string>
+    <!-- Setting name: backups are protected by a password. Max 45 characters. -->
+    <string name="security_backups">Encrypt backups</string>
+    <!-- Setting name: keeps the password of the last export for the next one. Max 50 characters. -->
+    <string name="security_remember">Remember export password</string>
+    <!-- Button that deletes the remembered export password. Max 45 characters. -->
+    <string name="security_forget">Forget saved password</string>
+    <!-- Hint under a disabled setting. %1$s = the name of the setting "Allow encryption". Max 80 characters. -->
+    <string name="security_allow_first">First turn on: %1$s</string>
+    <!-- Warning under "Remember export password" while App lock is off. Max 140 characters. -->
+    <string name="security_password_hint">Anyone who can open this app can use the saved password. Turn on App lock.</string>
+    <!-- Setting name: the app opens only after unlocking with fingerprint, face or the screen lock of the device. Max 40 characters. -->
+    <string name="security_app_lock">App lock</string>
+    <!-- Setting name: time in the background after which the app locks; the value follows, such as "5 minutes". Max 40 characters. -->
+    <string name="security_auto_lock">Auto-lock after</string>
+    <!-- Value of "Auto-lock after": as soon as the user leaves the app. Max 30 characters. -->
+    <string name="security_auto_lock_now">Immediately</string>
+    <!-- Hint under the disabled "App lock" setting. Max 160 characters. -->
+    <string name="security_screen_lock_hint">App lock needs a screen lock (PIN, pattern or password). Set one in the system settings.</string>
+    <!-- One-time notice after the user removed the screen lock of the device. Max 160 characters. -->
+    <string name="security_lock_removed">App lock was turned off because this device no longer has a screen lock.</string>
+    <!-- Button on the lock screen of the app and title of the system's unlock window. Max 30 characters. -->
+    <string name="security_unlock">Unlock</string>
+    <!-- Title of the lock screen of the app. Max 50 characters. -->
+    <string name="security_locked">The app is locked</string>
+    <!-- Title of the system's unlock window before a sensitive action. Max 50 characters. -->
+    <string name="security_confirm_identity">Confirm that it is you</string>
+    <!-- Title of the dialog that turns encryption off. Max 40 characters. -->
+    <string name="security_disallow_title">Turn off encryption?</string>
+    <!-- Dialog that turns "Allow encryption" off: consequences. Max 300 characters. -->
+    <string name="security_disallow_body">Stored data, exported files and backups will no longer be encrypted. The saved password and the encryption keys will be deleted.</string>
+    <!-- Dialog that turns "Encrypt stored data" off: consequence. Max 120 characters. -->
+    <string name="security_decrypt_body">Stored data will no longer be encrypted.</string>
+    <!-- Dialog before stored data is encrypted or decrypted. Max 200 characters. -->
+    <string name="security_restart_body">The app restarts and changes the stored data. This can take some time. Keep the app open until it is finished.</string>
+    <!-- Progress screen: stored data is being encrypted. Max 45 characters. -->
+    <string name="security_encrypting">Encrypting data…</string>
+    <!-- Progress screen: stored data is being decrypted. Max 45 characters. -->
+    <string name="security_decrypting">Decrypting data…</string>
+    <!-- Progress screen: last step, which cannot be stopped. Max 45 characters. -->
+    <string name="security_finishing">Finishing…</string>
+    <!-- After encrypting or decrypting failed. Max 160 characters. -->
+    <string name="security_migration_failed">The stored data could not be changed. Nothing was lost.</string>
+    <!-- Encrypting or decrypting was interrupted at its last step. Max 200 characters. -->
+    <string name="security_migration_unfinished">The change of the stored data is not finished yet. Close the app and open it again.</string>
+    <!-- Key-recovery screen: button that deletes the encrypted data (after the same confirmation) and then opens the page that restores a backup. Max 50 characters. -->
+    <string name="security_recovery_restore">Delete and restore from backup</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ⵓⵍⴰⵛ ⵉⵙⴽⵍⴰⵙⵏ ⵢⴰⴽⴰⵏ</string>
+    <string name="records_empty_body_add">ⵉⵙⴽⵍⴰⵙⵏ ⵏⵏⴰ ⵜⵔⵏⵉⴷ ⴰⴷ ⴷ-ⴱⴰⵏⵏ ⴷⴰ.</string>
+    <string name="records_load_failed">ⵓⵔ ⵣⵎⵉⵔⵏ ⴰⴷ ⴷ-ⴰⵍⵉⵏ ⵢⵉⵙⴽⵍⴰⵙⵏ.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ⴰⵙⵎⵉⵣⵣⵡⵔ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ⵢⴰⵍ ⵢⴰⵏ</string>
+    <string name="records_no_match">ⵓⵍⴰⵛ ⵉⵙⴽⵍⴰⵙⵏ ⵢⵎⵚⴰⴷⴰⵏ ⴷ ⵓⵏⴰⴷⵉ ⵏⵖ ⵉⵎⵙⵉⵣⴷⵉⴳⵏ ⵏⵏⴽ.</string>
+    <string name="records_clear_search_and_filters">ⵙⴼⴹ ⴰⵏⴰⴷⵉ ⴷ ⵢⵉⵎⵙⵉⵣⴷⵉⴳⵏ</string>
+    <string name="records_delete_title">ⴰⴷ ⵜⴽⴽⵙⴷ ⴰⵙⴽⵍⵙ ⴰ?</string>
+    <string name="records_delete_body">ⴰⴷ ⵜⵜⵡⴰⴽⴽⵙⵏⵜ ⴷⴰⵖ ⵜⵡⵍⴰⴼⵉⵏ ⵏⵏⵙ, ⵉⴳⵣⵓⵎⵏ ⵏ ⵉⵎⵙⵍⵉ, ⵉⵙⵖⵡⴰⵏ ⴷ ⵉⵙⵏⴼⴰⵍ ⵓⵔ ⵢⵜⵜⵡⴰⵃⴹⴰⵏ ⴰⵔⴰ. ⴰⵢⴰ ⵓⵔ ⵢⵣⵎⵉⵔ ⴰⴷ ⵢⵜⵜⵡⴰⵙⴼⵙⵅ.</string>
+    <string name="records_delete_photos">ⵜⵉⵡⵍⴰⴼⵉⵏ: %1$d</string>
+    <string name="records_delete_clips">ⵉⴳⵣⵓⵎⵏ ⵏ ⵉⵎⵙⵍⵉ: %1$d</string>
+    <string name="records_delete_many_title">ⴰⴷ ⵜⴽⴽⵙⴷ ⵉⵙⴽⵍⴰⵙⵏ ⵉⵜⵜⵡⴰⵙⵜⴰⵢⵏ?</string>
+    <string name="records_delete_many_body">ⴰⴷ ⵜⵜⵡⴰⴽⴽⵙⵏⵜ ⴷⴰⵖ ⵜⵡⵍⴰⴼⵉⵏ ⵏⵏⵙⵏ, ⵉⴳⵣⵓⵎⵏ ⵏ ⵉⵎⵙⵍⵉ, ⵉⵙⵖⵡⴰⵏ ⴷ ⵉⵙⵏⴼⴰⵍ ⵓⵔ ⵢⵜⵜⵡⴰⵃⴹⴰⵏ ⴰⵔⴰ. ⴰⵢⴰ ⵓⵔ ⵢⵣⵎⵉⵔ ⴰⴷ ⵢⵜⵜⵡⴰⵙⴼⵙⵅ.</string>
+    <string name="records_selected_count">ⵉⵜⵜⵡⴰⵙⵜⴰⵢⵏ: %1$d</string>
+    <string name="records_select_all">ⵙⵜⵉ ⴰⴽⴽ</string>
+    <string name="records_delete_failed">ⵓⵔ ⵢⵜⵜⵡⴰⴽⴽⵙ ⴰⵔⴰ. ⵄⵔⴹ ⵜⵉⴽⴽⵍⵜ ⵏⵏⵉⴹⵏ.</string>
+    <string name="records_missing">ⴰⵙⴽⵍⵙ ⴰ ⵓⵔ ⵉⵍⵍⵉ ⴰⵔⴰ.</string>
+    <string name="records_item_none">ⵓⵍⴰⵛ ⵉⵙⴽⵍⴰⵙⵏ</string>
+    <string name="records_item_choose">ⵙⵜⵉ ⵉⵙⴽⵍⴰⵙⵏ</string>
+    <string name="records_filter_more">ⵉⵎⵙⵙⵜⵉⵢⵏ ⵢⴰⴹⵏ</string>
+    <string name="records_filter_form_body">ⴰⵔ ⵉⵙⴽⴰⵏ ⵉⵙⴽⵍⴰⵙⵏ ⵏⵏⴰ ⵉⵎⵙⴰⵙⴰⵏ ⴷ ⵢⴰⵏ ⵓⵙⵜⴰⵢ ⴷⴳ ⴽⵓ ⵜⴰⵔⴰⴱⴱⵓⵜ ⵏⵏⴰ ⵜⵙⵙⵎⵔⵙⴷ. ⵜⴰⴳⴳⴰⵢⵜ ⵜⵙⵎⵓⵏ ⵜⵉⴷⵓⴳⴳⴰⵢⵉⵏ ⵏⵏⵙ.</string>
+    <string name="records_filter_task_types">ⴰⵏⴰⵡⵏ ⵏ ⵜⵡⵓⵔⵉⵡⵉⵏ</string>
+    <string name="records_filter_apply">ⵙⴽⵏ ⵉⵙⴽⵍⴰⵙⵏ</string>
+</resources>

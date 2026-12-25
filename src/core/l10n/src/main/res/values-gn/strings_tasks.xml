@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ndaipóri gueteri tembiapo</string>
+    <string name="tasks_empty_body">Umi tembiapo emoĩva ojehecháta ko\'ápe.</string>
+    <string name="tasks_no_match">Ndaipóri tembiapo ojojáva nde mboguápe.</string>
+    <string name="tasks_new_title">Tembiapo pyahu</string>
+    <string name="tasks_show_done">Ehechauka tembiapo oñembotýva</string>
+    <string name="tasks_description_label">Mombe\'upy</string>
+    <string name="tasks_details_label">Mba\'emimi</string>
+    <string name="tasks_severity_label">Tekotevẽ</string>
+    <string name="tasks_severity_standard">Jepiguáva</string>
+    <string name="tasks_severity_important">Iñimportánteva</string>
+    <string name="tasks_severity_critical">Iñimportanteterei</string>
+    <string name="tasks_type_task">Tembiapo</string>
+    <string name="tasks_type_issue">Apañuái</string>
+    <string name="tasks_deadline_label">Ára paha</string>
+    <string name="tasks_cost_label">Hepykue</string>
+    <string name="tasks_done_label">Oñembotýma</string>
+    <string name="tasks_assignee_label">Omba\'apóva</string>
+    <string name="tasks_assignee_choose">Eiporavo omba\'apóva</string>
+    <string name="tasks_item_choose">Eiporavo tembiapo</string>
+</resources>

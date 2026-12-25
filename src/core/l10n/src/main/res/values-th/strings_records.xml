@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ยังไม่มีรายการ</string>
+    <string name="records_empty_body_add">รายการที่คุณเพิ่มจะแสดงที่นี่</string>
+    <string name="records_load_failed">โหลดรายการไม่ได้</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">เรียง: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ทั้งหมด</string>
+    <string name="records_no_match">ไม่มีรายการที่ตรงกับการค้นหาหรือตัวกรอง</string>
+    <string name="records_clear_search_and_filters">ล้างการค้นหาและตัวกรอง</string>
+    <string name="records_delete_title">ลบรายการนี้ไหม</string>
+    <string name="records_delete_body">รูปภาพ คลิปเสียง การเชื่อมโยง และการเปลี่ยนแปลงที่ยังไม่ได้บันทึกของรายการนี้จะถูกลบด้วย การดำเนินการนี้ไม่สามารถย้อนกลับได้</string>
+    <string name="records_delete_photos">รูปภาพ: %1$d</string>
+    <string name="records_delete_clips">คลิปเสียง: %1$d</string>
+    <string name="records_delete_many_title">ลบรายการที่เลือกไหม</string>
+    <string name="records_delete_many_body">รูปภาพ คลิปเสียง การเชื่อมโยง และการเปลี่ยนแปลงที่ยังไม่ได้บันทึกของรายการเหล่านั้นจะถูกลบด้วย การดำเนินการนี้ไม่สามารถย้อนกลับได้</string>
+    <string name="records_selected_count">เลือกแล้ว: %1$d</string>
+    <string name="records_select_all">เลือกทั้งหมด</string>
+    <string name="records_delete_failed">ลบไม่สำเร็จ โปรดลองอีกครั้ง</string>
+    <string name="records_missing">รายการนี้ไม่มีอยู่แล้ว</string>
+    <string name="records_item_none">ไม่มีรายการ</string>
+    <string name="records_item_choose">เลือกรายการ</string>
+    <string name="records_filter_more">ตัวกรองเพิ่มเติม</string>
+    <string name="records_filter_form_body">แสดงรายการที่ตรงกับอย่างน้อยหนึ่งตัวเลือกในทุกกลุ่มที่คุณใช้ หมวดหมู่รวมหมวดหมู่ย่อยด้วย</string>
+    <string name="records_filter_task_types">ประเภทงาน</string>
+    <string name="records_filter_apply">แสดงรายการ</string>
+</resources>

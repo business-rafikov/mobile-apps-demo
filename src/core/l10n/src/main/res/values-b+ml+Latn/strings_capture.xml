@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR vaayikkal</string>
+    <string name="capture_qr_tips_body">QR ningalude photoyil ninnu ee upakaranatthil thanne vaayikkunnu. Mikachcha phalatthinu:\n• Oru QR-nte maathram photo edukkuka. Photoyil pala vyathyastha QR-kal untenkil, onnum vaayikkilla.\n• Chuttumulla ilam ariku ulppede muzhuvan QR-um photoyil vaykkuka.\n• QR vyakthavum nalla velichchatthilum valare cheruthallaatthathum munnil ninnu edutthathum aanennu urappaakkuka.\n• Thilakkam, madakkukal, valanna prathalangal enniva ozhivaakkuka.\nChila QR-kal vaayikkaanaakilla: Kedaayatho valare alankarichchatho (valiya logokal, kuranna contrasttu), Micro QR, deerghachathura QR polulla cheriya tharangal, pala bandhitha kodukalaayi vibhajichcha QR-kal, mattu tharam barcodeukal.</string>
+    <string name="capture_barcode_tips_title">Barcodeu vaayikkal</string>
+    <string name="capture_barcode_tips_body">Barcodeu ningalude photoyil ninnu ee upakaranatthil thanne vaayikkunnu. Mikachcha phalatthinu:\n• Oru barcodeinte maathram photo edukkuka. Photoyil pala vyathyastha barcodeukal untenkil, onnum vaayikkilla.\n• Rantu attangalileyum ilam bhaagangal ulppede muzhuvan barcodeum photoyil vaykkuka.\n• Kyaamara nere pidikkuka, varakal photoyude veethiyude bhooribhaagavum niraykkunnathra adutthu, ava vyakthamaanennu urappaakkuka.\n• Thilakkavum valanna prathalangalum ozhivaakkuka.\nChila barcodeukal vaayikkaanaakilla: Kedaayatho murinnatho valare cherutho aayava, onninu mukalil onnaayi adukkiya barcodeukal, QR polulla 2D kodukal.</string>
+    <string name="capture_action_save">Save cheyyuka</string>
+    <string name="capture_saved">Recordu save cheythu</string>
+    <string name="capture_save_failed">Recordu save cheyyaanaayilla. Veentum shramikkuka.</string>
+    <string name="capture_unsaved_title">Nalkiyava upekshikkano?</string>
+    <string name="capture_unsaved_body">Ee recordu ithuvare save cheythittilla. Ippol puratthupoyaal ningal nalkiyava nashtappedum.</string>
+    <string name="capture_unsaved_discard">Upekshikkuka</string>
+    <string name="capture_unsaved_keep">Edittimgu thudaruka</string>
+    <string name="capture_draft_resume_text">%1$s-le save cheyyaattha oru recordu ningalkkuntu.</string>
+    <string name="capture_draft_resume_changes_text">%1$s-le save cheyyaattha maattangal ningalkkuntu.</string>
+    <string name="capture_draft_resume">Thudaruka</string>
+    <string name="capture_draft_discard">Athu ozhivaakkuka</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d-l %1$d photo</item>
+        <item quantity="other">%2$d-l %1$d photokal</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kurannathu %d photo cherkkuka.</item>
+        <item quantity="other">Kurannathu %d photokal cherkkuka.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo edukkuka</string>
+    <string name="capture_photo_choose">Photokal thirannedukkuka</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Munnottu</string>
+    <string name="capture_attachment_later">Pinnottu</string>
+    <string name="capture_attachment_remove">Neekkuka</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d-l %1$d audio clippu</item>
+        <item quantity="other">%2$d-l %1$d audio clippukal</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kurannathu %d audio clip cherkkuka.</item>
+        <item quantity="other">Kurannathu %d audio clippukal cherkkuka.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Oro clippum paramaavadhi %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ple cheyyuka</string>
+    <string name="capture_audio_stop_playback">Nirtthuka</string>
+    <string name="capture_audio_record">Record cheyyuka</string>
+    <string name="capture_audio_choose">Audio filekal edukkuka</string>
+    <string name="capture_audio_recording">Record cheyyunnu %1$s</string>
+    <string name="capture_audio_stop_recording">Nirtthuka</string>
+    <string name="capture_media_processing">Prosassu cheyyunnu…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clippukal record cheyyaan ee appinu microphone aavashyamaanu. Ningal clip record cheyyumpol maathrame ithu record cheyyoo, clippukal ee upakaranatthil thanne sookshikkum.</string>
+    <string name="capture_microphone_continue">Thudaruka</string>
+    <string name="capture_microphone_off">Ee appinu microphone anumathi off aanu, athinaal ithinu record cheyyaanaakilla. App krameekaranangalil athu on aakkaam, allenkil pakaram audio filekal cherkkaam.</string>
+    <string name="capture_microphone_settings">Settings thurakkuka</string>
+    <string name="capture_scan_take_picture">Photo edukkuka</string>
+    <string name="capture_scan_choose_picture">Photo thirannedukkuka</string>
+    <string name="capture_scan_not_found">Photoyil kodonnum kantetthiyilla. Nirddeshangal nokki veentum shramikkuka.</string>
+    <string name="capture_scan_several">Photoyil pala kodukal untu. Oru kodinte maathram photo edukkuka.</string>
+    <string name="capture_scan_unreadable">Ee photo vaayikkaanaakilla.</string>
+    <string name="capture_photo_limit">Recordil ithinakam paramaavadhi photokal untu.</string>
+    <string name="capture_photo_unreadable">Ee photo upayogikkaanaakilla.</string>
+    <string name="capture_audio_limit">Recordil ithinakam paramaavadhi audio clippukal untu.</string>
+    <string name="capture_audio_too_long">Ee audio clip valare dairghyameriyathaanu.</string>
+    <string name="capture_audio_unreadable">Ee audio file upayogikkaanaakilla.</string>
+    <string name="capture_audio_recording_failed">Recordimgu aarambhikkaanaayilla. Veentum shramikkuka.</string>
+    <string name="capture_audio_playback_failed">Ee audio clip ple cheyyaanaakilla.</string>
+</resources>

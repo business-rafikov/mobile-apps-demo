@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Mepunu ne ing storage ning device. Magluwag ka lugal at subukan meng pasibayu.</string>
+    <string name="errors_save_failed">E me-save. Subukan meng pasibayu.</string>
+    <string name="errors_settings_unreadable">E mabasa ding settings. Subukan meng pasibayu.</string>
+    <string name="errors_settings_reset">Mesira la ding settings at me-reset no. Lawen yu la.</string>
+</resources>

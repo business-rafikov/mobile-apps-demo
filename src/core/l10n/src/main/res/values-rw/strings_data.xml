@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kora backup</string>
+    <string name="data_backup_content">Backup irimo inyandiko zawe zose, amafoto n\'amajwi, ariko nta boneza ririmo.</string>
+    <string name="data_operation_running">Hari undi murimo ugikorwa. Tegereza urangire.</string>
+    <string name="data_restore">Kugarura backup</string>
+    <string name="data_restore_choose">Hitamo dosiye ya backup</string>
+    <string name="data_restore_wrong_password">Ijambobanga si ryo</string>
+    <string name="data_restore_not_backup">Iyi dosiye yarangiritse cyangwa si backup y\'iyi porogaramu.</string>
+    <string name="data_restore_newer">Iyi backup yakozwe na verisiyo nshya ya porogaramu. Banza uvugurure porogaramu.</string>
+    <string name="data_restore_merge">Ongera ku makuru asanzwe</string>
+    <string name="data_restore_merge_text">Iyo inyandiko iri muri zombi, hagumishwa verisiyo iheruka guhindurwa.</string>
+    <string name="data_restore_replace">Simbuza amakuru asanzwe</string>
+    <string name="data_restore_replace_text">Amakuru yose ari muri porogaramu ubu abanza gusibwa.</string>
+    <string name="data_restore_done">Backup yagaruwe.</string>
+    <string name="data_restore_links">Abo muhamagarana batagihujwe n\'uwo kuri telefone: %1$d</string>
+    <string name="data_retention_keep">Bika inyandiko mu gihe cya</string>
+    <string name="data_retention_forever">Iteka ryose</string>
+    <string name="data_retention_custom">Umubare w\'iminsi wihitiyemo</string>
+    <string name="data_retention_interval">Siba inyandiko zarengeje igihe</string>
+    <string name="data_interval_daily">Buri munsi</string>
+    <string name="data_interval_weekly">Buri cyumweru</string>
+    <string name="data_interval_biweekly">Buri byumweru 2</string>
+    <string name="data_interval_monthly">Buri kwezi (iminsi 30)</string>
+    <string name="data_retention_tasks">Siba imirimo yarengeje igihe</string>
+    <string name="data_retention_count">Inyandiko zigiye gusibwa ubu: %1$s</string>
+    <string name="data_retention_count_tasks">Imirimo igiye gusibwa ubu: %1$s</string>
+    <string name="data_retention_notice">Mu bihugu byinshi, amategeko y\'imisoro n\'ay\'ibaruramari asaba ko inyandiko z\'ubucuruzi zibikwa imyaka myinshi. Ni inshingano zawe kuyubahiriza.</string>
+    <string name="data_reminder">Urwibutso rwa backup</string>
+    <string name="data_reminder_off">Byazimijwe</string>
+    <string name="data_reminder_text">Hashize igihe nta backup ikozwe. Iki gikoresho nikibura cyangwa kikangirika, amakuru yawe na yo azabura.</string>
+    <string name="data_delete_all">Siba amakuru yose</string>
+    <string name="data_delete_all_text">Amakuru yose n\'amaboneza by\'iyi app bizasibwa kuri iki gikoresho. Dosiye wabitse cyangwa wohereje zizagumaho.</string>
+    <string name="data_storage_alert">Ububiko buri hafi kuzura: hasigaye %1$s. Kuri uyu muvuduko, bushobora gushira vuba. Kuraho bimwe, cyangwa ukore backup usibe inyandiko za kera cyangwa ugabanye “%2$s”.</string>
+    <string name="data_storage_settings">Iboneza ry\'ububiko</string>
+    <string name="data_settings_open">Iboneza ry\'amakuru</string>
+    <string name="data_storage_close">Funga</string>
+    <string name="data_damaged">Amakuru y\'iyi app yarangiritse. Nta kintu cyasibwe.</string>
+</resources>

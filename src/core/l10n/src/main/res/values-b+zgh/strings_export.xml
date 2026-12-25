@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ⵜⴰⵎⵙⵉⵍⵜ</string>
+    <string name="export_file_summary">ⴰⴳⵣⵓⵍ</string>
+    <string name="export_file_created">ⵉⵜⵜⵓⵙⴽⵔ</string>
+    <string name="export_count">ⵉⵙⴽⵍⴰⵙⵏ: %1$d</string>
+    <string name="export_format_xlsx">ⵜⴰⵡⵔⵉⵇⵜ ⵏ ⵓⵙⵉⴹⵏ (XLSX)</string>
+    <string name="export_format_csv">ⵜⴰⴼⵍⵡⵉⵜ ⵜⴰⴼⵔⴰⵔⵜ (CSV)</string>
+    <string name="export_format_txt">ⴰⴹⵔⵉⵙ ⵉ ⵜⵖⵓⵔⵉ (TXT)</string>
+    <string name="export_include_photos">ⵙⵙⴷⵓ ⵜⵉⵡⵍⴰⴼⵉⵏ</string>
+    <string name="export_include_audio">ⵙⵙⴷⵓ ⵉⴳⵣⵎⵏ ⵏ ⵉⵎⵙⵍⵉ</string>
+    <string name="export_state_protected">ⵉⴼⴰⵢⵍⵓⵜⵏ ⴰⴷ ⵜⵜⵓⵃⵔⵣⵏ ⵙ ⵜⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ.</string>
+    <string name="export_state_unprotected">ⵉⴼⴰⵢⵍⵓⵜⵏ ⵓⵔ ⵔⴰⴷ ⵜⵜⵓⵃⵔⵣⵏ. ⵡⵉⵏⵏⴰ ⵢⵓⵎⵥⵏ ⴰⴼⴰⵢⵍⵓ ⵉⵣⵎⵔ ⴰⴷ ⵜ ⵉⵖⵔ, ⵓⵍⴰ ⵜⴰⵏⴰⴼⵓⵜ ⵏ ⵜⵓⵣⵉⵏⵉⵏ ⵏⵖ ⵏ ⵉⵎⴰⵢⵍ.</string>
+    <string name="export_password_label">ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ</string>
+    <string name="export_password_show">ⵙⴽⵏ ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ</string>
+    <string name="export_password_hide">ⵙⵙⵏⵜⵍ ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ</string>
+    <string name="export_password_generate">ⵙⵏⵓⵍⴼⵓ ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ</string>
+    <string name="export_password_too_short">ⵙⵙⵎⵔⵙ ⵎⴰ ⴷⵔⵓⵙ %1$d ⵏ ⵉⵙⴽⴽⵉⵍⵏ.</string>
+    <string name="export_password_weak">ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ ⵜⴰⴼⵙⵙⴰⵙⵜ</string>
+    <string name="export_password_medium">ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ ⵜⴰⵏⴰⵎⵎⴰⵙⵜ</string>
+    <string name="export_password_strong">ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ ⵉⴷⵓⵙⵏ</string>
+    <string name="export_password_guidance">ⴰⵣⵏ ⵜⴰⴳⵓⵔⵉ ⵏ ⵓⵣⵔⴰⵢ ⵙ ⵓⴱⵔⵉⴷ ⵢⴰⴹⵏ ⵎⴰⵛⵛⵉ ⵡⵉⵏ ⵓⴼⴰⵢⵍⵓ. ⴰⵎⵔⵎⴰⵙ ⵉⵔⴰ ⴰⵖⴰⵡⴰⵙ ⵏⵏⴰ ⵉⵔⵥⵎⵏ ⵉⴼⴰⵢⵍⵓⵜⵏ ZIP ⵉⵜⵜⵓⵡⴳⵍⵀⵏ ⵙ AES, ⵣⵓⵏⴷ 7-Zip, WinRAR ⵏⵖ Keka.</string>
+    <string name="export_notice_title">ⴷⴰⵜ ⵓⵙⵙⵓⴼⵖ</string>
+    <string name="export_notice_body">• ⴰⴼⴰⵢⵍⵓ ⵉⴼⴼⵖ ⵙⴳ ⵓⵃⵔⴰⵣ ⵏ ⵜⵙⵏⵙⵉ ⴰⴷ.\n• ⴽⵢⵢⵉⵏ ⴰⴷ ⵉⴳⴰⵏ ⴰⵎⴰⵙⴰⵢ ⵅⴼ ⵡⵉⵏⵏⴰ ⵔⴰⴷ ⵜ ⵢⴰⵎⵥ ⴷ ⵎⴰⵎⵏⴽ ⵔⴰⴷ ⵜ ⵜⴰⵣⵏⴷ.\n• ⵉⵙⴼⴽⴰ ⵉⵏⵉⵎⴰⵏⵏ ⵉⵜⵜⵓⵣⵏⵏ ⵙ ⵜⵙⵏⵙⵉ ⵏ ⵜⵓⵣⵉⵏⵉⵏ ⵏⵖ ⵉⵎⴰⵢⵍ ⵣⵎⵔⵏ ⴰⴷ ⵉⵍⵉⵏ ⴷⴷⴰⵡ ⵓⵙⴰⴹⵓⴼ ⵏ ⵓⵃⵔⴰⵣ ⵏ ⵉⵙⴼⴽⴰ.</string>
+    <string name="export_notice_hide">ⴰⴷ ⵓⵔ ⵜⵙⴽⵏⵜ ⴷⴰⵖ</string>
+    <string name="export_create">ⵙⵏⵓⵍⴼⵓ ⴰⴼⴰⵢⵍⵓ</string>
+    <string name="export_phase_preparing">ⴰⵙⵓⵊⴷ…</string>
+    <string name="export_phase_records">ⵜⵉⵔⵔⴰ ⵏ ⵉⵙⴽⵍⴰⵙⵏ…</string>
+    <string name="export_phase_attachments">ⵜⵉⵔⵏⵉ ⵏ ⵜⵡⵍⴰⴼⵉⵏ ⴷ ⵉⴳⵣⵎⵏ ⵏ ⵉⵎⵙⵍⵉ…</string>
+    <string name="export_phase_finishing">ⴰⵙⵎⴷ…</string>
+    <string name="export_failed">ⵓⵔ ⵉⵣⵎⵉⵔ ⴰⴷ ⵉⵜⵜⵓⵙⵏⵓⵍⴼⵓ ⵓⴼⴰⵢⵍⵓ. ⵄⵔⴹ ⴷⴰⵖ.</string>
+    <string name="export_storage_full">ⵓⵔ ⵜⵇⴷⴷⵉ ⵜⴰⵍⵍⵓⵏⵜ. ⵙⴰⵍⵉ ⵎⴰ ⴷⵔⵓⵙ %1$s ⵙⵢⵉⵏ ⵄⵔⴹ ⴷⴰⵖ.</string>
+    <string name="export_ready">ⴰⴼⴰⵢⵍⵓ ⵢⵓⵊⴷ.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

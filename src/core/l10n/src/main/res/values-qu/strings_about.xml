@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code nisqaqa DENSO WAVE INCORPORATED nisqapa qillqasqa marcanmi.</string>
+    <string name="about_legal_terms">Llamk\'achinapaq kamachikuykuna</string>
+    <string name="about_legal_privacy">Pakasqa willakuykunapaq kamachiy</string>
+    <string name="about_legal_addendum">Yapasqa kamachikuykuna</string>
+    <string name="about_title">App nisqamanta</string>
+    <string name="about_contacts">Ruraqwan rimanakuy</string>
+    <string name="about_contacts_subject">%1$s nisqamanta tapukuy</string>
+    <string name="about_contacts_hint">Willakuykunaqa akllasqayki appwan apachikun, chaypa pakasqa kaynin kamachiyninmi kan. Ama huk runakunapa willayninkunata apachiychu.</string>
+    <string name="about_open_failed">Manam ima apppas kayta kichayta atinchu.</string>
+    <string name="about_copy">Copiay</string>
+    <string name="about_version">App versión</string>
+    <string name="about_copyright">© %1$s %2$s. Tukuy derechokuna waqaychasqa.</string>
+    <string name="about_licences">Código abierto licenciakuna</string>
+    <string name="about_diagnostics_send">Diagnóstico apachiy</string>
+    <string name="about_diagnostics_clear">Diagnóstico qillqata pichay</string>
+    <string name="about_diagnostics_preview">Kayllam apachisqa kanqa.</string>
+    <string name="about_diagnostics_empty">Qillqaqa chusaqmi.</string>
+</resources>

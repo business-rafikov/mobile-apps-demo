@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Acïn gɔ̈t</string>
+    <string name="records_empty_body_add">Gɔ̈t yïn ke mat abï tïŋ ëtënë.</string>
+    <string name="records_load_failed">Gɔ̈t acïï lëu bï bɛ̈ɛ̈i.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Guiir: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Ëbɛ̈n</string>
+    <string name="records_no_match">Acïn gɔ̈t rɔ̈m kek kɔɔrdu ka filter.</string>
+    <string name="records_clear_search_and_filters">Nyaai kɔɔr ku filter</string>
+    <string name="records_delete_title">Nyaai gɔ̈t kënë?</string>
+    <string name="records_delete_body">Thura, rööl, kɔ̈ɔ̈c ku waar cïï muk ka abï nyaai ayadäŋ. Kënë acïï lëu bï dhuk.</string>
+    <string name="records_delete_photos">Thura: %1$d</string>
+    <string name="records_delete_clips">Rööl: %1$d</string>
+    <string name="records_delete_many_title">Nyaai gɔ̈t cï lɔc?</string>
+    <string name="records_delete_many_body">Thura, rööl, kɔ̈ɔ̈c ku waar cïï muk ka abï nyaai ayadäŋ. Kënë acïï lëu bï dhuk.</string>
+    <string name="records_selected_count">Cï lɔc: %1$d</string>
+    <string name="records_select_all">Lɔc kedhie</string>
+    <string name="records_delete_failed">Nyaai acïï lëu. Them ëtëmec.</string>
+    <string name="records_missing">Gɔ̈t kënë acïn ëmën.</string>
+    <string name="records_item_none">Acïn gɔ̈t</string>
+    <string name="records_item_choose">Lɔc gɔ̈t</string>
+    <string name="records_filter_more">Filter kɔ̈k</string>
+    <string name="records_filter_form_body">Ë gɔ̈t nyuɔɔth cï thöŋ kek kë cï lɔc tök në akut ëbɛ̈n cï luui.</string>
+    <string name="records_filter_task_types">Kuɔt luɔi</string>
+    <string name="records_filter_apply">Nyuɔth gɔ̈t</string>
+</resources>

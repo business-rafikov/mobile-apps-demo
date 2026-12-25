@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Record a la awm lo</string>
+    <string name="records_empty_body_add">I record belh te hetah hian a lang ang.</string>
+    <string name="records_load_failed">Record te load theih a ni lo.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Indawt: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Eng pawh</string>
+    <string name="records_no_match">I zawnna emaw filter nen record inmil a awm lo.</string>
+    <string name="records_clear_search_and_filters">Zawnna leh filter paih rawh</string>
+    <string name="records_delete_title">He record hi paih em?</string>
+    <string name="records_delete_body">A thlalak te, audio clip te, inzawmna te leh thlak danglamna vawn loh te pawh paih a ni ang. Hei hi tihlet theih a ni lo.</string>
+    <string name="records_delete_photos">Thlalak: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Record thlan te hi paih em?</string>
+    <string name="records_delete_many_body">An thlalak te, audio clip te, inzawmna te leh thlak danglamna vawn loh te pawh paih a ni ang. Hei hi tihlet theih a ni lo.</string>
+    <string name="records_selected_count">Thlan: %1$d</string>
+    <string name="records_select_all">Zavai thlang rawh</string>
+    <string name="records_delete_failed">Paih theih a ni lo. Tum leh rawh.</string>
+    <string name="records_missing">He record hi a awm tawh lo.</string>
+    <string name="records_item_none">Record a awm lo</string>
+    <string name="records_item_choose">Record thlang rawh</string>
+    <string name="records_filter_more">Thlitna dangte</string>
+    <string name="records_filter_form_body">I group hman tinah i thlan pakhat tal nena inmil record a lantir. Category chuan a sub-category te a huam.</string>
+    <string name="records_filter_task_types">Hna chi hrang hrang</string>
+    <string name="records_filter_apply">Record entir rawh</string>
+</resources>

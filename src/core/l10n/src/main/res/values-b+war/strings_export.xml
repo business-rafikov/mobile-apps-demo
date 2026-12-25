@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Sumaryo</string>
+    <string name="export_file_created">Ginhimo</string>
+    <string name="export_count">Mga rekord: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Simple nga talaan (CSV)</string>
+    <string name="export_format_txt">Mababasa nga teksto (TXT)</string>
+    <string name="export_include_photos">Ig-upod an mga litrato</string>
+    <string name="export_include_audio">Ig-upod an mga audio clip</string>
+    <string name="export_state_protected">Papanalipdan hin password an mga file.</string>
+    <string name="export_state_unprotected">Diri papanalipdan an mga file. Bisan hin-o nga makakarawat han file makakabasa hini, pati an serbisyo han mensahe o email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ipakita an password</string>
+    <string name="export_password_hide">Itago an password</string>
+    <string name="export_password_generate">Paghimo hin password</string>
+    <string name="export_password_too_short">Paggamit hin diri maubos ha %1$d ka karakter.</string>
+    <string name="export_password_weak">Maluya nga password</string>
+    <string name="export_password_medium">Kasarangan nga password</string>
+    <string name="export_password_strong">Makusog nga password</string>
+    <string name="export_password_guidance">Ipadara an password ha iba nga paagi kay ha file. An makarawat nagkikinahanglan hin programa nga nag-aabri hin ZIP file nga gin-encrypt ha AES, sugad han 7-Zip, WinRAR o Keka.</string>
+    <string name="export_notice_title">Antes mag-export</string>
+    <string name="export_notice_body">• Magawas an file ha proteksyon hini nga app.\n• Ikaw an responsable kon hin-o an makarawat hini ngan kon paonan-o mo ini igpapadara.\n• An personal nga datos nga ginpadara ha messenger o email mahimo nga sakop han balaud ha proteksyon han datos.</string>
+    <string name="export_notice_hide">Ayaw na igpakita utro</string>
+    <string name="export_create">Himoa an file</string>
+    <string name="export_phase_preparing">Nangangandam…</string>
+    <string name="export_phase_records">Ginsusurat an mga rekord…</string>
+    <string name="export_phase_attachments">Gindudugang an mga litrato ngan audio clip…</string>
+    <string name="export_phase_finishing">Gintatapos…</string>
+    <string name="export_failed">Diri nahimo an file. Utroha.</string>
+    <string name="export_storage_full">Kulang an lugar. Pagwagtang hin diri maubos ha %1$s ngan utroha.</string>
+    <string name="export_ready">Andam na an file.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

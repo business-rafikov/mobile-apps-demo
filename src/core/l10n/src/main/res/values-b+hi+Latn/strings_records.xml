@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Abhi koi record nahin</string>
+    <string name="records_empty_body_add">Aapke jode gaye records yahan dikhte hain.</string>
+    <string name="records_load_failed">Records load nahin ho sake.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Koi bhi</string>
+    <string name="records_no_match">Aapki khoj ya filter se koi record mel nahin khata.</string>
+    <string name="records_clear_search_and_filters">Khoj aur filter hatayein</string>
+    <string name="records_delete_title">Yeh record hatayein?</string>
+    <string name="records_delete_body">Iske photo, audio clip, link aur bina save kiye badlaav bhi hat jaayenge. Ise wapas nahin kiya ja sakta.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Chune gaye records hatayein?</string>
+    <string name="records_delete_many_body">Unke photo, audio clip, link aur bina save kiye badlaav bhi hat jaayenge. Ise wapas nahin kiya ja sakta.</string>
+    <string name="records_selected_count">Chune gaye: %1$d</string>
+    <string name="records_select_all">Sab chunein</string>
+    <string name="records_delete_failed">Hataya nahin ja saka. Phir se koshish karein.</string>
+    <string name="records_missing">Yeh record ab maujood nahin hai.</string>
+    <string name="records_item_none">Koi record nahin</string>
+    <string name="records_item_choose">Records chunein</string>
+    <string name="records_filter_more">Aur filter</string>
+    <string name="records_filter_form_body">Aapke istemaal kiye har samooh mein kam se kam ek chunaav se mel khaane waale record dikhaata hai. Shreni mein uski upshreniyaan bhi shaamil hain.</string>
+    <string name="records_filter_task_types">Kaam ke prakaar</string>
+    <string name="records_filter_apply">Records dikhaayein</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">په صفر وېش</string>
+    <string name="calculation_error_overflow">شمېره ډېره لویه ده</string>
+    <string name="calculation_error_invalid_input">ناسم معلومات</string>
+    <string name="calculation_verify_results">تر رسمي کارونې وړاندې پایلې وګورئ.</string>
+</resources>

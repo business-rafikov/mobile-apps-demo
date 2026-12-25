@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Terbaharu dahulu</string>
+    <string name="domain_list_sort_oldest">Terlama dahulu</string>
+    <string name="domain_list_sort_title">Tajuk A–Z</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kubala QR</string>
+    <string name="capture_qr_tips_body">QR udi ubadibua pa tshiamu etshi mu foto webe. Bua bualu buenzeke bimpe:\n• Ambula foto wa QR umue patupu. Padi foto uleja ma-QR a bungi adi ashilangane, kabena babala nansha umue to.\n• Teka QR yonso mu foto, ne mukalu mutoke udi umujingakaja.\n• Tangila ne: QR udi umueneka bimpe, munya udi bimpe, kena mukese bikole to, ne udi muambule ku mpala.\n• Epuka munya udi ukenka, mitonta ne mpala idi miunyama.\nMa-QR makuabo kaena abadibua to: adi manyange anyi adi balongolole bikole (malogo manene, mabala kaayi ashilangane), mishindu mikese bu Micro QR ne QR mule, ma-QR madi mabanye mu bitupa bia bungi bidi bisangidibue, ne mishindu mikuabo ya barcode.</string>
+    <string name="capture_barcode_tips_title">Kubala barcode</string>
+    <string name="capture_barcode_tips_body">Barcode udi ubadibua pa tshiamu etshi mu foto webe. Bua bualu buenzeke bimpe:\n• Ambula foto wa barcode umue patupu. Padi foto uleja ma-barcode a bungi adi ashilangane, kabena babala nansha umue to.\n• Teka barcode yonso mu foto, ne mikalu mitoke ku mpenji yonso ibidi.\n• Kuata kamera bululame, usemenene bua milongo yuwule tshitupa tshinene tshia bunene bua foto, ne tangila ne: idi imueneka bimpe.\n• Epuka munya udi ukenka ne mpala idi miunyama.\nMa-barcode makuabo kaena abadibua to: adi manyange, adi makosa anyi makese bikole, ma-barcode adi mateka pa makuabo, ne ma-code a 2D bu QR.</string>
+    <string name="capture_action_save">Lama</string>
+    <string name="capture_saved">Mukanda mulama</string>
+    <string name="capture_save_failed">Mukanda kawakalama to. Teta kabidi.</string>
+    <string name="capture_unsaved_title">Kumbusha biudi mufunde?</string>
+    <string name="capture_unsaved_body">Mukanda eu kauena mulama to. Paudi upatuka katataka, biudi mufunde nebijimine.</string>
+    <string name="capture_unsaved_discard">Umbusha</string>
+    <string name="capture_unsaved_keep">Tungunuka kufunda</string>
+    <string name="capture_draft_resume_text">Udi ne mukanda kauyi mulama wa %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Udi ne bishintuluka kabiyi bilama bia %1$s.</string>
+    <string name="capture_draft_resume">Tungunuka</string>
+    <string name="capture_draft_discard">Umujimije</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Foto %1$d pa %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Bueja bia muinshi foto %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Ambula foto</string>
+    <string name="capture_photo_choose">Sungula ma-foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Kumpala</string>
+    <string name="capture_attachment_later">Panyima</string>
+    <string name="capture_attachment_remove">Umbusha</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Dîyi %1$d pa %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Bueja bia muinshi mêyi %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Too ne %1$s ku dîyi dionso</string>
+    <string name="capture_audio_clip">Dîyi %1$d, %2$s</string>
+    <string name="capture_audio_play">Teleja</string>
+    <string name="capture_audio_stop_playback">Imana</string>
+    <string name="capture_audio_record">Kuata dîyi</string>
+    <string name="capture_audio_choose">Sungula ma-fichier a dîyi</string>
+    <string name="capture_audio_recording">Kukuata dîyi %1$s</string>
+    <string name="capture_audio_stop_recording">Imana</string>
+    <string name="capture_media_processing">Badi balongolola…</string>
+    <string name="capture_microphone_title">Micro</string>
+    <string name="capture_microphone_explanation">Bua kukuata mêyi, application eu udi ukengela kuenza mudimu ne micro. Udi ukuata mêyi patupu paudi ukuata dîyi, ne udi ulama mêyi pa tshiamu etshi.</string>
+    <string name="capture_microphone_continue">Tungunuka</string>
+    <string name="capture_microphone_off">Micro mmuikila bua application eu, nunku kena mua kukuata mêyi to. Udi mua kumunzulula mu ma-paramètre a application, anyi kubueja ma-fichier a dîyi.</string>
+    <string name="capture_microphone_settings">Bulula ma-paramètre</string>
+    <string name="capture_scan_take_picture">Ambula foto</string>
+    <string name="capture_scan_choose_picture">Sungula foto</string>
+    <string name="capture_scan_not_found">Kabena bapete code mu foto to. Tangila mibelu, pashishe teta kabidi.</string>
+    <string name="capture_scan_several">Foto uleja ma-code a bungi. Ambula foto wa code umue patupu.</string>
+    <string name="capture_scan_unreadable">Foto eu kena mua kubadibua to.</string>
+    <string name="capture_photo_limit">Mukanda eu udi kale ne ma-foto onso adi mitabuja.</string>
+    <string name="capture_photo_unreadable">Foto eu kena mua kuenza mudimu to.</string>
+    <string name="capture_audio_limit">Mukanda eu udi kale ne mêyi onso adi mitabuja.</string>
+    <string name="capture_audio_too_long">Dîyi edi ndile bikole.</string>
+    <string name="capture_audio_unreadable">Fichier wa dîyi eu kena mua kuenza mudimu to.</string>
+    <string name="capture_audio_recording_failed">Kukuata dîyi kakuakatuadija to. Teta kabidi.</string>
+    <string name="capture_audio_playback_failed">Dîyi edi kadiena mua kuteleja to.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">காப்புப்பிரதி உருவாக்கு</string>
+    <string name="data_backup_content">காப்புப்பிரதியில் உங்கள் எல்லாப் பதிவுகளும் படங்களும் ஆடியோ கிளிப்களும் இருக்கும், அமைப்புகள் இருக்காது.</string>
+    <string name="data_operation_running">வேறொரு பணி இன்னும் நடக்கிறது. அது முடியும் வரை காத்திருங்கள்.</string>
+    <string name="data_restore">காப்புப்பிரதியிலிருந்து மீட்டமை</string>
+    <string name="data_restore_choose">காப்புப்பிரதிக் கோப்பைத் தேர்வுசெய்</string>
+    <string name="data_restore_wrong_password">தவறான கடவுச்சொல்</string>
+    <string name="data_restore_not_backup">இந்தக் கோப்பு சேதமடைந்துள்ளது அல்லது இந்த ஆப்ஸின் காப்புப்பிரதி அல்ல.</string>
+    <string name="data_restore_newer">இந்தக் காப்புப்பிரதி ஆப்ஸின் புதிய பதிப்பில் உருவாக்கப்பட்டது. முதலில் ஆப்ஸைப் புதுப்பியுங்கள்.</string>
+    <string name="data_restore_merge">இருக்கும் தரவில் சேர்</string>
+    <string name="data_restore_merge_text">ஒரு பதிவு இரண்டிலும் இருந்தால், கடைசியாக மாற்றிய பதிப்பு வைக்கப்படும்.</string>
+    <string name="data_restore_replace">இருக்கும் தரவை மாற்று</string>
+    <string name="data_restore_replace_text">இப்போது ஆப்ஸில் உள்ள எல்லாத் தரவும் முதலில் நீக்கப்படும்.</string>
+    <string name="data_restore_done">காப்புப்பிரதி மீட்டமைக்கப்பட்டது.</string>
+    <string name="data_restore_links">தொலைபேசித் தொடர்புடன் இனி இணைக்கப்படாத தொடர்புகள்: %1$d</string>
+    <string name="data_retention_keep">பதிவுகளை வைத்திருக்கும் காலம்</string>
+    <string name="data_retention_forever">எப்போதும்</string>
+    <string name="data_retention_custom">விரும்பிய நாட்களின் எண்ணிக்கை</string>
+    <string name="data_retention_interval">காலாவதியான பதிவுகளை நீக்கு</string>
+    <string name="data_interval_daily">தினமும்</string>
+    <string name="data_interval_weekly">வாரந்தோறும்</string>
+    <string name="data_interval_biweekly">2 வாரங்களுக்கு ஒருமுறை</string>
+    <string name="data_interval_monthly">மாதந்தோறும் (30 நாட்கள்)</string>
+    <string name="data_retention_tasks">காலாவதியான பணிகளை நீக்கு</string>
+    <string name="data_retention_count">இப்போது நீக்கப்படும் பதிவுகள்: %1$s</string>
+    <string name="data_retention_count_tasks">இப்போது நீக்கப்படும் பணிகள்: %1$s</string>
+    <string name="data_retention_notice">பல நாடுகளில் வரி மற்றும் கணக்கியல் சட்டங்கள் வணிகப் பதிவுகளைப் பல ஆண்டுகள் வைத்திருக்கச் சொல்கின்றன. அவற்றைப் பின்பற்றுவது உங்கள் பொறுப்பு.</string>
+    <string name="data_reminder">காப்புப்பிரதி நினைவூட்டல்</string>
+    <string name="data_reminder_off">ஆஃப்</string>
+    <string name="data_reminder_text">சில காலமாகக் காப்புப்பிரதி எடுக்கப்படவில்லை. இந்தச் சாதனம் தொலைந்தாலோ பழுதடைந்தாலோ உங்கள் தரவும் தொலைந்துவிடும்.</string>
+    <string name="data_delete_all">எல்லாத் தரவையும் நீக்கு</string>
+    <string name="data_delete_all_text">இந்த ஆப்ஸின் எல்லாத் தரவும் அமைப்புகளும் இந்தச் சாதனத்திலிருந்து நீக்கப்படும். நீங்கள் சேமித்த அல்லது அனுப்பிய கோப்புகள் இருக்கும்.</string>
+    <string name="data_storage_alert">சேமிப்பிடம் கிட்டத்தட்ட நிரம்பிவிட்டது: %1$s காலி. இந்த வேகத்தில் விரைவில் தீர்ந்துவிடலாம். இடத்தைக் காலிசெய்யுங்கள், அல்லது காப்புப்பிரதி எடுத்துப் பழைய பதிவுகளை நீக்குங்கள் அல்லது “%2$s” என்பதைக் குறையுங்கள்.</string>
+    <string name="data_storage_settings">சேமிப்பிட அமைப்புகள்</string>
+    <string name="data_settings_open">தரவு அமைப்புகள்</string>
+    <string name="data_storage_close">மூடு</string>
+    <string name="data_damaged">இந்த ஆப்ஸின் தரவு சேதமடைந்துள்ளது. எதுவும் நீக்கப்படவில்லை.</string>
+</resources>

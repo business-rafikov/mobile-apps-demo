@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Bado hakuna maeneo</string>
+    <string name="locations_no_match">Hakuna eneo linalolingana na kichujio chako.</string>
+    <string name="locations_new_title">Eneo jipya</string>
+    <string name="locations_coordinates_label">Viwianishi</string>
+    <string name="locations_coordinates_get">Pata viwianishi</string>
+    <string name="locations_latitude">Latitudo</string>
+    <string name="locations_longitude">Longitudo</string>
+    <string name="locations_accuracy">Usahihi</string>
+    <string name="locations_accuracy_meters">Usahihi (m)</string>
+    <string name="locations_measured">Wakati wa kupima</string>
+    <string name="locations_coordinates_explanation">Programu husoma mahali kifaa hiki kilipo kwa hadi sekunde 30 na kuhifadhi matokeo sahihi zaidi.</string>
+    <string name="locations_precise">Sahihi</string>
+    <string name="locations_approximate">Takriban</string>
+    <string name="locations_failed">Mahali hapakuweza kutambuliwa.</string>
+    <string name="locations_off">Huduma ya mahali imezimwa kwenye kifaa hiki.</string>
+    <string name="locations_permission_off">Programu haiwezi kutumia mahali kifaa hiki kilipo. Unaweza kuiruhusu katika mipangilio.</string>
+    <string name="locations_item_choose">Chagua maeneo</string>
+</resources>

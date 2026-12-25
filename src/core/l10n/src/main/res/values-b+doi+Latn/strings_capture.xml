@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR padhna</string>
+    <string name="capture_qr_tips_body">QR is device uppar tundi photo thamaan padheya janda ai. Change natije aastai:\n• Sirf ikk QR di photo khiccho. Jekar photo ch mate bakkhre-bakkhre QR dikkhde n, taan koi bi nei padheya jaag.\n• Poora QR photo ch rakkho, usde chaunen paase de loi aale kinaare samet.\n• Dikkhi lao je QR saaf hoe, loi poori hoe, bada nikka nei hoe te saamne thamaan khiccheya geda hoe.\n• Chamak, batt te tedhi satah thamaan bacho.\nKish QR nei padhe jaai sakde: tutte de jaan bade sajaae de (badde logo, ghatt contrast), nikkiyaan kismaan jiyaan Micro QR te lamma QR, mate jude de code ch bande de QR, te hor kism de barcode.</string>
+    <string name="capture_barcode_tips_title">barcode padhna</string>
+    <string name="capture_barcode_tips_body">barcode is device uppar tundi photo thamaan padheya janda ai. Change natije aastai:\n• Sirf ikk barcode di photo khiccho. Jekar photo ch mate bakkhre-bakkhre barcode dikkhde n, taan koi bi nei padheya jaag.\n• Poora barcode photo ch rakkho, daunen siren de loi aale kinaaren samet.\n• Camera siddha pakdo te inna nedai rakkho je lakeeraan photo di chaudaai da badda hissa bhari den, te dikkhi lao je oh saaf hon.\n• Chamak te tedhi satah thamaan bacho.\nKish barcode nei padhe jaai sakde: tutte de, katte de jaan bade nikke, ikk uppar ikk rakkhe de barcode, te 2D code jiyaan QR.</string>
+    <string name="capture_action_save">Save karo</string>
+    <string name="capture_saved">Record save hoi geya</string>
+    <string name="capture_save_failed">Record save nei hoi sakeya. Phi koshish karo.</string>
+    <string name="capture_unsaved_title">Bhari diyaan cheejaan hatao?</string>
+    <string name="capture_unsaved_body">Eh record ajen save nei hoya. Jekar tus hunai chali jao, taan tundiyaan bhari diyaan cheejaan guaachi jaangan.</string>
+    <string name="capture_unsaved_discard">Hatao</string>
+    <string name="capture_unsaved_keep">Badlaav jaari rakkho</string>
+    <string name="capture_draft_resume_text">Tunde kol %1$s da ikk bina save keete da record ai.</string>
+    <string name="capture_draft_resume_changes_text">Tunde kol %1$s de bina save keete de badlaa n.</string>
+    <string name="capture_draft_resume">Jaari rakkho</string>
+    <string name="capture_draft_discard">Isgi hatao</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d ch %1$d photo</item>
+        <item quantity="other">%2$d ch %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ghattoghatt %d photo jodo.</item>
+        <item quantity="other">Ghattoghatt %d photo jodo.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo khiccho</string>
+    <string name="capture_photo_choose">Photo chuno</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Pehlen</string>
+    <string name="capture_attachment_later">Baad ch</string>
+    <string name="capture_attachment_remove">Hatao</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d ch %1$d audio clip</item>
+        <item quantity="other">%2$d ch %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ghattoghatt %d audio clip jodo.</item>
+        <item quantity="other">Ghattoghatt %d audio clip jodo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip %1$s tagar</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalao</string>
+    <string name="capture_audio_stop_playback">Roko</string>
+    <string name="capture_audio_record">Record karo</string>
+    <string name="capture_audio_choose">Audio file chuno</string>
+    <string name="capture_audio_recording">Recording %1$s</string>
+    <string name="capture_audio_stop_recording">Roko</string>
+    <string name="capture_media_processing">Process hoa karda ai…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karne aastai is app gi microphone tagar pujj chaahidi ai. Eh sirf uslai record karda ai jislai tus clip record karde o, te clip is device uppar rakhda ai.</string>
+    <string name="capture_microphone_continue">Aggen badho</string>
+    <string name="capture_microphone_off">Is app aastai microphone tagar pujj band ai, is kari eh record nei kari sakda. Tus app setting ch isgi chaalu kari sakde o, jaan audio file jodi sakde o.</string>
+    <string name="capture_microphone_settings">Setting khollo</string>
+    <string name="capture_scan_take_picture">Photo khiccho</string>
+    <string name="capture_scan_choose_picture">Photo chuno</string>
+    <string name="capture_scan_not_found">Photo ch koi code nei labbha. Salaah dikkho te phi koshish karo.</string>
+    <string name="capture_scan_several">Photo ch mate code n. Sirf ikk code di photo khiccho.</string>
+    <string name="capture_scan_unreadable">Eh photo padhi nei jaai sakdi.</string>
+    <string name="capture_photo_limit">Record ch pehlen gai saaren sha matiyaan manjoor photo n.</string>
+    <string name="capture_photo_unreadable">Eh photo barti nei jaai sakdi.</string>
+    <string name="capture_audio_limit">Record ch pehlen gai saaren sha matiyaan manjoor audio clip n.</string>
+    <string name="capture_audio_too_long">Eh audio clip badi lammi ai.</string>
+    <string name="capture_audio_unreadable">Eh audio file barti nei jaai sakdi.</string>
+    <string name="capture_audio_recording_failed">Recording shuru nei hoi saki. Phi koshish karo.</string>
+    <string name="capture_audio_playback_failed">Eh audio clip nei chali sakdi.</string>
+</resources>

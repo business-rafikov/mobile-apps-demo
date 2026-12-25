@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">కొత్తవి ముందు</string>
+    <string name="domain_list_sort_oldest">పాతవి ముందు</string>
+    <string name="domain_list_sort_title">శీర్షిక అ–హ</string>
+</resources>

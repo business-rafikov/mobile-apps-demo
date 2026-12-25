@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Shoonyasan bhaag</string>
+    <string name="calculation_error_overflow">Sankhyaa bahut paigh achhi</string>
+    <string name="calculation_error_invalid_input">Galat jaankaaree</string>
+    <string name="calculation_verify_results">Sarkaaree upyogsan pahine parinaam jaanchi lia.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Nkyekyɛmu biara nni hɔ</string>
+    <string name="categories_empty_body">Nkyekyɛmu a wode bɛka ho no bɛda ha. Nkyekyɛmu biara betumi anya nkyekyɛmu nketewa.</string>
+    <string name="categories_no_match">Nkyekyɛmu biara nhyia wo hwehwɛ no.</string>
+    <string name="categories_new_title">Nkyekyɛmu foforɔ</string>
+    <string name="categories_name_label">Din</string>
+    <string name="categories_parent_label">Nkyekyɛmu panin</string>
+    <string name="categories_parent_none">Biara nni (soro)</string>
+    <string name="categories_parent_locked">Saa nkyekyɛmu yi wɔ nkyekyɛmu nketewa, enti ɛtena soro.</string>
+    <string name="categories_unsaved_body">Nsakrae a woayɛ wɔ nkyekyɛmu yi ho no, wɔnkoraa so ɛ. Sɛ wofi hɔ seesei a, ɛbɛyera.</string>
+    <string name="categories_save_failed">Wɔantumi ankora nkyekyɛmu no so. San sɔ hwɛ.</string>
+    <string name="categories_missing">Saa nkyekyɛmu yi nni hɔ bio.</string>
+    <string name="categories_delete_title">Popa nkyekyɛmu yi?</string>
+    <string name="categories_delete_body">Wɔbɛpopa ne nkyekyɛmu nketewa nso. Nkyerɛwee no bɛtena hɔ; wɔbɛhwere nkyekyɛmu yi nko ara. Wɔntumi nsan nsesa yei.</string>
+    <string name="categories_delete_subcategories">Nkyekyɛmu nketewa: %1$d</string>
+    <string name="categories_delete_items">Nkyerɛwee a ɛka ho: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Nkyekyɛmu biara nni hɔ</string>
+    <string name="categories_item_choose">Yi nkyekyɛmu</string>
+</resources>

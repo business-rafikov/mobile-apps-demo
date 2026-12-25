@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">বেকআপ তৈয়াৰ কৰক</string>
+    <string name="data_backup_content">বেকআপত আপোনাৰ সকলো ৰেকৰ্ড, ফটো আৰু অডিঅ\' ক্লিপ থাকে, কিন্তু ছেটিংছ নাথাকে।</string>
+    <string name="data_operation_running">অন্য এটা কাম এতিয়াও চলি আছে। শেষ হোৱালৈ অপেক্ষা কৰক।</string>
+    <string name="data_restore">বেকআপৰ পৰা পুনৰুদ্ধাৰ</string>
+    <string name="data_restore_choose">বেকআপ ফাইল বাছক</string>
+    <string name="data_restore_wrong_password">পাছৱৰ্ড ভুল</string>
+    <string name="data_restore_not_backup">এই ফাইলটো নষ্ট হৈছে বা এই এপৰ বেকআপ নহয়।</string>
+    <string name="data_restore_newer">এই বেকআপ এপৰ নতুন সংস্কৰণত তৈয়াৰ কৰা। প্ৰথমে এপ আপডেট কৰক।</string>
+    <string name="data_restore_merge">থকা ডেটাত যোগ কৰক</string>
+    <string name="data_restore_merge_text">কোনো ৰেকৰ্ড দুয়োটাতে থাকিলে শেষবাৰ সলনি কৰা সংস্কৰণটো ৰখা হয়।</string>
+    <string name="data_restore_replace">থকা ডেটা সলনি কৰক</string>
+    <string name="data_restore_replace_text">এপত এতিয়া থকা সকলো ডেটা প্ৰথমে মচি পেলোৱা হয়।</string>
+    <string name="data_restore_done">বেকআপ পুনৰুদ্ধাৰ কৰা হ\'ল।</string>
+    <string name="data_restore_links">ফোনৰ যোগাযোগৰ সৈতে আৰু সংযুক্ত নথকা যোগাযোগ: %1$d</string>
+    <string name="data_retention_keep">ৰেকৰ্ড ৰখাৰ সময়</string>
+    <string name="data_retention_forever">সদায়</string>
+    <string name="data_retention_custom">নিজে বাছনি কৰা দিনৰ সংখ্যা</string>
+    <string name="data_retention_interval">ম্যাদ উকলা ৰেকৰ্ড মচক</string>
+    <string name="data_interval_daily">দৈনিক</string>
+    <string name="data_interval_weekly">সাপ্তাহিক</string>
+    <string name="data_interval_biweekly">প্ৰতি 2 সপ্তাহত</string>
+    <string name="data_interval_monthly">মাহেকীয়া (30 দিন)</string>
+    <string name="data_retention_tasks">ম্যাদ উকলা কাম মচক</string>
+    <string name="data_retention_count">এতিয়া মচিবলগীয়া ৰেকৰ্ড: %1$s</string>
+    <string name="data_retention_count_tasks">এতিয়া মচিবলগীয়া কাম: %1$s</string>
+    <string name="data_retention_notice">বহু দেশত কৰ আৰু হিচাপৰ আইনে ব্যৱসায়ৰ ৰেকৰ্ড কেইবাবছৰো ৰখাটো বিচাৰে। সেইবোৰ মানি চলাটো আপোনাৰ দায়িত্ব।</string>
+    <string name="data_reminder">বেকআপৰ সোঁৱৰণী</string>
+    <string name="data_reminder_off">অফ</string>
+    <string name="data_reminder_text">কিছুদিন ধৰি বেকআপ কৰা হোৱা নাই। এই ডিভাইচটো হেৰালে বা বেয়া হ\'লে আপোনাৰ ডেটাও হেৰাব।</string>
+    <string name="data_delete_all">সকলো ডেটা মচক</string>
+    <string name="data_delete_all_text">এই এপৰ সকলো ডেটা আৰু ছেটিংছ এই ডিভাইচৰ পৰা মচা হ\'ব। আপুনি ছেভ কৰা বা পঠিওৱা ফাইলবোৰ থাকিব।</string>
+    <string name="data_storage_alert">ষ্ট’ৰেজ প্ৰায় ভৰি পৰিছে: %1$s খালী। এই গতিত সোনকালে শেষ হ’ব পাৰে। ঠাই খালী কৰক, বা বেকআপ বনাই পুৰণি ৰেকৰ্ড মচক বা “%2$s” কমাওক।</string>
+    <string name="data_storage_settings">ষ্ট’ৰেজৰ ছেটিং</string>
+    <string name="data_settings_open">ডেটাৰ ছেটিং</string>
+    <string name="data_storage_close">বন্ধ কৰক</string>
+    <string name="data_damaged">এই এপৰ ডেটা নষ্ট হৈছে। একো মচা হোৱা নাই।</string>
+</resources>

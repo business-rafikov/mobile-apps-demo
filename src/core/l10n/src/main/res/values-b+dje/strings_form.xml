@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Woo manti telefon limoyaŋ kaŋ ga boori. A hanse, wala a laabo suuban ka limoyaŋ kaŋ yaŋ bisa kaa.</string>
+    <string name="form_phone_country_choose">Laabu suuban</string>
+    <string name="form_phone_country_title">Limoyaŋo laabu</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Kaŋ yaŋ i goy nda sohõ</string>
+    <string name="form_phone_country_all">Laabey da nangey kul</string>
+    <string name="form_error_required">A ga laaru</string>
+    <string name="form_error_not_a_number">Limoyaŋ fo daŋ.</string>
+    <string name="form_error_ambiguous_number">Limoyaŋ wo mana bangay taray. Goy nda %1$s desimal se, ma si zambar fayyan alaamey daŋ.</string>
+    <string name="form_error_format">Fasal mana boori.</string>
+    <string name="form_error_below_min">A ga hima ka ciya %1$s jaŋ-ka-cindi.</string>
+    <string name="form_error_above_max">A si hima ka bisa %1$s.</string>
+    <string name="form_error_phone_characters">Goy nda limoyaŋey, +, nangu koonuyaŋ, zuuraayey da kungurey hinne.</string>
+    <string name="form_error_email">Email adiresi daŋ sanda maa@example.com.</string>
+    <string name="form_error_no_currency">Nooru kulu mana suuban. Afo suuban Parameterey ra.</string>
+    <string name="form_error_scan">Code wo si hin ka goy. A caw koyne.</string>
+    <string name="form_error_value">Darza wo si hin ka goy. A daŋ koyne.</string>
+    <string name="form_error_messenger_no_phone">Goy wo si borey ceeci nda telefon limoyaŋ. Goykaw maa daŋ.</string>
+    <string name="form_error_messenger_username">Goykaw maa wo wala ID mana boori goy wo se.</string>
+    <string name="form_error_messenger_link">Lien wo manti goy wo profil lien.</string>
+    <string name="form_error_messenger_workspace">Workspace maa daŋ ka fun a adireso ra (maa.slack.com).</string>
+    <string name="form_error_messenger_name">Sanni aplikasiyoŋ maa daŋ (hala harfu 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Harfu %d daŋ jaŋ-ka-cindi.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Ma si bisa harfu %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ma si bisa desimal %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Suuban %d jaŋ-ka-cindi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Ma si suuban ka bisa %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">I mana a daŋ</string>
+    <string name="form_boolean_yes">Oho</string>
+    <string name="form_boolean_no">Kalaa</string>
+    <string name="form_action_clear">Tuusu</string>
+    <string name="form_time_title">Waati suuban</string>
+    <string name="form_currency_title">Nooru</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefon limoyaŋ</string>
+    <string name="form_messenger_kind_username">Goykaw maa</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Sanni aplikasiyoŋ</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Jama boro ID</string>
+    <string name="form_scan_none">Hay kulu mana caw jina</string>
+    <string name="form_scan_read">Caw bii ra</string>
+    <string name="form_scan_read_again">Caw koyne</string>
+    <string name="form_scan_format">Fasal: %1$s</string>
+    <string name="form_photos_label">Biiyey</string>
+    <string name="form_clips_label">Jindey</string>
+</resources>

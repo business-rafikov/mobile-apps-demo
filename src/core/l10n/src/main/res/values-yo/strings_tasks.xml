@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Kò sí iṣẹ́ síbẹ̀</string>
+    <string name="tasks_empty_body">Àwọn iṣẹ́ tí o fi kún yóò hàn níbí.</string>
+    <string name="tasks_no_match">Kò sí iṣẹ́ tó bá àsẹ́ rẹ mu.</string>
+    <string name="tasks_new_title">Iṣẹ́ tuntun</string>
+    <string name="tasks_show_done">Fi àwọn iṣẹ́ tó ti parí hàn</string>
+    <string name="tasks_description_label">Àpèjúwe</string>
+    <string name="tasks_details_label">Àlàyé</string>
+    <string name="tasks_severity_label">Bí ó ṣe ṣe pàtàkì tó</string>
+    <string name="tasks_severity_standard">Déédéé</string>
+    <string name="tasks_severity_important">Pàtàkì</string>
+    <string name="tasks_severity_critical">Pàtàkì gidi</string>
+    <string name="tasks_type_task">Iṣẹ́</string>
+    <string name="tasks_type_issue">Ìṣòro</string>
+    <string name="tasks_deadline_label">Àkókò ìparí</string>
+    <string name="tasks_cost_label">Iye owó</string>
+    <string name="tasks_done_label">Ti parí</string>
+    <string name="tasks_assignee_label">Olùṣe</string>
+    <string name="tasks_assignee_choose">Yan olùṣe</string>
+    <string name="tasks_item_choose">Yan àwọn iṣẹ́</string>
+</resources>

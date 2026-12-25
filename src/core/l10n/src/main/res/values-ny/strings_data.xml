@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Pangani zosunga zobwezera</string>
+    <string name="data_backup_content">Zosungazo zili ndi mbiri, zithunzi ndi mawu anu onse, koma osati makonzedwe.</string>
+    <string name="data_operation_running">Ntchito ina ikugwirabe. Dikirani mpaka ithe.</string>
+    <string name="data_restore">Bwezeretsani kuchokera ku zosunga</string>
+    <string name="data_restore_choose">Sankhani fayilo ya zosunga</string>
+    <string name="data_restore_wrong_password">Mawu achinsinsi ndi olakwika</string>
+    <string name="data_restore_not_backup">Fayiloyi yawonongeka kapena si zosunga zobwezera za pulogalamuyi.</string>
+    <string name="data_restore_newer">Zosungazi zinapangidwa ndi mtundu watsopano wa pulogalamu. Yambani mwasintha pulogalamu.</string>
+    <string name="data_restore_merge">Onjezani ku deta yomwe ilipo</string>
+    <string name="data_restore_merge_text">Ngati mbiri ili m\'zonse ziwiri, mtundu wosinthidwa komaliza umasungidwa.</string>
+    <string name="data_restore_replace">Sinthanitsani deta yomwe ilipo</string>
+    <string name="data_restore_replace_text">Deta yonse yomwe ili m\'pulogalamu tsopano imayamba kufufutidwa.</string>
+    <string name="data_restore_done">Zosunga zobwezera zabwezeretsedwa.</string>
+    <string name="data_restore_links">Olumikizana nawo osalumikizidwanso ndi wa pa foni: %1$d</string>
+    <string name="data_retention_keep">Sungani mbiri kwa</string>
+    <string name="data_retention_forever">Mpaka kalekale</string>
+    <string name="data_retention_custom">Chiwerengero cha masiku chanu</string>
+    <string name="data_retention_interval">Fufutani mbiri zotha nthawi</string>
+    <string name="data_interval_daily">Tsiku lililonse</string>
+    <string name="data_interval_weekly">Mlungu uliwonse</string>
+    <string name="data_interval_biweekly">Milungu 2 iliyonse</string>
+    <string name="data_interval_monthly">Mwezi uliwonse (masiku 30)</string>
+    <string name="data_retention_tasks">Fufutani ntchito zotha nthawi</string>
+    <string name="data_retention_count">Mbiri zofufutidwa tsopano: %1$s</string>
+    <string name="data_retention_count_tasks">Ntchito zofufutidwa tsopano: %1$s</string>
+    <string name="data_retention_notice">M\'mayiko ambiri, malamulo a msonkho ndi maakaunti amafuna kuti mbiri za bizinesi zisungidwe zaka zingapo. Ndi udindo wanu kuwatsatira.</string>
+    <string name="data_reminder">Chikumbutso cha zosunga zobwezera</string>
+    <string name="data_reminder_off">Chazimitsidwa</string>
+    <string name="data_reminder_text">Papita nthawi osapanga zosunga zobwezera. Chipangizochi chikatayika kapena kuwonongeka, deta yanu idzatayikanso.</string>
+    <string name="data_delete_all">Fufutani deta yonse</string>
+    <string name="data_delete_all_text">Deta yonse ndi makonzedwe a pulogalamuyi zidzafufutidwa pa chipangizochi. Mafayilo amene munasunga kapena kutumiza adzatsala.</string>
+    <string name="data_storage_alert">Malo osungira atsala pang\'ono kudzaza: %1$s yatsala. Pa liwiro ili, akhoza kutha posachedwa. Masulani malo, kapena pangani zosunga zobwezera ndi kufufuta mbiri zakale kapena chepetsani “%2$s”.</string>
+    <string name="data_storage_settings">Makonzedwe a malo osungira</string>
+    <string name="data_settings_open">Makonzedwe a deta</string>
+    <string name="data_storage_close">Tsekani</string>
+    <string name="data_damaged">Deta ya pulogalamuyi yawonongeka. Palibe chimene chafufutidwa.</string>
+</resources>

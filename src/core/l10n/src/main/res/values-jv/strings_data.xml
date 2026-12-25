@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Gawe cadhangan</string>
+    <string name="data_backup_content">Cadhangan isine kabeh cathetan, foto lan klip swara sampeyan, nanging ora kalebu setelan.</string>
+    <string name="data_operation_running">Tugas liyane isih mlaku. Entenana nganti rampung.</string>
+    <string name="data_restore">Balekake saka cadhangan</string>
+    <string name="data_restore_choose">Pilih file cadhangan</string>
+    <string name="data_restore_wrong_password">Tembung sandhi salah</string>
+    <string name="data_restore_not_backup">File iki rusak utawa dudu cadhangan aplikasi iki.</string>
+    <string name="data_restore_newer">Cadhangan iki digawe nganggo versi aplikasi sing luwih anyar. Anyarana aplikasine dhisik.</string>
+    <string name="data_restore_merge">Tambahake menyang data sing ana</string>
+    <string name="data_restore_merge_text">Yen cathetan ana ing loro-lorone, versi sing pungkasan diowahi sing disimpen.</string>
+    <string name="data_restore_replace">Ganti data sing ana</string>
+    <string name="data_restore_replace_text">Kabeh data sing saiki ana ing aplikasi dibusak dhisik.</string>
+    <string name="data_restore_done">Cadhangan wis dibalekake.</string>
+    <string name="data_restore_links">Kontak sing wis ora kasambung karo kontak telpon: %1$d</string>
+    <string name="data_retention_keep">Simpen cathetan suwene</string>
+    <string name="data_retention_forever">Saklawase</string>
+    <string name="data_retention_custom">Cacah dina dhewe</string>
+    <string name="data_retention_interval">Busak cathetan kadaluwarsa</string>
+    <string name="data_interval_daily">Saben dina</string>
+    <string name="data_interval_weekly">Saben minggu</string>
+    <string name="data_interval_biweekly">Saben 2 minggu</string>
+    <string name="data_interval_monthly">Saben wulan (30 dina)</string>
+    <string name="data_retention_tasks">Busak tugas kadaluwarsa</string>
+    <string name="data_retention_count">Cathetan sing dibusak saiki: %1$s</string>
+    <string name="data_retention_count_tasks">Tugas sing dibusak saiki: %1$s</string>
+    <string name="data_retention_notice">Ing akeh negara, ukum pajeg lan akuntansi ngwajibake cathetan usaha disimpen nganti pirang-pirang taun. Sampeyan sing tanggung jawab netepi.</string>
+    <string name="data_reminder">Pangeling cadhangan</string>
+    <string name="data_reminder_off">Mati</string>
+    <string name="data_reminder_text">Wis suwe ora ana cadhangan digawe. Yen piranti iki ilang utawa rusak, data sampeyan uga ilang.</string>
+    <string name="data_delete_all">Busak kabeh data</string>
+    <string name="data_delete_all_text">Kabeh data lan setelan aplikasi iki bakal dibusak saka piranti iki. File sing wis sampeyan simpen utawa kirim tetep ana.</string>
+    <string name="data_storage_alert">Panyimpenan meh kebak: kari %1$s. Yen terus kaya ngene, bisa enggal entek. Kosongna papan, utawa gawe cadhangan lan busak cathetan lawas utawa cendhekna “%2$s”.</string>
+    <string name="data_storage_settings">Setelan panyimpenan</string>
+    <string name="data_settings_open">Setelan data</string>
+    <string name="data_storage_close">Tutup</string>
+    <string name="data_damaged">Data aplikasi iki rusak. Ora ana sing dibusak.</string>
+</resources>

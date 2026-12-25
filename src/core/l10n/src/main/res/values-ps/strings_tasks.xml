@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">لا هېڅ دنده نشته</string>
+    <string name="tasks_empty_body">هغه دندې چې تاسو یې زیاتوئ، دلته به ښکاري.</string>
+    <string name="tasks_no_match">ستاسو له فلټر سره هېڅ دنده سمون نه خوري.</string>
+    <string name="tasks_new_title">نوې دنده</string>
+    <string name="tasks_show_done">بشپړې شوې دندې وښایئ</string>
+    <string name="tasks_description_label">تشرېح</string>
+    <string name="tasks_details_label">تفصیل</string>
+    <string name="tasks_severity_label">اهمیت</string>
+    <string name="tasks_severity_standard">عادي</string>
+    <string name="tasks_severity_important">مهمه</string>
+    <string name="tasks_severity_critical">ډېره جدي</string>
+    <string name="tasks_type_task">دنده</string>
+    <string name="tasks_type_issue">ستونزه</string>
+    <string name="tasks_deadline_label">وروستۍ نېټه</string>
+    <string name="tasks_cost_label">لګښت</string>
+    <string name="tasks_done_label">بشپړه</string>
+    <string name="tasks_assignee_label">مسوول</string>
+    <string name="tasks_assignee_choose">مسوول وټاکئ</string>
+    <string name="tasks_item_choose">دندې وټاکئ</string>
+</resources>

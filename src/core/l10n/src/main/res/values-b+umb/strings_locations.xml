@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ka kuli ovilua</string>
+    <string name="locations_no_match">Ka kuli ocilua ci likuata leci o sandiliya.</string>
+    <string name="locations_new_title">Ocilua cokaliye</string>
+    <string name="locations_coordinates_label">Olokoordenada</string>
+    <string name="locations_coordinates_get">Tambula olokoordenada</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ocili</string>
+    <string name="locations_accuracy_meters">Ocili (m)</string>
+    <string name="locations_measured">Otembo ya yongiwa</string>
+    <string name="locations_coordinates_explanation">O programa yi tanga ocilua comaquina eyi toke kolosegundo 30 kuenda yi solekela eci ci suapo oku sunguluka.</string>
+    <string name="locations_precise">Ca sunguluka</string>
+    <string name="locations_approximate">Ocipepi</string>
+    <string name="locations_failed">Ocilua ka ca kulihiwile.</string>
+    <string name="locations_off">Localização ya yikiwa vomaquina eyi.</string>
+    <string name="locations_permission_off">O programa ka yi pondola oku talavaya localização yomaquina eyi. O pondola oku eca omoko kolonepa vioku sokiya.</string>
+    <string name="locations_item_choose">Nola ovilua</string>
+</resources>

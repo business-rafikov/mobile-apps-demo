@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">لا هېڅ ځای نشته</string>
+    <string name="locations_no_match">ستاسو له فلټر سره هېڅ ځای سمون نه خوري.</string>
+    <string name="locations_new_title">نوی ځای</string>
+    <string name="locations_coordinates_label">همغږي</string>
+    <string name="locations_coordinates_get">همغږي واخلئ</string>
+    <string name="locations_latitude">عرض البلد</string>
+    <string name="locations_longitude">طول البلد</string>
+    <string name="locations_accuracy">دقت</string>
+    <string name="locations_accuracy_meters">دقت (m)</string>
+    <string name="locations_measured">د کچولو وخت</string>
+    <string name="locations_coordinates_explanation">اپ د دې وسیلې ځای تر ۳۰ ثانیو پورې لولي او تر ټولو دقیقه پایله ساتي.</string>
+    <string name="locations_precise">دقیق</string>
+    <string name="locations_approximate">اټکلي</string>
+    <string name="locations_failed">ځای معلوم نه شو.</string>
+    <string name="locations_off">په دې وسیله کې موقعیت بند دی.</string>
+    <string name="locations_permission_off">اپ د دې وسیلې موقعیت نه شي کارولی. تاسو کولی شئ په امستنو کې اجازه ورکړئ.</string>
+    <string name="locations_item_choose">ځایونه وټاکئ</string>
+</resources>

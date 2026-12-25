@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">બૅકઅપ બનાવો</string>
+    <string name="data_backup_content">બૅકઅપમાં તમારા બધા રેકોર્ડ, ફોટા અને ઑડિયો ક્લિપ હોય છે, પણ સેટિંગ્સ નહીં.</string>
+    <string name="data_operation_running">બીજું કામ હજી ચાલે છે. તે પૂરું થાય ત્યાં સુધી રાહ જુઓ.</string>
+    <string name="data_restore">બૅકઅપમાંથી પુનઃસ્થાપિત કરો</string>
+    <string name="data_restore_choose">બૅકઅપ ફાઇલ પસંદ કરો</string>
+    <string name="data_restore_wrong_password">પાસવર્ડ ખોટો છે</string>
+    <string name="data_restore_not_backup">આ ફાઇલ બગડેલી છે અથવા આ ઍપનો બૅકઅપ નથી.</string>
+    <string name="data_restore_newer">આ બૅકઅપ ઍપના નવા વર્ઝનથી બનેલો છે. પહેલાં ઍપ અપડેટ કરો.</string>
+    <string name="data_restore_merge">હાલના ડેટામાં ઉમેરો</string>
+    <string name="data_restore_merge_text">જો રેકોર્ડ બંનેમાં હોય, તો છેલ્લે બદલાયેલું વર્ઝન રખાય છે.</string>
+    <string name="data_restore_replace">હાલનો ડેટા બદલો</string>
+    <string name="data_restore_replace_text">ઍપમાં અત્યારે રહેલો બધો ડેટા પહેલાં ડિલીટ થાય છે.</string>
+    <string name="data_restore_done">બૅકઅપ પુનઃસ્થાપિત થયો.</string>
+    <string name="data_restore_links">ફોનના સંપર્ક સાથે હવે ન જોડાયેલા સંપર્કો: %1$d</string>
+    <string name="data_retention_keep">રેકોર્ડ રાખવાનો સમય</string>
+    <string name="data_retention_forever">કાયમ</string>
+    <string name="data_retention_custom">પોતાની દિવસોની સંખ્યા</string>
+    <string name="data_retention_interval">સમયસીમા વીતેલા રેકોર્ડ ડિલીટ કરો</string>
+    <string name="data_interval_daily">દરરોજ</string>
+    <string name="data_interval_weekly">દર અઠવાડિયે</string>
+    <string name="data_interval_biweekly">દર 2 અઠવાડિયે</string>
+    <string name="data_interval_monthly">દર મહિને (30 દિવસ)</string>
+    <string name="data_retention_tasks">સમયસીમા વીતેલાં કાર્યો ડિલીટ કરો</string>
+    <string name="data_retention_count">હમણાં ડિલીટ થનારા રેકોર્ડ: %1$s</string>
+    <string name="data_retention_count_tasks">હમણાં ડિલીટ થનારાં કાર્યો: %1$s</string>
+    <string name="data_retention_notice">ઘણા દેશોમાં કર અને હિસાબી કાયદા મુજબ વ્યવસાયના રેકોર્ડ ઘણાં વર્ષ સુધી રાખવા પડે છે. તેનું પાલન કરવાની જવાબદારી તમારી છે.</string>
+    <string name="data_reminder">બૅકઅપ રિમાઇન્ડર</string>
+    <string name="data_reminder_off">બંધ</string>
+    <string name="data_reminder_text">થોડા સમયથી બૅકઅપ બનાવ્યું નથી. જો આ ડિવાઇસ ખોવાઈ જાય કે બગડે, તો તમારો ડેટા પણ ખોવાઈ જશે.</string>
+    <string name="data_delete_all">બધો ડેટા ડિલીટ કરો</string>
+    <string name="data_delete_all_text">આ ઍપનો બધો ડેટા અને સેટિંગ્સ આ ડિવાઇસમાંથી ડિલીટ થશે. તમે સેવ કરેલી કે મોકલેલી ફાઇલો રહેશે.</string>
+    <string name="data_storage_alert">સ્ટોરેજ લગભગ ભરાઈ ગયું છે: %1$s ખાલી. આ ગતિએ તે જલદી પૂરું થઈ શકે છે. જગ્યા ખાલી કરો, અથવા બૅકઅપ બનાવી જૂના રેકોર્ડ ડિલીટ કરો કે “%2$s” ઘટાડો.</string>
+    <string name="data_storage_settings">સ્ટોરેજ સેટિંગ્સ</string>
+    <string name="data_settings_open">ડેટા સેટિંગ્સ</string>
+    <string name="data_storage_close">બંધ કરો</string>
+    <string name="data_damaged">આ ઍપનો ડેટા બગડી ગયો છે. કંઈ પણ ડિલીટ થયું નથી.</string>
+</resources>

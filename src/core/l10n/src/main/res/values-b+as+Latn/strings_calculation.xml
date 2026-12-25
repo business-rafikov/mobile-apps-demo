@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Xuinyare haran</string>
+    <string name="calculation_error_overflow">Xankhyaato bar daangar</string>
+    <string name="calculation_error_invalid_input">Axuddh tathya</string>
+    <string name="calculation_verify_results">Sarkaari byawahaarar aagate falaafal pareekshaa karak.</string>
+</resources>

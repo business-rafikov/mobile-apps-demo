@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">އަދި އެއްވެސް ރެކޯޑެއް ނެތް</string>
+    <string name="records_empty_body_add">އިތުރުކުރައްވާ ރެކޯޑުތައް މިތާ ފެންނާނެއެވެ.</string>
+    <string name="records_load_failed">ރެކޯޑުތައް ލޯޑެއް ނުކުރެވުނު.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ތަރުތީބު: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ކޮންމެ އެއްޗެއް</string>
+    <string name="records_no_match">ތިޔަބޭފުޅާގެ ހޯދުމާއި ނުވަތަ ފިލްޓަރުތަކާ ގުޅޭ އެއްވެސް ރެކޯޑެއް ނެތް.</string>
+    <string name="records_clear_search_and_filters">ހޯދުމާއި ފިލްޓަރުތައް ފުހެލާ</string>
+    <string name="records_delete_title">މި ރެކޯޑު ފުހެލަންތަ؟</string>
+    <string name="records_delete_body">މީގެ ފޮޓޯތަކާއި، އޯޑިއޯ ކްލިޕްތަކާއި، ލިންކުތަކާއި، ސޭވްނުކުރެވޭ ބަދަލުތައްވެސް ފުހެލެވޭނެއެވެ. މި ކަން އަނބުރާ ނުހެދޭނެއެވެ.</string>
+    <string name="records_delete_photos">ފޮޓޯ: %1$d</string>
+    <string name="records_delete_clips">އޯޑިއޯ ކްލިޕް: %1$d</string>
+    <string name="records_delete_many_title">ޚިޔާރުކުރި ރެކޯޑުތައް ފުހެލަންތަ؟</string>
+    <string name="records_delete_many_body">އެތަކެއްޗަށް ނިސްބަތްވާ ފޮޓޯތަކާއި، އޯޑިއޯ ކްލިޕްތަކާއި، ލިންކުތަކާއި، ސޭވްނުކުރެވޭ ބަދަލުތައްވެސް ފުހެލެވޭނެއެވެ. މި ކަން އަނބުރާ ނުހެދޭނެއެވެ.</string>
+    <string name="records_selected_count">ޚިޔާރުކުރި: %1$d</string>
+    <string name="records_select_all">ހުރިހާ އެއްޗެއް ޚިޔާރުކުރޭ</string>
+    <string name="records_delete_failed">ފުހެލެވުނީކީ ނޫން. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="records_missing">މި ރެކޯޑު މިހާރު ނެތް.</string>
+    <string name="records_item_none">އެއްވެސް ރެކޯޑެއް ނެތް</string>
+    <string name="records_item_choose">ރެކޯޑުތައް ޚިޔާރުކުރޭ</string>
+    <string name="records_filter_more">އިތުރު ފިލްޓަރުތައް</string>
+    <string name="records_filter_form_body">ތިޔަބޭފުޅާ ބޭނުންކުރައްވާ ކޮންމެ ގްރޫޕަކުން މަދުވެގެން އެއް އިޚްތިޔާރަކާ ގުޅޭ ރެކޯޑުތައް ދައްކާނެއެވެ. ބައެއްގެ ތެރޭގައި އޭގެ ކުދި ބައިތައްވެސް ހިމެނެއެވެ.</string>
+    <string name="records_filter_task_types">މަސައްކަތުގެ ވައްތަރުތައް</string>
+    <string name="records_filter_apply">ރެކޯޑުތައް ދައްކާ</string>
+</resources>

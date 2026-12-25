@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Định dạng</string>
+    <string name="export_file_summary">Tóm tắt</string>
+    <string name="export_file_created">Ngày tạo</string>
+    <string name="export_count">Bản ghi: %1$d</string>
+    <string name="export_format_xlsx">Bảng tính (XLSX)</string>
+    <string name="export_format_csv">Bảng đơn giản (CSV)</string>
+    <string name="export_format_txt">Văn bản dễ đọc (TXT)</string>
+    <string name="export_include_photos">Kèm ảnh</string>
+    <string name="export_include_audio">Kèm đoạn âm thanh</string>
+    <string name="export_state_protected">Tệp sẽ được bảo vệ bằng mật khẩu.</string>
+    <string name="export_state_unprotected">Tệp sẽ không được bảo vệ. Bất kỳ ai nhận được tệp đều có thể đọc, kể cả dịch vụ nhắn tin hoặc email.</string>
+    <string name="export_password_label">Mật khẩu</string>
+    <string name="export_password_show">Hiện mật khẩu</string>
+    <string name="export_password_hide">Ẩn mật khẩu</string>
+    <string name="export_password_generate">Tạo mật khẩu</string>
+    <string name="export_password_too_short">Dùng ít nhất %1$d ký tự.</string>
+    <string name="export_password_weak">Mật khẩu yếu</string>
+    <string name="export_password_medium">Mật khẩu trung bình</string>
+    <string name="export_password_strong">Mật khẩu mạnh</string>
+    <string name="export_password_guidance">Hãy gửi mật khẩu qua kênh khác với tệp. Người nhận cần chương trình mở được tệp ZIP mã hóa AES, như 7-Zip, WinRAR hoặc Keka.</string>
+    <string name="export_notice_title">Trước khi xuất</string>
+    <string name="export_notice_body">• Tệp rời khỏi sự bảo vệ của ứng dụng này.\n• Bạn chịu trách nhiệm về người nhận và cách gửi.\n• Dữ liệu cá nhân gửi qua ứng dụng nhắn tin hoặc email có thể thuộc phạm vi luật bảo vệ dữ liệu.</string>
+    <string name="export_notice_hide">Không hiện lại</string>
+    <string name="export_create">Tạo tệp</string>
+    <string name="export_phase_preparing">Đang chuẩn bị…</string>
+    <string name="export_phase_records">Đang ghi các bản ghi…</string>
+    <string name="export_phase_attachments">Đang thêm ảnh và đoạn âm thanh…</string>
+    <string name="export_phase_finishing">Đang hoàn tất…</string>
+    <string name="export_failed">Không thể tạo tệp. Hãy thử lại.</string>
+    <string name="export_storage_full">Không đủ dung lượng. Hãy giải phóng ít nhất %1$s và thử lại.</string>
+    <string name="export_ready">Tệp đã sẵn sàng.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Ṱhoho</string>
+    <string name="domain_fields_description_label">Ṱhaluso</string>
+    <string name="domain_fields_rate_label">Phesenthe</string>
+    <string name="domain_fields_enabled_label">Zwo vulwa</string>
+    <string name="domain_fields_phone_label">Founu</string>
+    <string name="domain_fields_photos_label">Zwifanyiso</string>
+    <string name="domain_fields_voice_notes_label">Notsi dza ipfi</string>
+    <string name="domain_fields_reference_qr_label">QR ya tsumbo</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

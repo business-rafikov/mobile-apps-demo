@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Si nambala ya foni yovomerezeka. Ikonzeni, kapena sankhani dziko lake ndikuchotsa manambala owonjezera.</string>
+    <string name="form_phone_country_choose">Sankhani dziko</string>
+    <string name="form_phone_country_title">Dziko la nambala</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ogwiritsidwa ntchito posachedwa</string>
+    <string name="form_phone_country_all">Mayiko ndi madera onse</string>
+    <string name="form_error_required">Zofunikira</string>
+    <string name="form_error_not_a_number">Lowetsani nambala.</string>
+    <string name="form_error_ambiguous_number">Nambala iyi sikumveka bwino. Gwiritsani %1$s pa madesimali ndipo musaike zolekanitsa za masauzande.</string>
+    <string name="form_error_format">Kalembedwe sikolondola.</string>
+    <string name="form_error_below_min">Iyenera kukhala osachepera %1$s.</string>
+    <string name="form_error_above_max">Isapitirire %1$s.</string>
+    <string name="form_error_phone_characters">Gwiritsani manambala, +, mipata, mizere ndi mabulaketi okha.</string>
+    <string name="form_error_email">Lowetsani adilesi ya imelo ngati dzina@example.com.</string>
+    <string name="form_error_no_currency">Palibe ndalama yokhazikitsidwa. Sankhani imodzi m\'Makonzedwe.</string>
+    <string name="form_error_scan">Kodi iyi singagwiritsidwe ntchito. Iwerengeninso.</string>
+    <string name="form_error_value">Mtengo uwu sungagwiritsidwe ntchito. Ulowetseninso.</string>
+    <string name="form_error_messenger_no_phone">Ntchito iyi siipeza anthu ndi nambala ya foni. Lowetsani dzina la wogwiritsa.</string>
+    <string name="form_error_messenger_username">Dzina la wogwiritsa ili kapena ID si zovomerezeka pa ntchito iyi.</string>
+    <string name="form_error_messenger_link">Ulalo uwu si ulalo wa mbiri ya ntchito iyi.</string>
+    <string name="form_error_messenger_workspace">Lowetsani dzina la workspace kuchokera pa adilesi yake (dzina.slack.com).</string>
+    <string name="form_error_messenger_name">Lowetsani dzina la pulogalamu ya mauthenga (mpaka zilembo 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Lowetsani chilembo chosachepera %d.</item>
+        <item quantity="other">Lowetsani zilembo zosachepera %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Musapitirire chilembo %d.</item>
+        <item quantity="other">Musapitirire zilembo %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Musapitirire desimali %d.</item>
+        <item quantity="other">Musapitirire madesimali %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Sankhani chosankha chosachepera %d.</item>
+        <item quantity="other">Sankhani zosankha zosachepera %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Musasankhe zoposa %d.</item>
+        <item quantity="other">Musasankhe zoposa %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Sizinakhazikitsidwe</string>
+    <string name="form_boolean_yes">Inde</string>
+    <string name="form_boolean_no">Ayi</string>
+    <string name="form_action_clear">Fufutani</string>
+    <string name="form_time_title">Sankhani nthawi</string>
+    <string name="form_currency_title">Ndalama</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nambala ya foni</string>
+    <string name="form_messenger_kind_username">Dzina la wogwiritsa</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Pulogalamu ya mauthenga</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya membala</string>
+    <string name="form_scan_none">Palibe chowerengedwa</string>
+    <string name="form_scan_read">Werengani pa chithunzi</string>
+    <string name="form_scan_read_again">Werenganinso</string>
+    <string name="form_scan_format">Kalembedwe: %1$s</string>
+    <string name="form_photos_label">Zithunzi</string>
+    <string name="form_clips_label">Mawu</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ยังไม่มีงาน</string>
+    <string name="tasks_empty_body">งานที่คุณเพิ่มจะแสดงที่นี่</string>
+    <string name="tasks_no_match">ไม่มีงานที่ตรงกับตัวกรองของคุณ</string>
+    <string name="tasks_new_title">งานใหม่</string>
+    <string name="tasks_show_done">แสดงงานที่เสร็จแล้ว</string>
+    <string name="tasks_description_label">คำอธิบาย</string>
+    <string name="tasks_details_label">รายละเอียด</string>
+    <string name="tasks_severity_label">ระดับความสำคัญ</string>
+    <string name="tasks_severity_standard">ปกติ</string>
+    <string name="tasks_severity_important">สำคัญ</string>
+    <string name="tasks_severity_critical">วิกฤต</string>
+    <string name="tasks_type_task">งาน</string>
+    <string name="tasks_type_issue">ปัญหา</string>
+    <string name="tasks_deadline_label">กำหนดส่ง</string>
+    <string name="tasks_cost_label">ค่าใช้จ่าย</string>
+    <string name="tasks_done_label">เสร็จแล้ว</string>
+    <string name="tasks_assignee_label">ผู้รับผิดชอบ</string>
+    <string name="tasks_assignee_choose">เลือกผู้รับผิดชอบ</string>
+    <string name="tasks_item_choose">เลือกงาน</string>
+</resources>

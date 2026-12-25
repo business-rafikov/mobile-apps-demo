@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nọmba ekwentị ezighi ezi. Dozie ya, ma ọ bụ họrọ obodo ya ma wepụ ọnụọgụ ndị gafere.</string>
+    <string name="form_phone_country_choose">Họrọ obodo</string>
+    <string name="form_phone_country_title">Obodo nọmba ahụ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ejirila n\'oge na-adịbeghị anya</string>
+    <string name="form_phone_country_all">Obodo na mpaghara niile</string>
+    <string name="form_error_required">Achọrọ</string>
+    <string name="form_error_not_a_number">Tinye nọmba.</string>
+    <string name="form_error_ambiguous_number">Nọmba a edoghị anya. Jiri %1$s maka ntụpọ, ma ewela akara nkewa puku.</string>
+    <string name="form_error_format">Usoro ezighi ezi.</string>
+    <string name="form_error_below_min">Ọ ga-abụrịrị opekata mpe %1$s.</string>
+    <string name="form_error_above_max">Ọ ga-abụrịrị kachasị %1$s.</string>
+    <string name="form_error_phone_characters">Jiri naanị ọnụọgụ, +, oghere, akara mkpụmkpụ na mkpachi.</string>
+    <string name="form_error_email">Tinye adreesị email dịka aha@example.com.</string>
+    <string name="form_error_no_currency">Etọbeghị ego ọ bụla. Họrọ otu na Ntọala.</string>
+    <string name="form_error_scan">Enweghị ike iji koodu a. Gụọ ya ọzọ.</string>
+    <string name="form_error_value">Enweghị ike iji uru a. Tinye ya ọzọ.</string>
+    <string name="form_error_messenger_no_phone">Ọrụ a anaghị eji nọmba ekwentị achọ mmadụ. Tinye aha njirimara.</string>
+    <string name="form_error_messenger_username">Aha njirimara ma ọ bụ ID a ezighi ezi maka ọrụ a.</string>
+    <string name="form_error_messenger_link">Njikọ a abụghị njikọ profaịlụ nke ọrụ a.</string>
+    <string name="form_error_messenger_workspace">Tinye aha workspace site n\'adreesị ya (aha.slack.com).</string>
+    <string name="form_error_messenger_name">Tinye aha ngwa ozi (ruo mkpụrụedemede 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Tinye opekata mpe mkpụrụedemede %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Jiri kachasị mkpụrụedemede %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Jiri kachasị ọnụọgụ %d mgbe ntụpọ.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Họrọ opekata mpe nhọrọ %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Họrọ kachasị nhọrọ %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Etọbeghị</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Mba</string>
+    <string name="form_action_clear">Hichapụ</string>
+    <string name="form_time_title">Họrọ oge</string>
+    <string name="form_currency_title">Ego</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nọmba ekwentị</string>
+    <string name="form_messenger_kind_username">Aha njirimara</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Ngwa ozi</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID onye otu</string>
+    <string name="form_scan_none">Agụbeghị ihe ọ bụla</string>
+    <string name="form_scan_read">Gụọ site na foto</string>
+    <string name="form_scan_read_again">Gụọ ọzọ</string>
+    <string name="form_scan_format">Usoro: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Ụda</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">शून्यान भागाकार</string>
+    <string name="calculation_error_overflow">क्रमांक खूब व्हड आसा</string>
+    <string name="calculation_error_invalid_input">अयोग्य म्हायती</string>
+    <string name="calculation_verify_results">अधिकृत वापरा पयलीं निकाल तपासात.</string>
+</resources>

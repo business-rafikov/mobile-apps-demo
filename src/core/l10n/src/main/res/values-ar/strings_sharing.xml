@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">البريد الإلكتروني</string>
+    <string name="sharing_target_more">المزيد…</string>
+    <string name="sharing_target_save">حفظ على الجهاز</string>
+    <string name="sharing_subject">%1$s – تصدير البيانات، %2$s</string>
+    <string name="sharing_body">الملف المرفق: %2$s، السجلات: %1$d</string>
+    <string name="sharing_large_file">هذا الملف كبير (%1$s). ترفض خدمات بريد إلكتروني كثيرة المرفقات التي تزيد على 20 ميغابايت.</string>
+    <string name="sharing_app_missing">تعذر فتح هذا التطبيق. اختر تطبيقًا آخر.</string>
+    <string name="sharing_file_expired">لم يعد الملف متاحًا. أنشئه مرة أخرى.</string>
+    <string name="sharing_saved">تم حفظ الملف</string>
+    <string name="sharing_save_failed">تعذر حفظ الملف. حاول مرة أخرى.</string>
+    <string name="sharing_history_title">الملفات المصدَّرة والمشارَكة</string>
+    <string name="sharing_history_empty">لا توجد ملفات بعد</string>
+    <string name="sharing_history_note">لا توضّح هذه القائمة ما إذا كان الملف قد وصل.</string>
+    <string name="sharing_history_other_app">تطبيق آخر</string>
+    <string name="sharing_history_encrypted">مشفَّر</string>
+</resources>

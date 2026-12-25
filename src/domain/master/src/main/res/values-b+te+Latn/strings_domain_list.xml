@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Kottavi mundu</string>
+    <string name="domain_list_sort_oldest">Paatavi mundu</string>
+    <string name="domain_list_sort_title">Sheershika a–ha</string>
+</resources>

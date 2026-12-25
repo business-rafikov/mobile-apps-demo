@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ka kuli ovisonehua</string>
+    <string name="records_empty_body_add">Ovisonehua o wezelapo vi moleha apa.</string>
+    <string name="records_load_failed">Ovisonehua ka via nenele.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Oku sokolola: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Cosi</string>
+    <string name="records_no_match">Ka kuli ocisonehua ci tava kocisando ale kolo filtro viove.</string>
+    <string name="records_clear_search_and_filters">Sukula ocisando lolo filtro</string>
+    <string name="records_delete_title">Sukula ocisonehua eci?</string>
+    <string name="records_delete_body">Olofoto viaco, olondaka, olonepa kuenda apongoloko ka a lundiwile vi sukuliwa vio. Eci ka ci tiukiswa.</string>
+    <string name="records_delete_photos">Olofoto: %1$d</string>
+    <string name="records_delete_clips">Olondaka: %1$d</string>
+    <string name="records_delete_many_title">Sukula ovisonehua wa nolapo?</string>
+    <string name="records_delete_many_body">Olofoto viavio, olondaka, olonepa kuenda apongoloko ka a lundiwile vi sukuliwa vio. Eci ka ci tiukiswa.</string>
+    <string name="records_selected_count">Wa nolapo: %1$d</string>
+    <string name="records_select_all">Nola viosi</string>
+    <string name="records_delete_failed">Oku sukula ka ku tẽlehele. Eca vali.</string>
+    <string name="records_missing">Ocisonehua eci ka ci kuli vali.</string>
+    <string name="records_item_none">Ka kuli ovisonehua</string>
+    <string name="records_item_choose">Nola ovisonehua</string>
+    <string name="records_filter_more">Olosandiliyo vikuavo</string>
+    <string name="records_filter_form_body">Vi lekisa ovisonehua via likuata lonepa yimosi wa nola vocimunga cimue locimue o talavaya laco. Onepa ya kongela olonepa viaye vitito.</string>
+    <string name="records_filter_task_types">Oloñaña viupange</string>
+    <string name="records_filter_apply">Lekisa ovisonehua</string>
+</resources>

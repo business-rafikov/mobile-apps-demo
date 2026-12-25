@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Kakuena mukanda to</string>
+    <string name="records_empty_body_add">Mikanda iudi ubueja neimueneke muaba eu.</string>
+    <string name="records_load_failed">Mikanda kayakabuluka to.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kulongolola: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Yonso</string>
+    <string name="records_no_match">Kakuena mukanda udi uakaja ne biudi ukeba anyi ma-filtre ebe to.</string>
+    <string name="records_clear_search_and_filters">Umbusha dikeba ne ma-filtre</string>
+    <string name="records_delete_title">Ujimije mukanda eu anyi?</string>
+    <string name="records_delete_body">Bafoto bende, mêyi ende, malamakana ende ne bishintuluka kabiyi bilama nebijimine pabi. Bualu ebu kabuena mua kupingana to.</string>
+    <string name="records_delete_photos">Bafoto: %1$d</string>
+    <string name="records_delete_clips">Mêyi: %1$d</string>
+    <string name="records_delete_many_title">Ujimije mikanda isungula anyi?</string>
+    <string name="records_delete_many_body">Bafoto bayi, mêyi ayi, malamakana ayi ne bishintuluka kabiyi bilama nebijimine pabi. Bualu ebu kabuena mua kupingana to.</string>
+    <string name="records_selected_count">Isungula: %1$d</string>
+    <string name="records_select_all">Sungula yonso</string>
+    <string name="records_delete_failed">Kujimija kakuenzeka to. Teta kabidi.</string>
+    <string name="records_missing">Mukanda eu kawena kabidi to.</string>
+    <string name="records_item_none">Kakuena mikanda to</string>
+    <string name="records_item_choose">Sungula mikanda</string>
+    <string name="records_filter_more">Filtre mikuabu</string>
+    <string name="records_filter_form_body">Udi uleja mikanda idi ipetangana ne tshintu tshimue tshisungula mu tshisumbu tshionso tshiudi wenza natshi mudimu. Tshitupa tshidi ne bitupa biatshi bikese.</string>
+    <string name="records_filter_task_types">Mishindu ya midimu</string>
+    <string name="records_filter_apply">Leja mikanda</string>
+</resources>

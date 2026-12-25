@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Meya walangu durakathana ankayak nowee. Niwaeradi karanna, naethahoth rata thooraa amathara ilakkam iwath karanna.</string>
+    <string name="form_phone_country_choose">Rata thooranna</string>
+    <string name="form_phone_country_title">Ankayee rata</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Maaethadee bhaawitha kala</string>
+    <string name="form_phone_country_all">Siyalu ratawal saha kalaapa</string>
+    <string name="form_error_required">Awashyayi</string>
+    <string name="form_error_not_a_number">Ankayak aethulath karanna.</string>
+    <string name="form_error_ambiguous_number">Mema ankaya paehaedili naetha. Dashama sandahaa %1$s bhaawitha karanna, dahas bedum appaa.</string>
+    <string name="form_error_format">Aakruthiya walangu naetha.</string>
+    <string name="form_error_below_min">Awama washayen %1$s wiya yuthuya.</string>
+    <string name="form_error_above_max">Uparima %1$s wiya yuthuya.</string>
+    <string name="form_error_phone_characters">Ilakkam, +, histhaen, iri saha warahan pamanak bhaawitha karanna.</string>
+    <string name="form_error_email">Name@example.com waeni eemeel lipinayak aethulath karanna.</string>
+    <string name="form_error_no_currency">Mudal eekakayak sakasaa naetha. Saekaseemwala ekak thooranna.</string>
+    <string name="form_error_scan">Mema keethaya bhaawitha kala nohaeka. Eya naewatha kiyawanna.</string>
+    <string name="form_error_value">Mema agaya bhaawitha kala nohaeka. Eya naewatha aethulath karanna.</string>
+    <string name="form_error_messenger_no_phone">Mema seewaawa durakathana ankayen pudgalayan soyannee naetha. Parisheelaka naamaya danna.</string>
+    <string name="form_error_messenger_username">Mema parisheelaka naamaya hoo ID mema seewaawata walangu naetha.</string>
+    <string name="form_error_messenger_link">Mema sabaendiya mema seewaawee paethikada sabaendiyak nowee.</string>
+    <string name="form_error_messenger_workspace">Waedabimee nama ehi lipinayen aethulath karanna (name.slack.com).</string>
+    <string name="form_error_messenger_name">Paniwida seewaawee nama aethulath karanna (uparima akuru 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Awama washayen akuru %d k aethulath karanna.</item>
+        <item quantity="other">Awama washayen akuru %d k aethulath karanna.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Uparima akuru %d k bhaawitha karanna.</item>
+        <item quantity="other">Uparima akuru %d k bhaawitha karanna.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashamayen pasu uparima ilakkam %d k bhaawitha karanna.</item>
+        <item quantity="other">Dashamayen pasu uparima ilakkam %d k bhaawitha karanna.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Awama washayen wikalpa %d k thooranna.</item>
+        <item quantity="other">Awama washayen wikalpa %d k thooranna.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Uparima wikalpa %d k thooranna.</item>
+        <item quantity="other">Uparima wikalpa %d k thooranna.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Sakasaa naetha</string>
+    <string name="form_boolean_yes">Ow</string>
+    <string name="form_boolean_no">Naetha</string>
+    <string name="form_action_clear">His karanna</string>
+    <string name="form_time_title">Weelaawa thooranna</string>
+    <string name="form_currency_title">Mudal eekakaya</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Durakathana ankaya</string>
+    <string name="form_messenger_kind_username">Parisheelaka naamaya</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Paniwida seewaawa</string>
+    <string name="form_messenger_workspace_label">Waedabima</string>
+    <string name="form_messenger_member_id_label">Saamaajika ID</string>
+    <string name="form_scan_none">Thawama kisiwak kiyawaa naetha</string>
+    <string name="form_scan_read">Chhaayaaroopayen kiyawanna</string>
+    <string name="form_scan_read_again">Naewatha kiyawanna</string>
+    <string name="form_scan_format">Aakruthiya: %1$s</string>
+    <string name="form_photos_label">Chhaayaaroopa</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

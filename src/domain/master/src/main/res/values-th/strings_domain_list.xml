@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">ใหม่สุดก่อน</string>
+    <string name="domain_list_sort_oldest">เก่าสุดก่อน</string>
+    <string name="domain_list_sort_title">ชื่อเรื่อง ก–ฮ</string>
+</resources>

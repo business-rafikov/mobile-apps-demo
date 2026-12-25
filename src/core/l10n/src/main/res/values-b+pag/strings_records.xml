@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Anggapo ni so rekord</string>
+    <string name="records_empty_body_add">Saray rekord ya inyakar mo et nanengneng diad.</string>
+    <string name="records_load_failed">Ag-na-load so saray rekord.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ayos: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Anggan antoy</string>
+    <string name="records_no_match">Anggapoy rekord ya mitutunos ed anap odino filter mo.</string>
+    <string name="records_clear_search_and_filters">Pukasen so anap tan filter</string>
+    <string name="records_delete_title">Pukasen so rekord ya ia?</string>
+    <string name="records_delete_body">Napukas met so saray litrato, audio clip, link tan balbaliw to ya agni na-save. Ag-la nabawi iya.</string>
+    <string name="records_delete_photos">Litrato: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Pukasen so saray apili ya rekord?</string>
+    <string name="records_delete_many_body">Napukas met so saray litrato, audio clip, link tan balbaliw da ya agni na-save. Ag-la nabawi iya.</string>
+    <string name="records_selected_count">Apili: %1$d</string>
+    <string name="records_select_all">Pilien amin</string>
+    <string name="records_delete_failed">Ag-napukas. Pasubokan lamet.</string>
+    <string name="records_missing">Anggapo la so rekord ya ia.</string>
+    <string name="records_item_none">Anggapoy rekord</string>
+    <string name="records_item_choose">Mamili na saray rekord</string>
+    <string name="records_filter_more">Arum niran filter</string>
+    <string name="records_filter_form_body">Ipapanengneng iray rekord ya mitunosan ed anggano sakey a pinili ed balang grupo ya uusaren mo. Kaiba ed kategorya iray subkategorya to.</string>
+    <string name="records_filter_task_types">Saray klase na kimey</string>
+    <string name="records_filter_apply">Ipanengneng iray rekord</string>
+</resources>

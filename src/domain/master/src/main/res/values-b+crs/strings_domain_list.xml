@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Pli nouvo dabor</string>
+    <string name="domain_list_sort_oldest">Pli ansyen dabor</string>
+    <string name="domain_list_sort_title">Tit A–Z</string>
+</resources>

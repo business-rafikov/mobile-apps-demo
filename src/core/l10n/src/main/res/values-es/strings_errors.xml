@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">El almacenamiento del dispositivo está lleno. Libere espacio e inténtelo de nuevo.</string>
+    <string name="errors_save_failed">No se pudo guardar. Inténtelo de nuevo.</string>
+    <string name="errors_settings_unreadable">No se pueden leer los ajustes. Inténtelo de nuevo.</string>
+    <string name="errors_settings_reset">Los ajustes estaban dañados y se han restablecido. Revíselos.</string>
+</resources>

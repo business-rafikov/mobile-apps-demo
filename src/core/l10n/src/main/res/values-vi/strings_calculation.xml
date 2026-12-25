@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Chia cho 0</string>
+    <string name="calculation_error_overflow">Số quá lớn</string>
+    <string name="calculation_error_invalid_input">Dữ liệu không hợp lệ</string>
+    <string name="calculation_verify_results">Hãy kiểm tra kết quả trước khi sử dụng chính thức.</string>
+</resources>

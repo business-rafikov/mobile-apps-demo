@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup banayein</string>
+    <string name="data_backup_content">Backup mein aapke tamaam records, photos aur audio clips hote hain, lekin settings nahin.</string>
+    <string name="data_operation_running">Doosra kaam abhi chal raha hai. Uske mukammal hone tak intezaar karein.</string>
+    <string name="data_restore">Backup se wapas layein</string>
+    <string name="data_restore_choose">Backup file muntakhab karein</string>
+    <string name="data_restore_wrong_password">Password ghalat hai</string>
+    <string name="data_restore_not_backup">Yeh file kharab hai ya is app ka backup nahin hai.</string>
+    <string name="data_restore_newer">Yeh backup app ke naye version se bana hai. Pehle app update karein.</string>
+    <string name="data_restore_merge">Maujooda data mein shaamil karein</string>
+    <string name="data_restore_merge_text">Agar koi record dono mein ho to aakhri baar badla gaya version rakha jata hai.</string>
+    <string name="data_restore_replace">Maujooda data ko badal dein</string>
+    <string name="data_restore_replace_text">App mein is waqt maujood tamaam data pehle hataya jata hai.</string>
+    <string name="data_restore_done">Backup bahaal ho gaya.</string>
+    <string name="data_restore_links">Phone ke raabte se ab munsalik na rehne wale raabte: %1$d</string>
+    <string name="data_retention_keep">Record rakhne ki muddat</string>
+    <string name="data_retention_forever">Hamesha</string>
+    <string name="data_retention_custom">Apni marzi ke din</string>
+    <string name="data_retention_interval">Purane record hata dein</string>
+    <string name="data_interval_daily">Rozana</string>
+    <string name="data_interval_weekly">Har hafte</string>
+    <string name="data_interval_biweekly">Har 2 hafte</string>
+    <string name="data_interval_monthly">Har mahine (30 din)</string>
+    <string name="data_retention_tasks">Purane kaam hata dein</string>
+    <string name="data_retention_count">Abhi hataye jaane wale record: %1$s</string>
+    <string name="data_retention_count_tasks">Abhi hataye jaane wale kaam: %1$s</string>
+    <string name="data_retention_notice">Kai mulkon mein tax aur hisab kitab ke qawaneen karobari record kai saal rakhne ka taqaza karte hain. In par amal karna aapki zimmedari hai.</string>
+    <string name="data_reminder">Backup ki yaad dehani</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Kuch arse se backup nahin banaya gaya. Agar yeh device gum ya kharab ho jaye to aapka data bhi gum ho jayega.</string>
+    <string name="data_delete_all">Tamaam data hata dein</string>
+    <string name="data_delete_all_text">Is app ka tamaam data aur settings is device se hata di jayengi. Aapki mehfooz ki hui ya bheji hui files baqi rahengi.</string>
+    <string name="data_storage_alert">Storage taqreeban bhar chuki hai: %1$s khaali. Is raftaar se yeh jald khatm ho sakti hai. Jagah khaali karein, ya backup bana kar purane record hata dein ya “%2$s” kam karein.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Band karein</string>
+    <string name="data_damaged">Is app ka data kharab ho gaya hai. Kuch bhi hataya nahin gaya.</string>
+</resources>

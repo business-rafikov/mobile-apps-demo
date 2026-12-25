@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">U vhala QR</string>
+    <string name="capture_qr_tips_body">QR i vhalwa kha tshishumiswa itshi u bva kha tshifanyiso tshaṋu. U itela mvelelo dzavhuḓi:\n• Dzhiani tshifanyiso tsha QR nthihi fhedzi. Arali tshifanyiso tshi tshi sumbedza QR nnzhi dzo fhambanaho, a hu na i vhalwaho.\n• Dzhenisani QR yoṱhe kha tshifanyiso, hu tshi katelwa na mukanakana wo vhonalaho u i mona.\n• Khwaṱhisedzani uri QR i a vhonala, i na tshedza tsho linganaho, a si ṱhukhu vhukuma nahone yo dzhiwa tshifanyiso u bva phanḓa.\n• Iledzani u penya, u petwa na zwipiḓa zwo kombamaho.\nDziṅwe QR a dzi vhalei: dzo tshinyalaho kana dzo khavhiswaho vhukuma (dzilogo khulwane, mivhala i sa fhambani), tshaka ṱhukhu dzi ngaho Micro QR na QR ya khonani nnzhi, QR dzo kovhekanywaho kha code nnzhi dzo ṱanganaho, na tshaka dziṅwe dza barcode.</string>
+    <string name="capture_barcode_tips_title">U vhala barcode</string>
+    <string name="capture_barcode_tips_body">Barcode i vhalwa kha tshishumiswa itshi u bva kha tshifanyiso tshaṋu. U itela mvelelo dzavhuḓi:\n• Dzhiani tshifanyiso tsha barcode nthihi fhedzi. Arali tshifanyiso tshi tshi sumbedza barcode nnzhi dzo fhambanaho, a hu na i vhalwaho.\n• Dzhenisani barcode yoṱhe kha tshifanyiso, hu tshi katelwa na mikanakana yo vhonalaho kha mafhelo oṱhe mavhili.\n• Farani khamera yo livhaho nahone ni tshi swikela uri mitalo i ḓadze tshipiḓa tshihulwane tsha vhuphara ha tshifanyiso, ni khwaṱhisedze uri i a vhonala.\n• Iledzani u penya na zwipiḓa zwo kombamaho.\nDziṅwe barcode a dzi vhalei: dzo tshinyalaho, dzo tumulwaho kana ṱhukhu vhukuma, barcode dzo ṱanganelanaho, na code dza 2D dzi ngaho QR.</string>
+    <string name="capture_action_save">Vhulungani</string>
+    <string name="capture_saved">Rekhodo yo vhulungwa</string>
+    <string name="capture_save_failed">Rekhodo a yo ngo vhulungea. Lingedzani hafhu.</string>
+    <string name="capture_unsaved_title">U lahla zwe zwa dzheniswa?</string>
+    <string name="capture_unsaved_body">Rekhodo iyi a i athu vhulungwa. Arali na bva zwino, zwe na dzhenisa zwi ḓo xela.</string>
+    <string name="capture_unsaved_discard">Lahlani</string>
+    <string name="capture_unsaved_keep">Bvelani phanḓa na u dzudzanya</string>
+    <string name="capture_draft_resume_text">Ni na rekhodo i sa athu vhulungwa u bva nga %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ni na tshanduko dzi sa athu vhulungwa u bva nga %1$s.</string>
+    <string name="capture_draft_resume">Bvelani phanḓa</string>
+    <string name="capture_draft_discard">I lahleni</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d kha %2$d tshifanyiso</item>
+        <item quantity="other">%1$d kha %2$d zwifanyiso</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Engedzani tshifanyiso tshi %d nga u ṱhukhusa.</item>
+        <item quantity="other">Engedzani zwifanyiso zwi %d nga u ṱhukhusa.</item>
+    </plurals>
+    <string name="capture_photo_take">Dzhiani tshifanyiso</string>
+    <string name="capture_photo_choose">Khethani zwifanyiso</string>
+    <string name="capture_photo_description">Tshifanyiso %1$d</string>
+    <string name="capture_attachment_earlier">Phanḓa</string>
+    <string name="capture_attachment_later">Murahu</string>
+    <string name="capture_attachment_remove">Bvisani</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d kha %2$d tshipiḓa tsha mubvumo</item>
+        <item quantity="other">%1$d kha %2$d zwipiḓa zwa mubvumo</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Engedzani tshipiḓa tsha mubvumo tshi %d nga u ṱhukhusa.</item>
+        <item quantity="other">Engedzani zwipiḓa zwa mubvumo zwi %d nga u ṱhukhusa.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">U swika %1$s nga tshipiḓa</string>
+    <string name="capture_audio_clip">Tshipiḓa %1$d, %2$s</string>
+    <string name="capture_audio_play">Lidzani</string>
+    <string name="capture_audio_stop_playback">Imisani</string>
+    <string name="capture_audio_record">Rekhodani</string>
+    <string name="capture_audio_choose">Khethani faela dza mubvumo</string>
+    <string name="capture_audio_recording">Hu khou rekhodiwa %1$s</string>
+    <string name="capture_audio_stop_recording">Imisani</string>
+    <string name="capture_media_processing">Zwi khou shumiwa…</string>
+    <string name="capture_microphone_title">Maikhirofouni</string>
+    <string name="capture_microphone_explanation">U itela u rekhoda zwipiḓa zwa mubvumo, app iyi i ṱoḓa u swikelela maikhirofouni. I rekhoda fhedzi musi ni tshi khou rekhoda tshipiḓa, nahone i vhulunga zwipiḓa kha tshishumiswa itshi.</string>
+    <string name="capture_microphone_continue">Bvelani phanḓa</string>
+    <string name="capture_microphone_off">U swikelela maikhirofouni ho thithiswa kha app iyi, ngauralo a i koni u rekhoda. Ni nga zwi vula kha dzisethingi dza app, kana na engedza faela dza mubvumo.</string>
+    <string name="capture_microphone_settings">Vulani dzisethingi</string>
+    <string name="capture_scan_take_picture">Dzhiani tshifanyiso</string>
+    <string name="capture_scan_choose_picture">Khethani tshifanyiso</string>
+    <string name="capture_scan_not_found">A hu na code yo wanalaho kha tshifanyiso. Vhonani nyeletshedzo ni lingedze hafhu.</string>
+    <string name="capture_scan_several">Tshifanyiso tshi sumbedza code nnzhi. Dzhiani tshifanyiso tsha code nthihi fhedzi.</string>
+    <string name="capture_scan_unreadable">Tshifanyiso itshi a tshi vhalei.</string>
+    <string name="capture_photo_limit">Rekhodo yo no vha na zwifanyiso zwinzhi zwo tendelwaho.</string>
+    <string name="capture_photo_unreadable">Tshifanyiso itshi a tshi shumiswi.</string>
+    <string name="capture_audio_limit">Rekhodo yo no vha na zwipiḓa zwa mubvumo zwinzhi zwo tendelwaho.</string>
+    <string name="capture_audio_too_long">Tshipiḓa itshi tsha mubvumo tsho lapfa vhukuma.</string>
+    <string name="capture_audio_unreadable">Faela iyi ya mubvumo a i shumiswi.</string>
+    <string name="capture_audio_recording_failed">U rekhoda a ho ngo thoma. Lingedzani hafhu.</string>
+    <string name="capture_audio_playback_failed">Tshipiḓa itshi tsha mubvumo a tshi lidzei.</string>
+</resources>

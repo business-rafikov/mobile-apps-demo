@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilih basa sampeyan</string>
+    <string name="onboarding_continue">Terusna</string>
+    <string name="onboarding_adult_title">Apa umur sampeyan 18 utawa luwih?</string>
+    <string name="onboarding_adult_body">Aplikasi iki mung kanggo wong diwasa. Mangga konfirmasi yen umur sampeyan 18 taun utawa luwih.</string>
+    <string name="onboarding_adult_yes">Iya, umurku 18 utawa luwih</string>
+    <string name="onboarding_adult_no">Ora</string>
+    <string name="onboarding_not_adult_title">Mung kanggo wong diwasa</string>
+    <string name="onboarding_not_adult_body">Sampeyan kudu umur 18 utawa luwih kanggo nggunakake aplikasi iki.</string>
+    <string name="onboarding_close_app">Tutup aplikasi</string>
+    <string name="onboarding_terms_title">Katemtuan lan privasi</string>
+    <string name="onboarding_terms_body">Mangga bukak lan waca saben dokumen ing ngisor iki. Kanthi nutul Tampa, sampeyan sarujuk karo Katemtuan Panganggo lan konfirmasi yen sampeyan wis maca Kabijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Katemtuan anyar</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukum kita wis owah. Mangga bukak lan waca saben dokumen ing ngisor iki, banjur tutul Tampa kanggo terus nggunakake aplikasi.</string>
+    <string name="onboarding_terms_opened">Wis dibukak</string>
+    <string name="onboarding_terms_not_opened">Durung dibukak</string>
+    <string name="onboarding_terms_open_hint">Bukak saben dokumen supaya Tampa bisa dienggo.</string>
+    <string name="onboarding_terms_accept">Tampa</string>
+    <string name="onboarding_encryption_title">Data sampeyan lan enkripsi</string>
+    <string name="onboarding_encryption_body">Sacara gawan, data sampeyan disimpen tanpa enkripsi ing piranti iki. Yen sampeyan pengin enkripsi, uripna sadurunge nglebokake data sensitif: data sing tau disimpen tanpa enkripsi ora bisa dibusak kanthi tuntas saka panyimpenan piranti mengko.</string>
+    <string name="onboarding_encryption_turn_on">Uripna enkripsi</string>
+    <string name="onboarding_encryption_not_now">Ora saiki</string>
+    <string name="onboarding_region_title">Negara lan mata uang</string>
+    <string name="onboarding_region_body">Negara sampeyan nemtokake carane angka, tanggal, lan nomer telpon dituduhake. Mata uang digunakake kanggo kabeh jumlah ing aplikasi.</string>
+    <string name="onboarding_region_country_label">Negara utawa wilayah</string>
+    <string name="onboarding_region_currency_choose">Pilih mata uang</string>
+</resources>

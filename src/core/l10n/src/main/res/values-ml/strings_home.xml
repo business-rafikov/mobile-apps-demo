@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ഇനങ്ങൾ</string>
+    <string name="home_section_tasks">ജോലികൾ</string>
+    <string name="home_section_contacts">കോൺടാക്റ്റുകൾ</string>
+    <string name="home_section_groups">ഗ്രൂപ്പുകൾ</string>
+    <string name="home_section_categories">വിഭാഗങ്ങൾ</string>
+    <string name="home_section_locations">സ്ഥലങ്ങൾ</string>
+    <string name="home_section_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="home_action_new_item">പുതിയ ഇനം</string>
+</resources>

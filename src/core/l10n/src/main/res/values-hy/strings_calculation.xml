@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Բաժանում զրոյի վրա</string>
+    <string name="calculation_error_overflow">Թիվը չափազանց մեծ է</string>
+    <string name="calculation_error_invalid_input">Անվավեր տվյալ</string>
+    <string name="calculation_verify_results">Պաշտոնական օգտագործումից առաջ ստուգեք արդյունքները։</string>
+</resources>

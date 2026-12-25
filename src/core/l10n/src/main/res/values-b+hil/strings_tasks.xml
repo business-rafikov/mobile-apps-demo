@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Wala pa sang hilikuton</string>
+    <string name="tasks_empty_body">Diri makita ang mga hilikuton nga imo ginadugang.</string>
+    <string name="tasks_no_match">Wala sang hilikuton nga nagasanto sa imo filter.</string>
+    <string name="tasks_new_title">Bag-o nga hilikuton</string>
+    <string name="tasks_show_done">Ipakita ang mga tapos na nga hilikuton</string>
+    <string name="tasks_description_label">Deskripsyon</string>
+    <string name="tasks_details_label">Mga detalye</string>
+    <string name="tasks_severity_label">Kabug-aton</string>
+    <string name="tasks_severity_standard">Kinaandan</string>
+    <string name="tasks_severity_important">Importante</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Hilikuton</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Katapusan nga adlaw</string>
+    <string name="tasks_cost_label">Gasto</string>
+    <string name="tasks_done_label">Tapos na</string>
+    <string name="tasks_assignee_label">Gin-assign</string>
+    <string name="tasks_assignee_choose">Magpili sang i-assign</string>
+    <string name="tasks_item_choose">Magpili sang mga hilikuton</string>
+</resources>

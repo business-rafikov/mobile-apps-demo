@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Alaa golle tawo</string>
+    <string name="tasks_empty_body">Golle ɗe ɓeydataa ɗee maa feeñ ɗoo.</string>
+    <string name="tasks_no_match">Alaa golle nannduɗe e ko yiylo-ɗaa ko.</string>
+    <string name="tasks_new_title">Golle kese</string>
+    <string name="tasks_show_done">Hollu golle gasɗe</string>
+    <string name="tasks_description_label">Sifaa</string>
+    <string name="tasks_details_label">Cariiɗe</string>
+    <string name="tasks_severity_label">Tiiɗgol</string>
+    <string name="tasks_severity_standard">Woowaaɗe</string>
+    <string name="tasks_severity_important">Himmuɗe</string>
+    <string name="tasks_severity_critical">Himmuɗe no feewi</string>
+    <string name="tasks_type_task">Golle</string>
+    <string name="tasks_type_issue">Caɗeele</string>
+    <string name="tasks_deadline_label">Sakket yonta</string>
+    <string name="tasks_cost_label">Njoɓdi</string>
+    <string name="tasks_done_label">Gasii</string>
+    <string name="tasks_assignee_label">Gollotooɗo</string>
+    <string name="tasks_assignee_choose">Suɓo gollotooɗo</string>
+    <string name="tasks_item_choose">Suɓo golle</string>
+</resources>

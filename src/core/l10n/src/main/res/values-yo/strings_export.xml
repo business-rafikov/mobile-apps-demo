@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ìlànà</string>
+    <string name="export_file_summary">Àkópọ̀</string>
+    <string name="export_file_created">Ọjọ́ ìṣẹ̀dá</string>
+    <string name="export_count">Àkọsílẹ̀: %1$d</string>
+    <string name="export_format_xlsx">Ìwé ìṣirò (XLSX)</string>
+    <string name="export_format_csv">Tábìlì rírọrùn (CSV)</string>
+    <string name="export_format_txt">Ọ̀rọ̀ tó ṣeé kà (TXT)</string>
+    <string name="export_include_photos">Fi àwọn fọ́tò kún un</string>
+    <string name="export_include_audio">Fi àwọn ohùn kún un</string>
+    <string name="export_state_protected">Ọ̀rọ̀ aṣínà yóò dáàbò bo àwọn fáìlì.</string>
+    <string name="export_state_unprotected">A kò ní dáàbò bo àwọn fáìlì. Ẹnikẹ́ni tó bá rí fáìlì náà lè kà á, títí kan iṣẹ́ ìránṣẹ́ tàbí ímeèlì.</string>
+    <string name="export_password_label">Ọ̀rọ̀ aṣínà</string>
+    <string name="export_password_show">Fi ọ̀rọ̀ aṣínà hàn</string>
+    <string name="export_password_hide">Fi ọ̀rọ̀ aṣínà pamọ́</string>
+    <string name="export_password_generate">Ṣẹ̀dá ọ̀rọ̀ aṣínà</string>
+    <string name="export_password_too_short">Lo ó kéré tán lẹ́tà %1$d.</string>
+    <string name="export_password_weak">Ọ̀rọ̀ aṣínà tí kò lágbára</string>
+    <string name="export_password_medium">Ọ̀rọ̀ aṣínà àárín</string>
+    <string name="export_password_strong">Ọ̀rọ̀ aṣínà tó lágbára</string>
+    <string name="export_password_guidance">Fi ọ̀rọ̀ aṣínà ránṣẹ́ ní ọ̀nà mìíràn tó yàtọ̀ sí ti fáìlì. Olùgbà nílò ètò tó ń ṣí fáìlì ZIP tí a fi AES pa mọ́, bí 7-Zip, WinRAR tàbí Keka.</string>
+    <string name="export_notice_title">Kí o tó gbé jáde</string>
+    <string name="export_notice_body">• Fáìlì náà ń kúrò lábẹ́ ààbò áàpù yìí.\n• Ìwọ ni o ní ojúṣe ẹni tó gbà á àti bí o ṣe fi ránṣẹ́.\n• Dátà ti ara ẹni tí a fi ránṣẹ́ nípasẹ̀ áàpù ìránṣẹ́ tàbí ímeèlì lè wà lábẹ́ òfin ààbò dátà.</string>
+    <string name="export_notice_hide">Má fi hàn mọ́</string>
+    <string name="export_create">Ṣẹ̀dá fáìlì</string>
+    <string name="export_phase_preparing">Ó ń múra sílẹ̀…</string>
+    <string name="export_phase_records">Ó ń kọ àwọn àkọsílẹ̀…</string>
+    <string name="export_phase_attachments">Ó ń fi fọ́tò àti ohùn kún un…</string>
+    <string name="export_phase_finishing">Ó ń parí…</string>
+    <string name="export_failed">A kò lè ṣẹ̀dá fáìlì náà. Tún gbìyànjú.</string>
+    <string name="export_storage_full">Àyè kò tó. Ṣe àyè ó kéré tán %1$s kí o sì tún gbìyànjú.</string>
+    <string name="export_ready">Fáìlì náà ti ṣetán.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

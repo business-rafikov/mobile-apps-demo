@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Duddaafa</string>
+    <string name="home_section_tasks">Taamooma</string>
+    <string name="home_section_contacts">Xagana</string>
+    <string name="home_section_groups">Gurrumooma</string>
+    <string name="home_section_categories">Gurra</string>
+    <string name="home_section_locations">Bagoota</string>
+    <string name="home_section_settings">Ciggiile</string>
+    <string name="home_action_new_item">Qusba duddaafa</string>
+</resources>

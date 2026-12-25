@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Taqpacha</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">App aru</string>
+    <string name="settings_system_default">Sistema ukhamarjama</string>
+    <string name="settings_region">Suyu uñacht\'awi</string>
+    <string name="settings_theme">Uñnaqa</string>
+    <string name="settings_theme_light">Qhana</string>
+    <string name="settings_theme_dark">Ch\'amaka</string>
+    <string name="settings_currency_change">Nayra qillqat qullqinakax pachpa jakhunakakiskiwa, machaq qullqimpikiw uñacht\'ayasi.</string>
+    <string name="settings_icon_style">Icono uñnaqa</string>
+    <string name="settings_icon_multicolored">Walja samini</string>
+    <string name="settings_icon_black_white">Ch\'iyara janq\'u</string>
+    <string name="settings_export_format">Nayraqat formato</string>
+    <string name="settings_export_delimiter">CSV jaljiri</string>
+    <string name="settings_delimiter_region">Suyuparjama</string>
+    <string name="settings_delimiter_comma">Coma (,)</string>
+    <string name="settings_delimiter_semicolon">Punto y coma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Apsuñ aru</string>
+    <string name="settings_same_as_app">App kikpa</string>
+    <string name="settings_export_region">Apsuñ suyu uñacht\'awi</string>
+    <string name="settings_export_machine">Computadoranakataki (ISO)</string>
+    <string name="settings_export_value_keys">Chani codigonakamp chika</string>
+    <string name="settings_export_recipient">Nayraqat email katuqiri</string>
+    <string name="settings_export_subject">Email p\'iqi</string>
+    <string name="settings_export_notice">Janïr apsusax imantat yatiyaw uñacht\'ayaña</string>
+    <string name="settings_search_accents">Thaqhawix acentonak jan uñjkiti</string>
+</resources>

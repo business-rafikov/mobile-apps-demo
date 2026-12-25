@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">لا توجد فئات بعد</string>
+    <string name="categories_empty_body">تظهر هنا الفئات التي تضيفها. يمكن أن تحتوي كل فئة على فئات فرعية.</string>
+    <string name="categories_no_match">لا توجد فئات تطابق بحثك.</string>
+    <string name="categories_new_title">فئة جديدة</string>
+    <string name="categories_name_label">الاسم</string>
+    <string name="categories_parent_label">الفئة الأم</string>
+    <string name="categories_parent_none">لا شيء (المستوى الأعلى)</string>
+    <string name="categories_parent_locked">تحتوي هذه الفئة على فئات فرعية، لذا تبقى في المستوى الأعلى.</string>
+    <string name="categories_unsaved_body">تغييراتك على هذه الفئة غير محفوظة بعد. إذا غادرت الآن، فستضيع.</string>
+    <string name="categories_save_failed">تعذر حفظ الفئة. حاول مرة أخرى.</string>
+    <string name="categories_missing">لم تعد هذه الفئة موجودة.</string>
+    <string name="categories_delete_title">هل تريد حذف هذه الفئة؟</string>
+    <string name="categories_delete_body">ستُحذف فئاتها الفرعية أيضًا. تبقى السجلات، وتفقد هذه الفئات فقط. لا يمكن التراجع عن ذلك.</string>
+    <string name="categories_delete_subcategories">الفئات الفرعية: %1$d</string>
+    <string name="categories_delete_items">السجلات المرتبطة: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">لا توجد فئات</string>
+    <string name="categories_item_choose">اختيار الفئات</string>
+</resources>

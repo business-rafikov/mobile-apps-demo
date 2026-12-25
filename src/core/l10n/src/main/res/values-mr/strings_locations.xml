@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">अजून कोणतेही ठिकाण नाही</string>
+    <string name="locations_no_match">तुमच्या फिल्टरशी जुळणारे ठिकाण नाही.</string>
+    <string name="locations_new_title">नवीन ठिकाण</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक घ्या</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">रेखांश</string>
+    <string name="locations_accuracy">अचूकता</string>
+    <string name="locations_accuracy_meters">अचूकता (m)</string>
+    <string name="locations_measured">मोजण्याची वेळ</string>
+    <string name="locations_coordinates_explanation">ॲप या डिव्हाइसचे स्थान 30 सेकंदांपर्यंत वाचते आणि सर्वांत अचूक निकाल ठेवते.</string>
+    <string name="locations_precise">अचूक</string>
+    <string name="locations_approximate">अंदाजे</string>
+    <string name="locations_failed">स्थान ठरवता आले नाही.</string>
+    <string name="locations_off">या डिव्हाइसवर लोकेशन बंद आहे.</string>
+    <string name="locations_permission_off">ॲप या डिव्हाइसचे लोकेशन वापरू शकत नाही. तुम्ही सेटिंग्जमध्ये परवानगी देऊ शकता.</string>
+    <string name="locations_item_choose">ठिकाणे निवडा</string>
+</resources>

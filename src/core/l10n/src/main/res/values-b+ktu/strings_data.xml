@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Sala sauvegarde</string>
+    <string name="data_backup_content">Sauvegarde kele na ba nsoniki, bifwani mpi ba ndinga na nge yonso, kansi paramètre ve.</string>
+    <string name="data_operation_running">Kisalu ya nkaka kele kusalama nanu. Vingila tii yandi ta mana.</string>
+    <string name="data_restore">Vutula na sauvegarde</string>
+    <string name="data_restore_choose">Sobola fichie ya sauvegarde</string>
+    <string name="data_restore_wrong_password">Mot de passe kele mbote ve</string>
+    <string name="data_restore_not_backup">Fichie yai me beba to yandi kele sauvegarde ya app yai ve.</string>
+    <string name="data_restore_newer">Bo salaka sauvegarde yai na version ya mpa ya app. Yantika na kuyidika app.</string>
+    <string name="data_restore_merge">Yika na bansangu ya kele</string>
+    <string name="data_restore_merge_text">Kana nsoniki kele na zole yonso, bo ta bumba version ya bo me soba na nsuka.</string>
+    <string name="data_restore_replace">Yinga bansangu ya kele</string>
+    <string name="data_restore_replace_text">Bo ta katula ntete bansangu yonso ya kele na app ntangu yai.</string>
+    <string name="data_restore_done">Sauvegarde me vutuka.</string>
+    <string name="data_restore_links">Bantu ya kuzaba ya me kangama diaka ve na bantu ya telefone: %1$d</string>
+    <string name="data_retention_keep">Bumba bansoniki sambu na</string>
+    <string name="data_retention_forever">Kimakulu</string>
+    <string name="data_retention_custom">Ntalu ya bilumbu ya nge zola</string>
+    <string name="data_retention_interval">Kombola bansoniki ya ntangu me luta</string>
+    <string name="data_interval_daily">Konso kilumbu</string>
+    <string name="data_interval_weekly">Konso mposo</string>
+    <string name="data_interval_biweekly">Konso bamposo 2</string>
+    <string name="data_interval_monthly">Konso ngonda (bilumbu 30)</string>
+    <string name="data_retention_tasks">Kombola bisalu ya ntangu me luta</string>
+    <string name="data_retention_count">Bansoniki ya kukombola ntangu yai: %1$s</string>
+    <string name="data_retention_count_tasks">Bisalu ya kukombola ntangu yai: %1$s</string>
+    <string name="data_retention_notice">Na bansi mingi, bansiku ya mpaku ti ya kontabilite ke lomba na kubumba bansoniki ya mumbongo sambu na bamvula mingi. Nge muntu fwete landa yo.</string>
+    <string name="data_reminder">Kiyibutsulu ya sauvegarde</string>
+    <string name="data_reminder_off">Me kangama</string>
+    <string name="data_reminder_text">Ntangu me luta bo me sala sauvegarde ve. Kana aparey yai me vila to me beba, bansangu na nge mpi ta vila.</string>
+    <string name="data_delete_all">Kombola bansangu yonso</string>
+    <string name="data_delete_all_text">Bo ta kombola bansangu yonso ti ba paramètre ya app yai na aparey yai. Ba fichier ya nge me bumba to me tinda ta bikala.</string>
+    <string name="data_storage_alert">Kisika ya kubumba ke fuluka: %1$s me bikala. Kana yandi ke kwenda mutindu yai, yandi lenda mana ntama mingi ve. Katula kisika, to sala sauvegarde mpi kombola bansoniki ya ntama to kufisa “%2$s”.</string>
+    <string name="data_storage_settings">Paramètre ya kisika ya kubumba</string>
+    <string name="data_settings_open">Paramètre ya bansangu</string>
+    <string name="data_storage_close">Kanga</string>
+    <string name="data_damaged">Bansangu ya app yai me beba. Bo me kombola ata kima mosi ve.</string>
+</resources>

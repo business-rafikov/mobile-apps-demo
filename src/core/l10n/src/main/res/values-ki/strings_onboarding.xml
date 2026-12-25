@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Thuura rũthiomi rwaku</string>
+    <string name="onboarding_continue">Thiĩ na mbere</string>
+    <string name="onboarding_adult_title">Ũrĩ na mĩaka 18 kana makĩria?</string>
+    <string name="onboarding_adult_body">App ĩno nĩ ya andũ agima tu. Ndagũthaitha wĩtĩkĩre atĩ ũrĩ na mĩaka 18 kana makĩria.</string>
+    <string name="onboarding_adult_yes">Ĩĩ, ndĩ na mĩaka 18</string>
+    <string name="onboarding_adult_no">Aca</string>
+    <string name="onboarding_not_adult_title">Andũ agima tu</string>
+    <string name="onboarding_not_adult_body">No nginya ũkorwo na mĩaka 18 kana makĩria nĩguo ũhũthĩre app ĩno.</string>
+    <string name="onboarding_close_app">Hinga app</string>
+    <string name="onboarding_terms_title">Mawatho na hitho</string>
+    <string name="onboarding_terms_body">Ndagũthaitha hingũra na ũthome o ibuku rĩrĩa rĩrĩ hau thĩ. Ũngĩhihinyĩria Ĩtĩkĩra, nĩ wetĩkĩra Mawatho ma Ũhũthĩri na ũkoiga atĩ nĩ wathoma Ũrĩa wa Hitho.</string>
+    <string name="onboarding_terms_updated_title">Mawatho macenjie</string>
+    <string name="onboarding_terms_updated_body">Mabuku maitũ ma watho nĩ macenjie. Ndagũthaitha hingũra na ũthome o ibuku rĩrĩa rĩrĩ hau thĩ, thutha ũcio ũhihinyĩrie Ĩtĩkĩra nĩguo ũthiĩ na mbere kũhũthĩra app.</string>
+    <string name="onboarding_terms_opened">Nĩ rĩahingũrwo</string>
+    <string name="onboarding_terms_not_opened">Rĩtarĩ rĩahingũrwo</string>
+    <string name="onboarding_terms_open_hint">Hingũra o ibuku nĩguo Ĩtĩkĩra ĩrute wĩra.</string>
+    <string name="onboarding_terms_accept">Ĩtĩkĩra</string>
+    <string name="onboarding_encryption_title">Data yaku na kũhitha</string>
+    <string name="onboarding_encryption_body">Kũambĩrĩria, data yaku ĩigagwo ĩtahithĩtwo kũrĩ kĩĩndũ gĩkĩ. Ũngĩenda kũhitha, hingũra mbere ya wĩkĩre data ya bata: data ĩrĩa yaigirwo ĩtahithĩtwo o rĩmwe ndĩngĩherio wega kũndũ gwa kũiga kwa kĩĩndũ thutha.</string>
+    <string name="onboarding_encryption_turn_on">Hingũra kũhitha</string>
+    <string name="onboarding_encryption_not_now">Ti rĩu</string>
+    <string name="onboarding_region_title">Bũrũri na mbeeca</string>
+    <string name="onboarding_region_body">Bũrũri waku nĩguo wonanagia ũrĩa namba, matukũ na namba cia thimũ ikuonanio. Mbeeca icio ihũthagĩrwo harĩ mbeeca ciothe thĩinĩ wa app.</string>
+    <string name="onboarding_region_country_label">Bũrũri kana gĩcigo</string>
+    <string name="onboarding_region_currency_choose">Thuura mbeeca</string>
+</resources>

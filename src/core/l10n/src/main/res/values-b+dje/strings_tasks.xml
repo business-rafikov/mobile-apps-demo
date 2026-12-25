@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Goy kulu sinda jina</string>
+    <string name="tasks_empty_body">Goyey kaŋ ni ga tonton ga bangay neewo.</string>
+    <string name="tasks_no_match">Goy kulu mana saba nda ni ceeciyaŋo.</string>
+    <string name="tasks_new_title">Goy taaga</string>
+    <string name="tasks_show_done">Goyey kaŋ ban cabe</string>
+    <string name="tasks_description_label">Feejiyaŋ</string>
+    <string name="tasks_details_label">Baaru fo yaŋ</string>
+    <string name="tasks_severity_label">Tiŋay</string>
+    <string name="tasks_severity_standard">Alaada</string>
+    <string name="tasks_severity_important">A ga waani</string>
+    <string name="tasks_severity_critical">A ga tin gumo</string>
+    <string name="tasks_type_task">Goy</string>
+    <string name="tasks_type_issue">Kayna</string>
+    <string name="tasks_deadline_label">Waati bananta</string>
+    <string name="tasks_cost_label">Nooru</string>
+    <string name="tasks_done_label">A ban</string>
+    <string name="tasks_assignee_label">Goy tee koy</string>
+    <string name="tasks_assignee_choose">Goy tee koy suuban</string>
+    <string name="tasks_item_choose">Goyey suuban</string>
+</resources>

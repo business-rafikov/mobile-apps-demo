@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">మీ భాషను ఎంచుకోండి</string>
+    <string name="onboarding_continue">కొనసాగించండి</string>
+    <string name="onboarding_adult_title">మీ వయస్సు 18 లేదా అంతకంటే ఎక్కువా?</string>
+    <string name="onboarding_adult_body">ఈ యాప్ పెద్దలకు మాత్రమే. దయచేసి మీ వయస్సు 18 సంవత్సరాలు లేదా అంతకంటే ఎక్కువ అని నిర్ధారించండి.</string>
+    <string name="onboarding_adult_yes">అవును, నాకు 18+ ఏళ్లు</string>
+    <string name="onboarding_adult_no">కాదు</string>
+    <string name="onboarding_not_adult_title">పెద్దలకు మాత్రమే</string>
+    <string name="onboarding_not_adult_body">ఈ యాప్‌ను ఉపయోగించడానికి మీ వయస్సు 18 లేదా అంతకంటే ఎక్కువ ఉండాలి.</string>
+    <string name="onboarding_close_app">యాప్ మూసివేయండి</string>
+    <string name="onboarding_terms_title">నిబంధనలు మరియు గోప్యత</string>
+    <string name="onboarding_terms_body">దయచేసి కింద ఉన్న ప్రతి పత్రాన్ని తెరిచి చదవండి. అంగీకరించు నొక్కడం ద్వారా మీరు వినియోగ నిబంధనలకు అంగీకరిస్తున్నారు మరియు గోప్యతా విధానాన్ని చదివినట్లు నిర్ధారిస్తున్నారు.</string>
+    <string name="onboarding_terms_updated_title">నవీకరించిన నిబంధనలు</string>
+    <string name="onboarding_terms_updated_body">మా చట్టపరమైన పత్రాలు మారాయి. దయచేసి కింద ఉన్న ప్రతి పత్రాన్ని తెరిచి చదవండి, ఆపై యాప్‌ను ఉపయోగించడం కొనసాగించడానికి అంగీకరించు నొక్కండి.</string>
+    <string name="onboarding_terms_opened">తెరిచారు</string>
+    <string name="onboarding_terms_not_opened">ఇంకా తెరవలేదు</string>
+    <string name="onboarding_terms_open_hint">అంగీకరించు ఆన్ చేయడానికి ప్రతి పత్రాన్ని తెరవండి.</string>
+    <string name="onboarding_terms_accept">అంగీకరించు</string>
+    <string name="onboarding_encryption_title">మీ డేటా మరియు ఎన్‌క్రిప్షన్</string>
+    <string name="onboarding_encryption_body">డిఫాల్ట్‌గా మీ డేటా ఈ పరికరంలో ఎన్‌క్రిప్షన్ లేకుండా నిల్వ అవుతుంది. మీకు ఎన్‌క్రిప్షన్ కావాలంటే, సున్నితమైన డేటా నమోదు చేసే ముందే దాన్ని ఆన్ చేయండి: ఒకసారి ఎన్‌క్రిప్షన్ లేకుండా నిల్వ అయిన డేటాను తర్వాత పరికర నిల్వ నుండి విశ్వసనీయంగా తుడిచివేయలేము.</string>
+    <string name="onboarding_encryption_turn_on">ఎన్‌క్రిప్షన్ ఆన్ చేయండి</string>
+    <string name="onboarding_encryption_not_now">ఇప్పుడు కాదు</string>
+    <string name="onboarding_region_title">దేశం మరియు కరెన్సీ</string>
+    <string name="onboarding_region_body">సంఖ్యలు, తేదీలు, ఫోన్ నంబర్‌లు ఎలా కనిపించాలో మీ దేశం నిర్ణయిస్తుంది. యాప్‌లోని అన్ని మొత్తాలకు ఈ కరెన్సీ వాడబడుతుంది.</string>
+    <string name="onboarding_region_country_label">దేశం లేదా ప్రాంతం</string>
+    <string name="onboarding_region_currency_choose">కరెన్సీ ఎంచుకోండి</string>
+</resources>

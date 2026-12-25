@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Feno ny fitahirizan\'ny fitaovana. Mamoaha toerana ary andramo indray.</string>
+    <string name="errors_save_failed">Tsy voatahiry. Andramo indray.</string>
+    <string name="errors_settings_unreadable">Tsy azo vakina ny fikirana. Andramo indray.</string>
+    <string name="errors_settings_reset">Simba ny fikirana ka naverina amin\'ny laoniny. Jereo izy ireo.</string>
+</resources>

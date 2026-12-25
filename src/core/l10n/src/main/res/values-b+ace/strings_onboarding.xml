@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Piléh bahsa droeneuh</string>
+    <string name="onboarding_continue">Lanjut</string>
+    <string name="onboarding_adult_title">Peu umu droeneuh 18 thôn atawa leubèh?</string>
+    <string name="onboarding_adult_body">Aplikasi nyoe keu ureueng rayek mantong. Neupasti umu droeneuh 18 thôn atawa leubèh.</string>
+    <string name="onboarding_adult_yes">Nyo, umu lôn 18 atawa leubèh</string>
+    <string name="onboarding_adult_no">Kon</string>
+    <string name="onboarding_not_adult_title">Keu ureueng rayek mantong</string>
+    <string name="onboarding_not_adult_body">Umu droeneuh beu 18 thôn atawa leubèh keu ngui aplikasi nyoe.</string>
+    <string name="onboarding_close_app">Tôp aplikasi</string>
+    <string name="onboarding_terms_title">Ketentuan ngon privasi</string>
+    <string name="onboarding_terms_body">Neubuka ngon beuet tiep dokumen di yup. Ngon teukan Teurima, droeneuh setuju ngon Ketentuan Ngui ngon ngaku ka neubeuet Kebijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Ketentuan barô</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukôm kamoe ka meugantoe. Neubuka ngon beuet tiep dokumen di yup, lheuh nyan teukan Teurima keu teureuh ngui aplikasi.</string>
+    <string name="onboarding_terms_opened">Ka geubuka</string>
+    <string name="onboarding_terms_not_opened">Goh lom geubuka</string>
+    <string name="onboarding_terms_open_hint">Buka tiep dokumen mangat Teurima jeuet geuteukan.</string>
+    <string name="onboarding_terms_accept">Teurima</string>
+    <string name="onboarding_encryption_title">Data droeneuh ngon enkripsi</string>
+    <string name="onboarding_encryption_body">Secara bawaan, data droeneuh geusimpan h\'an teuenkripsi bak peurangkat nyoe. Meunyoe droeneuh meuh\'eut enkripsi, peuudép sigohlom peutamong data sensitif: data nyang ka goh nyoe geusimpan h\'an teuenkripsi h\'an jeuet geusampôh ngon pasti nibak peunyimpanan peurangkat óh lheuh.</string>
+    <string name="onboarding_encryption_turn_on">Peuudép enkripsi</string>
+    <string name="onboarding_encryption_not_now">Kon jinoe</string>
+    <string name="onboarding_region_title">Nanggroe ngon mata péng</string>
+    <string name="onboarding_region_body">Nanggroe droeneuh meunentee pakriban angka, uroe buleuen, ngon numbô telepon geupeuleumah. Mata péng geupakek keu mandum jumlah lam aplikasi.</string>
+    <string name="onboarding_region_country_label">Nanggroe atawa wilayah</string>
+    <string name="onboarding_region_currency_choose">Piléh mata péng</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Take</string>
+    <string name="domain_fields_description_label">Bayani</string>
+    <string name="domain_fields_rate_label">Kashi</string>
+    <string name="domain_fields_enabled_label">An kunna</string>
+    <string name="domain_fields_phone_label">Waya</string>
+    <string name="domain_fields_photos_label">Hotuna</string>
+    <string name="domain_fields_voice_notes_label">Saƙonnin murya</string>
+    <string name="domain_fields_reference_qr_label">QR na nuni</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Pinakabago muna</string>
+    <string name="domain_list_sort_oldest">Pinakagurang muna</string>
+    <string name="domain_list_sort_title">Titulo A–Z</string>
+</resources>

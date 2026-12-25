@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pangapag ed zero</string>
+    <string name="calculation_error_overflow">Sobra a baleg so numero</string>
+    <string name="calculation_error_invalid_input">Aliwan duga so inkurit</string>
+    <string name="calculation_verify_results">Tsiken so resulta antis ya usaren ed opisyal.</string>
+</resources>

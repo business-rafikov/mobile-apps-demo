@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Khoom</string>
+    <string name="home_section_tasks">Hauj lwm</string>
+    <string name="home_section_contacts">Cov neeg sib cuag</string>
+    <string name="home_section_groups">Pab pawg</string>
+    <string name="home_section_categories">Pawg</string>
+    <string name="home_section_locations">Qhov chaw</string>
+    <string name="home_section_settings">Chaw teeb tsa</string>
+    <string name="home_action_new_item">Khoom tshiab</string>
+</resources>

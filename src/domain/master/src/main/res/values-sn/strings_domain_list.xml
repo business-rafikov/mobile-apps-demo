@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Zvitsva kutanga</string>
+    <string name="domain_list_sort_oldest">Zvekare kutanga</string>
+    <string name="domain_list_sort_title">Musoro A–Z</string>
+</resources>

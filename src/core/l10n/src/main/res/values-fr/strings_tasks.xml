@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Aucune tâche</string>
+    <string name="tasks_empty_body">Les tâches que vous ajoutez apparaissent ici.</string>
+    <string name="tasks_no_match">Aucune tâche ne correspond à votre filtre.</string>
+    <string name="tasks_new_title">Nouvelle tâche</string>
+    <string name="tasks_show_done">Afficher les tâches terminées</string>
+    <string name="tasks_description_label">Description</string>
+    <string name="tasks_details_label">Détails</string>
+    <string name="tasks_severity_label">Gravité</string>
+    <string name="tasks_severity_standard">Normale</string>
+    <string name="tasks_severity_important">Importante</string>
+    <string name="tasks_severity_critical">Critique</string>
+    <string name="tasks_type_task">Tâche</string>
+    <string name="tasks_type_issue">Problème</string>
+    <string name="tasks_deadline_label">Échéance</string>
+    <string name="tasks_cost_label">Coût</string>
+    <string name="tasks_done_label">Terminée</string>
+    <string name="tasks_assignee_label">Responsable</string>
+    <string name="tasks_assignee_choose">Choisir le responsable</string>
+    <string name="tasks_item_choose">Choisir des tâches</string>
+</resources>

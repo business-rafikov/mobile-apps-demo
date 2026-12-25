@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Tseem tsis tau muaj hauj lwm</string>
+    <string name="tasks_empty_body">Cov hauj lwm koj ntxiv yuav tshwm ntawm no.</string>
+    <string name="tasks_no_match">Tsis muaj hauj lwm phim koj qhov lim.</string>
+    <string name="tasks_new_title">Hauj lwm tshiab</string>
+    <string name="tasks_show_done">Qhia cov hauj lwm ua tiav</string>
+    <string name="tasks_description_label">Kev piav qhia</string>
+    <string name="tasks_details_label">Ntsiab lus ntxaws</string>
+    <string name="tasks_severity_label">Qhov tseem ceeb</string>
+    <string name="tasks_severity_standard">Ib txwm</string>
+    <string name="tasks_severity_important">Tseem ceeb</string>
+    <string name="tasks_severity_critical">Ceev heev</string>
+    <string name="tasks_type_task">Hauj lwm</string>
+    <string name="tasks_type_issue">Teeb meem</string>
+    <string name="tasks_deadline_label">Hnub kawg</string>
+    <string name="tasks_cost_label">Nqi</string>
+    <string name="tasks_done_label">Ua tiav</string>
+    <string name="tasks_assignee_label">Tus lav</string>
+    <string name="tasks_assignee_choose">Xaiv tus lav</string>
+    <string name="tasks_item_choose">Xaiv hauj lwm</string>
+</resources>

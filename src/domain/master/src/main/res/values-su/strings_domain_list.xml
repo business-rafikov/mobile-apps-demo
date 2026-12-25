@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Panganyarna heula</string>
+    <string name="domain_list_sort_oldest">Pangkolotna heula</string>
+    <string name="domain_list_sort_title">Judul A–Z</string>
+</resources>

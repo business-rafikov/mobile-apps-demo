@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Tewali mirimu</string>
+    <string name="tasks_empty_body">Emirimu gy\'oyongeddeko gijja kulabikira wano.</string>
+    <string name="tasks_no_match">Tewali mulimu gukwatagana n\'ekisengejja kyo.</string>
+    <string name="tasks_new_title">Omulimu omupya</string>
+    <string name="tasks_show_done">Laga emirimu egiwedde</string>
+    <string name="tasks_description_label">Ennyinnyonnyola</string>
+    <string name="tasks_details_label">Ebisingawo</string>
+    <string name="tasks_severity_label">Obukulu</string>
+    <string name="tasks_severity_standard">Gwa bulijjo</string>
+    <string name="tasks_severity_important">Mukulu</string>
+    <string name="tasks_severity_critical">Mukulu nnyo</string>
+    <string name="tasks_type_task">Omulimu</string>
+    <string name="tasks_type_issue">Ekizibu</string>
+    <string name="tasks_deadline_label">Nsalesale</string>
+    <string name="tasks_cost_label">Ssente</string>
+    <string name="tasks_done_label">Guwedde</string>
+    <string name="tasks_assignee_label">Avunaanyizibwa</string>
+    <string name="tasks_assignee_choose">Londa avunaanyizibwa</string>
+    <string name="tasks_item_choose">Londa emirimu</string>
+</resources>

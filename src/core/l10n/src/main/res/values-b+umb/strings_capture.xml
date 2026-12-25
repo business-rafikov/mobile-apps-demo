@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Okutanga QR</string>
+    <string name="capture_qr_tips_body">QR yitangiwa vocikuata eci kufoto yove. Oco ulimbe ciwa:\n• Kuata foto ya QR yimosi lika. Nda foto yi kuete olo QR vialua vi litepa, ka kuli yimosi yitangiwa.\n• Nyiha QR yosi vofoto, kumue lonjamba yi kuete ocikete coku yi nyunguluka.\n• Lavulula okuti QR yi lekisa ciwa, yi kuete ocikete cikuãla, ka yi tito calua, kuenda ya kuatiwa kovaso.\n• Yuvula ocikete cityuluka, olonjeleka kuenda ovitumba vio pongoloka.\nOlo QR vimue ka vitangiwa: evi vi nyõleha ale evi vi lingiwa ciwa calua (logo yinene, olo cor vi litepa kalua), ovituwa vitito ndeci Micro QR kuenda QR yi kuete ovipuka vikuãla, olo QR vi tepuluiwa volonepa vialua vi liyi, kuenda olo barcode vikuavo.</string>
+    <string name="capture_barcode_tips_title">Okutanga barcode</string>
+    <string name="capture_barcode_tips_body">Barcode yitangiwa vocikuata eci kufoto yove. Oco ulimbe ciwa:\n• Kuata foto ya barcode yimosi lika. Nda foto yi kuete olo barcode vialua vi litepa, ka kuli yimosi yitangiwa.\n• Nyiha barcode yosi vofoto, kumue lovitumba vi kuete ocikete kosonde vivali.\n• Kuata câmara ciwa kuenda u yi sukilisa oco olo linha vi yuluisa ocitumba cinene coku tandavala kua foto, kuenda vi lekisa ciwa.\n• Yuvula ocikete cityuluka kuenda ovitumba vio pongoloka.\nOlo barcode vimue ka vitangiwa: evi vi nyõleha, vi tetiwa ale vitito calua, olo barcode vi kuete vikuavo kilu, kuenda olo código 2D ndeci QR.</string>
+    <string name="capture_action_save">Lunda</string>
+    <string name="capture_saved">Ocisonehua ca lundiwa</string>
+    <string name="capture_save_failed">Ocisonehua ka ca lundiwile. Eca vali.</string>
+    <string name="capture_unsaved_title">Ecela ovina wa nyiha?</string>
+    <string name="capture_unsaved_body">Ocisonehua eci ka casikile oku lundiwa. Nda wa tunda cilo, ovina wa nyiha vi vonguka.</string>
+    <string name="capture_unsaved_discard">Ecela</string>
+    <string name="capture_unsaved_keep">Amamako oku linga</string>
+    <string name="capture_draft_resume_text">O kuete ocisonehua ka ca lundiwile tunde %1$s.</string>
+    <string name="capture_draft_resume_changes_text">O kuete apongoloko ka a lundiwile tunde %1$s.</string>
+    <string name="capture_draft_resume">Amamako</string>
+    <string name="capture_draft_discard">Ci ecele</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Foto %1$d ku %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Yokiya olofoto %d ndaño.</item>
+    </plurals>
+    <string name="capture_photo_take">Kuata foto</string>
+    <string name="capture_photo_choose">Nola olofoto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Kovaso</string>
+    <string name="capture_attachment_later">Konyima</string>
+    <string name="capture_attachment_remove">Tundisa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Ondaka %1$d ku %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Yokiya olondaka %d ndaño.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Toke %1$s kondaka yimosi-yimosi</string>
+    <string name="capture_audio_clip">Ondaka %1$d, %2$s</string>
+    <string name="capture_audio_play">Yevisa</string>
+    <string name="capture_audio_stop_playback">Kekamisa</string>
+    <string name="capture_audio_record">Kuata ondaka</string>
+    <string name="capture_audio_choose">Nola olondaka</string>
+    <string name="capture_audio_recording">Ci kuata %1$s</string>
+    <string name="capture_audio_stop_recording">Kekamisa</string>
+    <string name="capture_media_processing">Ci lingiwa…</string>
+    <string name="capture_microphone_title">Microfone</string>
+    <string name="capture_microphone_explanation">Oco ku kuatiwe olondaka, aplicação eyi yi sukila microfone. Yi kuata lika eci o kuata ondaka, kuenda yi lunda olondaka vocikuata eci.</string>
+    <string name="capture_microphone_continue">Amamako</string>
+    <string name="capture_microphone_off">Microfone ya fetikiwa kaplicação eyi, ndaño ka yi pondola oku kuata. O pondola oku yi yulula kolo definição via aplicação, ale u yokiya olo ficheiro viondaka.</string>
+    <string name="capture_microphone_settings">Yulula olo definição</string>
+    <string name="capture_scan_take_picture">Kuata foto</string>
+    <string name="capture_scan_choose_picture">Nola foto</string>
+    <string name="capture_scan_not_found">Ka ku sangiwile código vofoto. Tala olonumbi kuenda eca vali.</string>
+    <string name="capture_scan_several">Foto yi kuete olo código vialua. Kuata foto ya código yimosi lika.</string>
+    <string name="capture_scan_unreadable">Foto eyi ka yi tangiwa.</string>
+    <string name="capture_photo_limit">Ocisonehua ci kuete ale olofoto viosi vi tavisiwa.</string>
+    <string name="capture_photo_unreadable">Foto eyi ka yi pondola oku talamiwa.</string>
+    <string name="capture_audio_limit">Ocisonehua ci kuete ale olondaka viosi vi tavisiwa.</string>
+    <string name="capture_audio_too_long">Ondaka eyi ya leha calua.</string>
+    <string name="capture_audio_unreadable">Ficheiro eci condaka ka ci pondola oku talamiwa.</string>
+    <string name="capture_audio_recording_failed">Oku kuata ondaka ka ku fetikile. Eca vali.</string>
+    <string name="capture_audio_playback_failed">Ondaka eyi ka yi pondola oku yevisiwa.</string>
+</resources>

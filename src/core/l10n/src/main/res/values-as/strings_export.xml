@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ফৰ্মেট</string>
+    <string name="export_file_summary">সাৰাংশ</string>
+    <string name="export_file_created">সৃষ্টিৰ সময়</string>
+    <string name="export_count">ৰেকৰ্ড: %1$d</string>
+    <string name="export_format_xlsx">স্প্ৰেডশ্বীট (XLSX)</string>
+    <string name="export_format_csv">সাধাৰণ তালিকা (CSV)</string>
+    <string name="export_format_txt">পঢ়িব পৰা পাঠ (TXT)</string>
+    <string name="export_include_photos">ফটো অন্তৰ্ভুক্ত কৰক</string>
+    <string name="export_include_audio">অডিঅ\' ক্লিপ অন্তৰ্ভুক্ত কৰক</string>
+    <string name="export_state_protected">ফাইলবোৰ পাছৱৰ্ডেৰে সুৰক্ষিত হ\'ব।</string>
+    <string name="export_state_unprotected">ফাইলবোৰ সুৰক্ষিত নহ\'ব। যিয়ে ফাইলটো পায় সিয়েই পঢ়িব পাৰে, বাৰ্তা বা ইমেইল সেৱাইও।</string>
+    <string name="export_password_label">পাছৱৰ্ড</string>
+    <string name="export_password_show">পাছৱৰ্ড দেখুৱাওক</string>
+    <string name="export_password_hide">পাছৱৰ্ড লুকুৱাওক</string>
+    <string name="export_password_generate">পাছৱৰ্ড সৃষ্টি কৰক</string>
+    <string name="export_password_too_short">অন্ততঃ %1$dটা আখৰ ব্যৱহাৰ কৰক।</string>
+    <string name="export_password_weak">দুৰ্বল পাছৱৰ্ড</string>
+    <string name="export_password_medium">মধ্যম পাছৱৰ্ড</string>
+    <string name="export_password_strong">শক্তিশালী পাছৱৰ্ড</string>
+    <string name="export_password_guidance">পাছৱৰ্ডটো ফাইলতকৈ বেলেগ মাধ্যমেৰে পঠাওক। প্ৰাপকক AES-এনক্ৰিপ্ট কৰা ZIP ফাইল খোলা প্ৰগ্ৰাম লাগিব, যেনে 7-Zip, WinRAR বা Keka।</string>
+    <string name="export_notice_title">ৰপ্তানিৰ আগতে</string>
+    <string name="export_notice_body">• ফাইলটো এই এপৰ সুৰক্ষাৰ বাহিৰলৈ যায়।\n• কোনে পায় আৰু কেনেকৈ পঠায়, তাৰ দায়িত্ব আপোনাৰ।\n• মেছেঞ্জাৰ বা ইমেইলেৰে পঠোৱা ব্যক্তিগত তথ্য তথ্য সুৰক্ষা আইনৰ অধীন হ\'ব পাৰে।</string>
+    <string name="export_notice_hide">পুনৰ নেদেখুৱাব</string>
+    <string name="export_create">ফাইল সৃষ্টি কৰক</string>
+    <string name="export_phase_preparing">প্ৰস্তুত হৈ আছে…</string>
+    <string name="export_phase_records">ৰেকৰ্ড লিখি আছে…</string>
+    <string name="export_phase_attachments">ফটো আৰু অডিঅ\' ক্লিপ যোগ কৰি আছে…</string>
+    <string name="export_phase_finishing">শেষ কৰি আছে…</string>
+    <string name="export_failed">ফাইল সৃষ্টি কৰিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="export_storage_full">যথেষ্ট ঠাই নাই। অন্ততঃ %1$s খালী কৰি পুনৰ চেষ্টা কৰক।</string>
+    <string name="export_ready">ফাইল সাজু।</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

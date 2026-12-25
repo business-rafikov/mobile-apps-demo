@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Binduwen bedeema</string>
+    <string name="calculation_error_overflow">Ankaya ithaa wishaalayi</string>
+    <string name="calculation_error_invalid_input">Walangu nowana aadaanaya</string>
+    <string name="calculation_verify_results">Nila bhaawithayata pera prathipala thahawuru karaganna.</string>
+</resources>

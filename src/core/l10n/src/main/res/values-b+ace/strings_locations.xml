@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Goh lom na lokasi</string>
+    <string name="locations_no_match">Hana lokasi nyang paih ngon filter droeneuh.</string>
+    <string name="locations_new_title">Lokasi barô</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Cok koordinat</string>
+    <string name="locations_latitude">Lintang</string>
+    <string name="locations_longitude">Bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Watèe ukô</string>
+    <string name="locations_coordinates_explanation">Aplikasi jibaca lokasi alat nyoe sampoe 30 deutik dan jikeubah hasé nyang paléng akurat.</string>
+    <string name="locations_precise">Teupat</string>
+    <string name="locations_approximate">Kira-kira</string>
+    <string name="locations_failed">Lokasi hanjeuet jiteuntèe.</string>
+    <string name="locations_off">Lokasi mate bak alat nyoe.</string>
+    <string name="locations_permission_off">Aplikasi hanjeuet jingui lokasi alat nyoe. Droeneuh jeuet neuizin lam peungaturan.</string>
+    <string name="locations_item_choose">Pilèh lokasi</string>
+</resources>

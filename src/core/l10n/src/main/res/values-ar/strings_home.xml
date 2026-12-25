@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">العناصر</string>
+    <string name="home_section_tasks">المهام</string>
+    <string name="home_section_contacts">جهات الاتصال</string>
+    <string name="home_section_groups">المجموعات</string>
+    <string name="home_section_categories">الفئات</string>
+    <string name="home_section_locations">المواقع</string>
+    <string name="home_section_settings">الإعدادات</string>
+    <string name="home_action_new_item">عنصر جديد</string>
+</resources>

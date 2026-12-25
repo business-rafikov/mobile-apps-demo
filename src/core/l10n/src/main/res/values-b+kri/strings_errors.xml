@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Di fon in spes dɔn ful. Mek smɔl ples ɛn tray bak.</string>
+    <string name="errors_save_failed">I nɔ ebul sev. Tray bak.</string>
+    <string name="errors_settings_unreadable">Di sɛtin dɛn nɔ ebul rid. Tray bak.</string>
+    <string name="errors_settings_reset">Di sɛtin dɛn bin pwɛl ɛn dɛn dɔn riset dɛn. Chɛk dɛn.</string>
+</resources>

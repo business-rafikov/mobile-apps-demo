@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Amagul benn liggéey</string>
+    <string name="tasks_empty_body">Liggéey yi nga yokk dinañu feeñ fii.</string>
+    <string name="tasks_no_match">Amul liggéey bu dëppoo ak sa segg.</string>
+    <string name="tasks_new_title">Liggéey bu bees</string>
+    <string name="tasks_show_done">Wone liggéey yi jeex</string>
+    <string name="tasks_description_label">Faramfàcce</string>
+    <string name="tasks_details_label">Leeral yi</string>
+    <string name="tasks_severity_label">Solo</string>
+    <string name="tasks_severity_standard">Bu yàgg a am</string>
+    <string name="tasks_severity_important">Am na solo</string>
+    <string name="tasks_severity_critical">Am na solo lool</string>
+    <string name="tasks_type_task">Liggéey</string>
+    <string name="tasks_type_issue">Jafe-jafe</string>
+    <string name="tasks_deadline_label">Àpp</string>
+    <string name="tasks_cost_label">Njëg</string>
+    <string name="tasks_done_label">Jeex na</string>
+    <string name="tasks_assignee_label">Ki ko wara def</string>
+    <string name="tasks_assignee_choose">Tànn ki ko wara def</string>
+    <string name="tasks_item_choose">Tànn liggéey yi</string>
+</resources>

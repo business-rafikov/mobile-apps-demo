@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Cogoya</string>
+    <string name="export_file_summary">Surunyali</string>
+    <string name="export_file_created">Dilandon</string>
+    <string name="export_count">Sɛbɛnw: %1$d</string>
+    <string name="export_format_xlsx">Jatebɔ sɛbɛn (XLSX)</string>
+    <string name="export_format_csv">Tabulo nɔgɔman (CSV)</string>
+    <string name="export_format_txt">Sɛbɛn kalanta (TXT)</string>
+    <string name="export_include_photos">Jaw fara a kan</string>
+    <string name="export_include_audio">Kumakanw fara a kan</string>
+    <string name="export_state_protected">Filiw bɛna tanga ni gundo daɲɛ ye.</string>
+    <string name="export_state_unprotected">Filiw tɛna tanga. Mɔgɔ o mɔgɔ ye fili sɔrɔ, o bɛ se k\'a kalan, hali cikan walima imɛli baarakɛlaw.</string>
+    <string name="export_password_label">Gundo daɲɛ</string>
+    <string name="export_password_show">Gundo daɲɛ jira</string>
+    <string name="export_password_hide">Gundo daɲɛ dogo</string>
+    <string name="export_password_generate">Gundo daɲɛ dilan</string>
+    <string name="export_password_too_short">Baara kɛ ni sɛbɛnden %1$d ye walima ka tɛmɛ.</string>
+    <string name="export_password_weak">Gundo daɲɛ barikantan</string>
+    <string name="export_password_medium">Gundo daɲɛ cɛmancɛ</string>
+    <string name="export_password_strong">Gundo daɲɛ barikama</string>
+    <string name="export_password_guidance">Gundo daɲɛ ci ni sira wɛrɛ ye, fili ta tɛ. Minɛbaga mago bɛ porogaramu la min bɛ ZIP filiw da wuli minnu datugura ni AES ye, i n\'a fɔ 7-Zip, WinRAR walima Keka.</string>
+    <string name="export_notice_title">Sani i k\'a labɔ</string>
+    <string name="export_notice_body">• Fili bɛ bɔ nin porogaramu tangali kɔnɔ.\n• E de jaabilen don a minɛbaga la ani i b\'a ci cogo min na.\n• Mɔgɔ kunnafoni minnu ci ra ni cikan walima imɛli ye, kunnafoni tangali sariya bɛ se ka o minɛ.</string>
+    <string name="export_notice_hide">Kana a jira tuguni</string>
+    <string name="export_create">Fili dilan</string>
+    <string name="export_phase_preparing">A bɛ ka labɛn…</string>
+    <string name="export_phase_records">A bɛ ka sɛbɛnw sɛbɛn…</string>
+    <string name="export_phase_attachments">A bɛ ka jaw ni kumakanw fara a kan…</string>
+    <string name="export_phase_finishing">A bɛ ka laban…</string>
+    <string name="export_failed">Fili ma se ka dilan. A lajɛ tugun.</string>
+    <string name="export_storage_full">Yɔrɔ man ca. %1$s lankolon walima ka tɛmɛ ka a lajɛ tugun.</string>
+    <string name="export_ready">Fili labɛnna.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Emuva</string>
+    <string name="common_busy">Kuyasetjenzwa…</string>
+    <string name="common_busy_still_working">Kusasetjenzwa. Lokhu kungathatha isikhathi.</string>
+    <string name="common_action_ok">Kulungile</string>
+    <string name="common_action_cancel">Khansela</string>
+    <string name="common_search_label">Funa</string>
+    <string name="common_search_nothing_found">Akukho okutholakeleko</string>
+    <string name="common_action_retry">Linga godu</string>
+    <string name="common_action_home">Ekhaya</string>
+    <string name="common_action_filter">Hlunga</string>
+    <string name="common_action_add_new">Faka okutja</string>
+    <string name="common_action_delete">Susa</string>
+    <string name="common_action_done">Kuphelile</string>
+    <string name="common_action_export">Khupha</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Iyakhansela…</string>
+    <string name="common_progress_cancel_title">Kujanyiswe nje?</string>
+    <string name="common_progress_cancel_body">Okwenziweko bekube nje kuzokulahlwa.</string>
+    <string name="common_progress_cancel_confirm">Jamisa</string>
+    <string name="common_progress_cancel_keep">Ragela phambili</string>
+</resources>

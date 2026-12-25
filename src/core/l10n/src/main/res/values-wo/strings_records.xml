@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Amagul benn bind</string>
+    <string name="records_empty_body_add">Bind yi nga yokk dinañu feeñ fii.</string>
+    <string name="records_load_failed">Manuñu yebu bind yi.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Toftaley: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Lépp</string>
+    <string name="records_no_match">Amul benn bind bu dëppoo ak sa seet walla sa segg yi.</string>
+    <string name="records_clear_search_and_filters">Far seet ak segg yi</string>
+    <string name="records_delete_title">Far bind bii?</string>
+    <string name="records_delete_body">Ay nataalam, ay baatam, ay lëkkalekaayam ak coppite yu ñu dencul dinañu leen far itam. Loolu manuñu ko dellu ginnaaw.</string>
+    <string name="records_delete_photos">Nataal: %1$d</string>
+    <string name="records_delete_clips">Baat: %1$d</string>
+    <string name="records_delete_many_title">Far bind yi nga tànn?</string>
+    <string name="records_delete_many_body">Seeni nataal, seeni baat, seeni lëkkalekaay ak coppite yu ñu dencul dinañu leen far itam. Loolu manuñu ko dellu ginnaaw.</string>
+    <string name="records_selected_count">Tànnees na: %1$d</string>
+    <string name="records_select_all">Tànn yépp</string>
+    <string name="records_delete_failed">Far gi antuwul. Jéemaatal.</string>
+    <string name="records_missing">Bind bii amatul.</string>
+    <string name="records_item_none">Amul bind</string>
+    <string name="records_item_choose">Tànn bind yi</string>
+    <string name="records_filter_more">Yeneen segg</string>
+    <string name="records_filter_form_body">Dafay wone bind yi dëppoo ak benn tànneef ci lu gëna néew ci mbooloo mu nekk mi ngay jëfandikoo. Wàll wi ëmb na wàll yu ndaw yi.</string>
+    <string name="records_filter_task_types">Xeeti liggéey</string>
+    <string name="records_filter_apply">Wone bind yi</string>
+</resources>

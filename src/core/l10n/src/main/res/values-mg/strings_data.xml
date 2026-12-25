@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Hamorona tahiry</string>
+    <string name="data_backup_content">Ny tahiry dia misy ny firaketana, sary ary feo voarakitrao rehetra, fa tsy misy ny fikirana.</string>
+    <string name="data_operation_running">Mbola misy asa hafa mandeha. Andraso ho vita izany.</string>
+    <string name="data_restore">Avereno avy amin\'ny tahiry</string>
+    <string name="data_restore_choose">Hisafidy ny rakitra tahiry</string>
+    <string name="data_restore_wrong_password">Diso ny tenimiafina</string>
+    <string name="data_restore_not_backup">Simba ity rakitra ity na tsy tahirin\'ity rindranasa ity.</string>
+    <string name="data_restore_newer">Natao tamin\'ny kinova vaovao kokoa ity tahiry ity. Havaozy aloha ny rindranasa.</string>
+    <string name="data_restore_merge">Ampio amin\'ny angona efa misy</string>
+    <string name="data_restore_merge_text">Raha ao amin\'ny roa ny firaketana iray, dia ny kinova novaina farany no tazonina.</string>
+    <string name="data_restore_replace">Soloy ny angona efa misy</string>
+    <string name="data_restore_replace_text">Fafana aloha ny angona rehetra ao amin\'ny rindranasa ankehitriny.</string>
+    <string name="data_restore_done">Tafaverina ny tahiry.</string>
+    <string name="data_restore_links">Fifandraisana tsy mifandray amin\'ny ao amin\'ny finday intsony: %1$d</string>
+    <string name="data_retention_keep">Tehirizina mandritra ny firaketana</string>
+    <string name="data_retention_forever">Mandrakizay</string>
+    <string name="data_retention_custom">Isan\'andro safidinao</string>
+    <string name="data_retention_interval">Fafao ny firaketana lany daty</string>
+    <string name="data_interval_daily">Isan\'andro</string>
+    <string name="data_interval_weekly">Isan-kerinandro</string>
+    <string name="data_interval_biweekly">Isaky ny 2 herinandro</string>
+    <string name="data_interval_monthly">Isam-bolana (30 andro)</string>
+    <string name="data_retention_tasks">Fafao ny asa lany daty</string>
+    <string name="data_retention_count">Firaketana ho fafana izao: %1$s</string>
+    <string name="data_retention_count_tasks">Asa ho fafana izao: %1$s</string>
+    <string name="data_retention_notice">Any amin\'ny firenena maro, ny lalàna momba ny hetra sy ny kaonty dia mitaky fitehirizana ny firaketan\'ny raharaham-barotra mandritra ny taona maromaro. Anjaranao ny manaja azy ireny.</string>
+    <string name="data_reminder">Fampahatsiahivana tahiry</string>
+    <string name="data_reminder_off">Maty</string>
+    <string name="data_reminder_text">Efa elaela no tsy nisy tahiry natao. Raha very na simba ity fitaovana ity, dia ho very koa ny angonao.</string>
+    <string name="data_delete_all">Fafao ny angona rehetra</string>
+    <string name="data_delete_all_text">Hofafana amin\'ity fitaovana ity ny angona sy fikirana rehetra an\'ity app ity. Mijanona ny rakitra notehirizinao na nalefanao.</string>
+    <string name="data_storage_alert">Efa ho feno ny fitahirizana: %1$s sisa malalaka. Raha izao no mitohy, mety ho lany tsy ho ela. Manafaha toerana, na manaova tahiry dia fafao ny firaketana taloha na ahenao ny “%2$s”.</string>
+    <string name="data_storage_settings">Fikirana fitahirizana</string>
+    <string name="data_settings_open">Fikirana angona</string>
+    <string name="data_storage_close">Akatona</string>
+    <string name="data_damaged">Simba ny angon\'ity app ity. Tsy nisy voafafa.</string>
+</resources>

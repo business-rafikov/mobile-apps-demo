@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Thawa…</string>
+    <string name="sharing_target_save">Upaangaye surakinna</string>
+    <string name="sharing_subject">%1$s – daththa apanayanaya, %2$s</string>
+    <string name="sharing_body">Aemunu gonuwa: %2$s, waarthaa: %1$d</string>
+    <string name="sharing_large_file">Mema gonuwa wishaalayi (%1$s). Bohoe email sewaa 20 MBta waedi aemunum prathikshepa karai.</string>
+    <string name="sharing_app_missing">Mema app eka wiwertha kala nohaeki wiya. Wena ekak thoranna.</string>
+    <string name="sharing_file_expired">Gonuwa thawath naetha. Naewatha saadanna.</string>
+    <string name="sharing_saved">Gonuwa surakina ladi</string>
+    <string name="sharing_save_failed">Gonuwa suraekeemata nohaeki wiya. Naewatha uthsaaha karanna.</string>
+    <string name="sharing_history_title">Appanayanaya kala saha bedaagath gonu</string>
+    <string name="sharing_history_empty">Thawama gonu naetha</string>
+    <string name="sharing_history_note">Gonuwa laebunaadaeyi mema laeisthuwa penwanne naetha.</string>
+    <string name="sharing_history_other_app">Wenath app ekak</string>
+    <string name="sharing_history_encrypted">Sankeethanaya kala</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">डिवाइस कै स्टोरेज भरि गा है। कुछु जगह खाली करौ अउर फिर से कोसिस करौ।</string>
+    <string name="errors_save_failed">सहेजा नाहीं जाइ सका। फिर से कोसिस करौ।</string>
+    <string name="errors_settings_unreadable">सेटिंग पढ़ी नाहीं जाइ सकत। फिर से कोसिस करौ।</string>
+    <string name="errors_settings_reset">सेटिंग खराब होइ गइ रही अउर रीसेट कइ दीन गइ है। ओका जाँचौ।</string>
+</resources>

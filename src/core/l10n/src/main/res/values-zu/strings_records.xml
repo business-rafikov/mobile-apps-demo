@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Awekho amarekhodi okwamanje</string>
+    <string name="records_empty_body_add">Amarekhodi owengezayo azovela lapha.</string>
+    <string name="records_load_failed">Amarekhodi awakwazanga ukulayishwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Hlela: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Noma yikuphi</string>
+    <string name="records_no_match">Awekho amarekhodi afana nosesho noma nezihlungi zakho.</string>
+    <string name="records_clear_search_and_filters">Sula usesho nezihlungi</string>
+    <string name="records_delete_title">Susa leli rekhodi?</string>
+    <string name="records_delete_body">Izithombe zalo, imisindo, izixhumanisi nezinguquko ezingalondoloziwe nazo zizosuswa. Lokhu akukwazi ukuhlehliswa.</string>
+    <string name="records_delete_photos">Izithombe: %1$d</string>
+    <string name="records_delete_clips">Imisindo: %1$d</string>
+    <string name="records_delete_many_title">Susa amarekhodi akhethiwe?</string>
+    <string name="records_delete_many_body">Izithombe zawo, imisindo, izixhumanisi nezinguquko ezingalondoloziwe nazo zizosuswa. Lokhu akukwazi ukuhlehliswa.</string>
+    <string name="records_selected_count">Akhethiwe: %1$d</string>
+    <string name="records_select_all">Khetha konke</string>
+    <string name="records_delete_failed">Ukususa kwehlulekile. Zama futhi.</string>
+    <string name="records_missing">Leli rekhodi alisekho.</string>
+    <string name="records_item_none">Awekho amarekhodi</string>
+    <string name="records_item_choose">Khetha amarekhodi</string>
+    <string name="records_filter_more">Ezinye izihlungi</string>
+    <string name="records_filter_form_body">Ibonisa amarekhodi ahambisana okungenani nokukhethiwe okukodwa eqenjini ngalinye olisebenzisayo. Isigaba sihlanganisa izigatshana zaso.</string>
+    <string name="records_filter_task_types">Izinhlobo zemisebenzi</string>
+    <string name="records_filter_apply">Bonisa amarekhodi</string>
+</resources>

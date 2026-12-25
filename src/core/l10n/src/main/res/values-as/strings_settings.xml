@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">সাধাৰণ</string>
+    <string name="settings_section_data">ডেটা</string>
+    <string name="settings_language">এপৰ ভাষা</string>
+    <string name="settings_system_default">ছিষ্টেমৰ ডিফ’ল্ট</string>
+    <string name="settings_region">অঞ্চলৰ ফৰ্মেট</string>
+    <string name="settings_theme">থীম</string>
+    <string name="settings_theme_light">পোহৰ</string>
+    <string name="settings_theme_dark">গাঢ়</string>
+    <string name="settings_currency_change">ইতিমধ্যে ভৰোৱা পৰিমাণৰ সংখ্যা একেই থাকে, কেৱল নতুন মুদ্ৰাত দেখুওৱা হয়।</string>
+    <string name="settings_icon_style">আইকনৰ শৈলী</string>
+    <string name="settings_icon_multicolored">বহুৰঙী</string>
+    <string name="settings_icon_black_white">ক’লা আৰু বগা</string>
+    <string name="settings_export_format">ডিফ’ল্ট ফৰ্মেট</string>
+    <string name="settings_export_delimiter">CSV বিভাজক</string>
+    <string name="settings_delimiter_region">অঞ্চল অনুসৰি</string>
+    <string name="settings_delimiter_comma">কমা (,)</string>
+    <string name="settings_delimiter_semicolon">ছেমিকোলন (;)</string>
+    <string name="settings_delimiter_tab">টেব</string>
+    <string name="settings_export_language">ৰপ্তানিৰ ভাষা</string>
+    <string name="settings_same_as_app">এপৰ দৰে একে</string>
+    <string name="settings_export_region">ৰপ্তানিৰ অঞ্চল ফৰ্মেট</string>
+    <string name="settings_export_machine">কম্পিউটাৰৰ বাবে (ISO)</string>
+    <string name="settings_export_value_keys">মানৰ ক’ড অন্তৰ্ভুক্ত কৰক</string>
+    <string name="settings_export_recipient">ডিফ’ল্ট ইমেইল প্ৰাপক</string>
+    <string name="settings_export_subject">ইমেইলৰ বিষয়</string>
+    <string name="settings_export_notice">ৰপ্তানিৰ আগতে গোপনীয়তাৰ জাননী দেখুৱাওক</string>
+    <string name="settings_search_accents">সন্ধানে স্বৰচিহ্ন উপেক্ষা কৰে</string>
+</resources>

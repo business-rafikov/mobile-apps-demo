@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Hmoob Dawb</string>
+    <string name="languages_group_africa_european">Africa – cov lus Europe</string>
+    <string name="languages_group_europe">Europe</string>
+    <string name="languages_group_africa_indigenous">Africa – cov lus hauv paus</string>
+    <string name="languages_group_central_asia">Central Asia</string>
+    <string name="languages_group_east_asia">East Asia</string>
+    <string name="languages_group_south_asia">India, Pakistan thiab cov teb chaws ze</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Middle East</string>
+    <string name="languages_group_southeast_asia">Southeast Asia</string>
+    <string name="languages_country_section">Cov lus ntawm %1$s</string>
+    <string name="languages_country_section_unknown">Cov lus pom zoo</string>
+</resources>

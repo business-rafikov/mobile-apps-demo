@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aankhee…</string>
+    <string name="sharing_target_save">Devicevar jatan karaa</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Jodalelee file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Hee file mothee aahe (%1$s). Anek email sevaa 20 MB pekshaa mothe attachment sveekaarat naaheet.</string>
+    <string name="sharing_app_missing">He app ughadataa aale naahee. Dusare nivadaa.</string>
+    <string name="sharing_file_expired">File aataa upalabdh naahee. Punhaa tayaar karaa.</string>
+    <string name="sharing_saved">File jatan kelee</string>
+    <string name="sharing_save_failed">File jatan karataa aalee naahee. Punhaa prayatn karaa.</string>
+    <string name="sharing_history_title">Export aani share kelelyaa file</string>
+    <string name="sharing_history_empty">Ajoon konatehee file naahee</string>
+    <string name="sharing_history_note">File pohochalee kaa he hee yaadee daakhavat naahee.</string>
+    <string name="sharing_history_other_app">Dusare app</string>
+    <string name="sharing_history_encrypted">Encrypt kelele</string>
+</resources>

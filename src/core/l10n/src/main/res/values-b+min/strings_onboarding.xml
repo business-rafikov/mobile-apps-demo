@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Piliah baso Sanak</string>
+    <string name="onboarding_continue">Lanjuik</string>
+    <string name="onboarding_adult_title">Apo umua Sanak 18 taun atau labiah?</string>
+    <string name="onboarding_adult_body">Aplikasi ko hanyo untuak urang gadang. Tolong pastikan umua Sanak 18 taun atau labiah.</string>
+    <string name="onboarding_adult_yes">Yo, umua ambo 18 atau labiah</string>
+    <string name="onboarding_adult_no">Indak</string>
+    <string name="onboarding_not_adult_title">Hanyo untuak urang gadang</string>
+    <string name="onboarding_not_adult_body">Umua Sanak musti 18 taun atau labiah untuak mamakai aplikasi ko.</string>
+    <string name="onboarding_close_app">Tutuik aplikasi</string>
+    <string name="onboarding_terms_title">Katantuan jo privasi</string>
+    <string name="onboarding_terms_body">Tolong bukak jo baco satiok dokumen di bawah. Jo manakan Tarimo, Sanak satuju jo Katantuan Panggunoan jo mangakui alah mambaco Kabijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Katantuan baru</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukum kami alah barubah. Tolong bukak jo baco satiok dokumen di bawah, kudian takan Tarimo untuak taruih mamakai aplikasi.</string>
+    <string name="onboarding_terms_opened">Alah dibukak</string>
+    <string name="onboarding_terms_not_opened">Alun dibukak</string>
+    <string name="onboarding_terms_open_hint">Bukak satiok dokumen supayo Tarimo dapek ditakan.</string>
+    <string name="onboarding_terms_accept">Tarimo</string>
+    <string name="onboarding_encryption_title">Data Sanak jo enkripsi</string>
+    <string name="onboarding_encryption_body">Sacaro bawaan, data Sanak disimpan indak tainkripsi di parangkaik ko. Kalau Sanak nio enkripsi, idupan sabalun mamasuakan data sansitif: data nan pernah disimpan indak tainkripsi indak dapek dihapuih jo pasti dari panyimpanan parangkaik nantinyo.</string>
+    <string name="onboarding_encryption_turn_on">Idupan enkripsi</string>
+    <string name="onboarding_encryption_not_now">Indak kini</string>
+    <string name="onboarding_region_title">Nagari jo mato uang</string>
+    <string name="onboarding_region_body">Nagari Sanak manantuan baa angko, tanggal, jo nomor telepon ditampakkan. Mato uang dipakai untuak sado jumlah di aplikasi.</string>
+    <string name="onboarding_region_country_label">Nagari atau wilayah</string>
+    <string name="onboarding_region_currency_choose">Piliah mato uang</string>
+</resources>

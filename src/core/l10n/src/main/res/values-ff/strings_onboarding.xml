@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Suɓo ɗemngal maa</string>
+    <string name="onboarding_continue">Jokku</string>
+    <string name="onboarding_adult_title">A heɓii duuɓi 18 walla ɓuri?</string>
+    <string name="onboarding_adult_body">Ndee jaaɓnirgal ko ngam mawɓe tan. Seedino wonde a heɓii duuɓi 18 walla ɓuri.</string>
+    <string name="onboarding_adult_yes">Eey, mi heɓii duuɓi 18</string>
+    <string name="onboarding_adult_no">Alaa</string>
+    <string name="onboarding_not_adult_title">Mawɓe tan</string>
+    <string name="onboarding_not_adult_body">Ena foti heɓde duuɓi 18 walla ɓuri ngam huutoraade ndee jaaɓnirgal.</string>
+    <string name="onboarding_close_app">Uddu jaaɓnirgal</string>
+    <string name="onboarding_terms_title">Sarɗiiji e suturo</string>
+    <string name="onboarding_terms_body">Tiiɗno uddit, tar kala winndannde les ɗoo. So a ñoƴƴii Jaɓ, a jaɓii Sarɗiiji Huutoraade tee a seedike wonde a tari Laawol Suturo.</string>
+    <string name="onboarding_terms_updated_title">Sarɗiiji hesɗitinaaɗi</string>
+    <string name="onboarding_terms_updated_body">Binndanɗe men laawol mbayliima. Tiiɗno uddit, tar kala winndannde les ɗoo, caggal ɗuum ñoƴƴu Jaɓ ngam jokkude huutoraade jaaɓnirgal ngal.</string>
+    <string name="onboarding_terms_opened">Udditaama</string>
+    <string name="onboarding_terms_not_opened">Udditaaka tawo</string>
+    <string name="onboarding_terms_open_hint">Uddit kala winndannde ngam huuɓnude Jaɓ.</string>
+    <string name="onboarding_terms_accept">Jaɓ</string>
+    <string name="onboarding_encryption_title">Keɓe maa e suuɗgol</string>
+    <string name="onboarding_encryption_body">E fuɗɗorde, keɓe maa ina danndaa tawa suuɗaaka e ndee kaɓirgol. So a yiɗii suuɗgol, huuɓnu ɗum ado naatnude keɓe sirlu: keɓe danndaaɗe tawa suuɗaaka laawol gootol waawataa momteede no feewi e ndesgu kaɓirgol caggal ɗuum.</string>
+    <string name="onboarding_encryption_turn_on">Huuɓnu suuɗgol</string>
+    <string name="onboarding_encryption_not_now">Wonaa jooni</string>
+    <string name="onboarding_region_title">Leydi e kaalis</string>
+    <string name="onboarding_region_body">Leydi maa hollata no limooje, ñalɗi e tonngooɗe noddirɗe kollirtee. Kaalis oo huutortee e kala njaru nder app oo.</string>
+    <string name="onboarding_region_country_label">Leydi walla diiwaan</string>
+    <string name="onboarding_region_currency_choose">Suɓo kaalis</string>
+</resources>

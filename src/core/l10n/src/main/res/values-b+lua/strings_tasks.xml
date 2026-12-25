@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Kakuena midimu to</string>
+    <string name="tasks_empty_body">Midimu yudi usakidila neyimueke muaba emu.</string>
+    <string name="tasks_no_match">Kakuena mudimu udi upetangana ne tshidi ukeba to.</string>
+    <string name="tasks_new_title">Mudimu mupiamupia</string>
+    <string name="tasks_show_done">Leja midimu mijike</string>
+    <string name="tasks_description_label">Diumvuija</string>
+    <string name="tasks_details_label">Malu makuabu</string>
+    <string name="tasks_severity_label">Mushinga</string>
+    <string name="tasks_severity_standard">Wa pa tshibidilu</string>
+    <string name="tasks_severity_important">Wa mushinga</string>
+    <string name="tasks_severity_critical">Wa mushinga wa bungi</string>
+    <string name="tasks_type_task">Mudimu</string>
+    <string name="tasks_type_issue">Lutatu</string>
+    <string name="tasks_deadline_label">Dituku dia ndekelu</string>
+    <string name="tasks_cost_label">Mushinga wa makuta</string>
+    <string name="tasks_done_label">Mujike</string>
+    <string name="tasks_assignee_label">Udi wenza</string>
+    <string name="tasks_assignee_choose">Sungula udi wenza</string>
+    <string name="tasks_item_choose">Sungula midimu</string>
+</resources>

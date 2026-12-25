@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">پارمیٹ</string>
+    <string name="export_file_summary">گونڈیں ھلاسہ</string>
+    <string name="export_file_created">جوڑ بوتگ</string>
+    <string name="export_count">ریکارڈ: %1$d</string>
+    <string name="export_format_xlsx">سپریڈشیٹ (XLSX)</string>
+    <string name="export_format_csv">سادگیں جدول (CSV)</string>
+    <string name="export_format_txt">وانگی نبشتہ (TXT)</string>
+    <string name="export_include_photos">پوٹو ہوار کن</string>
+    <string name="export_include_audio">آڈیو کلپ ہوار کن</string>
+    <string name="export_state_protected">فائل گوں پاسورڈءَ رکینگ بنت.</string>
+    <string name="export_state_unprotected">فائل رکینگ نہ بنت. ہرکس کہ فائلءَ بگیپت آئیءَ وانت کنت، کلو یا ایمیل سروس ہم.</string>
+    <string name="export_password_label">پاسورڈ</string>
+    <string name="export_password_show">پاسورڈ پیش دار</string>
+    <string name="export_password_hide">پاسورڈ چیر دئے</string>
+    <string name="export_password_generate">پاسورڈ جوڑ کن</string>
+    <string name="export_password_too_short">کم چہ کم %1$d حرف کارمرز کنیت.</string>
+    <string name="export_password_weak">نزوریں پاسورڈ</string>
+    <string name="export_password_medium">نیامی پاسورڈ</string>
+    <string name="export_password_strong">زورمندیں پاسورڈ</string>
+    <string name="export_password_guidance">پاسورڈءَ چہ فائلءَ جتائیں راہءَ دیم دئیت. گروکءَ انچیں پروگرامے پکار اِنت کہ AES انکرپٹ بوتگیں ZIP فائلاں پچ بکنت، چوش کہ 7-Zip، WinRAR یا Keka.</string>
+    <string name="export_notice_title">چہ در کنگءَ پیش</string>
+    <string name="export_notice_body">• فائل چہ اے ایپءِ پہازگءَ در کئیت.\n• اے کئیءَ رسیت و شما چون دیم دئیت، اشیءِ ذمہ وار شما اِت.\n• چہ میسنجر یا ایمیلءَ دیم داتگیں شخصی ڈیٹاءِ سرا ڈیٹا پہازگءِ قانون لاگو بوت کنت.</string>
+    <string name="export_notice_hide">پدا پیش مدار</string>
+    <string name="export_create">فائل جوڑ کن</string>
+    <string name="export_phase_preparing">تیار بیت…</string>
+    <string name="export_phase_records">ریکارڈ نبشتہ بنت…</string>
+    <string name="export_phase_attachments">پوٹو و آڈیو کلپ ہوار بنت…</string>
+    <string name="export_phase_finishing">سرجم بیت…</string>
+    <string name="export_failed">فائل جوڑ نہ بوت. پدا جہد بکنیت.</string>
+    <string name="export_storage_full">جاگہ بس نہ اِنت. کم چہ کم %1$s ہالیگ بکنیت و پدا جہد بکنیت.</string>
+    <string name="export_ready">فائل تیار اِنت.</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

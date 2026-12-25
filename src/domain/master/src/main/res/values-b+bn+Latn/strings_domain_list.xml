@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Natunagulo aage</string>
+    <string name="domain_list_sort_oldest">Puronogulo aage</string>
+    <string name="domain_list_sort_title">Shironaam a–au</string>
+</resources>

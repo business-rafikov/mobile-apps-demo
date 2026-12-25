@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">هنوز هیچ دسته‌ای نیست</string>
+    <string name="categories_empty_body">دسته‌هایی که اضافه می‌کنید اینجا نشان داده می‌شوند. هر دسته می‌تواند زیردسته داشته باشد.</string>
+    <string name="categories_no_match">هیچ دسته‌ای با جستجوی شما مطابقت ندارد.</string>
+    <string name="categories_new_title">دستهٔ جدید</string>
+    <string name="categories_name_label">نام</string>
+    <string name="categories_parent_label">دستهٔ بالایی</string>
+    <string name="categories_parent_none">هیچ (سطح بالا)</string>
+    <string name="categories_parent_locked">این دسته زیردسته دارد، پس در سطح بالا می‌ماند.</string>
+    <string name="categories_unsaved_body">تغییرات شما در این دسته هنوز ذخیره نشده است. اگر حالا بیرون بروید، از دست می‌روند.</string>
+    <string name="categories_save_failed">دسته ذخیره نشد. دوباره کوشش کنید.</string>
+    <string name="categories_missing">این دسته دیگر وجود ندارد.</string>
+    <string name="categories_delete_title">این دسته حذف شود؟</string>
+    <string name="categories_delete_body">زیردسته‌های آن نیز حذف می‌شوند. سابقه‌ها باقی می‌مانند و فقط این دسته‌ها را از دست می‌دهند. این کار برگشت‌پذیر نیست.</string>
+    <string name="categories_delete_subcategories">زیردسته‌ها: %1$d</string>
+    <string name="categories_delete_items">سابقه‌های پیوندشده: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">بدون دسته</string>
+    <string name="categories_item_choose">انتخاب دسته‌ها</string>
+</resources>

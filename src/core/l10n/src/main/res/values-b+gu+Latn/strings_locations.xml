@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Hajee koee sthal nathee</string>
+    <string name="locations_no_match">Tamaaraa filter saathe koee sthal malatu nathee.</string>
+    <string name="locations_new_title">Navu sthal</string>
+    <string name="locations_coordinates_label">Yaamaaksharo</string>
+    <string name="locations_coordinates_get">Yaamaaksharo melavo</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Rekhaansh</string>
+    <string name="locations_accuracy">Chokasaaee</string>
+    <string name="locations_accuracy_meters">Chokasaaee (m)</string>
+    <string name="locations_measured">Mapvano samay</string>
+    <string name="locations_coordinates_explanation">App aa deviceni jagyaa 30 second sudhee vaanche chhe ane sauthee chokkas parinaam raakhe chhe.</string>
+    <string name="locations_precise">Chokkas</string>
+    <string name="locations_approximate">Andaajit</string>
+    <string name="locations_failed">Jagyaa nakkee thaee shakee nahee.</string>
+    <string name="locations_off">Aa device par location bandh chhe.</string>
+    <string name="locations_permission_off">App aa devicenu location vaaparee shaktee nathee. Tame settingsmaan parvaanagee aapee shako chho.</string>
+    <string name="locations_item_choose">Sthal pasand karo</string>
+</resources>

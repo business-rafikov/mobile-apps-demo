@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Paghimo hin backup</string>
+    <string name="data_backup_content">Aada ha backup an ngatanan mo nga rekord, litrato ngan audio clip, pero waray an settings.</string>
+    <string name="data_operation_running">May iba pa nga buruhaton nga nadalagan. Hulata nga matapos ini.</string>
+    <string name="data_restore">Ibalik tikang ha backup</string>
+    <string name="data_restore_choose">Pagpili hin backup file</string>
+    <string name="data_restore_wrong_password">Sayop nga password</string>
+    <string name="data_restore_not_backup">Ruba ini nga file o diri ini backup hini nga app.</string>
+    <string name="data_restore_newer">Ginhimo ini nga backup ha mas bag-o nga bersyon han app. I-update anay an app.</string>
+    <string name="data_restore_merge">Idugang ha aada nga data</string>
+    <string name="data_restore_merge_text">Kon an rekord aada ha duha, an urhi nga ginbag-o nga bersyon an itatago.</string>
+    <string name="data_restore_replace">Saliwni an aada nga data</string>
+    <string name="data_restore_replace_text">Papason anay an ngatanan nga data nga aada yana ha app.</string>
+    <string name="data_restore_done">Naibalik na an backup.</string>
+    <string name="data_restore_links">Mga kontak nga diri na nakasumpay ha kontak han telepono: %1$d</string>
+    <string name="data_retention_keep">Tiponon an mga rekord ha sulod han</string>
+    <string name="data_retention_forever">Ha kahangtoran</string>
+    <string name="data_retention_custom">Kalugaringon nga kadamo han adlaw</string>
+    <string name="data_retention_interval">Panasa an mga lapos na nga rekord</string>
+    <string name="data_interval_daily">Kada adlaw</string>
+    <string name="data_interval_weekly">Kada semana</string>
+    <string name="data_interval_biweekly">Kada 2 ka semana</string>
+    <string name="data_interval_monthly">Kada bulan (30 ka adlaw)</string>
+    <string name="data_retention_tasks">Panasa an mga lapos na nga buruhaton</string>
+    <string name="data_retention_count">Mga rekord nga papason yana: %1$s</string>
+    <string name="data_retention_count_tasks">Mga buruhaton nga papason yana: %1$s</string>
+    <string name="data_retention_notice">Ha damo nga nasud, ginkikinahanglan han mga balaud ha buhis ngan accounting nga tiponon an mga rekord han negosyo ha sulod hin pipira ka tuig. Ikaw an responsable ha pagsunod hini.</string>
+    <string name="data_reminder">Pahinumdom ha backup</string>
+    <string name="data_reminder_off">Patay</string>
+    <string name="data_reminder_text">Maiha na nga waray nahimo nga backup. Kon mawara o maruba ini nga device, mawawara liwat an imo data.</string>
+    <string name="data_delete_all">Panasa an ngatanan nga data</string>
+    <string name="data_delete_all_text">Papason tikang hini nga device an ngatanan nga data ngan settings hini nga app. Magpapabilin an mga file nga imo gintipigan o ginpadara.</string>
+    <string name="data_storage_alert">Haros puno na an storage: %1$s an bakante. Ha yana nga kalaksi, bangin ini maubos ha diri maiha. Pagwagtang hin lugar, o paghimo hin backup ngan panasa an mga daan nga rekord o pahalipota an “%2$s”.</string>
+    <string name="data_storage_settings">Settings han storage</string>
+    <string name="data_settings_open">Settings han data</string>
+    <string name="data_storage_close">Isara</string>
+    <string name="data_damaged">Naguba an data hini nga app. Waray napapas.</string>
+</resources>

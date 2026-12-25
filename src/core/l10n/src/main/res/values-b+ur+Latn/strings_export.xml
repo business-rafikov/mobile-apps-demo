@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Khulasa</string>
+    <string name="export_file_created">Banaya gaya</string>
+    <string name="export_count">Records: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saada jadwal (CSV)</string>
+    <string name="export_format_txt">Parhne ke qaabil matn (TXT)</string>
+    <string name="export_include_photos">Photos shaamil karein</string>
+    <string name="export_include_audio">Audio clips shaamil karein</string>
+    <string name="export_state_protected">Files password se mehfooz hongi.</string>
+    <string name="export_state_unprotected">Files mehfooz nahin hongi. Jise bhi file mile woh ise parh sakta hai, paighaam rasaani ya email service bhi.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dikhaayein</string>
+    <string name="export_password_hide">Password chhupaayein</string>
+    <string name="export_password_generate">Password banaayein</string>
+    <string name="export_password_too_short">Kam az kam %1$d huroof istemaal karein.</string>
+    <string name="export_password_weak">Kamzor password</string>
+    <string name="export_password_medium">Darmiyaana password</string>
+    <string name="export_password_strong">Mazboot password</string>
+    <string name="export_password_guidance">Password file se alag zariye se bhejein. Wusool kuninda ko aisa program chahiye jo AES se encrypt shuda ZIP files khole, jaise 7-Zip, WinRAR ya Keka.</string>
+    <string name="export_notice_title">Baraamad se pehle</string>
+    <string name="export_notice_body">• File is app ke tahaffuz se baahar chali jaati hai.\n• Yeh kise milti hai aur aap kaise bhejte hain, is ke zimmedaar aap hain.\n• Messenger ya email se bheje gaye zaati data par data ke tahaffuz ka qaanoon laagu ho sakta hai.</string>
+    <string name="export_notice_hide">Dobara na dikhaayein</string>
+    <string name="export_create">File banaayein</string>
+    <string name="export_phase_preparing">Tayyaari ho rahi hai…</string>
+    <string name="export_phase_records">Records likhe ja rahe hain…</string>
+    <string name="export_phase_attachments">Photos aur audio clips shaamil ho rahe hain…</string>
+    <string name="export_phase_finishing">Mukammal ho raha hai…</string>
+    <string name="export_failed">File nahin ban saki. Dobara koshish karein.</string>
+    <string name="export_storage_full">Kaafi jagah nahin hai. Kam az kam %1$s khaali karein aur dobara koshish karein.</string>
+    <string name="export_ready">File tayyaar hai.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

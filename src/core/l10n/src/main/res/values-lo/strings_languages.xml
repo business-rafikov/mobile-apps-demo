@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ລາວ</string>
+    <string name="languages_group_africa_european">ອາຟຣິກາ – ພາສາເອີຣົບ</string>
+    <string name="languages_group_europe">ເອີຣົບ</string>
+    <string name="languages_group_africa_indigenous">ອາຟຣິກາ – ພາສາພື້ນເມືອງ</string>
+    <string name="languages_group_central_asia">ອາຊີກາງ</string>
+    <string name="languages_group_east_asia">ອາຊີຕາເວັນອອກ</string>
+    <string name="languages_group_south_asia">ອິນເດຍ, ປາກີສະຖານ ແລະ ປະເທດໃກ້ຄຽງ</string>
+    <string name="languages_group_latin_america">ລາຕິນອາເມຣິກາ</string>
+    <string name="languages_group_middle_east">ຕາເວັນອອກກາງ</string>
+    <string name="languages_group_southeast_asia">ອາຊີຕາເວັນອອກສຽງໃຕ້</string>
+    <string name="languages_country_section">ພາສາໃນ %1$s</string>
+    <string name="languages_country_section_unknown">ພາສາທີ່ແນະນຳ</string>
+</resources>

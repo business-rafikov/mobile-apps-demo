@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Dzokera</string>
+    <string name="common_busy">Kushanda…</string>
+    <string name="common_busy_still_working">Kuchiri kushanda. Izvi zvinogona kutora nguva shoma.</string>
+    <string name="common_action_ok">Zvakanaka</string>
+    <string name="common_action_cancel">Kanzura</string>
+    <string name="common_search_label">Tsvaga</string>
+    <string name="common_search_nothing_found">Hapana chawanikwa</string>
+    <string name="common_action_retry">Edza zvakare</string>
+    <string name="common_action_home">Kumba</string>
+    <string name="common_action_filter">Sefa</string>
+    <string name="common_action_add_new">Wedzera chitsva</string>
+    <string name="common_action_delete">Dzima</string>
+    <string name="common_action_done">Zvapera</string>
+    <string name="common_action_export">Buritsa</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kukanzura…</string>
+    <string name="common_progress_cancel_title">Momira izvozvi?</string>
+    <string name="common_progress_cancel_body">Zvaitwa kusvika pari zvino zvicharaswa.</string>
+    <string name="common_progress_cancel_confirm">Mira</string>
+    <string name="common_progress_cancel_keep">Enderera mberi</string>
+</resources>

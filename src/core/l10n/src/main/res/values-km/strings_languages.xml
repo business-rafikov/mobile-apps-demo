@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ខ្មែរ</string>
+    <string name="languages_group_africa_european">អាហ្វ្រិក – ភាសាអឺរ៉ុប</string>
+    <string name="languages_group_europe">អឺរ៉ុប</string>
+    <string name="languages_group_africa_indigenous">អាហ្វ្រិក – ភាសាដើម</string>
+    <string name="languages_group_central_asia">អាស៊ីកណ្តាល</string>
+    <string name="languages_group_east_asia">អាស៊ីបូព៌ា</string>
+    <string name="languages_group_south_asia">ឥណ្ឌា ប៉ាគីស្ថាន និងប្រទេសជិតខាង</string>
+    <string name="languages_group_latin_america">អាមេរិកឡាទីន</string>
+    <string name="languages_group_middle_east">មជ្ឈិមបូព៌ា</string>
+    <string name="languages_group_southeast_asia">អាស៊ីអាគ្នេយ៍</string>
+    <string name="languages_country_section">ភាសានៅ %1$s</string>
+    <string name="languages_country_section_unknown">ភាសាដែលបានណែនាំ</string>
+</resources>

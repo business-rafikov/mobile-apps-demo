@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Appan bhaashaa chunoo</string>
+    <string name="onboarding_continue">Jaaree raakhoo</string>
+    <string name="onboarding_adult_title">Kee ahaank umer 18 varsh vaa besee?</string>
+    <string name="onboarding_adult_body">Ee app maatr vayaskak lel achhi. Krupayaa pushti karoo je ahaank umer 18 varsh vaa ohisan besee achhi.</string>
+    <string name="onboarding_adult_yes">Han, hamar umer 18+ achhi</string>
+    <string name="onboarding_adult_no">Nahi</string>
+    <string name="onboarding_not_adult_title">Maatr vayaskak lel</string>
+    <string name="onboarding_not_adult_body">Ee app upayog karabaak lel ahaank umer 18 varsh vaa ohisan besee hebaak chaahee.</string>
+    <string name="onboarding_close_app">App band karoo</string>
+    <string name="onboarding_terms_title">Shart aa gopaneeyataa</string>
+    <string name="onboarding_terms_body">Krupayaa neechaan del pratyek dastaavej kholi ka\' parhoo. Sveekaar karoo par tap ka\' ka\' ahaan upayogak shart sabhasan sahamat hoit chhee aa pushti karait chhee je ahaan gopaneeyataa neeti parhi lelahun.</string>
+    <string name="onboarding_terms_updated_title">Update kael shart sabh</string>
+    <string name="onboarding_terms_updated_body">Hamar sabhak kaanoonee dastaavej badali gel achhi. Krupayaa neechaan del pratyek dastaavej kholi ka\' parhoo, pher app upayog jaaree rakhabaak lel sveekaar karoo par tap karoo.</string>
+    <string name="onboarding_terms_opened">Kholal gel</string>
+    <string name="onboarding_terms_not_opened">Ekhan dhari nahi kholal gel</string>
+    <string name="onboarding_terms_open_hint">Sveekaar karoo chaaloo karabaak lel pratyek dastaavej kholoo.</string>
+    <string name="onboarding_terms_accept">Sveekaar karoo</string>
+    <string name="onboarding_encryption_title">Ahaank data aa encryption</string>
+    <string name="onboarding_encryption_body">Default roopasan ahaank data ehi device par binaa encryptionk raakhal jaait achhi. Jan ahaan encryption chaahait chhee, tan sanvedanasheel data likhabaasan pahine ekaraa chaaloo karoo: Je data ek ber binaa encryptionk raakhal gel, okaraa baadame devicek storagesan bharosaak sang metaaol nahi jaa sakait achhi.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaaloo karoo</string>
+    <string name="onboarding_encryption_not_now">Ekhan nahi</string>
+    <string name="onboarding_region_title">Desh aa mudraa</string>
+    <string name="onboarding_region_body">Sankhyaa, taareekh aa phone nambar konaa dekhaaet se ahaank desh tay karait achhi. Mudraa appak sabh raashi lel prayog hoit achhi.</string>
+    <string name="onboarding_region_country_label">Desh vaa kshetr</string>
+    <string name="onboarding_region_currency_choose">Mudraa chunoo</string>
+</resources>

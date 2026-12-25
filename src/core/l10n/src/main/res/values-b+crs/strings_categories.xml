@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Pa ankor annan kategori</string>
+    <string name="categories_empty_body">Bann kategori ki ou azoute pou paret isi. Sak kategori i kapab annan bann sou-kategori.</string>
+    <string name="categories_no_match">Okenn kategori pa koresponn avek ou resers.</string>
+    <string name="categories_new_title">Nouvo kategori</string>
+    <string name="categories_name_label">Non</string>
+    <string name="categories_parent_label">Kategori paran</string>
+    <string name="categories_parent_none">Okenn (nivo an o)</string>
+    <string name="categories_parent_locked">Sa kategori i annan bann sou-kategori, alor i reste lo nivo an o.</string>
+    <string name="categories_unsaved_body">Ou bann sanzman lo sa kategori pa ankor sove. Si ou ale aprezan, zot pou perdi.</string>
+    <string name="categories_save_failed">Pa\'n kapab sov kategori. Esey ankor.</string>
+    <string name="categories_missing">Sa kategori pa egziste ankor.</string>
+    <string name="categories_delete_title">Efase sa kategori?</string>
+    <string name="categories_delete_body">Son bann sou-kategori pou ganny efase osi. Bann rezistr i reste; zot zis perdi sa bann kategori. Sa pa kapab ganny defer.</string>
+    <string name="categories_delete_subcategories">Sou-kategori: %1$d</string>
+    <string name="categories_delete_items">Rezistr ki konekte: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Okenn kategori</string>
+    <string name="categories_item_choose">Swazir bann kategori</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Хэлээ сонгоно уу</string>
+    <string name="onboarding_continue">Үргэлжлүүлэх</string>
+    <string name="onboarding_adult_title">Та 18 буюу түүнээс дээш настай юу?</string>
+    <string name="onboarding_adult_body">Энэ апп зөвхөн насанд хүрэгчдэд зориулагдсан. Та 18 буюу түүнээс дээш настай гэдгээ баталгаажуулна уу.</string>
+    <string name="onboarding_adult_yes">Тийм, би 18+ настай</string>
+    <string name="onboarding_adult_no">Үгүй</string>
+    <string name="onboarding_not_adult_title">Зөвхөн насанд хүрэгчдэд</string>
+    <string name="onboarding_not_adult_body">Энэ аппыг ашиглахын тулд 18 буюу түүнээс дээш настай байх ёстой.</string>
+    <string name="onboarding_close_app">Аппыг хаах</string>
+    <string name="onboarding_terms_title">Нөхцөл ба нууцлал</string>
+    <string name="onboarding_terms_body">Доорх баримт бичиг бүрийг нээж уншина уу. Зөвшөөрөх товчийг дарснаар та Ашиглалтын нөхцөлийг зөвшөөрч, Нууцлалын бодлогыг уншсанаа баталгаажуулна.</string>
+    <string name="onboarding_terms_updated_title">Шинэчилсэн нөхцөл</string>
+    <string name="onboarding_terms_updated_body">Бидний хууль эрх зүйн баримт бичиг өөрчлөгдсөн. Доорх баримт бичиг бүрийг нээж уншаад, аппыг үргэлжлүүлэн ашиглахын тулд Зөвшөөрөх товчийг дарна уу.</string>
+    <string name="onboarding_terms_opened">Нээсэн</string>
+    <string name="onboarding_terms_not_opened">Хараахан нээгээгүй</string>
+    <string name="onboarding_terms_open_hint">Зөвшөөрөх товчийг идэвхжүүлэхийн тулд баримт бүрийг нээнэ үү.</string>
+    <string name="onboarding_terms_accept">Зөвшөөрөх</string>
+    <string name="onboarding_encryption_title">Таны өгөгдөл ба шифрлэлт</string>
+    <string name="onboarding_encryption_body">Анхдагч байдлаар таны өгөгдөл энэ төхөөрөмжид шифрлэлтгүй хадгалагдана. Шифрлэлт хүсвэл эмзэг өгөгдөл оруулахаас өмнө асаана уу: нэг удаа шифрлэлтгүй хадгалагдсан өгөгдлийг дараа нь төхөөрөмжийн санах ойгоос найдвартай устгах боломжгүй.</string>
+    <string name="onboarding_encryption_turn_on">Шифрлэлт асаах</string>
+    <string name="onboarding_encryption_not_now">Одоо биш</string>
+    <string name="onboarding_region_title">Улс ба валют</string>
+    <string name="onboarding_region_body">Тоо, огноо, утасны дугаарыг хэрхэн харуулахыг таны улс тодорхойлно. Валютыг аппын бүх мөнгөн дүнд ашиглана.</string>
+    <string name="onboarding_region_country_label">Улс эсвэл бүс нутаг</string>
+    <string name="onboarding_region_currency_choose">Валют сонгох</string>
+</resources>

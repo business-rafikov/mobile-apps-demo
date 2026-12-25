@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Ubhati yaaok</string>
+    <string name="common_busy">Kaam sali aase…</string>
+    <string name="common_busy_still_working">Etiyaao kaam sali aase. Iyaat alap xamay laagib paare.</string>
+    <string name="common_action_ok">Thik aase</string>
+    <string name="common_action_cancel">Baatil karak</string>
+    <string name="common_search_label">Bisaarak</string>
+    <string name="common_search_nothing_found">Eko powaa nagol</string>
+    <string name="common_action_retry">Punar sextaa karak</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Natun jog karak</string>
+    <string name="common_action_delete">Masak</string>
+    <string name="common_action_done">Hol</string>
+    <string name="common_action_export">Raptaani</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Baatil hoi aase…</string>
+    <string name="common_progress_cancel_title">Etiyaa rakhaabane?</string>
+    <string name="common_progress_cancel_body">Etiyaalaike karaa kaam pelaai diyaa hoba.</string>
+    <string name="common_progress_cancel_confirm">Rakhaaok</string>
+    <string name="common_progress_cancel_keep">Chalaai jaaok</string>
+</resources>

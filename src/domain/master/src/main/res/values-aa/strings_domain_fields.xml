@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Migaq</string>
+    <string name="domain_fields_description_label">Baxxaqqoosa</string>
+    <string name="domain_fields_rate_label">Boolih</string>
+    <string name="domain_fields_enabled_label">Fakime</string>
+    <string name="domain_fields_phone_label">Silki</string>
+    <string name="domain_fields_photos_label">Sawrooca</string>
+    <string name="domain_fields_voice_notes_label">Yangayu xaafa</string>
+    <string name="domain_fields_reference_qr_label">Nabbaxa QR</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

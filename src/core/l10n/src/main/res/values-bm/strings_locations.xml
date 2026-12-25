@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Yɔrɔ si tɛ yen fɔlɔ</string>
+    <string name="locations_no_match">Yɔrɔ si tɛ bɛn i ka ɲinini ma.</string>
+    <string name="locations_new_title">Yɔrɔ kura</string>
+    <string name="locations_coordinates_label">Kowɔridoneɛw</string>
+    <string name="locations_coordinates_get">Kowɔridoneɛw ta</string>
+    <string name="locations_latitude">Latitidi</string>
+    <string name="locations_longitude">Lɔnzitidi</string>
+    <string name="locations_accuracy">Tilennenya</string>
+    <string name="locations_accuracy_meters">Tilennenya (m)</string>
+    <string name="locations_measured">Sumani waati</string>
+    <string name="locations_coordinates_explanation">Porogaramu bɛ minɛn in yɔrɔ kalan fo segɔni 30 ka jaabi tilennen ni bɛɛ ye mara.</string>
+    <string name="locations_precise">Tilennen</string>
+    <string name="locations_approximate">Surunya</string>
+    <string name="locations_failed">Yɔrɔ ma se ka dɔn.</string>
+    <string name="locations_off">Yɔrɔdɔnnan datugulen don minɛn in kan.</string>
+    <string name="locations_permission_off">Porogaramu tɛ se ka baara kɛ ni minɛn in yɔrɔ ye. I bɛ se ka yamaruya di labɛnw kɔnɔ.</string>
+    <string name="locations_item_choose">Yɔrɔw sugandi</string>
+</resources>

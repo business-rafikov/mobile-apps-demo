@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Hitamwo ururimi rwawe</string>
+    <string name="onboarding_continue">Bandanya</string>
+    <string name="onboarding_adult_title">Ufise imyaka 18 canke irenga?</string>
+    <string name="onboarding_adult_body">Iyi porogaramu ni iy\'abakuze gusa. Emeza ko ufise imyaka 18 canke irenga.</string>
+    <string name="onboarding_adult_yes">Ego, mfise 18 canke irenga</string>
+    <string name="onboarding_adult_no">Oya</string>
+    <string name="onboarding_not_adult_title">Abakuze gusa</string>
+    <string name="onboarding_not_adult_body">Utegerezwa kuba ufise imyaka 18 canke irenga kugira ukoreshe iyi porogaramu.</string>
+    <string name="onboarding_close_app">Ugara porogaramu</string>
+    <string name="onboarding_terms_title">Amategeko n\'ibanga</string>
+    <string name="onboarding_terms_body">Ugurura kandi usome inyandiko yose iri munsi. Ukanze Emera, uremera Amategeko y\'ikoreshwa kandi ukemeza ko wasomye Politike y\'ibanga.</string>
+    <string name="onboarding_terms_updated_title">Amategeko mashasha</string>
+    <string name="onboarding_terms_updated_body">Inyandiko zacu z\'amategeko zarahindutse. Ugurura kandi usome inyandiko yose iri munsi, hanyuma ukande Emera kugira ubandanye gukoresha porogaramu.</string>
+    <string name="onboarding_terms_opened">Yuguruwe</string>
+    <string name="onboarding_terms_not_opened">Ntiraruguruwe</string>
+    <string name="onboarding_terms_open_hint">Ugurura inyandiko yose kugira Emera ikore.</string>
+    <string name="onboarding_terms_accept">Emera</string>
+    <string name="onboarding_encryption_title">Amakuru yawe no kuyanyegeza</string>
+    <string name="onboarding_encryption_body">Mu buryo busanzwe, amakuru yawe abikwa kuri iki gikoresho atanyegejwe. Nimba ushaka kuyanyegeza, ugurura ubunyegeza imbere y\'uko wandika amakuru y\'ibanga: amakuru yigeze kubikwa atanyegejwe ntashobora gufutwa burundu mu bubiko bw\'igikoresho mu nyuma.</string>
+    <string name="onboarding_encryption_turn_on">Ugurura ubunyegeza</string>
+    <string name="onboarding_encryption_not_now">Si ubu</string>
+    <string name="onboarding_region_title">Igihugu n\'amafaranga</string>
+    <string name="onboarding_region_body">Igihugu cawe ni co kigena uko ibiharuro, amatariki n\'inomero za telefone vyerekanwa. Ayo mafaranga akoreshwa ku bitigiri vyose vy\'amafaranga muri app.</string>
+    <string name="onboarding_region_country_label">Igihugu canke akarere</string>
+    <string name="onboarding_region_currency_choose">Hitamwo amafaranga</string>
+</resources>

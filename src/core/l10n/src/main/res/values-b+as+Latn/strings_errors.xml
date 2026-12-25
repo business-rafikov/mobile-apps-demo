@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Devicear storage bhari parise. Alap thaai khaalee kari punar sextaa karak.</string>
+    <string name="errors_save_failed">Xanrakshan karib paraa nagol. Punar sextaa karak.</string>
+    <string name="errors_settings_unreadable">Settings parhib nowaari. Punar sextaa karak.</string>
+    <string name="errors_settings_reset">Settings nasta hoisil aaru reset karaa hoise. Xeibor pariksha karak.</string>
+</resources>

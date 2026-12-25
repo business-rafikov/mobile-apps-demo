@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fɔ́mu</string>
+    <string name="export_file_summary">Kpɛví mɛ</string>
+    <string name="export_file_created">Hwenu e è bló é</string>
+    <string name="export_count">Nǔ wiwlán: %1$d</string>
+    <string name="export_format_xlsx">Akɔ́nta wema (XLSX)</string>
+    <string name="export_format_csv">Távo kpɛví (CSV)</string>
+    <string name="export_format_txt">Nǔ xixa (TXT)</string>
+    <string name="export_include_photos">Sɔ́ foto lɛ dó mɛ</string>
+    <string name="export_include_audio">Sɔ́ gbè lɛ dó mɛ</string>
+    <string name="export_state_protected">È na cyɔn alɔ faílu lɛ jí kpó xó hwlahwlá kpó.</string>
+    <string name="export_state_unprotected">È na cyɔn alɔ faílu lɛ jí ǎ. Mɛ e mɔ faílu ɔ́ bǐ é sixu xà, kpó wɛnsagun alǒ imɛ́li sín azɔ̌watɔ́ lɛ kpó.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Xlɛ́ password</string>
+    <string name="export_password_hide">Hwlá password</string>
+    <string name="export_password_generate">Blǒ password</string>
+    <string name="export_password_too_short">Zán wěkwín %1$d alǒ hú mɔ̌.</string>
+    <string name="export_password_weak">Password e ma syɛ́n ǎ é</string>
+    <string name="export_password_medium">Password tɛntin tɔn</string>
+    <string name="export_password_strong">Password syɛnsyɛn</string>
+    <string name="export_password_guidance">Sɛ́ password ɔ́ dó gbɔn ali ɖevo nu, é ma nyí faílu ɔ́ tɔn ó. Mɛ e na yí é ɖó hudó pulogulámu e nɔ hun faílu ZIP e è hwlá kpó AES kpó lɛ é tɔn, ɖi 7-Zip, WinRAR alǒ Keka.</string>
+    <string name="export_notice_title">Cobonu a na ɖè tɔ́n</string>
+    <string name="export_notice_body">• Faílu ɔ́ nɔ tɔ́n sín alɔcyɔnjí aplikasyɔ́n élɔ́ tɔn mɛ.\n• Hwi wɛ kpé nukún dó mɛ e na yí é kpó lee a na sɛ́ dó gbɔn é kpó wu.\n• Mɛ ɖesu tɔn sín nǔ e è sɛ́ dó gbɔn wɛnsagun alǒ imɛ́li nu lɛ é sixu ɖò sɛ́n alɔcyɔnjí tɔn glɔ́.</string>
+    <string name="export_notice_hide">Ma lɛ́ xlɛ́ ó</string>
+    <string name="export_create">Blǒ faílu</string>
+    <string name="export_phase_preparing">Ɖò sɔsrɔ́ wɛ…</string>
+    <string name="export_phase_records">Ɖò nǔ wiwlán lɛ wlán wɛ…</string>
+    <string name="export_phase_attachments">Ɖò foto kpó gbè lɛ kpó gɔ́ na wɛ…</string>
+    <string name="export_phase_finishing">Ɖò fifó wɛ…</string>
+    <string name="export_failed">È sixu blǒ faílu ɔ́ ǎ. Vɔ́ tetɛ́n.</string>
+    <string name="export_storage_full">Fí ɔ́ kpé ǎ. Ɖe %1$s alǒ hú mɔ̌ síin bo lɛ́ vɔ́ tetɛ́n.</string>
+    <string name="export_ready">Faílu ɔ́ sɔgbe.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

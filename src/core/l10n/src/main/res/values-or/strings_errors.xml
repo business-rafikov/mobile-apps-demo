@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ଡିଭାଇସ୍ ଷ୍ଟୋରେଜ୍ ପୂର୍ଣ୍ଣ। କିଛି ସ୍ଥାନ ଖାଲି କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="errors_save_failed">ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="errors_settings_unreadable">ସେଟିଂସ ପଢ଼ିହେଉ ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="errors_settings_reset">ସେଟିଂସ ଖରାପ ହୋଇଯାଇଥିଲା ଏବଂ ରିସେଟ୍ କରାଯାଇଛି। ତାହା ଯାଞ୍ଚ କରନ୍ତୁ।</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Segin</string>
+    <string name="common_busy">A bɛ ka baara…</string>
+    <string name="common_busy_still_working">A bɛ ka baara hali bi. O bɛ se ka waati dɔɔnin ta.</string>
+    <string name="common_action_ok">Ɔwɔ</string>
+    <string name="common_action_cancel">A dabila</string>
+    <string name="common_search_label">Ɲinini</string>
+    <string name="common_search_nothing_found">Foyi ma sɔrɔ</string>
+    <string name="common_action_retry">A lajɛ tugun</string>
+    <string name="common_action_home">So</string>
+    <string name="common_action_filter">Woloma</string>
+    <string name="common_action_add_new">Kura fara a kan</string>
+    <string name="common_action_delete">A jɔsi</string>
+    <string name="common_action_done">A banna</string>
+    <string name="common_action_export">A labɔ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">A bɛ ka dabila…</string>
+    <string name="common_progress_cancel_title">A ka jɔ sisan wa?</string>
+    <string name="common_progress_cancel_body">Min kɛra fo sisan, o bɛna bɔ a la.</string>
+    <string name="common_progress_cancel_confirm">A jɔ</string>
+    <string name="common_progress_cancel_keep">Taa ɲɛ</string>
+</resources>

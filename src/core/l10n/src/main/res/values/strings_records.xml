@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown instead of the list while no record has been saved yet. Max 40 characters. -->
+    <string name="records_empty_title">No records yet</string>
+    <!-- Shown under records_empty_title. Max 120 characters. -->
+    <string name="records_empty_body_add">Records you add appear here.</string>
+    <!-- Shown when the list of records could not be read from the device's storage; a Retry button follows. Max 80 characters. -->
+    <string name="records_load_failed">The records could not be loaded.</string>
+    <!-- One line under a record in the list. %1$s = the field's label, %2$s = its value (e.g. "Enabled: Yes"). -->
+    <string name="records_list_field">%1$s: %2$s</string>
+    <!-- Chip above the record list that opens the list of sort orders. %1$s = the chosen order (e.g. "Newest first"). Max 40 characters. -->
+    <string name="records_sort_label">Sort: %1$s</string>
+    <!-- Chip above the record list that opens the values of one filter. %1$s = the filter's name (e.g. "Enabled"), %2$s = the chosen value (e.g. "Yes", or records_filter_any). Max 40 characters. -->
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <!-- Filter value that shows records with any value in the field (the filter is off). Max 15 characters. -->
+    <string name="records_filter_any">Any</string>
+    <!-- Chip above the record list that opens the filter form, and that form's title. Max 30 characters. -->
+    <string name="records_filter_more">More filters</string>
+    <!-- Explains the filter form above its groups (contacts, categories, task types…). Max 200 characters. -->
+    <string name="records_filter_form_body">Shows records that match at least one choice in every group you use. A category includes its subcategories.</string>
+    <!-- Group of the filter form with the task types (tasks_type_task, tasks_type_issue): records linked to such a task. Max 30 characters. -->
+    <string name="records_filter_task_types">Task types</string>
+    <!-- Button of the filter form that applies it and returns to the list. Max 25 characters. -->
+    <string name="records_filter_apply">Show records</string>
+    <!-- Shown instead of the list when the search or the filters leave no record. Max 80 characters. -->
+    <string name="records_no_match">No records match your search or filters.</string>
+    <!-- Button under records_no_match that empties the search and turns every filter off. Max 40 characters. -->
+    <string name="records_clear_search_and_filters">Clear search and filters</string>
+    <!-- Title of the confirmation before a record is deleted. Max 40 characters. -->
+    <string name="records_delete_title">Delete this record?</string>
+    <!-- Text of the confirmation before a record is deleted; records_delete_photos and records_delete_clips may follow. Max 160 characters. -->
+    <string name="records_delete_body">Its photos, audio clips, links and unsaved changes are deleted too. This cannot be undone.</string>
+    <!-- Line in the delete confirmation. %1$d = number of photos deleted with the record (at least 1). Max 40 characters. -->
+    <string name="records_delete_photos">Photos: %1$d</string>
+    <!-- Line in the delete confirmation. %1$d = number of audio clips deleted with the record (at least 1). Max 40 characters. -->
+    <string name="records_delete_clips">Audio clips: %1$d</string>
+    <!-- Title of the confirmation before the selected records of the list are deleted. Max 40 characters. -->
+    <string name="records_delete_many_title">Delete the selected records?</string>
+    <!-- Text of the confirmation before the selected records are deleted. Max 160 characters. -->
+    <string name="records_delete_many_body">Their photos, audio clips, links and unsaved changes are deleted too. This cannot be undone.</string>
+    <!-- Above the list while records are selected for deleting. %1$d = number of selected records. Max 25 characters. -->
+    <string name="records_selected_count">Selected: %1$d</string>
+    <!-- Button above the list in selection mode that selects every record the list shows (after search and filters). Max 20 characters. -->
+    <string name="records_select_all">Select all</string>
+    <!-- Short message when deleting a record or the selected records failed. Max 60 characters. -->
+    <string name="records_delete_failed">Deleting failed. Try again.</string>
+    <!-- Shown instead of the form when the opened record was deleted meanwhile (e.g. by the retention cleanup). Max 80 characters. -->
+    <string name="records_missing">This record no longer exists.</string>
+    <!-- Shown in a task or location form when no records are related to it. Max 40 characters. -->
+    <string name="records_item_none">No records</string>
+    <!-- Button in a task or location form that opens the list of records to choose related ones. Max 40 characters. -->
+    <string name="records_item_choose">Choose records</string>
+</resources>

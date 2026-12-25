@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ekhano kono location nei</string>
+    <string name="locations_no_match">Aapanaar filterer sange kono location mele ni.</string>
+    <string name="locations_new_title">Natun location</string>
+    <string name="locations_coordinates_label">Sthaanaanka</string>
+    <string name="locations_coordinates_get">Sthaanaanka nin</string>
+    <string name="locations_latitude">Akshaansha</string>
+    <string name="locations_longitude">Draaghimaansha</string>
+    <string name="locations_accuracy">Nirbhulataa</string>
+    <string name="locations_accuracy_meters">Nirbhulataa (m)</string>
+    <string name="locations_measured">Mapar somoy</string>
+    <string name="locations_coordinates_explanation">App 30 second parjanta ei deviceer abasthaan pare ebang sabcheye nirbhul phalaaphal raakhe.</string>
+    <string name="locations_precise">Nirbhul</string>
+    <string name="locations_approximate">Aanumaanik</string>
+    <string name="locations_failed">Abasthaan nirnay karaa yaayni.</string>
+    <string name="locations_off">Ei devicee location bandha aachhe.</string>
+    <string name="locations_permission_off">App ei deviceer location byabahaar karate paare naa. Aapani settingse anumati dite paaren.</string>
+    <string name="locations_item_choose">Location baachhun</string>
+</resources>

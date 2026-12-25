@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Weli diiwaan ma jiro</string>
+    <string name="records_empty_body_add">Diiwaannada aad ku darto halkan ayay ka muuqdaan.</string>
+    <string name="records_load_failed">Diiwaannada lama soo shubi karin.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kala soocid: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Dhammaan</string>
+    <string name="records_no_match">Diiwaan la mid ah raadintaada ama shaandhayntaada ma jiro.</string>
+    <string name="records_clear_search_and_filters">Nadiifi raadinta iyo shaandhaynta</string>
+    <string name="records_delete_title">Ma tirtirtaa diiwaankan?</string>
+    <string name="records_delete_body">Sawirradiisa, codadkiisa duuban, xiriirradiisa iyo isbeddellada aan la kaydin waa la tirtiri doonaa sidoo kale. Tan lama celin karo.</string>
+    <string name="records_delete_photos">Sawirro: %1$d</string>
+    <string name="records_delete_clips">Codad duuban: %1$d</string>
+    <string name="records_delete_many_title">Ma tirtirtaa diiwaannada la doortay?</string>
+    <string name="records_delete_many_body">Sawirradooda, codadkooda duuban, xiriirradooda iyo isbeddellada aan la kaydin waa la tirtiri doonaa sidoo kale. Tan lama celin karo.</string>
+    <string name="records_selected_count">La doortay: %1$d</string>
+    <string name="records_select_all">Dooro dhammaan</string>
+    <string name="records_delete_failed">Tirtiriddu way fashilantay. Mar kale isku day.</string>
+    <string name="records_missing">Diiwaankan ma jiro mar dambe.</string>
+    <string name="records_item_none">Diiwaan ma jiro</string>
+    <string name="records_item_choose">Dooro diiwaanno</string>
+    <string name="records_filter_more">Shaandhooyin kale</string>
+    <string name="records_filter_form_body">Waxay muujisaa diiwaannada ku habboon ugu yaraan hal doorasho koox kasta oo aad isticmaasho. Qaybtu waxay ku jirtaa qaybaheeda hoose.</string>
+    <string name="records_filter_task_types">Noocyada hawsha</string>
+    <string name="records_filter_apply">Tus diiwaannada</string>
+</resources>

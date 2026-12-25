@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">صفر سے تقسیم</string>
+    <string name="calculation_error_overflow">عدد بہت بڑا ہے</string>
+    <string name="calculation_error_invalid_input">غلط معلومات</string>
+    <string name="calculation_verify_results">سرکاری استعمال سے پہلے نتائج کی تصدیق کریں۔</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ਡਿਵਾਈਸ ਦੀ ਸਟੋਰੇਜ ਭਰ ਗਈ ਹੈ। ਕੁਝ ਥਾਂ ਖਾਲੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="errors_save_failed">ਸੇਵ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="errors_settings_unreadable">ਸੈਟਿੰਗਾਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕਦੀਆਂ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="errors_settings_reset">ਸੈਟਿੰਗਾਂ ਖਰਾਬ ਹੋ ਗਈਆਂ ਸਨ ਅਤੇ ਰੀਸੈੱਟ ਕਰ ਦਿੱਤੀਆਂ ਗਈਆਂ ਹਨ। ਉਹਨਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।</string>
+</resources>

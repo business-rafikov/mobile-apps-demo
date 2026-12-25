@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imɛ́li</string>
+    <string name="sharing_target_more">Ɖevo…</string>
+    <string name="sharing_target_save">Hɛn dó nǔ élɔ́ mɛ</string>
+    <string name="sharing_subject">%1$s – nǔ ɖiɖetɔ́n, %2$s</string>
+    <string name="sharing_body">Faílu e è gɔ́ na é: %2$s, nǔ wiwlán: %1$d</string>
+    <string name="sharing_large_file">Faílu élɔ́ kló (%1$s). Imɛ́li azɔ̌watɔ́ gègě nɔ gbɛ́ faílu e hú 20 MB lɛ é.</string>
+    <string name="sharing_app_missing">È sixu hun aplikasyɔ́n élɔ́ ǎ. Cyán ɖevo.</string>
+    <string name="sharing_file_expired">Faílu ɔ́ sɔ́ ɖè ǎ. Lɛ́ blǒ.</string>
+    <string name="sharing_saved">È hɛn faílu ɔ́</string>
+    <string name="sharing_save_failed">È sixu hɛn faílu ɔ́ ǎ. Vɔ́ tetɛ́n.</string>
+    <string name="sharing_history_title">Wěma e è sɛ́dó kpo e è má lɛ é kpo</string>
+    <string name="sharing_history_empty">Wěma ɖě ko ɖè ǎ</string>
+    <string name="sharing_history_note">Tó élɔ́ nɔ ɖexlɛ́ ɖɔ wěma ɔ wá alǒ é ma wá ǎ.</string>
+    <string name="sharing_history_other_app">Aplikasyɔ́n ɖevo</string>
+    <string name="sharing_history_encrypted">È chiffré</string>
+</resources>

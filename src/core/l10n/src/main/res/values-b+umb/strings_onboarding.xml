@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Nola elimi liove</string>
+    <string name="onboarding_continue">Amamako</string>
+    <string name="onboarding_adult_title">O kuete olianyamo 18 ale vi pita?</string>
+    <string name="onboarding_adult_body">Aplicação eyi yolosekulu lika. Tu lekisa okuti o kuete olianyamo 18 ale vi pita.</string>
+    <string name="onboarding_adult_yes">Ewa, ndi kuete olianyamo 18</string>
+    <string name="onboarding_adult_no">Sio</string>
+    <string name="onboarding_not_adult_title">Olosekulu lika</string>
+    <string name="onboarding_not_adult_body">O sukila oku kala lolianyamo 18 ale vi pita oco u talame aplicação eyi.</string>
+    <string name="onboarding_close_app">Ika aplicação</string>
+    <string name="onboarding_terms_title">Olocipango lohueli</string>
+    <string name="onboarding_terms_body">Yulula kuenda u tanga ukanda umosi-umosi u kasi kemo. Eci o kemba Tava, o tava Olocipango viokulikuata kuenda o lekisa okuti wa tanga Ocipango cohueli.</string>
+    <string name="onboarding_terms_updated_title">Olocipango viokaliye</string>
+    <string name="onboarding_terms_updated_body">Olokanda vietu violocipango via pongoloka. Yulula kuenda u tanga ukanda umosi-umosi u kasi kemo, noke u kemba Tava oco u amamako oku talama aplicação.</string>
+    <string name="onboarding_terms_opened">Wa yululiwa</string>
+    <string name="onboarding_terms_not_opened">Ka wa yululiwile</string>
+    <string name="onboarding_terms_open_hint">Yulula ukanda umosi-umosi oco Tava yi lilonga.</string>
+    <string name="onboarding_terms_accept">Tava</string>
+    <string name="onboarding_encryption_title">Olosapi viove locisuamo</string>
+    <string name="onboarding_encryption_body">Kefetikilo, olosapi viove vi lundiwa ka vi kuete ocisuamo vocikuata eci. Nda o yongola ocisuamo, ci yulula osimbu ka nyihile olosapi via velapo: olosapi via lundiwa ka vi kuete ocisuamo ka vi pondola oku sukuluiwa ciwa vocitumba coku lunda vocikuata noke.</string>
+    <string name="onboarding_encryption_turn_on">Yulula ocisuamo</string>
+    <string name="onboarding_encryption_not_now">Ka cilo</string>
+    <string name="onboarding_region_title">Ofeka lolombongo</string>
+    <string name="onboarding_region_body">Ofeka yove yi lekisa ndomo atendelo, oloneke kuenda atendelo o telefone a limbuka. Olombongo vi talavaya kolondando viosi vio aplicação.</string>
+    <string name="onboarding_region_country_label">Ofeka ale ocitumba</string>
+    <string name="onboarding_region_currency_choose">Nola olombongo</string>
+</resources>

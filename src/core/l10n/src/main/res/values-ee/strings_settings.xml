@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Nusianu</string>
+    <string name="settings_section_data">Nyatakakawo</string>
+    <string name="settings_language">App la ƒe gbe</string>
+    <string name="settings_system_default">Mɔ̃a ƒe ɖoɖo</string>
+    <string name="settings_region">Nutoa ƒe ɖoɖo</string>
+    <string name="settings_theme">Dzedzeme</string>
+    <string name="settings_theme_light">Kekeli</string>
+    <string name="settings_theme_dark">Viviti</string>
+    <string name="settings_currency_change">Ga home siwo woŋlɔ xoxo la ƒe xexlẽme metrɔna o, ga yeyea me ko woaɖe wo afia le.</string>
+    <string name="settings_icon_style">Nɔnɔmetatawo ƒe nɔnɔme</string>
+    <string name="settings_icon_multicolored">Amadede geɖe</string>
+    <string name="settings_icon_black_white">Yibɔ kple ɣi</string>
+    <string name="settings_export_format">Nɔnɔme si li xoxo</string>
+    <string name="settings_export_delimiter">CSV mamadzesi</string>
+    <string name="settings_delimiter_region">Le nutoa nu</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Gbe si me woaɖee ɖo</string>
+    <string name="settings_same_as_app">Abe app la ene</string>
+    <string name="settings_export_region">Nutoa ƒe nɔnɔme na ɖeɖeɖo</string>
+    <string name="settings_export_machine">Na kɔmpiutawo (ISO)</string>
+    <string name="settings_export_value_keys">De asixɔxɔ ƒe kɔdawo eme</string>
+    <string name="settings_export_recipient">Email xɔla si li xoxo</string>
+    <string name="settings_export_subject">Email ƒe tanya</string>
+    <string name="settings_export_notice">Ɖe adzamenyawo ƒe nyanyana fia hafi nàɖee ɖo</string>
+    <string name="settings_search_accents">Didi meléa ŋku ɖe gbeɖiɖidzesiwo ŋu o</string>
+</resources>

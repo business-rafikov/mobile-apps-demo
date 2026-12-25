@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Awadhi (Latin)</string>
+    <string name="languages_group_africa_european">Africa – Europi bhaasa</string>
+    <string name="languages_group_europe">Europe</string>
+    <string name="languages_group_africa_indigenous">Africa – desi bhaasa</string>
+    <string name="languages_group_central_asia">Madhya Asia</string>
+    <string name="languages_group_east_asia">Poorbi Asia</string>
+    <string name="languages_group_south_asia">Bharat, Pakistan aur padosi des</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Madhya Poorab</string>
+    <string name="languages_group_southeast_asia">Dakkhin-Poorbi Asia</string>
+    <string name="languages_country_section">%1$s kai bhaasa</string>
+    <string name="languages_country_section_unknown">Sujhaai bhaasa</string>
+</resources>

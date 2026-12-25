@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device ro storage bhareejgyo. Thodi jagaan khaali karo ar paachho koshish karo.</string>
+    <string name="errors_save_failed">Sahej neen sakya. Paachho koshish karo.</string>
+    <string name="errors_settings_unreadable">Setting padhi neen ja sakai. Paachho koshish karo.</string>
+    <string name="errors_settings_reset">Setting kharab hoygi hi ar reset kar di gi hai. Unnai jaancho.</string>
+</resources>

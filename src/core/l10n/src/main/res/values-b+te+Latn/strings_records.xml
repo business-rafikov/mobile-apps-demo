@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Inkaa recordlu levu</string>
+    <string name="records_empty_body_add">Meeru jodinchina recordlu ikkada kanipistaayi.</string>
+    <string name="records_load_failed">Recordlanu load cheyalekapoyaamu.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kraman: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Edainaa</string>
+    <string name="records_no_match">Mee shodhana ledaa filterlaku saripoye record ledu.</string>
+    <string name="records_clear_search_and_filters">Shodhana, filterlu teesiveyandi</string>
+    <string name="records_delete_title">Ee recordnu tolaginchaalaa?</string>
+    <string name="records_delete_body">Deeni photolu, audio cliplu, linklu mariyu save cheyani maarpulu kooda tolagincabadataayi. Deenni raddu cheyalemu.</string>
+    <string name="records_delete_photos">Photolu: %1$d</string>
+    <string name="records_delete_clips">Audio cliplu: %1$d</string>
+    <string name="records_delete_many_title">Enchukunna recordlanu tolaginchaalaa?</string>
+    <string name="records_delete_many_body">Vaati photolu, audio cliplu, linklu mariyu save cheyani maarpulu kooda tolagincabadataayi. Deenni raddu cheyalemu.</string>
+    <string name="records_selected_count">Enchukunnavi: %1$d</string>
+    <string name="records_select_all">Anni enchukondi</string>
+    <string name="records_delete_failed">Tolaginchadam viphalamaindi. Mallee prayatninchandi.</string>
+    <string name="records_missing">Ee record ika ledu.</string>
+    <string name="records_item_none">Recordlu levu</string>
+    <string name="records_item_choose">Recordlu enchukondi</string>
+    <string name="records_filter_more">Marinni filterlu</string>
+    <string name="records_filter_form_body">Meeru vaade prati samoohamlo kaneesam oka empikaku saripoye recordlanu choopistundi. Vargamlo daani upavargaalu kooda untaayi.</string>
+    <string name="records_filter_task_types">Pani rakaalu</string>
+    <string name="records_filter_apply">Recordlu choopinchu</string>
+</resources>

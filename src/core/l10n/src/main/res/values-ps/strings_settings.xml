@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">عمومي</string>
+    <string name="settings_section_data">ډاټا</string>
+    <string name="settings_language">د اپلیکیشن ژبه</string>
+    <string name="settings_system_default">د سیسټم اصلي</string>
+    <string name="settings_region">د سیمې بڼه</string>
+    <string name="settings_theme">رنګ بڼه</string>
+    <string name="settings_theme_light">روښانه</string>
+    <string name="settings_theme_dark">تیاره</string>
+    <string name="settings_currency_change">مخکې لیکل شوې پیسې هماغه شمېرې پاتې کېږي، یوازې په نوې اسعارو ښودل کېږي.</string>
+    <string name="settings_icon_style">د انځورنو بڼه</string>
+    <string name="settings_icon_multicolored">څو رنګه</string>
+    <string name="settings_icon_black_white">تور او سپین</string>
+    <string name="settings_export_format">اصلي بڼه</string>
+    <string name="settings_export_delimiter">د CSV بېلوونکی</string>
+    <string name="settings_delimiter_region">د سیمې له مخې</string>
+    <string name="settings_delimiter_comma">کامه (,)</string>
+    <string name="settings_delimiter_semicolon">سیمي‌کولن (;)</string>
+    <string name="settings_delimiter_tab">ټب</string>
+    <string name="settings_export_language">د صادرولو ژبه</string>
+    <string name="settings_same_as_app">لکه اپلیکیشن</string>
+    <string name="settings_export_region">د صادرولو د سیمې بڼه</string>
+    <string name="settings_export_machine">د کمپیوټرونو لپاره (ISO)</string>
+    <string name="settings_export_value_keys">د ارزښتونو کوډونه شامل کړئ</string>
+    <string name="settings_export_recipient">د برېښنالیک اصلي ترلاسه کوونکی</string>
+    <string name="settings_export_subject">د برېښنالیک موضوع</string>
+    <string name="settings_export_notice">له صادرولو مخکې د محرمیت خبرتیا وښایئ</string>
+    <string name="settings_search_accents">لټون د غږ نښو ته پام نه کوي</string>
+</resources>

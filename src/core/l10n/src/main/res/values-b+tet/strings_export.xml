@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formatu</string>
+    <string name="export_file_summary">Rezumu</string>
+    <string name="export_file_created">Kria iha</string>
+    <string name="export_count">Rejistu: %1$d</string>
+    <string name="export_format_xlsx">Folla kálkulu (XLSX)</string>
+    <string name="export_format_csv">Tabela simples (CSV)</string>
+    <string name="export_format_txt">Testu bele lee (TXT)</string>
+    <string name="export_include_photos">Inklui foto</string>
+    <string name="export_include_audio">Inklui klip audio</string>
+    <string name="export_state_protected">Ficheiru sira sei proteje ho liafuan-xave.</string>
+    <string name="export_state_unprotected">Ficheiru sira la proteje. Ema ne\'ebé de\'it mak simu ficheiru bele lee, inklui servisu mensajen ka email.</string>
+    <string name="export_password_label">Liafuan-xave</string>
+    <string name="export_password_show">Hatudu liafuan-xave</string>
+    <string name="export_password_hide">Subar liafuan-xave</string>
+    <string name="export_password_generate">Kria liafuan-xave</string>
+    <string name="export_password_too_short">Uza pelumenus karakter %1$d.</string>
+    <string name="export_password_weak">Liafuan-xave fraku</string>
+    <string name="export_password_medium">Liafuan-xave médiu</string>
+    <string name="export_password_strong">Liafuan-xave forte</string>
+    <string name="export_password_guidance">Haruka liafuan-xave liuhusi dalan seluk, la\'ós hanesan ficheiru. Simu-na\'in presiza programa ne\'ebé loke ficheiru ZIP ho enkriptasaun AES, hanesan 7-Zip, WinRAR ka Keka.</string>
+    <string name="export_notice_title">Molok esporta</string>
+    <string name="export_notice_body">• Ficheiru sai husi protesaun aplikasaun ida-ne\'e.\n• Ita responsavel ba sé mak simu no oinsá Ita haruka.\n• Dadus pesoál ne\'ebé haruka liuhusi mensajeiru ka email bele tama iha lei protesaun dadus nia okos.</string>
+    <string name="export_notice_hide">Keta hatudu tan</string>
+    <string name="export_create">Kria ficheiru</string>
+    <string name="export_phase_preparing">Prepara hela…</string>
+    <string name="export_phase_records">Hakerek hela rejistu sira…</string>
+    <string name="export_phase_attachments">Aumenta hela foto no klip audio…</string>
+    <string name="export_phase_finishing">Hakotu hela…</string>
+    <string name="export_failed">La bele kria ficheiru. Koko fali.</string>
+    <string name="export_storage_full">Fatin la to\'o. Halo mamuk pelumenus %1$s no koko fali.</string>
+    <string name="export_ready">Ficheiru prontu ona.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

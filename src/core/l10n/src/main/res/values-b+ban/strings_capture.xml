@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ngwacen QR</string>
+    <string name="capture_qr_tips_body">QR kawacen ring piranti puniki saking gambar ragane. Mangda asilipun becik:\n• Foto asiki QR kemanten. Yening gambar nyihnayang makudang-kudang QR sane malianan, nenten wenten sane kawacen.\n• Ranjingang sami QR ring gambar, taler pinggir galang ring sakiwa-tengennyane.\n• Pastiang QR jelas, galangipun cukup, nenten kaliwat alit tur kafoto saking ajeng.\n• Hindarin pantulan sinar, lipetan miwah permukaan sane bengkung.\nWenten QR sane nenten prasida kawacen: sane rusak utawi akeh hiasannyane (logo ageng, kontras andap), soroh alit minakadi Micro QR miwah QR persegi dawa, QR sane kapah dados makudang-kudang code sane masambung, miwah soroh barcode sane lianan.</string>
+    <string name="capture_barcode_tips_title">Ngwacen barcode</string>
+    <string name="capture_barcode_tips_body">Barcode kawacen ring piranti puniki saking gambar ragane. Mangda asilipun becik:\n• Foto asiki barcode kemanten. Yening gambar nyihnayang makudang-kudang barcode sane malianan, nenten wenten sane kawacen.\n• Ranjingang sami barcode ring gambar, taler pinggir galang ring kakalih muncukipun.\n• Gamel kamera lempeng tur nampekang mangda garis-garisipun ngebekin akehan linggah gambar, tur pastiang garis-garise jelas.\n• Hindarin pantulan sinar miwah permukaan sane bengkung.\nWenten barcode sane nenten prasida kawacen: sane rusak, kapotong utawi kaliwat alit, barcode sane matumpuk, miwah code 2D minakadi QR.</string>
+    <string name="capture_action_save">Simpen</string>
+    <string name="capture_saved">Cathetan sampun kasimpen</string>
+    <string name="capture_save_failed">Cathetan nenten prasida kasimpen. Cobin malih.</string>
+    <string name="capture_unsaved_title">Kutang isian?</string>
+    <string name="capture_unsaved_body">Cathetan puniki durung kasimpen. Yening ragane medal mangkin, isian ragane ical.</string>
+    <string name="capture_unsaved_discard">Kutang</string>
+    <string name="capture_unsaved_keep">Lanturang ngedit</string>
+    <string name="capture_draft_resume_text">Ragane madue cathetan sane durung kasimpen saking %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ragane madue pangubah sane durung kasimpen saking %1$s.</string>
+    <string name="capture_draft_resume">Lanturang</string>
+    <string name="capture_draft_discard">Kutang puniki</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d saking %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahang paling akidik %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Ambil foto</string>
+    <string name="capture_photo_choose">Pilih foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Riinan</string>
+    <string name="capture_attachment_later">Durian</string>
+    <string name="capture_attachment_remove">Ilangang</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d saking %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahang paling akidik %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kantos %1$s ring sabilang klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Putar</string>
+    <string name="capture_audio_stop_playback">Rarianang</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Pilih file audio</string>
+    <string name="capture_audio_recording">Ngrekam %1$s</string>
+    <string name="capture_audio_stop_recording">Rarianang</string>
+    <string name="capture_media_processing">Kaproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Anggen ngrekam klip audio, aplikasi puniki merluang akses ka mikrofon. Aplikasi puniki ngrekam wantah rikala ragane ngrekam klip, tur nyimpen klip ring piranti puniki.</string>
+    <string name="capture_microphone_continue">Lanturang</string>
+    <string name="capture_microphone_off">Akses mikrofon kamatiang anggen aplikasi puniki, nika mawinan nenten prasida ngrekam. Ragane prasida ngidupang ring pangaturan aplikasi, utawi nambahang file audio kemanten.</string>
+    <string name="capture_microphone_settings">Ungkab pangaturan</string>
+    <string name="capture_scan_take_picture">Ambil gambar</string>
+    <string name="capture_scan_choose_picture">Pilih gambar</string>
+    <string name="capture_scan_not_found">Nenten wenten code sane kapanggih ring gambar. Cingak tips tur cobin malih.</string>
+    <string name="capture_scan_several">Gambar nyihnayang makudang-kudang code. Foto asiki code kemanten.</string>
+    <string name="capture_scan_unreadable">Gambar puniki nenten prasida kawacen.</string>
+    <string name="capture_photo_limit">Cathetan puniki sampun madue foto pinih akeh sane kaicen.</string>
+    <string name="capture_photo_unreadable">Foto puniki nenten prasida kanggen.</string>
+    <string name="capture_audio_limit">Cathetan puniki sampun madue klip audio pinih akeh sane kaicen.</string>
+    <string name="capture_audio_too_long">Klip audio puniki kaliwat dawa.</string>
+    <string name="capture_audio_unreadable">File audio puniki nenten prasida kanggen.</string>
+    <string name="capture_audio_recording_failed">Ngrekam nenten prasida kakawitin. Cobin malih.</string>
+    <string name="capture_audio_playback_failed">Klip audio puniki nenten prasida kaputar.</string>
+</resources>

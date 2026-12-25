@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Pa ankor annan rezistr</string>
+    <string name="records_empty_body_add">Bann rezistr ki ou azoute pou paret isi.</string>
+    <string name="records_load_failed">Pa\'n kapab sarz bann rezistr.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Lord: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nenport</string>
+    <string name="records_no_match">Okenn rezistr pa koresponn avek ou rod oubyen filt.</string>
+    <string name="records_clear_search_and_filters">Efase rod ek filt</string>
+    <string name="records_delete_title">Efase sa rezistr?</string>
+    <string name="records_delete_body">Son bann foto, klip odyo, lyen ek sanzman ki pa sove pou ganny efase osi. Sa pa kapab ganny defer.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip odyo: %1$d</string>
+    <string name="records_delete_many_title">Efase bann rezistr ki\'n ganny swazir?</string>
+    <string name="records_delete_many_body">Zot bann foto, klip odyo, lyen ek sanzman ki pa sove pou ganny efase osi. Sa pa kapab ganny defer.</string>
+    <string name="records_selected_count">Swazir: %1$d</string>
+    <string name="records_select_all">Swazir tou</string>
+    <string name="records_delete_failed">Efasman pa\'n reisi. Esey ankor.</string>
+    <string name="records_missing">Sa rezistr pa egziste ankor.</string>
+    <string name="records_item_none">Okenn rezistr</string>
+    <string name="records_item_choose">Swazir bann rezistr</string>
+    <string name="records_filter_more">Plis filt</string>
+    <string name="records_filter_form_body">I montre bann rezistr ki koresponn avek omwen en swa dan sak group ki ou servi. En kategori i enkli son bann sou-kategori.</string>
+    <string name="records_filter_task_types">Kalite travay</string>
+    <string name="records_filter_apply">Montre bann rezistr</string>
+</resources>

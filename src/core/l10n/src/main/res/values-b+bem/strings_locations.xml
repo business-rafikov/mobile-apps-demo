@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Takuli ififulo</string>
+    <string name="locations_no_match">Takuli cifulo icilingene ne fyo mulefwaya.</string>
+    <string name="locations_new_title">Icifulo cipya</string>
+    <string name="locations_coordinates_label">Amakoodineti</string>
+    <string name="locations_coordinates_get">Poka amakoodineti</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ukulungika</string>
+    <string name="locations_accuracy_meters">Ukulungika (m)</string>
+    <string name="locations_measured">Inshita yapiminwe</string>
+    <string name="locations_coordinates_explanation">App ilabelenga apo iyi foni ili ukufika kuma sekondi 30 no kusunga icalungika ukucila.</string>
+    <string name="locations_precise">Ukulungika</string>
+    <string name="locations_approximate">Mupepi</string>
+    <string name="locations_failed">Icifulo tacishibikwe.</string>
+    <string name="locations_off">Location nailala pali iyi foni.</string>
+    <string name="locations_permission_off">App tayasuminishiwa ukubomfya location ya iyi foni. Kuti mwasuminisha muli settings.</string>
+    <string name="locations_item_choose">Saleni ififulo</string>
+</resources>

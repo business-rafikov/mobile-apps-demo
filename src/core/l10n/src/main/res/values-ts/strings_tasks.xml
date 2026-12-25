@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">A ku si va na mintirho</string>
+    <string name="tasks_empty_body">Mintirho leyi u yi engetelaka yi ta humelela laha.</string>
+    <string name="tasks_no_match">A ku na ntirho lowu fambelanaka na sefo ya wena.</string>
+    <string name="tasks_new_title">Ntirho lowuntshwa</string>
+    <string name="tasks_show_done">Kombisa mintirho leyi hetiweke</string>
+    <string name="tasks_description_label">Nhlamuselo</string>
+    <string name="tasks_details_label">Vuxokoxoko</string>
+    <string name="tasks_severity_label">Nkoka</string>
+    <string name="tasks_severity_standard">Wa ntolovelo</string>
+    <string name="tasks_severity_important">Wa nkoka</string>
+    <string name="tasks_severity_critical">Wa nkoka swinene</string>
+    <string name="tasks_type_task">Ntirho</string>
+    <string name="tasks_type_issue">Xiphiqo</string>
+    <string name="tasks_deadline_label">Nkarhi wo hetelela</string>
+    <string name="tasks_cost_label">Hakelo</string>
+    <string name="tasks_done_label">Wu hetiwile</string>
+    <string name="tasks_assignee_label">Mutirhi</string>
+    <string name="tasks_assignee_choose">Hlawula mutirhi</string>
+    <string name="tasks_item_choose">Hlawula mintirho</string>
+</resources>

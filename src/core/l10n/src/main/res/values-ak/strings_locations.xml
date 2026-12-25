@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Mmeaeɛ biara nni hɔ</string>
+    <string name="locations_no_match">Beaeɛ biara ne wo nhwehwɛmu nhyia.</string>
+    <string name="locations_new_title">Beaeɛ foforɔ</string>
+    <string name="locations_coordinates_label">Koɔdinet</string>
+    <string name="locations_coordinates_get">Gye koɔdinet</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Pɛpɛɛpɛyɛ</string>
+    <string name="locations_accuracy_meters">Pɛpɛɛpɛyɛ (m)</string>
+    <string name="locations_measured">Bere a wɔsusuwii</string>
+    <string name="locations_coordinates_explanation">App no kenkan baabi a fon yi wɔ kɔsi sɛkɛnd 30 na ɛkora deɛ ɛyɛ pɛpɛɛpɛ paa.</string>
+    <string name="locations_precise">Pɛpɛɛpɛ</string>
+    <string name="locations_approximate">Bɛyɛ</string>
+    <string name="locations_failed">Yɛantumi anhu baabi a ɛwɔ.</string>
+    <string name="locations_off">Wɔadum beaeɛ dwumadie wɔ fon yi so.</string>
+    <string name="locations_permission_off">App no nni kwan sɛ ɛhunu baabi a fon yi wɔ. Wobɛtumi ama kwan wɔ nhyehyɛeɛ mu.</string>
+    <string name="locations_item_choose">Yi mmeaeɛ</string>
+</resources>

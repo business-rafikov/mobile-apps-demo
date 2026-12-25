@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Yai kele ve nimero ya telefone ya mbote. Yidika yo, to pona insi na yo mpi katula ba nimero ya kuluta.</string>
+    <string name="form_phone_country_choose">Pona insi</string>
+    <string name="form_phone_country_title">Insi ya nimero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Bo me sadila yo ntama mingi ve</string>
+    <string name="form_phone_country_all">Ba insi yonso mpi ba ndambu</string>
+    <string name="form_error_required">Yo ke vingilama</string>
+    <string name="form_error_not_a_number">Sonika nimero.</string>
+    <string name="form_error_ambiguous_number">Nimero yai ke monana mbote ve. Sadila %1$s sambu na ba desimale mpi kotisa ve bidimbu ya kukabula ba funda.</string>
+    <string name="form_error_format">Mutindu ya kusonika kele ve ya mbote.</string>
+    <string name="form_error_below_min">Fwete vanda ata %1$s.</string>
+    <string name="form_error_above_max">Fwete luta ve %1$s.</string>
+    <string name="form_error_phone_characters">Sadila kaka ba nimero, +, bisika ya mpamba, ba tirè mpi ba parantèse.</string>
+    <string name="form_error_email">Sonika adresi ya email bonso name@example.com.</string>
+    <string name="form_error_no_currency">Mbongo ve me tulama. Pona mosi na Ba paramètre.</string>
+    <string name="form_error_scan">Code yai ke sadila ve. Tanga yo diaka.</string>
+    <string name="form_error_value">Ntalu yai ke sadila ve. Kotisa yo diaka.</string>
+    <string name="form_error_messenger_no_phone">Kisalu yai ke sosaka ve bantu na nimero ya telefone. Kotisa zina ya musadili.</string>
+    <string name="form_error_messenger_username">Zina ya musadili to ID yai kele ve ya mbote sambu na kisalu yai.</string>
+    <string name="form_error_messenger_link">Lien yai kele ve lien ya profil ya kisalu yai.</string>
+    <string name="form_error_messenger_workspace">Kotisa zina ya workspace na adresi na yo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Kotisa zina ya messenger (tii bisono 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Kotisa bisono %d ata fioti.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Sadila bisono %d kaka to fioti.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Sadila ba nimero %d kaka na nima ya virgule.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pona bima %d ata fioti.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pona bima %d kaka to fioti.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Bo me tula ve</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Ve</string>
+    <string name="form_action_clear">Katula</string>
+    <string name="form_time_title">Pona ntangu</string>
+    <string name="form_currency_title">Mbongo</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nimero ya telefone</string>
+    <string name="form_messenger_kind_username">Zina ya musadili</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya mumbanza</string>
+    <string name="form_scan_none">Kima ve me tangama ntete</string>
+    <string name="form_scan_read">Tanga na kifwanisu</string>
+    <string name="form_scan_read_again">Tanga diaka</string>
+    <string name="form_scan_format">Mutindu: %1$s</string>
+    <string name="form_photos_label">Bifwanisu</string>
+    <string name="form_clips_label">Bitini ya ndinga</string>
+</resources>

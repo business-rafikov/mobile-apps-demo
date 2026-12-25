@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ਫ਼ਾਰਮੈਟ</string>
+    <string name="export_file_summary">ਸਾਰ</string>
+    <string name="export_file_created">ਬਣਾਇਆ ਗਿਆ</string>
+    <string name="export_count">ਰਿਕਾਰਡ: %1$d</string>
+    <string name="export_format_xlsx">ਸਪ੍ਰੈਡਸ਼ੀਟ (XLSX)</string>
+    <string name="export_format_csv">ਸਾਦੀ ਸਾਰਣੀ (CSV)</string>
+    <string name="export_format_txt">ਪੜ੍ਹਨਯੋਗ ਲਿਖਤ (TXT)</string>
+    <string name="export_include_photos">ਫ਼ੋਟੋਆਂ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="export_include_audio">ਆਡੀਓ ਕਲਿੱਪ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="export_state_protected">ਫਾਈਲਾਂ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਰਹਿਣਗੀਆਂ।</string>
+    <string name="export_state_unprotected">ਫਾਈਲਾਂ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਰਹਿਣਗੀਆਂ। ਜਿਸ ਨੂੰ ਵੀ ਫਾਈਲ ਮਿਲੇ ਉਹ ਇਸ ਨੂੰ ਪੜ੍ਹ ਸਕਦਾ ਹੈ, ਸੁਨੇਹਾ ਜਾਂ ਈਮੇਲ ਸੇਵਾ ਵੀ।</string>
+    <string name="export_password_label">ਪਾਸਵਰਡ</string>
+    <string name="export_password_show">ਪਾਸਵਰਡ ਦਿਖਾਓ</string>
+    <string name="export_password_hide">ਪਾਸਵਰਡ ਲੁਕਾਓ</string>
+    <string name="export_password_generate">ਪਾਸਵਰਡ ਬਣਾਓ</string>
+    <string name="export_password_too_short">ਘੱਟੋ-ਘੱਟ %1$d ਅੱਖਰ ਵਰਤੋ।</string>
+    <string name="export_password_weak">ਕਮਜ਼ੋਰ ਪਾਸਵਰਡ</string>
+    <string name="export_password_medium">ਦਰਮਿਆਨਾ ਪਾਸਵਰਡ</string>
+    <string name="export_password_strong">ਮਜ਼ਬੂਤ ਪਾਸਵਰਡ</string>
+    <string name="export_password_guidance">ਪਾਸਵਰਡ ਫਾਈਲ ਤੋਂ ਵੱਖਰੇ ਰਾਹ ਭੇਜੋ। ਲੈਣ ਵਾਲੇ ਨੂੰ AES ਨਾਲ ਇਨਕ੍ਰਿਪਟ ZIP ਫਾਈਲਾਂ ਖੋਲ੍ਹਣ ਵਾਲਾ ਪ੍ਰੋਗਰਾਮ ਚਾਹੀਦਾ ਹੈ, ਜਿਵੇਂ 7-Zip, WinRAR ਜਾਂ Keka।</string>
+    <string name="export_notice_title">ਨਿਰਯਾਤ ਤੋਂ ਪਹਿਲਾਂ</string>
+    <string name="export_notice_body">• ਫਾਈਲ ਇਸ ਐਪ ਦੀ ਸੁਰੱਖਿਆ ਤੋਂ ਬਾਹਰ ਚਲੀ ਜਾਂਦੀ ਹੈ।\n• ਇਹ ਕਿਸ ਨੂੰ ਮਿਲਦੀ ਹੈ ਅਤੇ ਤੁਸੀਂ ਕਿਵੇਂ ਭੇਜਦੇ ਹੋ, ਇਸ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਤੁਹਾਡੀ ਹੈ।\n• ਮੈਸੇਂਜਰ ਜਾਂ ਈਮੇਲ ਰਾਹੀਂ ਭੇਜੇ ਨਿੱਜੀ ਡਾਟਾ \'ਤੇ ਡਾਟਾ ਸੁਰੱਖਿਆ ਕਾਨੂੰਨ ਲਾਗੂ ਹੋ ਸਕਦਾ ਹੈ।</string>
+    <string name="export_notice_hide">ਦੁਬਾਰਾ ਨਾ ਦਿਖਾਓ</string>
+    <string name="export_create">ਫਾਈਲ ਬਣਾਓ</string>
+    <string name="export_phase_preparing">ਤਿਆਰੀ ਹੋ ਰਹੀ ਹੈ…</string>
+    <string name="export_phase_records">ਰਿਕਾਰਡ ਲਿਖੇ ਜਾ ਰਹੇ ਹਨ…</string>
+    <string name="export_phase_attachments">ਫ਼ੋਟੋਆਂ ਅਤੇ ਆਡੀਓ ਕਲਿੱਪ ਜੋੜੇ ਜਾ ਰਹੇ ਹਨ…</string>
+    <string name="export_phase_finishing">ਪੂਰਾ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="export_failed">ਫਾਈਲ ਨਹੀਂ ਬਣ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="export_storage_full">ਕਾਫ਼ੀ ਥਾਂ ਨਹੀਂ ਹੈ। ਘੱਟੋ-ਘੱਟ %1$s ਖਾਲੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="export_ready">ਫਾਈਲ ਤਿਆਰ ਹੈ।</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Padha</string>
+    <string name="common_busy">Kaar bohag a int…</string>
+    <string name="common_busy_still_working">Angat kaar bohag a int. Ishi a kamme wahd lagit.</string>
+    <string name="common_action_ok">Shar int</string>
+    <string name="common_action_cancel">Mansookh bikanit</string>
+    <string name="common_search_label">Shohaaz bikanit</string>
+    <string name="common_search_nothing_found">Hich dast na kapt</string>
+    <string name="common_action_retry">Padha jahd bikanit</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nokeen izaafa bikanit</string>
+    <string name="common_action_delete">Gaar bikanit</string>
+    <string name="common_action_done">Halaas</string>
+    <string name="common_action_export">Dar kanag</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Mansookh beet…</string>
+    <string name="common_progress_cancel_title">Noon bidaarit?</string>
+    <string name="common_progress_cancel_body">Taan noon kortagen kaar door dayag beet.</string>
+    <string name="common_progress_cancel_confirm">Bidaarit</string>
+    <string name="common_progress_cancel_keep">Barjam daar</string>
+</resources>

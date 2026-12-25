@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sort option of the record list: most recently created records first. Max 30 characters. -->
+    <string name="domain_list_sort_newest">Newest first</string>
+    <!-- Sort option of the record list: earliest created records first. Max 30 characters. -->
+    <string name="domain_list_sort_oldest">Oldest first</string>
+    <!-- Sort option of the record list: alphabetical by the record's title, in the order of the user's language. Max 30 characters. -->
+    <string name="domain_list_sort_title">Title A–Z</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">A ku si va na tirhekhodo</string>
+    <string name="records_empty_body_add">Tirhekhodo leti u ti engetelaka ti humelela laha.</string>
+    <string name="records_load_failed">Tirhekhodo a ti layicheki.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Hlela: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Hinkwaswo</string>
+    <string name="records_no_match">A ku na tirhekhodo leti fambelanaka ni ku lavisisa kumbe swihluti swa wena.</string>
+    <string name="records_clear_search_and_filters">Sula ku lavisisa ni swihluti</string>
+    <string name="records_delete_title">Sula rhekhodo leyi?</string>
+    <string name="records_delete_body">Swifaniso swa yona, tikhilipi ta mpfumawulo, swihlanganisi ni ku cinca loku nga hlayisiwangiki swi ta suriwa na swona. Leswi a swi nge tlheriseriwi endzhaku.</string>
+    <string name="records_delete_photos">Swifaniso: %1$d</string>
+    <string name="records_delete_clips">Tikhilipi ta mpfumawulo: %1$d</string>
+    <string name="records_delete_many_title">Sula tirhekhodo leti hlawuriweke?</string>
+    <string name="records_delete_many_body">Swifaniso swa tona, tikhilipi ta mpfumawulo, swihlanganisi ni ku cinca loku nga hlayisiwangiki swi ta suriwa na swona. Leswi a swi nge tlheriseriwi endzhaku.</string>
+    <string name="records_selected_count">Leti hlawuriweke: %1$d</string>
+    <string name="records_select_all">Hlawula hinkwato</string>
+    <string name="records_delete_failed">Ku sula a ku humelelanga. Ringeta nakambe.</string>
+    <string name="records_missing">Rhekhodo leyi a ya ha ri kona.</string>
+    <string name="records_item_none">A ku na tirhekhodo</string>
+    <string name="records_item_choose">Hlawula tirhekhodo</string>
+    <string name="records_filter_more">Tisefo tin\'wana</string>
+    <string name="records_filter_form_body">Yi kombisa tirhekhodo leti fambelanaka na nhlawulo wun\'we hambi ku ri wihi eka ntlawa wun\'wana na wun\'wana lowu u wu tirhisaka. Xiyenge xi katsa swiyengentsongo swa xona.</string>
+    <string name="records_filter_task_types">Tinxaka ta mintirho</string>
+    <string name="records_filter_apply">Kombisa tirhekhodo</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Paachhaan</string>
+    <string name="common_busy">Kaaj chali rahal achhi…</string>
+    <string name="common_busy_still_working">Ekhano kaaj chali rahal achhi. Ehime kichhu samay laagi sakait achhi.</string>
+    <string name="common_action_ok">Theek achhi</string>
+    <string name="common_action_cancel">Radd karoo</string>
+    <string name="common_search_label">Khojoo</string>
+    <string name="common_search_nothing_found">Kichhu nahi bhetal</string>
+    <string name="common_action_retry">Pher prayaas karoo</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nav jodoo</string>
+    <string name="common_action_delete">Metaau</string>
+    <string name="common_action_done">Bha\' gel</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd bha\' rahal achhi…</string>
+    <string name="common_progress_cancel_title">Ekhan rokoo?</string>
+    <string name="common_progress_cancel_body">Ekhan dhari kayal kaaj hataa del jaaet.</string>
+    <string name="common_progress_cancel_confirm">Rokoo</string>
+    <string name="common_progress_cancel_keep">Jaaree raakhoo</string>
+</resources>

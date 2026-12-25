@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilih bahasa Anda</string>
+    <string name="onboarding_continue">Lanjutkan</string>
+    <string name="onboarding_adult_title">Apakah Anda berusia 18+?</string>
+    <string name="onboarding_adult_body">Aplikasi ini hanya untuk orang dewasa. Harap konfirmasi bahwa Anda berusia 18 tahun atau lebih.</string>
+    <string name="onboarding_adult_yes">Ya, saya berusia 18+</string>
+    <string name="onboarding_adult_no">Tidak</string>
+    <string name="onboarding_not_adult_title">Khusus dewasa</string>
+    <string name="onboarding_not_adult_body">Anda harus berusia 18 tahun atau lebih untuk menggunakan aplikasi ini.</string>
+    <string name="onboarding_close_app">Tutup aplikasi</string>
+    <string name="onboarding_terms_title">Ketentuan dan privasi</string>
+    <string name="onboarding_terms_body">Harap buka dan baca setiap dokumen di bawah. Dengan mengetuk Terima, Anda menyetujui Ketentuan Penggunaan dan mengonfirmasi bahwa Anda telah membaca Kebijakan Privasi.</string>
+    <string name="onboarding_terms_updated_title">Ketentuan diperbarui</string>
+    <string name="onboarding_terms_updated_body">Dokumen hukum kami telah berubah. Harap buka dan baca setiap dokumen di bawah, lalu ketuk Terima untuk terus menggunakan aplikasi.</string>
+    <string name="onboarding_terms_opened">Sudah dibuka</string>
+    <string name="onboarding_terms_not_opened">Belum dibuka</string>
+    <string name="onboarding_terms_open_hint">Buka setiap dokumen untuk mengaktifkan Terima.</string>
+    <string name="onboarding_terms_accept">Terima</string>
+    <string name="onboarding_encryption_title">Data Anda dan enkripsi</string>
+    <string name="onboarding_encryption_body">Secara default, data Anda disimpan tanpa enkripsi di perangkat ini. Jika Anda ingin enkripsi, aktifkan sebelum memasukkan data sensitif: data yang pernah disimpan tanpa enkripsi tidak dapat dihapus dengan andal dari penyimpanan perangkat nanti.</string>
+    <string name="onboarding_encryption_turn_on">Aktifkan enkripsi</string>
+    <string name="onboarding_encryption_not_now">Nanti saja</string>
+    <string name="onboarding_region_title">Negara dan mata uang</string>
+    <string name="onboarding_region_body">Negara Anda menentukan cara angka, tanggal, dan nomor telepon ditampilkan. Mata uang digunakan untuk semua jumlah di aplikasi.</string>
+    <string name="onboarding_region_country_label">Negara atau wilayah</string>
+    <string name="onboarding_region_currency_choose">Pilih mata uang</string>
+</resources>

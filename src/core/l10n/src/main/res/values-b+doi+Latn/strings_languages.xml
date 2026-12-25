@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Dogri (Latin)</string>
+    <string name="languages_group_africa_european">Africa – Europi bhashaan</string>
+    <string name="languages_group_europe">Europe</string>
+    <string name="languages_group_africa_indigenous">Africa – desi bhashaan</string>
+    <string name="languages_group_central_asia">Madhya Asia</string>
+    <string name="languages_group_east_asia">Poorbi Asia</string>
+    <string name="languages_group_south_asia">Bharat, Pakistan te guaandhi desh</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Madhya Poorab</string>
+    <string name="languages_group_southeast_asia">Dakkhan-Poorbi Asia</string>
+    <string name="languages_country_section">%1$s diyaan bhashaan</string>
+    <string name="languages_country_section_unknown">Sujhaai diyaan bhashaan</string>
+</resources>

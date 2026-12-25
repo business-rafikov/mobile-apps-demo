@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aliwa pa…</string>
+    <string name="sharing_target_save">I-save king device</string>
+    <string name="sharing_subject">%1$s – export ning data, %2$s</string>
+    <string name="sharing_body">Kayabeng file: %2$s, deng rekord: %1$d</string>
+    <string name="sharing_large_file">Maragul ya ing file a ini (%1$s). Dakal a serbisyu ning email ing e tatanggap attachment a sobra king 20 MB.</string>
+    <string name="sharing_app_missing">E mabuklat ing app a ini. Pumili kang aliwa.</string>
+    <string name="sharing_file_expired">Ala ne ing file. Gawan meng pasibayu.</string>
+    <string name="sharing_saved">Me-save ne ing file</string>
+    <string name="sharing_save_failed">E me-save ing file. Subukan meng pasibayu.</string>
+    <string name="sharing_history_title">Me-export ampong mipamie a file</string>
+    <string name="sharing_history_empty">Ala pang file</string>
+    <string name="sharing_history_note">E pakikit ning listaan a ini nung miras ya ing file.</string>
+    <string name="sharing_history_other_app">Aliwang app</string>
+    <string name="sharing_history_encrypted">Maka-encrypt</string>
+</resources>

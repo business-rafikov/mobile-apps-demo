@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">የመሣሪያው ማከማቻ ሞልቷል። ቦታ ያስለቅቁና እንደገና ይሞክሩ።</string>
+    <string name="errors_save_failed">ማስቀመጥ አልተሳካም። እንደገና ይሞክሩ።</string>
+    <string name="errors_settings_unreadable">ቅንብሮቹን ማንበብ አይቻልም። እንደገና ይሞክሩ።</string>
+    <string name="errors_settings_reset">ቅንብሮቹ ተበላሽተው ስለነበር ዳግም ተጀምረዋል። ይፈትሿቸው።</string>
+</resources>

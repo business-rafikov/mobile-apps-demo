@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Epara\' ben nol</string>
+    <string name="calculation_error_overflow">Angka talalo raja</string>
+    <string name="calculation_error_invalid_input">Esse ta\' sah</string>
+    <string name="calculation_verify_results">Paressa hasella sabellunna eangguy resmi.</string>
+</resources>

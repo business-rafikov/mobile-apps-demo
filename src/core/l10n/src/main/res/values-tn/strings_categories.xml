@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ga go na mefuta</string>
+    <string name="categories_empty_body">Mefuta e o e okelelang e tla tlhaga fa. Mofuta mongwe le mongwe o ka nna le mefutana.</string>
+    <string name="categories_no_match">Ga go na mofuta o o tsamaelanang le se o se batlang.</string>
+    <string name="categories_new_title">Mofuta o mošwa</string>
+    <string name="categories_name_label">Leina</string>
+    <string name="categories_parent_label">Mofuta wa motsadi</string>
+    <string name="categories_parent_none">Ga go na (legato le le kwa godimo)</string>
+    <string name="categories_parent_locked">Mofuta o o na le mefutana, ka jalo o nna kwa legatong le le kwa godimo.</string>
+    <string name="categories_unsaved_body">Diphetogo tsa gago mo mofuteng o ga di ise di bolokwe. Fa o ka tsamaya jaanong, di tla latlhega.</string>
+    <string name="categories_save_failed">Mofuta ga o a kgona go bolokwa. Leka gape.</string>
+    <string name="categories_missing">Mofuta o ga o sa tlhole o le teng.</string>
+    <string name="categories_delete_title">Phimola mofuta o?</string>
+    <string name="categories_delete_body">Mefutana ya one le yone e tla phimolwa. Direkoto di tla sala; di tla latlhegelwa ke mefuta e fela. Se ga se kgone go busediwa morago.</string>
+    <string name="categories_delete_subcategories">Mefutana: %1$d</string>
+    <string name="categories_delete_items">Direkoto tse di golaganeng: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ga go na mefuta</string>
+    <string name="categories_item_choose">Tlhopha mefuta</string>
+</resources>

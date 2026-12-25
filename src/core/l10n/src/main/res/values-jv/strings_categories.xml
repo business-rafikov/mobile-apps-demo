@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Durung ana kategori</string>
+    <string name="categories_empty_body">Kategori sing sampeyan tambahake bakal katon ing kene. Saben kategori bisa duwe subkategori.</string>
+    <string name="categories_no_match">Ora ana kategori sing cocog karo panelusuran sampeyan.</string>
+    <string name="categories_new_title">Kategori anyar</string>
+    <string name="categories_name_label">Jeneng</string>
+    <string name="categories_parent_label">Kategori induk</string>
+    <string name="categories_parent_none">Ora ana (tingkat paling dhuwur)</string>
+    <string name="categories_parent_locked">Kategori iki duwe subkategori, mula tetep ing tingkat paling dhuwur.</string>
+    <string name="categories_unsaved_body">Owahan sampeyan ing kategori iki durung disimpen. Yen sampeyan metu saiki, owahan bakal ilang.</string>
+    <string name="categories_save_failed">Kategori ora bisa disimpen. Jajal maneh.</string>
+    <string name="categories_missing">Kategori iki wis ora ana.</string>
+    <string name="categories_delete_title">Busak kategori iki?</string>
+    <string name="categories_delete_body">Subkategorine uga bakal dibusak. Cathetan tetep ana; mung ilang saka kategori iki. Iki ora bisa dibatalake.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Cathetan sing disambung: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ora ana kategori</string>
+    <string name="categories_item_choose">Pilih kategori</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Shoonya soon bhaag</string>
+    <string name="calculation_error_overflow">Sankhya ghani badi hai</string>
+    <string name="calculation_error_invalid_input">Galat jaankari</string>
+    <string name="calculation_verify_results">Sarkari kaam mein levan soon paili nateeja jaanch lo.</string>
+</resources>

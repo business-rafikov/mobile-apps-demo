@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">برېښنالیک</string>
+    <string name="sharing_target_more">نور…</string>
+    <string name="sharing_target_save">په وسیله کې وساتئ</string>
+    <string name="sharing_subject">%1$s – د معلوماتو صادرول، %2$s</string>
+    <string name="sharing_body">مل فایل: %2$s، ریکارډونه: %1$d</string>
+    <string name="sharing_large_file">دا فایل لوی دی (%1$s). ډېر برېښنالیک خدمتونه له 20 MB نه لوی ضمیمې نه مني.</string>
+    <string name="sharing_app_missing">دا اپ پرانیستل نه شو. بل وټاکئ.</string>
+    <string name="sharing_file_expired">فایل نور شته نه دی. بیا یې جوړ کړئ.</string>
+    <string name="sharing_saved">فایل وساتل شو</string>
+    <string name="sharing_save_failed">فایل ونه ساتل شو. بیا هڅه وکړئ.</string>
+    <string name="sharing_history_title">صادر شوي او شریک شوي فایلونه</string>
+    <string name="sharing_history_empty">لا هېڅ فایل نشته</string>
+    <string name="sharing_history_note">دا لېست نه ښيي چې فایل رسېدلی که نه.</string>
+    <string name="sharing_history_other_app">بل اپ</string>
+    <string name="sharing_history_encrypted">کوډ شوی</string>
+</resources>

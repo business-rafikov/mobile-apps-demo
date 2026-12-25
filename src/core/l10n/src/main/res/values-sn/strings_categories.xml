@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Hapana mapoka parizvino</string>
+    <string name="categories_empty_body">Mapoka aunowedzera achaonekwa pano. Boka rimwe nerimwe rinogona kuva nemapoka madiki.</string>
+    <string name="categories_no_match">Hapana boka rinoenderana nezvaunotsvaga.</string>
+    <string name="categories_new_title">Boka idzva</string>
+    <string name="categories_name_label">Zita</string>
+    <string name="categories_parent_label">Boka guru</string>
+    <string name="categories_parent_none">Hapana (kumusoro)</string>
+    <string name="categories_parent_locked">Boka iri rine mapoka madiki, saka rinoramba riri kumusoro.</string>
+    <string name="categories_unsaved_body">Shanduko dzako paboka iri hadzisati dzachengetedzwa. Ukabuda iye zvino, dzicharasika.</string>
+    <string name="categories_save_failed">Boka harina kugona kuchengetedzwa. Edza zvakare.</string>
+    <string name="categories_missing">Boka iri harichipo.</string>
+    <string name="categories_delete_title">Bvisa boka iri?</string>
+    <string name="categories_delete_body">Mapoka aro madiki achabviswawo. Marekodhi achasara; achangorasikirwa nemapoka aya chete. Izvi hazvigone kudzoserwa.</string>
+    <string name="categories_delete_subcategories">Mapoka madiki: %1$d</string>
+    <string name="categories_delete_items">Marekodhi akabatanidzwa: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Hapana mapoka</string>
+    <string name="categories_item_choose">Sarudza mapoka</string>
+</resources>

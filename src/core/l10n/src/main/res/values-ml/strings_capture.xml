@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR വായിക്കൽ</string>
+    <string name="capture_qr_tips_body">QR നിങ്ങളുടെ ഫോട്ടോയിൽ നിന്ന് ഈ ഉപകരണത്തിൽ തന്നെ വായിക്കുന്നു. മികച്ച ഫലത്തിന്:\n• ഒരു QR-ന്റെ മാത്രം ഫോട്ടോ എടുക്കുക. ഫോട്ടോയിൽ പല വ്യത്യസ്ത QR-കൾ ഉണ്ടെങ്കിൽ, ഒന്നും വായിക്കില്ല.\n• ചുറ്റുമുള്ള ഇളം അരിക് ഉൾപ്പെടെ മുഴുവൻ QR-ഉം ഫോട്ടോയിൽ വയ്ക്കുക.\n• QR വ്യക്തവും നല്ല വെളിച്ചത്തിലും വളരെ ചെറുതല്ലാത്തതും മുന്നിൽ നിന്ന് എടുത്തതും ആണെന്ന് ഉറപ്പാക്കുക.\n• തിളക്കം, മടക്കുകൾ, വളഞ്ഞ പ്രതലങ്ങൾ എന്നിവ ഒഴിവാക്കുക.\nചില QR-കൾ വായിക്കാനാകില്ല: കേടായതോ വളരെ അലങ്കരിച്ചതോ (വലിയ ലോഗോകൾ, കുറഞ്ഞ കോൺട്രാസ്റ്റ്), Micro QR, ദീർഘചതുര QR പോലുള്ള ചെറിയ തരങ്ങൾ, പല ബന്ധിത കോഡുകളായി വിഭജിച്ച QR-കൾ, മറ്റ് തരം ബാർകോഡുകൾ.</string>
+    <string name="capture_barcode_tips_title">ബാർകോഡ് വായിക്കൽ</string>
+    <string name="capture_barcode_tips_body">ബാർകോഡ് നിങ്ങളുടെ ഫോട്ടോയിൽ നിന്ന് ഈ ഉപകരണത്തിൽ തന്നെ വായിക്കുന്നു. മികച്ച ഫലത്തിന്:\n• ഒരു ബാർകോഡിന്റെ മാത്രം ഫോട്ടോ എടുക്കുക. ഫോട്ടോയിൽ പല വ്യത്യസ്ത ബാർകോഡുകൾ ഉണ്ടെങ്കിൽ, ഒന്നും വായിക്കില്ല.\n• രണ്ട് അറ്റങ്ങളിലെയും ഇളം ഭാഗങ്ങൾ ഉൾപ്പെടെ മുഴുവൻ ബാർകോഡും ഫോട്ടോയിൽ വയ്ക്കുക.\n• ക്യാമറ നേരെ പിടിക്കുക, വരകൾ ഫോട്ടോയുടെ വീതിയുടെ ഭൂരിഭാഗവും നിറയ്ക്കുന്നത്ര അടുത്ത്, അവ വ്യക്തമാണെന്ന് ഉറപ്പാക്കുക.\n• തിളക്കവും വളഞ്ഞ പ്രതലങ്ങളും ഒഴിവാക്കുക.\nചില ബാർകോഡുകൾ വായിക്കാനാകില്ല: കേടായതോ മുറിഞ്ഞതോ വളരെ ചെറുതോ ആയവ, ഒന്നിനു മുകളിൽ ഒന്നായി അടുക്കിയ ബാർകോഡുകൾ, QR പോലുള്ള 2D കോഡുകൾ.</string>
+    <string name="capture_action_save">സേവ് ചെയ്യുക</string>
+    <string name="capture_saved">റെക്കോർഡ് സേവ് ചെയ്തു</string>
+    <string name="capture_save_failed">റെക്കോർഡ് സേവ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="capture_unsaved_title">നൽകിയവ ഉപേക്ഷിക്കണോ?</string>
+    <string name="capture_unsaved_body">ഈ റെക്കോർഡ് ഇതുവരെ സേവ് ചെയ്തിട്ടില്ല. ഇപ്പോൾ പുറത്തുപോയാൽ നിങ്ങൾ നൽകിയവ നഷ്ടപ്പെടും.</string>
+    <string name="capture_unsaved_discard">ഉപേക്ഷിക്കുക</string>
+    <string name="capture_unsaved_keep">എഡിറ്റിംഗ് തുടരുക</string>
+    <string name="capture_draft_resume_text">%1$s-ലെ സേവ് ചെയ്യാത്ത ഒരു റെക്കോർഡ് നിങ്ങൾക്കുണ്ട്.</string>
+    <string name="capture_draft_resume_changes_text">%1$s-ലെ സേവ് ചെയ്യാത്ത മാറ്റങ്ങൾ നിങ്ങൾക്കുണ്ട്.</string>
+    <string name="capture_draft_resume">തുടരുക</string>
+    <string name="capture_draft_discard">അത് ഒഴിവാക്കുക</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d-ൽ %1$d ഫോട്ടോ</item>
+        <item quantity="other">%2$d-ൽ %1$d ഫോട്ടോകൾ</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">കുറഞ്ഞത് %d ഫോട്ടോ ചേർക്കുക.</item>
+        <item quantity="other">കുറഞ്ഞത് %d ഫോട്ടോകൾ ചേർക്കുക.</item>
+    </plurals>
+    <string name="capture_photo_take">ഫോട്ടോ എടുക്കുക</string>
+    <string name="capture_photo_choose">ഫോട്ടോകൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="capture_photo_description">ഫോട്ടോ %1$d</string>
+    <string name="capture_attachment_earlier">മുന്നോട്ട്</string>
+    <string name="capture_attachment_later">പിന്നോട്ട്</string>
+    <string name="capture_attachment_remove">നീക്കുക</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d-ൽ %1$d ഓഡിയോ ക്ലിപ്പ്</item>
+        <item quantity="other">%2$d-ൽ %1$d ഓഡിയോ ക്ലിപ്പുകൾ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">കുറഞ്ഞത് %d ഓഡിയോ ക്ലിപ്പ് ചേർക്കുക.</item>
+        <item quantity="other">കുറഞ്ഞത് %d ഓഡിയോ ക്ലിപ്പുകൾ ചേർക്കുക.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ഓരോ ക്ലിപ്പും പരമാവധി %1$s</string>
+    <string name="capture_audio_clip">ക്ലിപ്പ് %1$d, %2$s</string>
+    <string name="capture_audio_play">പ്ലേ ചെയ്യുക</string>
+    <string name="capture_audio_stop_playback">നിർത്തുക</string>
+    <string name="capture_audio_record">റെക്കോർഡ് ചെയ്യുക</string>
+    <string name="capture_audio_choose">ഓഡിയോ ഫയലുകൾ എടുക്കുക</string>
+    <string name="capture_audio_recording">റെക്കോർഡ് ചെയ്യുന്നു %1$s</string>
+    <string name="capture_audio_stop_recording">നിർത്തുക</string>
+    <string name="capture_media_processing">പ്രോസസ്സ് ചെയ്യുന്നു…</string>
+    <string name="capture_microphone_title">മൈക്രോഫോൺ</string>
+    <string name="capture_microphone_explanation">ഓഡിയോ ക്ലിപ്പുകൾ റെക്കോർഡ് ചെയ്യാൻ ഈ ആപ്പിന് മൈക്രോഫോൺ ആവശ്യമാണ്. നിങ്ങൾ ക്ലിപ്പ് റെക്കോർഡ് ചെയ്യുമ്പോൾ മാത്രമേ ഇത് റെക്കോർഡ് ചെയ്യൂ, ക്ലിപ്പുകൾ ഈ ഉപകരണത്തിൽ തന്നെ സൂക്ഷിക്കും.</string>
+    <string name="capture_microphone_continue">തുടരുക</string>
+    <string name="capture_microphone_off">ഈ ആപ്പിന് മൈക്രോഫോൺ അനുമതി ഓഫാണ്, അതിനാൽ ഇതിന് റെക്കോർഡ് ചെയ്യാനാകില്ല. ആപ്പ് ക്രമീകരണങ്ങളിൽ അത് ഓണാക്കാം, അല്ലെങ്കിൽ പകരം ഓഡിയോ ഫയലുകൾ ചേർക്കാം.</string>
+    <string name="capture_microphone_settings">ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="capture_scan_take_picture">ഫോട്ടോ എടുക്കുക</string>
+    <string name="capture_scan_choose_picture">ഫോട്ടോ തിരഞ്ഞെടുക്കുക</string>
+    <string name="capture_scan_not_found">ഫോട്ടോയിൽ കോഡൊന്നും കണ്ടെത്തിയില്ല. നിർദ്ദേശങ്ങൾ നോക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="capture_scan_several">ഫോട്ടോയിൽ പല കോഡുകൾ ഉണ്ട്. ഒരു കോഡിന്റെ മാത്രം ഫോട്ടോ എടുക്കുക.</string>
+    <string name="capture_scan_unreadable">ഈ ഫോട്ടോ വായിക്കാനാകില്ല.</string>
+    <string name="capture_photo_limit">റെക്കോർഡിൽ ഇതിനകം പരമാവധി ഫോട്ടോകൾ ഉണ്ട്.</string>
+    <string name="capture_photo_unreadable">ഈ ഫോട്ടോ ഉപയോഗിക്കാനാകില്ല.</string>
+    <string name="capture_audio_limit">റെക്കോർഡിൽ ഇതിനകം പരമാവധി ഓഡിയോ ക്ലിപ്പുകൾ ഉണ്ട്.</string>
+    <string name="capture_audio_too_long">ഈ ഓഡിയോ ക്ലിപ്പ് വളരെ ദൈർഘ്യമേറിയതാണ്.</string>
+    <string name="capture_audio_unreadable">ഈ ഓഡിയോ ഫയൽ ഉപയോഗിക്കാനാകില്ല.</string>
+    <string name="capture_audio_recording_failed">റെക്കോർഡിംഗ് ആരംഭിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="capture_audio_playback_failed">ഈ ഓഡിയോ ക്ലിപ്പ് പ്ലേ ചെയ്യാനാകില്ല.</string>
+</resources>

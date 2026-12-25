@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Okusha kuqala</string>
+    <string name="domain_list_sort_oldest">Okudala kuqala</string>
+    <string name="domain_list_sort_title">Isihloko A–Z</string>
+</resources>

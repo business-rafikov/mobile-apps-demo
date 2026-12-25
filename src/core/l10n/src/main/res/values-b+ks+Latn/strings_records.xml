@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Wuni chhu ne kanh record</string>
+    <string name="records_empty_body_add">Tuhund shaamil karmut record chhu yeti haavne yiwan.</string>
+    <string name="records_load_failed">Record hyeki ne load sapdith.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tarteeb: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kanh ti</string>
+    <string name="records_no_match">Tuhinzi tshand ya filteran seet chhu ne kanh record milan.</string>
+    <string name="records_clear_search_and_filters">Tshand te filter hataviv</string>
+    <string name="records_delete_title">Yi record mitaavun?</string>
+    <string name="records_delete_body">Amich photo, audio clip, link ti ghair mehfooz tabdeeli ti mitan. Yi heki ne wapas sapdith.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Chaarith records mitaavan?</string>
+    <string name="records_delete_many_body">Timan hindi photo, audio clip, link ti ghair mehfooz tabdeeli ti mitan. Yi heki ne wapas sapdith.</string>
+    <string name="records_selected_count">Chaarith: %1$d</string>
+    <string name="records_select_all">Saeri chaariv</string>
+    <string name="records_delete_failed">Mitaavun hech ne. Dobara koshish kariv.</string>
+    <string name="records_missing">Yi record chhu ne wuni maujood.</string>
+    <string name="records_item_none">Kanh record ne</string>
+    <string name="records_item_choose">Record chaariv</string>
+    <string name="records_filter_more">Beyi filter</string>
+    <string name="records_filter_form_body">Tim record haavaan yim tuhind har istimaal karnas groupas manz kam az kam akis intikhaabas seeth raalaan chhi. Zaats manz chhe tamich zeli zaats ti shaamil.</string>
+    <string name="records_filter_task_types">Kaamich qism</string>
+    <string name="records_filter_apply">Record haaviv</string>
+</resources>

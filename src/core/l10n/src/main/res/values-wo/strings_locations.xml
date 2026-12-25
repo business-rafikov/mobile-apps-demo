@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Amagul benn bérab</string>
+    <string name="locations_no_match">Amul bérab bu dëppoo ak sa segg.</string>
+    <string name="locations_new_title">Bérab bu bees</string>
+    <string name="locations_coordinates_label">Koordone yi</string>
+    <string name="locations_coordinates_get">Jël koordone yi</string>
+    <string name="locations_latitude">Latitiid</string>
+    <string name="locations_longitude">Longitiid</string>
+    <string name="locations_accuracy">Dëggu</string>
+    <string name="locations_accuracy_meters">Dëggu (m)</string>
+    <string name="locations_measured">Waxtu nattu</string>
+    <string name="locations_coordinates_explanation">Aplikaasioŋ bi dafay jàng bérab bi aparey bi nekk ba 30 saa, teg ci denc li gëna wér.</string>
+    <string name="locations_precise">Bu wér</string>
+    <string name="locations_approximate">Lu jege</string>
+    <string name="locations_failed">Mënuñu woon xam bérab bi.</string>
+    <string name="locations_off">Bérab dafa fay ci aparey bii.</string>
+    <string name="locations_permission_off">Aplikaasioŋ bi mënul jëfandikoo bérab u aparey bii. Mën nga ko may ci sàkkukaay yi.</string>
+    <string name="locations_item_choose">Tànn bérab yi</string>
+</resources>

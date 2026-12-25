@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Wɔ backup</string>
+    <string name="data_backup_content">Wò nuŋlɔɖiwo, fotowo kple gbewo katã le backup la me, gake ɖoɖowo mele eme o.</string>
+    <string name="data_operation_running">Dɔ bubu gale edzi yim. Lala va se ɖe esime wòawu enu.</string>
+    <string name="data_restore">Gbugbɔe tso backup me</string>
+    <string name="data_restore_choose">Tia backup fail</string>
+    <string name="data_restore_wrong_password">Password la mede o</string>
+    <string name="data_restore_not_backup">Fail sia gblẽ alo menye app sia ƒe backup o.</string>
+    <string name="data_restore_newer">App la ƒe version yeyetɔe wotsɔ wɔ backup sia. Wɔ app la yeyee gbã.</string>
+    <string name="data_restore_merge">Tsɔe kpe ɖe nyatakaka siwo li ŋu</string>
+    <string name="data_restore_merge_text">Ne nuŋlɔɖi aɖe le evea siaa me la, wodzraa esi wotrɔ mlɔeba ɖo.</string>
+    <string name="data_restore_replace">Ɖɔli nyatakaka siwo li</string>
+    <string name="data_restore_replace_text">Wotutua nyatakaka siwo katã le app la me fifia gbã.</string>
+    <string name="data_restore_done">Wogbugbɔ backup la va.</string>
+    <string name="data_restore_links">Kadodowo siwo megado ka kple fon me tɔ o: %1$d</string>
+    <string name="data_retention_keep">Dzra nuŋlɔɖiwo ɖo hena</string>
+    <string name="data_retention_forever">Tegbee</string>
+    <string name="data_retention_custom">Wò ŋutɔ wò ŋkeke xexlẽme</string>
+    <string name="data_retention_interval">Tutu nuŋlɔɖi siwo ƒe ɣeyiɣi wu enu</string>
+    <string name="data_interval_daily">Gbe sia gbe</string>
+    <string name="data_interval_weekly">Kwasiɖa sia kwasiɖa</string>
+    <string name="data_interval_biweekly">Kwasiɖa 2 ɖe sia ɖe</string>
+    <string name="data_interval_monthly">Ɣleti sia ɣleti (ŋkeke 30)</string>
+    <string name="data_retention_tasks">Tutu dɔ siwo ƒe ɣeyiɣi wu enu</string>
+    <string name="data_retention_count">Nuŋlɔɖi siwo woatutu fifia: %1$s</string>
+    <string name="data_retention_count_tasks">Dɔ siwo woatutu fifia: %1$s</string>
+    <string name="data_retention_notice">Le dukɔ geɖe me la, adzɔ kple akɔntabubu ƒe sewo bia be woadzra asitsatsa ƒe nuŋlɔɖiwo ɖo ƒe geɖe. Wò dɔe nye be nàwɔ ɖe wo dzi.</string>
+    <string name="data_reminder">Backup ŋkuɖodzinya</string>
+    <string name="data_reminder_off">Wotsii</string>
+    <string name="data_reminder_text">Eteƒe didi si womewɔ backup o. Ne mɔ̃ sia bu alo gblẽ la, wò nyatakakawo hã abu.</string>
+    <string name="data_delete_all">Tutu nyatakakawo katã</string>
+    <string name="data_delete_all_text">Woatutu app sia ƒe nyatakakawo kple ɖoɖowo katã le mɔ̃ sia dzi. Faɛl siwo nèdzra ɖo alo nèɖo ɖa la anɔ anyi.</string>
+    <string name="data_storage_alert">Nudzraɖoƒea le yɔyɔm: %1$s susɔ. Ne eyi nenema la, ate ŋu avɔ kpuie. Ɖe teƒe, alo wɔ backup eye nàtutu nuŋlɔɖi xoxowo alo naɖe “%2$s” dzi akpɔtɔ.</string>
+    <string name="data_storage_settings">Nudzraɖoƒe ɖoɖowo</string>
+    <string name="data_settings_open">Nyatakakawo ƒe ɖoɖowo</string>
+    <string name="data_storage_close">Tui</string>
+    <string name="data_damaged">App sia ƒe nyatakakawo gblẽ. Wometutu naneke o.</string>
+</resources>

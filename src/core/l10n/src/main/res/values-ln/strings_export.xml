@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Lolenge</string>
+    <string name="export_file_summary">Na mokuse</string>
+    <string name="export_file_created">Esalemaki</string>
+    <string name="export_count">Mikanda: %1$d</string>
+    <string name="export_format_xlsx">Lokasa ya mituya (XLSX)</string>
+    <string name="export_format_csv">Tablo ya pɛtɛɛ (CSV)</string>
+    <string name="export_format_txt">Makomi ya kotánga (TXT)</string>
+    <string name="export_include_photos">Tyá bafɔtɔ</string>
+    <string name="export_include_audio">Tyá mingongo</string>
+    <string name="export_state_protected">Bafisye ekobatelama na mot de passe.</string>
+    <string name="export_state_unprotected">Bafisye ekobatelama te. Moto nyonso oyo azwi fisye akoki kotánga yango, ata mosala ya bansango to email.</string>
+    <string name="export_password_label">Mot de passe</string>
+    <string name="export_password_show">Lakisa mot de passe</string>
+    <string name="export_password_hide">Bomba mot de passe</string>
+    <string name="export_password_generate">Salá mot de passe</string>
+    <string name="export_password_too_short">Salelá bilembo %1$d to koleka.</string>
+    <string name="export_password_weak">Mot de passe ya bolembu</string>
+    <string name="export_password_medium">Mot de passe ya katikati</string>
+    <string name="export_password_strong">Mot de passe ya makasi</string>
+    <string name="export_password_guidance">Tindá mot de passe na nzela mosusu, na oyo ya fisye te. Moto oyo akozwa yango azali na mposa ya programe oyo efungolaka bafisye ZIP oyo ekangami na AES, lokola 7-Zip, WinRAR to Keka.</string>
+    <string name="export_notice_title">Liboso ya kobimisa</string>
+    <string name="export_notice_body">• Fisye ebimi na libateli ya aplikasyo oyo.\n• Yo nde ozali na mokumba mpo na moto oyo akozwa yango mpe ndenge ozali kotinda yango.\n• Makambo ya bato oyo etindami na aplikasyo ya bansango to email ekoki kozala na nse ya mobeko ya kobatela makambo ya bato.</string>
+    <string name="export_notice_hide">Kolakisa lisusu te</string>
+    <string name="export_create">Salá fisye</string>
+    <string name="export_phase_preparing">Ezali komibongisa…</string>
+    <string name="export_phase_records">Ezali kokoma mikanda…</string>
+    <string name="export_phase_attachments">Ezali kobakisa bafɔtɔ na mingongo…</string>
+    <string name="export_phase_finishing">Ezali kosilisa…</string>
+    <string name="export_failed">Fisye ekokaki kosalema te. Meká lisusu.</string>
+    <string name="export_storage_full">Esika ekoki te. Bósala esika ya %1$s to koleka mpe bómeka lisusu.</string>
+    <string name="export_ready">Fisye ebongi.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

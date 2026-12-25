@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Make backup</string>
+    <string name="data_backup_content">Backup get all ya record, foto and audio, but e no get settings.</string>
+    <string name="data_operation_running">Another work still dey run. Wait make e finish.</string>
+    <string name="data_restore">Bring back from backup</string>
+    <string name="data_restore_choose">Choose backup file</string>
+    <string name="data_restore_wrong_password">Password no correct</string>
+    <string name="data_restore_not_backup">This file don spoil or e no be backup for this app.</string>
+    <string name="data_restore_newer">Dem use newer version of the app make this backup. Update the app first.</string>
+    <string name="data_restore_merge">Add to data weh dey</string>
+    <string name="data_restore_merge_text">If record dey for the two, the one weh change last go stay.</string>
+    <string name="data_restore_replace">Replace data weh dey</string>
+    <string name="data_restore_replace_text">All data weh dey for the app now go comot first.</string>
+    <string name="data_restore_done">Backup don come back.</string>
+    <string name="data_restore_links">Contact dem weh no join phone contact again: %1$d</string>
+    <string name="data_retention_keep">Keep record for</string>
+    <string name="data_retention_forever">Forever</string>
+    <string name="data_retention_custom">Number of days wey you want</string>
+    <string name="data_retention_interval">Comot record wey don expire</string>
+    <string name="data_interval_daily">Every day</string>
+    <string name="data_interval_weekly">Every week</string>
+    <string name="data_interval_biweekly">Every 2 weeks</string>
+    <string name="data_interval_monthly">Every month (30 days)</string>
+    <string name="data_retention_tasks">Comot work wey don expire</string>
+    <string name="data_retention_count">Record wey go comot now: %1$s</string>
+    <string name="data_retention_count_tasks">Work wey go comot now: %1$s</string>
+    <string name="data_retention_notice">For plenty country, tax and account law talk say make dem keep business record for some years. Na you get responsibility to follow dem.</string>
+    <string name="data_reminder">Backup reminder</string>
+    <string name="data_reminder_off">Off</string>
+    <string name="data_reminder_text">E don tey wey you no make backup. If dis device lost or spoil, ya data go lost too.</string>
+    <string name="data_delete_all">Comot all data</string>
+    <string name="data_delete_all_text">All data and settings for dis app go comot from dis device. File wey you don save or send go still dey.</string>
+    <string name="data_storage_alert">Storage don nearly full: %1$s remain. If e continue like this, e fit finish soon. Free space, or make backup and comot old record or reduce “%2$s”.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Close</string>
+    <string name="data_damaged">The data for dis app don spoil. Nothing don comot.</string>
+</resources>

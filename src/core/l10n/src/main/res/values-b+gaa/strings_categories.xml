@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Shishijee ko bɛ kɛbɛ</string>
+    <string name="categories_empty_body">Shishijee ni ofata he lɛ baajie kpo yɛ biɛ. Shishijee fɛɛ shishijee baanyɛ ana shishijee bibii.</string>
+    <string name="categories_no_match">Shishijee ko kɛ nɔ ni otaoɔ lɛ kpaaa gbɛ.</string>
+    <string name="categories_new_title">Shishijee hee</string>
+    <string name="categories_name_label">Gbɛi</string>
+    <string name="categories_parent_label">Shishijee wulu</string>
+    <string name="categories_parent_none">Ko kwraa (yɛ ŋwɛi)</string>
+    <string name="categories_parent_locked">Shishijee nɛɛ yɛ shishijee bibii, no hewɔ lɛ eyɔɔ ŋwɛi.</string>
+    <string name="categories_unsaved_body">Tsakemɔi ni ofee yɛ shishijee nɛɛ he lɛ ato kɛbɛ. Kɛ́ ojɛ amrɔ nɛɛ, amɛbaalaaje.</string>
+    <string name="categories_save_failed">Ahi shishijee lɛ too. Ka ekoŋŋ.</string>
+    <string name="categories_missing">Shishijee nɛɛ bɛ dɔŋŋ.</string>
+    <string name="categories_delete_title">Ojie shishijee nɛɛ?</string>
+    <string name="categories_delete_body">Abaajie eshishijee bibii lɛ hu. Saji lɛ baahi; amɛbaalaaje shishijee nɛɛ pɛ. Anyɛŋ akɛ enɛ asɛɛ aba.</string>
+    <string name="categories_delete_subcategories">Shishijee bibii: %1$d</string>
+    <string name="categories_delete_items">Saji ni akɛbɔ he: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Shishijee ko bɛ</string>
+    <string name="categories_item_choose">Hala shishijee</string>
+</resources>

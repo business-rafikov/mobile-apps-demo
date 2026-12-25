@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Khetha ulimi lwakho</string>
+    <string name="onboarding_continue">Qhubeka</string>
+    <string name="onboarding_adult_title">Uneminyaka engu-18 noma ngaphezulu?</string>
+    <string name="onboarding_adult_body">Le app ingeyabantu abadala kuphela. Sicela uqinisekise ukuthi uneminyaka engu-18 noma ngaphezulu.</string>
+    <string name="onboarding_adult_yes">Yebo, ngineminyaka engu-18+</string>
+    <string name="onboarding_adult_no">Cha</string>
+    <string name="onboarding_not_adult_title">Abadala kuphela</string>
+    <string name="onboarding_not_adult_body">Kufanele ube neminyaka engu-18 noma ngaphezulu ukuze usebenzise le app.</string>
+    <string name="onboarding_close_app">Vala i-app</string>
+    <string name="onboarding_terms_title">Imigomo nobumfihlo</string>
+    <string name="onboarding_terms_body">Sicela uvule futhi ufunde idokhumenti ngayinye engezansi. Ngokuthepha okuthi Yamukela, uvumelana neMigomo Yokusebenzisa futhi uqinisekisa ukuthi ufunde iNqubomgomo Yobumfihlo.</string>
+    <string name="onboarding_terms_updated_title">Imigomo ebuyekeziwe</string>
+    <string name="onboarding_terms_updated_body">Amadokhumenti ethu ezomthetho ashintshile. Sicela uvule futhi ufunde idokhumenti ngayinye engezansi, bese uthepha okuthi Yamukela ukuze uqhubeke usebenzisa i-app.</string>
+    <string name="onboarding_terms_opened">Kuvuliwe</string>
+    <string name="onboarding_terms_not_opened">Akukavulwa</string>
+    <string name="onboarding_terms_open_hint">Vula idokhumenti ngayinye ukuze unike amandla okuthi Yamukela.</string>
+    <string name="onboarding_terms_accept">Yamukela</string>
+    <string name="onboarding_encryption_title">Idatha yakho nokubethela</string>
+    <string name="onboarding_encryption_body">Ngokuzenzakalelayo, idatha yakho igcinwa ingabethelwe kule divayisi. Uma ufuna ukubethela, kuvule ngaphambi kokufaka idatha ebucayi: idatha eke yagcinwa ingabethelwe ayikwazi ukususwa ngokuthembekile esitorejini sedivayisi kamuva.</string>
+    <string name="onboarding_encryption_turn_on">Vula ukubethela</string>
+    <string name="onboarding_encryption_not_now">Hhayi manje</string>
+    <string name="onboarding_region_title">Izwe nemali</string>
+    <string name="onboarding_region_body">Izwe lakho linquma ukuthi izinombolo, izinsuku nezinombolo zocingo ziboniswa kanjani. Imali isetshenziselwa wonke amanani emali ku-app.</string>
+    <string name="onboarding_region_country_label">Izwe noma isifunda</string>
+    <string name="onboarding_region_currency_choose">Khetha imali</string>
+</resources>

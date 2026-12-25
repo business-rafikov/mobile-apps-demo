@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup jorawal</string>
+    <string name="data_backup_content">Backup staso tol recordona, anzorona aw audio clipuna lari, kho settings na lari.</string>
+    <string name="data_operation_running">Bal kar la rawan dai. Tar pai ta rasedo pore intizar wakrai.</string>
+    <string name="data_restore">La backup berta ragarzawal</string>
+    <string name="data_restore_choose">Da backup file takal</string>
+    <string name="data_restore_wrong_password">Password ghalat dai</string>
+    <string name="data_restore_not_backup">Da file kharab dai ya da de app backup na dai.</string>
+    <string name="data_restore_newer">Da backup da app pa nawe nuskha jor shawai dai. Lomrai app taza krai.</string>
+    <string name="data_restore_merge">Maujudo maloomato ta ziatawal</string>
+    <string name="data_restore_merge_text">Ka yaw record pa dwaro ke wi, wrustai badla shawe nuskha satal kegi.</string>
+    <string name="data_restore_replace">Da maujudo maloomato zai niwal</string>
+    <string name="data_restore_replace_text">Lomrai tol hagha maloomat rangegi che os pa app ke di.</string>
+    <string name="data_restore_done">Backup berta ragarzawal shu.</string>
+    <string name="data_restore_links">Hagha arikay che nor da telephone la ariki sara na di nakhlawal shawe: %1$d</string>
+    <string name="data_retention_keep">Da recordona satalo moda</string>
+    <string name="data_retention_forever">Tal</string>
+    <string name="data_retention_custom">Khpala da wradzo shmera</string>
+    <string name="data_retention_interval">Zara recordona rangawal</string>
+    <string name="data_interval_daily">Hara wradz</string>
+    <string name="data_interval_weekly">Hara ownay</string>
+    <string name="data_interval_biweekly">Har 2 ownay</string>
+    <string name="data_interval_monthly">Hara myasht (30 wradze)</string>
+    <string name="data_retention_tasks">Zare danday rangawal</string>
+    <string name="data_retention_count">Os rangedunki recordona: %1$s</string>
+    <string name="data_retention_count_tasks">Os rangedunke danday: %1$s</string>
+    <string name="data_retention_notice">Pa dero hewadono ke da maliye aw hesabdaray qawanin ghwari che da karobar recordona da so kalo lapara wasatal shi. Da haghwi manal staso masuliyat dai.</string>
+    <string name="data_reminder">Da backup yadawana</string>
+    <string name="data_reminder_off">Bandh</string>
+    <string name="data_reminder_text">La sa moday raahise backup na dai jor shawai. Ka da device wrak ya kharab shi, staso maloomat ba ham wrak shi.</string>
+    <string name="data_delete_all">Tol maloomat rangawal</string>
+    <string name="data_delete_all_text">Da de app tol maloomat aw settings ba la de device tsakha rang shi. Hagha failona che taso satali ya legali di pate kegi.</string>
+    <string name="data_storage_alert">Zakhira nizhde daka da: %1$s khali. Pa dai chatakaya ba zar khalasa shi. Zay khali krai, ya backup jor krai aw zara recorduna rang krai ya “%2$s” lag krai.</string>
+    <string name="data_storage_settings">Da zakhire settings</string>
+    <string name="data_settings_open">Da maloomat settings</string>
+    <string name="data_storage_close">Bandawal</string>
+    <string name="data_damaged">Da de app maloomat kharab shawi di. Hets shai na dai rang shawai.</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Iyi si inomero ya terefone yemewe. Yikosore, canke uhitemwo igihugu cayo ukureko ibiharuro birenze.</string>
+    <string name="form_phone_country_choose">Hitamwo igihugu</string>
+    <string name="form_phone_country_title">Igihugu c\'inomero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Vyakoreshejwe vuba</string>
+    <string name="form_phone_country_all">Ibihugu n\'uturere twose</string>
+    <string name="form_error_required">Birakenewe</string>
+    <string name="form_error_not_a_number">Andika igitigiri.</string>
+    <string name="form_error_ambiguous_number">Iki gitigiri ntigitomoye. Koresha %1$s ku bice vy\'igitigiri kandi ntushiremwo ibitandukanya ibihumbi.</string>
+    <string name="form_error_format">Imiterere ntiyemewe.</string>
+    <string name="form_error_below_min">Gitegerezwa kuba nibura %1$s.</string>
+    <string name="form_error_above_max">Ntigitegerezwa kurenza %1$s.</string>
+    <string name="form_error_phone_characters">Koresha ibiharuro, +, imyanya, uturongo n\'udukubo gusa.</string>
+    <string name="form_error_email">Andika aderesi ya email nka izina@example.com.</string>
+    <string name="form_error_no_currency">Nta mafaranga yashizweho. Hitamwo amwe mu Itunganya.</string>
+    <string name="form_error_scan">Iyi kode ntishobora gukoreshwa. Subira uyisome.</string>
+    <string name="form_error_value">Iki kintu ntigishobora gukoreshwa. Subira ucandike.</string>
+    <string name="form_error_messenger_no_phone">Iki gikorwa ntikirondera abantu biciye ku nomero ya terefone. Andika izina ry\'ukoresha.</string>
+    <string name="form_error_messenger_username">Iri zina ry\'ukoresha canke ID ntivyemewe kuri iki gikorwa.</string>
+    <string name="form_error_messenger_link">Iyi link si iya porofili kuri iki gikorwa.</string>
+    <string name="form_error_messenger_workspace">Andika izina rya workspace riri muri aderesi yayo (izina.slack.com).</string>
+    <string name="form_error_messenger_name">Andika izina rya messenger (gushika ku ndome 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Andika nibura indome %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Koresha indome zitarenze %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Koresha ibiharuro bitarenze %d inyuma y\'akadomo.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Hitamwo nibura amahitamwo %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Hitamwo amahitamwo atarenze %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ntivyashizweho</string>
+    <string name="form_boolean_yes">Ego</string>
+    <string name="form_boolean_no">Oya</string>
+    <string name="form_action_clear">Futa</string>
+    <string name="form_time_title">Hitamwo isaha</string>
+    <string name="form_currency_title">Amafaranga</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Inomero ya terefone</string>
+    <string name="form_messenger_kind_username">Izina ry\'ukoresha</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID y\'umunywanyi</string>
+    <string name="form_scan_none">Nta co carasomwa</string>
+    <string name="form_scan_read">Soma ku ifoto</string>
+    <string name="form_scan_read_again">Subira usome</string>
+    <string name="form_scan_format">Ubwoko: %1$s</string>
+    <string name="form_photos_label">Amafoto</string>
+    <string name="form_clips_label">Amajwi</string>
+</resources>

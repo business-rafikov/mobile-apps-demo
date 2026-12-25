@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup tairi karun</string>
+    <string name="data_backup_content">Backupe aapanaar sab record, chhabi o audio clip thaake, kintu settings thaake naa.</string>
+    <string name="data_operation_running">Anya ekti kaaj ekhano chalchhe. Shesh haoyaa parjanta apekshaa karun.</string>
+    <string name="data_restore">Backup theke punaruddhaar</string>
+    <string name="data_restore_choose">Backup file baachhun</string>
+    <string name="data_restore_wrong_password">Password bhul</string>
+    <string name="data_restore_not_backup">Ei fileti nashta athabaa ei apper backup nay.</string>
+    <string name="data_restore_newer">Ei backupti apper natun sanskarane tairi. Aage app update karun.</string>
+    <string name="data_restore_merge">Bartamaan dataay jog karun</string>
+    <string name="data_restore_merge_text">Kono record dutitei thaakle sheshbaar paribartita sanskaranti raakhaa hay.</string>
+    <string name="data_restore_replace">Bartamaan data pratisthaapan karun</string>
+    <string name="data_restore_replace_text">Appe ekhan thaakaa sab data aage muchhe phelaa hay.</string>
+    <string name="data_restore_done">Backup punaruddhaar karaa hayechhe.</string>
+    <string name="data_restore_links">Phoner contacter sange aar jukta nei eman contact: %1$d</string>
+    <string name="data_retention_keep">Record raakhaar meyaad</string>
+    <string name="data_retention_forever">Chirakaal</string>
+    <string name="data_retention_custom">Nijer diner sankhyaa</string>
+    <string name="data_retention_interval">Meyaad shesh haoyaa record muchhun</string>
+    <string name="data_interval_daily">Pratidin</string>
+    <string name="data_interval_weekly">Pratisaptaahe</string>
+    <string name="data_interval_biweekly">Prati 2 saptaahe</string>
+    <string name="data_interval_monthly">Pratimaase (30 din)</string>
+    <string name="data_retention_tasks">Meyaad shesh haoyaa kaaj muchhun</string>
+    <string name="data_retention_count">Ekhan muchhe phelaa habe emon record: %1$s</string>
+    <string name="data_retention_count_tasks">Ekhan muchhe phelaa habe emon kaaj: %1$s</string>
+    <string name="data_retention_notice">Anek deshe kar o hisaaber aaine byabasaar record kayek bachhar raakhte hay. Segulo mene chalaar daayitwa aapanaar.</string>
+    <string name="data_reminder">Backup-er anusmaarak</string>
+    <string name="data_reminder_off">Bandha</string>
+    <string name="data_reminder_text">Kichhudin dhare backup karaa hayni. Ei device haariye gele baa nashta hale aapanaar data-o haariye yaabe.</string>
+    <string name="data_delete_all">Sab data muchhun</string>
+    <string name="data_delete_all_text">Ei app-er sab data o settings ei device theke muchhe phelaa habe. Aapanaar save karaa baa paathaano file theke yaabe.</string>
+    <string name="data_storage_alert">Storage praay bharti: %1$s khaali. Ei gatite shighrai shesh hate paare. Jaayagaa khaali karun, athabaa backup baaniye puraano record muchhun baa “%2$s” kamaan.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Bandha karun</string>
+    <string name="data_damaged">Ei app-er data nashta hayechhe. Kichhui muchhe phelaa hayni.</string>
+</resources>

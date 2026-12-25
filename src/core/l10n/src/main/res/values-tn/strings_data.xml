@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Dira backup</string>
+    <string name="data_backup_content">Backup e na le direkoto tsa gago tsotlhe, ditshwantsho le medumo, fela e seng dithulaganyo.</string>
+    <string name="data_operation_running">Tiro e nngwe e sa ntse e dira. Letela go fitlha e fela.</string>
+    <string name="data_restore">Busetsa go tswa mo backup</string>
+    <string name="data_restore_choose">Tlhopha faele ya backup</string>
+    <string name="data_restore_wrong_password">Phasewete e fosagetse</string>
+    <string name="data_restore_not_backup">Faele e e senyegile kgotsa ga se backup ya app e.</string>
+    <string name="data_restore_newer">Backup e e dirilwe ka mofuta o moša wa app. Ntšhwafatsa app pele.</string>
+    <string name="data_restore_merge">Oketsa mo data e e leng teng</string>
+    <string name="data_restore_merge_text">Fa rekoto e le mo go tsone tsoopedi, go bolokwa mofuta o o fetotsweng la bofelo.</string>
+    <string name="data_restore_replace">Emisetsa data e e leng teng</string>
+    <string name="data_restore_replace_text">Data yotlhe e e mo app jaanong e phimolwa pele.</string>
+    <string name="data_restore_done">Backup e buseditswe.</string>
+    <string name="data_restore_links">Bao o golaganang le bone ba ba sa tlholeng ba golagantswe le wa mogala: %1$d</string>
+    <string name="data_retention_keep">Boloka direkoto lobaka lwa</string>
+    <string name="data_retention_forever">Ka metlha</string>
+    <string name="data_retention_custom">Palo ya malatsi ya gago</string>
+    <string name="data_retention_interval">Phimola direkoto tse di fetileng</string>
+    <string name="data_interval_daily">Letsatsi le letsatsi</string>
+    <string name="data_interval_weekly">Beke le beke</string>
+    <string name="data_interval_biweekly">Dibeke dingwe le dingwe tse 2</string>
+    <string name="data_interval_monthly">Ka kgwedi (malatsi a 30)</string>
+    <string name="data_retention_tasks">Phimola ditiro tse di fetileng</string>
+    <string name="data_retention_count">Direkoto tse di tla phimolwang jaanong: %1$s</string>
+    <string name="data_retention_count_tasks">Ditiro tse di tla phimolwang jaanong: %1$s</string>
+    <string name="data_retention_notice">Mo dinageng tse dintsi, melao ya lekgetho le ya diakhaonto e tlhoka gore direkoto tsa kgwebo di bolokwe dingwaga di le mmalwa. Ke maikarabelo a gago go e latela.</string>
+    <string name="data_reminder">Kgopotso ya backup</string>
+    <string name="data_reminder_off">E timilwe</string>
+    <string name="data_reminder_text">Go fetile nako backup e sa dirwa. Fa sedirisiwa seno se latlhega kgotsa se senyega, data ya gago le yona e tla latlhega.</string>
+    <string name="data_delete_all">Phimola data yotlhe</string>
+    <string name="data_delete_all_text">Data yotlhe le dithulaganyo tsa app eno di tla phimolwa mo sedirisiweng seno. Difaele tse o di bolokileng kgotsa o di rometseng di tla sala.</string>
+    <string name="data_storage_alert">Polokelo e gaufi le go tlala: go setse %1$s. Ka lebelo le, e ka fela go ise go ye kae. Golola sebaka, kgotsa dira backup mme o phimole direkoto tsa bogologolo kgotsa o fokotse “%2$s”.</string>
+    <string name="data_storage_settings">Dithulaganyo tsa polokelo</string>
+    <string name="data_settings_open">Dithulaganyo tsa data</string>
+    <string name="data_storage_close">Tswala</string>
+    <string name="data_damaged">Data ya app eno e senyegile. Ga go na sepe se se phimotsweng.</string>
+</resources>

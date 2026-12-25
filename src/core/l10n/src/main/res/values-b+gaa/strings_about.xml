@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ji nɔ ni DENSO WAVE INCORPORATED ŋma ehe akɛ amɛ nɔ ni amɛkɛtsuɔ jamɔ nii.</string>
+    <string name="about_legal_terms">Mlai ni Akɛtsuɔ Nii</string>
+    <string name="about_legal_privacy">Mla ni Kɔɔ Teemɔŋ Saji He</string>
+    <string name="about_legal_addendum">Mlai krokomɛi ni afata he</string>
+    <string name="about_title">He saji</string>
+    <string name="about_contacts">App lɛ feelɔ lɛ</string>
+    <string name="about_contacts_subject">Sanebimɔ yɛ %1$s he</string>
+    <string name="about_contacts_hint">Atsɔɔ app ni ohala lɛ nɔ akɛ shɛɛ sane yaa, ni nakai app lɛ teemɔŋ mla ji nɔ ni tsuɔ nii. Kaakɛ mɛi krokomɛi asaji amaje.</string>
+    <string name="about_open_failed">App ko nyɛŋ agbele enɛ.</string>
+    <string name="about_copy">Kɔpi</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Hegbɛi fɛɛ yɛ shishi.</string>
+    <string name="about_licences">Open-source gbɛjianɔtoo</string>
+    <string name="about_diagnostics_send">Kɛ diagnostics yaha</string>
+    <string name="about_diagnostics_clear">Jie diagnostics log</string>
+    <string name="about_diagnostics_preview">Enɛ pɛpɛɛpɛ aaakɛya.</string>
+    <string name="about_diagnostics_empty">Log lɛ mli bɛ nɔ ko.</string>
+</resources>

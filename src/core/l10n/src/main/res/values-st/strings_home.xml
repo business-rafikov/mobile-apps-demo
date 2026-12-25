@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Dintho</string>
+    <string name="home_section_tasks">Mesebetsi</string>
+    <string name="home_section_contacts">Bao o ikopanyang le bona</string>
+    <string name="home_section_groups">Dihlopha</string>
+    <string name="home_section_categories">Mefuta</string>
+    <string name="home_section_locations">Dibaka</string>
+    <string name="home_section_settings">Ditlhophiso</string>
+    <string name="home_action_new_item">Ntho e ntjha</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Samanya</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App bhashe</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Pradeshada format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Tili</string>
+    <string name="settings_theme_dark">Gaadha</string>
+    <string name="settings_currency_change">Eegagale namoodisida mottagala sankhye hageye irutte, hosa currencyyalli matra torisalaguttade.</string>
+    <string name="settings_icon_style">Icon shaili</string>
+    <string name="settings_icon_multicolored">Bahuvarna</string>
+    <string name="settings_icon_black_white">Kappu mattu bili</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV vibhajaka</string>
+    <string name="settings_delimiter_region">Pradeshada prakara</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Raftu bhashe</string>
+    <string name="settings_same_as_app">App nanthe</string>
+    <string name="settings_export_region">Raftu pradesha format</string>
+    <string name="settings_export_machine">Computergalige (ISO)</string>
+    <string name="settings_export_value_keys">Maulya codegalannu serisi</string>
+    <string name="settings_export_recipient">Default email sweekarisuvavaru</string>
+    <string name="settings_export_subject">Email vishaya</string>
+    <string name="settings_export_notice">Raftu maaduva modalu gaupyathe suchane torisi</string>
+    <string name="settings_search_accents">Hudukaata accentgalannu nirlakshisuttade</string>
+</resources>

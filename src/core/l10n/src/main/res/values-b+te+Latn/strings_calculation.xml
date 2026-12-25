@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Sunnaatho bhaagahaaram</string>
+    <string name="calculation_error_overflow">Sankhya chaalaa peddadi</string>
+    <string name="calculation_error_invalid_input">Chellani samaachaaram</string>
+    <string name="calculation_verify_results">Adhikaarika viniyogaaniki mundu phalitaalanu sari choodandi.</string>
+</resources>

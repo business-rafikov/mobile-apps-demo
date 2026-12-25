@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अहिलेसम्म कुनै रेकर्ड छैन</string>
+    <string name="records_empty_body_add">तपाईंले थपेका रेकर्डहरू यहाँ देखिन्छन्।</string>
+    <string name="records_load_failed">रेकर्डहरू लोड हुन सकेनन्।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कुनै पनि</string>
+    <string name="records_no_match">तपाईंको खोज वा फिल्टरसँग मिल्ने कुनै रेकर्ड छैन।</string>
+    <string name="records_clear_search_and_filters">खोज र फिल्टर हटाउनुहोस्</string>
+    <string name="records_delete_title">यो रेकर्ड मेटाउने?</string>
+    <string name="records_delete_body">यसका फोटो, अडियो क्लिप, लिंक र सेभ नगरिएका परिवर्तन पनि मेटाइने छन्। यसलाई फिर्ता गर्न सकिँदैन।</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">अडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">छानिएका रेकर्डहरू मेटाउने?</string>
+    <string name="records_delete_many_body">तिनीहरूका फोटो, अडियो क्लिप, लिंक र सेभ नगरिएका परिवर्तन पनि मेटाइने छन्। यसलाई फिर्ता गर्न सकिँदैन।</string>
+    <string name="records_selected_count">छानिएका: %1$d</string>
+    <string name="records_select_all">सबै छान्नुहोस्</string>
+    <string name="records_delete_failed">मेटाउन सकिएन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="records_missing">यो रेकर्ड अब छैन।</string>
+    <string name="records_item_none">कुनै रेकर्ड छैन</string>
+    <string name="records_item_choose">रेकर्ड छान्नुहोस्</string>
+    <string name="records_filter_more">थप फिल्टर</string>
+    <string name="records_filter_form_body">तपाईंले प्रयोग गरेको प्रत्येक समूहमा कम्तीमा एक छनोटसँग मिल्ने रेकर्ड देखाउँछ। श्रेणीमा त्यसका उपश्रेणी पनि समावेश हुन्छन्।</string>
+    <string name="records_filter_task_types">कार्यका प्रकार</string>
+    <string name="records_filter_apply">रेकर्ड देखाउनुहोस्</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Omutwe</string>
+    <string name="domain_fields_description_label">Ennyinyonnyola</string>
+    <string name="domain_fields_rate_label">Ebitundu ku kikumi</string>
+    <string name="domain_fields_enabled_label">Kiguddwawo</string>
+    <string name="domain_fields_phone_label">Essimu</string>
+    <string name="domain_fields_photos_label">Ebifaananyi</string>
+    <string name="domain_fields_voice_notes_label">Obubaka bw\'eddoboozi</string>
+    <string name="domain_fields_reference_qr_label">QR ey\'okujuliza</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

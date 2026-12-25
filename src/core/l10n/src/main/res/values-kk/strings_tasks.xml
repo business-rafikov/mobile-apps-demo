@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Әлі тапсырма жоқ</string>
+    <string name="tasks_empty_body">Сіз қосқан тапсырмалар осында көрсетіледі.</string>
+    <string name="tasks_no_match">Сүзгіңізге сәйкес тапсырма жоқ.</string>
+    <string name="tasks_new_title">Жаңа тапсырма</string>
+    <string name="tasks_show_done">Орындалған тапсырмаларды көрсету</string>
+    <string name="tasks_description_label">Сипаттама</string>
+    <string name="tasks_details_label">Толық мәлімет</string>
+    <string name="tasks_severity_label">Маңыздылығы</string>
+    <string name="tasks_severity_standard">Қалыпты</string>
+    <string name="tasks_severity_important">Маңызды</string>
+    <string name="tasks_severity_critical">Аса маңызды</string>
+    <string name="tasks_type_task">Тапсырма</string>
+    <string name="tasks_type_issue">Мәселе</string>
+    <string name="tasks_deadline_label">Мерзімі</string>
+    <string name="tasks_cost_label">Құны</string>
+    <string name="tasks_done_label">Орындалды</string>
+    <string name="tasks_assignee_label">Жауапты</string>
+    <string name="tasks_assignee_choose">Жауаптыны таңдау</string>
+    <string name="tasks_item_choose">Тапсырмаларды таңдау</string>
+</resources>

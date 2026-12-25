@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ayeke marque so a sû ïrï ti lo awe ti DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Andïä ti sarängö kua na ni</string>
+    <string name="about_legal_privacy">Ndïä ti bätängö ye ti mo</string>
+    <string name="about_legal_addendum">Andïä so a zîa na ndö ni</string>
+    <string name="about_title">Na ndo ti app</string>
+    <string name="about_contacts">Lisoro na zo so asara app</string>
+    <string name="about_contacts_subject">Hundango na ndo ti %1$s</string>
+    <string name="about_contacts_hint">A yeke to atokua na app so mo soro, na ndia ti ni ti bibe ti ndo a sara kua. Tokua pëpe asango ti ambeni zo.</string>
+    <string name="about_open_failed">App oko pëpe alingbi ti zi ye so.</string>
+    <string name="about_copy">Sara kopi</string>
+    <string name="about_version">Version ti app</string>
+    <string name="about_copyright">© %1$s %2$s. Adroit kue a bata ni.</string>
+    <string name="about_licences">Alicence open-source</string>
+    <string name="about_diagnostics_send">Tokua diagnostic</string>
+    <string name="about_diagnostics_clear">Hûnzi log ti diagnostic</string>
+    <string name="about_diagnostics_preview">Gi ye so laa a yeke to ni.</string>
+    <string name="about_diagnostics_empty">Log ayeke senge.</string>
+</resources>

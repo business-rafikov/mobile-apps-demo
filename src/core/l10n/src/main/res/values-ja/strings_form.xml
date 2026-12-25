@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">有効な電話番号ではありません。修正するか、国を選択して余分な数字を削除してください。</string>
+    <string name="form_phone_country_choose">国を選択</string>
+    <string name="form_phone_country_title">番号の国</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">最近使用した国</string>
+    <string name="form_phone_country_all">すべての国と地域</string>
+    <string name="form_error_required">必須</string>
+    <string name="form_error_not_a_number">数値を入力してください。</string>
+    <string name="form_error_ambiguous_number">この数値はあいまいです。小数点には %1$s を使い、桁区切りは入れないでください。</string>
+    <string name="form_error_format">形式が正しくありません。</string>
+    <string name="form_error_below_min">%1$s 以上にしてください。</string>
+    <string name="form_error_above_max">%1$s 以下にしてください。</string>
+    <string name="form_error_phone_characters">数字、+、スペース、ハイフン、括弧のみ使用できます。</string>
+    <string name="form_error_email">name@example.com のようなメールアドレスを入力してください。</string>
+    <string name="form_error_no_currency">通貨が設定されていません。設定で選択してください。</string>
+    <string name="form_error_scan">このコードは使用できません。もう一度読み取ってください。</string>
+    <string name="form_error_value">この値は使用できません。もう一度入力してください。</string>
+    <string name="form_error_messenger_no_phone">このサービスでは電話番号で相手を探せません。ユーザー名を入力してください。</string>
+    <string name="form_error_messenger_username">このユーザー名または ID は、このサービスでは無効です。</string>
+    <string name="form_error_messenger_link">このリンクは、このサービスのプロフィールリンクではありません。</string>
+    <string name="form_error_messenger_workspace">アドレスにあるワークスペース名を入力してください（name.slack.com）。</string>
+    <string name="form_error_messenger_name">メッセージアプリの名前を入力してください（50 文字以内）。</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">%d 文字以上入力してください。</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">%d 文字以内にしてください。</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">小数点以下は %d 桁以内にしてください。</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">%d 個以上選択してください。</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">%d 個以内で選択してください。</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">未設定</string>
+    <string name="form_boolean_yes">はい</string>
+    <string name="form_boolean_no">いいえ</string>
+    <string name="form_action_clear">クリア</string>
+    <string name="form_time_title">時刻を選択</string>
+    <string name="form_currency_title">通貨</string>
+    <string name="form_currency_value">%1$s（%2$s）</string>
+    <string name="form_messenger_kind_phone">電話番号</string>
+    <string name="form_messenger_kind_username">ユーザー名</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">メッセージアプリ</string>
+    <string name="form_messenger_workspace_label">ワークスペース</string>
+    <string name="form_messenger_member_id_label">メンバー ID</string>
+    <string name="form_scan_none">まだ読み取っていません</string>
+    <string name="form_scan_read">写真から読み取る</string>
+    <string name="form_scan_read_again">再度読み取る</string>
+    <string name="form_scan_format">形式：%1$s</string>
+    <string name="form_photos_label">写真</string>
+    <string name="form_clips_label">音声クリップ</string>
+</resources>

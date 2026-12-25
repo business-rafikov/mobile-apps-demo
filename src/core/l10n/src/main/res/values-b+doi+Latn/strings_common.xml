@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Picchhen</string>
+    <string name="common_busy">Kamm hoa karda ai…</string>
+    <string name="common_busy_still_working">Ajen kamm chala karda ai. Is ch thodha samaan laggi sakda ai.</string>
+    <string name="common_action_ok">Theek ai</string>
+    <string name="common_action_cancel">Radd karo</string>
+    <string name="common_search_label">Tuppo</string>
+    <string name="common_search_nothing_found">Kish nei labbha</string>
+    <string name="common_action_retry">Phi koshish karo</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Naman jodo</string>
+    <string name="common_action_delete">Matao</string>
+    <string name="common_action_done">Hoi gea</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd hoa karda ai…</string>
+    <string name="common_progress_cancel_title">Hunai rokna ai?</string>
+    <string name="common_progress_cancel_body">Hunai tagar keeta geda kamm hataai ditta jaag.</string>
+    <string name="common_progress_cancel_confirm">Roko</string>
+    <string name="common_progress_cancel_keep">Jaari rakkho</string>
+</resources>

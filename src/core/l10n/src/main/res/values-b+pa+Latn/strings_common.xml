@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Pichhe</string>
+    <string name="common_busy">Kamm chal riha hai…</string>
+    <string name="common_busy_still_working">Haale vi kamm chal riha hai. Is vich thoda samaan lag sakda hai.</string>
+    <string name="common_action_ok">Theek hai</string>
+    <string name="common_action_cancel">Radd karo</string>
+    <string name="common_search_label">Khojo</string>
+    <string name="common_search_nothing_found">Kujh nahin milia</string>
+    <string name="common_action_retry">Dubara koshish karo</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nava jodo</string>
+    <string name="common_action_delete">Mitao</string>
+    <string name="common_action_done">Ho gia</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd ho riha hai…</string>
+    <string name="common_progress_cancel_title">Hune rokna hai?</string>
+    <string name="common_progress_cancel_body">Hun tak keeta kamm hata ditta jaavega.</string>
+    <string name="common_progress_cancel_confirm">Roko</string>
+    <string name="common_progress_cancel_keep">Jaari rakho</string>
+</resources>

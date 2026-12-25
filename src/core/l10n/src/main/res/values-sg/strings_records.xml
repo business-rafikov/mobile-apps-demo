@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Mbëtï oko ayeke ape</string>
+    <string name="records_empty_body_add">Ambëtï so mo zia ayeke sigî ge.</string>
+    <string name="records_load_failed">A lîngbi ti zî ambëtï ni pëpe.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Lêkëngö: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kûê</string>
+    <string name="records_no_match">Mbëtï oko ague oko na gïngö ye ti mo wala afiltre ti mo pëpe.</string>
+    <string name="records_clear_search_and_filters">Zî gïngö ye na afiltre</string>
+    <string name="records_delete_title">Mo zî mbëtï so?</string>
+    <string name="records_delete_body">Fade a zî nga afoto ti lo, ago ti lo, akamba ti lo na aye so mo sara so a bata ni pëpe. A lîngbi ti kîri na pekô pëpe.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Go: %1$d</string>
+    <string name="records_delete_many_title">Mo zî ambëtï so mo soro?</string>
+    <string name="records_delete_many_body">Fade a zî nga afoto ti ala, ago ti ala, akamba ti ala na aye so mo sara so a bata ni pëpe. A lîngbi ti kîri na pekô pëpe.</string>
+    <string name="records_selected_count">A soro: %1$d</string>
+    <string name="records_select_all">Soro kue</string>
+    <string name="records_delete_failed">Zîngo ni amû yâ ni pëpe. Tara ni ngâ.</string>
+    <string name="records_missing">Mbëtï so ayeke dä mbeni pëpe.</string>
+    <string name="records_item_none">Ambëtï ape</string>
+    <string name="records_item_choose">Soro ambëtï</string>
+    <string name="records_filter_more">Afiltre nde</string>
+    <string name="records_filter_form_body">A fa ambëtï so ague oko na ye oko so mo soro na yâ ti bungbi oko oko so mo sara kua na ni. Mara oko ayeke na akete mara ti lo.</string>
+    <string name="records_filter_task_types">Amara ti kua</string>
+    <string name="records_filter_apply">Fa ambëtï</string>
+</resources>

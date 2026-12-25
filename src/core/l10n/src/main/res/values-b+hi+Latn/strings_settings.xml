@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Saamaanya</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App ki bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Kshetra ka format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Halka</string>
+    <string name="settings_theme_dark">Gehra</string>
+    <string name="settings_currency_change">Pehle se bhari rakmon ke number wahi rehte hain, bas nayi mudra mein dikhte hain.</string>
+    <string name="settings_icon_style">Icon ki shaili</string>
+    <string name="settings_icon_multicolored">Bahurangi</string>
+    <string name="settings_icon_black_white">Kaala aur safed</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV vibhajak</string>
+    <string name="settings_delimiter_region">Kshetra ke anusaar</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Niryaat ki bhasha</string>
+    <string name="settings_same_as_app">App jaisa</string>
+    <string name="settings_export_region">Niryaat ka kshetra format</string>
+    <string name="settings_export_machine">Computer ke liye (ISO)</string>
+    <string name="settings_export_value_keys">Maan ke code shaamil karein</string>
+    <string name="settings_export_recipient">Default email praaptkarta</string>
+    <string name="settings_export_subject">Email ka vishay</string>
+    <string name="settings_export_notice">Niryaat se pehle gopniyata suchna dikhayein</string>
+    <string name="settings_search_accents">Khoj mein accent par dhyaan nahin</string>
+</resources>

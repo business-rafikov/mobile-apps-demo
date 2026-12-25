@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ఇంకా పనులు లేవు</string>
+    <string name="tasks_empty_body">మీరు జోడించిన పనులు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="tasks_no_match">మీ ఫిల్టర్‌కు సరిపోయే పనులు లేవు.</string>
+    <string name="tasks_new_title">కొత్త పని</string>
+    <string name="tasks_show_done">పూర్తయిన పనులు చూపించు</string>
+    <string name="tasks_description_label">వివరణ</string>
+    <string name="tasks_details_label">వివరాలు</string>
+    <string name="tasks_severity_label">తీవ్రత</string>
+    <string name="tasks_severity_standard">సాధారణం</string>
+    <string name="tasks_severity_important">ముఖ్యం</string>
+    <string name="tasks_severity_critical">చాలా ముఖ్యం</string>
+    <string name="tasks_type_task">పని</string>
+    <string name="tasks_type_issue">సమస్య</string>
+    <string name="tasks_deadline_label">గడువు</string>
+    <string name="tasks_cost_label">ఖర్చు</string>
+    <string name="tasks_done_label">పూర్తయింది</string>
+    <string name="tasks_assignee_label">బాధ్యులు</string>
+    <string name="tasks_assignee_choose">బాధ్యులను ఎంచుకోండి</string>
+    <string name="tasks_item_choose">పనులు ఎంచుకోండి</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ተመለስ</string>
+    <string name="common_busy">ይሰርሕ ኣሎ…</string>
+    <string name="common_busy_still_working">ገና ይሰርሕ ኣሎ። እዚ ቁሩብ ግዜ ክወስድ ይኽእል።</string>
+    <string name="common_action_ok">ሕራይ</string>
+    <string name="common_action_cancel">ሰርዝ</string>
+    <string name="common_search_label">ድለ</string>
+    <string name="common_search_nothing_found">ዋላ ሓንቲ ኣይተረኽበን</string>
+    <string name="common_action_retry">እንደገና ፈትን</string>
+    <string name="common_action_home">መበገሲ</string>
+    <string name="common_action_filter">ኣጻሪ</string>
+    <string name="common_action_add_new">ሓድሽ ወስኽ</string>
+    <string name="common_action_delete">ደምስስ</string>
+    <string name="common_action_done">ተወዲኡ</string>
+    <string name="common_action_export">ናብ ደገ ስደድ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">ይስረዝ ኣሎ…</string>
+    <string name="common_progress_cancel_title">ሕጂ ደው ይበል?</string>
+    <string name="common_progress_cancel_body">ክሳብ ሕጂ ዝተሰርሐ ክድርበ እዩ።</string>
+    <string name="common_progress_cancel_confirm">ደው ኣብል</string>
+    <string name="common_progress_cancel_keep">ቀጽል</string>
+</resources>

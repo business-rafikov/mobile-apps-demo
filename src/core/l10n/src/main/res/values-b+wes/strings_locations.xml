@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">No place dey yet</string>
+    <string name="locations_no_match">No place match your filter.</string>
+    <string name="locations_new_title">New place</string>
+    <string name="locations_coordinates_label">Coordinate dem</string>
+    <string name="locations_coordinates_get">Get coordinate dem</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">How e correct</string>
+    <string name="locations_accuracy_meters">How e correct (m)</string>
+    <string name="locations_measured">Time wey dem measure am</string>
+    <string name="locations_coordinates_explanation">Di app go read where dis phone dey reach 30 seconds and e go keep di result weh correct pass.</string>
+    <string name="locations_precise">Correct</string>
+    <string name="locations_approximate">Near-near</string>
+    <string name="locations_failed">We no fit know where di phone dey.</string>
+    <string name="locations_off">Location off for dis phone.</string>
+    <string name="locations_permission_off">Di app no get permission for use dis phone location. You fit allow am for settings.</string>
+    <string name="locations_item_choose">Choose place dem</string>
+</resources>

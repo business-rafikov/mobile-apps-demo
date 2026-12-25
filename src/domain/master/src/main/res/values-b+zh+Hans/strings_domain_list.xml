@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">最新优先</string>
+    <string name="domain_list_sort_oldest">最早优先</string>
+    <string name="domain_list_sort_title">按标题排序</string>
+</resources>

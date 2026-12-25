@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Alun ado karajo</string>
+    <string name="tasks_empty_body">Karajo nan Sanak tambahan ka tampak di siko.</string>
+    <string name="tasks_no_match">Indak ado karajo nan cocok jo filter Sanak.</string>
+    <string name="tasks_new_title">Karajo baru</string>
+    <string name="tasks_show_done">Tampakkan karajo nan alah salasai</string>
+    <string name="tasks_description_label">Katarangan</string>
+    <string name="tasks_details_label">Rincian</string>
+    <string name="tasks_severity_label">Tingkek paralu</string>
+    <string name="tasks_severity_standard">Biaso</string>
+    <string name="tasks_severity_important">Paralu</string>
+    <string name="tasks_severity_critical">Paralu bana</string>
+    <string name="tasks_type_task">Karajo</string>
+    <string name="tasks_type_issue">Masalah</string>
+    <string name="tasks_deadline_label">Bateh wakatu</string>
+    <string name="tasks_cost_label">Biaya</string>
+    <string name="tasks_done_label">Alah salasai</string>
+    <string name="tasks_assignee_label">Panangguang jawab</string>
+    <string name="tasks_assignee_choose">Piliah panangguang jawab</string>
+    <string name="tasks_item_choose">Piliah karajo</string>
+</resources>

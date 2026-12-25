@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Mazal ulac ikalasen</string>
+    <string name="records_empty_body_add">Ikalasen i ternuḍ ad d-banen da.</string>
+    <string name="records_load_failed">Ikalasen ur d-ttwasalyen ara.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Asmizzwer: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Yal yiwen</string>
+    <string name="records_no_match">Ulac akalas yemṣadan d unadi neɣ imsizdigen-ik.</string>
+    <string name="records_clear_search_and_filters">Sfeḍ anadi d yimsizdigen</string>
+    <string name="records_delete_title">Ad tekkseḍ akalas-a?</string>
+    <string name="records_delete_body">Ad ttwakksent daɣen tugniwin-is, tmeslayin n imesli, iseɣwan d yisnifal ur yettwaseklesen ara. Aya ur yettwasefsax ara.</string>
+    <string name="records_delete_photos">Tugniwin: %1$d</string>
+    <string name="records_delete_clips">Tmeslayin n imesli: %1$d</string>
+    <string name="records_delete_many_title">Ad tekkseḍ ikalasen yettwafernen?</string>
+    <string name="records_delete_many_body">Ad ttwakksent daɣen tugniwin-nsen, tmeslayin n imesli, iseɣwan d yisnifal ur yettwaseklesen ara. Aya ur yettwasefsax ara.</string>
+    <string name="records_selected_count">Yettwafernen: %1$d</string>
+    <string name="records_select_all">Fren akk</string>
+    <string name="records_delete_failed">Tukksa ur teddi ara. Ɛreḍ tikkelt-nniḍen.</string>
+    <string name="records_missing">Akalas-a ulac-it akk.</string>
+    <string name="records_item_none">Ulac ikalasen</string>
+    <string name="records_item_choose">Fren ikalasen</string>
+    <string name="records_filter_more">Imsizdigen nniḍen</string>
+    <string name="records_filter_form_body">Yeskan ikalasen yemṣadan d yiwen n ufran ma drus deg yal agraw i tesseqdaceḍ. Taggayt tegber tidu-taggayin-is.</string>
+    <string name="records_filter_task_types">Anawen n tiwuriwin</string>
+    <string name="records_filter_apply">Sken ikalasen</string>
+</resources>

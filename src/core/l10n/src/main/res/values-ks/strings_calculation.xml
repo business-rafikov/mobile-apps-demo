@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">صفرٕ سۭتۍ تقسیٖم</string>
+    <string name="calculation_error_overflow">عدد چھُ واریاہ بۆڈ</string>
+    <string name="calculation_error_invalid_input">غلط معلوٗمات</string>
+    <string name="calculation_verify_results">سرکٲرؠ استعمالہٕ برٛۄنٛہہ کٔرِو نتیٖجن ہٕنٛز جانٛچ۔</string>
+</resources>

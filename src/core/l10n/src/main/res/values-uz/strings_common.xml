@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Orqaga</string>
+    <string name="common_busy">Bajarilmoqda…</string>
+    <string name="common_busy_still_working">Hali bajarilmoqda. Bu biroz vaqt olishi mumkin.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Bekor qilish</string>
+    <string name="common_search_label">Qidirish</string>
+    <string name="common_search_nothing_found">Hech narsa topilmadi</string>
+    <string name="common_action_retry">Qayta urinish</string>
+    <string name="common_action_home">Bosh sahifa</string>
+    <string name="common_action_filter">Saralash</string>
+    <string name="common_action_add_new">Yangi qoʻshish</string>
+    <string name="common_action_delete">Oʻchirish</string>
+    <string name="common_action_done">Tayyor</string>
+    <string name="common_action_export">Eksport</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Bekor qilinmoqda…</string>
+    <string name="common_progress_cancel_title">Hozir toʻxtatilsinmi?</string>
+    <string name="common_progress_cancel_body">Shu paytgacha qilingan ish oʻchiriladi.</string>
+    <string name="common_progress_cancel_confirm">Toʻxtatish</string>
+    <string name="common_progress_cancel_keep">Davom etish</string>
+</resources>

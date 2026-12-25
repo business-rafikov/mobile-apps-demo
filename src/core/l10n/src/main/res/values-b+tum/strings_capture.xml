@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kuŵazga QR</string>
+    <string name="capture_qr_tips_body">QR yikuŵazgika pa chipangizo ichi kufuma ku chithuzi chinu. Kuti musange vyakwenelera:\n• Tolani chithuzi cha QR yimoza pera. Para chithuzi chikulongora ma QR ghanandi ghakupambana, palije iyo yikuŵazgika.\n• Ŵikani QR yose mu chithuzi, pamoza na mphepete yakuŵala iyo yayizingilizga.\n• Wonani kuti QR yikuwoneka makora, kuli ungweru wakukwana, yindachoko comene, ndipo mwayitora kufuma panthazi.\n• Gegani kung\'anima, mapindo na malo ghakupindamira.\nMa QR ghanyake ghakuŵazgika yayi: agho ghanangika panji ghakuzyozgeka comene (ma logo ghakulu, mitundu yakupambana pachoko), mitundu yichoko nga ni Micro QR na QR yitali, ma QR agho ghagaŵika mu ma code ghanandi ghakukolerana, na mitundu yinyake ya barcode.</string>
+    <string name="capture_barcode_tips_title">Kuŵazga barcode</string>
+    <string name="capture_barcode_tips_body">Barcode yikuŵazgika pa chipangizo ichi kufuma ku chithuzi chinu. Kuti musange vyakwenelera:\n• Tolani chithuzi cha barcode yimoza pera. Para chithuzi chikulongora ma barcode ghanandi ghakupambana, palije iyo yikuŵazgika.\n• Ŵikani barcode yose mu chithuzi, pamoza na mphepete zakuŵala ku vigaŵa vyose viŵiri.\n• Kolani kamera mwakunyoloka na pafupi kuti mizere yizuzge chigaŵa chikulu cha usani wa chithuzi, ndipo wonani kuti yikuwoneka makora.\n• Gegani kung\'anima na malo ghakupindamira.\nMa barcode ghanyake ghakuŵazgika yayi: agho ghanangika, ghadumulika panji ghachoko comene, ma barcode ghakuŵikika pachanya pa ghanyake, na ma code gha 2D nga ni QR.</string>
+    <string name="capture_action_save">Sungani</string>
+    <string name="capture_saved">Rekodi yasungika</string>
+    <string name="capture_save_failed">Rekodi yatondeka kusungika. Yezganiso.</string>
+    <string name="capture_unsaved_title">Tayani ivyo mwasanizga?</string>
+    <string name="capture_unsaved_body">Rekodi iyi yindasungike. Para mungafuma sono, ivyo mwasanizga vizamuzgeŵa.</string>
+    <string name="capture_unsaved_discard">Tayani</string>
+    <string name="capture_unsaved_keep">Lutilirani kunozga</string>
+    <string name="capture_draft_resume_text">Muli na rekodi yambura kusungika kufuma pa %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Muli na vyakusintha vyambura kusungika kufuma pa %1$s.</string>
+    <string name="capture_draft_resume">Lutilirani</string>
+    <string name="capture_draft_discard">Yitayani</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d mwa vithuzi %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Sanizgani vithuzi %d pachoko.</item>
+    </plurals>
+    <string name="capture_photo_take">Tolani chithuzi</string>
+    <string name="capture_photo_choose">Sankhani vithuzi</string>
+    <string name="capture_photo_description">Chithuzi %1$d</string>
+    <string name="capture_attachment_earlier">Kunthazi</string>
+    <string name="capture_attachment_later">Kumanyuma</string>
+    <string name="capture_attachment_remove">Wuskani</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d mwa mazgu %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Sanizgani mazgu %d pachoko.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Mpaka %1$s pa lizgu lililose</string>
+    <string name="capture_audio_clip">Lizgu %1$d, %2$s</string>
+    <string name="capture_audio_play">Imbani</string>
+    <string name="capture_audio_stop_playback">Lekani</string>
+    <string name="capture_audio_record">Jambulani</string>
+    <string name="capture_audio_choose">Sankhani mafayilo gha mazgu</string>
+    <string name="capture_audio_recording">Kujambula %1$s</string>
+    <string name="capture_audio_stop_recording">Lekani</string>
+    <string name="capture_media_processing">Kukonzga…</string>
+    <string name="capture_microphone_title">Maikolofoni</string>
+    <string name="capture_microphone_explanation">Kuti yijambule mazgu, app iyi yikukhumbikwira kufika ku maikolofoni. Yikujambula pera para mukujambula lizgu, ndipo yikusunga mazgu pa chipangizo ichi.</string>
+    <string name="capture_microphone_continue">Lutilirani</string>
+    <string name="capture_microphone_off">Kufika ku maikolofoni kwazimwa pa app iyi, ntheura yikutondeka kujambula. Mungakuyatsa mu masetingi gha app, panji kusanizga mafayilo gha mazgu.</string>
+    <string name="capture_microphone_settings">Julani masetingi</string>
+    <string name="capture_scan_take_picture">Tolani chithuzi</string>
+    <string name="capture_scan_choose_picture">Sankhani chithuzi</string>
+    <string name="capture_scan_not_found">Palije code iyo yasangika mu chithuzi. Wonani ulongozgi ndipo yezganiso.</string>
+    <string name="capture_scan_several">Chithuzi chikulongora ma code ghanandi. Tolani chithuzi cha code yimoza pera.</string>
+    <string name="capture_scan_unreadable">Chithuzi ichi chikuŵazgika yayi.</string>
+    <string name="capture_photo_limit">Rekodi yili kale na vithuzi vinandi ivyo vikuzomerezgeka.</string>
+    <string name="capture_photo_unreadable">Chithuzi ichi chikugwiriskika ntchito yayi.</string>
+    <string name="capture_audio_limit">Rekodi yili kale na mazgu ghanandi agho ghakuzomerezgeka.</string>
+    <string name="capture_audio_too_long">Lizgu ili nditali comene.</string>
+    <string name="capture_audio_unreadable">Fayilo ili la mazgu likugwiriskika ntchito yayi.</string>
+    <string name="capture_audio_recording_failed">Kujambula kwatondeka kwamba. Yezganiso.</string>
+    <string name="capture_audio_playback_failed">Lizgu ili likuimbika yayi.</string>
+</resources>

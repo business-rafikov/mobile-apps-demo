@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ekhano kono kaaj nei</string>
+    <string name="tasks_empty_body">Aapani yog kara kaajguli ekhaane dekhaa yaabe.</string>
+    <string name="tasks_no_match">Aapanaar filterer sange kono kaaj mele ni.</string>
+    <string name="tasks_new_title">Natun kaaj</string>
+    <string name="tasks_show_done">Sampanna kaaj dekhaan</string>
+    <string name="tasks_description_label">Bibaran</string>
+    <string name="tasks_details_label">Bistaarita</string>
+    <string name="tasks_severity_label">Gurutwa</string>
+    <string name="tasks_severity_standard">Saadhaaran</string>
+    <string name="tasks_severity_important">Gurutwapurna</string>
+    <string name="tasks_severity_critical">Atyanta jaruri</string>
+    <string name="tasks_type_task">Kaaj</string>
+    <string name="tasks_type_issue">Samasyaa</string>
+    <string name="tasks_deadline_label">Samaysimaa</string>
+    <string name="tasks_cost_label">Kharach</string>
+    <string name="tasks_done_label">Sampanna</string>
+    <string name="tasks_assignee_label">Daayitwapraapta</string>
+    <string name="tasks_assignee_choose">Daayitwapraapta baachhun</string>
+    <string name="tasks_item_choose">Kaaj baachhun</string>
+</resources>

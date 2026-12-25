@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ساختن نسخهٔ پشتیبان</string>
+    <string name="data_backup_content">نسخهٔ پشتیبان همهٔ سوابق، عکس‌ها و فایل‌های صوتی شما را دارد، اما تنظیمات را ندارد.</string>
+    <string name="data_operation_running">کار دیگری هنوز در حال اجراست. تا پایان آن صبر کنید.</string>
+    <string name="data_restore">بازیابی از نسخهٔ پشتیبان</string>
+    <string name="data_restore_choose">انتخاب فایل نسخهٔ پشتیبان</string>
+    <string name="data_restore_wrong_password">رمز عبور نادرست است</string>
+    <string name="data_restore_not_backup">این فایل خراب است یا نسخهٔ پشتیبان این برنامه نیست.</string>
+    <string name="data_restore_newer">این نسخهٔ پشتیبان با نسخهٔ جدیدتر برنامه ساخته شده است. نخست برنامه را به‌روز کنید.</string>
+    <string name="data_restore_merge">افزودن به معلومات موجود</string>
+    <string name="data_restore_merge_text">اگر یک سابقه در هر دو باشد، نسخه‌ای که آخر تغییر کرده نگه داشته می‌شود.</string>
+    <string name="data_restore_replace">جایگزینی معلومات موجود</string>
+    <string name="data_restore_replace_text">نخست همهٔ معلوماتی که اکنون در برنامه است حذف می‌شود.</string>
+    <string name="data_restore_done">نسخهٔ پشتیبان بازیابی شد.</string>
+    <string name="data_restore_links">مخاطبانی که دیگر به مخاطب تلفن وصل نیستند: %1$d</string>
+    <string name="data_retention_keep">مدت نگهداری سوابق</string>
+    <string name="data_retention_forever">برای همیشه</string>
+    <string name="data_retention_custom">تعداد روز دلخواه</string>
+    <string name="data_retention_interval">حذف سوابق تاریخ‌گذشته</string>
+    <string name="data_interval_daily">روزانه</string>
+    <string name="data_interval_weekly">هفته‌وار</string>
+    <string name="data_interval_biweekly">هر ۲ هفته</string>
+    <string name="data_interval_monthly">ماهوار (۳۰ روز)</string>
+    <string name="data_retention_tasks">حذف وظایف تاریخ‌گذشته</string>
+    <string name="data_retention_count">سوابقی که اکنون حذف می‌شود: %1$s</string>
+    <string name="data_retention_count_tasks">وظایفی که اکنون حذف می‌شود: %1$s</string>
+    <string name="data_retention_notice">در بسیاری از کشورها، قوانین مالیه و حسابداری نگهداری سوابق تجارتی را برای چندین سال لازم می‌داند. مسئولیت رعایت آن‌ها با شماست.</string>
+    <string name="data_reminder">یادآوری نسخهٔ پشتیبان</string>
+    <string name="data_reminder_off">خاموش</string>
+    <string name="data_reminder_text">مدتی است که نسخهٔ پشتیبان ساخته نشده است. اگر این دستگاه گم یا خراب شود، معلومات شما هم از بین می‌رود.</string>
+    <string name="data_delete_all">حذف تمام معلومات</string>
+    <string name="data_delete_all_text">تمام معلومات و تنظیمات این برنامه از این دستگاه حذف می‌شود. فایل‌هایی که ذخیره یا ارسال کرده‌اید باقی می‌ماند.</string>
+    <string name="data_storage_alert">حافظه تقریباً پر است: %1$s خالی. با سرعت فعلی ممکن است به‌زودی تمام شود. جای خالی کنید، یا نسخهٔ پشتیبان بسازید و سوابق کهنه را حذف کنید یا «%2$s» را کوتاه کنید.</string>
+    <string name="data_storage_settings">تنظیمات حافظه</string>
+    <string name="data_settings_open">تنظیمات معلومات</string>
+    <string name="data_storage_close">بستن</string>
+    <string name="data_damaged">معلومات این برنامه خراب شده است. هیچ چیزی حذف نشده است.</string>
+</resources>

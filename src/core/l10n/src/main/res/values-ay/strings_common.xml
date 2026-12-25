@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Kutt\'aña</string>
+    <string name="common_busy">Lurasiski…</string>
+    <string name="common_busy_still_working">Lurasiskakiwa. Mä juk\'a pachaw munasispa.</string>
+    <string name="common_action_ok">Jïsa</string>
+    <string name="common_action_cancel">Jaytaña</string>
+    <string name="common_search_label">Thaqaña</string>
+    <string name="common_search_nothing_found">Janiw kunas jikxataskiti</string>
+    <string name="common_action_retry">Wasitat</string>
+    <string name="common_action_home">Utji</string>
+    <string name="common_action_filter">Ajlliña</string>
+    <string name="common_action_add_new">Machaq yapxataña</string>
+    <string name="common_action_delete">Chhaqtayaña</string>
+    <string name="common_action_done">Tukuyata</string>
+    <string name="common_action_export">Apsuña</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Jaytaskiwa…</string>
+    <string name="common_progress_cancel_title">Jichha sayt\'ayañati?</string>
+    <string name="common_progress_cancel_body">Jichhakama luratanakax apanukutäniwa.</string>
+    <string name="common_progress_cancel_confirm">Sayt\'ayaña</string>
+    <string name="common_progress_cancel_keep">Sarantaskakiña</string>
+</resources>

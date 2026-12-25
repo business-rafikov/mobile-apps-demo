@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</string>
+    <string name="onboarding_continue">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="onboarding_adult_title">ਕੀ ਤੁਹਾਡੀ ਉਮਰ 18 ਸਾਲ ਜਾਂ ਵੱਧ ਹੈ?</string>
+    <string name="onboarding_adult_body">ਇਹ ਐਪ ਸਿਰਫ਼ ਬਾਲਗਾਂ ਲਈ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਤੁਹਾਡੀ ਉਮਰ 18 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਹੈ।</string>
+    <string name="onboarding_adult_yes">ਹਾਂ, ਮੇਰੀ ਉਮਰ 18+ ਹੈ</string>
+    <string name="onboarding_adult_no">ਨਹੀਂ</string>
+    <string name="onboarding_not_adult_title">ਸਿਰਫ਼ ਬਾਲਗਾਂ ਲਈ</string>
+    <string name="onboarding_not_adult_body">ਇਹ ਐਪ ਵਰਤਣ ਲਈ ਤੁਹਾਡੀ ਉਮਰ 18 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਧ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।</string>
+    <string name="onboarding_close_app">ਐਪ ਬੰਦ ਕਰੋ</string>
+    <string name="onboarding_terms_title">ਸ਼ਰਤਾਂ ਅਤੇ ਪਰਦੇਦਾਰੀ</string>
+    <string name="onboarding_terms_body">ਕਿਰਪਾ ਕਰਕੇ ਹੇਠਾਂ ਦਿੱਤਾ ਹਰ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹ ਕੇ ਪੜ੍ਹੋ। ਸਵੀਕਾਰ ਕਰੋ \'ਤੇ ਟੈਪ ਕਰਕੇ ਤੁਸੀਂ ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ ਨਾਲ ਸਹਿਮਤ ਹੁੰਦੇ ਹੋ ਅਤੇ ਪੁਸ਼ਟੀ ਕਰਦੇ ਹੋ ਕਿ ਤੁਸੀਂ ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਪੜ੍ਹ ਲਈ ਹੈ।</string>
+    <string name="onboarding_terms_updated_title">ਅੱਪਡੇਟ ਕੀਤੀਆਂ ਸ਼ਰਤਾਂ</string>
+    <string name="onboarding_terms_updated_body">ਸਾਡੇ ਕਾਨੂੰਨੀ ਦਸਤਾਵੇਜ਼ ਬਦਲ ਗਏ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਹੇਠਾਂ ਦਿੱਤਾ ਹਰ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹ ਕੇ ਪੜ੍ਹੋ, ਫਿਰ ਐਪ ਵਰਤਣਾ ਜਾਰੀ ਰੱਖਣ ਲਈ ਸਵੀਕਾਰ ਕਰੋ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="onboarding_terms_opened">ਖੋਲ੍ਹਿਆ ਗਿਆ</string>
+    <string name="onboarding_terms_not_opened">ਹਾਲੇ ਨਹੀਂ ਖੋਲ੍ਹਿਆ</string>
+    <string name="onboarding_terms_open_hint">ਸਵੀਕਾਰ ਕਰੋ ਚਾਲੂ ਕਰਨ ਲਈ ਹਰ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹੋ।</string>
+    <string name="onboarding_terms_accept">ਸਵੀਕਾਰ ਕਰੋ</string>
+    <string name="onboarding_encryption_title">ਤੁਹਾਡਾ ਡਾਟਾ ਅਤੇ ਇਨਕ੍ਰਿਪਸ਼ਨ</string>
+    <string name="onboarding_encryption_body">ਮੂਲ ਰੂਪ ਵਿੱਚ ਤੁਹਾਡਾ ਡਾਟਾ ਇਸ ਡਿਵਾਈਸ \'ਤੇ ਬਿਨਾਂ ਇਨਕ੍ਰਿਪਸ਼ਨ ਦੇ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਇਨਕ੍ਰਿਪਸ਼ਨ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਸੰਵੇਦਨਸ਼ੀਲ ਡਾਟਾ ਦਰਜ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸਨੂੰ ਚਾਲੂ ਕਰੋ: ਜੋ ਡਾਟਾ ਇੱਕ ਵਾਰ ਬਿਨਾਂ ਇਨਕ੍ਰਿਪਸ਼ਨ ਦੇ ਰੱਖਿਆ ਗਿਆ ਹੋਵੇ, ਉਸਨੂੰ ਬਾਅਦ ਵਿੱਚ ਡਿਵਾਈਸ ਦੀ ਸਟੋਰੇਜ ਤੋਂ ਭਰੋਸੇਯੋਗ ਤਰੀਕੇ ਨਾਲ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।</string>
+    <string name="onboarding_encryption_turn_on">ਇਨਕ੍ਰਿਪਸ਼ਨ ਚਾਲੂ ਕਰੋ</string>
+    <string name="onboarding_encryption_not_now">ਹੁਣੇ ਨਹੀਂ</string>
+    <string name="onboarding_region_title">ਦੇਸ਼ ਅਤੇ ਮੁਦਰਾ</string>
+    <string name="onboarding_region_body">ਨੰਬਰ, ਤਾਰੀਖ਼ਾਂ ਅਤੇ ਫ਼ੋਨ ਨੰਬਰ ਕਿਵੇਂ ਦਿਖਣਗੇ, ਇਹ ਤੁਹਾਡਾ ਦੇਸ਼ ਤੈਅ ਕਰਦਾ ਹੈ। ਮੁਦਰਾ ਐਪ ਦੀਆਂ ਸਾਰੀਆਂ ਰਕਮਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="onboarding_region_country_label">ਦੇਸ਼ ਜਾਂ ਖੇਤਰ</string>
+    <string name="onboarding_region_currency_choose">ਮੁਦਰਾ ਚੁਣੋ</string>
+</resources>

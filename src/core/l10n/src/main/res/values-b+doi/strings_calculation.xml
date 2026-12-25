@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">सिफर कन्नै भाग</string>
+    <string name="calculation_error_overflow">संख्या बड़ी बड्डी ऐ</string>
+    <string name="calculation_error_invalid_input">गलत जानकारी</string>
+    <string name="calculation_verify_results">सरकारी इस्तेमाल शा पैह्‌लें नतीजे जाँचो।</string>
+</resources>

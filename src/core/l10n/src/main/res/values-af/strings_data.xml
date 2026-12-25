@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Skep rugsteun</string>
+    <string name="data_backup_content">\'n Rugsteun bevat al jou rekords, foto\'s en klankgrepe, maar nie die instellings nie.</string>
+    <string name="data_operation_running">\'n Ander taak loop nog. Wag tot dit klaar is.</string>
+    <string name="data_restore">Herstel uit rugsteun</string>
+    <string name="data_restore_choose">Kies rugsteunlêer</string>
+    <string name="data_restore_wrong_password">Verkeerde wagwoord</string>
+    <string name="data_restore_not_backup">Hierdie lêer is beskadig of is nie \'n rugsteun van hierdie app nie.</string>
+    <string name="data_restore_newer">Hierdie rugsteun is met \'n nuwer weergawe van die app gemaak. Werk eers die app by.</string>
+    <string name="data_restore_merge">Voeg by bestaande data</string>
+    <string name="data_restore_merge_text">As \'n rekord in albei is, word die weergawe wat laaste verander is, behou.</string>
+    <string name="data_restore_replace">Vervang bestaande data</string>
+    <string name="data_restore_replace_text">Alle data wat nou in die app is, word eers uitgevee.</string>
+    <string name="data_restore_done">Die rugsteun is herstel.</string>
+    <string name="data_restore_links">Kontakte wat nie meer aan \'n foonkontak gekoppel is nie: %1$d</string>
+    <string name="data_retention_keep">Bewaar rekords vir</string>
+    <string name="data_retention_forever">Vir altyd</string>
+    <string name="data_retention_custom">Eie aantal dae</string>
+    <string name="data_retention_interval">Vee vervalde rekords uit</string>
+    <string name="data_interval_daily">Daagliks</string>
+    <string name="data_interval_weekly">Weekliks</string>
+    <string name="data_interval_biweekly">Elke 2 weke</string>
+    <string name="data_interval_monthly">Maandeliks (30 dae)</string>
+    <string name="data_retention_tasks">Vee vervalde take uit</string>
+    <string name="data_retention_count">Rekords wat nou uitgevee word: %1$s</string>
+    <string name="data_retention_count_tasks">Take wat nou uitgevee word: %1$s</string>
+    <string name="data_retention_notice">In baie lande vereis belasting- en rekeningkundige wette dat sakerekords etlike jare bewaar word. U is verantwoordelik om dit na te kom.</string>
+    <string name="data_reminder">Rugsteunherinnering</string>
+    <string name="data_reminder_off">Af</string>
+    <string name="data_reminder_text">Daar is lanklaas \'n rugsteun geskep. As hierdie toestel verlore raak of breek, is u data ook verlore.</string>
+    <string name="data_delete_all">Vee alle data uit</string>
+    <string name="data_delete_all_text">Alle data en instellings van hierdie app sal van hierdie toestel uitgevee word. Lêers wat u gestoor of gestuur het, bly behoue.</string>
+    <string name="data_storage_alert">Berging is amper vol: %1$s vry. Teen die huidige tempo kan dit binnekort opraak. Maak spasie vry, of skep ’n rugsteun en vee ou rekords uit of verkort “%2$s”.</string>
+    <string name="data_storage_settings">Bergingsinstellings</string>
+    <string name="data_settings_open">Data-instellings</string>
+    <string name="data_storage_close">Maak toe</string>
+    <string name="data_damaged">Die data van hierdie app is beskadig. Niks is uitgevee nie.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkasan</string>
+    <string name="export_file_created">Dibuek</string>
+    <string name="export_count">Catatan: %1$d</string>
+    <string name="export_format_xlsx">Lembar karajo (XLSX)</string>
+    <string name="export_format_csv">Tabel sadarano (CSV)</string>
+    <string name="export_format_txt">Teks nan mudah dibaco (TXT)</string>
+    <string name="export_include_photos">Sertokan foto</string>
+    <string name="export_include_audio">Sertokan klip audio</string>
+    <string name="export_state_protected">Berkas dilinduangi jo kato sandi.</string>
+    <string name="export_state_unprotected">Berkas indak dilinduangi. Sia sajo nan mandapek berkas dapek mambaconyo, tamasuak layanan pasan atau email.</string>
+    <string name="export_password_label">Kato sandi</string>
+    <string name="export_password_show">Tampilkan kato sandi</string>
+    <string name="export_password_hide">Suruakkan kato sandi</string>
+    <string name="export_password_generate">Buek kato sandi</string>
+    <string name="export_password_too_short">Pakai paliang saketek %1$d karakter.</string>
+    <string name="export_password_weak">Kato sandi lamah</string>
+    <string name="export_password_medium">Kato sandi sadang</string>
+    <string name="export_password_strong">Kato sandi kuaik</string>
+    <string name="export_password_guidance">Kirim kato sandi lewaik jalan nan lain dari berkas. Panarimo paralu program nan dapek mambukak berkas ZIP taenkripsi AES, saroman 7-Zip, WinRAR atau Keka.</string>
+    <string name="export_notice_title">Sabalun ekspor</string>
+    <string name="export_notice_body">• Berkas kalua dari palinduangan aplikasi ko.\n• Awak nan batangguang jawab sia nan manarimo jo baa caro mangirimnyo.\n• Data pribadi nan dikirim lewaik aplikasi pasan atau email dapek tunduak ka hukum palinduangan data.</string>
+    <string name="export_notice_hide">Jan tampilkan lai</string>
+    <string name="export_create">Buek berkas</string>
+    <string name="export_phase_preparing">Sadang basiap…</string>
+    <string name="export_phase_records">Sadang manulih catatan…</string>
+    <string name="export_phase_attachments">Sadang manambah foto jo klip audio…</string>
+    <string name="export_phase_finishing">Sadang manyalasaikan…</string>
+    <string name="export_failed">Berkas indak dapek dibuek. Cubo baliak.</string>
+    <string name="export_storage_full">Tampek indak cukuik. Kosongkan paliang saketek %1$s jo cubo baliak.</string>
+    <string name="export_ready">Berkas alah siap.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

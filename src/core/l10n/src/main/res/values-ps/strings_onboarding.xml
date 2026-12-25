@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">خپله ژبه غوره کړئ</string>
+    <string name="onboarding_continue">دوام</string>
+    <string name="onboarding_adult_title">ایا ستاسو عمر ۱۸ کاله یا زیات دی؟</string>
+    <string name="onboarding_adult_body">دا اپ یوازې د لویانو لپاره دی. مهرباني وکړئ تایید کړئ چې ستاسو عمر ۱۸ کاله یا زیات دی.</string>
+    <string name="onboarding_adult_yes">هو، زه ۱۸ کلن یا زیات یم</string>
+    <string name="onboarding_adult_no">نه</string>
+    <string name="onboarding_not_adult_title">یوازې لویانو لپاره</string>
+    <string name="onboarding_not_adult_body">د دې اپ د کارولو لپاره باید ستاسو عمر ۱۸ کاله یا زیات وي.</string>
+    <string name="onboarding_close_app">اپ بندول</string>
+    <string name="onboarding_terms_title">شرایط او محرمیت</string>
+    <string name="onboarding_terms_body">مهرباني وکړئ لاندې هر سند پرانیزئ او ولولئ. په «منل» کلیک سره تاسو د کارولو شرایط منئ او تایید کوئ چې د محرمیت تګلاره مو لوستې ده.</string>
+    <string name="onboarding_terms_updated_title">تازه شرایط</string>
+    <string name="onboarding_terms_updated_body">زموږ حقوقي اسناد بدل شوي دي. مهرباني وکړئ لاندې هر سند پرانیزئ او ولولئ، بیا د اپ کارولو ته د دوام لپاره «منل» کلیک کړئ.</string>
+    <string name="onboarding_terms_opened">پرانیستل شو</string>
+    <string name="onboarding_terms_not_opened">لا نه دی پرانیستل شوی</string>
+    <string name="onboarding_terms_open_hint">د «منل» د فعالولو لپاره هر سند پرانیزئ.</string>
+    <string name="onboarding_terms_accept">منل</string>
+    <string name="onboarding_encryption_title">ستاسو معلومات او کوډ کول</string>
+    <string name="onboarding_encryption_body">ستاسو معلومات په ډیفالټ ډول پرته له کوډ کولو په دې وسیله ساتل کېږي. که کوډ کول غواړئ، د حساسو معلوماتو له داخلولو مخکې یې فعال کړئ: هغه معلومات چې یو ځل پرته له کوډ کولو ساتل شوي، وروسته د وسیلې له حافظې په باوري ډول نشي پاکېدای.</string>
+    <string name="onboarding_encryption_turn_on">کوډ کول فعالول</string>
+    <string name="onboarding_encryption_not_now">اوس نه</string>
+    <string name="onboarding_region_title">هېواد او اسعار</string>
+    <string name="onboarding_region_body">ستاسو هېواد ټاکي چې شمېرې، نېټې او د ټلیفون شمېرې څنګه وښودل شي. دا اسعار په اپلیکېشن کې د ټولو پیسو لپاره کارېږي.</string>
+    <string name="onboarding_region_country_label">هېواد یا سیمه</string>
+    <string name="onboarding_region_currency_choose">اسعار غوره کول</string>
+</resources>

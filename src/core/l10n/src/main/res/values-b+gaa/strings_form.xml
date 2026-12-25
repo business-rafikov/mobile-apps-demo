@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Jeee telefon nɔmba kpakpa. Saa lɛ, loo hala emaŋ ni ojie nɔmbai ni fa lɛ.</string>
+    <string name="form_phone_country_choose">Hala maŋ</string>
+    <string name="form_phone_country_title">Nɔmba lɛ maŋ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ni akɛtsu nii nyɛsɛɛ nɛɛ</string>
+    <string name="form_phone_country_all">Maji fɛɛ kɛ kpokpai</string>
+    <string name="form_error_required">Ehe miihia</string>
+    <string name="form_error_not_a_number">Ŋmala nɔmba.</string>
+    <string name="form_error_ambiguous_number">Nɔmba nɛɛ ŋɔɔŋ. Kɛ %1$s atsu nii kɛha desimal ni okɛ akpei he okadii atsuuu nii.</string>
+    <string name="form_error_format">Ŋmalamɔ gbɛ lɛ ja.</string>
+    <string name="form_error_below_min">Esa akɛ eyɛ %1$s loo fe nakai.</string>
+    <string name="form_error_above_max">Esaaa akɛ etsɔ %1$s.</string>
+    <string name="form_error_phone_characters">Kɛ nɔmbai, +, gbɛ, gbɛ bibii kɛ bracket pɛ atsu nii.</string>
+    <string name="form_error_email">Ŋmala email tamɔ name@example.com.</string>
+    <string name="form_error_no_currency">Ahalaaa shika ko. Hala ekome yɛ Settings mli.</string>
+    <string name="form_error_scan">Anyɛŋ akɛ code nɛɛ atsu nii. Kane ekoŋŋ.</string>
+    <string name="form_error_value">Anyɛŋ akɛ nɛkɛ atsu nii. Ŋmala ekoŋŋ.</string>
+    <string name="form_error_messenger_no_phone">Sɔɔmɔ nɛɛ taooo mɛi yɛ telefon nɔmba nɔ. Ŋmala username lɛ.</string>
+    <string name="form_error_messenger_username">Username loo ID nɛɛ jaaa kɛha sɔɔmɔ nɛɛ.</string>
+    <string name="form_error_messenger_link">Link nɛɛ jeee sɔɔmɔ nɛɛ profile link.</string>
+    <string name="form_error_messenger_workspace">Ŋmala workspace lɛ gbɛi kɛjɛ ehe address mli (name.slack.com).</string>
+    <string name="form_error_messenger_name">Ŋmala messenger lɛ gbɛi (kɛyashi niŋmaai 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Ŋmala niŋmaai %d loo fe nakai.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Kɛ niŋmaai %d pɛ loo fioo atsu nii.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Kɛ desimal nɔmbai %d pɛ loo fioo atsu nii.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Hala nibii %d loo fe nakai.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Hala nibii %d pɛ loo fioo.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Atooo</string>
+    <string name="form_boolean_yes">Hɛɛ</string>
+    <string name="form_boolean_no">Dabi</string>
+    <string name="form_action_clear">Jie kɛjɛ</string>
+    <string name="form_time_title">Hala bei</string>
+    <string name="form_currency_title">Shika</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefon nɔmba</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Akaneko nɔ ko kɛbɛ</string>
+    <string name="form_scan_read">Kane kɛjɛ mfoniri mli</string>
+    <string name="form_scan_read_again">Kane ekoŋŋ</string>
+    <string name="form_scan_format">Gbɛ: %1$s</string>
+    <string name="form_photos_label">Mfoniri</string>
+    <string name="form_clips_label">Gbee</string>
+</resources>

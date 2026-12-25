@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown instead of the list while no category exists. Max 40 characters. -->
+    <string name="categories_empty_title">No categories yet</string>
+    <!-- Shown under categories_empty_title. Max 120 characters. -->
+    <string name="categories_empty_body">Categories you add appear here. Each category can have sub-categories.</string>
+    <!-- Shown instead of the list when the name filter matches no category; a Clear button follows. Max 80 characters. -->
+    <string name="categories_no_match">No categories match your search.</string>
+    <!-- Title of the form of a new category. Max 30 characters. -->
+    <string name="categories_new_title">New category</string>
+    <!-- Label of the category's name field. Max 30 characters. -->
+    <string name="categories_name_label">Name</string>
+    <!-- Label of the control that chooses the category above this one in the tree, and title of its list. Max 30 characters. -->
+    <string name="categories_parent_label">Parent category</string>
+    <!-- Choice of the parent control: the category has no parent and is on the top level of the tree. Max 30 characters. -->
+    <string name="categories_parent_none">None (top level)</string>
+    <!-- Note under the disabled parent control of a category that has sub-categories. Max 100 characters. -->
+    <string name="categories_parent_locked">This category has sub-categories, so it stays at the top level.</string>
+    <!-- Text of the dialog when leaving the category form with unsaved changes. Max 120 characters. -->
+    <string name="categories_unsaved_body">Your changes to this category are not saved yet. If you leave now, they are lost.</string>
+    <!-- Short message when saving a category failed. Max 60 characters. -->
+    <string name="categories_save_failed">The category could not be saved. Try again.</string>
+    <!-- Shown instead of the form when the opened category was deleted meanwhile. Max 80 characters. -->
+    <string name="categories_missing">This category no longer exists.</string>
+    <!-- Title of the confirmation before a category is deleted. Max 40 characters. -->
+    <string name="categories_delete_title">Delete this category?</string>
+    <!-- Text of the confirmation before a category is deleted; the numbers below may follow. Max 160 characters. -->
+    <string name="categories_delete_body">Its sub-categories are deleted too. The records stay; they only lose these categories. This cannot be undone.</string>
+    <!-- Line in the delete confirmation. %1$d = number of sub-categories deleted with the category (at least 1). Max 40 characters. -->
+    <string name="categories_delete_subcategories">Sub-categories: %1$d</string>
+    <!-- Line in the delete confirmation. %1$d = number of records that lose the category (at least 1). Max 40 characters. -->
+    <string name="categories_delete_items">Linked records: %1$d</string>
+    <!-- A sub-category with its parent in lists. %1$s = parent category's name, %2$s = the sub-category's name. Keep the order parent, then child. -->
+    <string name="categories_path">%1$s / %2$s</string>
+    <!-- In a record's form, when it belongs to no category. Max 40 characters. -->
+    <string name="categories_item_none">No categories</string>
+    <!-- Button in a record's form that opens the list of categories to choose several. Max 30 characters. -->
+    <string name="categories_item_choose">Choose categories</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fomati</string>
+    <string name="export_file_summary">Pfupiso</string>
+    <string name="export_file_created">Zvakagadzirwa</string>
+    <string name="export_count">Marekodhi: %1$d</string>
+    <string name="export_format_xlsx">Pepa remanhamba (XLSX)</string>
+    <string name="export_format_csv">Tafura iri nyore (CSV)</string>
+    <string name="export_format_txt">Mashoko anoverengeka (TXT)</string>
+    <string name="export_include_photos">Sanganisira mifananidzo</string>
+    <string name="export_include_audio">Sanganisira manzwi</string>
+    <string name="export_state_protected">Mafaira achadzivirirwa nepassword.</string>
+    <string name="export_state_unprotected">Mafaira haazodzivirirwi. Chero ani anowana faira anogona kuriverenga, kusanganisira sevhisi yemeseji kana yeemail.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ratidza password</string>
+    <string name="export_password_hide">Vanza password</string>
+    <string name="export_password_generate">Gadzira password</string>
+    <string name="export_password_too_short">Shandisa mavara anosvika %1$d kana kupfuura.</string>
+    <string name="export_password_weak">Password isina simba</string>
+    <string name="export_password_medium">Password iri pakati</string>
+    <string name="export_password_strong">Password yakasimba</string>
+    <string name="export_password_guidance">Tumira password neimwe nzira yakasiyana neyefaira. Mugamuchiri anoda purogiramu inovhura mafaira eZIP akavanzwa neAES, senge 7-Zip, WinRAR kana Keka.</string>
+    <string name="export_notice_title">Musati maburitsa</string>
+    <string name="export_notice_body">• Faira rinobuda mudziviriro yeapp iyi.\n• Ndimi mune mutoro wekuti ndiani anorigamuchira uye kuti munoritumira sei.\n• Mashoko emunhu anotumirwa neapp yemameseji kana neemail anogona kuva pasi pemutemo wekudzivirirwa kwemashoko.</string>
+    <string name="export_notice_hide">Usaratidza zvakare</string>
+    <string name="export_create">Gadzira faira</string>
+    <string name="export_phase_preparing">Kugadzirira…</string>
+    <string name="export_phase_records">Kunyora marekodhi…</string>
+    <string name="export_phase_attachments">Kuwedzera mifananidzo nemanzwi…</string>
+    <string name="export_phase_finishing">Kupedzisa…</string>
+    <string name="export_failed">Faira harina kugona kugadzirwa. Edza zvakare.</string>
+    <string name="export_storage_full">Nzvimbo haina kukwana. Sunungura %1$s kana kupfuura woedza zvakare.</string>
+    <string name="export_ready">Faira ragadzirira.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Waray pa kategorya</string>
+    <string name="categories_empty_body">Makikita dinhi an mga kategorya nga imo igindudugang. An kada kategorya mahimo mayda mga subkategorya.</string>
+    <string name="categories_no_match">Waray kategorya nga naangay ha imo ginbibiling.</string>
+    <string name="categories_new_title">Bag-o nga kategorya</string>
+    <string name="categories_name_label">Ngaran</string>
+    <string name="categories_parent_label">Kag-anak nga kategorya</string>
+    <string name="categories_parent_none">Waray (pinakahitaas nga lebel)</string>
+    <string name="categories_parent_locked">Mayda mga subkategorya ini nga kategorya, salit nagpapabilin ini ha pinakahitaas nga lebel.</string>
+    <string name="categories_unsaved_body">Waray pa na-save an imo mga pagbag-o hini nga kategorya. Kon mabaya ka yana, mawawara ini.</string>
+    <string name="categories_save_failed">Diri ma-save an kategorya. Utroha.</string>
+    <string name="categories_missing">Waray na ini nga kategorya.</string>
+    <string name="categories_delete_title">Panasa ini nga kategorya?</string>
+    <string name="categories_delete_body">Mapapanas liwat an iya mga subkategorya. Magpapabilin an mga rekord; mawawara la ha ira ini nga mga kategorya. Diri na ini mababawi.</string>
+    <string name="categories_delete_subcategories">Mga subkategorya: %1$d</string>
+    <string name="categories_delete_items">Mga nakakonekta nga rekord: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Waray kategorya</string>
+    <string name="categories_item_choose">Pagpili hin mga kategorya</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">అంశాలు</string>
+    <string name="home_section_tasks">పనులు</string>
+    <string name="home_section_contacts">పరిచయాలు</string>
+    <string name="home_section_groups">సమూహాలు</string>
+    <string name="home_section_categories">వర్గాలు</string>
+    <string name="home_section_locations">స్థానాలు</string>
+    <string name="home_section_settings">సెట్టింగ్‌లు</string>
+    <string name="home_action_new_item">కొత్త అంశం</string>
+</resources>

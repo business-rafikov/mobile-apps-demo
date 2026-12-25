@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Isilondolozi sesisetjenziswa sizele. Khulula isikhala begodu ulinge godu.</string>
+    <string name="errors_save_failed">Ukugcina kwehlulekile. Linga godu.</string>
+    <string name="errors_settings_unreadable">Amasethingi akafundeki. Linga godu.</string>
+    <string name="errors_settings_reset">Amasethingi bekonakele begodu abuyiselwe ekuthomeni. Wahlole.</string>
+</resources>

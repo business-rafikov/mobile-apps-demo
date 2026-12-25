@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ඊමේල්</string>
+    <string name="sharing_target_more">තවත්…</string>
+    <string name="sharing_target_save">උපාංගයේ සුරකින්න</string>
+    <string name="sharing_subject">%1$s – දත්ත අපනයනය, %2$s</string>
+    <string name="sharing_body">ඇමුණූ ගොනුව: %2$s, වාර්තා: %1$d</string>
+    <string name="sharing_large_file">මෙම ගොනුව විශාලයි (%1$s). බොහෝ ඊමේල් සේවා 20 MBට වැඩි ඇමුණුම් ප්‍රතික්ෂේප කරයි.</string>
+    <string name="sharing_app_missing">මෙම යෙදුම විවෘත කළ නොහැකි විය. වෙන එකක් තෝරන්න.</string>
+    <string name="sharing_file_expired">ගොනුව තවත් නැත. නැවත සාදන්න.</string>
+    <string name="sharing_saved">ගොනුව සුරකින ලදී</string>
+    <string name="sharing_save_failed">ගොනුව සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="sharing_history_title">අපනයනය කළ සහ බෙදාගත් ගොනු</string>
+    <string name="sharing_history_empty">තවම ගොනු නැත</string>
+    <string name="sharing_history_note">ගොනුවක් ලැබුණාදැයි මෙම ලැයිස්තුව නොපෙන්වයි.</string>
+    <string name="sharing_history_other_app">වෙනත් යෙදුමක්</string>
+    <string name="sharing_history_encrypted">සංකේතනය කළ</string>
+</resources>

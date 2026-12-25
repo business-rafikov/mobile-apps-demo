@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">മലയാളം</string>
+    <string name="languages_group_africa_european">ആഫ്രിക്ക – യൂറോപ്യൻ ഭാഷകൾ</string>
+    <string name="languages_group_europe">യൂറോപ്പ്</string>
+    <string name="languages_group_africa_indigenous">ആഫ്രിക്ക – തദ്ദേശീയ ഭാഷകൾ</string>
+    <string name="languages_group_central_asia">മധ്യേഷ്യ</string>
+    <string name="languages_group_east_asia">കിഴക്കൻ ഏഷ്യ</string>
+    <string name="languages_group_south_asia">ഇന്ത്യ, പാകിസ്ഥാൻ, അയൽരാജ്യങ്ങൾ</string>
+    <string name="languages_group_latin_america">ലാറ്റിൻ അമേരിക്ക</string>
+    <string name="languages_group_middle_east">മധ്യപൂർവദേശം</string>
+    <string name="languages_group_southeast_asia">തെക്കുകിഴക്കൻ ഏഷ്യ</string>
+    <string name="languages_country_section">%1$s-ലെ ഭാഷകൾ</string>
+    <string name="languages_country_section_unknown">നിർദ്ദേശിക്കുന്ന ഭാഷകൾ</string>
+</resources>

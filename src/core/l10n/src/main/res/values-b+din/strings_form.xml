@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Kënë acie namba de telepun ye piɛth. Guiir, ka kuany baai de ku nyaai namba cï juak.</string>
+    <string name="form_phone_country_choose">Kuany baai</string>
+    <string name="form_phone_country_title">Baai de namba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Kek cï luɔɔi ëmɛn</string>
+    <string name="form_phone_country_all">Bɛ̈i ëbɛ̈n ku pinynhom</string>
+    <string name="form_error_required">Akɔɔr</string>
+    <string name="form_error_not_a_number">Tääu namba.</string>
+    <string name="form_error_ambiguous_number">Namba kënë acie ɣer. Luɔi %1$s tënë decimal ku du tääu kä-tek ë alip.</string>
+    <string name="form_error_format">Format acie piɛth.</string>
+    <string name="form_error_below_min">Abï ya %1$s në tɛ̈ thiinic.</string>
+    <string name="form_error_above_max">Acie bï wan %1$s.</string>
+    <string name="form_error_phone_characters">Luɔi namba, +, tɛ̈ cïn kë thïn, linh ku bracket ëtök.</string>
+    <string name="form_error_email">Tääu email cït rin@example.com.</string>
+    <string name="form_error_no_currency">Acïn wëu cï kuany. Kuany tök në Settings.</string>
+    <string name="form_error_scan">Kood kënë acïï lëu bï luɔɔi. Kuen ëtëmec.</string>
+    <string name="form_error_value">Kënë acïï lëu bï luɔɔi. Tääu ëtëmec.</string>
+    <string name="form_error_messenger_no_phone">Luɔi kënë acïï kɔc kɔɔr në namba de telepun. Tääu rin de raan luui.</string>
+    <string name="form_error_messenger_username">Rin de raan luui ka ID kënë acie piɛth tënë luɔi kënë.</string>
+    <string name="form_error_messenger_link">Link kënë acie link de profile ë luɔi kënë.</string>
+    <string name="form_error_messenger_workspace">Tääu rin de workspace tënë address de (rin.slack.com).</string>
+    <string name="form_error_messenger_name">Tääu rin de app ë wɛ̈t (agut ciëc 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Tääu ciëc %d në tɛ̈ thiinic.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Du wan ciëc %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Du wan decimal %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Kuany käŋ %d në tɛ̈ thiinic.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Du kuany käŋ ke wan %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Akën tääu</string>
+    <string name="form_boolean_yes">Ɣɛɛ</string>
+    <string name="form_boolean_no">Ëyi</string>
+    <string name="form_action_clear">Nyaai</string>
+    <string name="form_time_title">Kuany thaa</string>
+    <string name="form_currency_title">Wëu</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Namba de telepun</string>
+    <string name="form_messenger_kind_username">Rin de raan luui</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App ë wɛ̈t</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID de raan</string>
+    <string name="form_scan_none">Acïn kë cï kueen</string>
+    <string name="form_scan_read">Kuen tënë thura</string>
+    <string name="form_scan_read_again">Kuen ëtëmec</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Thura</string>
+    <string name="form_clips_label">Rööl</string>
+</resources>

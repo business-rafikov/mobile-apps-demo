@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ga go na mehuta</string>
+    <string name="categories_empty_body">Mehuta ye o e okeditšego e tla tšwelela mo. Mohuta o mongwe le o mongwe o ka ba le mehutana.</string>
+    <string name="categories_no_match">Ga go na mohuta wo o sepelelanago le seo o se nyakago.</string>
+    <string name="categories_new_title">Mohuta o moswa</string>
+    <string name="categories_name_label">Leina</string>
+    <string name="categories_parent_label">Mohuta wa motswadi</string>
+    <string name="categories_parent_none">Ga go na (legato la godimo)</string>
+    <string name="categories_parent_locked">Mohuta wo o na le mehutana, ka gona o dula legatong la godimo.</string>
+    <string name="categories_unsaved_body">Diphetogo tša gago mohuteng wo ga se tša bolokwa. Ge o ka tloga bjale, di tla lahlega.</string>
+    <string name="categories_save_failed">Mohuta ga o a kgona go bolokwa. Leka gape.</string>
+    <string name="categories_missing">Mohuta wo ga o sa le gona.</string>
+    <string name="categories_delete_title">Phumola mohuta wo?</string>
+    <string name="categories_delete_body">Mehutana ya wona le yona e tla phumolwa. Direkhoto di tla šala; di tla lahlegelwa ke mehuta ye fela. Se ga se kgone go bušetšwa morago.</string>
+    <string name="categories_delete_subcategories">Mehutana: %1$d</string>
+    <string name="categories_delete_items">Direkhoto tše di kgokagantšwego: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ga go na mehuta</string>
+    <string name="categories_item_choose">Kgetha mehuta</string>
+</resources>

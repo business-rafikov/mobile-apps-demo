@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">اپنی زبان منتخب کریں</string>
+    <string name="onboarding_continue">جاری رکھیں</string>
+    <string name="onboarding_adult_title">کیا آپ کی عمر 18 سال یا زیادہ ہے؟</string>
+    <string name="onboarding_adult_body">یہ ایپ صرف بالغوں کے لیے ہے۔ براہ کرم تصدیق کریں کہ آپ کی عمر 18 سال یا اس سے زیادہ ہے۔</string>
+    <string name="onboarding_adult_yes">ہاں، میری عمر 18+ ہے</string>
+    <string name="onboarding_adult_no">نہیں</string>
+    <string name="onboarding_not_adult_title">صرف بالغوں کے لیے</string>
+    <string name="onboarding_not_adult_body">اس ایپ کو استعمال کرنے کے لیے آپ کی عمر 18 سال یا اس سے زیادہ ہونی چاہیے۔</string>
+    <string name="onboarding_close_app">ایپ بند کریں</string>
+    <string name="onboarding_terms_title">شرائط اور رازداری</string>
+    <string name="onboarding_terms_body">براہ کرم نیچے دی گئی ہر دستاویز کھول کر پڑھیں۔ قبول کریں پر ٹیپ کر کے آپ استعمال کی شرائط سے اتفاق کرتے ہیں اور تصدیق کرتے ہیں کہ آپ نے رازداری کی پالیسی پڑھ لی ہے۔</string>
+    <string name="onboarding_terms_updated_title">تازہ کردہ شرائط</string>
+    <string name="onboarding_terms_updated_body">ہماری قانونی دستاویزات بدل گئی ہیں۔ براہ کرم نیچے دی گئی ہر دستاویز کھول کر پڑھیں، پھر ایپ استعمال کرتے رہنے کے لیے قبول کریں پر ٹیپ کریں۔</string>
+    <string name="onboarding_terms_opened">کھولی گئی</string>
+    <string name="onboarding_terms_not_opened">ابھی نہیں کھولی گئی</string>
+    <string name="onboarding_terms_open_hint">قبول کریں فعال کرنے کے لیے ہر دستاویز کھولیں۔</string>
+    <string name="onboarding_terms_accept">قبول کریں</string>
+    <string name="onboarding_encryption_title">آپ کا ڈیٹا اور انکرپشن</string>
+    <string name="onboarding_encryption_body">طے شدہ طور پر آپ کا ڈیٹا اس ڈیوائس پر بغیر انکرپشن کے محفوظ ہوتا ہے۔ اگر آپ انکرپشن چاہتے ہیں تو حساس ڈیٹا درج کرنے سے پہلے اسے آن کریں: جو ڈیٹا ایک بار بغیر انکرپشن کے محفوظ ہو چکا ہو، اسے بعد میں ڈیوائس کی اسٹوریج سے قابل اعتماد طریقے سے مٹایا نہیں جا سکتا۔</string>
+    <string name="onboarding_encryption_turn_on">انکرپشن آن کریں</string>
+    <string name="onboarding_encryption_not_now">ابھی نہیں</string>
+    <string name="onboarding_region_title">ملک اور کرنسی</string>
+    <string name="onboarding_region_body">اعداد، تاریخیں اور فون نمبر کیسے دکھائے جائیں، یہ آپ کا ملک طے کرتا ہے۔ کرنسی ایپ کی تمام رقوم کے لیے استعمال ہوتی ہے۔</string>
+    <string name="onboarding_region_country_label">ملک یا علاقہ</string>
+    <string name="onboarding_region_currency_choose">کرنسی منتخب کریں</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ayamo onca tlamantiliztli</string>
+    <string name="categories_empty_body">Nican nesizque tlamantiliztli tlen ticcentiliz. Cecen tlamantiliztli hueli quinpiaz occequin tlamantiliztzintli.</string>
+    <string name="categories_no_match">Amo onca tlamantiliztli tlen monamiqui ica tlen tictemoa.</string>
+    <string name="categories_new_title">Yancuic tlamantiliztli</string>
+    <string name="categories_name_label">Tocaitl</string>
+    <string name="categories_parent_label">Huei tlamantiliztli</string>
+    <string name="categories_parent_none">Amitla (huecapan)</string>
+    <string name="categories_parent_locked">Inin tlamantiliztli quinpia tlamantiliztzintli, yeica mocahua huecapan.</string>
+    <string name="categories_unsaved_body">Motlapatlaliz itech inin tlamantiliztli ayamo mopixtoc. Tla axcan tiquiza, polihuiz.</string>
+    <string name="categories_save_failed">Amo hueli mopiaz tlamantiliztli. Occeppa xicchihua.</string>
+    <string name="categories_missing">Inin tlamantiliztli ayocmo onca.</string>
+    <string name="categories_delete_title">¿Xiquixpolo inin tlamantiliztli?</string>
+    <string name="categories_delete_body">No mopolozque itlamantiliztzinhuan. Tlahcuilolli mocahuazque; zan quipolozque inin tlamantiliztli. Inin amo hueli mocuepas.</string>
+    <string name="categories_delete_subcategories">Tlamantiliztzintli: %1$d</string>
+    <string name="categories_delete_items">Tlahcuilolli tlen motzoncui: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Amo onca tlamantiliztli</string>
+    <string name="categories_item_choose">Xiquinpepena tlamantiliztli</string>
+</resources>

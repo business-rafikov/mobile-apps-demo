@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ma ok en namba simu madier. Lose, kata yier pinyne kendo igol namba ma omedore.</string>
+    <string name="form_phone_country_choose">Yier piny</string>
+    <string name="form_phone_country_title">Piny mar namba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Mosetigo machiegni</string>
+    <string name="form_phone_country_all">Pinje duto kod gwenge</string>
+    <string name="form_error_required">Dwarore</string>
+    <string name="form_error_not_a_number">Ket namba.</string>
+    <string name="form_error_ambiguous_number">Namba ni ok ler. Ti gi %1$s ne desimal kendo kik iket ranyisi mag alufu.</string>
+    <string name="form_error_format">Kit ndiko ok kare.</string>
+    <string name="form_error_below_min">Nyaka bed %1$s kata mohingo.</string>
+    <string name="form_error_above_max">Kik okadh %1$s.</string>
+    <string name="form_error_phone_characters">Ti gi namba, +, kuonde maonge, laini matindo kod bracket kende.</string>
+    <string name="form_error_email">Ket email kaka name@example.com.</string>
+    <string name="form_error_no_currency">Onge pesa moyier. Yier achiel e Settings.</string>
+    <string name="form_error_scan">Code ni ok nyal ti. Some kendo.</string>
+    <string name="form_error_value">Gima ni ok nyal ti. Kete kendo.</string>
+    <string name="form_error_messenger_no_phone">Tij ni ok many ji gi namba simu. Ket nying mar jatich.</string>
+    <string name="form_error_messenger_username">Nying jatich kata ID ni ok kare ne tij ni.</string>
+    <string name="form_error_messenger_link">Link ni ok en link mar profile mar tij ni.</string>
+    <string name="form_error_messenger_workspace">Ket nying workspace koa e adresne (name.slack.com).</string>
+    <string name="form_error_messenger_name">Ket nying messenger (nyaka herufi 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Ket herufi %d kata mohingo.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Ti gi herufi %d kende kata matin.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ti gi namba %d kende bang\' desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Yier gik %d kata mohingo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Yier gik %d kende kata matin.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ok oket</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Ooyo</string>
+    <string name="form_action_clear">Ruch</string>
+    <string name="form_time_title">Yier saa</string>
+    <string name="form_currency_title">Pesa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Namba simu</string>
+    <string name="form_messenger_kind_username">Nying jatich</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID mar ja-group</string>
+    <string name="form_scan_none">Pod onge ma osesomo</string>
+    <string name="form_scan_read">Som koa e picha</string>
+    <string name="form_scan_read_again">Som kendo</string>
+    <string name="form_scan_format">Kit: %1$s</string>
+    <string name="form_photos_label">Picha</string>
+    <string name="form_clips_label">Twak</string>
+</resources>

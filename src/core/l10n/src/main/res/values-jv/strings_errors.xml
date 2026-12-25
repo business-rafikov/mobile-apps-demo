@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Panyimpenan piranti kebak. Kosongna sawetara papan lan jajal maneh.</string>
+    <string name="errors_save_failed">Gagal nyimpen. Jajal maneh.</string>
+    <string name="errors_settings_unreadable">Setelan ora bisa diwaca. Jajal maneh.</string>
+    <string name="errors_settings_reset">Setelan rusak lan wis direset. Priksanen maneh.</string>
+</resources>

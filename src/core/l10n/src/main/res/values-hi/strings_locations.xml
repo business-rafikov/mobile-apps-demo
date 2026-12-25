@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">अभी कोई स्थान नहीं</string>
+    <string name="locations_no_match">आपके फ़िल्टर से कोई स्थान मेल नहीं खाता।</string>
+    <string name="locations_new_title">नया स्थान</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक लें</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">देशांतर</string>
+    <string name="locations_accuracy">सटीकता</string>
+    <string name="locations_accuracy_meters">सटीकता (m)</string>
+    <string name="locations_measured">मापने का समय</string>
+    <string name="locations_coordinates_explanation">ऐप इस डिवाइस की जगह 30 सेकंड तक पढ़ता है और सबसे सटीक नतीजा रखता है।</string>
+    <string name="locations_precise">सटीक</string>
+    <string name="locations_approximate">अनुमानित</string>
+    <string name="locations_failed">जगह का पता नहीं चल सका।</string>
+    <string name="locations_off">इस डिवाइस पर लोकेशन बंद है।</string>
+    <string name="locations_permission_off">ऐप इस डिवाइस की लोकेशन का इस्तेमाल नहीं कर सकता। आप सेटिंग में अनुमति दे सकते हैं।</string>
+    <string name="locations_item_choose">स्थान चुनें</string>
+</resources>

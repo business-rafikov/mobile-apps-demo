@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Items</string>
+    <string name="home_section_tasks">Kamm</string>
+    <string name="home_section_contacts">Sampark</string>
+    <string name="home_section_groups">Samooh</string>
+    <string name="home_section_categories">Shreniaan</string>
+    <string name="home_section_locations">Thaavaan</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Nava item</string>
+</resources>

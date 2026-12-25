@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ಸಾಧನದ ಸಂಗ್ರಹ ತುಂಬಿದೆ. ಸ್ವಲ್ಪ ಜಾಗ ಖಾಲಿ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="errors_save_failed">ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="errors_settings_unreadable">ಸೆಟ್ಟಿಂಗ್ಸ್ ಓದಲು ಆಗುತ್ತಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="errors_settings_reset">ಸೆಟ್ಟಿಂಗ್ಸ್ ಹಾಳಾಗಿದ್ದವು ಮತ್ತು ಮರುಹೊಂದಿಸಲಾಗಿದೆ. ಅವುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">මෙය වලංගු දුරකථන අංකයක් නොවේ. එය නිවැරදි කරන්න, නැතහොත් එහි රට තෝරා අමතර ඉලක්කම් ඉවත් කරන්න.</string>
+    <string name="form_phone_country_choose">රට තෝරන්න</string>
+    <string name="form_phone_country_title">අංකයේ රට</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">මෑතදී භාවිත කළ</string>
+    <string name="form_phone_country_all">සියලු රටවල් සහ කලාප</string>
+    <string name="form_error_required">අවශ්‍යයි</string>
+    <string name="form_error_not_a_number">අංකයක් ඇතුළත් කරන්න.</string>
+    <string name="form_error_ambiguous_number">මෙම අංකය පැහැදිලි නැත. දශම සඳහා %1$s භාවිත කරන්න, දහස් බෙදුම් එපා.</string>
+    <string name="form_error_format">ආකෘතිය වලංගු නැත.</string>
+    <string name="form_error_below_min">අවම වශයෙන් %1$s විය යුතුය.</string>
+    <string name="form_error_above_max">උපරිම %1$s විය යුතුය.</string>
+    <string name="form_error_phone_characters">ඉලක්කම්, +, හිස්තැන්, ඉරි සහ වරහන් පමණක් භාවිත කරන්න.</string>
+    <string name="form_error_email">name@example.com වැනි ඊමේල් ලිපිනයක් ඇතුළත් කරන්න.</string>
+    <string name="form_error_no_currency">මුදල් ඒකකයක් සකසා නැත. සැකසීම්වල එකක් තෝරන්න.</string>
+    <string name="form_error_scan">මෙම කේතය භාවිත කළ නොහැක. එය නැවත කියවන්න.</string>
+    <string name="form_error_value">මෙම අගය භාවිත කළ නොහැක. එය නැවත ඇතුළත් කරන්න.</string>
+    <string name="form_error_messenger_no_phone">මෙම සේවාව දුරකථන අංකයෙන් පුද්ගලයන් සොයන්නේ නැත. පරිශීලක නාමය ඇතුළත් කරන්න.</string>
+    <string name="form_error_messenger_username">මෙම පරිශීලක නාමය හෝ ID මෙම සේවාවට වලංගු නැත.</string>
+    <string name="form_error_messenger_link">මෙම සබැඳිය මෙම සේවාවේ පැතිකඩ සබැඳියක් නොවේ.</string>
+    <string name="form_error_messenger_workspace">වැඩබිමේ නම එහි ලිපිනයෙන් ඇතුළත් කරන්න (name.slack.com).</string>
+    <string name="form_error_messenger_name">පණිවිඩ සේවාවේ නම ඇතුළත් කරන්න (උපරිම අකුරු 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">අවම වශයෙන් අකුරු %d ක් ඇතුළත් කරන්න.</item>
+        <item quantity="other">අවම වශයෙන් අකුරු %d ක් ඇතුළත් කරන්න.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">උපරිම අකුරු %d ක් භාවිත කරන්න.</item>
+        <item quantity="other">උපරිම අකුරු %d ක් භාවිත කරන්න.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">දශමයෙන් පසු උපරිම ඉලක්කම් %d ක් භාවිත කරන්න.</item>
+        <item quantity="other">දශමයෙන් පසු උපරිම ඉලක්කම් %d ක් භාවිත කරන්න.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">අවම වශයෙන් විකල්ප %d ක් තෝරන්න.</item>
+        <item quantity="other">අවම වශයෙන් විකල්ප %d ක් තෝරන්න.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">උපරිම විකල්ප %d ක් තෝරන්න.</item>
+        <item quantity="other">උපරිම විකල්ප %d ක් තෝරන්න.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">සකසා නැත</string>
+    <string name="form_boolean_yes">ඔව්</string>
+    <string name="form_boolean_no">නැත</string>
+    <string name="form_action_clear">හිස් කරන්න</string>
+    <string name="form_time_title">වේලාව තෝරන්න</string>
+    <string name="form_currency_title">මුදල් ඒකකය</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">දුරකථන අංකය</string>
+    <string name="form_messenger_kind_username">පරිශීලක නාමය</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">පණිවිඩ සේවාව</string>
+    <string name="form_messenger_workspace_label">වැඩබිම</string>
+    <string name="form_messenger_member_id_label">සාමාජික ID</string>
+    <string name="form_scan_none">තවම කිසිවක් කියවා නැත</string>
+    <string name="form_scan_read">ඡායාරූපයෙන් කියවන්න</string>
+    <string name="form_scan_read_again">නැවත කියවන්න</string>
+    <string name="form_scan_format">ආකෘතිය: %1$s</string>
+    <string name="form_photos_label">ඡායාරූප</string>
+    <string name="form_clips_label">ඕඩියෝ ක්ලිප්</string>
+</resources>

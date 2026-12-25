@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">0으로 나누기</string>
+    <string name="calculation_error_overflow">숫자가 너무 큼</string>
+    <string name="calculation_error_invalid_input">잘못된 입력</string>
+    <string name="calculation_verify_results">공식적으로 사용하기 전에 결과를 확인하세요.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code হৈছে DENSO WAVE INCORPORATED-ৰ পঞ্জীয়নভুক্ত ট্ৰেডমাৰ্ক।</string>
+    <string name="about_legal_terms">ব্যৱহাৰৰ চৰ্তাৱলী</string>
+    <string name="about_legal_privacy">গোপনীয়তা নীতি</string>
+    <string name="about_legal_addendum">অতিৰিক্ত চৰ্তাৱলী</string>
+    <string name="about_title">এপৰ বিষয়ে</string>
+    <string name="about_contacts">বিকাশকৰ্তাৰ যোগাযোগ</string>
+    <string name="about_contacts_subject">%1$s সম্পৰ্কে প্ৰশ্ন</string>
+    <string name="about_contacts_hint">আপুনি বাছনি কৰা এপৰ জৰিয়তে বাৰ্তা পঠিওৱা হয় আৰু সেই এপৰ গোপনীয়তা নীতি প্ৰযোজ্য হয়। আন লোকৰ ব্যক্তিগত ডেটা নপঠিয়াব।</string>
+    <string name="about_open_failed">কোনো এপে এইটো খুলিব নোৱাৰে।</string>
+    <string name="about_copy">কপি কৰক</string>
+    <string name="about_version">এপৰ সংস্কৰণ</string>
+    <string name="about_copyright">© %1$s %2$s. সৰ্বস্বত্ব সংৰক্ষিত।</string>
+    <string name="about_licences">মুক্ত উৎসৰ অনুজ্ঞাপত্ৰ</string>
+    <string name="about_diagnostics_send">ডায়েগন’ষ্টিক পঠিয়াওক</string>
+    <string name="about_diagnostics_clear">ডায়েগন’ষ্টিক লগ মচক</string>
+    <string name="about_diagnostics_preview">ঠিক এইখিনিয়েই পঠিওৱা হ’ব।</string>
+    <string name="about_diagnostics_empty">লগটো খালী।</string>
+</resources>

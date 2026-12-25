@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">形式</string>
+    <string name="export_file_summary">概要</string>
+    <string name="export_file_created">作成日時</string>
+    <string name="export_count">記録: %1$d</string>
+    <string name="export_format_xlsx">スプレッドシート（XLSX）</string>
+    <string name="export_format_csv">シンプルな表（CSV）</string>
+    <string name="export_format_txt">読みやすいテキスト（TXT）</string>
+    <string name="export_include_photos">写真を含める</string>
+    <string name="export_include_audio">音声クリップを含める</string>
+    <string name="export_state_protected">ファイルはパスワードで保護されます。</string>
+    <string name="export_state_unprotected">ファイルは保護されません。メッセージやメールのサービスを含め、ファイルを入手した人は誰でも内容を読めます。</string>
+    <string name="export_password_label">パスワード</string>
+    <string name="export_password_show">パスワードを表示</string>
+    <string name="export_password_hide">パスワードを隠す</string>
+    <string name="export_password_generate">パスワードを生成</string>
+    <string name="export_password_too_short">%1$d文字以上にしてください。</string>
+    <string name="export_password_weak">弱いパスワード</string>
+    <string name="export_password_medium">普通のパスワード</string>
+    <string name="export_password_strong">強いパスワード</string>
+    <string name="export_password_guidance">パスワードはファイルとは別の手段で送ってください。受け取る人には、7-Zip、WinRAR、KekaなどAESで暗号化されたZIPファイルを開けるソフトが必要です。</string>
+    <string name="export_notice_title">エクスポートの前に</string>
+    <string name="export_notice_body">• ファイルはこのアプリの保護の対象外になります。\n• 送信先と送信方法については、お客様が責任を負います。\n• メッセージアプリやメールで送る個人データには、データ保護法が適用される場合があります。</string>
+    <string name="export_notice_hide">今後表示しない</string>
+    <string name="export_create">ファイルを作成</string>
+    <string name="export_phase_preparing">準備しています…</string>
+    <string name="export_phase_records">記録を書き込んでいます…</string>
+    <string name="export_phase_attachments">写真と音声クリップを追加しています…</string>
+    <string name="export_phase_finishing">仕上げています…</string>
+    <string name="export_failed">ファイルを作成できませんでした。もう一度お試しください。</string>
+    <string name="export_storage_full">空き容量が足りません。%1$s以上空けて、もう一度お試しください。</string>
+    <string name="export_ready">ファイルの準備ができました。</string>
+    <string name="export_ready_details">%1$s、%2$s</string>
+</resources>

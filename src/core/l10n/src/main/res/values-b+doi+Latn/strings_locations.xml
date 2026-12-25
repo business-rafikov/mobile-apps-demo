@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ajen koi thahar nei</string>
+    <string name="locations_no_match">Tunde filter kannai koi thahar nei mileya.</string>
+    <string name="locations_new_title">Namaan thahar</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank laio</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Sateekta</string>
+    <string name="locations_accuracy_meters">Sateekta (m)</string>
+    <string name="locations_measured">Naapne da samaan</string>
+    <string name="locations_coordinates_explanation">App is device di thahar 30 sakinten tagar padhda ai te saaren thamaan sateek nateeja rakhda ai.</string>
+    <string name="locations_precise">Sateek</string>
+    <string name="locations_approximate">Andaajan</string>
+    <string name="locations_failed">Thahar da pata nei laggi sakeya.</string>
+    <string name="locations_off">Is device par location band ai.</string>
+    <string name="locations_permission_off">App is device di location nei barti sakda. Tus settingen ch ijaajat dei sakde o.</string>
+    <string name="locations_item_choose">Thahar chuno</string>
+</resources>

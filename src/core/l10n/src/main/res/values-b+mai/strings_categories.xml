@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">एखन धरि कोनो श्रेणी नहि</string>
+    <string name="categories_empty_body">अहाँक जोड़ल श्रेणी एतय देखाएत। प्रत्येक श्रेणीक उप-श्रेणी भ\' सकैत अछि।</string>
+    <string name="categories_no_match">अहाँक खोजसँ कोनो श्रेणी नहि मिलल।</string>
+    <string name="categories_new_title">नव श्रेणी</string>
+    <string name="categories_name_label">नाम</string>
+    <string name="categories_parent_label">मूल श्रेणी</string>
+    <string name="categories_parent_none">कोनो नहि (सभसँ ऊपर)</string>
+    <string name="categories_parent_locked">एहि श्रेणीक उप-श्रेणी अछि, तेँ ई सभसँ ऊपर रहैत अछि।</string>
+    <string name="categories_unsaved_body">एहि श्रेणीमे अहाँक बदलाव एखन धरि सेव नहि भेल अछि। एखन बाहर गेलासँ ई हेरा जाएत।</string>
+    <string name="categories_save_failed">श्रेणी सेव नहि भ\' सकल। फेर प्रयास करू।</string>
+    <string name="categories_missing">ई श्रेणी आब नहि अछि।</string>
+    <string name="categories_delete_title">ई श्रेणी मेटाबी?</string>
+    <string name="categories_delete_body">एकर उप-श्रेणी सेहो मेटा जाएत। रिकॉर्ड बनल रहत; ओकरासँ मात्र ई श्रेणी हटि जाएत। एकरा वापस नहि कएल जा सकैत अछि।</string>
+    <string name="categories_delete_subcategories">उप-श्रेणी: %1$d</string>
+    <string name="categories_delete_items">जुड़ल रिकॉर्ड: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">कोनो श्रेणी नहि</string>
+    <string name="categories_item_choose">श्रेणी चुनू</string>
+</resources>

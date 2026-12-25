@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nog geen rekords nie</string>
+    <string name="records_empty_body_add">Rekords wat jy byvoeg, verskyn hier.</string>
+    <string name="records_load_failed">Die rekords kon nie gelaai word nie.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Sorteer: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Enige</string>
+    <string name="records_no_match">Geen rekords pas by jou soektog of filters nie.</string>
+    <string name="records_clear_search_and_filters">Vee soektog en filters uit</string>
+    <string name="records_delete_title">Vee hierdie rekord uit?</string>
+    <string name="records_delete_body">Sy foto\'s, klankgrepe, skakels en ongestoorde veranderinge word ook uitgevee. Dit kan nie ontdoen word nie.</string>
+    <string name="records_delete_photos">Foto\'s: %1$d</string>
+    <string name="records_delete_clips">Klankgrepe: %1$d</string>
+    <string name="records_delete_many_title">Vee die gekose rekords uit?</string>
+    <string name="records_delete_many_body">Hulle foto\'s, klankgrepe, skakels en ongestoorde veranderinge word ook uitgevee. Dit kan nie ontdoen word nie.</string>
+    <string name="records_selected_count">Gekies: %1$d</string>
+    <string name="records_select_all">Kies alles</string>
+    <string name="records_delete_failed">Uitvee het misluk. Probeer weer.</string>
+    <string name="records_missing">Hierdie rekord bestaan nie meer nie.</string>
+    <string name="records_item_none">Geen rekords nie</string>
+    <string name="records_item_choose">Kies rekords</string>
+    <string name="records_filter_more">Meer filters</string>
+    <string name="records_filter_form_body">Wys rekords wat by minstens een keuse pas in elke groep wat jy gebruik. \'n Kategorie sluit sy subkategorieë in.</string>
+    <string name="records_filter_task_types">Taaktipes</string>
+    <string name="records_filter_apply">Wys rekords</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Tarde QR</string>
+    <string name="capture_qr_tips_body">QR ina janngee e ndee kaɓirgol immorde e natal maa. Ngam heɓde njeñtudi moƴƴiri:\n• Ƴettu natal QR gootal tan. So natal ngal ina jogii QR keewɗi ceertuɗi, alaa gootal janngetee.\n• Naatnu QR fof e natal ngal, e keeri mum ɓuuɓɗi ndaarndi ngal.\n• Ndaar wonde QR ina laaɓi, ina jalbi no feewi, wonaa tokooso no feewi, tee ƴettaama gaa yeeso.\n• Woɗɗito jalbi rutto, pinndi e dow ɓooñɗo.\nQR goɗɗe njanngetaake: ɗe bonɗe walla ɗe cuɓaaɗe no feewi (logo mawngo, ceerti noone famɗi), noone tokoose wano Micro QR e QR rectangular, QR seerndaaɗe e geɗe keewɗe jokkondirɗe, e noone barcode goɗɗe.</string>
+    <string name="capture_barcode_tips_title">Tarde barcode</string>
+    <string name="capture_barcode_tips_body">Barcode ina janngee e ndee kaɓirgol immorde e natal maa. Ngam heɓde njeñtudi moƴƴiri:\n• Ƴettu natal barcode gootal tan. So natal ngal ina jogii barcode keewɗi ceertuɗi, alaa gootal janngetee.\n• Naatnu barcode fof e natal ngal, e keeri ɓuuɓɗi e penaale ɗiɗi ɗee.\n• Jogo kamera ngal feewde tee ɓadoo no haanirta ngam ceekolle ɗee ɓeydoo yaajeende natal ngal, tee ɗe laaɓa.\n• Woɗɗito jalbi rutto e dow ɓooñɗo.\nBarcode goɗɗe njanngetaake: ɗe bonɗe, taƴaaɗe walla tokoose no feewi, barcode jowondiraaɗe, e koode 2D wano QR.</string>
+    <string name="capture_action_save">Danndu</string>
+    <string name="capture_saved">Winndannde danndaama</string>
+    <string name="capture_save_failed">Winndannde ndee danndaaki. Fuɗɗito.</string>
+    <string name="capture_unsaved_title">Accu ko naatnu-ɗaa?</string>
+    <string name="capture_unsaved_body">Ndee winndannde danndaaka tawo. So a yaltii jooni, ko naatnu-ɗaa majjat.</string>
+    <string name="capture_unsaved_discard">Accu</string>
+    <string name="capture_unsaved_keep">Jokku taƴtaade</string>
+    <string name="capture_draft_resume_text">Ena woodi winndannde nde danndaaka gila %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ena woodi waylooji ɗi danndaaka gila %1$s.</string>
+    <string name="capture_draft_resume">Jokku</string>
+    <string name="capture_draft_discard">Accu nde</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Natal %1$d e %2$d</item>
+        <item quantity="other">Nate %1$d e %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ɓeydu natal %d hay sinno.</item>
+        <item quantity="other">Ɓeydu nate %d hay sinno.</item>
+    </plurals>
+    <string name="capture_photo_take">Ƴettu natal</string>
+    <string name="capture_photo_choose">Suɓo nate</string>
+    <string name="capture_photo_description">Natal %1$d</string>
+    <string name="capture_attachment_earlier">Yeeso</string>
+    <string name="capture_attachment_later">Caggal</string>
+    <string name="capture_attachment_remove">Itto</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Hito %1$d e %2$d</item>
+        <item quantity="other">Hitooji %1$d e %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ɓeydu hito %d hay sinno.</item>
+        <item quantity="other">Ɓeydu hitooji %d hay sinno.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Haa %1$s e kala hito</string>
+    <string name="capture_audio_clip">Hito %1$d, %2$s</string>
+    <string name="capture_audio_play">Huutor</string>
+    <string name="capture_audio_stop_playback">Daru</string>
+    <string name="capture_audio_record">Winndito</string>
+    <string name="capture_audio_choose">Suɓo fiilo hito</string>
+    <string name="capture_audio_recording">Ina winndita %1$s</string>
+    <string name="capture_audio_stop_recording">Daru</string>
+    <string name="capture_media_processing">Ina golla…</string>
+    <string name="capture_microphone_title">Mikoro</string>
+    <string name="capture_microphone_explanation">Ngam winnditaade hitooji, ndee jaaɓnirgal ina sokli naatde e mikoro. Ina winndita tan nde winnditaa-ɗaa hito, tee ina danndoo hitooji ɗii e ndee kaɓirgol.</string>
+    <string name="capture_microphone_continue">Jokku</string>
+    <string name="capture_microphone_off">Naatde e mikoro uddaama ngam ndee jaaɓnirgal, ndeen nde waawaa winnditaade. A waawii udditde e teelte jaaɓnirgal ngal, walla ɓeydaa fiilooji hito.</string>
+    <string name="capture_microphone_settings">Uddit teelte</string>
+    <string name="capture_scan_take_picture">Ƴettu natal</string>
+    <string name="capture_scan_choose_picture">Suɓo natal</string>
+    <string name="capture_scan_not_found">Alaa koode yiytaa e natal ngal. Ndaar kawrite ɗee, fuɗɗito.</string>
+    <string name="capture_scan_several">Natal ngal ina jogii koode keewɗe. Ƴettu natal koode gootal tan.</string>
+    <string name="capture_scan_unreadable">Ngal natal waawaa janngeede.</string>
+    <string name="capture_photo_limit">Winndannde ndee heɓii nate ɗe ɓuri heewde.</string>
+    <string name="capture_photo_unreadable">Ngal natal waawaa huutoreede.</string>
+    <string name="capture_audio_limit">Winndannde ndee heɓii hitooji ɗi ɓuri heewde.</string>
+    <string name="capture_audio_too_long">Ɗum hito ko juutɗo no feewi.</string>
+    <string name="capture_audio_unreadable">Ɗum fiilo hito waawaa huutoreede.</string>
+    <string name="capture_audio_recording_failed">Winnditagol waawaa fuɗɗaade. Fuɗɗito.</string>
+    <string name="capture_audio_playback_failed">Ɗum hito waawaa huutoreede.</string>
+</resources>

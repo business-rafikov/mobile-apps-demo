@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Chwazi lang ou</string>
+    <string name="onboarding_continue">Kontinye</string>
+    <string name="onboarding_adult_title">Èske ou gen 18 an oswa plis?</string>
+    <string name="onboarding_adult_body">Aplikasyon sa a se pou granmoun sèlman. Tanpri konfime ou gen 18 an oswa plis.</string>
+    <string name="onboarding_adult_yes">Wi, mwen gen 18 an oswa plis</string>
+    <string name="onboarding_adult_no">Non</string>
+    <string name="onboarding_not_adult_title">Granmoun sèlman</string>
+    <string name="onboarding_not_adult_body">Ou dwe gen 18 an oswa plis pou itilize aplikasyon sa a.</string>
+    <string name="onboarding_close_app">Fèmen aplikasyon</string>
+    <string name="onboarding_terms_title">Kondisyon ak konfidansyalite</string>
+    <string name="onboarding_terms_body">Tanpri louvri epi li chak dokiman ki anba a. Lè ou tape Aksepte, ou dakò ak Kondisyon itilizasyon yo epi ou konfime ou li Politik konfidansyalite a.</string>
+    <string name="onboarding_terms_updated_title">Kondisyon mete ajou</string>
+    <string name="onboarding_terms_updated_body">Dokiman legal nou yo chanje. Tanpri louvri epi li chak dokiman ki anba a, apre sa tape Aksepte pou kontinye itilize aplikasyon an.</string>
+    <string name="onboarding_terms_opened">Louvri</string>
+    <string name="onboarding_terms_not_opened">Poko louvri</string>
+    <string name="onboarding_terms_open_hint">Louvri chak dokiman pou aktive Aksepte.</string>
+    <string name="onboarding_terms_accept">Aksepte</string>
+    <string name="onboarding_encryption_title">Done ou ak chifreman</string>
+    <string name="onboarding_encryption_body">Pa defo, done ou yo anrejistre san chifreman sou aparèy sa a. Si ou vle chifreman, aktive l anvan ou antre done sansib: done ki te anrejistre san chifreman yon fwa pa ka efase nèt nan memwa aparèy la pita.</string>
+    <string name="onboarding_encryption_turn_on">Aktive chifreman</string>
+    <string name="onboarding_encryption_not_now">Pa kounye a</string>
+    <string name="onboarding_region_title">Peyi ak lajan</string>
+    <string name="onboarding_region_body">Peyi ou a detèmine kijan nimewo, dat ak nimewo telefòn parèt. Lajan an sèvi pou tout montan nan aplikasyon an.</string>
+    <string name="onboarding_region_country_label">Peyi oswa rejyon</string>
+    <string name="onboarding_region_currency_choose">Chwazi lajan</string>
+</resources>

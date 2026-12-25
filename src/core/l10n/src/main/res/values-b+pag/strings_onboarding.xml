@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilien so salita mo</string>
+    <string name="onboarding_continue">Ituloy</string>
+    <string name="onboarding_adult_title">18 taon ka la odino ilalaki?</string>
+    <string name="onboarding_adult_body">Sayan app et parad saray matatken labat. Pakikumpirma ya 18 taon ka la odino ilalaki.</string>
+    <string name="onboarding_adult_yes">On, 18 taon ak la odino ilalaki</string>
+    <string name="onboarding_adult_no">Andi</string>
+    <string name="onboarding_not_adult_title">Parad matatken labat</string>
+    <string name="onboarding_not_adult_body">Nepeg ya 18 taon ka odino ilalaki pian nausar mo iyan app.</string>
+    <string name="onboarding_close_app">Isara so app</string>
+    <string name="onboarding_terms_title">Termino tan privacy</string>
+    <string name="onboarding_terms_body">Pakilukas tan basaen so kada dokumento ed leksab. No pindotan mo so Awaten, mantunosan ka ed saray Termino na Panangusar tan kumpirmaen mo ya binasam so Polisiya ed Privacy.</string>
+    <string name="onboarding_terms_updated_title">Binaloan a termino</string>
+    <string name="onboarding_terms_updated_body">Nanbalo so saray legal a dokumento mi. Pakilukas tan basaen so kada dokumento ed leksab, insan pindotan so Awaten pian ituloy so panangusar ed app.</string>
+    <string name="onboarding_terms_opened">Nilukasan</string>
+    <string name="onboarding_terms_not_opened">Agni nilukasan</string>
+    <string name="onboarding_terms_open_hint">Lukasan so kada dokumento pian nausar so Awaten.</string>
+    <string name="onboarding_terms_accept">Awaten</string>
+    <string name="onboarding_encryption_title">Say data mo tan encryption</string>
+    <string name="onboarding_encryption_body">Ed default, say data mo et iyaamot ya ag-naka-encrypt ed sayan device. No labay mo so encryption, ilukas mo antis ka mangiyakar na sensitibon data: say data ya inyamot ed antis ya ag-naka-encrypt et ag-la nasiguradon napukas ed storage na device ed kaunor.</string>
+    <string name="onboarding_encryption_turn_on">Ilukas so encryption</string>
+    <string name="onboarding_encryption_not_now">Ag-ni natan</string>
+    <string name="onboarding_region_title">Bansa tan pirak</string>
+    <string name="onboarding_region_body">Say bansam so mangidesidi no panon ya ipanengneng iray numero, petsa tan numero na telepono. Say pirak et uusaren ed amin a kantidad ed app.</string>
+    <string name="onboarding_region_country_label">Bansa odino rehiyon</string>
+    <string name="onboarding_region_currency_choose">Manpili na pirak</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ala pang rekord</string>
+    <string name="records_empty_body_add">Deng rekord a dinagdag mu, makit la keni.</string>
+    <string name="records_load_failed">E me-load deng rekord.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ayus: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nanu man</string>
+    <string name="records_no_match">Alang rekord a tutugma king panintun o filter mu.</string>
+    <string name="records_clear_search_and_filters">Buraran ing panintun at filter</string>
+    <string name="records_delete_title">Buraran ing rekord a iti?</string>
+    <string name="records_delete_body">Mabura mu rin deng litratu, audio clip, link ampo mibabagu na a e pa me-save. E na mabawi iti.</string>
+    <string name="records_delete_photos">Litratu: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Buraran deng mepili a rekord?</string>
+    <string name="records_delete_many_body">Mabura mu rin deng litratu, audio clip, link ampo mibabagu ra a e pa me-save. E na mabawi iti.</string>
+    <string name="records_selected_count">Mepili: %1$d</string>
+    <string name="records_select_all">Pilinan ngan</string>
+    <string name="records_delete_failed">E me-bura. Subukan meng pasibayu.</string>
+    <string name="records_missing">Ala ne ing rekord a iti.</string>
+    <string name="records_item_none">Alang rekord</string>
+    <string name="records_item_choose">Mamili rekord</string>
+    <string name="records_filter_more">Aliwa pang filter</string>
+    <string name="records_filter_form_body">Papakit na la deng rekord a tutugma king metung man mung pinili king balang grupung gagamitan mu. Kayabe king kategorya deng subkategorya na.</string>
+    <string name="records_filter_task_types">Deng klasi ning obra</string>
+    <string name="records_filter_apply">Pakit la deng rekord</string>
+</resources>

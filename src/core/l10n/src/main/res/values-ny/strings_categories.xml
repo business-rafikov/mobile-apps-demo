@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Palibe mitundu pano</string>
+    <string name="categories_empty_body">Mitundu yomwe mwawonjezera idzaonekera apa. Mtundu uliwonse ukhoza kukhala ndi mitundu yaing\'ono.</string>
+    <string name="categories_no_match">Palibe mtundu wofanana ndi zomwe mukufufuza.</string>
+    <string name="categories_new_title">Mtundu watsopano</string>
+    <string name="categories_name_label">Dzina</string>
+    <string name="categories_parent_label">Mtundu waukulu</string>
+    <string name="categories_parent_none">Palibe (pamwamba)</string>
+    <string name="categories_parent_locked">Mtundu uwu uli ndi mitundu yaing\'ono, choncho umakhala pamwamba.</string>
+    <string name="categories_unsaved_body">Zosintha zanu pa mtundu uwu sizinasungidwe. Mukatuluka tsopano, zitayika.</string>
+    <string name="categories_save_failed">Mtundu sunasungidwe. Yesaninso.</string>
+    <string name="categories_missing">Mtundu uwu kulibenso.</string>
+    <string name="categories_delete_title">Chotsani mtundu uwu?</string>
+    <string name="categories_delete_body">Mitundu yake yaing\'ono ichotsedwanso. Mbiri zidzatsala; zidzangotaya mitundu iyi. Izi sizingathetsedwe.</string>
+    <string name="categories_delete_subcategories">Mitundu yaing\'ono: %1$d</string>
+    <string name="categories_delete_items">Mbiri zolumikizidwa: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Palibe mitundu</string>
+    <string name="categories_item_choose">Sankhani mitundu</string>
+</resources>

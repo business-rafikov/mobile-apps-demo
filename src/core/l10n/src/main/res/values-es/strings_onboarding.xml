@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Elija su idioma</string>
+    <string name="onboarding_continue">Continuar</string>
+    <string name="onboarding_adult_title">¿Tiene 18 años o más?</string>
+    <string name="onboarding_adult_body">Esta app es solo para adultos. Confirme que tiene 18 años o más.</string>
+    <string name="onboarding_adult_yes">Sí, tengo 18 años o más</string>
+    <string name="onboarding_adult_no">No</string>
+    <string name="onboarding_not_adult_title">Solo para adultos</string>
+    <string name="onboarding_not_adult_body">Debe tener 18 años o más para usar esta app.</string>
+    <string name="onboarding_close_app">Cerrar la app</string>
+    <string name="onboarding_terms_title">Términos y privacidad</string>
+    <string name="onboarding_terms_body">Abra y lea cada documento de abajo. Al tocar Aceptar, usted acepta los Términos de uso y confirma que leyó la Política de privacidad.</string>
+    <string name="onboarding_terms_updated_title">Términos actualizados</string>
+    <string name="onboarding_terms_updated_body">Nuestros documentos legales cambiaron. Abra y lea cada documento de abajo y luego toque Aceptar para seguir usando la app.</string>
+    <string name="onboarding_terms_opened">Abierto</string>
+    <string name="onboarding_terms_not_opened">Aún no abierto</string>
+    <string name="onboarding_terms_open_hint">Abra cada documento para activar Aceptar.</string>
+    <string name="onboarding_terms_accept">Aceptar</string>
+    <string name="onboarding_encryption_title">Sus datos y el cifrado</string>
+    <string name="onboarding_encryption_body">De forma predeterminada, sus datos se guardan sin cifrar en este dispositivo. Si desea cifrado, actívelo antes de ingresar datos sensibles: los datos que alguna vez se guardaron sin cifrar no se pueden borrar de forma confiable del almacenamiento del dispositivo más adelante.</string>
+    <string name="onboarding_encryption_turn_on">Activar cifrado</string>
+    <string name="onboarding_encryption_not_now">Ahora no</string>
+    <string name="onboarding_region_title">País y moneda</string>
+    <string name="onboarding_region_body">Su país determina cómo se muestran los números, las fechas y los teléfonos. La moneda se usa para todos los importes de la app.</string>
+    <string name="onboarding_region_country_label">País o región</string>
+    <string name="onboarding_region_currency_choose">Elegir moneda</string>
+</resources>

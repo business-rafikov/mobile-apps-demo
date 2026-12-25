@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ආකෘතිය</string>
+    <string name="export_file_summary">සාරාංශය</string>
+    <string name="export_file_created">සෑදූ දිනය</string>
+    <string name="export_count">වාර්තා: %1$d</string>
+    <string name="export_format_xlsx">පැතුරුම්පත (XLSX)</string>
+    <string name="export_format_csv">සරල වගුව (CSV)</string>
+    <string name="export_format_txt">කියවිය හැකි පෙළ (TXT)</string>
+    <string name="export_include_photos">ඡායාරූප ඇතුළත් කරන්න</string>
+    <string name="export_include_audio">හඬ ක්ලිප් ඇතුළත් කරන්න</string>
+    <string name="export_state_protected">ගොනු මුරපදයකින් ආරක්ෂා කෙරේ.</string>
+    <string name="export_state_unprotected">ගොනු ආරක්ෂා නොවේ. ගොනුව ලැබෙන ඕනෑම කෙනෙකුට එය කියවිය හැක, පණිවිඩ හෝ ඊමේල් සේවාවටත්.</string>
+    <string name="export_password_label">මුරපදය</string>
+    <string name="export_password_show">මුරපදය පෙන්වන්න</string>
+    <string name="export_password_hide">මුරපදය සඟවන්න</string>
+    <string name="export_password_generate">මුරපදයක් සාදන්න</string>
+    <string name="export_password_too_short">අවම වශයෙන් අකුරු %1$dක් යොදන්න.</string>
+    <string name="export_password_weak">දුර්වල මුරපදය</string>
+    <string name="export_password_medium">මධ්‍යම මුරපදය</string>
+    <string name="export_password_strong">ශක්තිමත් මුරපදය</string>
+    <string name="export_password_guidance">මුරපදය ගොනුවට වඩා වෙනස් මාර්ගයකින් යවන්න. ලබන්නාට AES සංකේතනය කළ ZIP ගොනු අරින වැඩසටහනක් අවශ්‍යයි, උදාහරණ 7-Zip, WinRAR හෝ Keka.</string>
+    <string name="export_notice_title">අපනයනයට පෙර</string>
+    <string name="export_notice_body">• ගොනුව මෙම යෙදුමේ ආරක්ෂාවෙන් ඉවත් වේ.\n• එය ලැබෙන්නේ කාටද, ඔබ යවන්නේ කෙසේද යන වගකීම ඔබටයි.\n• මැසෙන්ජර් හෝ ඊමේල් මගින් යවන පුද්ගලික දත්ත සඳහා දත්ත ආරක්ෂණ නීතිය අදාළ විය හැක.</string>
+    <string name="export_notice_hide">නැවත පෙන්වන්න එපා</string>
+    <string name="export_create">ගොනුව සාදන්න</string>
+    <string name="export_phase_preparing">සූදානම් වෙමින්…</string>
+    <string name="export_phase_records">වාර්තා ලියමින්…</string>
+    <string name="export_phase_attachments">ඡායාරූප සහ හඬ ක්ලිප් එකතු කරමින්…</string>
+    <string name="export_phase_finishing">අවසන් කරමින්…</string>
+    <string name="export_failed">ගොනුව සෑදීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="export_storage_full">ප්‍රමාණවත් ඉඩ නැත. අවම %1$sක් නිදහස් කර නැවත උත්සාහ කරන්න.</string>
+    <string name="export_ready">ගොනුව සූදානම්.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

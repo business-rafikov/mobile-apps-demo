@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Kalembedwe</string>
+    <string name="export_file_summary">Chidule</string>
+    <string name="export_file_created">Zinapangidwa</string>
+    <string name="export_count">Mbiri: %1$d</string>
+    <string name="export_format_xlsx">Tsamba lowerengera (XLSX)</string>
+    <string name="export_format_csv">Tebulo losavuta (CSV)</string>
+    <string name="export_format_txt">Mawu owerengeka (TXT)</string>
+    <string name="export_include_photos">Phatikizani zithunzi</string>
+    <string name="export_include_audio">Phatikizani mawu</string>
+    <string name="export_state_protected">Mafayilo adzatetezedwa ndi mawu achinsinsi.</string>
+    <string name="export_state_unprotected">Mafayilo sadzatetezedwa. Aliyense wolandira fayilo akhoza kuiwerenga, kuphatikizapo kampani ya mauthenga kapena imelo.</string>
+    <string name="export_password_label">Mawu achinsinsi</string>
+    <string name="export_password_show">Onetsani mawu achinsinsi</string>
+    <string name="export_password_hide">Bisani mawu achinsinsi</string>
+    <string name="export_password_generate">Pangani mawu achinsinsi</string>
+    <string name="export_password_too_short">Gwiritsani ntchito zilembo zosachepera %1$d.</string>
+    <string name="export_password_weak">Mawu achinsinsi ofooka</string>
+    <string name="export_password_medium">Mawu achinsinsi apakati</string>
+    <string name="export_password_strong">Mawu achinsinsi amphamvu</string>
+    <string name="export_password_guidance">Tumizani mawu achinsinsi kudzera njira ina yosiyana ndi ya fayilo. Wolandira amafunika pulogalamu yotsegula mafayilo a ZIP obisidwa ndi AES, monga 7-Zip, WinRAR kapena Keka.</string>
+    <string name="export_notice_title">Musanatulutse</string>
+    <string name="export_notice_body">• Fayilo imatuluka mu chitetezo cha pulogalamuyi.\n• Inu ndi amene muli ndi udindo wa yemwe akuilandira ndi mmene mukuitumizira.\n• Zambiri za munthu zotumizidwa pa mauthenga kapena imelo zingakhale pansi pa lamulo loteteza zambiri za anthu.</string>
+    <string name="export_notice_hide">Musaonetsenso</string>
+    <string name="export_create">Pangani fayilo</string>
+    <string name="export_phase_preparing">Ikukonzekera…</string>
+    <string name="export_phase_records">Ikulemba mbiri…</string>
+    <string name="export_phase_attachments">Ikuwonjezera zithunzi ndi mawu…</string>
+    <string name="export_phase_finishing">Ikumaliza…</string>
+    <string name="export_failed">Fayilo sinathe kupangidwa. Yesaninso.</string>
+    <string name="export_storage_full">Malo sakukwanira. Chotsani zosachepera %1$s ndipo yesaninso.</string>
+    <string name="export_ready">Fayilo yakonzeka.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

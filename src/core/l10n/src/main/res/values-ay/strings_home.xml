@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Yänaka</string>
+    <string name="home_section_tasks">Lurawinaka</string>
+    <string name="home_section_contacts">Aruskipañanaka</string>
+    <string name="home_section_groups">Tamanaka</string>
+    <string name="home_section_categories">Kastanaka</string>
+    <string name="home_section_locations">Chiqanaka</string>
+    <string name="home_section_settings">Ajustenaka</string>
+    <string name="home_action_new_item">Machaq yäna</string>
+</resources>

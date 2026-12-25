@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Liyane…</string>
+    <string name="sharing_target_save">Simpen ing piranti</string>
+    <string name="sharing_subject">%1$s – ekspor data, %2$s</string>
+    <string name="sharing_body">File lampiran: %2$s, cathetan: %1$d</string>
+    <string name="sharing_large_file">File iki gedhe (%1$s). Akeh layanan email nolak lampiran luwih saka 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi iki ora bisa dibukak. Pilih liyane.</string>
+    <string name="sharing_file_expired">File wis ora ana. Gawe maneh.</string>
+    <string name="sharing_saved">File disimpen</string>
+    <string name="sharing_save_failed">File ora bisa disimpen. Jajal maneh.</string>
+    <string name="sharing_history_title">File sing diekspor lan dituduhake</string>
+    <string name="sharing_history_empty">Durung ana file</string>
+    <string name="sharing_history_note">Dhaptar iki ora nuduhake apa file wis tekan.</string>
+    <string name="sharing_history_other_app">Aplikasi liya</string>
+    <string name="sharing_history_encrypted">Dienkripsi</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Karolo ka lefela</string>
+    <string name="calculation_error_overflow">Nomoro e kgolo haholo</string>
+    <string name="calculation_error_invalid_input">Tse kentsweng ha di a nepahala</string>
+    <string name="calculation_verify_results">Netefatsa diphetho pele o di sebedisa semmuso.</string>
+</resources>

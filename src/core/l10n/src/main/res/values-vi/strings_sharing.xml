@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Thêm…</string>
+    <string name="sharing_target_save">Lưu vào thiết bị</string>
+    <string name="sharing_subject">%1$s – xuất dữ liệu, %2$s</string>
+    <string name="sharing_body">Tệp đính kèm: %2$s, bản ghi: %1$d</string>
+    <string name="sharing_large_file">Tệp này lớn (%1$s). Nhiều dịch vụ email từ chối tệp đính kèm trên 20 MB.</string>
+    <string name="sharing_app_missing">Không mở được ứng dụng này. Hãy chọn ứng dụng khác.</string>
+    <string name="sharing_file_expired">Tệp không còn nữa. Hãy tạo lại.</string>
+    <string name="sharing_saved">Đã lưu tệp</string>
+    <string name="sharing_save_failed">Không thể lưu tệp. Hãy thử lại.</string>
+    <string name="sharing_history_title">Tệp đã xuất và chia sẻ</string>
+    <string name="sharing_history_empty">Chưa có tệp</string>
+    <string name="sharing_history_note">Danh sách này không cho biết tệp đã đến nơi hay chưa.</string>
+    <string name="sharing_history_other_app">Ứng dụng khác</string>
+    <string name="sharing_history_encrypted">Đã mã hóa</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ulac iseklasen yakan</string>
+    <string name="records_empty_body_add">Iseklasen nna trnid ad d-banen da.</string>
+    <string name="records_load_failed">Ur zmiren ad d-alin yiseklasen.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Asmizzwer: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Yal yan</string>
+    <string name="records_no_match">Ulac iseklasen yemṣadan d unadi neɣ imsizdigen nnek.</string>
+    <string name="records_clear_search_and_filters">Sfeḍ anadi d yimsizdigen</string>
+    <string name="records_delete_title">Ad tekksed asekles a?</string>
+    <string name="records_delete_body">Ad ttwakksent daɣ twlafin nnes, igzumen n imesli, isɣwan d isnfal ur yettwaḥḍan ara. Aya ur yezmir ad yettwasefsex.</string>
+    <string name="records_delete_photos">Tiwlafin: %1$d</string>
+    <string name="records_delete_clips">Igzumen n imesli: %1$d</string>
+    <string name="records_delete_many_title">Ad tekksed iseklasen ittwastayen?</string>
+    <string name="records_delete_many_body">Ad ttwakksent daɣ twlafin nnsen, igzumen n imesli, isɣwan d isnfal ur yettwaḥḍan ara. Aya ur yezmir ad yettwasefsex.</string>
+    <string name="records_selected_count">Ittwastayen: %1$d</string>
+    <string name="records_select_all">Sti akk</string>
+    <string name="records_delete_failed">Ur yettwakkes ara. Ɛreḍ tikkelt nniḍen.</string>
+    <string name="records_missing">Asekles a ur illi ara.</string>
+    <string name="records_item_none">Ulac iseklasen</string>
+    <string name="records_item_choose">Sti iseklasen</string>
+    <string name="records_filter_more">Imsstiyn yaḍn</string>
+    <string name="records_filter_form_body">Ar iskan iseklasen nna imsasan d yan ustay dg ku tarabbut nna tssmrsd. Taggayt tsmun tiduggayin nns.</string>
+    <string name="records_filter_task_types">Anawn n twuriwin</string>
+    <string name="records_filter_apply">Skn iseklasen</string>
+</resources>

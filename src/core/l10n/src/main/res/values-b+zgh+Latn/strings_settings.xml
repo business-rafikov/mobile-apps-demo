@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Amatay</string>
+    <string name="settings_section_data">Isefka</string>
+    <string name="settings_language">Tutlayt n tsnsi</string>
+    <string name="settings_system_default">Amzwar n ungraw</string>
+    <string name="settings_region">Talɣa n tsga</string>
+    <string name="settings_theme">Asntl</string>
+    <string name="settings_theme_light">Usmid</string>
+    <string name="settings_theme_dark">Ullus</string>
+    <string name="settings_currency_change">Idrimn ittukcmn yad qqimn s yiwn umḍan, ttumlan ɣas s tdrimt tamaynut.</string>
+    <string name="settings_icon_style">Aɣanib n tmssumanin</string>
+    <string name="settings_icon_multicolored">Mm iklan</string>
+    <string name="settings_icon_black_white">Abrkan d umllal</string>
+    <string name="settings_export_format">Talɣa tamzwarut</string>
+    <string name="settings_export_delimiter">Amsbḍu CSV</string>
+    <string name="settings_delimiter_region">S tsga</string>
+    <string name="settings_delimiter_comma">Taskla (,)</string>
+    <string name="settings_delimiter_semicolon">Taskla d unqqiḍ (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Tutlayt n ussufɣ</string>
+    <string name="settings_same_as_app">Zund tasnsi</string>
+    <string name="settings_export_region">Talɣa n tsga i ussufɣ</string>
+    <string name="settings_export_machine">I imssudsn (ISO)</string>
+    <string name="settings_export_value_keys">Ssidf tingalin n watign</string>
+    <string name="settings_export_recipient">Amsrms amzwaru n imayl</string>
+    <string name="settings_export_subject">Asntl n imayl</string>
+    <string name="settings_export_notice">Sml alɣu n tinnutla dat ussufɣ</string>
+    <string name="settings_search_accents">Arzzu ur da issiḍin tiɣri</string>
+</resources>

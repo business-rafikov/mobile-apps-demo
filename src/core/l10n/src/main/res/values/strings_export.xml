@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Heading of the file format choice; also the header of an exported column with the name of a barcode format. Max 20 characters. -->
+    <string name="export_format_label">Format</string>
+    <!-- Name of the second sheet of an exported spreadsheet and heading at the end of a text file. Max 31 characters. -->
+    <string name="export_file_summary">Summary</string>
+    <!-- Label of the date and time an export file or an exported record was created. Max 30 characters. -->
+    <string name="export_file_created">Created</string>
+    <!-- First line of the export screen. %1$d is the number of records that will be exported. Max 40 characters. -->
+    <string name="export_count">Records: %1$d</string>
+    <!-- File format choice: a file for Excel and similar programs. Keep XLSX. Max 40 characters. -->
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <!-- File format choice: a plain table for other programs. Keep CSV. Max 40 characters. -->
+    <string name="export_format_csv">Simple table (CSV)</string>
+    <!-- File format choice: a text file for reading. Keep TXT. Max 40 characters. -->
+    <string name="export_format_txt">Readable text (TXT)</string>
+    <!-- Switch on the export screen: adds the photos of the records to the file. Max 40 characters. -->
+    <string name="export_include_photos">Include photos</string>
+    <!-- Switch on the export screen: adds the audio clips of the records to the file. Max 40 characters. -->
+    <string name="export_include_audio">Include audio clips</string>
+    <!-- State line on the export screen while file encryption is on. Max 80 characters. -->
+    <string name="export_state_protected">Files will be password-protected.</string>
+    <!-- State line on the export screen while file encryption is off. Max 200 characters. -->
+    <string name="export_state_unprotected">Files will not be protected. Anyone who gets the file can read it, including the messaging or email service.</string>
+    <!-- Label of the password field that protects the exported file. Max 20 characters. -->
+    <string name="export_password_label">Password</string>
+    <!-- Screen reader description of the button that makes the password readable. Max 40 characters. -->
+    <string name="export_password_show">Show password</string>
+    <!-- Screen reader description of the button that hides the password again. Max 40 characters. -->
+    <string name="export_password_hide">Hide password</string>
+    <!-- Button that fills in a random password. Max 30 characters. -->
+    <string name="export_password_generate">Generate password</string>
+    <!-- Below the password field while the password is too short. %1$d is the minimum length. Max 60 characters. -->
+    <string name="export_password_too_short">Use at least %1$d characters.</string>
+    <!-- Strength of the entered password. Max 40 characters. -->
+    <string name="export_password_weak">Weak password</string>
+    <!-- Strength of the entered password. Max 40 characters. -->
+    <string name="export_password_medium">Medium password</string>
+    <!-- Strength of the entered password. Max 40 characters. -->
+    <string name="export_password_strong">Strong password</string>
+    <!-- Advice below the password field. Keep the program names. Max 300 characters. -->
+    <string name="export_password_guidance">Send the password through a different channel than the file. The recipient needs a program that opens AES-encrypted ZIP files, such as 7-Zip, WinRAR or Keka.</string>
+    <!-- Title of the notice shown before an unprotected export. Legally relevant. Max 40 characters. -->
+    <string name="export_notice_title">Before you export</string>
+    <!-- TODO(legal-review) Text of the notice shown before an unprotected export. Legally relevant: keep every point. Max 400 characters. -->
+    <string name="export_notice_body">• The file leaves the protection of this app.\n• You are responsible for who receives it and how you send it.\n• Personal data sent by messenger or email may be subject to data protection law.</string>
+    <!-- Check box in the notice before an unprotected export. Max 40 characters. -->
+    <string name="export_notice_hide">Don\'t show again</string>
+    <!-- Button that starts writing the export file; also confirms the notice. Max 20 characters. -->
+    <string name="export_create">Create file</string>
+    <!-- Progress text while the size of the export is measured. Max 40 characters. -->
+    <string name="export_phase_preparing">Preparing…</string>
+    <!-- Progress text while the records are written. Max 40 characters. -->
+    <string name="export_phase_records">Writing records…</string>
+    <!-- Progress text while photos and audio clips are added. Max 50 characters. -->
+    <string name="export_phase_attachments">Adding photos and audio clips…</string>
+    <!-- Progress text while the file is completed. Max 40 characters. -->
+    <string name="export_phase_finishing">Finishing…</string>
+    <!-- Error after a failed export. Max 80 characters. -->
+    <string name="export_failed">The file could not be created. Try again.</string>
+    <!-- Error before or during an export. %1$s is a file size such as 12 MB. Max 100 characters. -->
+    <string name="export_storage_full">Not enough free space. Free up at least %1$s and try again.</string>
+    <!-- Shown with the buttons that send or save the finished export file. Max 40 characters. -->
+    <string name="export_ready">The file is ready.</string>
+    <!-- Below the line that the file is ready: %1$s is the file format such as XLSX, %2$s the file size such as 12 MB. Change only the comma if needed. -->
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

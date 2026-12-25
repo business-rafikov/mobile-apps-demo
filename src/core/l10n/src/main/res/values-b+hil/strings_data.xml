@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Maghimo sang backup</string>
+    <string name="data_backup_content">Yara sa backup ang tanan mo nga rekord, litrato kag audio clip, pero wala ang settings.</string>
+    <string name="data_operation_running">May iban pa nga buluhaton nga nagadalagan. Hulata nga matapos ini.</string>
+    <string name="data_restore">Ibalik halin sa backup</string>
+    <string name="data_restore_choose">Magpili sang backup file</string>
+    <string name="data_restore_wrong_password">Sala nga password</string>
+    <string name="data_restore_not_backup">Guba ini nga file ukon indi ini backup sini nga app.</string>
+    <string name="data_restore_newer">Ginhimo ini nga backup sa mas bag-o nga bersyon sang app. I-update anay ang app.</string>
+    <string name="data_restore_merge">Idugang sa yara nga data</string>
+    <string name="data_restore_merge_text">Kon ang rekord yara sa duha, ang pinakaulihi nga ginbag-o nga bersyon ang itago.</string>
+    <string name="data_restore_replace">Islan ang yara nga data</string>
+    <string name="data_restore_replace_text">Panason anay ang tanan nga data nga yara subong sa app.</string>
+    <string name="data_restore_done">Nabalik na ang backup.</string>
+    <string name="data_restore_links">Mga kontak nga wala na nasugpon sa kontak sang telepono: %1$d</string>
+    <string name="data_retention_keep">Tiponon ang mga rekord sulod sang</string>
+    <string name="data_retention_forever">Asta san-o</string>
+    <string name="data_retention_custom">Kaugalingon nga kadamuon sang adlaw</string>
+    <string name="data_retention_interval">Panasan ang mga lipas nga rekord</string>
+    <string name="data_interval_daily">Adlaw-adlaw</string>
+    <string name="data_interval_weekly">Kada semana</string>
+    <string name="data_interval_biweekly">Kada 2 ka semana</string>
+    <string name="data_interval_monthly">Kada bulan (30 ka adlaw)</string>
+    <string name="data_retention_tasks">Panasan ang mga lipas nga hilikuton</string>
+    <string name="data_retention_count">Mga rekord nga panason subong: %1$s</string>
+    <string name="data_retention_count_tasks">Mga hilikuton nga panason subong: %1$s</string>
+    <string name="data_retention_notice">Sa madamo nga pungsod, ginapangayo sang mga layi sa buhis kag accounting nga tiponon ang mga rekord sang negosyo sa pila ka tuig. Ikaw ang may salabton sa pagsunod sini.</string>
+    <string name="data_reminder">Pahanumdom sa backup</string>
+    <string name="data_reminder_off">Patay</string>
+    <string name="data_reminder_text">Madugay na nga wala sing nahimo nga backup. Kon madula ukon maguba ini nga device, madula man ang imo data.</string>
+    <string name="data_delete_all">Panasan ang tanan nga data</string>
+    <string name="data_delete_all_text">Panason halin sa sini nga device ang tanan nga data kag settings sini nga app. Magapabilin ang mga file nga gintago ukon ginpadala mo.</string>
+    <string name="data_storage_alert">Halos puno na ang storage: %1$s ang bakante. Sa subong nga dagan, basi maubos ini sa indi madugay. Maghaw-as sang lugar, ukon maghimo sang backup kag panasan ang mga daan nga rekord ukon pahip-uton ang “%2$s”.</string>
+    <string name="data_storage_settings">Settings sang storage</string>
+    <string name="data_settings_open">Settings sang data</string>
+    <string name="data_storage_close">Isira</string>
+    <string name="data_damaged">Naguba ang data sini nga app. Wala sing napanas.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">انگت ہچ ریکارڈ نیست</string>
+    <string name="records_empty_body_add">شمئے اضافہ کتگیں ریکارڈ ادا گندگ بنت.</string>
+    <string name="records_load_failed">ریکارڈ لوڈ نہ بوتنت.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتیب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ہر یک</string>
+    <string name="records_no_match">شمئے شوہاز یا پلٹراں گوں ہچ ریکارڈ نہ ہوریت.</string>
+    <string name="records_clear_search_and_filters">شوہاز و پلٹر درکنیت</string>
+    <string name="records_delete_title">اے ریکارڈ گار بہ بیت؟</string>
+    <string name="records_delete_body">آئی ءِ پوٹو، آڈیو کلپ، لنک ءُ سیو نکتگیں بدلی ہم گار بنت. اے پدا گردینگ نہ بیت.</string>
+    <string name="records_delete_photos">پوٹو: %1$d</string>
+    <string name="records_delete_clips">آڈیو کلپ: %1$d</string>
+    <string name="records_delete_many_title">گچین کتگیں ریکارڈ گار بہ بنت؟</string>
+    <string name="records_delete_many_body">آیانی پوٹو، آڈیو کلپ، لنک ءُ سیو نکتگیں بدلی ہم گار بنت. اے پدا گردینگ نہ بیت.</string>
+    <string name="records_selected_count">گچین کتگ: %1$d</string>
+    <string name="records_select_all">سجّہ ءَ گچین بکنیت</string>
+    <string name="records_delete_failed">گار کنگ نہ بوت. پدا جہد بکنیت.</string>
+    <string name="records_missing">اے ریکارڈ نوں نیست.</string>
+    <string name="records_item_none">ہچ ریکارڈ نیست</string>
+    <string name="records_item_choose">ریکارڈ گچین بکنیت</string>
+    <string name="records_filter_more">دگہ فلٹر</string>
+    <string name="records_filter_form_body">ہما ریکارڈ پیش دارگ بنت کہ ہر ٹولی ءِ یک گچینے ءَ گوں ہمدپ انت. دستہ وتی چیر دستگاں ہم ہوار کنت.</string>
+    <string name="records_filter_task_types">کار ءِ تہر</string>
+    <string name="records_filter_apply">ریکارڈ پیش بدار</string>
+</resources>

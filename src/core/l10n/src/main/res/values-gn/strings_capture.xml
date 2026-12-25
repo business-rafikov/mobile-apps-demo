@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR moñe\'ẽ</string>
+    <string name="capture_qr_tips_body">QR oñemoñe\'ẽ ko aparato-pe nde ta\'ãngagui. Iporãvévo:\n• Eguenohẽ ta\'ãnga peteĩ QR-gui añónte. Ta\'ãngápe oĩramo heta QR ojoavýva, ndojemoñe\'ẽmo\'ãi mavave.\n• Emoĩ QR pukukue ta\'ãngápe, ijerére oĩva hembe\'y morotĩ ndive.\n• Ehecha QR hesakã, hesape porã, ndaha\'éi michĩeterei ha oñeguenohẽ henondégui.\n• Ani reheja tesape jere, ñembopo\'i ha yvy ipa\'ãva.\nOĩ QR ndojemoñe\'ẽi: umi oñembyaíva térã ojeguapáva (logo tuicháva, sa\'y michĩ), umi michĩva Micro QR ha QR rectangular-icha, QR oñemboja\'óva heta pehẽnguépe, ha ambue código de barras.</string>
+    <string name="capture_barcode_tips_title">Código de barras moñe\'ẽ</string>
+    <string name="capture_barcode_tips_body">Código de barras oñemoñe\'ẽ ko aparato-pe nde ta\'ãngagui. Iporãvévo:\n• Eguenohẽ ta\'ãnga peteĩ código de barras-gui añónte. Ta\'ãngápe oĩramo heta código de barras ojoavýva, ndojemoñe\'ẽmo\'ãi mavave.\n• Emoĩ código de barras pukukue ta\'ãngápe, mokõive hembe\'y morotĩ ndive.\n• Ejopy cámara hekopete ha hi\'aguĩ, barra-kuéra ojapo hag̃ua ta\'ãnga pysokue hetavéva, ha hesakã hag̃ua.\n• Ani reheja tesape jere ha yvy ipa\'ãva.\nOĩ código de barras ndojemoñe\'ẽi: umi oñembyaíva, oñekytĩva térã michĩetereíva, código de barras ojojopýva, ha código 2D, QR-icha.</string>
+    <string name="capture_action_save">Ñongatu</string>
+    <string name="capture_saved">Jehai oñeñongatúma</string>
+    <string name="capture_save_failed">Ndaikatúi oñeñongatu jehai. Eha\'ã jey.</string>
+    <string name="capture_unsaved_title">Emombo remoinge vaekue?</string>
+    <string name="capture_unsaved_body">Ko jehai ndoñeñongatúi gueteri. Rehóramo ko\'ág̃a, remoinge vaekue okañy.</string>
+    <string name="capture_unsaved_discard">Mombo</string>
+    <string name="capture_unsaved_keep">Emoambue jey</string>
+    <string name="capture_draft_resume_text">Nde rereko peteĩ jehai ndoñeñongatúiva %1$s guive.</string>
+    <string name="capture_draft_resume_changes_text">Nde rereko ñemoambue ndoñeñongatúiva %1$s guive.</string>
+    <string name="capture_draft_resume">Ku\'ejey</string>
+    <string name="capture_draft_discard">Embogue</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d / %2$d ta\'ãnga</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Embojoapy michĩvéramo %d ta\'ãnga.</item>
+    </plurals>
+    <string name="capture_photo_take">Eguenohẽ ta\'ãnga</string>
+    <string name="capture_photo_choose">Eiporavo ta\'ãnga</string>
+    <string name="capture_photo_description">Ta\'ãnga %1$d</string>
+    <string name="capture_attachment_earlier">Tenondéve</string>
+    <string name="capture_attachment_later">Tapykuéve</string>
+    <string name="capture_attachment_remove">Nohẽ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d / %2$d audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Embojoapy michĩvéramo %d audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Peteĩteĩ audio %1$s peve</string>
+    <string name="capture_audio_clip">Audio %1$d, %2$s</string>
+    <string name="capture_audio_play">Mboaje</string>
+    <string name="capture_audio_stop_playback">Pyta</string>
+    <string name="capture_audio_record">Grabá</string>
+    <string name="capture_audio_choose">Eiporavo audio</string>
+    <string name="capture_audio_recording">Ograbahína %1$s</string>
+    <string name="capture_audio_stop_recording">Pyta</string>
+    <string name="capture_media_processing">Ojapohína…</string>
+    <string name="capture_microphone_title">Micrófono</string>
+    <string name="capture_microphone_explanation">Audio ograba hag̃ua, ko aplicación oikotevẽ micrófono. Ograba regrabahína aja añónte, ha oñongatu audio ko aparato-pe.</string>
+    <string name="capture_microphone_continue">Ku\'ejey</string>
+    <string name="capture_microphone_off">Micrófono oñemboty ko aplicación-pe g̃uarã, upévare ndaikatúi ograba. Ikatu embojuruja aplicación ñemboheko-pe, térã embojoapy archivo de audio.</string>
+    <string name="capture_microphone_settings">Eipe\'a ñemboheko</string>
+    <string name="capture_scan_take_picture">Eguenohẽ ta\'ãnga</string>
+    <string name="capture_scan_choose_picture">Eiporavo ta\'ãnga</string>
+    <string name="capture_scan_not_found">Ndojejuhúi código ta\'ãngápe. Ehecha ñemoñe\'ẽ ha eha\'ã jey.</string>
+    <string name="capture_scan_several">Ta\'ãngápe oĩ heta código. Eguenohẽ peteĩ código-gui añónte.</string>
+    <string name="capture_scan_unreadable">Ndaikatúi oñemoñe\'ẽ ko ta\'ãnga.</string>
+    <string name="capture_photo_limit">Jehai oguerekóma ta\'ãnga hetavéva ikatúva.</string>
+    <string name="capture_photo_unreadable">Ndaikatúi ojepuru ko ta\'ãnga.</string>
+    <string name="capture_audio_limit">Jehai oguerekóma audio hetavéva ikatúva.</string>
+    <string name="capture_audio_too_long">Ko audio ipukueterei.</string>
+    <string name="capture_audio_unreadable">Ndaikatúi ojepuru ko archivo de audio.</string>
+    <string name="capture_audio_recording_failed">Ndaikatúi oñepyrũ grabación. Eha\'ã jey.</string>
+    <string name="capture_audio_playback_failed">Ndaikatúi oñembopu ko audio.</string>
+</resources>

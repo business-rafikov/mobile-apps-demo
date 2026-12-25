@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ରେକର୍ଡ ନାହିଁ</string>
+    <string name="records_empty_body_add">ଆପଣ ଯୋଡିଥିବା ରେକର୍ଡ ଏଠାରେ ଦେଖାଯାଏ।</string>
+    <string name="records_load_failed">ରେକର୍ଡ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">କ୍ରମ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ଯେକୌଣସି</string>
+    <string name="records_no_match">ଆପଣଙ୍କ ଖୋଜ ବା ଫିଲ୍ଟର ସହ କୌଣସି ରେକର୍ଡ ମେଳ ଖାଉନାହିଁ।</string>
+    <string name="records_clear_search_and_filters">ଖୋଜ ଓ ଫିଲ୍ଟର ହଟାନ୍ତୁ</string>
+    <string name="records_delete_title">ଏହି ରେକର୍ଡ ଡିଲିଟ୍ କରିବେ କି?</string>
+    <string name="records_delete_body">ଏହାର ଫଟୋ, ଅଡିଓ କ୍ଲିପ୍, ଲିଙ୍କ ଓ ସେଭ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ ମଧ୍ୟ ଡିଲିଟ୍ ହେବ। ଏହାକୁ ଫେରାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="records_delete_photos">ଫଟୋ: %1$d</string>
+    <string name="records_delete_clips">ଅଡିଓ କ୍ଲିପ୍: %1$d</string>
+    <string name="records_delete_many_title">ଚୟନ ହୋଇଥିବା ରେକର୍ଡ ଡିଲିଟ୍ କରିବେ କି?</string>
+    <string name="records_delete_many_body">ସେଗୁଡ଼ିକର ଫଟୋ, ଅଡିଓ କ୍ଲିପ୍, ଲିଙ୍କ ଓ ସେଭ୍ ହୋଇନଥିବା ପରିବର୍ତ୍ତନ ମଧ୍ୟ ଡିଲିଟ୍ ହେବ। ଏହାକୁ ଫେରାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="records_selected_count">ଚୟନ ହୋଇଥିବା: %1$d</string>
+    <string name="records_select_all">ସବୁ ଚୟନ କରନ୍ତୁ</string>
+    <string name="records_delete_failed">ଡିଲିଟ୍ ହୋଇପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="records_missing">ଏହି ରେକର୍ଡ ଆଉ ନାହିଁ।</string>
+    <string name="records_item_none">କୌଣସି ରେକର୍ଡ ନାହିଁ</string>
+    <string name="records_item_choose">ରେକର୍ଡ ଚୟନ କରନ୍ତୁ</string>
+    <string name="records_filter_more">ଅଧିକ ଫିଲ୍ଟର</string>
+    <string name="records_filter_form_body">ଆପଣ ବ୍ୟବହାର କରୁଥିବା ପ୍ରତ୍ୟେକ ଗୋଷ୍ଠୀରେ ଅତିକମରେ ଗୋଟିଏ ଚୟନ ସହିତ ମେଳ ଖାଉଥିବା ରେକର୍ଡ ଦେଖାଏ। ବିଭାଗରେ ତାହାର ଉପବିଭାଗ ଅନ୍ତର୍ଭୁକ୍ତ।</string>
+    <string name="records_filter_task_types">କାର୍ଯ୍ୟର ପ୍ରକାର</string>
+    <string name="records_filter_apply">ରେକର୍ଡ ଦେଖାନ୍ତୁ</string>
+</resources>

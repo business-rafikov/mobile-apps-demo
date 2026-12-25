@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ແມ່ນເຄື່ອງໝາຍການຄ້າຈົດທະບຽນຂອງ DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">ເງື່ອນໄຂການນຳໃຊ້</string>
+    <string name="about_legal_privacy">ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ</string>
+    <string name="about_legal_addendum">ເງື່ອນໄຂເພີ່ມເຕີມ</string>
+    <string name="about_title">ກ່ຽວກັບແອັບ</string>
+    <string name="about_contacts">ຕິດຕໍ່ຜູ້ພັດທະນາ</string>
+    <string name="about_contacts_subject">ຄຳຖາມກ່ຽວກັບ %1$s</string>
+    <string name="about_contacts_hint">ຂໍ້ຄວາມຖືກສົ່ງຜ່ານແອັບທີ່ທ່ານເລືອກ ແລະ ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂອງແອັບນັ້ນມີຜົນບັງຄັບໃຊ້. ຢ່າສົ່ງຂໍ້ມູນສ່ວນຕົວຂອງຄົນອື່ນ.</string>
+    <string name="about_open_failed">ບໍ່ມີແອັບທີ່ເປີດສິ່ງນີ້ໄດ້.</string>
+    <string name="about_copy">ສຳເນົາ</string>
+    <string name="about_version">ເວີຊັນແອັບ</string>
+    <string name="about_copyright">© %1$s %2$s. ສະຫງວນລິຂະສິດທັງໝົດ.</string>
+    <string name="about_licences">ໃບອະນຸຍາດໂອເພັນຊອດ</string>
+    <string name="about_diagnostics_send">ສົ່ງຂໍ້ມູນວິນິດໄສ</string>
+    <string name="about_diagnostics_clear">ລ້າງບັນທຶກວິນິດໄສ</string>
+    <string name="about_diagnostics_preview">ນີ້ແມ່ນສິ່ງທີ່ຈະຖືກສົ່ງທັງໝົດ.</string>
+    <string name="about_diagnostics_empty">ບັນທຶກຫວ່າງເປົ່າ.</string>
+</resources>

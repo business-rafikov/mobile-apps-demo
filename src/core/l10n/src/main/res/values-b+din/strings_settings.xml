@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Kedhie</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Thoŋ de app</string>
+    <string name="settings_system_default">Kënë thïthtëm</string>
+    <string name="settings_region">Guiir de baai</string>
+    <string name="settings_theme">Tïŋ</string>
+    <string name="settings_theme_light">Ɣɛɛr</string>
+    <string name="settings_theme_dark">Muɔɔth</string>
+    <string name="settings_currency_change">Wëu cï gɔt thɛɛr aa rëër në akuɛ̈nden, aa nyuɔɔth ë rot në wëu yam.</string>
+    <string name="settings_icon_style">Cït de icon</string>
+    <string name="settings_icon_multicolored">Kït juëc</string>
+    <string name="settings_icon_black_white">Col ku ɣer</string>
+    <string name="settings_export_format">Format de akuɔɔn</string>
+    <string name="settings_export_delimiter">Kë tek CSV</string>
+    <string name="settings_delimiter_region">Cït baai</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Thoŋ de bɛ̈n bei</string>
+    <string name="settings_same_as_app">Thöŋ ke app</string>
+    <string name="settings_export_region">Guiir de baai de bɛ̈n bei</string>
+    <string name="settings_export_machine">Tënë kɔmpiuta (ISO)</string>
+    <string name="settings_export_value_keys">Mat kot ke kake naamba</string>
+    <string name="settings_export_recipient">Raan lom email akuɔɔn</string>
+    <string name="settings_export_subject">Nhom de email</string>
+    <string name="settings_export_notice">Nyuɔɔth lëk de thiaan ke kën bɛ̈ɛ̈i bei</string>
+    <string name="settings_search_accents">Wïc acïï kïït ke röl tïŋ</string>
+</resources>

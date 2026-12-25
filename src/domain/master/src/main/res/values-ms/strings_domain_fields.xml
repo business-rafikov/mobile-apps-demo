@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Tajuk</string>
+    <string name="domain_fields_description_label">Penerangan</string>
+    <string name="domain_fields_rate_label">Kadar</string>
+    <string name="domain_fields_enabled_label">Didayakan</string>
+    <string name="domain_fields_phone_label">Telefon</string>
+    <string name="domain_fields_photos_label">Foto</string>
+    <string name="domain_fields_voice_notes_label">Nota suara</string>
+    <string name="domain_fields_reference_qr_label">QR rujukan</string>
+    <string name="domain_fields_barcode_label">Kod bar</string>
+</resources>

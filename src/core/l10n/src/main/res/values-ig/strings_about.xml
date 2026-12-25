@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code bụ akara azụmahịa edebanyere aha nke DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Usoro Ojiji</string>
+    <string name="about_legal_privacy">Iwu Nzuzo</string>
+    <string name="about_legal_addendum">Usoro mgbakwunye</string>
+    <string name="about_title">Maka ngwa</string>
+    <string name="about_contacts">Kpọtụrụ onye mepụtara</string>
+    <string name="about_contacts_subject">Ajụjụ gbasara %1$s</string>
+    <string name="about_contacts_hint">A na-eji ngwa ị họọrọ eziga ozi, amụma nzuzo ya na-arụkwa ọrụ. Ezigala data onwe nke ndị ọzọ.</string>
+    <string name="about_open_failed">Enweghị ngwa nwere ike imeghe nke a.</string>
+    <string name="about_copy">Detuo</string>
+    <string name="about_version">Ụdị ngwa</string>
+    <string name="about_copyright">© %1$s %2$s. Ikike niile echekwara.</string>
+    <string name="about_licences">Ikike open-source</string>
+    <string name="about_diagnostics_send">Zipu nchọpụta nsogbu</string>
+    <string name="about_diagnostics_clear">Hichapụ ndekọ nchọpụta nsogbu</string>
+    <string name="about_diagnostics_preview">Nke a kpọmkwem ka a ga-eziga.</string>
+    <string name="about_diagnostics_empty">Ndekọ ahụ tọgbọ chakoo.</string>
+</resources>

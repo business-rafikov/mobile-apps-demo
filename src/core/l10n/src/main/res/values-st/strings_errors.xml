@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Polokelo ya sesebediswa e tletse. Lokolla sebaka mme o leke hape.</string>
+    <string name="errors_save_failed">Ho boloka ho hlolehile. Leka hape.</string>
+    <string name="errors_settings_unreadable">Ditlhophiso ha di balehe. Leka hape.</string>
+    <string name="errors_settings_reset">Ditlhophiso di ne di senyehile mme di hlophisitswe botjha. Di hlahlobe.</string>
+</resources>

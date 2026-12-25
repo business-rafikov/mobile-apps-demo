@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Kɔ̈k…</string>
+    <string name="sharing_target_save">Muk në kä-luɔi yic</string>
+    <string name="sharing_subject">%1$s – bɛ̈ɛ̈i bei de wël, %2$s</string>
+    <string name="sharing_body">Athör mat: %2$s, gɔ̈t: %1$d</string>
+    <string name="sharing_large_file">Athör kënë adït (%1$s). Kɔc juëc ke email aacie athöör wär 20 MB gam.</string>
+    <string name="sharing_app_missing">App kënë acïï lëu bï ŋaany. Lɔc däŋ.</string>
+    <string name="sharing_file_expired">Athör aliu ënɔɔnë. Bɛ cak.</string>
+    <string name="sharing_saved">Athör acï muk</string>
+    <string name="sharing_save_failed">Athör acïï lëu bï muk. Them ëtëmec.</string>
+    <string name="sharing_history_title">Fiil cï tuɔɔc ku kä cï rɔm</string>
+    <string name="sharing_history_empty">Acïn fiil</string>
+    <string name="sharing_history_note">Athör kënë acïï nyuɔɔth na cï fiil yet.</string>
+    <string name="sharing_history_other_app">App däŋ</string>
+    <string name="sharing_history_encrypted">Cï thiaan</string>
+</resources>

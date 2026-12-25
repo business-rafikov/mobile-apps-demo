@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Kuany thoŋdu</string>
+    <string name="onboarding_continue">Tueŋ</string>
+    <string name="onboarding_adult_title">Yïn nɔŋ ruɔ̈ɔ̈n 18 ka wan?</string>
+    <string name="onboarding_adult_body">App kënë ee ke kɔc dït ëtök. Nyuɔɔth lɔn nɔŋ yïn ruɔ̈ɔ̈n 18 ka wan.</string>
+    <string name="onboarding_adult_yes">Ɣɛɛ, ɣɛn nɔŋ ruɔ̈ɔ̈n 18</string>
+    <string name="onboarding_adult_no">Ëyi</string>
+    <string name="onboarding_not_adult_title">Kɔc dït ëtök</string>
+    <string name="onboarding_not_adult_body">Yïn abï nɔŋ ruɔ̈ɔ̈n 18 ka wan ba app kënë luɔi.</string>
+    <string name="onboarding_close_app">Thiaŋ app</string>
+    <string name="onboarding_terms_title">Löŋ ku käke thiäi</string>
+    <string name="onboarding_terms_body">Liɛp ku kuen athör ëbɛ̈n tɛ̈ thar. Na thäny Gam, yïn acï Löŋ ke luɔi gam ku nyuɔɔth lɔn cï yïn Löŋ de käke thiäi kueen.</string>
+    <string name="onboarding_terms_updated_title">Löŋ ke yam</string>
+    <string name="onboarding_terms_updated_body">Athör ke löŋ ke wook acï waar. Liɛp ku kuen athör ëbɛ̈n tɛ̈ thar, ku thäny Gam ba tueŋ ë luɔi de app.</string>
+    <string name="onboarding_terms_opened">Acï liep</string>
+    <string name="onboarding_terms_not_opened">Akën liep</string>
+    <string name="onboarding_terms_open_hint">Liɛp athör ëbɛ̈n bï Gam luui.</string>
+    <string name="onboarding_terms_accept">Gam</string>
+    <string name="onboarding_encryption_title">Käkku ku thiäi</string>
+    <string name="onboarding_encryption_body">Në jɔɔk, käkku aye muk ke cïn thiäi në kä-luɔi kënë. Na kɔɔr yïn thiäi, lɔ̈ŋ ë ke yï ken käŋ ye thiäi tääu: käŋ cï muk ke cïn thiäi tök acïï lëu bï nyaai apieth në tɛ̈ de muk në kä-luɔi ciɛɛn.</string>
+    <string name="onboarding_encryption_turn_on">Lɔ̈ŋ thiäi</string>
+    <string name="onboarding_encryption_not_now">Acie ëmɛn</string>
+    <string name="onboarding_region_title">Baai ku wëu</string>
+    <string name="onboarding_region_body">Baaidu ë yen nyuth të nyuothë akuënnhom, nïn ku nambaai ke telepun. Wëu aa lui në wëu ëbɛ̈n në app yic.</string>
+    <string name="onboarding_region_country_label">Baai</string>
+    <string name="onboarding_region_currency_choose">Kuany wëu</string>
+</resources>

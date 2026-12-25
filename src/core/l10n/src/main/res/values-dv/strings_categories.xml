@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">އަދި އެއްވެސް ބައެއް ނެތް</string>
+    <string name="categories_empty_body">ތިޔަބޭފުޅާ އިތުރުކުރައްވާ ބައިތައް މިތާނގައި ފެންނާނެއެވެ. ކޮންމެ ބައަކަށް ކުދިބައިތައް ލިބިދާނެއެވެ.</string>
+    <string name="categories_no_match">ހޯއްދެވި އެއްޗަކާ ގުޅޭ ބައެއް ނެތް.</string>
+    <string name="categories_new_title">އާ ބައެއް</string>
+    <string name="categories_name_label">ނަން</string>
+    <string name="categories_parent_label">މައިބައި</string>
+    <string name="categories_parent_none">ނެތް (އެންމެ މަތީ ފެންވަރު)</string>
+    <string name="categories_parent_locked">މި ބަޔަށް ކުދިބައިތައް ހުރުމުން، މިއީ އެންމެ މަތީ ފެންވަރުގައި ހުންނާނެ ބައެކެވެ.</string>
+    <string name="categories_unsaved_body">މި ބަޔަށް ގެނެވި ބަދަލުތައް އަދި ސޭވްނުކުރެވެއެވެ. މިހާރު ނުކުމެވަޑައިގަތުމުން އެ ބަދަލުތައް ގެއްލިދާނެއެވެ.</string>
+    <string name="categories_save_failed">ބައި ސޭވްނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="categories_missing">މި ބައި މިހާރު ނެތް.</string>
+    <string name="categories_delete_title">މި ބައި ފުހެލަންތަ؟</string>
+    <string name="categories_delete_body">މީގެ ކުދިބައިތައްވެސް ފުހެލެވޭނެއެވެ. ރެކޯޑުތައް ބާކީ ހުންނާނެ؛ އެތަކެއްޗަށް ނުލިބޭނީ މި ބައިތައް އެކަންޏެވެ. މި ކަން އަނބުރާ ނުހެދޭނެއެވެ.</string>
+    <string name="categories_delete_subcategories">ކުދިބައި: %1$d</string>
+    <string name="categories_delete_items">ގުޅިފައިވާ ރެކޯޑު: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">އެއްވެސް ބައެއް ނެތް</string>
+    <string name="categories_item_choose">ބައިތައް ޚިޔާރުކުރޭ</string>
+</resources>

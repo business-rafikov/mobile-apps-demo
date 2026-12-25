@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Trademark attribution requested by the owner of the QR trademark, shown on Settings → About → Open-source licenses. The only text in the app where "QR Code" may appear (claude/main/architecture.md). Keep "QR Code" and "DENSO WAVE INCORPORATED" exactly as written, in Latin script. Max 120 characters. -->
+    <string name="about_trademark_qr">QR Code is a registered trademark of DENSO WAVE INCORPORATED.</string>
+    <!-- Title of the Terms of Use (End-User Licence Agreement), in onboarding and on Settings → About. Max 40 characters. -->
+    <string name="about_legal_terms">Terms of Use</string>
+    <!-- Title of the Privacy Policy, in onboarding and on Settings → About. Max 40 characters. -->
+    <string name="about_legal_privacy">Privacy Policy</string>
+    <!-- Title of the domain-specific addendum to the legal documents, in onboarding and on Settings → About. Max 40 characters. -->
+    <string name="about_legal_addendum">Additional terms</string>
+    <!-- Section of the settings page: legal documents, contacts, licenses, diagnostics and version. Max 40 characters. -->
+    <string name="about_title">About</string>
+    <!-- Entry of Settings → About and title of the page with the contacts of the app's developer. Max 40 characters. -->
+    <string name="about_contacts">Developer contacts</string>
+    <!-- Subject of the email to the developer. %1$s = name of the app. Max 60 characters. -->
+    <string name="about_contacts_subject">Question about %1$s</string>
+    <!-- Hint below the developer's contacts (WhatsApp, Telegram, email). Max 250 characters. -->
+    <string name="about_contacts_hint">Messages are sent through the app you choose, and its privacy policy applies. Do not send personal data about other people.</string>
+    <!-- Short message when no installed app can open a contact or a web link. Max 60 characters. -->
+    <string name="about_open_failed">No app can open this.</string>
+    <!-- Button in the message "No app can open this.": copies the contact or the web link. Max 20 characters. -->
+    <string name="about_copy">Copy</string>
+    <!-- Entry of Settings → About, followed by the version number. Max 40 characters. -->
+    <string name="about_version">App version</string>
+    <!-- Copyright line at the end of Settings → About. %1$s = year, %2$s = name of the company. TODO(legal-review). Max 100 characters. -->
+    <string name="about_copyright">© %1$s %2$s. All rights reserved.</string>
+    <!-- Entry of Settings → About and title of the page that lists the libraries and images in the app with their licenses. Max 50 characters. -->
+    <string name="about_licences">Open-source licenses</string>
+    <!-- Entry of Settings → About, title of its page: sends the technical error log to the developer. Max 40 characters. -->
+    <string name="about_diagnostics_send">Send diagnostics</string>
+    <!-- Entry of Settings → About, and title of its question: deletes the technical error log. Max 45 characters. -->
+    <string name="about_diagnostics_clear">Clear diagnostics log</string>
+    <!-- Above the preview of the technical error log. Max 80 characters. -->
+    <string name="about_diagnostics_preview">This is exactly what will be sent.</string>
+    <!-- Shown instead of the preview when the technical error log has no entries. Max 60 characters. -->
+    <string name="about_diagnostics_empty">The log is empty.</string>
+</resources>

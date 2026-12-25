@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Тақсим ба сифр</string>
+    <string name="calculation_error_overflow">Рақам хеле калон аст</string>
+    <string name="calculation_error_invalid_input">Маълумоти нодуруст</string>
+    <string name="calculation_verify_results">Пеш аз истифодаи расмӣ натиҷаҳоро санҷед.</string>
+</resources>

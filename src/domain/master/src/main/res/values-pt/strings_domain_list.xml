@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Mais recentes primeiro</string>
+    <string name="domain_list_sort_oldest">Mais antigos primeiro</string>
+    <string name="domain_list_sort_title">Título de A a Z</string>
+</resources>

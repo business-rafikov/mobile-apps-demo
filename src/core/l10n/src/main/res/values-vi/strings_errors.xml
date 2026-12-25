@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Bộ nhớ thiết bị đã đầy. Hãy giải phóng dung lượng và thử lại.</string>
+    <string name="errors_save_failed">Không lưu được. Hãy thử lại.</string>
+    <string name="errors_settings_unreadable">Không thể đọc cài đặt. Hãy thử lại.</string>
+    <string name="errors_settings_reset">Cài đặt đã bị hỏng và đã được đặt lại. Hãy kiểm tra cài đặt.</string>
+</resources>

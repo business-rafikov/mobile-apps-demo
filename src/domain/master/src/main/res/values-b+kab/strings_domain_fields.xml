@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Azwel</string>
+    <string name="domain_fields_description_label">Aglam</string>
+    <string name="domain_fields_rate_label">Afmiḍi</string>
+    <string name="domain_fields_enabled_label">Yermed</string>
+    <string name="domain_fields_phone_label">Tiliɣri</string>
+    <string name="domain_fields_photos_label">Tugniwin</string>
+    <string name="domain_fields_voice_notes_label">Tizmilin s taɣect</string>
+    <string name="domain_fields_reference_qr_label">QR n tewsit</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

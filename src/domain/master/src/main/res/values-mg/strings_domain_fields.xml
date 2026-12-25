@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Lohateny</string>
+    <string name="domain_fields_description_label">Famaritana</string>
+    <string name="domain_fields_rate_label">Taha</string>
+    <string name="domain_fields_enabled_label">Mandeha</string>
+    <string name="domain_fields_phone_label">Telefaona</string>
+    <string name="domain_fields_photos_label">Sary</string>
+    <string name="domain_fields_voice_notes_label">Naoty feo</string>
+    <string name="domain_fields_reference_qr_label">QR fanondroana</string>
+    <string name="domain_fields_barcode_label">Kaody tsipika</string>
+</resources>

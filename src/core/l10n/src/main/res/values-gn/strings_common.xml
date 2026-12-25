@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Jevy</string>
+    <string name="common_busy">Ojapohína…</string>
+    <string name="common_busy_still_working">Ojapohína gueteri. Ikatu ohasa sapy\'aite.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Heja</string>
+    <string name="common_search_label">Heka</string>
+    <string name="common_search_nothing_found">Ndojejuhúi mba\'eve</string>
+    <string name="common_action_retry">Eha\'ã jey</string>
+    <string name="common_action_home">Óga</string>
+    <string name="common_action_filter">Mbogua</string>
+    <string name="common_action_add_new">Moĩve pyahu</string>
+    <string name="common_action_delete">Embogue</string>
+    <string name="common_action_done">Oĩma</string>
+    <string name="common_action_export">Guenohẽ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ojejokohína…</string>
+    <string name="common_progress_cancel_title">Opytápa ko\'ág̃a?</string>
+    <string name="common_progress_cancel_body">Ojejapóva ko\'ág̃a peve ojeheja reíta.</string>
+    <string name="common_progress_cancel_confirm">Epyta</string>
+    <string name="common_progress_cancel_keep">Esegi</string>
+</resources>

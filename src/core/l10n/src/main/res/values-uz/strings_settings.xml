@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umumiy</string>
+    <string name="settings_section_data">Maʼlumotlar</string>
+    <string name="settings_language">Ilova tili</string>
+    <string name="settings_system_default">Tizim standarti</string>
+    <string name="settings_region">Mintaqa formati</string>
+    <string name="settings_theme">Mavzu</string>
+    <string name="settings_theme_light">Yorugʻ</string>
+    <string name="settings_theme_dark">Toʻq</string>
+    <string name="settings_currency_change">Kiritilgan summalarning raqamlari oʻzgarmaydi, faqat yangi valyutada koʻrsatiladi.</string>
+    <string name="settings_icon_style">Belgilar uslubi</string>
+    <string name="settings_icon_multicolored">Rang-barang</string>
+    <string name="settings_icon_black_white">Oq-qora</string>
+    <string name="settings_export_format">Standart format</string>
+    <string name="settings_export_delimiter">CSV ajratgichi</string>
+    <string name="settings_delimiter_region">Mintaqa boʻyicha</string>
+    <string name="settings_delimiter_comma">Vergul (,)</string>
+    <string name="settings_delimiter_semicolon">Nuqtali vergul (;)</string>
+    <string name="settings_delimiter_tab">Tabulyatsiya</string>
+    <string name="settings_export_language">Eksport tili</string>
+    <string name="settings_same_as_app">Ilovadagidek</string>
+    <string name="settings_export_region">Eksport mintaqa formati</string>
+    <string name="settings_export_machine">Kompyuterlar uchun (ISO)</string>
+    <string name="settings_export_value_keys">Qiymat kodlarini qoʻshish</string>
+    <string name="settings_export_recipient">Standart email qabul qiluvchi</string>
+    <string name="settings_export_subject">Email mavzusi</string>
+    <string name="settings_export_notice">Eksportdan oldin maxfiylik xabarini koʻrsatish</string>
+    <string name="settings_search_accents">Qidiruv urgʻu belgilarini hisobga olmaydi</string>
+</resources>

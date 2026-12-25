@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR chadavadan</string>
+    <string name="capture_qr_tips_body">QR mee photo nundi ee parikaranlone chadavabadutundi. Manchi phalitan kosan:\n• Oke QR photo teeyandi. Photolo aneka ververu QRlu unte, edee chadavabadadu.\n• Chuttoo unna leta anchuto sahaa QR mottan photolo unchandi.\n• QR spashtangaa, manchi veluturulo, maree chinnagaa kaakundaa, edurugaa teesinadigaa undelaa choodandi.\n• Merupulu, madatalu, vanpu uparitalaalanu nivaarinchandi.\nKonni QRlu chadavalemu: Paadainavi ledaa baagaa alankarinchinavi (pedda logolu, takkuva contrast), Micro QR, deerghachaturasra QR vanti chinna rakaalu, aneka anusandhaanita kodlugaa vibhajinchina QRlu, itara rakaala barcodelu.</string>
+    <string name="capture_barcode_tips_title">Barcode chadavadan</string>
+    <string name="capture_barcode_tips_body">Barcode mee photo nundi ee parikaranlone chadavabadutundi. Manchi phalitan kosan:\n• Oke barcode photo teeyandi. Photolo aneka ververu barcodelu unte, edee chadavabadadu.\n• Rendu chivarlaloni leta khaaleelato sahaa barcode mottan photolo unchandi.\n• Cameranu nitaarugaa, geetalu photo vedalpulo ekkuva bhaagaanni ninpenta daggaragaa pattukondi, avi spashtangaa undelaa choodandi.\n• Merupulu, vanpu uparitalaalanu nivaarinchandi.\nKonni barcodelu chadavalemu: Paadainavi, kattirinchinavi ledaa maree chinnavi, okadaanipai okati unna barcodelu, QR vanti 2D kodlu.</string>
+    <string name="capture_action_save">Save cheyandi</string>
+    <string name="capture_saved">Record sev ayindi</string>
+    <string name="capture_save_failed">Record sev kaaledu. Mallee prayatninchandi.</string>
+    <string name="capture_unsaved_title">Namodu chesinavi teesiveyaalaa?</string>
+    <string name="capture_unsaved_body">Ee record inkaa sev kaaledu. Ippudu bayataku velte, meeru namodu chesinavi potaayi.</string>
+    <string name="capture_unsaved_discard">Teesiveyandi</string>
+    <string name="capture_unsaved_keep">Marpulu konasaagu</string>
+    <string name="capture_draft_resume_text">%1$s naati save cheyani record okati mee daggara undi.</string>
+    <string name="capture_draft_resume_changes_text">%1$s naati save cheyani maarpulu mee daggara unnaayi.</string>
+    <string name="capture_draft_resume">Konasaaginchandi</string>
+    <string name="capture_draft_discard">Daanni teesiveyandi</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d lo %1$d photo</item>
+        <item quantity="other">%2$d lo %1$d photolu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kaneesan %d photo jodinchandi.</item>
+        <item quantity="other">Kaneesan %d photolu jodinchandi.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo teeyandi</string>
+    <string name="capture_photo_choose">Photolu enchukondi</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Munduku</string>
+    <string name="capture_attachment_later">Venakku</string>
+    <string name="capture_attachment_remove">Teesiveyandi</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d lo %1$d audio clip</item>
+        <item quantity="other">%2$d lo %1$d audio cliplu</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kaneesan %d audio clip jodinchandi.</item>
+        <item quantity="other">Kaneesan %d audio cliplu jodinchandi.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Okko clip garishtangaa %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ple cheyandi</string>
+    <string name="capture_audio_stop_playback">Aapandi</string>
+    <string name="capture_audio_record">Record cheyandi</string>
+    <string name="capture_audio_choose">Audio filelu enchukondi</string>
+    <string name="capture_audio_recording">Record avutondi %1$s</string>
+    <string name="capture_audio_stop_recording">Aapandi</string>
+    <string name="capture_media_processing">Praases avutondi…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio cliplu record cheyadaaniki ee appku microphone avasaran. Meeru clip record chestunnappude idi record chestundi, cliplanu ee parikaranlone unchutundi.</string>
+    <string name="capture_microphone_continue">Konasaaginchandi</string>
+    <string name="capture_microphone_off">Ee appku microphone anumati offlo undi, kaabatti idi record cheyaledu. Meeru daanni app settinglalo aan cheyavachchu, ledaa badulugaa audio filelu jodinchavachchu.</string>
+    <string name="capture_microphone_settings">Settinglu teravandi</string>
+    <string name="capture_scan_take_picture">Photo teeyandi</string>
+    <string name="capture_scan_choose_picture">Photo enchukondi</string>
+    <string name="capture_scan_not_found">Photolo e kod kanipinchaledu. Soochanalu choosi mallee prayatninchandi.</string>
+    <string name="capture_scan_several">Photolo aneka kodlu unnaayi. Oke kod photo teeyandi.</string>
+    <string name="capture_scan_unreadable">Ee photonu chadavalemu.</string>
+    <string name="capture_photo_limit">Recordlo ippatike garishta sankhyalo photolu unnaayi.</string>
+    <string name="capture_photo_unreadable">Ee photonu upayoginchalemu.</string>
+    <string name="capture_audio_limit">Recordlo ippatike garishta sankhyalo audio cliplu unnaayi.</string>
+    <string name="capture_audio_too_long">Ee audio clip chaalaa podavugaa undi.</string>
+    <string name="capture_audio_unreadable">Ee audio filenu upayoginchalemu.</string>
+    <string name="capture_audio_recording_failed">Recording praaranbhan kaaledu. Mallee prayatninchandi.</string>
+    <string name="capture_audio_playback_failed">Ee audio clipnu ple cheyalemu.</string>
+</resources>

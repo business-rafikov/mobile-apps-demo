@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Baya</string>
+    <string name="common_busy">Ana aiki…</string>
+    <string name="common_busy_still_working">Har yanzu ana aiki. Wannan zai iya ɗaukar ɗan lokaci.</string>
+    <string name="common_action_ok">To</string>
+    <string name="common_action_cancel">Soke</string>
+    <string name="common_search_label">Nema</string>
+    <string name="common_search_nothing_found">Ba a sami komai ba</string>
+    <string name="common_action_retry">Sake gwadawa</string>
+    <string name="common_action_home">Gida</string>
+    <string name="common_action_filter">Tace</string>
+    <string name="common_action_add_new">Ƙara sabo</string>
+    <string name="common_action_delete">Goge</string>
+    <string name="common_action_done">An gama</string>
+    <string name="common_action_export">Fitar da bayanai</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ana sokewa…</string>
+    <string name="common_progress_cancel_title">A dakata yanzu?</string>
+    <string name="common_progress_cancel_body">Za a watsar da abin da aka yi zuwa yanzu.</string>
+    <string name="common_progress_cancel_confirm">Tsaya</string>
+    <string name="common_progress_cancel_keep">Ci gaba</string>
+</resources>

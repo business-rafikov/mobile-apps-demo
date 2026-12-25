@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">பூஜ்ஜியத்தால் வகுத்தல்</string>
+    <string name="calculation_error_overflow">எண் மிகப் பெரியது</string>
+    <string name="calculation_error_invalid_input">தவறான உள்ளீடு</string>
+    <string name="calculation_verify_results">அதிகாரப்பூர்வ பயன்பாட்டிற்கு முன் முடிவுகளைச் சரிபார்க்கவும்.</string>
+</resources>

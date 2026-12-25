@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR caw</string>
+    <string name="capture_qr_tips_body">QR ga caw jinay wo ra ka fun ni biyo ra. Hala nda ni ga baa ka du hari boryo:\n• Bii QR folloŋ hinne zaa. Nda bii ga QR boobo kaŋ ga fay sinda, i si hal afo caw.\n• Daŋ QR kul bii ra, nda a kaanaa kaŋ ga kaari kaŋ n\'a windi.\n• Guna kaŋ QR ga bangay taray, kaari ga to a gaa, a mana kayna gumo, i n\'a zaa a jine haray.\n• Gaay ka kaŋ kaari kaŋ ga ye, kumbulyan da nangu kaŋ yaŋ ga kooli.\nQR fooyaŋ si caw: wo kaŋ yaŋ hasara wala i n\'i taalam gumo (logo beeri, kulerey si fay gumo), dumi kaynayaŋ sanda Micro QR da QR kaŋ ga kuu, QR kaŋ i fay ka te jere boobo kaŋ ga margu, da barcode dumi fooyaŋ.</string>
+    <string name="capture_barcode_tips_title">Barcode caw</string>
+    <string name="capture_barcode_tips_body">Barcode ga caw jinay wo ra ka fun ni biyo ra. Hala nda ni ga baa ka du hari boryo:\n• Bii barcode folloŋ hinne zaa. Nda bii ga barcode boobo kaŋ ga fay sinda, i si hal afo caw.\n• Daŋ barcode kul bii ra, nda kaari nangey a me hinka kul gaa.\n• Kamera gaay a ma sanda ka maan a gaa kaŋ zuuraayey ma bii hayyan baa kubu, i ma bangay taray mo.\n• Gaay ka kaŋ kaari kaŋ ga ye da nangu kaŋ yaŋ ga kooli.\nBarcode fooyaŋ si caw: wo kaŋ yaŋ hasara, i n\'i dumbu wala i kayna gumo, barcode kaŋ i dake care boŋ, da 2D code sanda QR.</string>
+    <string name="capture_action_save">Gaabu</string>
+    <string name="capture_saved">I na hantumo gaabu</string>
+    <string name="capture_save_failed">Hantumo mana hin ka gaabu. Ceeci koyne.</string>
+    <string name="capture_unsaved_title">Ni ga hay kaŋ ni daŋ furu?</string>
+    <string name="capture_unsaved_body">Hantum wo mana gaabu jina. Nda ni fatta sohõ, hay kaŋ ni daŋ ga daray.</string>
+    <string name="capture_unsaved_discard">Furu</string>
+    <string name="capture_unsaved_keep">Soobay barmayyan</string>
+    <string name="capture_draft_resume_text">Hantum fo kaŋ mana gaabu go ni gaa za %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Barmay kaŋ mana gaabu go ni gaa za %1$s.</string>
+    <string name="capture_draft_resume">Soobay</string>
+    <string name="capture_draft_discard">A furu</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Bii %1$d %2$d ra</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tonton bii %d jaŋ-ka-cindi.</item>
+    </plurals>
+    <string name="capture_photo_take">Bii zaa</string>
+    <string name="capture_photo_choose">Biyey suuban</string>
+    <string name="capture_photo_description">Bii %1$d</string>
+    <string name="capture_attachment_earlier">Jine</string>
+    <string name="capture_attachment_later">Banda</string>
+    <string name="capture_attachment_remove">Kaa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Jinde %1$d %2$d ra</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tonton jinde %d jaŋ-ka-cindi.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hala %1$s jinde kul se</string>
+    <string name="capture_audio_clip">Jinde %1$d, %2$s</string>
+    <string name="capture_audio_play">Hangan</string>
+    <string name="capture_audio_stop_playback">Kay</string>
+    <string name="capture_audio_record">Jinde zaa</string>
+    <string name="capture_audio_choose">Jinde fisiyey suuban</string>
+    <string name="capture_audio_recording">A go ga zaa %1$s</string>
+    <string name="capture_audio_stop_recording">Kay</string>
+    <string name="capture_media_processing">A go ga goy…</string>
+    <string name="capture_microphone_title">Mikro</string>
+    <string name="capture_microphone_explanation">Hala nda a ga jinde zaa, aplikasiyoŋ wo ga mikro baa. A ga zaa hinne waati kaŋ ni go ga jinde zaa, a ga jindey gaabu jinay wo ra.</string>
+    <string name="capture_microphone_continue">Soobay</string>
+    <string name="capture_microphone_off">I na mikro daabu aplikasiyoŋ wo se, woodin se a si hin ka zaa. Ni ga hin k\'a fiti aplikasiyoŋ parameterey ra, wala ni ma jinde fisiyey tonton.</string>
+    <string name="capture_microphone_settings">Parameterey fiti</string>
+    <string name="capture_scan_take_picture">Bii zaa</string>
+    <string name="capture_scan_choose_picture">Bii suuban</string>
+    <string name="capture_scan_not_found">I mana code kulu gar bii ra. Saawarey guna ka ceeci koyne.</string>
+    <string name="capture_scan_several">Code boobo go bii ra. Code folloŋ hinne bii zaa.</string>
+    <string name="capture_scan_unreadable">Bii wo si hin ka caw.</string>
+    <string name="capture_photo_limit">Hantumo gonda biyey kul kaŋ i yadda.</string>
+    <string name="capture_photo_unreadable">Bii wo si hin ka goy.</string>
+    <string name="capture_audio_limit">Hantumo gonda jindey kul kaŋ i yadda.</string>
+    <string name="capture_audio_too_long">Jinde wo kuu gumo.</string>
+    <string name="capture_audio_unreadable">Jinde fisiye wo si hin ka goy.</string>
+    <string name="capture_audio_recording_failed">Jinde zaayan mana hin ka sintin. Ceeci koyne.</string>
+    <string name="capture_audio_playback_failed">Jinde wo si hin ka hangan.</string>
+</resources>

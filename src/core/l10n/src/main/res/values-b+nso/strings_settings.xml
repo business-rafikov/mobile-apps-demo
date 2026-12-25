@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Kakaretšo</string>
+    <string name="settings_section_data">Datha</string>
+    <string name="settings_language">Polelo ya app</string>
+    <string name="settings_system_default">Ya sestemo</string>
+    <string name="settings_region">Sebopego sa selete</string>
+    <string name="settings_theme">Morero</string>
+    <string name="settings_theme_light">Seetša</string>
+    <string name="settings_theme_dark">Leswiswi</string>
+    <string name="settings_currency_change">Ditšhelete tšeo di šetšego di tsentšwe di dula e le dinomoro tše di swanago, di bontšhwa fela ka tšhelete ye mpsha.</string>
+    <string name="settings_icon_style">Mokgwa wa diaekhone</string>
+    <string name="settings_icon_multicolored">Mebala ye mentši</string>
+    <string name="settings_icon_black_white">Ntsho le bošweu</string>
+    <string name="settings_export_format">Sebopego sa tlwaelo</string>
+    <string name="settings_export_delimiter">Searodi sa CSV</string>
+    <string name="settings_delimiter_region">Go ya ka selete</string>
+    <string name="settings_delimiter_comma">Fegelwana (,)</string>
+    <string name="settings_delimiter_semicolon">Fegelwanakhutlo (;)</string>
+    <string name="settings_delimiter_tab">Thepe</string>
+    <string name="settings_export_language">Polelo ya go romela ntle</string>
+    <string name="settings_same_as_app">Go swana le app</string>
+    <string name="settings_export_region">Sebopego sa selete sa go romela ntle</string>
+    <string name="settings_export_machine">Bakeng sa dikhomphutha (ISO)</string>
+    <string name="settings_export_value_keys">Akaretša dikhoutu tša boleng</string>
+    <string name="settings_export_recipient">Moamogedi wa imeile wa tlwaelo</string>
+    <string name="settings_export_subject">Hlogo ya imeile</string>
+    <string name="settings_export_notice">Bontšha tsebišo ya sephiri pele ga go romela ntle</string>
+    <string name="settings_search_accents">Nyakišišo e hlokomologa maswao a segalo</string>
+</resources>

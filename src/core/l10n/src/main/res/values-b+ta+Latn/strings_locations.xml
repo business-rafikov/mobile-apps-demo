@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Innum idangal illai</string>
+    <string name="locations_no_match">Ungal vadigattikku porundhum idangal illai.</string>
+    <string name="locations_new_title">Pudhiya idam</string>
+    <string name="locations_coordinates_label">Aayangal</string>
+    <string name="locations_coordinates_get">Aayangalai peru</string>
+    <string name="locations_latitude">Atcharegai</string>
+    <string name="locations_longitude">Theerkaregai</string>
+    <string name="locations_accuracy">Thulliyam</string>
+    <string name="locations_accuracy_meters">Thulliyam (m)</string>
+    <string name="locations_measured">Alandha neram</string>
+    <string name="locations_coordinates_explanation">Seyali indha saadhanathin idathai 30 vinaadigal varai padithu miga thulliyamaana mudivai vaithukkollum.</string>
+    <string name="locations_precise">Thulliyamaana</string>
+    <string name="locations_approximate">Thorayamaana</string>
+    <string name="locations_failed">Idathai kandariya mudiyavillai.</string>
+    <string name="locations_off">Indha saadhanathil idam anaikkappattulladhu.</string>
+    <string name="locations_permission_off">Seyali indha saadhanathin idathai payanpadutha mudiyaadhu. Neengal amaippugalil anumadhikkalaam.</string>
+    <string name="locations_item_choose">Idangalai thervusei</string>
+</resources>

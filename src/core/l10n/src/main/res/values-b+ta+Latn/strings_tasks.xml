@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Innum panigal illai</string>
+    <string name="tasks_empty_body">Neengal serkkum panigal inge thondrum.</string>
+    <string name="tasks_no_match">Ungal vadigattikku porundhum panigal illai.</string>
+    <string name="tasks_new_title">Pudhiya pani</string>
+    <string name="tasks_show_done">Mudindha panigalai kaattu</string>
+    <string name="tasks_description_label">Vilakkam</string>
+    <string name="tasks_details_label">Vivarangal</string>
+    <string name="tasks_severity_label">Theeviram</string>
+    <string name="tasks_severity_standard">Saadhaaranam</string>
+    <string name="tasks_severity_important">Mukkiyam</string>
+    <string name="tasks_severity_critical">Miga mukkiyam</string>
+    <string name="tasks_type_task">Pani</string>
+    <string name="tasks_type_issue">Sikkal</string>
+    <string name="tasks_deadline_label">Kaalakkedu</string>
+    <string name="tasks_cost_label">Selavu</string>
+    <string name="tasks_done_label">Mudindhadhu</string>
+    <string name="tasks_assignee_label">Poruppaalar</string>
+    <string name="tasks_assignee_choose">Poruppaalarai thervusei</string>
+    <string name="tasks_item_choose">Panigalai thervusei</string>
+</resources>

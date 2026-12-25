@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">La mémoire de l\'appareil est pleine. Libérez de l\'espace et réessayez.</string>
+    <string name="errors_save_failed">L\'enregistrement a échoué. Réessayez.</string>
+    <string name="errors_settings_unreadable">Les paramètres ne peuvent pas être lus. Réessayez.</string>
+    <string name="errors_settings_reset">Les paramètres étaient endommagés et ont été réinitialisés. Vérifiez-les.</string>
+</resources>

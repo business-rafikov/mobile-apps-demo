@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">기기 저장공간이 가득 찼습니다. 공간을 확보한 후 다시 시도하세요.</string>
+    <string name="errors_save_failed">저장하지 못했습니다. 다시 시도하세요.</string>
+    <string name="errors_settings_unreadable">설정을 읽을 수 없습니다. 다시 시도하세요.</string>
+    <string name="errors_settings_reset">설정이 손상되어 초기화되었습니다. 설정을 확인하세요.</string>
+</resources>

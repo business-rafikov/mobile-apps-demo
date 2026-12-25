@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code는 DENSO WAVE INCORPORATED의 등록 상표입니다.</string>
+    <string name="about_legal_terms">이용약관</string>
+    <string name="about_legal_privacy">개인정보처리방침</string>
+    <string name="about_legal_addendum">추가 약관</string>
+    <string name="about_title">앱 정보</string>
+    <string name="about_contacts">개발자 연락처</string>
+    <string name="about_contacts_subject">%1$s 관련 문의</string>
+    <string name="about_contacts_hint">메시지는 선택한 앱으로 전송되며 해당 앱의 개인정보처리방침이 적용됩니다. 다른 사람의 개인정보를 보내지 마세요.</string>
+    <string name="about_open_failed">이 항목을 열 수 있는 앱이 없습니다.</string>
+    <string name="about_copy">복사</string>
+    <string name="about_version">앱 버전</string>
+    <string name="about_copyright">© %1$s %2$s. 모든 권리 보유.</string>
+    <string name="about_licences">오픈소스 라이선스</string>
+    <string name="about_diagnostics_send">진단 정보 보내기</string>
+    <string name="about_diagnostics_clear">진단 로그 지우기</string>
+    <string name="about_diagnostics_preview">정확히 이 내용이 전송됩니다.</string>
+    <string name="about_diagnostics_empty">로그가 비어 있습니다.</string>
+</resources>

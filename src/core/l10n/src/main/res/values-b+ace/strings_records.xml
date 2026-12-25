@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Goh lom na catatan</string>
+    <string name="records_empty_body_add">Catatan nyang neutamah akan teuleumah sinoe.</string>
+    <string name="records_load_failed">Catatan h\'an jeuet geumuat.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Peu mantong</string>
+    <string name="records_no_match">Hana catatan nyang cocok ngon peumitaan atawa filter droeneuh.</string>
+    <string name="records_clear_search_and_filters">Sampôh peumitaan ngon filter</string>
+    <string name="records_delete_title">Sampôh catatan nyoe?</string>
+    <string name="records_delete_body">Foto, klip audio, hubongan ngon neuubah nyang goh lom geusimpan jih pih geusampôh. Nyoe h\'an jeuet geubatai.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip audio: %1$d</string>
+    <string name="records_delete_many_title">Sampôh catatan nyang ka geupilèh?</string>
+    <string name="records_delete_many_body">Foto, klip audio, hubongan ngon neuubah nyang goh lom geusimpan jih pih geusampôh. Nyoe h\'an jeuet geubatai.</string>
+    <string name="records_selected_count">Geupilèh: %1$d</string>
+    <string name="records_select_all">Pilèh mandum</string>
+    <string name="records_delete_failed">Geusampôh h\'an jeuet. Cuba lom.</string>
+    <string name="records_missing">Catatan nyoe ka hana lé.</string>
+    <string name="records_item_none">Hana catatan</string>
+    <string name="records_item_choose">Pilèh catatan</string>
+    <string name="records_filter_more">Filter laén</string>
+    <string name="records_filter_form_body">Peuleumah catatan nyang paih ngon paléng kureueng saboh piléhan lam tiep kawan nyang droeneuh ngui. Kategori rôh ngon aneuk kategori.</string>
+    <string name="records_filter_task_types">Jeunèh tugaih</string>
+    <string name="records_filter_apply">Peuleumah catatan</string>
+</resources>

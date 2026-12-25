@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">तुमची भाषा निवडा</string>
+    <string name="onboarding_continue">सुरू ठेवा</string>
+    <string name="onboarding_adult_title">तुमचे वय 18 किंवा जास्त आहे का?</string>
+    <string name="onboarding_adult_body">हे ॲप फक्त प्रौढांसाठी आहे. कृपया तुमचे वय 18 वर्षे किंवा त्याहून जास्त असल्याची पुष्टी करा.</string>
+    <string name="onboarding_adult_yes">हो, माझे वय 18+ आहे</string>
+    <string name="onboarding_adult_no">नाही</string>
+    <string name="onboarding_not_adult_title">फक्त प्रौढांसाठी</string>
+    <string name="onboarding_not_adult_body">हे ॲप वापरण्यासाठी तुमचे वय 18 वर्षे किंवा त्याहून जास्त असणे आवश्यक आहे.</string>
+    <string name="onboarding_close_app">ॲप बंद करा</string>
+    <string name="onboarding_terms_title">अटी आणि गोपनीयता</string>
+    <string name="onboarding_terms_body">कृपया खालील प्रत्येक दस्तऐवज उघडून वाचा. स्वीकारा वर टॅप करून तुम्ही वापराच्या अटींना सहमती देता आणि गोपनीयता धोरण वाचल्याची पुष्टी करता.</string>
+    <string name="onboarding_terms_updated_title">अपडेट केलेल्या अटी</string>
+    <string name="onboarding_terms_updated_body">आमचे कायदेशीर दस्तऐवज बदलले आहेत. कृपया खालील प्रत्येक दस्तऐवज उघडून वाचा, नंतर ॲप वापरणे सुरू ठेवण्यासाठी स्वीकारा वर टॅप करा.</string>
+    <string name="onboarding_terms_opened">उघडले</string>
+    <string name="onboarding_terms_not_opened">अजून उघडले नाही</string>
+    <string name="onboarding_terms_open_hint">स्वीकारा सुरू करण्यासाठी प्रत्येक दस्तऐवज उघडा.</string>
+    <string name="onboarding_terms_accept">स्वीकारा</string>
+    <string name="onboarding_encryption_title">तुमचा डेटा आणि एन्क्रिप्शन</string>
+    <string name="onboarding_encryption_body">डीफॉल्टनुसार तुमचा डेटा या डिव्हाइसवर एन्क्रिप्शनशिवाय ठेवला जातो. तुम्हाला एन्क्रिप्शन हवे असल्यास संवेदनशील डेटा टाकण्यापूर्वी ते सुरू करा: एकदा एन्क्रिप्शनशिवाय ठेवलेला डेटा नंतर डिव्हाइसच्या स्टोरेजमधून विश्वासार्हपणे पुसता येत नाही.</string>
+    <string name="onboarding_encryption_turn_on">एन्क्रिप्शन सुरू करा</string>
+    <string name="onboarding_encryption_not_now">आता नको</string>
+    <string name="onboarding_region_title">देश आणि चलन</string>
+    <string name="onboarding_region_body">संख्या, तारखा आणि फोन नंबर कसे दिसतील हे तुमचा देश ठरवतो. ॲपमधील सर्व रकमांसाठी हे चलन वापरले जाते.</string>
+    <string name="onboarding_region_country_label">देश किंवा प्रदेश</string>
+    <string name="onboarding_region_currency_choose">चलन निवडा</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">აირჩიეთ თქვენი ენა</string>
+    <string name="onboarding_continue">გაგრძელება</string>
+    <string name="onboarding_adult_title">ხართ 18 წლის ან უფროსი?</string>
+    <string name="onboarding_adult_body">ეს აპი მხოლოდ სრულწლოვანთათვისაა. გთხოვთ, დაადასტუროთ, რომ ხართ 18 წლის ან უფროსი.</string>
+    <string name="onboarding_adult_yes">დიახ, 18 წლის ან უფროსი ვარ</string>
+    <string name="onboarding_adult_no">არა</string>
+    <string name="onboarding_not_adult_title">მხოლოდ სრულწლოვანთათვის</string>
+    <string name="onboarding_not_adult_body">ამ აპის გამოსაყენებლად უნდა იყოთ 18 წლის ან უფროსი.</string>
+    <string name="onboarding_close_app">აპის დახურვა</string>
+    <string name="onboarding_terms_title">პირობები და კონფიდენციალურობა</string>
+    <string name="onboarding_terms_body">გთხოვთ, გახსნათ და წაიკითხოთ ქვემოთ მოცემული თითოეული დოკუმენტი. „მიღებაზე“ შეხებით ეთანხმებით გამოყენების პირობებს და ადასტურებთ, რომ წაიკითხეთ კონფიდენციალურობის პოლიტიკა.</string>
+    <string name="onboarding_terms_updated_title">განახლებული პირობები</string>
+    <string name="onboarding_terms_updated_body">ჩვენი სამართლებრივი დოკუმენტები შეიცვალა. გთხოვთ, გახსნათ და წაიკითხოთ ქვემოთ მოცემული თითოეული დოკუმენტი, შემდეგ შეეხოთ „მიღებას“ აპის გამოყენების გასაგრძელებლად.</string>
+    <string name="onboarding_terms_opened">გახსნილია</string>
+    <string name="onboarding_terms_not_opened">ჯერ არ გახსნილა</string>
+    <string name="onboarding_terms_open_hint">გახსენით თითოეული დოკუმენტი, რომ „მიღება“ ჩაირთოს.</string>
+    <string name="onboarding_terms_accept">მიღება</string>
+    <string name="onboarding_encryption_title">თქვენი მონაცემები და დაშიფვრა</string>
+    <string name="onboarding_encryption_body">ნაგულისხმევად, თქვენი მონაცემები ამ მოწყობილობაზე დაუშიფრავად ინახება. თუ დაშიფვრა გსურთ, ჩართეთ ის სენსიტიური მონაცემების შეყვანამდე: ერთხელ დაუშიფრავად შენახული მონაცემების საიმედოდ წაშლა მოწყობილობის მეხსიერებიდან მოგვიანებით შეუძლებელია.</string>
+    <string name="onboarding_encryption_turn_on">დაშიფვრის ჩართვა</string>
+    <string name="onboarding_encryption_not_now">ახლა არა</string>
+    <string name="onboarding_region_title">ქვეყანა და ვალუტა</string>
+    <string name="onboarding_region_body">თქვენი ქვეყანა განსაზღვრავს, როგორ გამოჩნდება რიცხვები, თარიღები და ტელეფონის ნომრები. ვალუტა გამოიყენება აპის ყველა თანხისთვის.</string>
+    <string name="onboarding_region_country_label">ქვეყანა ან რეგიონი</string>
+    <string name="onboarding_region_currency_choose">ვალუტის არჩევა</string>
+</resources>

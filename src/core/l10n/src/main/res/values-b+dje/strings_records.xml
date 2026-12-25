@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Hantum kulu sinda jina</string>
+    <string name="records_empty_body_add">Hantum kaŋ ni ga tonton ga bangay neya.</string>
+    <string name="records_load_failed">Hantumey mana hin ka kande.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kayandiyan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kulu</string>
+    <string name="records_no_match">Hantum kulu si ni ceeciyaŋ wala ni filtrey hima.</string>
+    <string name="records_clear_search_and_filters">Ceeciyaŋ da filtrey tuusu</string>
+    <string name="records_delete_title">Hantum woo ma tuusu?</string>
+    <string name="records_delete_body">A biiyey, a jindey, a cetey nda a barmay kaŋ mana gaabu ga tuusu mo. Woo si hin ka ye banda.</string>
+    <string name="records_delete_photos">Biiyey: %1$d</string>
+    <string name="records_delete_clips">Jindey: %1$d</string>
+    <string name="records_delete_many_title">Hantum suubanantey ma tuusu?</string>
+    <string name="records_delete_many_body">I biiyey, i jindey, i cetey nda i barmay kaŋ mana gaabu ga tuusu mo. Woo si hin ka ye banda.</string>
+    <string name="records_selected_count">Suubanante: %1$d</string>
+    <string name="records_select_all">Kul suuban</string>
+    <string name="records_delete_failed">Tuusuyan mana hin. Ceeci koyne.</string>
+    <string name="records_missing">Hantum woo si no koyne.</string>
+    <string name="records_item_none">Hantum kulu si no</string>
+    <string name="records_item_choose">Hantumey suuban</string>
+    <string name="records_filter_more">Ceeciyaŋ fooyaŋ</string>
+    <string name="records_filter_form_body">A ga hantumey cabe kaŋ ga saba nda suubanyaŋ fo kuru kulu ra kaŋ ni ga goy nd\'a. Dumi fo ga nga dumi kayney mo guna.</string>
+    <string name="records_filter_task_types">Goy dumey</string>
+    <string name="records_filter_apply">Hantumey cabe</string>
+</resources>

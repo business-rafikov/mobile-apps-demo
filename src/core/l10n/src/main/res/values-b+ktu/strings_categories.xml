@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Mitindu mosi ve ntete</string>
+    <string name="categories_empty_body">Mitindu yina nge ta yika ta monika awa. Konso mutindu lenda vanda ti bamitindu ya fioti.</string>
+    <string name="categories_no_match">Mutindu mosi ve ke wakana ti yina nge ke sosa.</string>
+    <string name="categories_new_title">Mutindu ya mpa</string>
+    <string name="categories_name_label">Zina</string>
+    <string name="categories_parent_label">Mutindu ya nene</string>
+    <string name="categories_parent_none">Ata mosi ve (na zulu)</string>
+    <string name="categories_parent_locked">Mutindu yai kele ti bamitindu ya fioti, yo yina yo ke bikala na zulu.</string>
+    <string name="categories_unsaved_body">Bansoba na nge na mutindu yai bumbamaka ntete ve. Kana nge basika ntangu yai, yo ta vila.</string>
+    <string name="categories_save_failed">Mutindu kubumbamaka ve. Meka diaka.</string>
+    <string name="categories_missing">Mutindu yai kele diaka ve.</string>
+    <string name="categories_delete_title">Kombola mutindu yai?</string>
+    <string name="categories_delete_body">Bamitindu na yo ya fioti ta kombolama mpi. Bansoniki ta bikala; yo ta vidisa kaka bamitindu yai. Yai lenda vutuka ve.</string>
+    <string name="categories_delete_subcategories">Bamitindu ya fioti: %1$d</string>
+    <string name="categories_delete_items">Bansoniki ya kuwakana: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Mitindu mosi ve</string>
+    <string name="categories_item_choose">Sobola bamitindu</string>
+</resources>

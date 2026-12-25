@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ଆପଣଙ୍କ ଭାଷା ବାଛନ୍ତୁ</string>
+    <string name="onboarding_continue">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="onboarding_adult_title">ଆପଣଙ୍କ ବୟସ 18 କିମ୍ବା ଅଧିକ କି?</string>
+    <string name="onboarding_adult_body">ଏହି ଆପ୍ କେବଳ ବୟସ୍କଙ୍କ ପାଇଁ। ଦୟାକରି ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ଆପଣଙ୍କ ବୟସ 18 ବର୍ଷ କିମ୍ବା ଅଧିକ।</string>
+    <string name="onboarding_adult_yes">ହଁ, ମୋ ବୟସ 18+</string>
+    <string name="onboarding_adult_no">ନା</string>
+    <string name="onboarding_not_adult_title">କେବଳ ବୟସ୍କଙ୍କ ପାଇଁ</string>
+    <string name="onboarding_not_adult_body">ଏହି ଆପ୍ ବ୍ୟବହାର କରିବାକୁ ଆପଣଙ୍କ ବୟସ 18 କିମ୍ବା ଅଧିକ ହେବା ଆବଶ୍ୟକ।</string>
+    <string name="onboarding_close_app">ଆପ୍ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="onboarding_terms_title">ସର୍ତ୍ତାବଳୀ ଓ ଗୋପନୀୟତା</string>
+    <string name="onboarding_terms_body">ଦୟାକରି ତଳେ ଥିବା ପ୍ରତ୍ୟେକ ଦଲିଲ ଖୋଲି ପଢ଼ନ୍ତୁ। ଗ୍ରହଣ କରନ୍ତୁ ଟାପ୍ କରି ଆପଣ ବ୍ୟବହାର ସର୍ତ୍ତାବଳୀରେ ସହମତ ହୁଅନ୍ତି ଏବଂ ଗୋପନୀୟତା ନୀତି ପଢ଼ିଥିବା ନିଶ୍ଚିତ କରନ୍ତି।</string>
+    <string name="onboarding_terms_updated_title">ଅଦ୍ୟତନ ସର୍ତ୍ତାବଳୀ</string>
+    <string name="onboarding_terms_updated_body">ଆମର ଆଇନଗତ ଦଲିଲ ବଦଳିଛି। ଦୟାକରି ତଳେ ଥିବା ପ୍ରତ୍ୟେକ ଦଲିଲ ଖୋଲି ପଢ଼ନ୍ତୁ, ତା\'ପରେ ଆପ୍ ବ୍ୟବହାର ଜାରି ରଖିବାକୁ ଗ୍ରହଣ କରନ୍ତୁ ଟାପ୍ କରନ୍ତୁ।</string>
+    <string name="onboarding_terms_opened">ଖୋଲାଯାଇଛି</string>
+    <string name="onboarding_terms_not_opened">ଏପର୍ଯ୍ୟନ୍ତ ଖୋଲାଯାଇନାହିଁ</string>
+    <string name="onboarding_terms_open_hint">ଗ୍ରହଣ କରନ୍ତୁ ଚାଲୁ କରିବାକୁ ପ୍ରତ୍ୟେକ ଦଲିଲ ଖୋଲନ୍ତୁ।</string>
+    <string name="onboarding_terms_accept">ଗ୍ରହଣ କରନ୍ତୁ</string>
+    <string name="onboarding_encryption_title">ଆପଣଙ୍କ ଡାଟା ଓ ଏନକ୍ରିପସନ୍</string>
+    <string name="onboarding_encryption_body">ଡିଫଲ୍ଟ ଭାବେ ଆପଣଙ୍କ ଡାଟା ଏହି ଡିଭାଇସରେ ଏନକ୍ରିପସନ୍ ବିନା ରଖାଯାଏ। ଏନକ୍ରିପସନ୍ ଚାହିଁଲେ, ସମ୍ବେଦନଶୀଳ ଡାଟା ଦେବା ପୂର୍ବରୁ ଏହାକୁ ଚାଲୁ କରନ୍ତୁ: ଥରେ ଏନକ୍ରିପସନ୍ ବିନା ରଖାଯାଇଥିବା ଡାଟା ପରେ ଡିଭାଇସ୍ ଷ୍ଟୋରେଜରୁ ଭରସାଯୋଗ୍ୟ ଭାବେ ଲିଭାଯାଇପାରିବ ନାହିଁ।</string>
+    <string name="onboarding_encryption_turn_on">ଏନକ୍ରିପସନ୍ ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="onboarding_encryption_not_now">ଏବେ ନୁହେଁ</string>
+    <string name="onboarding_region_title">ଦେଶ ଓ ମୁଦ୍ରା</string>
+    <string name="onboarding_region_body">ସଂଖ୍ୟା, ତାରିଖ ଓ ଫୋନ୍ ନମ୍ବର କିପରି ଦେଖାଯିବ ତାହା ଆପଣଙ୍କ ଦେଶ ସ୍ଥିର କରେ। ମୁଦ୍ରା ଆପ୍‌ର ସମସ୍ତ ପରିମାଣ ପାଇଁ ବ୍ୟବହୃତ ହୁଏ।</string>
+    <string name="onboarding_region_country_label">ଦେଶ କିମ୍ବା ଅଞ୍ଚଳ</string>
+    <string name="onboarding_region_currency_choose">ମୁଦ୍ରା ବାଛନ୍ତୁ</string>
+</resources>

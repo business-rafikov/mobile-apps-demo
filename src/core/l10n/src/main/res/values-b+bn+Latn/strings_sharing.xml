@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aaro…</string>
+    <string name="sharing_target_save">Devicee save karun</string>
+    <string name="sharing_subject">%1$s – data raptaani, %2$s</string>
+    <string name="sharing_body">Sanjukta file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Fileti baro (%1$s). Anek email parishebaa 20 MB-r beshi attachment ney naa.</string>
+    <string name="sharing_app_missing">Ei appti kholaa jaayni. Anya ekti bechhe nin.</string>
+    <string name="sharing_file_expired">Fileti aar nei. Aabaar tairi karun.</string>
+    <string name="sharing_saved">File save hayechhe</string>
+    <string name="sharing_save_failed">File save karaa jaayni. Aabaar cheshtaa karun.</string>
+    <string name="sharing_history_title">Export o share karaa file</string>
+    <string name="sharing_history_empty">Ekhano kono file nei</string>
+    <string name="sharing_history_note">File pounchhechhe kina taa ei taalikaay dekhaano hay naa.</string>
+    <string name="sharing_history_other_app">Anya app</string>
+    <string name="sharing_history_encrypted">Encrypt karaa</string>
+</resources>

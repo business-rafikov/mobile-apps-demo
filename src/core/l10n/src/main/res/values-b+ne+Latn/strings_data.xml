@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup banaaunuhos</string>
+    <string name="data_backup_content">Backupmaa tapaaeenkaa sabai record, photo ra audio clip hunchhan, tara setting hundain.</string>
+    <string name="data_operation_running">Arko kaam ajhai chalirahekochha. Tyo nasakiesamma parkhanuhos.</string>
+    <string name="data_restore">Backupbaat punarsthaapanaa</string>
+    <string name="data_restore_choose">Backup file chhaannuhos</string>
+    <string name="data_restore_wrong_password">Password galat chha</string>
+    <string name="data_restore_not_backup">Yo file bigrieko chha waa yo appko backup hoina.</string>
+    <string name="data_restore_newer">Yo backup appko nayaan sanskaranbaat baneko ho. Pahile app update garnuhos.</string>
+    <string name="data_restore_merge">Haalko datamaa thapnuhos</string>
+    <string name="data_restore_merge_text">Record duwaimaa bhae antim patak parivartan garieko sanskaran raakhinchha.</string>
+    <string name="data_restore_replace">Haalko data badalnuhos</string>
+    <string name="data_restore_replace_text">Appmaa ahile bhaeko sabai data pahile metaainchha.</string>
+    <string name="data_restore_done">Backup punarsthaapanaa bhayo.</string>
+    <string name="data_restore_links">Phonko samparkasanga aba najodiekaa samparkaharoo: %1$d</string>
+    <string name="data_retention_keep">Record raakhne awadhi</string>
+    <string name="data_retention_forever">Sadhain</string>
+    <string name="data_retention_custom">Aafnai dinko sankhyaa</string>
+    <string name="data_retention_interval">Myaad sakieka record metaaunuhos</string>
+    <string name="data_interval_daily">Dainik</string>
+    <string name="data_interval_weekly">Saaptaahik</string>
+    <string name="data_interval_biweekly">Harek 2 haptaa</string>
+    <string name="data_interval_monthly">Maasik (30 din)</string>
+    <string name="data_retention_tasks">Myaad sakieka kaam metaaunuhos</string>
+    <string name="data_retention_count">Ahile metaaine record: %1$s</string>
+    <string name="data_retention_count_tasks">Ahile metaaine kaam: %1$s</string>
+    <string name="data_retention_notice">Dherai deshmaa kar ra lekhaa kaanunle byawasaayak record dherai barsa raakhnu parchha bhanchhan. Tinko paalanaa garne jimmewaari tapaainko ho.</string>
+    <string name="data_reminder">Backup samjhauni</string>
+    <string name="data_reminder_off">Band</string>
+    <string name="data_reminder_text">Kehi samaydekhi backup banaaieko chhaina. Yo device haraaema waa bigriema tapaainko data pani haraaunechha.</string>
+    <string name="data_delete_all">Sabai data metaaunuhos</string>
+    <string name="data_delete_all_text">Yo appko sabai data ra setting yo devicebaata metaainechha. Tapaainle save garnubhaeka waa pathaaunubhaeka file rahanechhan.</string>
+    <string name="data_storage_alert">Storage lagbhag bhariyo: %1$s khaalee. Yahi gatimaa yo chhittai sakina sakchha. Thaaun khaalee garnuhos, vaa backup banaaer puraanaa record metaaunuhos vaa “%2$s” ghataaunuhos.</string>
+    <string name="data_storage_settings">Storage setting</string>
+    <string name="data_settings_open">Data setting</string>
+    <string name="data_storage_close">Banda garnuhos</string>
+    <string name="data_damaged">Yo appko data bigrieko chha. Kehi pani metaaieko chhaina.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Aapanank bhaashaa baachhantu</string>
+    <string name="onboarding_continue">Jaari rakhantu</string>
+    <string name="onboarding_adult_title">Aapanank bayas 18 kimbaa adhik ki?</string>
+    <string name="onboarding_adult_body">Ehi app kebal bayaskank paain. Dayaakari nishchit karantu ye aapanank bayas 18 barsh kimbaa adhik.</string>
+    <string name="onboarding_adult_yes">Han, mo bayas 18+</string>
+    <string name="onboarding_adult_no">Naa</string>
+    <string name="onboarding_not_adult_title">Kebal bayaskank paain</string>
+    <string name="onboarding_not_adult_body">Ehi app byabahaar karibaaku aapanank bayas 18 kimbaa adhik hebaa aabashyak.</string>
+    <string name="onboarding_close_app">App band karantu</string>
+    <string name="onboarding_terms_title">Sarttaabalee o gopaneeyataa</string>
+    <string name="onboarding_terms_body">Dayaakari tale thibaa pratyek dalil kholi parhantu. Grahan karantu taap kari aapan byabahaar sarttaabaleere sahamat huanti eban gopaneeyataa neeti parhithibaa nishchit karanti.</string>
+    <string name="onboarding_terms_updated_title">Adyatan sarttaabalee</string>
+    <string name="onboarding_terms_updated_body">Aamar aainagat dalil badalichhi. Dayaakari tale thibaa pratyek dalil kholi parhantu, taa\'pare app byabahaar jaari rakhibaaku grahan karantu taap karantu.</string>
+    <string name="onboarding_terms_opened">Kholaayaaichhi</string>
+    <string name="onboarding_terms_not_opened">Apparyyant kholaayaainaahin</string>
+    <string name="onboarding_terms_open_hint">Grahan karantu chaalu karibaaku pratyek dalil kholantu.</string>
+    <string name="onboarding_terms_accept">Grahan karantu</string>
+    <string name="onboarding_encryption_title">Aapanank dataa o encryption</string>
+    <string name="onboarding_encryption_body">Default bhaabe aapanank dataa ehi deviceare encryption binaa rakhaayaae. Encryption chaahinle, sambedanasheel dataa debaa poorbaru ehaaku chaalu karantu: Thare encryption binaa rakhaayaaithibaa dataa pare devices storageru bharasaayogy bhaabe libhaayaaipaarib naahin.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaalu karantu</string>
+    <string name="onboarding_encryption_not_now">Ebe nuhen</string>
+    <string name="onboarding_region_title">Desh o mudraa</string>
+    <string name="onboarding_region_body">Sankhyaa, taarikh o phone nambar kipari dekhaayiba taahaa aapananka desh sthir kare. Mudraa aap ra samast parimaana paain byabahaar hue.</string>
+    <string name="onboarding_region_country_label">Desh kimbaa anchal</string>
+    <string name="onboarding_region_currency_choose">Mudraa baachhantu</string>
+</resources>

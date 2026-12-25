@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ابھی کوئی ریکارڈ نہیں</string>
+    <string name="records_empty_body_add">آپ کے شامل کیے گئے ریکارڈز یہاں نظر آتے ہیں۔</string>
+    <string name="records_load_failed">ریکارڈز لوڈ نہیں ہو سکے۔</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتیب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">کوئی بھی</string>
+    <string name="records_no_match">آپ کی تلاش یا فلٹرز سے کوئی ریکارڈ مماثل نہیں۔</string>
+    <string name="records_clear_search_and_filters">تلاش اور فلٹرز ہٹائیں</string>
+    <string name="records_delete_title">کیا یہ ریکارڈ حذف کریں؟</string>
+    <string name="records_delete_body">اس کی تصاویر، آڈیو کلپس، روابط اور غیر محفوظ تبدیلیاں بھی حذف ہو جائیں گی۔ اسے واپس نہیں کیا جا سکتا۔</string>
+    <string name="records_delete_photos">تصاویر: %1$d</string>
+    <string name="records_delete_clips">آڈیو کلپس: %1$d</string>
+    <string name="records_delete_many_title">کیا منتخب ریکارڈ حذف کریں؟</string>
+    <string name="records_delete_many_body">ان کی تصاویر، آڈیو کلپس، روابط اور غیر محفوظ تبدیلیاں بھی حذف ہو جائیں گی۔ اسے واپس نہیں کیا جا سکتا۔</string>
+    <string name="records_selected_count">منتخب: %1$d</string>
+    <string name="records_select_all">سب منتخب کریں</string>
+    <string name="records_delete_failed">حذف نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="records_missing">یہ ریکارڈ اب موجود نہیں۔</string>
+    <string name="records_item_none">کوئی ریکارڈ نہیں</string>
+    <string name="records_item_choose">ریکارڈ منتخب کریں</string>
+    <string name="records_filter_more">مزید فلٹر</string>
+    <string name="records_filter_form_body">آپ کے استعمال کردہ ہر گروپ میں کم از کم ایک انتخاب سے مطابقت رکھنے والے ریکارڈ دکھاتا ہے۔ زمرے میں اس کے ذیلی زمرے بھی شامل ہیں۔</string>
+    <string name="records_filter_task_types">کام کی اقسام</string>
+    <string name="records_filter_apply">ریکارڈ دکھائیں</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Aapanaar bhaashaa bechhe nin</string>
+    <string name="onboarding_continue">Chaaliye yaan</string>
+    <string name="onboarding_adult_title">Aapanaar bayas ki 18 baa taar beshi?</string>
+    <string name="onboarding_adult_body">Ei app shudhu praaptabayaskader jany. Anugrah kare nishchit karun ye aapanaar bayas 18 bachhar baa taar beshi.</string>
+    <string name="onboarding_adult_yes">Hyaan, aamaar bayas 18+</string>
+    <string name="onboarding_adult_no">Naa</string>
+    <string name="onboarding_not_adult_title">Shudhu praaptabayaskader jany</string>
+    <string name="onboarding_not_adult_body">Ei app byabahaar karate aapanaar bayas 18 baa taar beshi hate habe.</string>
+    <string name="onboarding_close_app">App bandh karun</string>
+    <string name="onboarding_terms_title">Shartaabali o gopaneeyataa</string>
+    <string name="onboarding_terms_body">Anugrah kare nicher pratiti nathi khule parun. Grahan karun-e tyaap kare aapani byabahaarer shartaabalite sammati dichchhen eban nishchit karachhen ye aapani gopaneeyataa neeti parechhen.</string>
+    <string name="onboarding_terms_updated_title">Haalanaagaad shartaabali</string>
+    <string name="onboarding_terms_updated_body">Aamaader aaini nathi badalechhe. Anugrah kare nicher pratiti nathi khule parun, taarapar app byabahaar chaaliye yete grahan karun-e tyaap karun.</string>
+    <string name="onboarding_terms_opened">Kholaa hayechhe</string>
+    <string name="onboarding_terms_not_opened">Ekhano kholaa hayani</string>
+    <string name="onboarding_terms_open_hint">Grahan karun chaalu karate pratiti nathi khulun.</string>
+    <string name="onboarding_terms_accept">Grahan karun</string>
+    <string name="onboarding_encryption_title">Aapanaar data o encryption</string>
+    <string name="onboarding_encryption_body">Defaultbhaabe aapanaar data ei devicee encryption chhaaraa raakhaa hay. Encryption chaaile sanbedanasheel data deoyaar aagei eti chaalu karun: Ekabaar encryption chhaaraa raakhaa data pare deviceer storage theke nirbharayogyabhaabe mochhaa yaay naa.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaalu karun</string>
+    <string name="onboarding_encryption_not_now">Ekhan nay</string>
+    <string name="onboarding_region_title">Desh o mudraa</string>
+    <string name="onboarding_region_body">Sankhyaa, taarikh o phone nambar kibhaabe dekhaano habe taa aapanaar desh thik kare. Mudraati appe sab taakaar parimaaner janya byabahrita hay.</string>
+    <string name="onboarding_region_country_label">Desh baa anchal</string>
+    <string name="onboarding_region_currency_choose">Mudraa bechhe nin</string>
+</resources>

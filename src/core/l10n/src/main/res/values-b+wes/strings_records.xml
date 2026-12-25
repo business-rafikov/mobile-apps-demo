@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">No record yet</string>
+    <string name="records_empty_body_add">Records weh you add go show here.</string>
+    <string name="records_load_failed">Records no fit load.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Arrange: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Any one</string>
+    <string name="records_no_match">No record match ya search or filter.</string>
+    <string name="records_clear_search_and_filters">Clear search and filter</string>
+    <string name="records_delete_title">Comot dis record?</string>
+    <string name="records_delete_body">E foto dem, audio dem, link dem an di change dem weh you never save go comot too. Dis one no fit come back.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Audio: %1$d</string>
+    <string name="records_delete_many_title">Comot di record dem weh you don choose?</string>
+    <string name="records_delete_many_body">Dem foto, audio, link an di change dem weh you never save go comot too. Dis one no fit come back.</string>
+    <string name="records_selected_count">Choose: %1$d</string>
+    <string name="records_select_all">Choose all</string>
+    <string name="records_delete_failed">E no fit comot. Try again.</string>
+    <string name="records_missing">Dis record no dey again.</string>
+    <string name="records_item_none">No record</string>
+    <string name="records_item_choose">Choose record dem</string>
+    <string name="records_filter_more">More filter</string>
+    <string name="records_filter_form_body">E go show record dem weh match at least one thing weh you choose for every group weh you use. Category get e small category dem inside.</string>
+    <string name="records_filter_task_types">Kind of wok</string>
+    <string name="records_filter_apply">Show record dem</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Quay lại</string>
+    <string name="common_busy">Đang xử lý…</string>
+    <string name="common_busy_still_working">Vẫn đang xử lý. Việc này có thể mất một lúc.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Hủy</string>
+    <string name="common_search_label">Tìm kiếm</string>
+    <string name="common_search_nothing_found">Không tìm thấy</string>
+    <string name="common_action_retry">Thử lại</string>
+    <string name="common_action_home">Trang chủ</string>
+    <string name="common_action_filter">Lọc</string>
+    <string name="common_action_add_new">Thêm mới</string>
+    <string name="common_action_delete">Xóa</string>
+    <string name="common_action_done">Xong</string>
+    <string name="common_action_export">Xuất</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Đang hủy…</string>
+    <string name="common_progress_cancel_title">Dừng ngay?</string>
+    <string name="common_progress_cancel_body">Những gì đã làm đến giờ sẽ bị bỏ.</string>
+    <string name="common_progress_cancel_confirm">Dừng</string>
+    <string name="common_progress_cancel_keep">Tiếp tục</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">读取 QR</string>
+    <string name="capture_qr_tips_body">QR 在本设备上从您的照片中读取。为获得最佳效果：\n• 只拍一个 QR。如果照片中有多个不同的 QR，则不会读取任何一个。\n• 让整个 QR（包括周围的浅色边框）都在照片中。\n• 确保 QR 清晰、光线充足、不太小，并从正面拍摄。\n• 避免反光、折痕和弯曲表面。\n有些 QR 无法读取：损坏或过度美化的（大徽标、低对比度）、Micro QR 和矩形 QR 等小型变体、拆分到多个关联代码中的 QR，以及其他类型的条形码。</string>
+    <string name="capture_barcode_tips_title">读取条形码</string>
+    <string name="capture_barcode_tips_body">条形码在本设备上从您的照片中读取。为获得最佳效果：\n• 只拍一个条形码。如果照片中有多个不同的条形码，则不会读取任何一个。\n• 让整个条形码（包括两端的浅色空白）都在照片中。\n• 将相机拿正并足够靠近，使条纹占据照片的大部分宽度，并确保条纹清晰。\n• 避免反光和弯曲表面。\n有些条形码无法读取：损坏、被截断或太小的条形码、堆叠式条形码，以及 QR 等二维码。</string>
+    <string name="capture_action_save">保存</string>
+    <string name="capture_saved">记录已保存</string>
+    <string name="capture_save_failed">无法保存记录。请重试。</string>
+    <string name="capture_unsaved_title">放弃已输入的内容？</string>
+    <string name="capture_unsaved_body">此记录尚未保存。如果现在离开，您输入的内容将会丢失。</string>
+    <string name="capture_unsaved_discard">放弃</string>
+    <string name="capture_unsaved_keep">继续编辑</string>
+    <string name="capture_draft_resume_text">您有一条 %1$s 的未保存记录。</string>
+    <string name="capture_draft_resume_changes_text">您有 %1$s 的未保存更改。</string>
+    <string name="capture_draft_resume">继续</string>
+    <string name="capture_draft_discard">删除</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d / %2$d 张照片</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">请至少添加 %d 张照片。</item>
+    </plurals>
+    <string name="capture_photo_take">拍照</string>
+    <string name="capture_photo_choose">选择照片</string>
+    <string name="capture_photo_description">照片 %1$d</string>
+    <string name="capture_attachment_earlier">前移</string>
+    <string name="capture_attachment_later">后移</string>
+    <string name="capture_attachment_remove">移除</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d / %2$d 个音频片段</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">请至少添加 %d 个音频片段。</item>
+    </plurals>
+    <string name="capture_audio_max_duration">每个片段最长 %1$s</string>
+    <string name="capture_audio_clip">片段 %1$d，%2$s</string>
+    <string name="capture_audio_play">播放</string>
+    <string name="capture_audio_stop_playback">停止</string>
+    <string name="capture_audio_record">录音</string>
+    <string name="capture_audio_choose">选择音频文件</string>
+    <string name="capture_audio_recording">正在录音 %1$s</string>
+    <string name="capture_audio_stop_recording">停止</string>
+    <string name="capture_media_processing">正在处理…</string>
+    <string name="capture_microphone_title">麦克风</string>
+    <string name="capture_microphone_explanation">录制音频片段需要使用麦克风。本应用仅在您录制片段时录音，并将片段保存在本设备上。</string>
+    <string name="capture_microphone_continue">继续</string>
+    <string name="capture_microphone_off">本应用的麦克风权限已关闭，因此无法录音。您可以在应用设置中开启，或改为添加音频文件。</string>
+    <string name="capture_microphone_settings">打开设置</string>
+    <string name="capture_scan_take_picture">拍照</string>
+    <string name="capture_scan_choose_picture">选择照片</string>
+    <string name="capture_scan_not_found">照片中未找到代码。请查看提示后重试。</string>
+    <string name="capture_scan_several">照片中有多个代码。请只拍一个代码。</string>
+    <string name="capture_scan_unreadable">无法读取此照片。</string>
+    <string name="capture_photo_limit">此记录的照片已达上限。</string>
+    <string name="capture_photo_unreadable">无法使用此照片。</string>
+    <string name="capture_audio_limit">此记录的音频片段已达上限。</string>
+    <string name="capture_audio_too_long">此音频片段太长。</string>
+    <string name="capture_audio_unreadable">无法使用此音频文件。</string>
+    <string name="capture_audio_recording_failed">无法开始录音。请重试。</string>
+    <string name="capture_audio_playback_failed">无法播放此音频片段。</string>
+</resources>

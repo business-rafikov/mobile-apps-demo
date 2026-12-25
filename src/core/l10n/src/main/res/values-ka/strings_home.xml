@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ერთეულები</string>
+    <string name="home_section_tasks">დავალებები</string>
+    <string name="home_section_contacts">კონტაქტები</string>
+    <string name="home_section_groups">ჯგუფები</string>
+    <string name="home_section_categories">კატეგორიები</string>
+    <string name="home_section_locations">ადგილები</string>
+    <string name="home_section_settings">პარამეტრები</string>
+    <string name="home_action_new_item">ახალი ერთეული</string>
+</resources>

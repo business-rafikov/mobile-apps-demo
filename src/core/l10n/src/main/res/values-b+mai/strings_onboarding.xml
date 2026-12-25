@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">अपन भाषा चुनू</string>
+    <string name="onboarding_continue">जारी राखू</string>
+    <string name="onboarding_adult_title">की अहाँक उमेर 18 वर्ष वा बेसी अछि?</string>
+    <string name="onboarding_adult_body">ई ऐप मात्र वयस्कक लेल अछि। कृपया पुष्टि करू जे अहाँक उमेर 18 वर्ष वा ओहिसँ बेसी अछि।</string>
+    <string name="onboarding_adult_yes">हँ, हमर उमेर 18+ अछि</string>
+    <string name="onboarding_adult_no">नहि</string>
+    <string name="onboarding_not_adult_title">मात्र वयस्कक लेल</string>
+    <string name="onboarding_not_adult_body">ई ऐप उपयोग करबाक लेल अहाँक उमेर 18 वर्ष वा ओहिसँ बेसी हेबाक चाही।</string>
+    <string name="onboarding_close_app">ऐप बंद करू</string>
+    <string name="onboarding_terms_title">शर्त आ गोपनीयता</string>
+    <string name="onboarding_terms_body">कृपया नीचाँ देल प्रत्येक दस्तावेज खोलि क\' पढ़ू। स्वीकार करू पर टैप क\' क\' अहाँ उपयोगक शर्त सभसँ सहमत होइत छी आ पुष्टि करैत छी जे अहाँ गोपनीयता नीति पढ़ि लेलहुँ।</string>
+    <string name="onboarding_terms_updated_title">अपडेट कएल शर्त सभ</string>
+    <string name="onboarding_terms_updated_body">हमर सभक कानूनी दस्तावेज बदलि गेल अछि। कृपया नीचाँ देल प्रत्येक दस्तावेज खोलि क\' पढ़ू, फेर ऐप उपयोग जारी रखबाक लेल स्वीकार करू पर टैप करू।</string>
+    <string name="onboarding_terms_opened">खोलल गेल</string>
+    <string name="onboarding_terms_not_opened">एखन धरि नहि खोलल गेल</string>
+    <string name="onboarding_terms_open_hint">स्वीकार करू चालू करबाक लेल प्रत्येक दस्तावेज खोलू।</string>
+    <string name="onboarding_terms_accept">स्वीकार करू</string>
+    <string name="onboarding_encryption_title">अहाँक डेटा आ एन्क्रिप्शन</string>
+    <string name="onboarding_encryption_body">डिफॉल्ट रूपसँ अहाँक डेटा एहि डिवाइस पर बिना एन्क्रिप्शनक राखल जाइत अछि। जँ अहाँ एन्क्रिप्शन चाहैत छी, तँ संवेदनशील डेटा लिखबासँ पहिने एकरा चालू करू: जे डेटा एक बेर बिना एन्क्रिप्शनक राखल गेल, ओकरा बादमे डिवाइसक स्टोरेजसँ भरोसाक संग मेटाओल नहि जा सकैत अछि।</string>
+    <string name="onboarding_encryption_turn_on">एन्क्रिप्शन चालू करू</string>
+    <string name="onboarding_encryption_not_now">एखन नहि</string>
+    <string name="onboarding_region_title">देश आ मुद्रा</string>
+    <string name="onboarding_region_body">संख्या, तारीख आ फोन नंबर कोना देखाएत से अहाँक देश तय करैत अछि। मुद्रा ऐपक सभ राशि लेल प्रयोग होइत अछि।</string>
+    <string name="onboarding_region_country_label">देश वा क्षेत्र</string>
+    <string name="onboarding_region_currency_choose">मुद्रा चुनू</string>
+</resources>

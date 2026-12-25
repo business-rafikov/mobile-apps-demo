@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Mba\'ekuéra</string>
+    <string name="home_section_tasks">Tembiapokuéra</string>
+    <string name="home_section_contacts">Ñemoañuikuéra</string>
+    <string name="home_section_groups">Atyhakuéra</string>
+    <string name="home_section_categories">Mba\'eñemohenda</string>
+    <string name="home_section_locations">Tendakuéra</string>
+    <string name="home_section_settings">Ñemboheko</string>
+    <string name="home_action_new_item">Mba\'e pyahu</string>
+</resources>

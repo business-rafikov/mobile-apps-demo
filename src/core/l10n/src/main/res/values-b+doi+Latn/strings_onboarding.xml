@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Apni bhasha chuno</string>
+    <string name="onboarding_continue">Aggen badho</string>
+    <string name="onboarding_adult_title">Kya tundi umar 18 saal jaan is sha mati ai?</string>
+    <string name="onboarding_adult_body">Eh app sirf baaligen aastai ai. Kirpa kariyai pakka karo je tundi umar 18 saal jaan is sha mati ai.</string>
+    <string name="onboarding_adult_yes">Haan, meri umar 18 jaan mati ai</string>
+    <string name="onboarding_adult_no">Nei</string>
+    <string name="onboarding_not_adult_title">Sirf baaligen aastai</string>
+    <string name="onboarding_not_adult_body">Is app gi bartne aastai tundi umar 18 saal jaan is sha mati honi chaahidi ai.</string>
+    <string name="onboarding_close_app">App band karo</string>
+    <string name="onboarding_terms_title">Sharta te gopniyata</string>
+    <string name="onboarding_terms_body">Kirpa kariyai khall har dastaavej khollo te padho. Manjoor dabaane kannai tus bartne diyaan sharten kannai saihmat honde o te pakka karde o je tusen gopniyata niti padhi lei ai.</string>
+    <string name="onboarding_terms_updated_title">Badliyaan diyaan sharta</string>
+    <string name="onboarding_terms_updated_body">Saadhe kanooni dastaavej badli gede n. Kirpa kariyai khall har dastaavej khollo te padho, phi app barte raihne aastai Manjoor dabao.</string>
+    <string name="onboarding_terms_opened">Khulli geya</string>
+    <string name="onboarding_terms_not_opened">Ajen nei khulleya</string>
+    <string name="onboarding_terms_open_hint">Manjoor chaalu karne aastai har dastaavej khollo.</string>
+    <string name="onboarding_terms_accept">Manjoor</string>
+    <string name="onboarding_encryption_title">Tunda data te encryption</string>
+    <string name="onboarding_encryption_body">Shuru thamaan tunda data is device uppar bina encryption de save keeta janda ai. Jekar tus encryption chaahnde o, taan samvedansheel data bharne sha pehlen isgi chaalu karo: jehda data ikk baari bina encryption de save hoi geya, oh baad ch device de storage thamaan bharose kannai nei mataaya jaai sakda.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaalu karo</string>
+    <string name="onboarding_encryption_not_now">Hunai nei</string>
+    <string name="onboarding_region_title">Desh te mudra</string>
+    <string name="onboarding_region_body">Tunda desh taih karda ai je number, tareekaan te phone number kiyaan dasse jaangan. Mudra app di saari rakmen aastai ai.</string>
+    <string name="onboarding_region_country_label">Desh jaan ilaaka</string>
+    <string name="onboarding_region_currency_choose">Mudra chuno</string>
+</resources>

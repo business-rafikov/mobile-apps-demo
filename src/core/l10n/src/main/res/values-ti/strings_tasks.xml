@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ገና ዕማም የለን</string>
+    <string name="tasks_empty_body">እትውስኹዎም ዕማማት ኣብዚ ክርኣዩ እዮም።</string>
+    <string name="tasks_no_match">ምስ መጻረዪኹም ዝሰማማዕ ዕማም የለን።</string>
+    <string name="tasks_new_title">ሓድሽ ዕማም</string>
+    <string name="tasks_show_done">ዝተዛዘሙ ዕማማት ኣርኢ</string>
+    <string name="tasks_description_label">መግለጺ</string>
+    <string name="tasks_details_label">ዝርዝር</string>
+    <string name="tasks_severity_label">ክብደት</string>
+    <string name="tasks_severity_standard">ንቡር</string>
+    <string name="tasks_severity_important">ኣገዳሲ</string>
+    <string name="tasks_severity_critical">ኣዝዩ ኣገዳሲ</string>
+    <string name="tasks_type_task">ዕማም</string>
+    <string name="tasks_type_issue">ጸገም</string>
+    <string name="tasks_deadline_label">ናይ መወዳእታ ግዜ</string>
+    <string name="tasks_cost_label">ወጻኢ</string>
+    <string name="tasks_done_label">ተዛዚሙ</string>
+    <string name="tasks_assignee_label">ሓላፊ</string>
+    <string name="tasks_assignee_choose">ሓላፊ ምረጽ</string>
+    <string name="tasks_item_choose">ዕማማት ምረጽ</string>
+</resources>

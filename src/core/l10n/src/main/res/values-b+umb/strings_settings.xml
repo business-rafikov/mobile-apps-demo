@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Viosi</string>
+    <string name="settings_section_data">Olondaka</string>
+    <string name="settings_language">Elimi lio app</string>
+    <string name="settings_system_default">Ci kasi vo sistema</string>
+    <string name="settings_region">Ocitundiko cofeka</string>
+    <string name="settings_theme">Oku molẽha</string>
+    <string name="settings_theme_light">Ocinyi</string>
+    <string name="settings_theme_dark">Owelema</string>
+    <string name="settings_currency_change">Olombongo via sonehiwa ale vi kala lelendamo liaco, vi lekisiwa lika volombongo vokaliye.</string>
+    <string name="settings_icon_style">Onjila yolondimbukiso</string>
+    <string name="settings_icon_multicolored">Ovipilo vialua</string>
+    <string name="settings_icon_black_white">Utekãva kuenda uyela</string>
+    <string name="settings_export_format">Ocitundiko cotete</string>
+    <string name="settings_export_delimiter">Citepa CSV</string>
+    <string name="settings_delimiter_region">Ndomo cofeka</string>
+    <string name="settings_delimiter_comma">Vírgula (,)</string>
+    <string name="settings_delimiter_semicolon">Ponto e vírgula (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Elimi lioku tundisa</string>
+    <string name="settings_same_as_app">Ndeti lio app</string>
+    <string name="settings_export_region">Ocitundiko cofeka coku tundisa</string>
+    <string name="settings_export_machine">Yolocomputador (ISO)</string>
+    <string name="settings_export_value_keys">Kongela olocódigo viovalor</string>
+    <string name="settings_export_recipient">Una o tambula o email otete</string>
+    <string name="settings_export_subject">Osapi yo email</string>
+    <string name="settings_export_notice">Lekisa elungulo liovolandu osimbu ka tundisile</string>
+    <string name="settings_search_accents">Esandiliyo ka li tenda olondimbukiso viondaka</string>
+</resources>

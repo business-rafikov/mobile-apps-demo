@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Kò sí àkọsílẹ̀ síbẹ̀</string>
+    <string name="records_empty_body_add">Àwọn àkọsílẹ̀ tí o fi kún yóò hàn níbí.</string>
+    <string name="records_load_failed">A kò lè gbé àwọn àkọsílẹ̀ wá.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ètò: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Èyíkéyìí</string>
+    <string name="records_no_match">Kò sí àkọsílẹ̀ tó bá ìwádìí tàbí àlẹ̀mọ́ rẹ mu.</string>
+    <string name="records_clear_search_and_filters">Pa ìwádìí àti àlẹ̀mọ́ rẹ́</string>
+    <string name="records_delete_title">Pa àkọsílẹ̀ yìí rẹ́?</string>
+    <string name="records_delete_body">Àwọn fọ́tò rẹ̀, ohùn rẹ̀, ìsopọ̀ rẹ̀ àti àwọn àyípadà tí a kò fi pamọ́ ni a ó pa rẹ́ pẹ̀lú. A kò lè dá èyí padà.</string>
+    <string name="records_delete_photos">Fọ́tò: %1$d</string>
+    <string name="records_delete_clips">Ohùn: %1$d</string>
+    <string name="records_delete_many_title">Pa àwọn àkọsílẹ̀ tí o yàn rẹ́?</string>
+    <string name="records_delete_many_body">Àwọn fọ́tò wọn, ohùn wọn, ìsopọ̀ wọn àti àwọn àyípadà tí a kò fi pamọ́ ni a ó pa rẹ́ pẹ̀lú. A kò lè dá èyí padà.</string>
+    <string name="records_selected_count">Tí a yàn: %1$d</string>
+    <string name="records_select_all">Yan gbogbo rẹ̀</string>
+    <string name="records_delete_failed">Pípa rẹ́ kò ṣeé ṣe. Tún gbìyànjú.</string>
+    <string name="records_missing">Àkọsílẹ̀ yìí kò sí mọ́.</string>
+    <string name="records_item_none">Kò sí àkọsílẹ̀</string>
+    <string name="records_item_choose">Yan àwọn àkọsílẹ̀</string>
+    <string name="records_filter_more">Àwọn àsẹ́ míràn</string>
+    <string name="records_filter_form_body">Ó ń fi àwọn àkọsílẹ̀ tó bá ó kéré tán ohun kan tí o yàn mu hàn nínú ẹgbẹ́ kọ̀ọ̀kan tí o lò. Ẹ̀ka kan ní àwọn ẹ̀ka kéékèèké rẹ̀ nínú.</string>
+    <string name="records_filter_task_types">Àwọn irú iṣẹ́</string>
+    <string name="records_filter_apply">Fi àwọn àkọsílẹ̀ hàn</string>
+</resources>

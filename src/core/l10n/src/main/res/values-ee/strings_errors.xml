@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Mɔ̃a ƒe nudzraɖoƒe yɔ. Ɖe nu aɖewo ɖa eye nàgate kpɔ.</string>
+    <string name="errors_save_failed">Dzadzraɖo mete ŋu dzɔ o. Gate kpɔ.</string>
+    <string name="errors_settings_unreadable">Womete ŋu xlẽ ɖoɖowo o. Gate kpɔ.</string>
+    <string name="errors_settings_reset">Ɖoɖowo gblẽ eye wogbugbɔ wo ɖo. Lé ŋku ɖe wo ŋu.</string>
+</resources>

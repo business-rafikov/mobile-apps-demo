@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kuen ë QR</string>
+    <string name="capture_qr_tips_body">QR aye kueen në kä-luɔi kënë tënë thurawu. Ba käŋ yiɛn apieth:\n• Kɔ̈u thura ë QR tök ëtök. Na ye thura QR juëc ke cï ke thiɔ̈k, acïn tök bï kueen.\n• Tääu QR ëbɛ̈n në thura yic, kek ɣöŋ de ɣer ye ye wël.\n• Tïŋ lɔn ye QR ɣer, nɔŋ ɣɛɛr apieth, cie thiin apɛi, ku cï thura kɔ̈u tënë nhom.\n• Kuc ɣɛɛr ye dhuk ciɛɛn, käke cï wïïk ku tɛ̈ cï ŋooth.\nQR kɔ̈k acïï kueen: kek cï riääk ka kek cï jɔt apɛi (logo dït, kɔ̈ɔ̈c ë kɔ̈u thiin), käŋ koor cït Micro QR ku QR de ŋoc ŋuan, QR cï tek në käŋ juëc ke ke ci röt mat, ku barcode kɔ̈k.</string>
+    <string name="capture_barcode_tips_title">Kuen ë barcode</string>
+    <string name="capture_barcode_tips_body">Barcode aye kueen në kä-luɔi kënë tënë thurawu. Ba käŋ yiɛn apieth:\n• Kɔ̈u thura ë barcode tök ëtök. Na ye thura barcode juëc ke cï ke thiɔ̈k, acïn tök bï kueen.\n• Tääu barcode ëbɛ̈n në thura yic, kek tɛ̈ ɣer në ciɛɛn kääc karou.\n• Dɔm camera ke cï cööt ku thiäk apieth bï linh ke thura lɔ̈ɔ̈r ë juëc thiaŋ, ku tïŋ lɔn ye ke ɣer.\n• Kuc ɣɛɛr ye dhuk ciɛɛn ku tɛ̈ cï ŋooth.\nBarcode kɔ̈k acïï kueen: kek cï riääk, cï tem ka kek koor apɛi, barcode cï tääu nhial ë kɔ̈k, ku kood ke 2D cït QR.</string>
+    <string name="capture_action_save">Muk</string>
+    <string name="capture_saved">Gɔ̈t acï muk</string>
+    <string name="capture_save_failed">Gɔ̈t acïï lëu bï muk. Them ëtëmec.</string>
+    <string name="capture_unsaved_title">Cuat käŋ cï tääu?</string>
+    <string name="capture_unsaved_body">Gɔ̈t kënë akën muk. Na jäl ëmɛn, käŋ cï tääu abï määr.</string>
+    <string name="capture_unsaved_discard">Cuat</string>
+    <string name="capture_unsaved_keep">Tueŋ ë waar</string>
+    <string name="capture_draft_resume_text">Yïn nɔŋ gɔ̈t cïï muk tɛ̈ cï %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Yïn nɔŋ waar cïï muk tɛ̈ cï %1$s.</string>
+    <string name="capture_draft_resume">Tueŋ</string>
+    <string name="capture_draft_discard">Cuat ye</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Thura %1$d në %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Juak thura %d në tɛ̈ thiinic.</item>
+    </plurals>
+    <string name="capture_photo_take">Kɔ̈u thura</string>
+    <string name="capture_photo_choose">Kuany thura</string>
+    <string name="capture_photo_description">Thura %1$d</string>
+    <string name="capture_attachment_earlier">Tueŋ</string>
+    <string name="capture_attachment_later">Ciɛɛn</string>
+    <string name="capture_attachment_remove">Nyaai</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Rööl %1$d në %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Juak rööl %d në tɛ̈ thiinic.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Agut %1$s në rööl ëbɛ̈n</string>
+    <string name="capture_audio_clip">Rööl %1$d, %2$s</string>
+    <string name="capture_audio_play">Piŋ</string>
+    <string name="capture_audio_stop_playback">Kɔ̈ɔ̈c</string>
+    <string name="capture_audio_record">Gät rööl</string>
+    <string name="capture_audio_choose">Kuany file ke rööl</string>
+    <string name="capture_audio_recording">Ye gät %1$s</string>
+    <string name="capture_audio_stop_recording">Kɔ̈ɔ̈c</string>
+    <string name="capture_media_processing">Ye luɔi…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Ba rööl gät, app kënë akɔɔr microphone. Ye gät ëtök na ye yïn rööl gät, ku ye rööl muk në kä-luɔi kënë.</string>
+    <string name="capture_microphone_continue">Tueŋ</string>
+    <string name="capture_microphone_off">Microphone acï thök tënë app kënë, yen acïï lëu bï gät. Yïn lëu bï lɔ̈ŋ ë settings ke app, ka juak file ke rööl.</string>
+    <string name="capture_microphone_settings">Liɛp settings</string>
+    <string name="capture_scan_take_picture">Kɔ̈u thura</string>
+    <string name="capture_scan_choose_picture">Kuany thura</string>
+    <string name="capture_scan_not_found">Acïn kood cï yök në thura. Tïŋ wël ku them ëtëmec.</string>
+    <string name="capture_scan_several">Thura anɔŋ kood juëc. Kɔ̈u thura ë kood tök ëtök.</string>
+    <string name="capture_scan_unreadable">Thura kënë acïï lëu bï kueen.</string>
+    <string name="capture_photo_limit">Gɔ̈t anɔŋ thura juëc ke cï ke puɔ̈l ëbɛ̈n.</string>
+    <string name="capture_photo_unreadable">Thura kënë acïï lëu bï luɔɔi.</string>
+    <string name="capture_audio_limit">Gɔ̈t anɔŋ rööl juëc ke cï ke puɔ̈l ëbɛ̈n.</string>
+    <string name="capture_audio_too_long">Rööl kënë abär apɛi.</string>
+    <string name="capture_audio_unreadable">File ë rööl kënë acïï lëu bï luɔɔi.</string>
+    <string name="capture_audio_recording_failed">Gät acïï lëu bï jɔɔk. Them ëtëmec.</string>
+    <string name="capture_audio_playback_failed">Rööl kënë acïï lëu bï piŋ.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ກັບຄືນ</string>
+    <string name="common_busy">ກຳລັງດຳເນີນການ…</string>
+    <string name="common_busy_still_working">ຍັງດຳເນີນການຢູ່. ອາດໃຊ້ເວລາຈັກໜ້ອຍ.</string>
+    <string name="common_action_ok">ຕົກລົງ</string>
+    <string name="common_action_cancel">ຍົກເລີກ</string>
+    <string name="common_search_label">ຄົ້ນຫາ</string>
+    <string name="common_search_nothing_found">ບໍ່ພົບຫຍັງ</string>
+    <string name="common_action_retry">ລອງໃໝ່</string>
+    <string name="common_action_home">ໜ້າຫຼັກ</string>
+    <string name="common_action_filter">ກັ່ນຕອງ</string>
+    <string name="common_action_add_new">ເພີ່ມໃໝ່</string>
+    <string name="common_action_delete">ລຶບ</string>
+    <string name="common_action_done">ແລ້ວໆ</string>
+    <string name="common_action_export">ສົ່ງອອກ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">ກຳລັງຍົກເລີກ…</string>
+    <string name="common_progress_cancel_title">ຢຸດດຽວນີ້ບໍ?</string>
+    <string name="common_progress_cancel_body">ສິ່ງທີ່ເຮັດມາແລ້ວຈະຖືກຖິ້ມ.</string>
+    <string name="common_progress_cancel_confirm">ຢຸດ</string>
+    <string name="common_progress_cancel_keep">ເຮັດຕໍ່</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkasan</string>
+    <string name="export_file_created">Dibuat</string>
+    <string name="export_count">Catatan: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Tabel sederhana (CSV)</string>
+    <string name="export_format_txt">Teks yang mudah dibaca (TXT)</string>
+    <string name="export_include_photos">Sertakan foto</string>
+    <string name="export_include_audio">Sertakan klip audio</string>
+    <string name="export_state_protected">File akan dilindungi kata sandi.</string>
+    <string name="export_state_unprotected">File tidak akan dilindungi. Siapa pun yang mendapat file dapat membacanya, termasuk layanan pesan atau email.</string>
+    <string name="export_password_label">Kata sandi</string>
+    <string name="export_password_show">Tampilkan kata sandi</string>
+    <string name="export_password_hide">Sembunyikan kata sandi</string>
+    <string name="export_password_generate">Buat kata sandi</string>
+    <string name="export_password_too_short">Gunakan minimal %1$d karakter.</string>
+    <string name="export_password_weak">Kata sandi lemah</string>
+    <string name="export_password_medium">Kata sandi sedang</string>
+    <string name="export_password_strong">Kata sandi kuat</string>
+    <string name="export_password_guidance">Kirim kata sandi lewat jalur yang berbeda dari file. Penerima memerlukan program yang dapat membuka file ZIP terenkripsi AES, seperti 7-Zip, WinRAR, atau Keka.</string>
+    <string name="export_notice_title">Sebelum mengekspor</string>
+    <string name="export_notice_body">• File keluar dari perlindungan aplikasi ini.\n• Anda bertanggung jawab atas siapa yang menerimanya dan cara mengirimnya.\n• Data pribadi yang dikirim lewat aplikasi pesan atau email dapat tunduk pada hukum pelindungan data.</string>
+    <string name="export_notice_hide">Jangan tampilkan lagi</string>
+    <string name="export_create">Buat file</string>
+    <string name="export_phase_preparing">Menyiapkan…</string>
+    <string name="export_phase_records">Menulis catatan…</string>
+    <string name="export_phase_attachments">Menambahkan foto dan klip audio…</string>
+    <string name="export_phase_finishing">Menyelesaikan…</string>
+    <string name="export_failed">File tidak dapat dibuat. Coba lagi.</string>
+    <string name="export_storage_full">Ruang tidak cukup. Kosongkan minimal %1$s dan coba lagi.</string>
+    <string name="export_ready">File sudah siap.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

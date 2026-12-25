@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">በዜሮ ማካፈል</string>
+    <string name="calculation_error_overflow">ቁጥሩ በጣም ትልቅ ነው</string>
+    <string name="calculation_error_invalid_input">ልክ ያልሆነ ግቤት</string>
+    <string name="calculation_verify_results">ለይፋዊ አገልግሎት ከመጠቀምዎ በፊት ውጤቶቹን ያረጋግጡ።</string>
+</resources>

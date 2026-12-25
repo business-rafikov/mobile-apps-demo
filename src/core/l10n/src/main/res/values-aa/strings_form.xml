@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ta silki lowo meqe mali. Massos, wee baaxo dooris kaadu fayya lowo kal.</string>
+    <string name="form_phone_country_choose">Baaxo dooris</string>
+    <string name="form_phone_country_title">Lowoh baaxo</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Away taamitem</string>
+    <string name="form_phone_country_all">Baaxooca inkih</string>
+    <string name="form_error_required">Faxximta</string>
+    <string name="form_error_not_a_number">Lowo culus.</string>
+    <string name="form_error_ambiguous_number">Ta lowo baxxa mali. Desimaalah %1$s taamitis kaadu alfi kalaatitte matculusin.</string>
+    <string name="form_error_format">Format meqe mali.</string>
+    <string name="form_error_below_min">Xiqqi lakal %1$s tekkeh faxximta.</string>
+    <string name="form_error_above_max">%1$s kak tayyibe hinna.</string>
+    <string name="form_error_phone_characters">Lowo, +, cuddu, xongola kee qafiile bicta taamitis.</string>
+    <string name="form_error_email">Email xukta culus, migaq@example.com celta.</string>
+    <string name="form_error_no_currency">Lacag doorimem mali. Ciggiilet inki dooris.</string>
+    <string name="form_error_scan">Ta koodu taamitam duddumetta. Qaagidih akri.</string>
+    <string name="form_error_value">Ta qiima taamitam duddumetta. Qaagidih culus.</string>
+    <string name="form_error_messenger_no_phone">Ta xongolo mara silki lowoh gurrusa hinna. Taamitah migaq culus.</string>
+    <string name="form_error_messenger_username">Ta taamitah migaq wee ID ta xongoloh meqe mali.</string>
+    <string name="form_error_messenger_link">Ta link ta xongolo profile link hinna.</string>
+    <string name="form_error_messenger_workspace">Workspace migaq kay xuktak culus (migaq.slack.com).</string>
+    <string name="form_error_messenger_name">Farmo app migaq culus (50 harfi fanah).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Xiqqi lakal %d harfi culus.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">%d harfi kak matayyibin.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">%d desimaal kak matayyibin.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Xiqqi lakal %d dooris.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">%d kak tayyibe madoorisin.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Culsimem mali</string>
+    <string name="form_boolean_yes">Yeey</string>
+    <string name="form_boolean_no">Maleey</string>
+    <string name="form_action_clear">Baxxis</string>
+    <string name="form_time_title">Wakti dooris</string>
+    <string name="form_currency_title">Lacag</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Silki lowo</string>
+    <string name="form_messenger_kind_username">Taamitah migaq</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Farmo app</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Gaba ID</string>
+    <string name="form_scan_none">Maca-inaay akrimem mali</string>
+    <string name="form_scan_read">Sawrak akri</string>
+    <string name="form_scan_read_again">Qaagidih akri</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Sawra</string>
+    <string name="form_clips_label">Yangayu</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Marä ayeke ape</string>
+    <string name="categories_empty_body">Amarä so mo zia ni ayeke sigigi ge. Marä oko oko alingbi ti duti na akete marä.</string>
+    <string name="categories_no_match">Marä oko ape so ayeke na lege ti ye so mo yeke gi.</string>
+    <string name="categories_new_title">Fini marä</string>
+    <string name="categories_name_label">Iri</string>
+    <string name="categories_parent_label">Kota marä</string>
+    <string name="categories_parent_none">Oko ape (na nduzu)</string>
+    <string name="categories_parent_locked">Marä so ayeke na akete marä, ni la a ngbâ na nduzu.</string>
+    <string name="categories_unsaved_body">A bata ape ambeni ye so mo sara na marä so. Tongana mo sigigi fadeso, a yeke girisa.</string>
+    <string name="categories_save_failed">A lingbi ti bata marä ni ape. Tara ni ngâ.</string>
+    <string name="categories_missing">Marä so ayeke dä mbeni pëpe.</string>
+    <string name="categories_delete_title">Mo zî marä so?</string>
+    <string name="categories_delete_body">Fade a zî nga akete marä ti lo. Ambëtï ayeke ngbâ; a yeke girisa gï amarä so. A lîngbi ti kîri na pekô pëpe.</string>
+    <string name="categories_delete_subcategories">Akete marä: %1$d</string>
+    <string name="categories_delete_items">Ambëtï so a kanga na ni: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Marä ape</string>
+    <string name="categories_item_choose">Soro amarä</string>
+</resources>

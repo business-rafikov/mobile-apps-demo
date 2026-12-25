@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Durung wenten genah</string>
+    <string name="locations_no_match">Nenten wenten genah sane cocok sareng filter ragane.</string>
+    <string name="locations_new_title">Genah anyar</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Ngambil koordinat</string>
+    <string name="locations_latitude">Lintang</string>
+    <string name="locations_longitude">Bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Galah ngukur</string>
+    <string name="locations_coordinates_explanation">Aplikasi ngwacén genah piranti puniki ngantos 30 detik miwah nyimpen asil sane pinih akurat.</string>
+    <string name="locations_precise">Tepat</string>
+    <string name="locations_approximate">Kirang langkung</string>
+    <string name="locations_failed">Genah nenten prasida kapastikayang.</string>
+    <string name="locations_off">Lokasi kapademang ring piranti puniki.</string>
+    <string name="locations_permission_off">Aplikasi nenten dados nganggén lokasi piranti puniki. Ragane prasida ngicén izin ring setélan.</string>
+    <string name="locations_item_choose">Pilih genah</string>
+</resources>

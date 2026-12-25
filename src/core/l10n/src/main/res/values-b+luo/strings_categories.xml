@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Pod onge pogruok</string>
+    <string name="categories_empty_body">Pogruok ma imedo biro nenore ka. Pogruok moro ka moro nyalo bedo gi pogruok matindo.</string>
+    <string name="categories_no_match">Onge pogruok moromre gi gima imanyo.</string>
+    <string name="categories_new_title">Pogruok manyien</string>
+    <string name="categories_name_label">Nying</string>
+    <string name="categories_parent_label">Pogruok maduong\'</string>
+    <string name="categories_parent_none">Onge (malo)</string>
+    <string name="categories_parent_locked">Pogruok ni nigi pogruok matindo, omiyo odong\' malo.</string>
+    <string name="categories_unsaved_body">Lokruok ma isetimo e pogruok ni pod ok okan. Ka iwuok sani, gibiro lal.</string>
+    <string name="categories_save_failed">Pogruok ok onyal kan. Tem kendo.</string>
+    <string name="categories_missing">Pogruok ni onge kendo.</string>
+    <string name="categories_delete_title">Ruch pogruok ni?</string>
+    <string name="categories_delete_body">Pogruok mage matindo bende ibiro ruchi. Ndiko biro dong\'; gibiro lalo mana pogruok-gi. Mano ok nyal duogi.</string>
+    <string name="categories_delete_subcategories">Pogruok matindo: %1$d</string>
+    <string name="categories_delete_items">Ndiko motudore: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Onge pogruok</string>
+    <string name="categories_item_choose">Yier pogruok</string>
+</resources>

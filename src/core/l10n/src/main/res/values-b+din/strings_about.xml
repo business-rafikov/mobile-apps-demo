@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ee kä-nyuɔɔth de thuëc ë DENSO WAVE INCORPORATED ci gɔ̈t.</string>
+    <string name="about_legal_terms">Löŋ ke luɔi</string>
+    <string name="about_legal_privacy">Löŋ de käke thiäi</string>
+    <string name="about_legal_addendum">Löŋ kɔ̈k ci juak</string>
+    <string name="about_title">Tënë app</string>
+    <string name="about_contacts">Yup kek raan cï app looi</string>
+    <string name="about_contacts_subject">Thiëc tënë %1$s</string>
+    <string name="about_contacts_hint">Wël aa tuɔ̈ɔ̈c kek app cïn lɔc, ku lööŋ ke app kënë kek aa luui. Duk wël ke kɔc kɔ̈k tuɔ̈ɔ̈c.</string>
+    <string name="about_open_failed">Acïn app lëu bï kënë ŋaany.</string>
+    <string name="about_copy">Copy</string>
+    <string name="about_version">Version de app</string>
+    <string name="about_copyright">© %1$s %2$s. Yith ëbɛ̈n aa cï muk.</string>
+    <string name="about_licences">Lööŋ ke open-source</string>
+    <string name="about_diagnostics_send">Tuɔ̈ɔ̈c diagnostics</string>
+    <string name="about_diagnostics_clear">Nyaai log diagnostics</string>
+    <string name="about_diagnostics_preview">Kënë yetök kek abï tuɔ̈ɔ̈c.</string>
+    <string name="about_diagnostics_empty">Log acïn yic këdäŋ.</string>
+</resources>

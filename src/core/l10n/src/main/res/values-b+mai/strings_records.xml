@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">एखन धरि कोनो रिकॉर्ड नहि</string>
+    <string name="records_empty_body_add">अहाँ जोड़ल रिकॉर्ड एतय देखाइत अछि।</string>
+    <string name="records_load_failed">रिकॉर्ड लोड नहि भ\' सकल।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कोनो</string>
+    <string name="records_no_match">अहाँक खोज वा फिल्टरसँ कोनो रिकॉर्ड मेल नहि खाइत अछि।</string>
+    <string name="records_clear_search_and_filters">खोज आ फिल्टर हटाउ</string>
+    <string name="records_delete_title">ई रिकॉर्ड मेटाबी?</string>
+    <string name="records_delete_body">एकर फोटो, ऑडियो क्लिप, लिंक आ बिना सेव कएल बदलाव सेहो मेटा जाएत। एकरा वापस नहि कएल जा सकैत अछि।</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">चुनल रिकॉर्ड मेटाबी?</string>
+    <string name="records_delete_many_body">ओकर फोटो, ऑडियो क्लिप, लिंक आ बिना सेव कएल बदलाव सेहो मेटा जाएत। एकरा वापस नहि कएल जा सकैत अछि।</string>
+    <string name="records_selected_count">चुनल: %1$d</string>
+    <string name="records_select_all">सभ चुनू</string>
+    <string name="records_delete_failed">मेटाएल नहि जा सकल। फेर प्रयास करू।</string>
+    <string name="records_missing">ई रिकॉर्ड आब नहि अछि।</string>
+    <string name="records_item_none">कोनो रिकॉर्ड नहि</string>
+    <string name="records_item_choose">रिकॉर्ड चुनू</string>
+    <string name="records_filter_more">आओर फ़िल्टर</string>
+    <string name="records_filter_form_body">अहाँक प्रयोग कएल प्रत्येक समूहमे कमसँ कम एक चयनसँ मेल खाइत रिकॉर्ड देखबैत अछि। श्रेणीमे ओकर उपश्रेणी सेहो शामिल अछि।</string>
+    <string name="records_filter_task_types">काजक प्रकार</string>
+    <string name="records_filter_apply">रिकॉर्ड देखाउ</string>
+</resources>

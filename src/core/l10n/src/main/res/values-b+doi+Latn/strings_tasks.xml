@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ajen koi kamm nei</string>
+    <string name="tasks_empty_body">Tunde jode de kamm itthen dikkhan.</string>
+    <string name="tasks_no_match">Tunde filter kannai koi kamm nei mileya.</string>
+    <string name="tasks_new_title">Namaan kamm</string>
+    <string name="tasks_show_done">Poore hoe de kamm dasso</string>
+    <string name="tasks_description_label">Vivaran</string>
+    <string name="tasks_details_label">Byaura</string>
+    <string name="tasks_severity_label">Gambheerta</string>
+    <string name="tasks_severity_standard">Saadhaaran</string>
+    <string name="tasks_severity_important">Jaroori</string>
+    <string name="tasks_severity_critical">Bada jaroori</string>
+    <string name="tasks_type_task">Kamm</string>
+    <string name="tasks_type_issue">Samasya</string>
+    <string name="tasks_deadline_label">Aakhri samaan</string>
+    <string name="tasks_cost_label">Kharcha</string>
+    <string name="tasks_done_label">Poora</string>
+    <string name="tasks_assignee_label">Jimmedaar</string>
+    <string name="tasks_assignee_choose">Jimmedaar chuno</string>
+    <string name="tasks_item_choose">Kamm chuno</string>
+</resources>

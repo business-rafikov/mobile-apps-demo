@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Akɛ zero mli jara</string>
+    <string name="calculation_error_overflow">Nɔmba lɛ da tsɔ</string>
+    <string name="calculation_error_invalid_input">Nɔ ni akɛwo mli lɛ jaaa</string>
+    <string name="calculation_verify_results">Kwɛmɔ nibii lɛ amli jogbaŋŋ dani okɛtsu nitsumɔ.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">अजें कोई कम्म नेईं</string>
+    <string name="tasks_empty_body">तुंदे जोड़े दे कम्म इत्थें दिक्खन।</string>
+    <string name="tasks_no_match">तुंदे फ़िल्टर कन्नै कोई कम्म नेईं मिलेआ।</string>
+    <string name="tasks_new_title">नमां कम्म</string>
+    <string name="tasks_show_done">पूरे होए दे कम्म दस्सो</string>
+    <string name="tasks_description_label">विवरण</string>
+    <string name="tasks_details_label">ब्यौरा</string>
+    <string name="tasks_severity_label">गंभीरता</string>
+    <string name="tasks_severity_standard">साधारण</string>
+    <string name="tasks_severity_important">जरूरी</string>
+    <string name="tasks_severity_critical">बड़ा जरूरी</string>
+    <string name="tasks_type_task">कम्म</string>
+    <string name="tasks_type_issue">समस्या</string>
+    <string name="tasks_deadline_label">आखरी समां</string>
+    <string name="tasks_cost_label">खर्चा</string>
+    <string name="tasks_done_label">पूरा</string>
+    <string name="tasks_assignee_label">जिम्मेदार</string>
+    <string name="tasks_assignee_choose">जिम्मेदार चुनो</string>
+    <string name="tasks_item_choose">कम्म चुनो</string>
+</resources>

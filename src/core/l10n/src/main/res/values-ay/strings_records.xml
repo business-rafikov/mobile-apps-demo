@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Janiw qillqatanakax utjkiti</string>
+    <string name="records_empty_body_add">Yapxatat qillqatanakamax akan uñstani.</string>
+    <string name="records_load_failed">Janiw qillqatanakax apanukiskaspati.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Wakicht\'aña: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kawkïris</string>
+    <string name="records_no_match">Janiw kuna qillqatas thaqatamaru jan ukax filtronakaru kikpakiti.</string>
+    <string name="records_clear_search_and_filters">Thaqañ filtronak q\'umachaña</string>
+    <string name="records_delete_title">¿Aka qillqat chhaqtayañati?</string>
+    <string name="records_delete_body">Fotonakapa, audionakapa, mayachawinakapa, jan imat mayjt\'awinakapa ukanakas chhaqtayatäniwa. Akax janiw kutt\'ayasiskaspati.</string>
+    <string name="records_delete_photos">Fotonaka: %1$d</string>
+    <string name="records_delete_clips">Audionaka: %1$d</string>
+    <string name="records_delete_many_title">¿Ajllit qillqatanak chhaqtayañati?</string>
+    <string name="records_delete_many_body">Fotonakapa, audionakapa, mayachawinakapa, jan imat mayjt\'awinakapa ukanakas chhaqtayatäniwa. Akax janiw kutt\'ayasiskaspati.</string>
+    <string name="records_selected_count">Ajllita: %1$d</string>
+    <string name="records_select_all">Taqi ajlliña</string>
+    <string name="records_delete_failed">Janiw chhaqtayaskaspati. Wasitat yant\'am.</string>
+    <string name="records_missing">Aka qillqatax janiw juk\'amp utjkiti.</string>
+    <string name="records_item_none">Janiw qillqatanakax utjkiti</string>
+    <string name="records_item_choose">Qillqatanak ajlliña</string>
+    <string name="records_filter_more">Yaqha thaqhañanaka</string>
+    <string name="records_filter_form_body">Sapa tama apnaqkta ukan mä ajllitampi chikañchasir qillqatanak uñachayi. Mä kasta jisk\'a kastanakapampi apthapi.</string>
+    <string name="records_filter_task_types">Lurawi kastanaka</string>
+    <string name="records_filter_apply">Qillqatanak uñachayaña</string>
+</resources>

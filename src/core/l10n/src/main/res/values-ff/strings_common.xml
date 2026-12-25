@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Rutto</string>
+    <string name="common_busy">Ina golla…</string>
+    <string name="common_busy_still_working">Ina golla tawo. Ɗum ina waawi ƴettude sahaa seeɗa.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Haaytu</string>
+    <string name="common_search_label">Yiylo</string>
+    <string name="common_search_nothing_found">Alaa ko yiytaa</string>
+    <string name="common_action_retry">Fuɗɗito</string>
+    <string name="common_action_home">Galle</string>
+    <string name="common_action_filter">Seɗɗu</string>
+    <string name="common_action_add_new">Ɓeydu hesere</string>
+    <string name="common_action_delete">Momtu</string>
+    <string name="common_action_done">Gasii</string>
+    <string name="common_action_export">Yaltin</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ina haaytee…</string>
+    <string name="common_progress_cancel_title">Daro jooni?</string>
+    <string name="common_progress_cancel_body">Ko waɗaa haa jooni fof wergete.</string>
+    <string name="common_progress_cancel_confirm">Darno</string>
+    <string name="common_progress_cancel_keep">Jokku</string>
+</resources>

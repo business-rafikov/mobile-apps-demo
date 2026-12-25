@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Chưa có bản ghi</string>
+    <string name="records_empty_body_add">Các bản ghi bạn thêm sẽ xuất hiện ở đây.</string>
+    <string name="records_load_failed">Không thể tải các bản ghi.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Sắp xếp: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Tất cả</string>
+    <string name="records_no_match">Không có bản ghi nào khớp với tìm kiếm hoặc bộ lọc.</string>
+    <string name="records_clear_search_and_filters">Xóa tìm kiếm và bộ lọc</string>
+    <string name="records_delete_title">Xóa bản ghi này?</string>
+    <string name="records_delete_body">Ảnh, đoạn âm thanh, liên kết và thay đổi chưa lưu của bản ghi cũng sẽ bị xóa. Không thể hoàn tác thao tác này.</string>
+    <string name="records_delete_photos">Ảnh: %1$d</string>
+    <string name="records_delete_clips">Đoạn âm thanh: %1$d</string>
+    <string name="records_delete_many_title">Xóa các bản ghi đã chọn?</string>
+    <string name="records_delete_many_body">Ảnh, đoạn âm thanh, liên kết và thay đổi chưa lưu của chúng cũng sẽ bị xóa. Không thể hoàn tác thao tác này.</string>
+    <string name="records_selected_count">Đã chọn: %1$d</string>
+    <string name="records_select_all">Chọn tất cả</string>
+    <string name="records_delete_failed">Không xóa được. Hãy thử lại.</string>
+    <string name="records_missing">Bản ghi này không còn tồn tại.</string>
+    <string name="records_item_none">Không có bản ghi</string>
+    <string name="records_item_choose">Chọn bản ghi</string>
+    <string name="records_filter_more">Bộ lọc khác</string>
+    <string name="records_filter_form_body">Hiện các bản ghi khớp với ít nhất một lựa chọn trong mỗi nhóm bạn dùng. Một danh mục bao gồm cả các danh mục con.</string>
+    <string name="records_filter_task_types">Loại công việc</string>
+    <string name="records_filter_apply">Hiện bản ghi</string>
+</resources>

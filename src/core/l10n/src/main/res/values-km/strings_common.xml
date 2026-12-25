@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ថយក្រោយ</string>
+    <string name="common_busy">កំពុងដំណើរការ…</string>
+    <string name="common_busy_still_working">នៅតែកំពុងដំណើរការ។ វាអាចចំណាយពេលបន្តិច។</string>
+    <string name="common_action_ok">យល់ព្រម</string>
+    <string name="common_action_cancel">បោះបង់</string>
+    <string name="common_search_label">ស្វែងរក</string>
+    <string name="common_search_nothing_found">រកមិនឃើញ</string>
+    <string name="common_action_retry">ព្យាយាមម្តងទៀត</string>
+    <string name="common_action_home">ទំព័រដើម</string>
+    <string name="common_action_filter">តម្រង</string>
+    <string name="common_action_add_new">បន្ថែមថ្មី</string>
+    <string name="common_action_delete">លុប</string>
+    <string name="common_action_done">រួចរាល់</string>
+    <string name="common_action_export">នាំចេញ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">កំពុងបោះបង់…</string>
+    <string name="common_progress_cancel_title">បញ្ឈប់ឥឡូវនេះ?</string>
+    <string name="common_progress_cancel_body">អ្វីដែលបានធ្វើរហូតមកដល់ពេលនេះនឹងត្រូវបោះចោល។</string>
+    <string name="common_progress_cancel_confirm">បញ្ឈប់</string>
+    <string name="common_progress_cancel_keep">បន្ត</string>
+</resources>

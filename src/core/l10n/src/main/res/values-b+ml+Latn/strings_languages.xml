@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Malayalam (Latin)</string>
+    <string name="languages_group_africa_european">Offrikka – yooropyan bhaashakal</string>
+    <string name="languages_group_europe">Yooroppu</string>
+    <string name="languages_group_africa_indigenous">Offrikka – thaddesheeya bhaashakal</string>
+    <string name="languages_group_central_asia">Madhyeshya</string>
+    <string name="languages_group_east_asia">Kizhakkan eshya</string>
+    <string name="languages_group_south_asia">Inthya, paakisthaan, ayalraajyangal</string>
+    <string name="languages_group_latin_america">Laattin amerikka</string>
+    <string name="languages_group_middle_east">Madhyapoorvadesham</string>
+    <string name="languages_group_southeast_asia">Thekkukizhakkan eshya</string>
+    <string name="languages_country_section">%1$s-le bhaashakal</string>
+    <string name="languages_country_section_unknown">Nirddeshikkunna bhaashakal</string>
+</resources>

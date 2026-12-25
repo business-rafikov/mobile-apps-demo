@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Lub cuab yeej qhov chaw khaws puv lawm. Tshem qee yam thiab sim dua.</string>
+    <string name="errors_save_failed">Khaws tsis tau. Sim dua.</string>
+    <string name="errors_settings_unreadable">Nyeem tsis tau cov chaw teeb tsa. Sim dua.</string>
+    <string name="errors_settings_reset">Cov chaw teeb tsa puas lawm thiab tau rov teeb dua. Xyuas cov ntawd.</string>
+</resources>

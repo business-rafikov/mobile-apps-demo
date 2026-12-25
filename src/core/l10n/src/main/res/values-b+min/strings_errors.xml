@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Panyimpanan parangkaik panuah. Kosongkan tampek saketek jo cubo baliak.</string>
+    <string name="errors_save_failed">Indak dapek manyimpan. Cubo baliak.</string>
+    <string name="errors_settings_unreadable">Pangaturan indak dapek dibaco. Cubo baliak.</string>
+    <string name="errors_settings_reset">Pangaturan rusak dan alah diatua ulang. Pareso baliak.</string>
+</resources>

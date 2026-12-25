@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Indo</string>
+    <string name="home_section_tasks">Mawĩra</string>
+    <string name="home_section_contacts">Andũ a kũheana</string>
+    <string name="home_section_groups">Ikundi</string>
+    <string name="home_section_categories">Mĩthemba</string>
+    <string name="home_section_locations">Kũndũ</string>
+    <string name="home_section_settings">Mabataro</string>
+    <string name="home_action_new_item">Kĩndũ kĩerũ</string>
+</resources>

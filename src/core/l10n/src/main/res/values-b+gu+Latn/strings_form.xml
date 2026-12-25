@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Aa maany phone number nathee. Tene sudhaaro, athavaa teno desh pasand karo ane vadhaaraanaa ank door karo.</string>
+    <string name="form_phone_country_choose">Desh pasand karo</string>
+    <string name="form_phone_country_title">Numberano desh</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Taajetaramaan vaparaayelaa</string>
+    <string name="form_phone_country_all">Badhaa desho ane pradesho</string>
+    <string name="form_error_required">Jarooree</string>
+    <string name="form_error_not_a_number">Koee sankhyaa daakhal karo.</string>
+    <string name="form_error_ambiguous_number">Aa sankhyaa spasht nathee. Dashaansh maate %1$s vaaparo ane hajaaranaa vibhaajak na mooko.</string>
+    <string name="form_error_format">Format maany nathee.</string>
+    <string name="form_error_below_min">Ochhaamaan ochhun %1$s hovun joee.</string>
+    <string name="form_error_above_max">Vadhumaan vadhu %1$s hovun joee.</string>
+    <string name="form_error_phone_characters">Maatr ank, +, jagyaa, desh ane kauns vaaparo.</string>
+    <string name="form_error_email">Name@example.com jevun imeil saranaamun daakhal karo.</string>
+    <string name="form_error_no_currency">Koee chalan set nathee. Settingsamaan ek pasand karo.</string>
+    <string name="form_error_scan">Aa kod vaaparee shakaato nathee. Tene pharee vaancho.</string>
+    <string name="form_error_value">Aa mooly vaaparee shakaatun nathee. Tene pharee daakhal karo.</string>
+    <string name="form_error_messenger_no_phone">Aa sevaa lokone phone numberathee shodhatee nathee. Yujharanem daakhal karo.</string>
+    <string name="form_error_messenger_username">Aa yujharanem athavaa ID aa sevaa maate maany nathee.</string>
+    <string name="form_error_messenger_link">Aa link aa sevaanee profile link nathee.</string>
+    <string name="form_error_messenger_workspace">Workspacenun naam tenaa saranaamaa parathee daakhal karo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengernun naam daakhal karo (vadhumaan vadhu 50 akshar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ochhaamaan ochho %d akshar daakhal karo.</item>
+        <item quantity="other">Ochhaamaan ochhaa %d akshar daakhal karo.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Vadhumaan vadhu %d akshar vaaparo.</item>
+        <item quantity="other">Vadhumaan vadhu %d akshar vaaparo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashaansh pachhee vadhumaan vadhu %d ank vaaparo.</item>
+        <item quantity="other">Dashaansh pachhee vadhumaan vadhu %d ank vaaparo.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Ochhaamaan ochho %d vikalp pasand karo.</item>
+        <item quantity="other">Ochhaamaan ochhaa %d vikalp pasand karo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Vadhumaan vadhu %d vikalp pasand karo.</item>
+        <item quantity="other">Vadhumaan vadhu %d vikalp pasand karo.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set nathee</string>
+    <string name="form_boolean_yes">Haa</string>
+    <string name="form_boolean_no">Naa</string>
+    <string name="form_action_clear">Saaph karo</string>
+    <string name="form_time_title">Samay pasand karo</string>
+    <string name="form_currency_title">Chalan</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Yujharanem</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Memberr ID</string>
+    <string name="form_scan_none">Hajee kanee vanchaayun nathee</string>
+    <string name="form_scan_read">Photaamaanthee vaancho</string>
+    <string name="form_scan_read_again">Pharee vaancho</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photaa</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

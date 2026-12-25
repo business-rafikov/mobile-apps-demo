@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Afaan keessan filadhaa</string>
+    <string name="onboarding_continue">Itti fufi</string>
+    <string name="onboarding_adult_title">Umuriin keessan 18 ykn isaa ol?</string>
+    <string name="onboarding_adult_body">Appiin kun ga\'eessota qofaaf. Maaloo umuriin keessan waggaa 18 ykn isaa ol ta\'uu isaa mirkaneessaa.</string>
+    <string name="onboarding_adult_yes">Eeyyee, 18 ykn isaa ol</string>
+    <string name="onboarding_adult_no">Lakki</string>
+    <string name="onboarding_not_adult_title">Ga\'eessota qofaaf</string>
+    <string name="onboarding_not_adult_body">Appii kana fayyadamuuf umuriin keessan 18 ykn isaa ol ta\'uu qaba.</string>
+    <string name="onboarding_close_app">Appii cufi</string>
+    <string name="onboarding_terms_title">Haalota fi dhuunfaa</string>
+    <string name="onboarding_terms_body">Maaloo galmee armaan gadii tokkoon tokkoon isaa banaatii dubbisaa. Fudhadhu tuquudhaan, Haala Itti Fayyadamaa ni fudhattu, Imaammata Dhuunfaa akka dubbiftanis ni mirkaneessitu.</string>
+    <string name="onboarding_terms_updated_title">Haalota haaromfaman</string>
+    <string name="onboarding_terms_updated_body">Galmeewwan seeraa keenyaa jijjiiramaniiru. Maaloo galmee armaan gadii tokkoon tokkoon isaa banaatii dubbisaa, achiis appii fayyadamuu itti fufuuf Fudhadhu tuqaa.</string>
+    <string name="onboarding_terms_opened">Banameera</string>
+    <string name="onboarding_terms_not_opened">Ammallee hin banamne</string>
+    <string name="onboarding_terms_open_hint">Fudhadhu dandeessisuuf galmee hunda banaa.</string>
+    <string name="onboarding_terms_accept">Fudhadhu</string>
+    <string name="onboarding_encryption_title">Daataa keessan fi iccitii</string>
+    <string name="onboarding_encryption_body">Akka durtiitti, daataan keessan meeshaa kana irratti osoo hin iccitaa\'in kuufama. Iccitii yoo barbaaddan, osoo daataa iccitii hin galchin dura banaa: daataan yeroo tokko osoo hin iccitaa\'in kuufame booda kuusaa meeshaa irraa amanamummaan haqamuu hin danda\'u.</string>
+    <string name="onboarding_encryption_turn_on">Iccitii bani</string>
+    <string name="onboarding_encryption_not_now">Amma miti</string>
+    <string name="onboarding_region_title">Biyyaa fi maallaqa</string>
+    <string name="onboarding_region_body">Akkaataa lakkoofsonni, guyyoonni fi lakkoofsonni bilbilaa itti mul\'atan biyyi keessan murteessa. Maallaqni kun hanga maallaqaa appii keessaa hundaaf fayyada.</string>
+    <string name="onboarding_region_country_label">Biyya yookaan naannoo</string>
+    <string name="onboarding_region_currency_choose">Maallaqa filadhu</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkesan</string>
+    <string name="export_file_created">Kakaryanin</string>
+    <string name="export_count">Cathetan: %1$d</string>
+    <string name="export_format_xlsx">Lembar kerja (XLSX)</string>
+    <string name="export_format_csv">Tabel dasar (CSV)</string>
+    <string name="export_format_txt">Teks sané aluh kawacén (TXT)</string>
+    <string name="export_include_photos">Sertayang foto</string>
+    <string name="export_include_audio">Sertayang klip audio</string>
+    <string name="export_state_protected">Berkas pacang kasaibin antuk kruna sandi.</string>
+    <string name="export_state_unprotected">Berkas nénten kasaibin. Sira ugi sané ngamolihang berkas prasida ngwacén, taler layanan pesen utawi email.</string>
+    <string name="export_password_label">Kruna sandi</string>
+    <string name="export_password_show">Edengang kruna sandi</string>
+    <string name="export_password_hide">Engkebang kruna sandi</string>
+    <string name="export_password_generate">Karyanin kruna sandi</string>
+    <string name="export_password_too_short">Anggén pinih akidik %1$d karakter.</string>
+    <string name="export_password_weak">Kruna sandi lemet</string>
+    <string name="export_password_medium">Kruna sandi madia</string>
+    <string name="export_password_strong">Kruna sandi kuat</string>
+    <string name="export_password_guidance">Kirim kruna sandi nganggén margi sané lianan ring berkas. Sang nampi merluang program sané prasida ngungkab berkas ZIP sané kaénkripsi AES, minakadi 7-Zip, WinRAR utawi Keka.</string>
+    <string name="export_notice_title">Sadurung ngékspor</string>
+    <string name="export_notice_body">• Berkas medal saking panyaiban aplikasi puniki.\n• Ragané sané tanggung jawab sira sané nampi miwah sapunapi antuk ngirim.\n• Data pribadi sané kakirim nganggén aplikasi pesen utawi email prasida keni hukum panyaiban data.</string>
+    <string name="export_notice_hide">Sampunang edengang malih</string>
+    <string name="export_create">Karyanin berkas</string>
+    <string name="export_phase_preparing">Sedeng nyiapang…</string>
+    <string name="export_phase_records">Sedeng nyurat cathetan…</string>
+    <string name="export_phase_attachments">Sedeng nambahin foto miwah klip audio…</string>
+    <string name="export_phase_finishing">Sedeng ngamuputang…</string>
+    <string name="export_failed">Berkas nénten prasida kakaryanin. Cobin malih.</string>
+    <string name="export_storage_full">Genah nénten cukup. Puyungang pinih akidik %1$s tur cobin malih.</string>
+    <string name="export_ready">Berkas sampun cumawis.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

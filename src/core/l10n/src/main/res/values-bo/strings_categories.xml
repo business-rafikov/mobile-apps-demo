@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ད་དུང་རིགས་ཁག་མེད།</string>
+    <string name="categories_empty_body">ཁྱེད་ཀྱིས་ཁ་སྣོན་བྱས་པའི་རིགས་ཁག་འདིར་མངོན། རིགས་ཁག་རེ་རེར་རིགས་ཁག་ཕལ་པ་ཡོད་ཆོག</string>
+    <string name="categories_no_match">ཁྱེད་ཀྱི་འཚོལ་བ་དང་མཐུན་པའི་རིགས་ཁག་མེད།</string>
+    <string name="categories_new_title">རིགས་ཁག་གསར་པ།</string>
+    <string name="categories_name_label">མིང་།</string>
+    <string name="categories_parent_label">རིགས་ཁག་གཙོ་བོ།</string>
+    <string name="categories_parent_none">མེད། (རིམ་པ་མཐོ་ཤོས།)</string>
+    <string name="categories_parent_locked">རིགས་ཁག་འདི་ལ་རིགས་ཁག་ཕལ་པ་ཡོད་པས་རིམ་པ་མཐོ་ཤོས་སུ་སྡོད།</string>
+    <string name="categories_unsaved_body">རིགས་ཁག་འདིའི་བཟོ་བཅོས་ད་དུང་ཉར་ཚགས་བྱས་མེད། ད་ལྟ་ཕྱིར་ཐོན་ན་བོར་བརླག་འགྲོ།</string>
+    <string name="categories_save_failed">རིགས་ཁག་ཉར་ཚགས་བྱེད་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="categories_missing">རིགས་ཁག་འདི་ད་ལྟ་མེད།</string>
+    <string name="categories_delete_title">རིགས་ཁག་འདི་སུབ་བམ།</string>
+    <string name="categories_delete_body">དེའི་རིགས་ཁག་ཕལ་པ་ཡང་སུབ་ངེས། ཟིན་ཐོ་རྣམས་ལུས་ངེས། དེ་དག་ལས་རིགས་ཁག་འདི་དག་ཁོ་ན་མེད་པར་འགྱུར། འདི་ཕྱིར་ལྡོག་བྱེད་མི་ཐུབ།</string>
+    <string name="categories_delete_subcategories">རིགས་ཁག་ཕལ་པ། %1$d</string>
+    <string name="categories_delete_items">འབྲེལ་བའི་ཟིན་ཐོ། %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">རིགས་ཁག་མེད།</string>
+    <string name="categories_item_choose">རིགས་ཁག་འདེམས།</string>
+</resources>

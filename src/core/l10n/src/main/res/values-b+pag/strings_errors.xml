@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Napno la so storage na device. Mangiter na puesto tan pasubokan lamet.</string>
+    <string name="errors_save_failed">Ag na-save. Pasubokan lamet.</string>
+    <string name="errors_settings_unreadable">Ag nabasa so settings. Pasubokan lamet.</string>
+    <string name="errors_settings_reset">Aderal so settings tan ni-reset la. Pakinengneng yo ra.</string>
+</resources>

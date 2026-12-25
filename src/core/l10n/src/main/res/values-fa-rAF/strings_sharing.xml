@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ایمیل</string>
+    <string name="sharing_target_more">بیشتر…</string>
+    <string name="sharing_target_save">ذخیره در دستگاه</string>
+    <string name="sharing_subject">%1$s – صدور داده‌ها، %2$s</string>
+    <string name="sharing_body">فایل ضمیمه: %2$s، سوابق: %1$d</string>
+    <string name="sharing_large_file">این فایل بزرگ است (%1$s). بسیاری از خدمات ایمیل ضمیمه‌های بیش از ۲۰ MB را نمی‌پذیرند.</string>
+    <string name="sharing_app_missing">این برنامه باز نشد. یکی دیگر را انتخاب کنید.</string>
+    <string name="sharing_file_expired">فایل دیگر در دسترس نیست. آن را دوباره بسازید.</string>
+    <string name="sharing_saved">فایل ذخیره شد</string>
+    <string name="sharing_save_failed">فایل ذخیره نشد. دوباره کوشش کنید.</string>
+    <string name="sharing_history_title">فایل‌های صادرشده و شریک‌شده</string>
+    <string name="sharing_history_empty">هنوز هیچ فایلی نیست</string>
+    <string name="sharing_history_note">این فهرست نشان نمی‌دهد که فایل رسیده است یا نه.</string>
+    <string name="sharing_history_other_app">برنامهٔ دیگر</string>
+    <string name="sharing_history_encrypted">رمزگذاری‌شده</string>
+</resources>

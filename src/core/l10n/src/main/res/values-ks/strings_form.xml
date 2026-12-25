@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">یہِ چھُ نہٕ صحیح فون نمبر۔ یہِ ٹھیک کٔرِو، یا امیُک مُلک ژٲرِو تہٕ اضافی ہِندسہٕ ہٹٲوِو۔</string>
+    <string name="form_phone_country_choose">مُلک ژٲرِو</string>
+    <string name="form_phone_country_title">نمبرُک مُلک</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">حالَے استعمال کٔرمٕتۍ</string>
+    <string name="form_phone_country_all">سٲری مُلک تہٕ علاقہٕ</string>
+    <string name="form_error_required">ضروٗری</string>
+    <string name="form_error_not_a_number">اکھ عدد درج کٔرِو۔</string>
+    <string name="form_error_ambiguous_number">یہِ عدد چھُ نہٕ صاف۔ اعشاریہٕ خٲطرٕ کٔرِو %1$s استعمال تہٕ ساسہٕ ہٕندۍ فاصل مہٕ لگٲوِو۔</string>
+    <string name="form_error_format">فارمیٹ چھُ نہٕ صحیح۔</string>
+    <string name="form_error_below_min">کم از کم %1$s گژھہِ آسُن۔</string>
+    <string name="form_error_above_max">زیادٕ کھوتہٕ زیادٕ %1$s گژھہِ آسُن۔</string>
+    <string name="form_error_phone_characters">صرف ہِندسہٕ، +، خٲلی جاے، ڈیش تہٕ بریکٹ کٔرِو استعمال۔</string>
+    <string name="form_error_email">name@example.com ہِشہِ ای میل پتہٕ درج کٔرِو۔</string>
+    <string name="form_error_no_currency">کانٛہہ کرنسی چھےٚ نہٕ سیٹ۔ سیٹِنگ منٛز ژٲرِو اکھ۔</string>
+    <string name="form_error_scan">یہِ کوڈ ہیٚکہِ نہٕ استعمال سپدِتھ۔ یہِ پٔرِو دوبارٕ۔</string>
+    <string name="form_error_value">یہِ قدر ہیٚکہِ نہٕ استعمال سپدِتھ۔ یہِ کٔرِو دوبارٕ درج۔</string>
+    <string name="form_error_messenger_no_phone">یہِ سروس چھےٚ نہٕ لُکن فون نمبرٕ ذٔریعہٕ ژھانڈان۔ یوزرنیم درج کٔرِو۔</string>
+    <string name="form_error_messenger_username">یہِ یوزرنیم یا ID چھُ نہٕ یتھ سروسس خٲطرٕ صحیح۔</string>
+    <string name="form_error_messenger_link">یہِ لِنک چھُ نہٕ یتھ سروسٕچ پروفایل لِنک۔</string>
+    <string name="form_error_messenger_workspace">ورک سپیسُک ناو درج کٔرِو امہِ کِس پتس پیٹھٕ (name.slack.com)۔</string>
+    <string name="form_error_messenger_name">میسنجرُک ناو درج کٔرِو (زیادٕ کھوتہٕ زیادٕ 50 حرف)۔</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">کم از کم %d حرف درج کٔرِو۔</item>
+        <item quantity="other">کم از کم %d حرف درج کٔرِو۔</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">زیادٕ کھوتہٕ زیادٕ %d حرف کٔرِو استعمال۔</item>
+        <item quantity="other">زیادٕ کھوتہٕ زیادٕ %d حرف کٔرِو استعمال۔</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">اعشاریہٕ پتہٕ زیادٕ کھوتہٕ زیادٕ %d ہِندسہٕ کٔرِو استعمال۔</item>
+        <item quantity="other">اعشاریہٕ پتہٕ زیادٕ کھوتہٕ زیادٕ %d ہِندسہٕ کٔرِو استعمال۔</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">کم از کم %d آپشن ژٲرِو۔</item>
+        <item quantity="other">کم از کم %d آپشن ژٲرِو۔</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">زیادٕ کھوتہٕ زیادٕ %d آپشن ژٲرِو۔</item>
+        <item quantity="other">زیادٕ کھوتہٕ زیادٕ %d آپشن ژٲرِو۔</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">سیٹ نہٕ</string>
+    <string name="form_boolean_yes">آ</string>
+    <string name="form_boolean_no">نہٕ</string>
+    <string name="form_action_clear">صاف کٔرِو</string>
+    <string name="form_time_title">وَق ژٲرِو</string>
+    <string name="form_currency_title">کرنسی</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">فون نمبر</string>
+    <string name="form_messenger_kind_username">یوزرنیم</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">میسنجر</string>
+    <string name="form_messenger_workspace_label">ورک سپیس</string>
+    <string name="form_messenger_member_id_label">ممبر ID</string>
+    <string name="form_scan_none">وُنہِ چھُ نہٕ کینٛہہ پرنہٕ آمُت</string>
+    <string name="form_scan_read">فوٹوٗ پیٹھٕ پٔرِو</string>
+    <string name="form_scan_read_again">دوبارٕ پٔرِو</string>
+    <string name="form_scan_format">فارمیٹ: %1$s</string>
+    <string name="form_photos_label">فوٹوٗ</string>
+    <string name="form_clips_label">آڈیو کلِپ</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Hom</string>
+    <string name="export_file_summary">Ntsiab lus</string>
+    <string name="export_file_created">Tsim thaum</string>
+    <string name="export_count">Ntaub ntawv: %1$d</string>
+    <string name="export_format_xlsx">Daim ntawv xam (XLSX)</string>
+    <string name="export_format_csv">Rooj yooj yim (CSV)</string>
+    <string name="export_format_txt">Ntawv nyeem tau (TXT)</string>
+    <string name="export_include_photos">Nrog cov duab</string>
+    <string name="export_include_audio">Nrog cov suab</string>
+    <string name="export_state_protected">Cov ntaub ntawv yuav muaj tus password tiv thaiv.</string>
+    <string name="export_state_unprotected">Cov ntaub ntawv yuav tsis muaj kev tiv thaiv. Leej twg tau txais kuj nyeem tau, suav nrog lub chaw pabcuam xa xov lossis email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Qhia password</string>
+    <string name="export_password_hide">Zais password</string>
+    <string name="export_password_generate">Tsim password</string>
+    <string name="export_password_too_short">Siv yam tsawg %1$d tus ntawv.</string>
+    <string name="export_password_weak">Password tsis ruaj</string>
+    <string name="export_password_medium">Password nruab nrab</string>
+    <string name="export_password_strong">Password ruaj khov</string>
+    <string name="export_password_guidance">Xa tus password los ntawm lwm txoj kev uas tsis yog txoj kev xa daim ntawv. Tus txais yuav tsum muaj ib lub program uas qhib tau cov ZIP uas siv AES zais, xws li 7-Zip, WinRAR lossis Keka.</string>
+    <string name="export_notice_title">Ua ntej xa tawm</string>
+    <string name="export_notice_body">• Daim ntawv tawm ntawm kev tiv thaiv ntawm lub app no.\n• Koj yog tus lav ris seb leej twg txais thiab koj xa li cas.\n• Tej ntaub ntawv ntiag tug xa los ntawm app xa xov lossis email yuav raug txoj cai tiv thaiv ntaub ntawv.</string>
+    <string name="export_notice_hide">Tsis txhob qhia ntxiv</string>
+    <string name="export_create">Tsim daim ntawv</string>
+    <string name="export_phase_preparing">Tab tom npaj…</string>
+    <string name="export_phase_records">Tab tom sau ntaub ntawv…</string>
+    <string name="export_phase_attachments">Tab tom ntxiv duab thiab suab…</string>
+    <string name="export_phase_finishing">Tab tom ua kom tiav…</string>
+    <string name="export_failed">Tsim tsis tau daim ntawv. Sim dua.</string>
+    <string name="export_storage_full">Chaw tsis txaus. Tshem kom tau yam tsawg %1$s thiab sim dua.</string>
+    <string name="export_ready">Daim ntawv npaj txhij lawm.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

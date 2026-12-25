@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Aucune catégorie</string>
+    <string name="categories_empty_body">Les catégories que vous ajoutez apparaissent ici. Chaque catégorie peut avoir des sous-catégories.</string>
+    <string name="categories_no_match">Aucune catégorie ne correspond à votre recherche.</string>
+    <string name="categories_new_title">Nouvelle catégorie</string>
+    <string name="categories_name_label">Nom</string>
+    <string name="categories_parent_label">Catégorie parente</string>
+    <string name="categories_parent_none">Aucune (niveau supérieur)</string>
+    <string name="categories_parent_locked">Cette catégorie a des sous-catégories, elle reste donc au niveau supérieur.</string>
+    <string name="categories_unsaved_body">Vos modifications de cette catégorie ne sont pas encore enregistrées. Si vous partez maintenant, elles seront perdues.</string>
+    <string name="categories_save_failed">La catégorie n\'a pas pu être enregistrée. Réessayez.</string>
+    <string name="categories_missing">Cette catégorie n\'existe plus.</string>
+    <string name="categories_delete_title">Supprimer cette catégorie ?</string>
+    <string name="categories_delete_body">Ses sous-catégories seront aussi supprimées. Les fiches restent ; elles perdent seulement ces catégories. Cette action est irréversible.</string>
+    <string name="categories_delete_subcategories">Sous-catégories : %1$d</string>
+    <string name="categories_delete_items">Fiches liées : %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Aucune catégorie</string>
+    <string name="categories_item_choose">Choisir des catégories</string>
+</resources>

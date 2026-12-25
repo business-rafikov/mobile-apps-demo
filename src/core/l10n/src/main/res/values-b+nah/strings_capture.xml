@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Tlapohua QR</string>
+    <string name="capture_qr_tips_body">QR mopohua ipan inin aparato itech moixcopincayo. Inic cualli quisas:\n• Xiquixcopina zan ce QR. Tla ipan ixcopincayotl onca miac QR tlen amo sanoyoh, amo ce mopohuas.\n• Xictlali nochi QR ipan ixcopincayotl, ihuan itenco tlen tlanextic.\n• Xiquitta ma QR nesi cualli, cualli tlanextic, amo cenca tepitzin ihuan ixcopintoc ixpan.\n• Amo xiquelnamiqui tlanextli tlen mocuepa, tlaxolohtli ihuan tlalli tlen cocototztic.\nSequin QR amo mopohuan: tlen tlapantoc noso tlen cenca mochichihua (hueyi logo, achi tlanextic), tepitzitzin quen Micro QR ihuan QR rectangular, QR tlen moxeloa ipan miac tlacotl, ihuan occequin código de barras.</string>
+    <string name="capture_barcode_tips_title">Tlapohua código de barras</string>
+    <string name="capture_barcode_tips_body">Código de barras mopohua ipan inin aparato itech moixcopincayo. Inic cualli quisas:\n• Xiquixcopina zan ce código de barras. Tla ipan ixcopincayotl onca miac código de barras tlen amo sanoyoh, amo ce mopohuas.\n• Xictlali nochi código de barras ipan ixcopincayotl, ihuan ome itenco tlen tlanextic.\n• Xicpia cámara melahuac ihuan achi nechca, inic barras quitlamiltisque achi nochi ixcopincayotl, ihuan ma nesi cualli.\n• Amo xiquelnamiqui tlanextli tlen mocuepa ihuan tlalli tlen cocototztic.\nSequin código de barras amo mopohuan: tlen tlapantoc, tlen tetectoc noso cenca tepitzin, código de barras tlen motlalia pani, ihuan código 2D quen QR.</string>
+    <string name="capture_action_save">Xicpia</string>
+    <string name="capture_saved">Tlahcuilolli mopixtoc</string>
+    <string name="capture_save_failed">Amo hueli mopiaz tlahcuilolli. Occeppa xicchihua.</string>
+    <string name="capture_unsaved_title">Xictlaza tlen otiquicalac?</string>
+    <string name="capture_unsaved_body">Inin tlahcuilolli ayamo mopixtoc. Tla axcan tiquisas, polihuis tlen otiquicalac.</string>
+    <string name="capture_unsaved_discard">Xictlaza</string>
+    <string name="capture_unsaved_keep">Xicpatla noihqui</string>
+    <string name="capture_draft_resume_text">Ticpia ce tlahcuilolli tlen amo mopixtoc ihcuac %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ticpia tlapatlaliztli tlen amo mopixtoc ihcuac %1$s.</string>
+    <string name="capture_draft_resume">Xictoqui</string>
+    <string name="capture_draft_discard">Xictlaza</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d / %2$d ixcopincayotl</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Xictlalili achi %d ixcopincayotl.</item>
+    </plurals>
+    <string name="capture_photo_take">Xiquixcopina</string>
+    <string name="capture_photo_choose">Xicpepena foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Achtopa</string>
+    <string name="capture_attachment_later">Satepan</string>
+    <string name="capture_attachment_remove">Xiquixtili</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d / %2$d audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Xictlalili achi %d audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hasta %1$s cecen audio</string>
+    <string name="capture_audio_clip">Audio %1$d, %2$s</string>
+    <string name="capture_audio_play">Xiccaqui</string>
+    <string name="capture_audio_stop_playback">Xicquetza</string>
+    <string name="capture_audio_record">Xicgrabaro</string>
+    <string name="capture_audio_choose">Xicpepena audio</string>
+    <string name="capture_audio_recording">Mograbarohua %1$s</string>
+    <string name="capture_audio_stop_recording">Xicquetza</string>
+    <string name="capture_media_processing">Mochichihua…</string>
+    <string name="capture_microphone_title">Micrófono</string>
+    <string name="capture_microphone_explanation">Inic mograbaroz audio, inin aplicación quinequi micrófono. Zan mograbarohua ihcuac ticgrabarohua ce audio, ihuan quipia audio ipan inin aparato.</string>
+    <string name="capture_microphone_continue">Xictoqui</string>
+    <string name="capture_microphone_off">Micrófono tzactoc inic inin aplicación, yeca amo hueli mograbaroz. Hueli tictlapoz ipan itlatecpanaliz aplicación, noso xictlalili archivo de audio.</string>
+    <string name="capture_microphone_settings">Xictlapo tlatecpanalli</string>
+    <string name="capture_scan_take_picture">Xiquixcopina</string>
+    <string name="capture_scan_choose_picture">Xicpepena foto</string>
+    <string name="capture_scan_not_found">Amo onca código ipan foto. Xiquitta tlanonotzaliztli ihuan occeppa xicchihua.</string>
+    <string name="capture_scan_several">Ipan foto onca miac código. Xiquixcopina zan ce código.</string>
+    <string name="capture_scan_unreadable">Amo hueli mopohuas inin foto.</string>
+    <string name="capture_photo_limit">Tlahcuilolli ye quipia nochi foto tlen hueli.</string>
+    <string name="capture_photo_unreadable">Amo hueli motequipanoz inin foto.</string>
+    <string name="capture_audio_limit">Tlahcuilolli ye quipia nochi audio tlen hueli.</string>
+    <string name="capture_audio_too_long">Inin audio cenca huehueyac.</string>
+    <string name="capture_audio_unreadable">Amo hueli motequipanoz inin archivo de audio.</string>
+    <string name="capture_audio_recording_failed">Amo hueli opeuh grabación. Occeppa xicchihua.</string>
+    <string name="capture_audio_playback_failed">Amo hueli mocaquiz inin audio.</string>
+</resources>

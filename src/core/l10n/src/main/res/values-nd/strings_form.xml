@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Akuyona inombolo yocingo evumelekile. Yilungise, noma ukhethe izwe layo bese ususa izinombolo ezengeziwe.</string>
+    <string name="form_phone_country_choose">Khetha izwe</string>
+    <string name="form_phone_country_title">Izwe lenombolo</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Asetshenziswe khathesi</string>
+    <string name="form_phone_country_all">Onke amazwe nezifunda</string>
+    <string name="form_error_required">Kuyadingeka</string>
+    <string name="form_error_not_a_number">Faka inombolo.</string>
+    <string name="form_error_ambiguous_number">Le nombolo ayicacile. Sebenzisa u-%1$s kumadesimali futhi ungafaki izihlukanisi zezinkulungwane.</string>
+    <string name="form_error_format">Ifomethi ayivumelekile.</string>
+    <string name="form_error_below_min">Kufanele kube okungenani u-%1$s.</string>
+    <string name="form_error_above_max">Akufanele kudlule u-%1$s.</string>
+    <string name="form_error_phone_characters">Sebenzisa izinombolo, +, izikhala, amadeshi nabakaki kuphela.</string>
+    <string name="form_error_email">Faka ikheli le-imeyili njenge-igama@example.com.</string>
+    <string name="form_error_no_currency">Ayikho imali esethiwe. Khetha eyodwa kumasethingi.</string>
+    <string name="form_error_scan">Le khodi ayikwazi ukusetshenziswa. Yifunde futhi.</string>
+    <string name="form_error_value">Leli nani alikwazi ukusetshenziswa. Lifake futhi.</string>
+    <string name="form_error_messenger_no_phone">Le sevisi ayibatholi abantu ngenombolo yocingo. Faka igama lomsebenzisi.</string>
+    <string name="form_error_messenger_username">Leli gama lomsebenzisi noma i-ID alivumelekile kule sevisi.</string>
+    <string name="form_error_messenger_link">Lesi sixhumanisi akusona isixhumanisi sephrofayela yale sevisi.</string>
+    <string name="form_error_messenger_workspace">Faka igama le-workspace ekhelini layo (igama.slack.com).</string>
+    <string name="form_error_messenger_name">Faka igama le-app yemilayezo (kuze kube izinhlamvu ezingu-50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Faka okungenani uhlamvu olungu-%d.</item>
+        <item quantity="other">Faka okungenani izinhlamvu ezingu-%d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Sebenzisa uhlamvu olungu-%d kuphela.</item>
+        <item quantity="other">Sebenzisa izinhlamvu ezingu-%d kuphela.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Sebenzisa idesimali elingu-%d kuphela.</item>
+        <item quantity="other">Sebenzisa amadesimali angu-%d kuphela.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Khetha okungenani okukhethwa okungu-%d.</item>
+        <item quantity="other">Khetha okungenani okukhethwa okungu-%d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Khetha okukhethwa okungu-%d kuphela.</item>
+        <item quantity="other">Khetha okukhethwa okungu-%d kuphela.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Akusethiwe</string>
+    <string name="form_boolean_yes">Yebo</string>
+    <string name="form_boolean_no">Hatshi</string>
+    <string name="form_action_clear">Sula</string>
+    <string name="form_time_title">Khetha isikhathi</string>
+    <string name="form_currency_title">Imali</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Inombolo yocingo</string>
+    <string name="form_messenger_kind_username">Igama lomsebenzisi</string>
+    <string name="form_messenger_kind_id">I-ID</string>
+    <string name="form_messenger_name_label">I-app yemilayezo</string>
+    <string name="form_messenger_workspace_label">I-Workspace</string>
+    <string name="form_messenger_member_id_label">I-ID yelungu</string>
+    <string name="form_scan_none">Akukafundwa lutho</string>
+    <string name="form_scan_read">Funda esithombeni</string>
+    <string name="form_scan_read_again">Funda futhi</string>
+    <string name="form_scan_format">Ifomethi: %1$s</string>
+    <string name="form_photos_label">Izithombe</string>
+    <string name="form_clips_label">Imisindo</string>
+</resources>

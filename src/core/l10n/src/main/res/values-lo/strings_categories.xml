@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ຍັງບໍ່ມີໝວດໝູ່</string>
+    <string name="categories_empty_body">ໝວດໝູ່ທີ່ທ່ານເພີ່ມຈະສະແດງຢູ່ບ່ອນນີ້. ແຕ່ລະໝວດໝູ່ສາມາດມີໝວດໝູ່ຍ່ອຍໄດ້.</string>
+    <string name="categories_no_match">ບໍ່ມີໝວດໝູ່ທີ່ກົງກັບການຊອກຫາຂອງທ່ານ.</string>
+    <string name="categories_new_title">ໝວດໝູ່ໃໝ່</string>
+    <string name="categories_name_label">ຊື່</string>
+    <string name="categories_parent_label">ໝວດໝູ່ຫຼັກ</string>
+    <string name="categories_parent_none">ບໍ່ມີ (ລະດັບເທິງສຸດ)</string>
+    <string name="categories_parent_locked">ໝວດໝູ່ນີ້ມີໝວດໝູ່ຍ່ອຍ, ສະນັ້ນມັນຈຶ່ງຢູ່ລະດັບເທິງສຸດ.</string>
+    <string name="categories_unsaved_body">ການປ່ຽນແປງຂອງທ່ານໃນໝວດໝູ່ນີ້ຍັງບໍ່ໄດ້ບັນທຶກ. ຖ້າທ່ານອອກຕອນນີ້, ມັນຈະຫາຍໄປ.</string>
+    <string name="categories_save_failed">ບັນທຶກໝວດໝູ່ບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="categories_missing">ໝວດໝູ່ນີ້ບໍ່ມີອີກແລ້ວ.</string>
+    <string name="categories_delete_title">ລຶບໝວດໝູ່ນີ້ບໍ?</string>
+    <string name="categories_delete_body">ໝວດໝູ່ຍ່ອຍຂອງມັນຈະຖືກລຶບນຳ. ລາຍການຍັງຄົງຢູ່; ພຽງແຕ່ເສຍໝວດໝູ່ເຫຼົ່ານີ້. ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້.</string>
+    <string name="categories_delete_subcategories">ໝວດໝູ່ຍ່ອຍ: %1$d</string>
+    <string name="categories_delete_items">ລາຍການທີ່ເຊື່ອມໂຍງ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ບໍ່ມີໝວດໝູ່</string>
+    <string name="categories_item_choose">ເລືອກໝວດໝູ່</string>
+</resources>

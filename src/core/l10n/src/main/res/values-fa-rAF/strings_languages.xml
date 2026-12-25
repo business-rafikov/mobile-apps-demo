@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">دری</string>
+    <string name="languages_group_africa_european">افریقا – زبان‌های اروپایی</string>
+    <string name="languages_group_europe">اروپا</string>
+    <string name="languages_group_africa_indigenous">افریقا – زبان‌های بومی</string>
+    <string name="languages_group_central_asia">آسیای میانه</string>
+    <string name="languages_group_east_asia">آسیای شرقی</string>
+    <string name="languages_group_south_asia">هند، پاکستان و کشورهای همسایه</string>
+    <string name="languages_group_latin_america">امریکای لاتین</string>
+    <string name="languages_group_middle_east">خاورمیانه</string>
+    <string name="languages_group_southeast_asia">جنوب‌شرق آسیا</string>
+    <string name="languages_country_section">زبان‌های %1$s</string>
+    <string name="languages_country_section_unknown">زبان‌های پیشنهادی</string>
+</resources>

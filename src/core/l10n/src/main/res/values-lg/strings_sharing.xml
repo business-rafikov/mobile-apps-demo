@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Ebirala…</string>
+    <string name="sharing_target_save">Tereka ku kyuma</string>
+    <string name="sharing_subject">%1$s – okufulumya ebikwata ku bizinensi, %2$s</string>
+    <string name="sharing_body">Fayiro egattiddwako: %2$s, ebiwandiiko: %1$d</string>
+    <string name="sharing_large_file">Fayiro eno nnene (%1$s). Empeereza za email nnyingi zigaana ezisukka 20 MB.</string>
+    <string name="sharing_app_missing">App eno tegguse. Londa endala.</string>
+    <string name="sharing_file_expired">Fayiro tekyaliwo. Gikole nate.</string>
+    <string name="sharing_saved">Fayiro eterekeddwa</string>
+    <string name="sharing_save_failed">Fayiro tesobodde kuterekebwa. Ddamu ogezeeko.</string>
+    <string name="sharing_history_title">Fayiro ezifulumiziddwa n\'ezigabanyiziddwa</string>
+    <string name="sharing_history_empty">Tewali fayiro</string>
+    <string name="sharing_history_note">Olukalala luno terulaga oba fayiro yatuuse.</string>
+    <string name="sharing_history_other_app">App endala</string>
+    <string name="sharing_history_encrypted">Ekwekeddwa</string>
+</resources>

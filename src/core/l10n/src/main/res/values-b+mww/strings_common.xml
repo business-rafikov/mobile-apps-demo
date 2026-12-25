@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Rov qab</string>
+    <string name="common_busy">Tab tom ua haujlwm…</string>
+    <string name="common_busy_still_working">Tseem tab tom ua. Qhov no yuav siv sij hawm me ntsis.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Tso tseg</string>
+    <string name="common_search_label">Nrhiav</string>
+    <string name="common_search_nothing_found">Tsis pom dab tsi</string>
+    <string name="common_action_retry">Sim dua</string>
+    <string name="common_action_home">Tsev</string>
+    <string name="common_action_filter">Lim</string>
+    <string name="common_action_add_new">Ntxiv tshiab</string>
+    <string name="common_action_delete">Rho tawm</string>
+    <string name="common_action_done">Tiav lawm</string>
+    <string name="common_action_export">Xa tawm</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Tab tom tso tseg…</string>
+    <string name="common_progress_cancel_title">Nres tam sim no?</string>
+    <string name="common_progress_cancel_body">Yam ua tas lawm yuav muab pov tseg.</string>
+    <string name="common_progress_cancel_confirm">Nres</string>
+    <string name="common_progress_cancel_keep">Ua ntxiv</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">创建备份</string>
+    <string name="data_backup_content">备份包含您的所有记录、照片和音频片段，但不包含设置。</string>
+    <string name="data_operation_running">另一项任务仍在运行。请等待其完成。</string>
+    <string name="data_restore">从备份恢复</string>
+    <string name="data_restore_choose">选择备份文件</string>
+    <string name="data_restore_wrong_password">密码错误</string>
+    <string name="data_restore_not_backup">此文件已损坏，或不是本应用的备份。</string>
+    <string name="data_restore_newer">此备份由更高版本的应用创建。请先更新应用。</string>
+    <string name="data_restore_merge">添加到现有数据</string>
+    <string name="data_restore_merge_text">如果两边都有同一条记录，则保留最后更改的版本。</string>
+    <string name="data_restore_replace">替换现有数据</string>
+    <string name="data_restore_replace_text">应用中现有的所有数据将先被删除。</string>
+    <string name="data_restore_done">备份已恢复。</string>
+    <string name="data_restore_links">不再与手机联系人关联的联系人：%1$d</string>
+    <string name="data_retention_keep">记录保留时间</string>
+    <string name="data_retention_forever">永久</string>
+    <string name="data_retention_custom">自定义天数</string>
+    <string name="data_retention_interval">删除过期记录</string>
+    <string name="data_interval_daily">每天</string>
+    <string name="data_interval_weekly">每周</string>
+    <string name="data_interval_biweekly">每 2 周</string>
+    <string name="data_interval_monthly">每月（30 天）</string>
+    <string name="data_retention_tasks">删除过期任务</string>
+    <string name="data_retention_count">现在将删除的记录：%1$s</string>
+    <string name="data_retention_count_tasks">现在将删除的任务：%1$s</string>
+    <string name="data_retention_notice">许多国家/地区的税法和会计法规要求业务记录保存数年。您有责任遵守这些规定。</string>
+    <string name="data_reminder">备份提醒</string>
+    <string name="data_reminder_off">关闭</string>
+    <string name="data_reminder_text">已有一段时间没有备份。如果此设备丢失或损坏，您的数据也会丢失。</string>
+    <string name="data_delete_all">删除所有数据</string>
+    <string name="data_delete_all_text">此应用的所有数据和设置都将从此设备中删除。您已保存或发送的文件会保留。</string>
+    <string name="data_storage_alert">存储空间即将用尽：剩余 %1$s。按目前的速度可能很快就会用完。请释放空间，或创建备份后删除旧记录，或缩短“%2$s”。</string>
+    <string name="data_storage_settings">存储设置</string>
+    <string name="data_settings_open">数据设置</string>
+    <string name="data_storage_close">关闭</string>
+    <string name="data_damaged">此应用的数据已损坏。未删除任何内容。</string>
+</resources>

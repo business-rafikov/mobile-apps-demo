@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">仲未有記錄</string>
+    <string name="records_empty_body_add">你新增嘅記錄會喺度顯示。</string>
+    <string name="records_load_failed">載入唔到記錄。</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">排序：%1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">任何</string>
+    <string name="records_no_match">冇記錄符合你嘅搜尋或者篩選。</string>
+    <string name="records_clear_search_and_filters">清除搜尋同篩選</string>
+    <string name="records_delete_title">刪除呢個記錄？</string>
+    <string name="records_delete_body">佢嘅相、錄音、連結同未儲存嘅修改都會一齊刪除。呢個動作冇得還原。</string>
+    <string name="records_delete_photos">相：%1$d</string>
+    <string name="records_delete_clips">錄音：%1$d</string>
+    <string name="records_delete_many_title">刪除揀咗嘅記錄？</string>
+    <string name="records_delete_many_body">佢哋嘅相、錄音、連結同未儲存嘅修改都會一齊刪除。呢個動作冇得還原。</string>
+    <string name="records_selected_count">已揀：%1$d</string>
+    <string name="records_select_all">全部揀</string>
+    <string name="records_delete_failed">刪除唔到。請再試一次。</string>
+    <string name="records_missing">呢個記錄已經唔存在。</string>
+    <string name="records_item_none">冇記錄</string>
+    <string name="records_item_choose">揀記錄</string>
+    <string name="records_filter_more">更多篩選</string>
+    <string name="records_filter_form_body">顯示喺你用到嘅每一組入面，符合至少一個選項嘅記錄。類別包括佢嘅子類別。</string>
+    <string name="records_filter_task_types">任務類型</string>
+    <string name="records_filter_apply">顯示記錄</string>
+</resources>

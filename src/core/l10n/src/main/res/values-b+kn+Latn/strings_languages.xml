@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Kannada (Latin)</string>
+    <string name="languages_group_africa_european">Offrikaa – yuropiyan bhaashegalu</string>
+    <string name="languages_group_europe">Yurop</string>
+    <string name="languages_group_africa_indigenous">Offrikaa – sthaleeya bhaashegalu</string>
+    <string name="languages_group_central_asia">Madhya eshyaa</string>
+    <string name="languages_group_east_asia">Poorva eshyaa</string>
+    <string name="languages_group_south_asia">Bhaarata, paakistaana mattu nereya deshagalu</string>
+    <string name="languages_group_latin_america">Lyaatin amerika</string>
+    <string name="languages_group_middle_east">Madhyapraachya</string>
+    <string name="languages_group_southeast_asia">Aagneya eshyaa</string>
+    <string name="languages_country_section">%1$s na bhaashegalu</string>
+    <string name="languages_country_section_unknown">Soochisida bhaashegalu</string>
+</resources>

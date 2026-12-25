@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Enweghị ebe ọ bụla</string>
+    <string name="locations_no_match">Enweghị ebe dabara na nzacha gị.</string>
+    <string name="locations_new_title">Ebe ọhụrụ</string>
+    <string name="locations_coordinates_label">Nhazi ebe</string>
+    <string name="locations_coordinates_get">Nweta nhazi ebe</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Izi ezi</string>
+    <string name="locations_accuracy_meters">Izi ezi (m)</string>
+    <string name="locations_measured">Oge atụrụ ya</string>
+    <string name="locations_coordinates_explanation">Ngwa a na-agụ ebe ngwaọrụ a nọ ruo sekọnd 30 ma debe nsonaazụ kacha zie ezie.</string>
+    <string name="locations_precise">Kpọmkwem</string>
+    <string name="locations_approximate">Ihe dịka</string>
+    <string name="locations_failed">Enweghị ike ịchọpụta ebe ọ nọ.</string>
+    <string name="locations_off">Agbanyụrụ ọnọdụ ebe na ngwaọrụ a.</string>
+    <string name="locations_permission_off">Ngwa a enweghị ike iji ọnọdụ ebe nke ngwaọrụ a. Ị nwere ike ikwe ya na ntọala.</string>
+    <string name="locations_item_choose">Họrọ ebe</string>
+</resources>

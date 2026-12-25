@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Panyimpenan parangkat la penno. Kosongngagi kennengngan ban cobana pole.</string>
+    <string name="errors_save_failed">Ta\' bisa nyèmpen. Cobana pole.</string>
+    <string name="errors_settings_unreadable">Pangaturan ta\' bisa ebaca. Cobana pole.</string>
+    <string name="errors_settings_reset">Pangaturan rosak ban ampon eator olang. Parèksa pole.</string>
+</resources>

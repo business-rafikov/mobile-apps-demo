@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Zaxira nusxa yaratish</string>
+    <string name="data_backup_content">Zaxira nusxada barcha yozuvlaringiz, rasmlaringiz va audiokliplaringiz bor, lekin sozlamalar yoʻq.</string>
+    <string name="data_operation_running">Boshqa vazifa hali bajarilmoqda. U tugaguncha kuting.</string>
+    <string name="data_restore">Zaxira nusxadan tiklash</string>
+    <string name="data_restore_choose">Zaxira nusxa faylini tanlash</string>
+    <string name="data_restore_wrong_password">Parol notoʻgʻri</string>
+    <string name="data_restore_not_backup">Bu fayl shikastlangan yoki bu ilovaning zaxira nusxasi emas.</string>
+    <string name="data_restore_newer">Bu zaxira nusxa ilovaning yangiroq versiyasida yaratilgan. Avval ilovani yangilang.</string>
+    <string name="data_restore_merge">Mavjud maʼlumotlarga qoʻshish</string>
+    <string name="data_restore_merge_text">Yozuv ikkalasida ham boʻlsa, oxirgi oʻzgartirilgan versiyasi saqlanadi.</string>
+    <string name="data_restore_replace">Mavjud maʼlumotlarni almashtirish</string>
+    <string name="data_restore_replace_text">Avval ilovadagi hozirgi barcha maʼlumotlar oʻchiriladi.</string>
+    <string name="data_restore_done">Zaxira nusxa tiklandi.</string>
+    <string name="data_restore_links">Telefon kontaktiga endi bogʻlanmagan kontaktlar: %1$d</string>
+    <string name="data_retention_keep">Yozuvlarni saqlash muddati</string>
+    <string name="data_retention_forever">Doimo</string>
+    <string name="data_retention_custom">Kunlar sonini o‘zingiz tanlang</string>
+    <string name="data_retention_interval">Muddati o‘tgan yozuvlarni o‘chirish</string>
+    <string name="data_interval_daily">Har kuni</string>
+    <string name="data_interval_weekly">Har hafta</string>
+    <string name="data_interval_biweekly">Har 2 haftada</string>
+    <string name="data_interval_monthly">Har oy (30 kun)</string>
+    <string name="data_retention_tasks">Muddati o‘tgan vazifalarni o‘chirish</string>
+    <string name="data_retention_count">Hozir o‘chiriladigan yozuvlar: %1$s</string>
+    <string name="data_retention_count_tasks">Hozir o‘chiriladigan vazifalar: %1$s</string>
+    <string name="data_retention_notice">Ko‘p mamlakatlarda soliq va buxgalteriya qonunlari biznes yozuvlarini bir necha yil saqlashni talab qiladi. Ularga rioya qilish uchun Siz javobgarsiz.</string>
+    <string name="data_reminder">Zaxira nusxa eslatmasi</string>
+    <string name="data_reminder_off">O‘chiq</string>
+    <string name="data_reminder_text">Anchadan beri zaxira nusxa yaratilmagan. Bu qurilma yo‘qolsa yoki buzilsa, ma’lumotlaringiz ham yo‘qoladi.</string>
+    <string name="data_delete_all">Barcha ma’lumotlarni o‘chirish</string>
+    <string name="data_delete_all_text">Bu ilovaning barcha ma’lumotlari va sozlamalari bu qurilmadan o‘chiriladi. Siz saqlagan yoki yuborgan fayllar qoladi.</string>
+    <string name="data_storage_alert">Xotira deyarli toʻldi: %1$s boʻsh. Shu surʼatda u tez orada tugashi mumkin. Joy boʻshating yoki zaxira nusxa yaratib, eski yozuvlarni oʻchiring yoxud “%2$s” muddatini qisqartiring.</string>
+    <string name="data_storage_settings">Xotira sozlamalari</string>
+    <string name="data_settings_open">Maʼlumot sozlamalari</string>
+    <string name="data_storage_close">Yopish</string>
+    <string name="data_damaged">Bu ilovaning ma’lumotlari buzilgan. Hech narsa o‘chirilmagan.</string>
+</resources>

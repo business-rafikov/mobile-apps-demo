@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">डिवाइस की स्टोरेज भर गई है। कुछ जगह खाली करें और फिर से कोशिश करें।</string>
+    <string name="errors_save_failed">सेव नहीं हो सका। फिर से कोशिश करें।</string>
+    <string name="errors_settings_unreadable">सेटिंग पढ़ी नहीं जा सकती। फिर से कोशिश करें।</string>
+    <string name="errors_settings_reset">सेटिंग खराब हो गई थी और रीसेट कर दी गई है। उसे जाँच लें।</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ކިޔުން</string>
+    <string name="capture_qr_tips_body">QR ކިޔެނީ މި ޑިވައިސްގައި ތިޔަބޭފުޅާގެ ފޮޓޯއިންނެވެ. ރަނގަޅު ނަތީޖާއަށް:\n• އެއް QR ގެ ފޮޓޯ އެކަނި ނަގާށެވެ. ފޮޓޯގައި ތަފާތު ގިނަ QR ފެންނަނަމަ، އެއްވެސް QR އެއް ނުކިޔޭނެއެވެ.\n• މުޅި QR ފޮޓޯގެ ތެރޭގައި ބަހައްޓާށެވެ، އޭގެ ވަށައިގެން ހުންނަ އަލި ކައިރިވެސް ހިމެނޭގޮތަށެވެ.\n• QR ސާފުކޮށް، އަލި ފުދިގެން، ވަރަށް ކުޑަނުވެ، ކުރިމަތިން ނެގިކަން ކަށަވަރުކުރައްވާށެވެ.\n• ވިދުން، ފޮޅުން އަދި ވަޅިވެފައިވާ ތަންތަނުން ދުރުހެލިވާށެވެ.\nބައެއް QR ނުކިޔޭނެއެވެ: ހަލާކުވެފައިވާ ނުވަތަ ގިނައިން ޒީނަތްކޮށްފައިވާ (ބޮޑު ލޯގޯ، ކުޑަ ކޮންޓްރާސްޓް)، Micro QR އާއި ދިގު QR ފަދަ ކުޑަ ބާވަތްތައް، ގުޅިފައިވާ ގިނަ code ތަކަށް ބަހާފައިވާ QR، އަދި އެހެން ބާވަތްތަކުގެ barcode.</string>
+    <string name="capture_barcode_tips_title">barcode ކިޔުން</string>
+    <string name="capture_barcode_tips_body">barcode ކިޔެނީ މި ޑިވައިސްގައި ތިޔަބޭފުޅާގެ ފޮޓޯއިންނެވެ. ރަނގަޅު ނަތީޖާއަށް:\n• އެއް barcode ގެ ފޮޓޯ އެކަނި ނަގާށެވެ. ފޮޓޯގައި ތަފާތު ގިނަ barcode ފެންނަނަމަ، އެއްވެސް barcode އެއް ނުކިޔޭނެއެވެ.\n• މުޅި barcode ފޮޓޯގެ ތެރޭގައި ބަހައްޓާށެވެ، ދެކޮޅުގައި ހުންނަ އަލި ކައިރިތައްވެސް ހިމެނޭގޮތަށެވެ.\n• ކެމެރާ ސީދާކޮށް ހިފައި، ރޮނގުތަކުން ފޮޓޯގެ ފުޅާމިނުގެ ބޮޑުބައެއް ފުރޭވަރަށް ކައިރިކޮށް ބަހައްޓާށެވެ، އަދި އެ ސާފުކަން ކަށަވަރުކުރައްވާށެވެ.\n• ވިދުމާއި ވަޅިވެފައިވާ ތަންތަނުން ދުރުހެލިވާށެވެ.\nބައެއް barcode ނުކިޔޭނެއެވެ: ހަލާކުވެފައިވާ، ކަނޑާލެވިފައިވާ ނުވަތަ ވަރަށް ކުޑަ، އެއްޗެއްގެ މައްޗަށް އަނެއްޗެއް ބަހައްޓާފައިވާ barcode، އަދި QR ފަދަ 2D code.</string>
+    <string name="capture_action_save">ސޭވްކުރައްވާ</string>
+    <string name="capture_saved">ރެކޯޑު ސޭވްކުރެވިއްޖެ</string>
+    <string name="capture_save_failed">ރެކޯޑު ސޭވްނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="capture_unsaved_title">ލިޔުނު އެއްޗެހި ދޫކޮށްލަންތޯ؟</string>
+    <string name="capture_unsaved_body">މި ރެކޯޑު އަދި ސޭވްނުކުރެވޭ. މިހާރު ދޫކޮށްލައްވައިފިނަމަ، ލިޔުއްވި އެއްޗެހި ގެއްލިގެންދާނެއެވެ.</string>
+    <string name="capture_unsaved_discard">ދޫކޮށްލާ</string>
+    <string name="capture_unsaved_keep">ބަދަލުކުރުން ކުރިއަށް</string>
+    <string name="capture_draft_resume_text">%1$s ގެ ސޭވްނުކުރެވޭ ރެކޯޑެއް ތިޔަބޭފުޅާގެ އަތުގައި އެބައޮތް.</string>
+    <string name="capture_draft_resume_changes_text">%1$s ގެ ސޭވްނުކުރެވޭ ބަދަލުތަކެއް ތިޔަބޭފުޅާގެ އަތުގައި އެބައޮތް.</string>
+    <string name="capture_draft_resume">ކުރިއަށް</string>
+    <string name="capture_draft_discard">އެއީ ދޫކޮށްލާ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d ފޮޓޯގެ ތެރެއިން %1$d</item>
+        <item quantity="other">%2$d ފޮޓޯގެ ތެރެއިން %1$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">މަދުވެގެން %d ފޮޓޯ އިތުރުކުރައްވާ.</item>
+        <item quantity="other">މަދުވެގެން %d ފޮޓޯ އިތުރުކުރައްވާ.</item>
+    </plurals>
+    <string name="capture_photo_take">ފޮޓޯ ނަގާ</string>
+    <string name="capture_photo_choose">ފޮޓޯ ހޮވާ</string>
+    <string name="capture_photo_description">ފޮޓޯ %1$d</string>
+    <string name="capture_attachment_earlier">ކުރިއަށް</string>
+    <string name="capture_attachment_later">ފަހަތަށް</string>
+    <string name="capture_attachment_remove">ފުހެލާ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d އޯޑިއޯ ކްލިޕްގެ ތެރެއިން %1$d</item>
+        <item quantity="other">%2$d އޯޑިއޯ ކްލިޕްގެ ތެރެއިން %1$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">މަދުވެގެން %d އޯޑިއޯ ކްލިޕް އިތުރުކުރައްވާ.</item>
+        <item quantity="other">މަދުވެގެން %d އޯޑިއޯ ކްލިޕް އިތުރުކުރައްވާ.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ކޮންމެ ކްލިޕަކަށް %1$s އަށް</string>
+    <string name="capture_audio_clip">ކްލިޕް %1$d، %2$s</string>
+    <string name="capture_audio_play">ޖައްސަވާ</string>
+    <string name="capture_audio_stop_playback">ހުއްޓުވާ</string>
+    <string name="capture_audio_record">ރެކޯޑުކުރައްވާ</string>
+    <string name="capture_audio_choose">އޯޑިއޯ ފައިލު ހޮވާ</string>
+    <string name="capture_audio_recording">ރެކޯޑުކުރަނީ %1$s</string>
+    <string name="capture_audio_stop_recording">ހުއްޓުވާ</string>
+    <string name="capture_media_processing">ޕްރޮސެސްކުރަނީ…</string>
+    <string name="capture_microphone_title">މައިކްރޯފޯން</string>
+    <string name="capture_microphone_explanation">އޯޑިއޯ ކްލިޕް ރެކޯޑުކުރުމަށް މި އެޕަށް މައިކްރޯފޯނަށް ވަނުމުގެ ހުއްދަ ބޭނުންވެއެވެ. ރެކޯޑުކުރަނީ ހަމައެކަނި ތިޔަބޭފުޅާ ކްލިޕެއް ރެކޯޑުކުރައްވާއިރުއެވެ، އަދި ކްލިޕްތައް ބަހައްޓަނީ މި ޑިވައިސްގައެވެ.</string>
+    <string name="capture_microphone_continue">ކުރިއަށް</string>
+    <string name="capture_microphone_off">މި އެޕަށް މައިކްރޯފޯނަށް ވަނުމުގެ ހުއްދަ ބަންދުކޮށްފައިވާތީ ރެކޯޑެއް ނުކުރެވޭނެއެވެ. އެޕުގެ ސެޓިންގްސްއިން އެ ހުޅުއްވައިލެވޭނެއެވެ، ނުވަތަ އޯޑިއޯ ފައިލު އިތުރުކުރެވޭނެއެވެ.</string>
+    <string name="capture_microphone_settings">ސެޓިންގްސް ހުޅުވާ</string>
+    <string name="capture_scan_take_picture">ފޮޓޯ ނަގާ</string>
+    <string name="capture_scan_choose_picture">ފޮޓޯ ހޮވާ</string>
+    <string name="capture_scan_not_found">ފޮޓޯގައި އެއްވެސް code އެއް ނުފެނުނު. ލަފާތައް ބައްލަވައި އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="capture_scan_several">ފޮޓޯގައި ގިނަ code ތަކެއް އެބަހުއްޓެވެ. އެއް code ގެ ފޮޓޯ އެކަނި ނަގާ.</string>
+    <string name="capture_scan_unreadable">މި ފޮޓޯ ނުކިޔޭނެއެވެ.</string>
+    <string name="capture_photo_limit">ރެކޯޑުގައި ހުއްދަ އެންމެ ގިނަ ފޮޓޯ މިހާރުވެސް އެބަހުއްޓެވެ.</string>
+    <string name="capture_photo_unreadable">މި ފޮޓޯ ބޭނުންނުކުރެވޭނެއެވެ.</string>
+    <string name="capture_audio_limit">ރެކޯޑުގައި ހުއްދަ އެންމެ ގިނަ އޯޑިއޯ ކްލިޕް މިހާރުވެސް އެބަހުއްޓެވެ.</string>
+    <string name="capture_audio_too_long">މި އޯޑިއޯ ކްލިޕް ވަރަށް ދިގެވެ.</string>
+    <string name="capture_audio_unreadable">މި އޯޑިއޯ ފައިލު ބޭނުންނުކުރެވޭނެއެވެ.</string>
+    <string name="capture_audio_recording_failed">ރެކޯޑުކުރުން ފެށިނުގަތެވެ. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="capture_audio_playback_failed">މި އޯޑިއޯ ކްލިޕް ނުޖެހޭނެއެވެ.</string>
+</resources>

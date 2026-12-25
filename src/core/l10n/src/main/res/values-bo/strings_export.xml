@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">རྣམ་གཞག</string>
+    <string name="export_file_summary">བསྡུས་དོན།</string>
+    <string name="export_file_created">བཟོས་དུས།</string>
+    <string name="export_count">ཟིན་ཐོ། %1$d</string>
+    <string name="export_format_xlsx">རེའུ་མིག་ཡིག་ཆ། (XLSX)</string>
+    <string name="export_format_csv">རེའུ་མིག་སྟབས་བདེ། (CSV)</string>
+    <string name="export_format_txt">ཀློག་རུང་བའི་ཡི་གེ (TXT)</string>
+    <string name="export_include_photos">པར་ཚུད་པ།</string>
+    <string name="export_include_audio">སྒྲ་ཆ་ཚུད་པ།</string>
+    <string name="export_state_protected">ཡིག་ཆ་རྣམས་གསང་ཚིག་གིས་སྲུང་ངེས།</string>
+    <string name="export_state_unprotected">ཡིག་ཆ་རྣམས་སྲུང་སྐྱོབ་མེད། ཡིག་ཆ་འབྱོར་མཁན་སུས་ཀྱང་ཀློག་ཐུབ། འཕྲིན་ཐུང་ངམ་གློག་འཕྲིན་ཞབས་ཞུའང་ཚུད།</string>
+    <string name="export_password_label">གསང་ཚིག</string>
+    <string name="export_password_show">གསང་ཚིག་སྟོན།</string>
+    <string name="export_password_hide">གསང་ཚིག་སྦས།</string>
+    <string name="export_password_generate">གསང་ཚིག་བཟོས།</string>
+    <string name="export_password_too_short">ཉུང་མཐར་ཡིག་འབྲུ་ %1$d བེད་སྤྱོད་བྱེད་རོགས།</string>
+    <string name="export_password_weak">གསང་ཚིག་སྟོབས་ཆུང་།</string>
+    <string name="export_password_medium">གསང་ཚིག་འབྲིང་བ།</string>
+    <string name="export_password_strong">གསང་ཚིག་སྟོབས་ཆེན།</string>
+    <string name="export_password_guidance">གསང་ཚིག་དེ་ཡིག་ཆ་དང་མི་འདྲ་བའི་ལམ་ནས་སྐུར་རོགས། འབྱོར་མཁན་ལ་ AES གསང་སྡོམ་བྱས་པའི་ ZIP ཡིག་ཆ་ཁ་ཕྱེ་ཐུབ་པའི་མཉེན་ཆས་དགོས། དཔེར་ན། 7-Zip དང་ WinRAR ཡང་ན་ Keka།</string>
+    <string name="export_notice_title">ཕྱིར་འདྲེན་མ་བྱས་གོང་།</string>
+    <string name="export_notice_body">• ཡིག་ཆ་དེ་མཉེན་ཆས་འདིའི་སྲུང་སྐྱོབ་ལས་ཕྱིར་ཐོན།\n• སུས་འབྱོར་བ་དང་ཇི་ལྟར་སྐུར་བའི་འགན་ཁྱེད་ལ་ཡོད།\n• འཕྲིན་ཐུང་ངམ་གློག་འཕྲིན་བརྒྱུད་བསྐུར་བའི་སྒེར་གྱི་གཞི་གྲངས་ལ་གཞི་གྲངས་སྲུང་སྐྱོབ་ཁྲིམས་ལུགས་འཁྱོལ་སྲིད།</string>
+    <string name="export_notice_hide">ཡང་བསྐྱར་མ་སྟོན།</string>
+    <string name="export_create">ཡིག་ཆ་བཟོས།</string>
+    <string name="export_phase_preparing">གྲ་སྒྲིག་བྱེད་བཞིན་པ…</string>
+    <string name="export_phase_records">ཟིན་ཐོ་འབྲི་བཞིན་པ…</string>
+    <string name="export_phase_attachments">པར་དང་སྒྲ་ཆ་སྣོན་བཞིན་པ…</string>
+    <string name="export_phase_finishing">མཇུག་སྒྲིལ་བཞིན་པ…</string>
+    <string name="export_failed">ཡིག་ཆ་བཟོ་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="export_storage_full">ས་སྟོང་མི་འདང་། ཉུང་མཐར་ %1$s སྟོང་པ་བཟོས་ནས་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="export_ready">ཡིག་ཆ་གྲ་སྒྲིག་ཟིན།</string>
+    <string name="export_ready_details">%1$s། %2$s</string>
+</resources>

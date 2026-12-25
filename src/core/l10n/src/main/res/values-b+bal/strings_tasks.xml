@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">انگت ہچ کار نیست</string>
+    <string name="tasks_empty_body">شمئے گیش کتگیں کار اِدا پیش دارنت.</string>
+    <string name="tasks_no_match">شمئے فلٹر ءِ ہمراہ ہچ کار در نہ بوت.</string>
+    <string name="tasks_new_title">نوکیں کار</string>
+    <string name="tasks_show_done">سرجم بوتگیں کاراں پیش بدار</string>
+    <string name="tasks_description_label">بیان</string>
+    <string name="tasks_details_label">تفصیل</string>
+    <string name="tasks_severity_label">اہمیت</string>
+    <string name="tasks_severity_standard">سادہ</string>
+    <string name="tasks_severity_important">المی</string>
+    <string name="tasks_severity_critical">سک المی</string>
+    <string name="tasks_type_task">کار</string>
+    <string name="tasks_type_issue">جنجال</string>
+    <string name="tasks_deadline_label">گڈی وہد</string>
+    <string name="tasks_cost_label">ہرچ</string>
+    <string name="tasks_done_label">سرجم</string>
+    <string name="tasks_assignee_label">زمہ وار</string>
+    <string name="tasks_assignee_choose">زمہ وار گچین بکنیت</string>
+    <string name="tasks_item_choose">کار گچین بکنیت</string>
+</resources>

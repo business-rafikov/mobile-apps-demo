@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Indawo yokugcina yesixhobo izele. Khulula indawo uze uzame kwakhona.</string>
+    <string name="errors_save_failed">Ukugcina akuphumelelanga. Zama kwakhona.</string>
+    <string name="errors_settings_unreadable">Iisetingi azifundeki. Zama kwakhona.</string>
+    <string name="errors_settings_reset">Iisetingi bezonakele kwaye zibuyiselwe ekuqaleni. Zijonge.</string>
+</resources>

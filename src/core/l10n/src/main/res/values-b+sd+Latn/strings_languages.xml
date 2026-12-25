@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Sindhi (Latin)</string>
+    <string name="languages_group_africa_european">Africa – Europi bolyoon</string>
+    <string name="languages_group_europe">Europ</string>
+    <string name="languages_group_africa_indigenous">Africa – Maqami bolyoon</string>
+    <string name="languages_group_central_asia">Wich Asia</string>
+    <string name="languages_group_east_asia">Odar Asia</string>
+    <string name="languages_group_south_asia">Bharat, Pakistan ain parisri mulk</string>
+    <string name="languages_group_latin_america">Latini America</string>
+    <string name="languages_group_middle_east">Wichoon Owir</string>
+    <string name="languages_group_southeast_asia">Dakhan Odar Asia</string>
+    <string name="languages_country_section">%1$s joon bolyoon</string>
+    <string name="languages_country_section_unknown">Sujhayal bolyoon</string>
+</resources>

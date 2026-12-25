@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ndaipóri gueteri mba\'eñemohenda</string>
+    <string name="categories_empty_body">Umi mba\'eñemohenda emoĩva ojehecháta ko\'ápe. Peteĩteĩ mba\'eñemohenda ikatu oguereko mba\'eñemohenda michĩ.</string>
+    <string name="categories_no_match">Ndaipóri mba\'eñemohenda ojojogua rehekávare.</string>
+    <string name="categories_new_title">Mba\'eñemohenda pyahu</string>
+    <string name="categories_name_label">Téra</string>
+    <string name="categories_parent_label">Mba\'eñemohenda guasu</string>
+    <string name="categories_parent_none">Mba\'eve (yvatevéva)</string>
+    <string name="categories_parent_locked">Ko mba\'eñemohenda oguereko mba\'eñemohenda michĩ, upévare opyta yvatevévape.</string>
+    <string name="categories_unsaved_body">Ne ñemoambue ko mba\'eñemohendápe ndoñeñongatúi gueteri. Resẽramo ko\'ág̃a, okañýta.</string>
+    <string name="categories_save_failed">Ndaikatúi oñeñongatu mba\'eñemohenda. Eha\'ã jey.</string>
+    <string name="categories_missing">Ko mba\'eñemohenda ndaipóri véima.</string>
+    <string name="categories_delete_title">¿Ojepe\'ápa ko mba\'eñemohenda?</string>
+    <string name="categories_delete_body">Oñembogue avei imba\'eñemohenda michĩ. Jehaikuéra opyta; ohejánte ko\'ã mba\'eñemohenda. Kóva ndaikatúi oñemboguejey.</string>
+    <string name="categories_delete_subcategories">Mba\'eñemohenda michĩ: %1$d</string>
+    <string name="categories_delete_items">Jehai joajupyre: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ndaipóri mba\'eñemohenda</string>
+    <string name="categories_item_choose">Eiporavo mba\'eñemohenda</string>
+</resources>

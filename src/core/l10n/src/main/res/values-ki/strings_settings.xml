@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Mothe</string>
+    <string name="settings_section_data">Ndeta</string>
+    <string name="settings_language">Rũthiomi rwa app</string>
+    <string name="settings_system_default">Ta mũtambo</string>
+    <string name="settings_region">Mũhari wa gĩcigo</string>
+    <string name="settings_theme">Mũhianĩre</string>
+    <string name="settings_theme_light">Ũtheri</string>
+    <string name="settings_theme_dark">Nduma</string>
+    <string name="settings_currency_change">Mbeeca iria ciandĩkĩtwo itigarũrũkaga namba, ironanagio o na mbeeca njerũ tu.</string>
+    <string name="settings_icon_style">Mũhianĩre wa icon</string>
+    <string name="settings_icon_multicolored">Marangi maingĩ</string>
+    <string name="settings_icon_black_white">Mũirũ na mwerũ</string>
+    <string name="settings_export_format">Mũhari wa mbere</string>
+    <string name="settings_export_delimiter">Mũgayania wa CSV</string>
+    <string name="settings_delimiter_region">Kũringana na gĩcigo</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikoloni (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Rũthiomi rwa kũrutĩra</string>
+    <string name="settings_same_as_app">Ta app</string>
+    <string name="settings_export_region">Mũhari wa gĩcigo wa kũrutĩra</string>
+    <string name="settings_export_machine">Nĩ ũndũ wa kombiuta (ISO)</string>
+    <string name="settings_export_value_keys">Ongerera kondi cia thogora</string>
+    <string name="settings_export_recipient">Mwamũkĩri wa email wa mbere</string>
+    <string name="settings_export_subject">Kĩongo kĩa email</string>
+    <string name="settings_export_notice">Onania ũmenyithia wa hitho mbere ya kũruta</string>
+    <string name="settings_search_accents">Gwetha gũtirũmbũyagia imenyithia cia mũgambo</string>
+</resources>

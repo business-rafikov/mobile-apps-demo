@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">பின்செல்</string>
+    <string name="common_busy">வேலை நடக்கிறது…</string>
+    <string name="common_busy_still_working">இன்னும் வேலை நடக்கிறது. இதற்குச் சிறிது நேரம் ஆகலாம்.</string>
+    <string name="common_action_ok">சரி</string>
+    <string name="common_action_cancel">ரத்துசெய்</string>
+    <string name="common_search_label">தேடு</string>
+    <string name="common_search_nothing_found">எதுவும் கிடைக்கவில்லை</string>
+    <string name="common_action_retry">மீண்டும் முயல்</string>
+    <string name="common_action_home">முகப்பு</string>
+    <string name="common_action_filter">வடிகட்டு</string>
+    <string name="common_action_add_new">புதியதைச் சேர்</string>
+    <string name="common_action_delete">நீக்கு</string>
+    <string name="common_action_done">முடிந்தது</string>
+    <string name="common_action_export">ஏற்றுமதி</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">ரத்தாகிறது…</string>
+    <string name="common_progress_cancel_title">இப்போது நிறுத்தவா?</string>
+    <string name="common_progress_cancel_body">இதுவரை செய்தவை நீக்கப்படும்.</string>
+    <string name="common_progress_cancel_confirm">நிறுத்து</string>
+    <string name="common_progress_cancel_keep">தொடர்</string>
+</resources>

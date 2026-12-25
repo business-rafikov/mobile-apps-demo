@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Pa en nimero telefonn valid. Koriz li, oubyen swazir son pei e tir bann sif an plis.</string>
+    <string name="form_phone_country_choose">Swazir pei</string>
+    <string name="form_phone_country_title">Pei nimero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Servi resaman</string>
+    <string name="form_phone_country_all">Tou pei ek rezyon</string>
+    <string name="form_error_required">Obligatwar</string>
+    <string name="form_error_not_a_number">Antre en nimero.</string>
+    <string name="form_error_ambiguous_number">Sa nimero pa kler. Servi %1$s pour desimal e pa met separater milye.</string>
+    <string name="form_error_format">Format pa valid.</string>
+    <string name="form_error_below_min">I devret omwen %1$s.</string>
+    <string name="form_error_above_max">I devret pa plis ki %1$s.</string>
+    <string name="form_error_phone_characters">Servi zis sif, +, lespas, tire ek parantez.</string>
+    <string name="form_error_email">Antre en ladres email parey name@example.com.</string>
+    <string name="form_error_no_currency">Napa okenn monnen ki\'n ganny fikse. Swazir enn dan Paramet.</string>
+    <string name="form_error_scan">Sa code pa kapab ganny servi. Lir li ankor.</string>
+    <string name="form_error_value">Sa valer pa kapab ganny servi. Antre li ankor.</string>
+    <string name="form_error_messenger_no_phone">Sa servis pa rod dimoun par nimero telefonn. Antre non itilizater.</string>
+    <string name="form_error_messenger_username">Sa non itilizater oubyen ID pa valid pour sa servis.</string>
+    <string name="form_error_messenger_link">Sa lyen pa en lyen profil sa servis.</string>
+    <string name="form_error_messenger_workspace">Antre non workspace depi son ladres (name.slack.com).</string>
+    <string name="form_error_messenger_name">Antre non messenger (ziska 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Antre omwen %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Servi pa plis ki %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Servi pa plis ki %d sif desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Swazir omwen %d opsyon.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Swazir pa plis ki %d opsyon.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Pa fikse</string>
+    <string name="form_boolean_yes">Wi</string>
+    <string name="form_boolean_no">Non</string>
+    <string name="form_action_clear">Efase</string>
+    <string name="form_time_title">Swazir lerla</string>
+    <string name="form_currency_title">Monnen</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nimero telefonn</string>
+    <string name="form_messenger_kind_username">Non itilizater</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID manm</string>
+    <string name="form_scan_none">Pa ankor lir nanryen</string>
+    <string name="form_scan_read">Lir depi foto</string>
+    <string name="form_scan_read_again">Lir ankor</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip odyo</string>
+</resources>

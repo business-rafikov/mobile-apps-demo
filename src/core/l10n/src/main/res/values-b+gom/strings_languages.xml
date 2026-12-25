@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">कोंकणी</string>
+    <string name="languages_group_africa_european">आफ्रिका – युरोपी भासो</string>
+    <string name="languages_group_europe">युरोप</string>
+    <string name="languages_group_africa_indigenous">आफ्रिका – स्थानीक भासो</string>
+    <string name="languages_group_central_asia">मध्य आशिया</string>
+    <string name="languages_group_east_asia">उदेंत आशिया</string>
+    <string name="languages_group_south_asia">भारत, पाकिस्तान आनी शेजारी देश</string>
+    <string name="languages_group_latin_america">लॅटिन अमेरिका</string>
+    <string name="languages_group_middle_east">मध्य उदेंत</string>
+    <string name="languages_group_southeast_asia">आग्नेय आशिया</string>
+    <string name="languages_country_section">%1$s च्यो भासो</string>
+    <string name="languages_country_section_unknown">सुचयल्ल्यो भासो</string>
+</resources>

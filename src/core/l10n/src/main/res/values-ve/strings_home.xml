@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Zwithu</string>
+    <string name="home_section_tasks">Mishumo</string>
+    <string name="home_section_contacts">Vhane na kwamana navho</string>
+    <string name="home_section_groups">Zwigwada</string>
+    <string name="home_section_categories">Tshaka</string>
+    <string name="home_section_locations">Fhethu</string>
+    <string name="home_section_settings">Dzisethingi</string>
+    <string name="home_action_new_item">Tshithu tshiswa</string>
+</resources>

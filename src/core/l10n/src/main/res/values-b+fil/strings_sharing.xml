@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Iba pa…</string>
+    <string name="sharing_target_save">I-save sa device</string>
+    <string name="sharing_subject">%1$s – pag-export ng data, %2$s</string>
+    <string name="sharing_body">Nakalakip na file: %2$s, mga tala: %1$d</string>
+    <string name="sharing_large_file">Malaki ang file na ito (%1$s). Maraming serbisyo ng email ang hindi tumatanggap ng attachment na higit sa 20 MB.</string>
+    <string name="sharing_app_missing">Hindi mabuksan ang app na ito. Pumili ng iba.</string>
+    <string name="sharing_file_expired">Wala na ang file. Gawin ulit ito.</string>
+    <string name="sharing_saved">Na-save ang file</string>
+    <string name="sharing_save_failed">Hindi ma-save ang file. Subukan ulit.</string>
+    <string name="sharing_history_title">Mga na-export at ibinahaging file</string>
+    <string name="sharing_history_empty">Wala pang file</string>
+    <string name="sharing_history_note">Hindi ipinapakita ng listahang ito kung nakarating ang file.</string>
+    <string name="sharing_history_other_app">Ibang app</string>
+    <string name="sharing_history_encrypted">Naka-encrypt</string>
+</resources>

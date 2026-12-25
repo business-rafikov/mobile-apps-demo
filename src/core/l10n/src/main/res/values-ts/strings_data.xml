@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Endla backup</string>
+    <string name="data_backup_content">Backup yi na tirhekhodo ta wena hinkwato, swifaniso ni tikhilipi ta mpfumawulo, kambe ku nga ri swiyimiso.</string>
+    <string name="data_operation_running">Ntirho wun\'wana wa ha tirha. Yimela ku kondza wu hela.</string>
+    <string name="data_restore">Vuyisa ku suka eka backup</string>
+    <string name="data_restore_choose">Hlawula fayili ya backup</string>
+    <string name="data_restore_wrong_password">Phasiwedi yi hoxekile</string>
+    <string name="data_restore_not_backup">Fayili leyi yi onhakile kumbe a hi backup ya app leyi.</string>
+    <string name="data_restore_newer">Backup leyi yi endliwe hi vhexini leyintshwa ya app. Sungula hi ku pfuxeta app.</string>
+    <string name="data_restore_merge">Engetela eka data leyi nga kona</string>
+    <string name="data_restore_merge_text">Loko rhekhodo yi ri eka hinkwaswo swimbirhi, ku hlayisiwa vhexini leyi cinciweke ro hetelela.</string>
+    <string name="data_restore_replace">Siva data leyi nga kona</string>
+    <string name="data_restore_replace_text">Data hinkwayo leyi nga eka app sweswi yi sungula hi ku suriwa.</string>
+    <string name="data_restore_done">Backup yi vuyisiwile.</string>
+    <string name="data_restore_links">Lava u vulavulaka na vona lava nga ha hlanganisiwangiki na wa riqingho: %1$d</string>
+    <string name="data_retention_keep">Hlayisa tirhekhodo nkarhi wa</string>
+    <string name="data_retention_forever">Hi laha ku nga heriki</string>
+    <string name="data_retention_custom">Nhlayo ya masiku leyi u yi lavaka</string>
+    <string name="data_retention_interval">Sula tirhekhodo leti hundzeke</string>
+    <string name="data_interval_daily">Siku na siku</string>
+    <string name="data_interval_weekly">Vhiki na vhiki</string>
+    <string name="data_interval_biweekly">Mavhiki hinkwawo ya 2</string>
+    <string name="data_interval_monthly">Hi n\'hweti (masiku ya 30)</string>
+    <string name="data_retention_tasks">Sula mintirho leyi hundzeke</string>
+    <string name="data_retention_count">Tirhekhodo leti nga ta suriwa sweswi: %1$s</string>
+    <string name="data_retention_count_tasks">Mintirho leyi nga ta suriwa sweswi: %1$s</string>
+    <string name="data_retention_notice">Ematikweni yo tala, milawu ya xibalo ni ya tiakhawunti yi lava leswaku tirhekhodo ta bindzu ti hlayisiwa malembe yo hlaya. I vutihlamuleri bya wena ku yi landzela.</string>
+    <string name="data_reminder">Xitsundzuxo xa backup</string>
+    <string name="data_reminder_off">Xi timiwile</string>
+    <string name="data_reminder_text">Ku hundzile nkarhi ku nga endliwanga backup. Loko xitirhisiwa lexi xi lahleka kumbe xi onhaka, data ya wena na yona yi ta lahleka.</string>
+    <string name="data_delete_all">Sula data hinkwayo</string>
+    <string name="data_delete_all_text">Data hinkwayo ni swiyimiso swa app leyi swi ta suriwa eka xitirhisiwa lexi. Tifayili leti u ti hlayiseke kumbe u ti rhumeleke ti ta sala.</string>
+    <string name="data_storage_alert">Vuhlayiselo byi le kusuhi ni ku tala: ku sele %1$s. Hi rivilo leri, byi nga hela ku nga ri khale. Ntshunxa ndhawu, kumbe u endla backup u sula tirhekhodo ta khale kumbe u hunguta “%2$s”.</string>
+    <string name="data_storage_settings">Swiyimiso swa vuhlayiselo</string>
+    <string name="data_settings_open">Swiyimiso swa data</string>
+    <string name="data_storage_close">Pfala</string>
+    <string name="data_damaged">Data ya app leyi yi onhakile. A ku na lexi suriweke.</string>
+</resources>

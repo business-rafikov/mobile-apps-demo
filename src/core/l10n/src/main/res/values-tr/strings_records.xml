@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Henüz kayıt yok</string>
+    <string name="records_empty_body_add">Eklediğiniz kayıtlar burada görünür.</string>
+    <string name="records_load_failed">Kayıtlar yüklenemedi.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Sıralama: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Tümü</string>
+    <string name="records_no_match">Aramanız veya filtrelerinizle eşleşen kayıt yok.</string>
+    <string name="records_clear_search_and_filters">Aramayı ve filtreleri temizle</string>
+    <string name="records_delete_title">Bu kayıt silinsin mi?</string>
+    <string name="records_delete_body">Fotoğrafları, ses kayıtları, bağlantıları ve kaydedilmemiş değişiklikleri de silinir. Bu işlem geri alınamaz.</string>
+    <string name="records_delete_photos">Fotoğraflar: %1$d</string>
+    <string name="records_delete_clips">Ses kayıtları: %1$d</string>
+    <string name="records_delete_many_title">Seçili kayıtlar silinsin mi?</string>
+    <string name="records_delete_many_body">Fotoğrafları, ses kayıtları, bağlantıları ve kaydedilmemiş değişiklikleri de silinir. Bu işlem geri alınamaz.</string>
+    <string name="records_selected_count">Seçili: %1$d</string>
+    <string name="records_select_all">Tümünü seç</string>
+    <string name="records_delete_failed">Silinemedi. Tekrar deneyin.</string>
+    <string name="records_missing">Bu kayıt artık mevcut değil.</string>
+    <string name="records_item_none">Kayıt yok</string>
+    <string name="records_item_choose">Kayıtları seç</string>
+    <string name="records_filter_more">Diğer filtreler</string>
+    <string name="records_filter_form_body">Kullandığınız her grupta en az bir seçenekle eşleşen kayıtları gösterir. Bir kategori alt kategorilerini de kapsar.</string>
+    <string name="records_filter_task_types">Görev türleri</string>
+    <string name="records_filter_apply">Kayıtları göster</string>
+</resources>

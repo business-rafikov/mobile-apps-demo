@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">శీర్షిక</string>
+    <string name="domain_fields_description_label">వివరణ</string>
+    <string name="domain_fields_rate_label">రేటు</string>
+    <string name="domain_fields_enabled_label">ఆన్‌లో ఉంది</string>
+    <string name="domain_fields_phone_label">ఫోన్</string>
+    <string name="domain_fields_photos_label">ఫోటోలు</string>
+    <string name="domain_fields_voice_notes_label">వాయిస్ నోట్‌లు</string>
+    <string name="domain_fields_reference_qr_label">రెఫరెన్స్ QR</string>
+    <string name="domain_fields_barcode_label">బార్‌కోడ్</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Gbɛ</string>
+    <string name="export_file_summary">Mukpɔo</string>
+    <string name="export_file_created">Be ni afee</string>
+    <string name="export_count">Saji: %1$d</string>
+    <string name="export_format_xlsx">Akɔntaabuu wolo (XLSX)</string>
+    <string name="export_format_csv">Tebul ni waaa (CSV)</string>
+    <string name="export_format_txt">Niŋmaa ni akaneɔ (TXT)</string>
+    <string name="export_include_photos">Kɛ mfonirii afata he</string>
+    <string name="export_include_audio">Kɛ gbeei afata he</string>
+    <string name="export_state_protected">Akɛ password baabu failo lɛ he.</string>
+    <string name="export_state_unprotected">Abuŋ failo lɛ he. Mɔ fɛɛ mɔ ni nine baashɛ nɔ lɛ baanyɛ akane, ni shɛjemɔ loo email nitsumɔhe lɛ hu fata he.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Tsɔɔ password</string>
+    <string name="export_password_hide">Kɛ password atee</string>
+    <string name="export_password_generate">Fee password</string>
+    <string name="export_password_too_short">Okɛ okadii %1$d loo nɔ ni fa fe nakai atsu nii.</string>
+    <string name="export_password_weak">Password ni bɛ hewalɛ</string>
+    <string name="export_password_medium">Password ni yɔɔ teŋ</string>
+    <string name="export_password_strong">Password ni yɔɔ hewalɛ</string>
+    <string name="export_password_guidance">Kɛ password lɛ atsɔ gbɛ kroko nɔ amaje, jeee failo lɛ gbɛ lɛ nɔ. Mɔ ni baahe lɛ miitao program ni gbeleɔ ZIP failoi ni akɛ AES eŋa naa, tamɔ 7-Zip, WinRAR loo Keka.</string>
+    <string name="export_notice_title">Dani ojie kpo</string>
+    <string name="export_notice_body">• Failo lɛ jeɔ app nɛɛ hebuu lɛ shishi.\n• Bo ji mɔ ni he yɔɔ gbɛnaa nii yɛ mɔ ni baahe kɛ bɔ ni okɛbaamaje lɛ he.\n• Gbɔmɛi ahe saji ni akɛ shɛjemɔ app loo email majeɔ lɛ baanyɛ ahi saji ahebuu mla shishi.</string>
+    <string name="export_notice_hide">Kaatsɔɔ ekoŋŋ</string>
+    <string name="export_create">Fee failo</string>
+    <string name="export_phase_preparing">Miisaa he…</string>
+    <string name="export_phase_records">Miiŋma saji…</string>
+    <string name="export_phase_attachments">Kɛ mfonirii kɛ gbeei miifata he…</string>
+    <string name="export_phase_finishing">Miigbe naa…</string>
+    <string name="export_failed">Anyɛɛɛ afee failo lɛ. Kaa ekoŋŋ.</string>
+    <string name="export_storage_full">Gbɛhe lɛ faaa. Jie %1$s loo nɔ ni fa fe nakai ni okaa ekoŋŋ.</string>
+    <string name="export_ready">Failo lɛ esaa he.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

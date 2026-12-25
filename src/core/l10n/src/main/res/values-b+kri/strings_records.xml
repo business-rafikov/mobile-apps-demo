@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nɔ rɛkɔd nɔ de yet</string>
+    <string name="records_empty_body_add">Di rɛkɔd dɛn we yu ad go sho ya.</string>
+    <string name="records_load_failed">Di rɛkɔd dɛn nɔ ebul lod.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Arenj: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Ɛni wan</string>
+    <string name="records_no_match">Nɔ rɛkɔd nɔ fit wetin yu de luk fɔ ɔ yu filta dɛn.</string>
+    <string name="records_clear_search_and_filters">Klia di luk ɛn di filta dɛn</string>
+    <string name="records_delete_title">Dilit dis rɛkɔd?</string>
+    <string name="records_delete_body">I foto dɛn, odio klip dɛn, link dɛn ɛn di chenj dɛn we yu nɔ sev go dilit bak. Yu nɔ go ebul tɔn dis bak.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Odio klip: %1$d</string>
+    <string name="records_delete_many_title">Dilit di rɛkɔd dɛn we yu pik?</string>
+    <string name="records_delete_many_body">Dɛn foto dɛn, odio klip dɛn, link dɛn ɛn di chenj dɛn we yu nɔ sev go dilit bak. Yu nɔ go ebul tɔn dis bak.</string>
+    <string name="records_selected_count">Pik: %1$d</string>
+    <string name="records_select_all">Pik ɔl</string>
+    <string name="records_delete_failed">I nɔ ebul dilit. Tray bak.</string>
+    <string name="records_missing">Dis rɛkɔd nɔ de igen.</string>
+    <string name="records_item_none">Nɔ rɛkɔd</string>
+    <string name="records_item_choose">Pik rɛkɔd dɛn</string>
+    <string name="records_filter_more">Mɔ filta</string>
+    <string name="records_filter_form_body">I de sho rɛkɔd dɛn we mach at least wan tin we yu pik na ɛni grup we yu yuz. Wan katigri gɛt in smɔl katigri dɛn insay.</string>
+    <string name="records_filter_task_types">Kayn wok dɛn</string>
+    <string name="records_filter_apply">Sho rɛkɔd dɛn</string>
+</resources>

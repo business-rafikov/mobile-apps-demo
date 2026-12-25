@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Haal koi jagaan koni</string>
+    <string name="locations_no_match">Thaarai filter soon koi jagaan koni mili.</string>
+    <string name="locations_new_title">Noonvi jagaan</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank levo</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Sateekta</string>
+    <string name="locations_accuracy_meters">Sateekta (m)</string>
+    <string name="locations_measured">Naapan ro samai</string>
+    <string name="locations_coordinates_explanation">App in device ri jagaan 30 second taain padhai ar saglaan soon sateek nateejo raakhai.</string>
+    <string name="locations_precise">Sateek</string>
+    <string name="locations_approximate">Andaajan</string>
+    <string name="locations_failed">Jagaan ro pato koni laagyo.</string>
+    <string name="locations_off">In device maathai location band hai.</string>
+    <string name="locations_permission_off">App in device ri location koni barat sakai. Thaan setting mein ijaajat de sako.</string>
+    <string name="locations_item_choose">Jagaan chuno</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Kakuena miaba to</string>
+    <string name="locations_no_match">Kakuena muaba udi upetangana ne tshidi ukeba to.</string>
+    <string name="locations_new_title">Muaba mupiamupia</string>
+    <string name="locations_coordinates_label">Coordonnées</string>
+    <string name="locations_coordinates_get">Angata coordonnées</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Bujalame</string>
+    <string name="locations_accuracy_meters">Bujalame (m)</string>
+    <string name="locations_measured">Dîba dia dipima</string>
+    <string name="locations_coordinates_explanation">Aplikasion udi ubala muaba udi tshiamu etshi too ne ku segonde 30 ne ulama tshidi tshijalame menemene.</string>
+    <string name="locations_precise">Bijalame</string>
+    <string name="locations_approximate">Pabuipi</string>
+    <string name="locations_failed">Kabamanyi muaba to.</string>
+    <string name="locations_off">Localisation mujima pa tshiamu etshi.</string>
+    <string name="locations_permission_off">Aplikasion kena mua kuenza mudimu ne localisation wa tshiamu etshi to. Udi mua kuanyisha mu paramètres.</string>
+    <string name="locations_item_choose">Sungula miaba</string>
+</resources>

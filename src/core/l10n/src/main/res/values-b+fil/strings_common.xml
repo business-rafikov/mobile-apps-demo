@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Bumalik</string>
+    <string name="common_busy">Ginagawa…</string>
+    <string name="common_busy_still_working">Ginagawa pa. Maaaring tumagal ito nang kaunti.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kanselahin</string>
+    <string name="common_search_label">Maghanap</string>
+    <string name="common_search_nothing_found">Walang nahanap</string>
+    <string name="common_action_retry">Subukan ulit</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">I-filter</string>
+    <string name="common_action_add_new">Magdagdag ng bago</string>
+    <string name="common_action_delete">Burahin</string>
+    <string name="common_action_done">Tapos na</string>
+    <string name="common_action_export">I-export</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kinakansela…</string>
+    <string name="common_progress_cancel_title">Ihinto na ngayon?</string>
+    <string name="common_progress_cancel_body">Itatapon ang mga nagawa na.</string>
+    <string name="common_progress_cancel_confirm">Ihinto</string>
+    <string name="common_progress_cancel_keep">Ituloy</string>
+</resources>

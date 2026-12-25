@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">هنوز هیچ سابقه‌ای نیست</string>
+    <string name="records_empty_body_add">سوابقی که اضافه می‌کنید، این‌جا نشان داده می‌شوند.</string>
+    <string name="records_load_failed">سوابق بارگیری نشد.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ترتیب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">همه</string>
+    <string name="records_no_match">هیچ سابقه‌ای با جستجو یا فلترهای شما مطابقت ندارد.</string>
+    <string name="records_clear_search_and_filters">پاک کردن جستجو و فلترها</string>
+    <string name="records_delete_title">این سابقه حذف شود؟</string>
+    <string name="records_delete_body">عکس‌ها، فایل‌های صوتی، پیوندها و تغییرات ذخیره‌نشدهٔ آن نیز حذف می‌شوند. این کار برگشت‌پذیر نیست.</string>
+    <string name="records_delete_photos">عکس‌ها: %1$d</string>
+    <string name="records_delete_clips">فایل‌های صوتی: %1$d</string>
+    <string name="records_delete_many_title">سابقه‌های انتخاب‌شده حذف شوند؟</string>
+    <string name="records_delete_many_body">عکس‌ها، فایل‌های صوتی، پیوندها و تغییرات ذخیره‌نشدهٔ آن‌ها نیز حذف می‌شوند. این کار برگشت‌پذیر نیست.</string>
+    <string name="records_selected_count">انتخاب‌شده: %1$d</string>
+    <string name="records_select_all">انتخاب همه</string>
+    <string name="records_delete_failed">حذف نشد. دوباره کوشش کنید.</string>
+    <string name="records_missing">این سابقه دیگر وجود ندارد.</string>
+    <string name="records_item_none">بدون سابقه</string>
+    <string name="records_item_choose">انتخاب سابقه‌ها</string>
+    <string name="records_filter_more">فلترهای بیشتر</string>
+    <string name="records_filter_form_body">سوابقی را نشان می‌دهد که در هر گروهی که استفاده می‌کنید دست‌کم با یک انتخاب مطابقت دارند. هر دسته شامل زیردسته‌های خود است.</string>
+    <string name="records_filter_task_types">انواع وظیفه</string>
+    <string name="records_filter_apply">نمایش سوابق</string>
+</resources>

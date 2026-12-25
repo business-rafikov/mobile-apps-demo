@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">இன்னும் பதிவுகள் இல்லை</string>
+    <string name="records_empty_body_add">நீங்கள் சேர்க்கும் பதிவுகள் இங்கே தோன்றும்.</string>
+    <string name="records_load_failed">பதிவுகளை ஏற்ற முடியவில்லை.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">வரிசை: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">எதுவும்</string>
+    <string name="records_no_match">உங்கள் தேடல் அல்லது வடிப்பான்களுக்குப் பொருந்தும் பதிவு இல்லை.</string>
+    <string name="records_clear_search_and_filters">தேடலையும் வடிப்பான்களையும் அழி</string>
+    <string name="records_delete_title">இந்தப் பதிவை நீக்கவா?</string>
+    <string name="records_delete_body">இதன் படங்கள், ஆடியோ கிளிப்கள், இணைப்புகள் மற்றும் சேமிக்கப்படாத மாற்றங்களும் நீக்கப்படும். இதைச் செயல்தவிர்க்க முடியாது.</string>
+    <string name="records_delete_photos">படங்கள்: %1$d</string>
+    <string name="records_delete_clips">ஆடியோ கிளிப்கள்: %1$d</string>
+    <string name="records_delete_many_title">தேர்ந்தெடுத்த பதிவுகளை நீக்கவா?</string>
+    <string name="records_delete_many_body">அவற்றின் படங்கள், ஆடியோ கிளிப்கள், இணைப்புகள் மற்றும் சேமிக்கப்படாத மாற்றங்களும் நீக்கப்படும். இதைச் செயல்தவிர்க்க முடியாது.</string>
+    <string name="records_selected_count">தேர்ந்தெடுக்கப்பட்டவை: %1$d</string>
+    <string name="records_select_all">அனைத்தையும் தேர்வுசெய்</string>
+    <string name="records_delete_failed">நீக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="records_missing">இந்தப் பதிவு இனி இல்லை.</string>
+    <string name="records_item_none">பதிவுகள் இல்லை</string>
+    <string name="records_item_choose">பதிவுகளைத் தேர்வுசெய்</string>
+    <string name="records_filter_more">மேலும் வடிகட்டிகள்</string>
+    <string name="records_filter_form_body">நீங்கள் பயன்படுத்தும் ஒவ்வொரு குழுவிலும் குறைந்தது ஒரு தேர்வுடன் பொருந்தும் பதிவுகளைக் காட்டும். வகை அதன் துணை வகைகளையும் உள்ளடக்கும்.</string>
+    <string name="records_filter_task_types">பணி வகைகள்</string>
+    <string name="records_filter_apply">பதிவுகளைக் காட்டு</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Почтаи эл.</string>
+    <string name="sharing_target_more">Бештар…</string>
+    <string name="sharing_target_save">Нигоҳ доштан дар дастгоҳ</string>
+    <string name="sharing_subject">%1$s – содироти маълумот, %2$s</string>
+    <string name="sharing_body">Файли замима: %2$s, сабтҳо: %1$d</string>
+    <string name="sharing_large_file">Ин файл калон аст (%1$s). Бисёр хидматҳои почта замимаҳои зиёда аз 20 МБ-ро қабул намекунанд.</string>
+    <string name="sharing_app_missing">Ин барнома кушода нашуд. Дигареро интихоб кунед.</string>
+    <string name="sharing_file_expired">Файл дигар дастрас нест. Онро аз нав созед.</string>
+    <string name="sharing_saved">Файл нигоҳ дошта шуд</string>
+    <string name="sharing_save_failed">Файл нигоҳ дошта нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="sharing_history_title">Файлҳои содиршуда ва мубодилашуда</string>
+    <string name="sharing_history_empty">Ҳанӯз файл нест</string>
+    <string name="sharing_history_note">Ин рӯйхат нишон намедиҳад, ки файл расидааст ё не.</string>
+    <string name="sharing_history_other_app">Барномаи дигар</string>
+    <string name="sharing_history_encrypted">Рамзгузоришуда</string>
+</resources>

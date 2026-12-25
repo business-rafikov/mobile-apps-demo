@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ñawinchay</string>
+    <string name="capture_qr_tips_body">QR-qa kay aparatopi rikch\'ayniykimanta ñawinchakun. Allin kananpaq:\n• Huk QR-llata rikch\'ayta hurquy. Rikch\'aypi achka hukniray QR kaptinqa, manam mayqintapas ñawinchanqachu.\n• Lliw QR-ta rikch\'aypi churay, muyuriqnin k\'anchaq patanwan kuska.\n• QR-qa sut\'i, allin k\'anchasqa, mana ancha huch\'uy, ñawpaqninmanta hurqusqa kananta qhaway.\n• K\'anchay kutichiyta, k\'utusqata, q\'iwi pampakunatapas ama.\nWakin QR-qa mana ñawinchakunmanchu: p\'akisqa utaq ancha sumaqchasqa (hatun logo, pisi contraste), huch\'uy kaqkuna Micro QR, rectangular QR hina, achka t\'aqaman rakisqa QR, hukniray barra kodigokunapas.</string>
+    <string name="capture_barcode_tips_title">Barra kodigo ñawinchay</string>
+    <string name="capture_barcode_tips_body">Barra kodigoqa kay aparatopi rikch\'ayniykimanta ñawinchakun. Allin kananpaq:\n• Huk barra kodigollata rikch\'ayta hurquy. Rikch\'aypi achka hukniray barra kodigo kaptinqa, manam mayqintapas ñawinchanqachu.\n• Lliw barra kodigota rikch\'aypi churay, iskaynin k\'uchunpi k\'anchaq patankunawan kuska.\n• Camarata chiqanta, sinchi qayllapi hap\'iy, chhaynapi barrakuna rikch\'aypa aswan kinranta hunt\'achinanpaq, sut\'i kanankupaqpas.\n• K\'anchay kutichiyta, q\'iwi pampakunatapas ama.\nWakin barra kodigokunaqa mana ñawinchakunmanchu: p\'akisqa, kuchusqa utaq ancha huch\'uy, pataman churasqa barra kodigokuna, 2D kodigokunapas QR hina.</string>
+    <string name="capture_action_save">Waqaychay</string>
+    <string name="capture_saved">Qillqa waqaychasqa</string>
+    <string name="capture_save_failed">Manam qillqata waqaychayta atikurqanchu. Watiqmanta ruway.</string>
+    <string name="capture_unsaved_title">Yaykuchisqata wikch\'unki?</string>
+    <string name="capture_unsaved_body">Kay qillqaqa manaraqmi waqaychasqachu. Kunan lluqsispaqa, yaykuchisqaykikuna chinkanqa.</string>
+    <string name="capture_unsaved_discard">Wikch\'uy</string>
+    <string name="capture_unsaved_keep">Allichayta qatiy</string>
+    <string name="capture_draft_resume_text">%1$s pachamanta mana waqaychasqa qillqayki kan.</string>
+    <string name="capture_draft_resume_changes_text">%1$s pachamanta mana waqaychasqa tikraykunayki kan.</string>
+    <string name="capture_draft_resume">Qatiy</string>
+    <string name="capture_draft_discard">Chayta wikch\'uy</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d / %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Aswan pisillanpi %d fotota yapay.</item>
+    </plurals>
+    <string name="capture_photo_take">Foto hurquy</string>
+    <string name="capture_photo_choose">Fotokunata akllay</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Ñawpaqman</string>
+    <string name="capture_attachment_later">Qhipaman</string>
+    <string name="capture_attachment_remove">Qichuy</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d / %2$d audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Aswan pisillanpi %d audiota yapay.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Sapa audio %1$s kama</string>
+    <string name="capture_audio_clip">Audio %1$d, %2$s</string>
+    <string name="capture_audio_play">Uyariy</string>
+    <string name="capture_audio_stop_playback">Sayachiy</string>
+    <string name="capture_audio_record">Grabay</string>
+    <string name="capture_audio_choose">Audiokunata akllay</string>
+    <string name="capture_audio_recording">Grabachkan %1$s</string>
+    <string name="capture_audio_stop_recording">Sayachiy</string>
+    <string name="capture_media_processing">Ruwachkan…</string>
+    <string name="capture_microphone_title">Micrófono</string>
+    <string name="capture_microphone_explanation">Audio grabanapaqqa, kay aplicacionmi micrófonota llamk\'achinan. Audiota grabachkaptiykillam grabanqa, audiokunatataq kay aparatopi waqaychanqa.</string>
+    <string name="capture_microphone_continue">Qatiy</string>
+    <string name="capture_microphone_off">Kay aplicacionpaq micrófonoqa wisq\'asqa, chayrayku mana grabayta atinchu. Aplicacionpa configuracionninpi kicharinki, utaq audio archivokunata yapanki.</string>
+    <string name="capture_microphone_settings">Configuracionta kichay</string>
+    <string name="capture_scan_take_picture">Rikch\'ayta hurquy</string>
+    <string name="capture_scan_choose_picture">Rikch\'ayta akllay</string>
+    <string name="capture_scan_not_found">Rikch\'aypi manam kodigo tarikunchu. Yuyaychaykunata qhawaspa watiqmanta ruway.</string>
+    <string name="capture_scan_several">Rikch\'aypi achka kodigo kan. Huk kodigollata hurquy.</string>
+    <string name="capture_scan_unreadable">Kay rikch\'ayqa mana ñawinchakunmanchu.</string>
+    <string name="capture_photo_limit">Qillqaqa ñam aswan achka fotoyuq.</string>
+    <string name="capture_photo_unreadable">Kay fotoqa mana llamk\'achikunmanchu.</string>
+    <string name="capture_audio_limit">Qillqaqa ñam aswan achka audioyuq.</string>
+    <string name="capture_audio_too_long">Kay audioqa ancha suni.</string>
+    <string name="capture_audio_unreadable">Kay audio archivoqa mana llamk\'achikunmanchu.</string>
+    <string name="capture_audio_recording_failed">Manam grabayta qallariyta atikurqanchu. Watiqmanta ruway.</string>
+    <string name="capture_audio_playback_failed">Kay audioqa mana uyarichikunmanchu.</string>
+</resources>

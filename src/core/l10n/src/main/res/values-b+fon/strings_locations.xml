@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Fí ɖě ko ɖè ǎ</string>
+    <string name="locations_no_match">Fí ɖě sɔgbe xá nǔ e ba wɛ a ɖe é ǎ.</string>
+    <string name="locations_new_title">Fí yɔyɔ</string>
+    <string name="locations_coordinates_label">Koodonɛɛ lɛ</string>
+    <string name="locations_coordinates_get">Yí koodonɛɛ lɛ</string>
+    <string name="locations_latitude">Latitudu</string>
+    <string name="locations_longitude">Lɔnjitudu</string>
+    <string name="locations_accuracy">Jlɛ̌jininɔ</string>
+    <string name="locations_accuracy_meters">Jlɛ̌jininɔ (m)</string>
+    <string name="locations_measured">Hwenu e è jlɛ́ é</string>
+    <string name="locations_coordinates_explanation">Aplikasiɔn ɔ nɔ xà fí e alɔkan elɔ ɖe é kaka yì segɔndu 30 bo nɔ hɛn ɖe e sɔgbe hú gǎn é.</string>
+    <string name="locations_precise">Pɛ́ɛ́</string>
+    <string name="locations_approximate">Sɛkpɔ</string>
+    <string name="locations_failed">È kpéwú mɔ fí e ɖe é ǎ.</string>
+    <string name="locations_off">È su fí ɖèxlɛ́mɛ ɖo alɔkan elɔ jí.</string>
+    <string name="locations_permission_off">Aplikasiɔn ɔ sixu zán fí e alɔkan elɔ ɖe é ǎ. A sixu na gbè ɖo ɖoɖomɛ lɛ mɛ.</string>
+    <string name="locations_item_choose">Sɔ́ fí lɛ</string>
+</resources>

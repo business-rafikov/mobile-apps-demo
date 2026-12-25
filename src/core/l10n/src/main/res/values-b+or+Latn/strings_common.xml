@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Pachhaku</string>
+    <string name="common_busy">Kaam chaalichhi…</string>
+    <string name="common_busy_still_working">Ebe bi kaam chaalichhi. Ethire kichhi samay laagipaare.</string>
+    <string name="common_action_ok">Thik achhi</string>
+    <string name="common_action_cancel">Baatil</string>
+    <string name="common_search_label">Khojantu</string>
+    <string name="common_search_nothing_found">Kichhi mililaa naahin</string>
+    <string name="common_action_retry">Puni cheshtaa</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nooaa jodantu</string>
+    <string name="common_action_delete">Dilit karantu</string>
+    <string name="common_action_done">Hoigalaa</string>
+    <string name="common_action_export">Raptaani</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Baatil heuchhi…</string>
+    <string name="common_progress_cancel_title">Ebe banda karibe ki?</string>
+    <string name="common_progress_cancel_body">Eparyyanta karaajaaithibaa kaama hataai diaajiba.</string>
+    <string name="common_progress_cancel_confirm">Banda karantu</string>
+    <string name="common_progress_cancel_keep">Chaalu rakhantu</string>
+</resources>

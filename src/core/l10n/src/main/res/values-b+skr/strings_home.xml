@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">آئٹم</string>
+    <string name="home_section_tasks">کم</string>
+    <string name="home_section_contacts">رابطے</string>
+    <string name="home_section_groups">گروپ</string>
+    <string name="home_section_categories">قسماں</string>
+    <string name="home_section_locations">جاہیں</string>
+    <string name="home_section_settings">سیٹنگ</string>
+    <string name="home_action_new_item">نواں آئٹم</string>
+</resources>

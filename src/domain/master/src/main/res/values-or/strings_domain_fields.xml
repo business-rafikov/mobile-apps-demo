@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">ଶୀର୍ଷକ</string>
+    <string name="domain_fields_description_label">ବିବରଣୀ</string>
+    <string name="domain_fields_rate_label">ହାର</string>
+    <string name="domain_fields_enabled_label">ଚାଲୁ</string>
+    <string name="domain_fields_phone_label">ଫୋନ୍</string>
+    <string name="domain_fields_photos_label">ଫଟୋ</string>
+    <string name="domain_fields_voice_notes_label">ଭଏସ୍ ନୋଟ୍</string>
+    <string name="domain_fields_reference_qr_label">ସନ୍ଦର୍ଭ QR</string>
+    <string name="domain_fields_barcode_label">ବାରକୋଡ୍</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ਸਿਫ਼ਰ ਨਾਲ ਭਾਗ</string>
+    <string name="calculation_error_overflow">ਨੰਬਰ ਬਹੁਤ ਵੱਡਾ ਹੈ</string>
+    <string name="calculation_error_invalid_input">ਗਲਤ ਜਾਣਕਾਰੀ</string>
+    <string name="calculation_verify_results">ਸਰਕਾਰੀ ਵਰਤੋਂ ਤੋਂ ਪਹਿਲਾਂ ਨਤੀਜੇ ਜਾਂਚੋ।</string>
+</resources>

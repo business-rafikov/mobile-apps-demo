@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nomor telepon tidak valid. Perbaiki, atau pilih negaranya dan hapus digit yang berlebih.</string>
+    <string name="form_phone_country_choose">Pilih negara</string>
+    <string name="form_phone_country_title">Negara nomor ini</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Baru saja digunakan</string>
+    <string name="form_phone_country_all">Semua negara dan wilayah</string>
+    <string name="form_error_required">Wajib diisi</string>
+    <string name="form_error_not_a_number">Masukkan angka.</string>
+    <string name="form_error_ambiguous_number">Angka ini tidak jelas. Gunakan %1$s untuk desimal dan jangan pakai pemisah ribuan.</string>
+    <string name="form_error_format">Formatnya tidak valid.</string>
+    <string name="form_error_below_min">Minimal %1$s.</string>
+    <string name="form_error_above_max">Maksimal %1$s.</string>
+    <string name="form_error_phone_characters">Gunakan hanya angka, +, spasi, tanda hubung, dan tanda kurung.</string>
+    <string name="form_error_email">Masukkan alamat email seperti nama@example.com.</string>
+    <string name="form_error_no_currency">Mata uang belum diatur. Pilih di Setelan.</string>
+    <string name="form_error_scan">Kode ini tidak dapat digunakan. Baca ulang.</string>
+    <string name="form_error_value">Nilai ini tidak dapat digunakan. Masukkan ulang.</string>
+    <string name="form_error_messenger_no_phone">Layanan ini tidak mencari orang berdasarkan nomor telepon. Masukkan nama pengguna.</string>
+    <string name="form_error_messenger_username">Nama pengguna atau ID ini tidak valid untuk layanan ini.</string>
+    <string name="form_error_messenger_link">Tautan ini bukan tautan profil layanan ini.</string>
+    <string name="form_error_messenger_workspace">Masukkan nama workspace dari alamatnya (nama.slack.com).</string>
+    <string name="form_error_messenger_name">Masukkan nama messenger (maksimal 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Masukkan minimal %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Gunakan maksimal %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Gunakan maksimal %d angka desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pilih minimal %d opsi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pilih maksimal %d opsi.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Belum diatur</string>
+    <string name="form_boolean_yes">Ya</string>
+    <string name="form_boolean_no">Tidak</string>
+    <string name="form_action_clear">Hapus</string>
+    <string name="form_time_title">Pilih waktu</string>
+    <string name="form_currency_title">Mata uang</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomor telepon</string>
+    <string name="form_messenger_kind_username">Nama pengguna</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID anggota</string>
+    <string name="form_scan_none">Belum ada yang dibaca</string>
+    <string name="form_scan_read">Baca dari gambar</string>
+    <string name="form_scan_read_again">Baca ulang</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip audio</string>
+</resources>

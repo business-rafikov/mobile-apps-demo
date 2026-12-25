@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Gã</string>
+    <string name="languages_group_africa_european">Afrika – Yuropa wiemɔi</string>
+    <string name="languages_group_europe">Yuropa</string>
+    <string name="languages_group_africa_indigenous">Afrika – shikpɔŋ lɛ nɔ wiemɔi</string>
+    <string name="languages_group_central_asia">Asia Teŋ</string>
+    <string name="languages_group_east_asia">Asia Bokã</string>
+    <string name="languages_group_south_asia">India, Pakistan kɛ maji ni bɛŋkɛ</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Bokã Teŋ</string>
+    <string name="languages_group_southeast_asia">Asia Wuoyi-Bokã</string>
+    <string name="languages_country_section">%1$s wiemɔi</string>
+    <string name="languages_country_section_unknown">Wiemɔi ni akɛhaa</string>
+</resources>

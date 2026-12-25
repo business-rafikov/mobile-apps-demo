@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code e DENSO WAVE INCORPORATED no nondhaayel trademark chhe.</string>
+    <string name="about_legal_terms">Upayoganee sharato</string>
+    <string name="about_legal_privacy">Gopaneeyataa neeti</string>
+    <string name="about_legal_addendum">Vadhaaraanee sharato</string>
+    <string name="about_title">App vishe</string>
+    <string name="about_contacts">Developerno sampark</string>
+    <string name="about_contacts_subject">%1$s vishe prashna</string>
+    <string name="about_contacts_hint">Tame pasand karelee app dvaaraa sandesh mokalaay chhe ane te appnee gopaneeyataa neeti laagu pade chhe. Beejaa lokono vyaktigat data mokalasho naheen.</string>
+    <string name="about_open_failed">Koee app aa kholee shaktee nathee.</string>
+    <string name="about_copy">Copy karo</string>
+    <string name="about_version">Appnun version</string>
+    <string name="about_copyright">© %1$s %2$s. Sarva adhikaar surakshit.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics mokalo</string>
+    <string name="about_diagnostics_clear">Diagnostics log saaf karo</string>
+    <string name="about_diagnostics_preview">Barabar aa ja mokalaashe.</string>
+    <string name="about_diagnostics_empty">Log khaalee chhe.</string>
+</resources>

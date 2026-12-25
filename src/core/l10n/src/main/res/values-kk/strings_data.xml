@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Сақтық көшірме жасау</string>
+    <string name="data_backup_content">Сақтық көшірмеде барлық жазбаларыңыз, фото мен аудиоклиптеріңіз бар, бірақ параметрлер жоқ.</string>
+    <string name="data_operation_running">Басқа тапсырма әлі орындалуда. Ол аяқталғанша күтіңіз.</string>
+    <string name="data_restore">Сақтық көшірмеден қалпына келтіру</string>
+    <string name="data_restore_choose">Сақтық көшірме файлын таңдау</string>
+    <string name="data_restore_wrong_password">Құпиясөз қате</string>
+    <string name="data_restore_not_backup">Бұл файл зақымдалған немесе осы қолданбаның сақтық көшірмесі емес.</string>
+    <string name="data_restore_newer">Бұл сақтық көшірме қолданбаның жаңарақ нұсқасында жасалған. Алдымен қолданбаны жаңартыңыз.</string>
+    <string name="data_restore_merge">Бар деректерге қосу</string>
+    <string name="data_restore_merge_text">Жазба екеуінде де болса, соңғы өзгертілген нұсқасы сақталады.</string>
+    <string name="data_restore_replace">Бар деректерді ауыстыру</string>
+    <string name="data_restore_replace_text">Алдымен қолданбадағы қазіргі барлық деректер өшіріледі.</string>
+    <string name="data_restore_done">Сақтық көшірме қалпына келтірілді.</string>
+    <string name="data_restore_links">Телефон контактісімен енді байланыспаған контактілер: %1$d</string>
+    <string name="data_retention_keep">Жазбаларды сақтау мерзімі</string>
+    <string name="data_retention_forever">Әрқашан</string>
+    <string name="data_retention_custom">Күндер санын өзіңіз таңдаңыз</string>
+    <string name="data_retention_interval">Мерзімі өткен жазбаларды жою</string>
+    <string name="data_interval_daily">Күн сайын</string>
+    <string name="data_interval_weekly">Апта сайын</string>
+    <string name="data_interval_biweekly">2 апта сайын</string>
+    <string name="data_interval_monthly">Ай сайын (30 күн)</string>
+    <string name="data_retention_tasks">Мерзімі өткен тапсырмаларды жою</string>
+    <string name="data_retention_count">Қазір жойылатын жазбалар: %1$s</string>
+    <string name="data_retention_count_tasks">Қазір жойылатын тапсырмалар: %1$s</string>
+    <string name="data_retention_notice">Көптеген елдерде салық және бухгалтерлік есеп заңдары іскерлік жазбаларды бірнеше жыл сақтауды талап етеді. Оларды сақтау жауапкершілігі Сізде.</string>
+    <string name="data_reminder">Сақтық көшірме еске салғышы</string>
+    <string name="data_reminder_off">Өшірулі</string>
+    <string name="data_reminder_text">Біраз уақыттан бері сақтық көшірме жасалған жоқ. Бұл құрылғы жоғалса немесе бұзылса, деректеріңіз де жоғалады.</string>
+    <string name="data_delete_all">Барлық деректерді жою</string>
+    <string name="data_delete_all_text">Осы қолданбаның барлық деректері мен параметрлері осы құрылғыдан жойылады. Сіз сақтаған немесе жіберген файлдар қалады.</string>
+    <string name="data_storage_alert">Жад толуға жақын: %1$s бос. Осы қарқынмен ол жақында таусылуы мүмкін. Орын босатыңыз немесе сақтық көшірме жасап, ескі жазбаларды жойыңыз не «%2$s» мерзімін қысқартыңыз.</string>
+    <string name="data_storage_settings">Жад параметрлері</string>
+    <string name="data_settings_open">Деректер параметрлері</string>
+    <string name="data_storage_close">Жабу</string>
+    <string name="data_damaged">Осы қолданбаның деректері бүлінген. Ештеңе жойылған жоқ.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Pod onge kuonde</string>
+    <string name="locations_no_match">Onge kama winjore gi gima imanyo.</string>
+    <string name="locations_new_title">Kama nyien</string>
+    <string name="locations_coordinates_label">Koodinet</string>
+    <string name="locations_coordinates_get">Kaw koodinet</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Tiend adier</string>
+    <string name="locations_accuracy_meters">Tiend adier (m)</string>
+    <string name="locations_measured">Sa mane opimie</string>
+    <string name="locations_coordinates_explanation">Apni somo kama simuni nitie nyaka sekond 30 kendo okano duoko makare moloyo.</string>
+    <string name="locations_precise">Makare</string>
+    <string name="locations_approximate">Machiegni</string>
+    <string name="locations_failed">Kama entie ok nyal ng\'ere.</string>
+    <string name="locations_off">Location otimi off e simuni.</string>
+    <string name="locations_permission_off">Apni ok nyal tiyo gi location mar simuni. Inyalo yiene e settings.</string>
+    <string name="locations_item_choose">Yier kuonde</string>
+</resources>

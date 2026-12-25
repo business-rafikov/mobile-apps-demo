@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">E-posta</string>
+    <string name="sharing_target_more">Diğer…</string>
+    <string name="sharing_target_save">Cihaza kaydet</string>
+    <string name="sharing_subject">%1$s – veri dışa aktarımı, %2$s</string>
+    <string name="sharing_body">Ekli dosya: %2$s, kayıtlar: %1$d</string>
+    <string name="sharing_large_file">Bu dosya büyük (%1$s). Birçok e-posta hizmeti 20 MB üzerindeki ekleri reddeder.</string>
+    <string name="sharing_app_missing">Bu uygulama açılamadı. Başka birini seçin.</string>
+    <string name="sharing_file_expired">Dosya artık mevcut değil. Yeniden oluşturun.</string>
+    <string name="sharing_saved">Dosya kaydedildi</string>
+    <string name="sharing_save_failed">Dosya kaydedilemedi. Tekrar deneyin.</string>
+    <string name="sharing_history_title">Dışa aktarılan ve paylaşılan dosyalar</string>
+    <string name="sharing_history_empty">Henüz dosya yok</string>
+    <string name="sharing_history_note">Bu liste, dosyanın ulaşıp ulaşmadığını göstermez.</string>
+    <string name="sharing_history_other_app">Başka uygulama</string>
+    <string name="sharing_history_encrypted">Şifreli</string>
+</resources>

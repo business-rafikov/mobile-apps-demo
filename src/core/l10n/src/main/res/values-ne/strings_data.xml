@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ब्याकअप बनाउनुहोस्</string>
+    <string name="data_backup_content">ब्याकअपमा तपाईंका सबै रेकर्ड, फोटो र अडियो क्लिप हुन्छन्, तर सेटिङ हुँदैन।</string>
+    <string name="data_operation_running">अर्को काम अझै चलिरहेको छ। त्यो नसकिएसम्म पर्खनुहोस्।</string>
+    <string name="data_restore">ब्याकअपबाट पुनर्स्थापना</string>
+    <string name="data_restore_choose">ब्याकअप फाइल छान्नुहोस्</string>
+    <string name="data_restore_wrong_password">पासवर्ड गलत छ</string>
+    <string name="data_restore_not_backup">यो फाइल बिग्रिएको छ वा यो एपको ब्याकअप होइन।</string>
+    <string name="data_restore_newer">यो ब्याकअप एपको नयाँ संस्करणबाट बनेको हो। पहिले एप अपडेट गर्नुहोस्।</string>
+    <string name="data_restore_merge">हालको डेटामा थप्नुहोस्</string>
+    <string name="data_restore_merge_text">रेकर्ड दुवैमा भए अन्तिम पटक परिवर्तन गरिएको संस्करण राखिन्छ।</string>
+    <string name="data_restore_replace">हालको डेटा बदल्नुहोस्</string>
+    <string name="data_restore_replace_text">एपमा अहिले भएको सबै डेटा पहिले मेटाइन्छ।</string>
+    <string name="data_restore_done">ब्याकअप पुनर्स्थापना भयो।</string>
+    <string name="data_restore_links">फोनको सम्पर्कसँग अब नजोडिएका सम्पर्कहरू: %1$d</string>
+    <string name="data_retention_keep">रेकर्ड राख्ने अवधि</string>
+    <string name="data_retention_forever">सधैँ</string>
+    <string name="data_retention_custom">आफ्नै दिनको सङ्ख्या</string>
+    <string name="data_retention_interval">म्याद सकिएका रेकर्ड मेटाउनुहोस्</string>
+    <string name="data_interval_daily">दैनिक</string>
+    <string name="data_interval_weekly">साप्ताहिक</string>
+    <string name="data_interval_biweekly">हरेक 2 हप्ता</string>
+    <string name="data_interval_monthly">मासिक (30 दिन)</string>
+    <string name="data_retention_tasks">म्याद सकिएका कार्य मेटाउनुहोस्</string>
+    <string name="data_retention_count">अहिले मेटाइने रेकर्ड: %1$s</string>
+    <string name="data_retention_count_tasks">अहिले मेटाइने कार्य: %1$s</string>
+    <string name="data_retention_notice">धेरै देशमा कर र लेखा कानूनले व्यवसायका रेकर्ड धेरै वर्ष राख्नुपर्ने भन्छन्। तिनको पालना गर्ने जिम्मेवारी तपाईंको हो।</string>
+    <string name="data_reminder">ब्याकअप सम्झौटो</string>
+    <string name="data_reminder_off">बन्द</string>
+    <string name="data_reminder_text">केही समयदेखि ब्याकअप बनाइएको छैन। यो यन्त्र हराएमा वा बिग्रिएमा तपाईंको डेटा पनि हराउनेछ।</string>
+    <string name="data_delete_all">सबै डेटा मेटाउनुहोस्</string>
+    <string name="data_delete_all_text">यो एपको सबै डेटा र सेटिङ यो यन्त्रबाट मेटाइनेछ। तपाईंले सेभ गर्नुभएका वा पठाउनुभएका फाइल रहनेछन्।</string>
+    <string name="data_storage_alert">भण्डारण लगभग भरियो: %1$s खाली। यही गतिमा यो छिट्टै सकिन सक्छ। ठाउँ खाली गर्नुहोस्, वा ब्याकअप बनाएर पुराना रेकर्ड मेटाउनुहोस् वा “%2$s” घटाउनुहोस्।</string>
+    <string name="data_storage_settings">भण्डारण सेटिङ</string>
+    <string name="data_settings_open">डेटा सेटिङ</string>
+    <string name="data_storage_close">बन्द गर्नुहोस्</string>
+    <string name="data_damaged">यो एपको डेटा बिग्रिएको छ। केही पनि मेटाइएको छैन।</string>
+</resources>

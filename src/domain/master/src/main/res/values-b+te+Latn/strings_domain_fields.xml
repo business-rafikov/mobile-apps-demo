@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Sheershika</string>
+    <string name="domain_fields_description_label">Vivarana</string>
+    <string name="domain_fields_rate_label">Retu</string>
+    <string name="domain_fields_enabled_label">Onlo undi</string>
+    <string name="domain_fields_phone_label">Phone</string>
+    <string name="domain_fields_photos_label">Photolu</string>
+    <string name="domain_fields_voice_notes_label">Voice notlu</string>
+    <string name="domain_fields_reference_qr_label">Reference QR</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

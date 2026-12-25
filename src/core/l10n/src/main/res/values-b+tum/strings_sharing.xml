@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imelo</string>
+    <string name="sharing_target_more">Vinyake…</string>
+    <string name="sharing_target_save">Sungani pa chipangizo</string>
+    <string name="sharing_subject">%1$s – kufumya data, %2$s</string>
+    <string name="sharing_body">Fayilo yakusazgirako: %2$s, marekodi: %1$d</string>
+    <string name="sharing_large_file">Fayilo iyi njikuru (%1$s). Ŵa imelo ŵanandi ŵakukana mafayilo ghakujumpha 20 MB.</string>
+    <string name="sharing_app_missing">App iyi yatondeka kujulika. Sankhani yinyake.</string>
+    <string name="sharing_file_expired">Fayilo palije so. Pangani so.</string>
+    <string name="sharing_saved">Fayilo yasungika</string>
+    <string name="sharing_save_failed">Fayilo yatondeka kusungika. Yezganiso.</string>
+    <string name="sharing_history_title">Mafayilo ghakutumizgika na ghakugaŵana</string>
+    <string name="sharing_history_empty">Palije mafayilo</string>
+    <string name="sharing_history_note">Mndandanda uwu ukulongora yayi usange fayilo yafika.</string>
+    <string name="sharing_history_other_app">App yinyake</string>
+    <string name="sharing_history_encrypted">Yabisika</string>
+</resources>

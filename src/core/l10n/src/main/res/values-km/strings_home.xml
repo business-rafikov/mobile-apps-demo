@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ធាតុ</string>
+    <string name="home_section_tasks">កិច្ចការ</string>
+    <string name="home_section_contacts">ទំនាក់ទំនង</string>
+    <string name="home_section_groups">ក្រុម</string>
+    <string name="home_section_categories">ប្រភេទ</string>
+    <string name="home_section_locations">ទីតាំង</string>
+    <string name="home_section_settings">ការកំណត់</string>
+    <string name="home_action_new_item">ធាតុថ្មី</string>
+</resources>

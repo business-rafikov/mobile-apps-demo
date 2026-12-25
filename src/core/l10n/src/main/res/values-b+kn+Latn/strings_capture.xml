@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR oduvudu</string>
+    <string name="capture_qr_tips_body">QR annu nimma photodinda ide saadhanadalli odalaaguttade. Uttama phalitaanshakkaagi:\n• Onde QR na photo tegeyiri. Photodalli halavu bere bere QR galiddare, yaavudannoo odalaaguvudilla.\n• Suttalina tili anchu seridante idee QR annu photodalli irisi.\n• QR spashtavaagi, uttama belakinalli, tunbaa chikkadaagirade, munbhaagadinda tegediruvudannu khachitapadisi.\n• Holapu, madikegalu mattu baagida melmaigalannu tappisi.\nKelavu QR galannu odalaaguvudilla: Haalaada athavaa tunbaa alankarisidavu (dodda logogalu, kadime contrast), Micro QR mattu aayataakaarada QR nantaha chikka vidhagalu, halavu sanparkita kodgalaagi vingadisida QR galu mattu itara bageya barcodegalu.</string>
+    <string name="capture_barcode_tips_title">Barcode oduvudu</string>
+    <string name="capture_barcode_tips_body">Barcode annu nimma photodinda ide saadhanadalli odalaaguttade. Uttama phalitaanshakkaagi:\n• Onde barcodena photo tegeyiri. Photodalli halavu bere bere barcodegaliddare, yaavudannoo odalaaguvudilla.\n• Eradoo tudigala tili bhaagagalu seridante idee barcode annu photodalli irisi.\n• Cameravannu neravaagi, geregalu photoda agalada hechchina bhaagavannu tunbuvashtu hattira hidiyiri mattu avu spashtavaagiruvudannu khachitapadisi.\n• Holapu mattu baagida melmaigalannu tappisi.\nKelavu barcodegalannu odalaaguvudilla: Haalaada, kattarisida athavaa tunbaa chikkavu, ondara melondu jodisida barcodegalu mattu QR nantaha 2D kodgalu.</string>
+    <string name="capture_action_save">Ulisi</string>
+    <string name="capture_saved">Daakhale ulisalaagide</string>
+    <string name="capture_save_failed">Daakhale ulisalaagalilla. Matte prayatnisi.</string>
+    <string name="capture_unsaved_title">Namoodisiddannu tegeduhaakabeke?</string>
+    <string name="capture_unsaved_body">Ee daakhale innoo ulisilla. Eega horage hodare, neevu namoodisiddu kaleduhoguttade.</string>
+    <string name="capture_unsaved_discard">Tegeduhaaki</string>
+    <string name="capture_unsaved_keep">Tiddi munduvarisi</string>
+    <string name="capture_draft_resume_text">%1$s ra ulisada ondu daakhale nimma bali ide.</string>
+    <string name="capture_draft_resume_changes_text">%1$s ra ulisada badalaavanegalu nimma bali ive.</string>
+    <string name="capture_draft_resume">Munduvarisi</string>
+    <string name="capture_draft_discard">Adannu tegeduhaaki</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d ralli %1$d photo</item>
+        <item quantity="other">%2$d ralli %1$d photogalu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kanishtha %d photo serisi.</item>
+        <item quantity="other">Kanishtha %d photogalannu serisi.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo tegeyiri</string>
+    <string name="capture_photo_choose">Photogalannu aaykemaadi</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Munde</string>
+    <string name="capture_attachment_later">Hinde</string>
+    <string name="capture_attachment_remove">Tegeduhaaki</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d ralli %1$d audio clip</item>
+        <item quantity="other">%2$d ralli %1$d audio clipgalu</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kanishtha %d audio clip serisi.</item>
+        <item quantity="other">Kanishtha %d audio clipgalannu serisi.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Prati clip garishtha %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ple maadi</string>
+    <string name="capture_audio_stop_playback">Nillisi</string>
+    <string name="capture_audio_record">Record maadi</string>
+    <string name="capture_audio_choose">Audio file aaykemaadi</string>
+    <string name="capture_audio_recording">Record aaguttide %1$s</string>
+    <string name="capture_audio_stop_recording">Nillisi</string>
+    <string name="capture_media_processing">Prakriye nadeyuttide…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clipgalannu record maadalu ee appge microphone beku. Neevu clip record maaduvaaga maatra idu record maaduttade mattu clipgalannu ide saadhanadalli irisuttade.</string>
+    <string name="capture_microphone_continue">Munduvarisi</string>
+    <string name="capture_microphone_off">Ee appge microphone anumati off aagide, haagaagi idu record maadalaagadu. Neevu adannu app settingsgalalli on maadabahudu, athavaa badalige audio filegalannu serisabahudu.</string>
+    <string name="capture_microphone_settings">Settingsgalannu tereyiri</string>
+    <string name="capture_scan_take_picture">Photo tegeyiri</string>
+    <string name="capture_scan_choose_picture">Photo aaykemaadi</string>
+    <string name="capture_scan_not_found">Photodalli yaavude kod sigalilla. Salahegalannu nodi matte prayatnisi.</string>
+    <string name="capture_scan_several">Photodalli halavu kodgalive. Onde kodna photo tegeyiri.</string>
+    <string name="capture_scan_unreadable">Ee photovannu odalaaguvudilla.</string>
+    <string name="capture_photo_limit">Daakhaleyalli eegaagale garishtha photogalive.</string>
+    <string name="capture_photo_unreadable">Ee photovannu balasalaaguvudilla.</string>
+    <string name="capture_audio_limit">Daakhaleyalli eegaagale garishtha audio clipgalive.</string>
+    <string name="capture_audio_too_long">Ee audio clip tunbaa uddavaagide.</string>
+    <string name="capture_audio_unreadable">Ee audio file annu balasalaaguvudilla.</string>
+    <string name="capture_audio_recording_failed">Recording praaranbhisalaagalilla. Matte prayatnisi.</string>
+    <string name="capture_audio_playback_failed">Ee audio clip annu ple maadalaaguvudilla.</string>
+</resources>

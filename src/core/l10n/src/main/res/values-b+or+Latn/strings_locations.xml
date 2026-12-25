@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Apparyyant kaunasi sthan naahin</string>
+    <string name="locations_no_match">Aapananka filter sahita kaunasi sthan milila naahin.</string>
+    <string name="locations_new_title">Nua sthan</string>
+    <string name="locations_coordinates_label">Sthaanaanka</string>
+    <string name="locations_coordinates_get">Sthaanaanka niantu</string>
+    <string name="locations_latitude">Akshaansha</string>
+    <string name="locations_longitude">Draaghimaa</string>
+    <string name="locations_accuracy">Sathikataa</string>
+    <string name="locations_accuracy_meters">Sathikataa (m)</string>
+    <string name="locations_measured">Mapa samaya</string>
+    <string name="locations_coordinates_explanation">App ehi devicera sthaana 30 second parjyanta padhe o sabuthaaru sathika phalaaphala rakhe.</string>
+    <string name="locations_precise">Sathika</string>
+    <string name="locations_approximate">Aanumaanika</string>
+    <string name="locations_failed">Sthaana jaani helaa naahin.</string>
+    <string name="locations_off">Ehi devicere location banda achhi.</string>
+    <string name="locations_permission_off">App ehi devicera location byabahaar kari paariba naahin. Aapana settingsre anumati dei paaribe.</string>
+    <string name="locations_item_choose">Sthan chayan karantu</string>
+</resources>

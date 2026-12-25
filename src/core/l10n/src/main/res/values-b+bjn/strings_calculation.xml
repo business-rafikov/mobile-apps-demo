@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pambagian lawan nol</string>
+    <string name="calculation_error_overflow">Angka talalu ganal</string>
+    <string name="calculation_error_invalid_input">Isian kada sah</string>
+    <string name="calculation_verify_results">Pariksa hasilnya sabalum dipakai rasmi.</string>
+</resources>

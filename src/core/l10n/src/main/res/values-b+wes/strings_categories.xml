@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">No kind dey yet</string>
+    <string name="categories_empty_body">Di kind dem weh you add go show here. Every kind fit get small kind dem.</string>
+    <string name="categories_no_match">No kind match weh you di find.</string>
+    <string name="categories_new_title">New kind</string>
+    <string name="categories_name_label">Name</string>
+    <string name="categories_parent_label">Big kind</string>
+    <string name="categories_parent_none">None (for top)</string>
+    <string name="categories_parent_locked">Dis kind get small kind dem, so e go stay for top.</string>
+    <string name="categories_unsaved_body">Di change dem weh you make for dis kind never save. If you comot now, dem go lost.</string>
+    <string name="categories_save_failed">Kind no fit save. Try again.</string>
+    <string name="categories_missing">Dis kind no dey again.</string>
+    <string name="categories_delete_title">Comot dis kind?</string>
+    <string name="categories_delete_body">E small kind dem go comot too. Di record dem go stay; na only dis kind dem dem go lose. Dis one no fit come back.</string>
+    <string name="categories_delete_subcategories">Small kind dem: %1$d</string>
+    <string name="categories_delete_items">Record weh join: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">No kind</string>
+    <string name="categories_item_choose">Choose kind dem</string>
+</resources>

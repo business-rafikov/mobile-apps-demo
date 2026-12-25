@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">មិនទាន់មានកំណត់ត្រាទេ</string>
+    <string name="records_empty_body_add">កំណត់ត្រាដែលអ្នកបន្ថែមនឹងបង្ហាញនៅទីនេះ។</string>
+    <string name="records_load_failed">មិនអាចផ្ទុកកំណត់ត្រាបានទេ។</string>
+    <string name="records_list_field">%1$s៖ %2$s</string>
+    <string name="records_sort_label">តម្រៀប៖ %1$s</string>
+    <string name="records_filter_value">%1$s៖ %2$s</string>
+    <string name="records_filter_any">ទាំងអស់</string>
+    <string name="records_no_match">គ្មានកំណត់ត្រាត្រូវនឹងការស្វែងរក ឬតម្រងរបស់អ្នកទេ។</string>
+    <string name="records_clear_search_and_filters">សម្អាតការស្វែងរក និងតម្រង</string>
+    <string name="records_delete_title">លុបកំណត់ត្រានេះ?</string>
+    <string name="records_delete_body">រូបថត ឃ្លីបសំឡេង តំណភ្ជាប់ និងការផ្លាស់ប្តូរមិនទាន់រក្សាទុករបស់វាក៏នឹងត្រូវលុបដែរ។ សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។</string>
+    <string name="records_delete_photos">រូបថត៖ %1$d</string>
+    <string name="records_delete_clips">ឃ្លីបសំឡេង៖ %1$d</string>
+    <string name="records_delete_many_title">លុបកំណត់ត្រាដែលបានជ្រើសរើស?</string>
+    <string name="records_delete_many_body">រូបថត ឃ្លីបសំឡេង តំណភ្ជាប់ និងការផ្លាស់ប្តូរមិនទាន់រក្សាទុករបស់វាក៏នឹងត្រូវលុបដែរ។ សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។</string>
+    <string name="records_selected_count">បានជ្រើសរើស៖ %1$d</string>
+    <string name="records_select_all">ជ្រើសរើសទាំងអស់</string>
+    <string name="records_delete_failed">មិនអាចលុបបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="records_missing">កំណត់ត្រានេះលែងមានទៀតហើយ។</string>
+    <string name="records_item_none">គ្មានកំណត់ត្រា</string>
+    <string name="records_item_choose">ជ្រើសរើសកំណត់ត្រា</string>
+    <string name="records_filter_more">តម្រងបន្ថែម</string>
+    <string name="records_filter_form_body">បង្ហាញកំណត់ត្រាដែលត្រូវនឹងជម្រើសយ៉ាងតិចមួយក្នុងក្រុមនីមួយៗដែលអ្នកប្រើ។ ប្រភេទរួមបញ្ចូលប្រភេទរងរបស់វា។</string>
+    <string name="records_filter_task_types">ប្រភេទកិច្ចការ</string>
+    <string name="records_filter_apply">បង្ហាញកំណត់ត្រា</string>
+</resources>

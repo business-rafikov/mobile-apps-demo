@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Aparato ñongatuha henyhẽma. Emopotĩ tenda ha eha\'ã jey.</string>
+    <string name="errors_save_failed">Ndaikatúi oñeñongatu. Eha\'ã jey.</string>
+    <string name="errors_settings_unreadable">Ndaikatúi oñemoñe\'ẽ ñemboheko. Eha\'ã jey.</string>
+    <string name="errors_settings_reset">Ñemboheko oñembyai ha oñemoĩ jey ñepyrũháicha. Ehecha jey.</string>
+</resources>

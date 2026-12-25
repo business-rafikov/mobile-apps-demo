@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">এতিয়ালৈকে কোনো কাম নাই</string>
+    <string name="tasks_empty_body">আপুনি যোগ কৰা কামসমূহ ইয়াত দেখা যাব।</string>
+    <string name="tasks_no_match">আপোনাৰ ফিল্টাৰৰ সৈতে কোনো কাম নিমিলে।</string>
+    <string name="tasks_new_title">নতুন কাম</string>
+    <string name="tasks_show_done">সম্পূৰ্ণ হোৱা কাম দেখুৱাওক</string>
+    <string name="tasks_description_label">বিৱৰণ</string>
+    <string name="tasks_details_label">সবিশেষ</string>
+    <string name="tasks_severity_label">গুৰুত্ব</string>
+    <string name="tasks_severity_standard">সাধাৰণ</string>
+    <string name="tasks_severity_important">গুৰুত্বপূৰ্ণ</string>
+    <string name="tasks_severity_critical">অতি গুৰুতৰ</string>
+    <string name="tasks_type_task">কাম</string>
+    <string name="tasks_type_issue">সমস্যা</string>
+    <string name="tasks_deadline_label">সময়সীমা</string>
+    <string name="tasks_cost_label">খৰচ</string>
+    <string name="tasks_done_label">সম্পূৰ্ণ</string>
+    <string name="tasks_assignee_label">দায়িত্বপ্ৰাপ্ত</string>
+    <string name="tasks_assignee_choose">দায়িত্বপ্ৰাপ্ত বাছক</string>
+    <string name="tasks_item_choose">কাম বাছক</string>
+</resources>

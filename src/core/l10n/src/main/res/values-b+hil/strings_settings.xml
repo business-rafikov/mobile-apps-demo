@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Kabilugan</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">Lenguahe sang app</string>
+    <string name="settings_system_default">Default sang sistema</string>
+    <string name="settings_region">Pormat sang rehiyon</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Masanag</string>
+    <string name="settings_theme_dark">Madulom</string>
+    <string name="settings_currency_change">Ang mga kantidad nga nabutang na magapabilin nga amo man nga numero, ipakita lang sa bag-o nga kuwarta.</string>
+    <string name="settings_icon_style">Estilo sang icon</string>
+    <string name="settings_icon_multicolored">Madamo nga kolor</string>
+    <string name="settings_icon_black_white">Itom kag puti</string>
+    <string name="settings_export_format">Default nga pormat</string>
+    <string name="settings_export_delimiter">Tigbulag sang CSV</string>
+    <string name="settings_delimiter_region">Suno sa rehiyon</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Lenguahe sa pag-export</string>
+    <string name="settings_same_as_app">Pareho sa app</string>
+    <string name="settings_export_region">Pormat sang rehiyon sa pag-export</string>
+    <string name="settings_export_machine">Para sa mga kompyuter (ISO)</string>
+    <string name="settings_export_value_keys">Ilakip ang mga code sang balor</string>
+    <string name="settings_export_recipient">Default nga makabaton sang email</string>
+    <string name="settings_export_subject">Tema sang email</string>
+    <string name="settings_export_notice">Ipakita ang pahibalo sa privacy antes mag-export</string>
+    <string name="settings_search_accents">Wala ginasapak sa pagpangita ang mga tuldik</string>
+</resources>

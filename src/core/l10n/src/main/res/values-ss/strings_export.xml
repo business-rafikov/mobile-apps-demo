@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Ifomethi</string>
+    <string name="export_file_summary">Sifinyeto</string>
+    <string name="export_file_created">Kwentiwe</string>
+    <string name="export_count">Emarekhodi: %1$d</string>
+    <string name="export_format_xlsx">Likhasi lekubala (XLSX)</string>
+    <string name="export_format_csv">Litafula lelilula (CSV)</string>
+    <string name="export_format_txt">Umbhalo lofundzekako (TXT)</string>
+    <string name="export_include_photos">Faka titfombe</string>
+    <string name="export_include_audio">Faka ticetjana temsindvo</string>
+    <string name="export_state_protected">Emafayela atawuvikelwa ngephasiwedi.</string>
+    <string name="export_state_unprotected">Emafayela angeke avikelwe. Nobe ngubani lotfola lifayela angalifundza, kufaka ekhatsi insita yemilayeto nobe ye-imeyili.</string>
+    <string name="export_password_label">Iphasiwedi</string>
+    <string name="export_password_show">Khombisa iphasiwedi</string>
+    <string name="export_password_hide">Fihla iphasiwedi</string>
+    <string name="export_password_generate">Yakha iphasiwedi</string>
+    <string name="export_password_too_short">Sebentisa lokungenani tinhlavu leti-%1$d.</string>
+    <string name="export_password_weak">Iphasiwedi lebutsakatsaka</string>
+    <string name="export_password_medium">Iphasiwedi lesemkhatsini</string>
+    <string name="export_password_strong">Iphasiwedi lecinile</string>
+    <string name="export_password_guidance">Tfumela iphasiwedi ngalenye indlela lehlukile kuleyo yelifayela. Lowemukelako udzinga luhlelo loluvula emafayela e-ZIP lafihlwe nge-AES, njenge-7-Zip, WinRAR nobe iKeka.</string>
+    <string name="export_notice_title">Ngaphambi kwekukhipha</string>
+    <string name="export_notice_body">• Lifayela liphuma ekuvikelweni kwale-app.\n• Nguwe lonemtfwalo wekutsi ngubani lolemukelako nekutsi ulitfumela njani.\n• Imininingwane yemuntfu letfunyelwe nge-app yemilayeto nobe nge-imeyili ingaba ngaphansi kwemtsetfo wekuvikelwa kwemininingwane.</string>
+    <string name="export_notice_hide">Ungaphindzi ukhombise</string>
+    <string name="export_create">Yakha lifayela</string>
+    <string name="export_phase_preparing">Iyalungiselela…</string>
+    <string name="export_phase_records">Ibhala emarekhodi…</string>
+    <string name="export_phase_attachments">Yengeta titfombe nemsindvo…</string>
+    <string name="export_phase_finishing">Iyacedzela…</string>
+    <string name="export_failed">Lifayela alikhonanga kwakhiwa. Zama futsi.</string>
+    <string name="export_storage_full">Sikhala asenelanga. Khulula lokungenani %1$s bese uzama futsi.</string>
+    <string name="export_ready">Lifayela selilungile.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

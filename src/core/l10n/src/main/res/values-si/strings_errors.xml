@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">උපාංගයේ ගබඩාව පිරී ඇත. ඉඩ ටිකක් නිදහස් කර නැවත උත්සාහ කරන්න.</string>
+    <string name="errors_save_failed">සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="errors_settings_unreadable">සැකසීම් කියවිය නොහැක. නැවත උත්සාහ කරන්න.</string>
+    <string name="errors_settings_reset">සැකසීම් හානි වී තිබූ අතර යළි සකසන ලදී. ඒවා පරීක්ෂා කරන්න.</string>
+</resources>

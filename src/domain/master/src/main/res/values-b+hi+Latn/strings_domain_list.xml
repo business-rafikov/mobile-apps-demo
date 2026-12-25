@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Naye pehle</string>
+    <string name="domain_list_sort_oldest">Purane pehle</string>
+    <string name="domain_list_sort_title">Sheershak A–Z</string>
+</resources>

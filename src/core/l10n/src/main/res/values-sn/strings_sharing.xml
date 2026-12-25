@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Zvimwe…</string>
+    <string name="sharing_target_save">Chengetedza pachishandiso</string>
+    <string name="sharing_subject">%1$s – kuburitswa kwedata, %2$s</string>
+    <string name="sharing_body">Faira rakabatanidzwa: %2$s, marekodhi: %1$d</string>
+    <string name="sharing_large_file">Faira iri rakakura (%1$s). Masevhisi mazhinji eemail anoramba zvinopfuura 20 MB.</string>
+    <string name="sharing_app_missing">App iyi haina kuvhurika. Sarudza imwe.</string>
+    <string name="sharing_file_expired">Faira harisisipo. Rigadzire zvakare.</string>
+    <string name="sharing_saved">Faira rachengetedzwa</string>
+    <string name="sharing_save_failed">Faira harina kugona kuchengetedzwa. Edza zvakare.</string>
+    <string name="sharing_history_title">Mafaira akatumirwa kunze neakagoverwa</string>
+    <string name="sharing_history_empty">Hapana mafaira parizvino</string>
+    <string name="sharing_history_note">Rondedzero iyi hairatidzi kana faira rasvika.</string>
+    <string name="sharing_history_other_app">Imwe app</string>
+    <string name="sharing_history_encrypted">Yakavharidzirwa</string>
+</resources>

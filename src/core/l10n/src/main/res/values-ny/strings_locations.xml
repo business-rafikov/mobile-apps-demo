@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Palibe malo pano</string>
+    <string name="locations_no_match">Palibe malo ogwirizana ndi sefa yanu.</string>
+    <string name="locations_new_title">Malo atsopano</string>
+    <string name="locations_coordinates_label">Ma koodineti</string>
+    <string name="locations_coordinates_get">Tengani ma koodineti</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Kulondola</string>
+    <string name="locations_accuracy_meters">Kulondola (m)</string>
+    <string name="locations_measured">Nthawi yoyezera</string>
+    <string name="locations_coordinates_explanation">Pulogalamuyi imawerenga malo a chipangizochi kwa masekondi mpaka 30 ndipo imasunga zotsatira zolondola kwambiri.</string>
+    <string name="locations_precise">Olondola</string>
+    <string name="locations_approximate">Oyerekeza</string>
+    <string name="locations_failed">Malo sanadziwike.</string>
+    <string name="locations_off">Malo azimitsidwa pa chipangizochi.</string>
+    <string name="locations_permission_off">Pulogalamuyi siyingagwiritse ntchito malo a chipangizochi. Mutha kuyilola m\'zikhazikiko.</string>
+    <string name="locations_item_choose">Sankhani malo</string>
+</resources>

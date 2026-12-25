@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ha ho direkoto hajwale</string>
+    <string name="records_empty_body_add">Direkoto tseo o di kenyang di tla hlaha mona.</string>
+    <string name="records_load_failed">Direkoto ha di a ka tsa laolwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Hlophisa: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Efe kapa efe</string>
+    <string name="records_no_match">Ha ho direkoto tse dumellanang le patlo kapa difiltara tsa hao.</string>
+    <string name="records_clear_search_and_filters">Hlakola patlo le difiltara</string>
+    <string name="records_delete_title">Hlakola rekoto ena?</string>
+    <string name="records_delete_body">Ditshwantsho tsa yona, medumo, dikgokahano le diphetoho tse sa bolokwang le tsona di tla hlakolwa. Sena se ke ke sa etsollwa.</string>
+    <string name="records_delete_photos">Ditshwantsho: %1$d</string>
+    <string name="records_delete_clips">Medumo: %1$d</string>
+    <string name="records_delete_many_title">Hlakola direkoto tse kgethilweng?</string>
+    <string name="records_delete_many_body">Ditshwantsho tsa tsona, medumo, dikgokahano le diphetoho tse sa bolokwang le tsona di tla hlakolwa. Sena se ke ke sa etsollwa.</string>
+    <string name="records_selected_count">Tse kgethilweng: %1$d</string>
+    <string name="records_select_all">Kgetha tsohle</string>
+    <string name="records_delete_failed">Ho hlakola ho hlolehile. Leka hape.</string>
+    <string name="records_missing">Rekoto ena ha e sa le teng.</string>
+    <string name="records_item_none">Ha ho direkoto</string>
+    <string name="records_item_choose">Kgetha direkoto</string>
+    <string name="records_filter_more">Disefe tse ding</string>
+    <string name="records_filter_form_body">E bontsha direkoto tse tsamaelanang le bonyane kgetho e le nngwe sehlopheng ka seng seo o se sebedisang. Sehlopha sa mofuta se kenyeletsa dihlotshwana tsa sona.</string>
+    <string name="records_filter_task_types">Mefuta ya mesebetsi</string>
+    <string name="records_filter_apply">Bontsha direkoto</string>
+</resources>

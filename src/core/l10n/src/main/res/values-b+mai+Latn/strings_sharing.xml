@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aaor…</string>
+    <string name="sharing_target_save">Deviceme save karoo</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Sanlagna file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Ee file paigh achhi (%1$s). Kateko email sevaa 20 MB san paigh attachment nahi lait achhi.</string>
+    <string name="sharing_app_missing">Ee app nahi khuji sakal. Dosar chunoo.</string>
+    <string name="sharing_file_expired">File aab upalabdh nahi achhi. Pher banaau.</string>
+    <string name="sharing_saved">File save bhel</string>
+    <string name="sharing_save_failed">File save nahi bha\' sakal. Pher prayaas karoo.</string>
+    <string name="sharing_history_title">Export aa share file</string>
+    <string name="sharing_history_empty">Ekhan dhari kono file nahi</string>
+    <string name="sharing_history_note">File pahunchal ki nahi, ee soochi nahi dekhabait achhi.</string>
+    <string name="sharing_history_other_app">Dosar app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

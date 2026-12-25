@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Membaca QR</string>
+    <string name="capture_qr_tips_body">QR dibaca pada peranti ini daripada gambar anda. Untuk hasil terbaik:\n• Ambil gambar satu QR sahaja. Jika gambar menunjukkan beberapa QR yang berbeza, tiada satu pun dibaca.\n• Pastikan seluruh QR berada dalam gambar, termasuk sempadan cerah di sekelilingnya.\n• Pastikan QR tajam, cukup cahaya, tidak terlalu kecil dan diambil dari hadapan.\n• Elakkan pantulan, lipatan dan permukaan melengkung.\nSesetengah QR tidak boleh dibaca: yang rosak atau terlalu banyak gaya (logo besar, kontras rendah), varian kecil seperti Micro QR dan QR segi empat tepat, QR yang dibahagikan kepada beberapa kod berpaut, dan jenis kod bar lain.</string>
+    <string name="capture_barcode_tips_title">Membaca kod bar</string>
+    <string name="capture_barcode_tips_body">Kod bar dibaca pada peranti ini daripada gambar anda. Untuk hasil terbaik:\n• Ambil gambar satu kod bar sahaja. Jika gambar menunjukkan beberapa kod bar yang berbeza, tiada satu pun dibaca.\n• Pastikan seluruh kod bar berada dalam gambar, termasuk ruang cerah di kedua-dua hujung.\n• Pegang kamera lurus dan cukup dekat supaya bar memenuhi sebahagian besar lebar gambar, dan pastikan ia tajam.\n• Elakkan pantulan dan permukaan melengkung.\nSesetengah kod bar tidak boleh dibaca: yang rosak, terpotong atau sangat kecil, kod bar bertindan, dan kod 2D seperti QR.</string>
+    <string name="capture_action_save">Simpan</string>
+    <string name="capture_saved">Rekod disimpan</string>
+    <string name="capture_save_failed">Rekod tidak dapat disimpan. Cuba lagi.</string>
+    <string name="capture_unsaved_title">Buang entri?</string>
+    <string name="capture_unsaved_body">Rekod ini belum disimpan. Jika anda keluar sekarang, entri anda akan hilang.</string>
+    <string name="capture_unsaved_discard">Buang</string>
+    <string name="capture_unsaved_keep">Terus mengedit</string>
+    <string name="capture_draft_resume_text">Anda mempunyai rekod yang belum disimpan dari %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Anda mempunyai perubahan yang belum disimpan dari %1$s.</string>
+    <string name="capture_draft_resume">Teruskan</string>
+    <string name="capture_draft_discard">Buang rekod</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d daripada %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambah sekurang-kurangnya %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Ambil foto</string>
+    <string name="capture_photo_choose">Pilih foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Lebih awal</string>
+    <string name="capture_attachment_later">Kemudian</string>
+    <string name="capture_attachment_remove">Alih keluar</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d daripada %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambah sekurang-kurangnya %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Sehingga %1$s setiap klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Main</string>
+    <string name="capture_audio_stop_playback">Henti</string>
+    <string name="capture_audio_record">Rakam</string>
+    <string name="capture_audio_choose">Pilih fail audio</string>
+    <string name="capture_audio_recording">Merakam %1$s</string>
+    <string name="capture_audio_stop_recording">Henti</string>
+    <string name="capture_media_processing">Memproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Untuk merakam klip audio, apl ini memerlukan akses kepada mikrofon. Ia merakam hanya semasa anda merakam klip, dan menyimpan klip pada peranti ini.</string>
+    <string name="capture_microphone_continue">Teruskan</string>
+    <string name="capture_microphone_off">Akses mikrofon dimatikan untuk apl ini, jadi ia tidak dapat merakam. Anda boleh menghidupkannya dalam tetapan apl, atau menambah fail audio sebagai ganti.</string>
+    <string name="capture_microphone_settings">Buka tetapan</string>
+    <string name="capture_scan_take_picture">Ambil gambar</string>
+    <string name="capture_scan_choose_picture">Pilih gambar</string>
+    <string name="capture_scan_not_found">Tiada kod ditemui dalam gambar. Lihat petua dan cuba lagi.</string>
+    <string name="capture_scan_several">Gambar menunjukkan beberapa kod. Ambil gambar satu kod sahaja.</string>
+    <string name="capture_scan_unreadable">Gambar ini tidak dapat dibaca.</string>
+    <string name="capture_photo_limit">Rekod ini sudah mempunyai bilangan foto maksimum.</string>
+    <string name="capture_photo_unreadable">Foto ini tidak dapat digunakan.</string>
+    <string name="capture_audio_limit">Rekod ini sudah mempunyai bilangan klip audio maksimum.</string>
+    <string name="capture_audio_too_long">Klip audio ini terlalu panjang.</string>
+    <string name="capture_audio_unreadable">Fail audio ini tidak dapat digunakan.</string>
+    <string name="capture_audio_recording_failed">Rakaman tidak dapat dimulakan. Cuba lagi.</string>
+    <string name="capture_audio_playback_failed">Klip audio ini tidak dapat dimainkan.</string>
+</resources>

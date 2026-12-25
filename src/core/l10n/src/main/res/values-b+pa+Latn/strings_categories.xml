@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Haale koi shreni nahin</string>
+    <string name="categories_empty_body">Tuhaadiaan jodiaan shreniaan ithe dikhangiaan. Har shreni diaan up-shreniaan ho sakdiaan han.</string>
+    <string name="categories_no_match">Tuhaadi khoj naal koi shreni nahin mildi.</string>
+    <string name="categories_new_title">Navin shreni</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Koi nahin (sabh ton upar)</string>
+    <string name="categories_parent_locked">Is shreni diaan up-shreniaan han, is layi ih sabh ton upar rahindi hai.</string>
+    <string name="categories_unsaved_body">Is shreni vich tuhaadiaan tabdeeliaan haale save nahin hoiaan. Je tusin hune chale gae, taan ih gum jaangiaan.</string>
+    <string name="categories_save_failed">Shreni save nahin ho saki. Dubara koshish karo.</string>
+    <string name="categories_missing">Ih shreni hun maujood nahin hai.</string>
+    <string name="categories_delete_title">Kee ih shreni mitauni hai?</string>
+    <string name="categories_delete_body">Is diaan up-shreniaan vi mit jaangiaan. Record bane rahinge; unhaan ton bas ih shreniaan hat jaangiaan. Ih vapas nahin kita ja sakda.</string>
+    <string name="categories_delete_subcategories">Up-shreniaan: %1$d</string>
+    <string name="categories_delete_items">Jude record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Koi shreni nahin</string>
+    <string name="categories_item_choose">Shreniaan chuno</string>
+</resources>

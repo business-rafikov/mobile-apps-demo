@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR xexlẽ</string>
+    <string name="capture_qr_tips_body">Wotsɔa QR xlẽna le mɔ̃ sia dzi tso wò foto me. Be nàkpɔ emetsonu nyuitɔ:\n• Ɖe QR ɖeka pɛ ƒe foto. Ne QR geɖe siwo to vovo le foto la me la, womaxlẽ ɖeke o.\n• Na QR blibo la nanɔ foto la me, kple eƒe xa si le keklẽm ƒo xlãe.\n• Kpɔ egbɔ be QR la dze ƒã, kekeli su eŋu nyuie, mesue akpa o, eye woɖee tso eŋgɔ.\n• Ƒo asa na kekeli si gbugbɔna, abɔbɔ kple teƒe siwo gbɔ.\nQR aɖewo womate ŋu axlẽ o: esiwo gblẽ alo wotsɔ nu ɖo wo ŋu akpa (logo gã, amadede vovototo sue), xexi suewo abe Micro QR kple QR si ƒe axawo didi ene, QR siwo wotsɔ ma ɖe akpa geɖe siwo do ƒome me, kple barcode bubuwo.</string>
+    <string name="capture_barcode_tips_title">Barcode xexlẽ</string>
+    <string name="capture_barcode_tips_body">Wotsɔa barcode xlẽna le mɔ̃ sia dzi tso wò foto me. Be nàkpɔ emetsonu nyuitɔ:\n• Ɖe barcode ɖeka pɛ ƒe foto. Ne barcode geɖe siwo to vovo le foto la me la, womaxlẽ ɖeke o.\n• Na barcode blibo la nanɔ foto la me, kple teƒe siwo le keklẽm le eƒe nuwuwu eveawo.\n• Lé kamera la ɖe eƒe teƒe nyuie eye nàte ɖe eŋu ale be fliawo nayɔ foto la ƒe kekeme ƒe akpa gãtɔ, eye kpɔ egbɔ be wodze ƒã.\n• Ƒo asa na kekeli si gbugbɔna kple teƒe siwo gbɔ.\nBarcode aɖewo womate ŋu axlẽ o: esiwo gblẽ, wolã alo wosue akpa, barcode siwo wotsɔ ɖo wo nɔewo dzi, kple 2D code abe QR ene.</string>
+    <string name="capture_action_save">Dzra ɖo</string>
+    <string name="capture_saved">Wodzra nuŋlɔɖi la ɖo</string>
+    <string name="capture_save_failed">Womete ŋu dzra nuŋlɔɖi la ɖo o. Gate kpɔ.</string>
+    <string name="capture_unsaved_title">Ɖe nusiwo nèŋlɔ ɖa?</string>
+    <string name="capture_unsaved_body">Wometsɔ nuŋlɔɖi sia dzra ɖo haɖe o. Ne èdzo fifia la, nusiwo nèŋlɔ abu.</string>
+    <string name="capture_unsaved_discard">Ɖe ɖa</string>
+    <string name="capture_unsaved_keep">Yi edzi ɖɔɖɔɖo</string>
+    <string name="capture_draft_resume_text">Nuŋlɔɖi si womedzra ɖo o le asiwò tso %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Tɔtrɔ siwo womedzra ɖo o le asiwò tso %1$s.</string>
+    <string name="capture_draft_resume">Yi edzi</string>
+    <string name="capture_draft_discard">Ɖee ɖa</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Foto %1$d le %2$d me</item>
+        <item quantity="other">Foto %1$d le %2$d me</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Tsɔ foto %d kpe ɖe eŋu ya teti.</item>
+        <item quantity="other">Tsɔ foto %d kpe ɖe eŋu ya teti.</item>
+    </plurals>
+    <string name="capture_photo_take">Ɖe foto</string>
+    <string name="capture_photo_choose">Tia fotowo</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Ŋgɔgbe</string>
+    <string name="capture_attachment_later">Megbe</string>
+    <string name="capture_attachment_remove">Ɖe ɖa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Gbe %1$d le %2$d me</item>
+        <item quantity="other">Gbe %1$d le %2$d me</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Tsɔ gbe %d kpe ɖe eŋu ya teti.</item>
+        <item quantity="other">Tsɔ gbe %d kpe ɖe eŋu ya teti.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Va se ɖe %1$s gbe ɖesiaɖe</string>
+    <string name="capture_audio_clip">Gbe %1$d, %2$s</string>
+    <string name="capture_audio_play">Ɖe</string>
+    <string name="capture_audio_stop_playback">Tɔ te</string>
+    <string name="capture_audio_record">Xɔ gbe</string>
+    <string name="capture_audio_choose">Tia gbe ƒe faɛlwo</string>
+    <string name="capture_audio_recording">Ele gbe xɔm %1$s</string>
+    <string name="capture_audio_stop_recording">Tɔ te</string>
+    <string name="capture_media_processing">Ele dɔ wɔm…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Be wòaxɔ gbe la, app sia hiã mikrofon. Exɔa gbe ne èle gbe xɔm ko, eye wòdzraa gbeawo ɖo ɖe mɔ̃ sia dzi.</string>
+    <string name="capture_microphone_continue">Yi edzi</string>
+    <string name="capture_microphone_off">Wotu mikrofon ƒe mɔ na app sia, eya ta mate ŋu axɔ gbe o. Àte ŋu aʋui le app ƒe ɖoɖowo me, alo nàtsɔ gbe ƒe faɛlwo akpe ɖe eŋu.</string>
+    <string name="capture_microphone_settings">Ʋu ɖoɖowo</string>
+    <string name="capture_scan_take_picture">Ɖe foto</string>
+    <string name="capture_scan_choose_picture">Tia foto</string>
+    <string name="capture_scan_not_found">Womekpɔ code aɖeke le foto la me o. Kpɔ aɖaŋuɖoɖoawo eye nàgate kpɔ.</string>
+    <string name="capture_scan_several">Code geɖe le foto la me. Ɖe code ɖeka pɛ ƒe foto.</string>
+    <string name="capture_scan_unreadable">Womate ŋu axlẽ foto sia o.</string>
+    <string name="capture_photo_limit">Foto siwo ŋu mɔ li la katã le nuŋlɔɖi la me xoxo.</string>
+    <string name="capture_photo_unreadable">Womate ŋu azã foto sia o.</string>
+    <string name="capture_audio_limit">Gbe siwo ŋu mɔ li la katã le nuŋlɔɖi la me xoxo.</string>
+    <string name="capture_audio_too_long">Gbe sia didi akpa.</string>
+    <string name="capture_audio_unreadable">Womate ŋu azã gbe ƒe faɛl sia o.</string>
+    <string name="capture_audio_recording_failed">Gbexɔxɔ mete ŋu dze egɔme o. Gate kpɔ.</string>
+    <string name="capture_audio_playback_failed">Womate ŋu aɖe gbe sia o.</string>
+</resources>

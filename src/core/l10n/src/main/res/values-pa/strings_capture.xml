@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ਪੜ੍ਹਨਾ</string>
+    <string name="capture_qr_tips_body">QR ਤੁਹਾਡੀ ਫ਼ੋਟੋ ਤੋਂ ਇਸੇ ਡਿਵਾਈਸ \'ਤੇ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। ਵਧੀਆ ਨਤੀਜੇ ਲਈ:\n• ਸਿਰਫ਼ ਇੱਕ QR ਦੀ ਫ਼ੋਟੋ ਲਓ। ਜੇ ਫ਼ੋਟੋ ਵਿੱਚ ਕਈ ਵੱਖ-ਵੱਖ QR ਹੋਣ, ਤਾਂ ਕੋਈ ਵੀ ਨਹੀਂ ਪੜ੍ਹਿਆ ਜਾਂਦਾ।\n• ਪੂਰਾ QR ਫ਼ੋਟੋ ਵਿੱਚ ਰੱਖੋ, ਉਸਦੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਹਲਕਾ ਕਿਨਾਰਾ ਵੀ।\n• ਧਿਆਨ ਰੱਖੋ ਕਿ QR ਸਾਫ਼ ਹੋਵੇ, ਚੰਗੀ ਰੋਸ਼ਨੀ ਵਿੱਚ ਹੋਵੇ, ਬਹੁਤ ਛੋਟਾ ਨਾ ਹੋਵੇ ਅਤੇ ਸਾਹਮਣੇ ਤੋਂ ਲਿਆ ਗਿਆ ਹੋਵੇ।\n• ਚਮਕ, ਵੱਟਾਂ ਅਤੇ ਮੁੜੀਆਂ ਸਤਹਾਂ ਤੋਂ ਬਚੋ।\nਕੁਝ QR ਨਹੀਂ ਪੜ੍ਹੇ ਜਾ ਸਕਦੇ: ਖਰਾਬ ਜਾਂ ਬਹੁਤ ਸਜਾਏ ਹੋਏ (ਵੱਡੇ ਲੋਗੋ, ਘੱਟ ਕੰਟ੍ਰਾਸਟ), Micro QR ਅਤੇ ਆਇਤਾਕਾਰ QR ਵਰਗੀਆਂ ਛੋਟੀਆਂ ਕਿਸਮਾਂ, ਕਈ ਜੁੜੇ ਕੋਡਾਂ ਵਿੱਚ ਵੰਡੇ QR, ਅਤੇ ਬਾਰਕੋਡ ਦੀਆਂ ਹੋਰ ਕਿਸਮਾਂ।</string>
+    <string name="capture_barcode_tips_title">ਬਾਰਕੋਡ ਪੜ੍ਹਨਾ</string>
+    <string name="capture_barcode_tips_body">ਬਾਰਕੋਡ ਤੁਹਾਡੀ ਫ਼ੋਟੋ ਤੋਂ ਇਸੇ ਡਿਵਾਈਸ \'ਤੇ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। ਵਧੀਆ ਨਤੀਜੇ ਲਈ:\n• ਸਿਰਫ਼ ਇੱਕ ਬਾਰਕੋਡ ਦੀ ਫ਼ੋਟੋ ਲਓ। ਜੇ ਫ਼ੋਟੋ ਵਿੱਚ ਕਈ ਵੱਖ-ਵੱਖ ਬਾਰਕੋਡ ਹੋਣ, ਤਾਂ ਕੋਈ ਵੀ ਨਹੀਂ ਪੜ੍ਹਿਆ ਜਾਂਦਾ।\n• ਪੂਰਾ ਬਾਰਕੋਡ ਫ਼ੋਟੋ ਵਿੱਚ ਰੱਖੋ, ਦੋਵਾਂ ਸਿਰਿਆਂ ਦੇ ਹਲਕੇ ਹਿੱਸੇ ਵੀ।\n• ਕੈਮਰਾ ਸਿੱਧਾ ਅਤੇ ਇੰਨਾ ਨੇੜੇ ਰੱਖੋ ਕਿ ਲਾਈਨਾਂ ਫ਼ੋਟੋ ਦੀ ਜ਼ਿਆਦਾਤਰ ਚੌੜਾਈ ਭਰ ਦੇਣ, ਅਤੇ ਧਿਆਨ ਰੱਖੋ ਕਿ ਉਹ ਸਾਫ਼ ਹੋਣ।\n• ਚਮਕ ਅਤੇ ਮੁੜੀਆਂ ਸਤਹਾਂ ਤੋਂ ਬਚੋ।\nਕੁਝ ਬਾਰਕੋਡ ਨਹੀਂ ਪੜ੍ਹੇ ਜਾ ਸਕਦੇ: ਖਰਾਬ, ਕੱਟੇ ਹੋਏ ਜਾਂ ਬਹੁਤ ਛੋਟੇ, ਇੱਕ ਦੂਜੇ ਉੱਤੇ ਰੱਖੇ ਬਾਰਕੋਡ, ਅਤੇ QR ਵਰਗੇ 2D ਕੋਡ।</string>
+    <string name="capture_action_save">ਸੇਵ ਕਰੋ</string>
+    <string name="capture_saved">ਰਿਕਾਰਡ ਸੇਵ ਹੋ ਗਿਆ</string>
+    <string name="capture_save_failed">ਰਿਕਾਰਡ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="capture_unsaved_title">ਭਰੀ ਜਾਣਕਾਰੀ ਹਟਾਉਣੀ ਹੈ?</string>
+    <string name="capture_unsaved_body">ਇਹ ਰਿਕਾਰਡ ਹਾਲੇ ਸੇਵ ਨਹੀਂ ਹੋਇਆ। ਹੁਣੇ ਬਾਹਰ ਜਾਣ \'ਤੇ ਤੁਹਾਡੀ ਭਰੀ ਜਾਣਕਾਰੀ ਗੁੰਮ ਹੋ ਜਾਵੇਗੀ।</string>
+    <string name="capture_unsaved_discard">ਹਟਾਓ</string>
+    <string name="capture_unsaved_keep">ਸੋਧ ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="capture_draft_resume_text">ਤੁਹਾਡੇ ਕੋਲ %1$s ਦਾ ਇੱਕ ਬਿਨਾਂ ਸੇਵ ਕੀਤਾ ਰਿਕਾਰਡ ਹੈ।</string>
+    <string name="capture_draft_resume_changes_text">ਤੁਹਾਡੇ ਕੋਲ %1$s ਦੀਆਂ ਬਿਨਾਂ ਸੇਵ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਹਨ।</string>
+    <string name="capture_draft_resume">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="capture_draft_discard">ਇਸਨੂੰ ਹਟਾਓ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d ਵਿੱਚੋਂ %1$d ਫ਼ੋਟੋ</item>
+        <item quantity="other">%2$d ਵਿੱਚੋਂ %1$d ਫ਼ੋਟੋਆਂ</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">ਘੱਟੋ-ਘੱਟ %d ਫ਼ੋਟੋ ਜੋੜੋ।</item>
+        <item quantity="other">ਘੱਟੋ-ਘੱਟ %d ਫ਼ੋਟੋਆਂ ਜੋੜੋ।</item>
+    </plurals>
+    <string name="capture_photo_take">ਫ਼ੋਟੋ ਲਓ</string>
+    <string name="capture_photo_choose">ਫ਼ੋਟੋਆਂ ਚੁਣੋ</string>
+    <string name="capture_photo_description">ਫ਼ੋਟੋ %1$d</string>
+    <string name="capture_attachment_earlier">ਪਹਿਲਾਂ</string>
+    <string name="capture_attachment_later">ਬਾਅਦ ਵਿੱਚ</string>
+    <string name="capture_attachment_remove">ਹਟਾਓ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d ਵਿੱਚੋਂ %1$d ਆਡੀਓ ਕਲਿੱਪ</item>
+        <item quantity="other">%2$d ਵਿੱਚੋਂ %1$d ਆਡੀਓ ਕਲਿੱਪਾਂ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">ਘੱਟੋ-ਘੱਟ %d ਆਡੀਓ ਕਲਿੱਪ ਜੋੜੋ।</item>
+        <item quantity="other">ਘੱਟੋ-ਘੱਟ %d ਆਡੀਓ ਕਲਿੱਪਾਂ ਜੋੜੋ।</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ਹਰ ਕਲਿੱਪ ਵੱਧ ਤੋਂ ਵੱਧ %1$s</string>
+    <string name="capture_audio_clip">ਕਲਿੱਪ %1$d, %2$s</string>
+    <string name="capture_audio_play">ਚਲਾਓ</string>
+    <string name="capture_audio_stop_playback">ਰੋਕੋ</string>
+    <string name="capture_audio_record">ਰਿਕਾਰਡ ਕਰੋ</string>
+    <string name="capture_audio_choose">ਆਡੀਓ ਫ਼ਾਈਲਾਂ ਚੁਣੋ</string>
+    <string name="capture_audio_recording">ਰਿਕਾਰਡ ਹੋ ਰਿਹਾ ਹੈ %1$s</string>
+    <string name="capture_audio_stop_recording">ਰੋਕੋ</string>
+    <string name="capture_media_processing">ਪ੍ਰੋਸੈਸ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="capture_microphone_title">ਮਾਈਕ੍ਰੋਫ਼ੋਨ</string>
+    <string name="capture_microphone_explanation">ਆਡੀਓ ਕਲਿੱਪਾਂ ਰਿਕਾਰਡ ਕਰਨ ਲਈ ਇਸ ਐਪ ਨੂੰ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਲੋੜ ਹੈ। ਇਹ ਸਿਰਫ਼ ਉਦੋਂ ਰਿਕਾਰਡ ਕਰਦੀ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਕਲਿੱਪ ਰਿਕਾਰਡ ਕਰਦੇ ਹੋ, ਅਤੇ ਕਲਿੱਪਾਂ ਇਸੇ ਡਿਵਾਈਸ \'ਤੇ ਰੱਖਦੀ ਹੈ।</string>
+    <string name="capture_microphone_continue">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="capture_microphone_off">ਇਸ ਐਪ ਲਈ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਬੰਦ ਹੈ, ਇਸ ਲਈ ਇਹ ਰਿਕਾਰਡ ਨਹੀਂ ਕਰ ਸਕਦੀ। ਤੁਸੀਂ ਇਸਨੂੰ ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਕਰ ਸਕਦੇ ਹੋ, ਜਾਂ ਇਸਦੀ ਥਾਂ ਆਡੀਓ ਫ਼ਾਈਲਾਂ ਜੋੜ ਸਕਦੇ ਹੋ।</string>
+    <string name="capture_microphone_settings">ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
+    <string name="capture_scan_take_picture">ਫ਼ੋਟੋ ਲਓ</string>
+    <string name="capture_scan_choose_picture">ਫ਼ੋਟੋ ਚੁਣੋ</string>
+    <string name="capture_scan_not_found">ਫ਼ੋਟੋ ਵਿੱਚ ਕੋਈ ਕੋਡ ਨਹੀਂ ਮਿਲਿਆ। ਸੁਝਾਅ ਵੇਖੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="capture_scan_several">ਫ਼ੋਟੋ ਵਿੱਚ ਕਈ ਕੋਡ ਹਨ। ਸਿਰਫ਼ ਇੱਕ ਕੋਡ ਦੀ ਫ਼ੋਟੋ ਲਓ।</string>
+    <string name="capture_scan_unreadable">ਇਹ ਫ਼ੋਟੋ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ।</string>
+    <string name="capture_photo_limit">ਰਿਕਾਰਡ ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਵੱਧ ਤੋਂ ਵੱਧ ਫ਼ੋਟੋਆਂ ਹਨ।</string>
+    <string name="capture_photo_unreadable">ਇਹ ਫ਼ੋਟੋ ਵਰਤੀ ਨਹੀਂ ਜਾ ਸਕਦੀ।</string>
+    <string name="capture_audio_limit">ਰਿਕਾਰਡ ਵਿੱਚ ਪਹਿਲਾਂ ਹੀ ਵੱਧ ਤੋਂ ਵੱਧ ਆਡੀਓ ਕਲਿੱਪਾਂ ਹਨ।</string>
+    <string name="capture_audio_too_long">ਇਹ ਆਡੀਓ ਕਲਿੱਪ ਬਹੁਤ ਲੰਬੀ ਹੈ।</string>
+    <string name="capture_audio_unreadable">ਇਹ ਆਡੀਓ ਫ਼ਾਈਲ ਵਰਤੀ ਨਹੀਂ ਜਾ ਸਕਦੀ।</string>
+    <string name="capture_audio_recording_failed">ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕੀ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="capture_audio_playback_failed">ਇਹ ਆਡੀਓ ਕਲਿੱਪ ਚਲਾਈ ਨਹੀਂ ਜਾ ਸਕਦੀ।</string>
+</resources>

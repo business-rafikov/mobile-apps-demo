@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Kooduthal…</string>
+    <string name="sharing_target_save">Upakaranatthil save cheyyuka</string>
+    <string name="sharing_subject">%1$s – data kayattumathi, %2$s</string>
+    <string name="sharing_body">Cherttha file: %2$s, recordukal: %1$d</string>
+    <string name="sharing_large_file">Ee file valuthaanu (%1$s). Pala email sevanangalum 20 MByil kooduthalulla attachmentukal sweekarikkilla.</string>
+    <string name="sharing_app_missing">Ee app thurakkaanaayilla. Mattonnu thiranjedukkuka.</string>
+    <string name="sharing_file_expired">File ippol labhyamalla. Veendum srishtikkuka.</string>
+    <string name="sharing_saved">File save cheythu</string>
+    <string name="sharing_save_failed">File save cheyyaanaayilla. Veendum shramikkuka.</string>
+    <string name="sharing_history_title">Export cheythathum pankittathumaaya filukal</string>
+    <string name="sharing_history_empty">Ithuvare filukalilla</string>
+    <string name="sharing_history_note">File etthiyo ennu ee pattika kaanikkunnilla.</string>
+    <string name="sharing_history_other_app">Mattoru app</string>
+    <string name="sharing_history_encrypted">Encrypt cheythathu</string>
+</resources>

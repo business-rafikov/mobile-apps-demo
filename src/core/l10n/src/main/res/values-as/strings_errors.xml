@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ডিভাইচৰ ষ্ট\'ৰেজ ভৰি পৰিছে। অলপ ঠাই খালী কৰি পুনৰ চেষ্টা কৰক।</string>
+    <string name="errors_save_failed">সংৰক্ষণ কৰিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="errors_settings_unreadable">ছেটিংছ পঢ়িব নোৱাৰি। পুনৰ চেষ্টা কৰক।</string>
+    <string name="errors_settings_reset">ছেটিংছ নষ্ট হৈছিল আৰু ৰিছেট কৰা হৈছে। সেইবোৰ পৰীক্ষা কৰক।</string>
+</resources>

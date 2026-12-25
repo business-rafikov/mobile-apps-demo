@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Khulaaso</string>
+    <string name="export_file_created">Thahyo</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saado jadwal (CSV)</string>
+    <string name="export_format_txt">Parhan jogo matn (TXT)</string>
+    <string name="export_include_photos">Photo shaamil karyo</string>
+    <string name="export_include_audio">Audio clip shaamil karyo</string>
+    <string name="export_state_protected">Filoon password saan mehfooz rahandyoon.</string>
+    <string name="export_state_unprotected">Filoon mehfooz na rahandyoon. Jehn khe file mile so unkhe parhi sagahe tho, paigham ya email service pin.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dekhaaryo</string>
+    <string name="export_password_hide">Password likaayo</string>
+    <string name="export_password_generate">Password thaahyo</string>
+    <string name="export_password_too_short">Ghatma ghat %1$d akhar istemaal karyo.</string>
+    <string name="export_password_weak">Kamzor password</string>
+    <string name="export_password_medium">Vichoulo password</string>
+    <string name="export_password_strong">Mazboot password</string>
+    <string name="export_password_guidance">Password file khaan dhaar raste mokliyo. Wathandar khe ahro program khape jeko AES saan encrypt thayal ZIP filoon kholay, jeean 7-Zip, WinRAR ya Keka.</string>
+    <string name="export_notice_title">Baraamad khaan agu</string>
+    <string name="export_notice_body">• File hin app ji hifaazat khaan baahar halee wanje thi.\n• Ee kehn khe mile thi ain tawhaan keean moklyo tha, tehn ja zimmewaar tawhaan aahyo.\n• Messenger ya email zariye moklyal zaati data te data tahaffuz qaanoon laagu thi sagahe tho.</string>
+    <string name="export_notice_hide">Biyhar na dekhaaryo</string>
+    <string name="export_create">File thaahyo</string>
+    <string name="export_phase_preparing">Tayyari thi rahi aahe…</string>
+    <string name="export_phase_records">Record likhja pya wanjan…</string>
+    <string name="export_phase_attachments">Photo ain audio shaamil thee rahya aahin…</string>
+    <string name="export_phase_finishing">Mukamal thi rahyo aahe…</string>
+    <string name="export_failed">File na thahi saghi. Biyhar koshish karyo.</string>
+    <string name="export_storage_full">Kaafi jai nahe. Ghatma ghat %1$s khali karyo ain biyhar koshish karyo.</string>
+    <string name="export_ready">File tayyar aahe.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

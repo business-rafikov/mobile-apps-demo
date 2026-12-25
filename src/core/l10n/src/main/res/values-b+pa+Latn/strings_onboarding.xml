@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Apni bhasha chuno</string>
+    <string name="onboarding_continue">Jaari rakho</string>
+    <string name="onboarding_adult_title">Ki tuhadi umar 18 saal jan vadh hai?</string>
+    <string name="onboarding_adult_body">Ih app sirf baalgan layi hai. Kirpa karke pushti karo ki tuhadi umar 18 saal jan is ton vadh hai.</string>
+    <string name="onboarding_adult_yes">Haan, meri umar 18+ hai</string>
+    <string name="onboarding_adult_no">Nahin</string>
+    <string name="onboarding_not_adult_title">Sirf baalgan layi</string>
+    <string name="onboarding_not_adult_body">Ih app vartan layi tuhadi umar 18 saal jan is ton vadh honi chahidi hai.</string>
+    <string name="onboarding_close_app">App band karo</string>
+    <string name="onboarding_terms_title">Shartan ate pardedari</string>
+    <string name="onboarding_terms_body">Kirpa karke hethan ditta har dastavez khol ke padho. Sweekar karo te tap karke tusin varton dian shartan naal sehmat hunde ho ate pushti karde ho ki tusin pardedari niti padh layi hai.</string>
+    <string name="onboarding_terms_updated_title">Update kitian shartan</string>
+    <string name="onboarding_terms_updated_body">Saade kanooni dastavez badal gaye han. Kirpa karke hethan ditta har dastavez khol ke padho, phir app vartna jaari rakhan layi Sweekar karo te tap karo.</string>
+    <string name="onboarding_terms_opened">Kholia gia</string>
+    <string name="onboarding_terms_not_opened">Haale nahin kholia</string>
+    <string name="onboarding_terms_open_hint">Sweekar karo chalu karan layi har dastavez kholo.</string>
+    <string name="onboarding_terms_accept">Sweekar karo</string>
+    <string name="onboarding_encryption_title">Tuhada data ate encryption</string>
+    <string name="onboarding_encryption_body">Mool roop vich tuhada data is device te bina encryption de rakhia janda hai. Je tusin encryption chahunde ho, tan sanvedansheel data darj karan ton pehlan isnu chalu karo: jo data ikk vaar bina encryption de rakhia gia hove, usnu baad vich device di storage ton bharosejog tareeke naal mitaia nahin ja sakda.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chalu karo</string>
+    <string name="onboarding_encryption_not_now">Hune nahin</string>
+    <string name="onboarding_region_title">Desh ate mudra</string>
+    <string name="onboarding_region_body">Nambar, taareekhaan ate phone nambar kiven dikhange, ih tuhaada desh tay karda hai. Mudra app diaan saariaan rakmaan layi hai.</string>
+    <string name="onboarding_region_country_label">Desh jaan khetar</string>
+    <string name="onboarding_region_currency_choose">Mudra chuno</string>
+</resources>

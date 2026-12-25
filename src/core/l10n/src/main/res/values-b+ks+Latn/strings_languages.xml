@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Kashmiri (Latin)</string>
+    <string name="languages_group_africa_european">Africa – Europi zabani</string>
+    <string name="languages_group_europe">Europ</string>
+    <string name="languages_group_africa_indigenous">Africa – Maqaami zabani</string>
+    <string name="languages_group_central_asia">Wasti Asia</string>
+    <string name="languages_group_east_asia">Mashriqi Asia</string>
+    <string name="languages_group_south_asia">Hindustan, Pakistan te hamsayi mulk</string>
+    <string name="languages_group_latin_america">Latini America</string>
+    <string name="languages_group_middle_east">Mashriq-e-Wusta</string>
+    <string name="languages_group_southeast_asia">Junoob Mashriqi Asia</string>
+    <string name="languages_country_section">%1$s ki zabani</string>
+    <string name="languages_country_section_unknown">Saloh dyetmati zabani</string>
+</resources>

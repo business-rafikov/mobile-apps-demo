@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeyili</string>
+    <string name="sharing_target_more">Swin\'wana…</string>
+    <string name="sharing_target_save">Hlayisa eka xitirhisiwa</string>
+    <string name="sharing_subject">%1$s – ku humesiwa ka vuxokoxoko, %2$s</string>
+    <string name="sharing_body">Fayili leyi katsiweke: %2$s, tirhekhodo: %1$d</string>
+    <string name="sharing_large_file">Fayili leyi i yikulu (%1$s). Vukorhokeri byo tala bya imeyili byi ala leswi tlulaka 20 MB.</string>
+    <string name="sharing_app_missing">App leyi a yi pfulekanga. Hlawula yin\'wana.</string>
+    <string name="sharing_file_expired">Fayili a ya ha ri kona. Yi endle nakambe.</string>
+    <string name="sharing_saved">Fayili yi hlayisiwile</string>
+    <string name="sharing_save_failed">Fayili a yi hlayisekanga. Ringeta nakambe.</string>
+    <string name="sharing_history_title">Tifayili leti rhumeriweke ni leti avelaniweke</string>
+    <string name="sharing_history_empty">A ku si va na tifayili</string>
+    <string name="sharing_history_note">Nxaxamelo lowu a wu kombisi loko fayili yi fikile.</string>
+    <string name="sharing_history_other_app">App yin\'wana</string>
+    <string name="sharing_history_encrypted">Yi fihliwile</string>
+</resources>

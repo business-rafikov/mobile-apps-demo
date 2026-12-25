@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">আইটেম</string>
+    <string name="home_section_tasks">কাজ</string>
+    <string name="home_section_contacts">পরিচিতি</string>
+    <string name="home_section_groups">গ্রুপ</string>
+    <string name="home_section_categories">বিভাগ</string>
+    <string name="home_section_locations">অবস্থান</string>
+    <string name="home_section_settings">সেটিংস</string>
+    <string name="home_action_new_item">নতুন আইটেম</string>
+</resources>

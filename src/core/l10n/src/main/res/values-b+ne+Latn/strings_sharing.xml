@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Thap…</string>
+    <string name="sharing_target_save">Devicemaa save garnuhos</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Samlagna file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Yo file thulo chha (%1$s). Dherai email sewaale 20 MB bhandaa thulaa attachment sweekaar gardainan.</string>
+    <string name="sharing_app_missing">Yo app khulna sakena. Arko chhaannuhos.</string>
+    <string name="sharing_file_expired">File aba upalabdha chhaina. Pheri banaaunuhos.</string>
+    <string name="sharing_saved">File save bhayo</string>
+    <string name="sharing_save_failed">File save garna sakiena. Pheri prayaas garnuhos.</string>
+    <string name="sharing_history_title">Niryaat ra share garieka file</string>
+    <string name="sharing_history_empty">Ahilesamm kunai file chhain</string>
+    <string name="sharing_history_note">File pugyo ki pugena bhanne yo soochile dekhaaudaina.</string>
+    <string name="sharing_history_other_app">Arko app</string>
+    <string name="sharing_history_encrypted">Encrypt garieko</string>
+</resources>

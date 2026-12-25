@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code halo DENSO WAVE INCORPORATED-er nibandhit trademark.</string>
+    <string name="about_legal_terms">Byabahaarer shartaabali</string>
+    <string name="about_legal_privacy">Gopaneeyataa neeti</string>
+    <string name="about_legal_addendum">Atirikt shartaabali</string>
+    <string name="about_title">App samparke</string>
+    <string name="about_contacts">Developer-er jogaajog</string>
+    <string name="about_contacts_subject">%1$s niye prashna</string>
+    <string name="about_contacts_hint">Aapnaar bechhe neoyaa app-er maadhyame baartaa paathaano hay ebang sei app-er gopaniyataa niti prajojya. Anya kaaro byaktigata data paathaaben naa.</string>
+    <string name="about_open_failed">Kono app eti khulte paare naa.</string>
+    <string name="about_copy">Copy karun</string>
+    <string name="about_version">App-er sanskaran</string>
+    <string name="about_copyright">© %1$s %2$s. Sarbaswatva sanrakshita.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics paathaan</string>
+    <string name="about_diagnostics_clear">Diagnostics log muchhun</string>
+    <string name="about_diagnostics_preview">Thik eitaai paathaano habe.</string>
+    <string name="about_diagnostics_empty">Log khaali.</string>
+</resources>

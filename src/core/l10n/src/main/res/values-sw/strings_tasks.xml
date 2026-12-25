@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Bado hakuna kazi</string>
+    <string name="tasks_empty_body">Kazi unazoongeza zitaonekana hapa.</string>
+    <string name="tasks_no_match">Hakuna kazi inayolingana na kichujio chako.</string>
+    <string name="tasks_new_title">Kazi mpya</string>
+    <string name="tasks_show_done">Onyesha kazi zilizokamilika</string>
+    <string name="tasks_description_label">Maelezo</string>
+    <string name="tasks_details_label">Maelezo zaidi</string>
+    <string name="tasks_severity_label">Uzito</string>
+    <string name="tasks_severity_standard">Ya kawaida</string>
+    <string name="tasks_severity_important">Muhimu</string>
+    <string name="tasks_severity_critical">Muhimu sana</string>
+    <string name="tasks_type_task">Kazi</string>
+    <string name="tasks_type_issue">Tatizo</string>
+    <string name="tasks_deadline_label">Tarehe ya mwisho</string>
+    <string name="tasks_cost_label">Gharama</string>
+    <string name="tasks_done_label">Imekamilika</string>
+    <string name="tasks_assignee_label">Mhusika</string>
+    <string name="tasks_assignee_choose">Chagua mhusika</string>
+    <string name="tasks_item_choose">Chagua kazi</string>
+</resources>

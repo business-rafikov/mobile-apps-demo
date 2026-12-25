@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Heading of the general settings (language, theme, currency). Max 30 characters. -->
+    <string name="settings_section_general">General</string>
+    <!-- Heading of the settings about the stored data. Max 30 characters. -->
+    <string name="settings_section_data">Data</string>
+    <!-- Name of the setting for the language of the app. Max 40 characters. -->
+    <string name="settings_language">App language</string>
+    <!-- Value of a setting: the app follows the device's own setting. Max 40 characters. -->
+    <string name="settings_system_default">System default</string>
+    <!-- Name of the setting for the country whose number and date formats the app uses. Max 40 characters. -->
+    <string name="settings_region">Region format</string>
+    <!-- Name of the setting for the light or dark appearance of the app. Max 40 characters. -->
+    <string name="settings_theme">Theme</string>
+    <!-- Value of the Theme setting: bright background. Max 30 characters. -->
+    <string name="settings_theme_light">Light</string>
+    <!-- Value of the Theme setting: dark background. Max 30 characters. -->
+    <string name="settings_theme_dark">Dark</string>
+    <!-- Shown before the currency of the app is changed; its title is the new currency. Nothing is converted. -->
+    <string name="settings_currency_change">Amounts already entered stay the same numbers and are only shown in the new currency.</string>
+    <!-- Name of the setting for the look of the icons. Max 40 characters. -->
+    <string name="settings_icon_style">Icon style</string>
+    <!-- Value of the Icon style setting: icons in many colors. Max 40 characters. -->
+    <string name="settings_icon_multicolored">Multicolored</string>
+    <!-- Value of the Icon style setting. Max 40 characters. -->
+    <string name="settings_icon_black_white">Black and white</string>
+    <!-- Name of the setting for the file format that is preselected for an export. Max 40 characters. -->
+    <string name="settings_export_format">Default format</string>
+    <!-- Name of the setting for the character between the values of a CSV file. Keep "CSV". Max 40 characters. -->
+    <string name="settings_export_delimiter">CSV delimiter</string>
+    <!-- Value of the CSV delimiter setting: the usual character of the chosen region. Max 40 characters. -->
+    <string name="settings_delimiter_region">By region</string>
+    <!-- Value of the CSV delimiter setting; keep the character in parentheses. Max 40 characters. -->
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <!-- Value of the CSV delimiter setting; keep the character in parentheses. Max 40 characters. -->
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <!-- Value of the CSV delimiter setting: the tab character. Max 40 characters. -->
+    <string name="settings_delimiter_tab">Tab</string>
+    <!-- Name of the setting for the language of exported files. Max 40 characters. -->
+    <string name="settings_export_language">Export language</string>
+    <!-- Value of a setting: the same language or region as the app. Max 40 characters. -->
+    <string name="settings_same_as_app">Same as app</string>
+    <!-- Name of the setting for the country whose number and date formats exported files use. Max 40 characters. -->
+    <string name="settings_export_region">Export region format</string>
+    <!-- Value of the Export region format setting: neutral formats that other programs can read. Keep "ISO". Max 40 characters. -->
+    <string name="settings_export_machine">For computers (ISO)</string>
+    <!-- Name of a setting: an extra column with the fixed code of every chosen value. Max 50 characters. -->
+    <string name="settings_export_value_keys">Include value codes</string>
+    <!-- Name of the setting for the email address that is filled in when an export is sent. Max 50 characters. -->
+    <string name="settings_export_recipient">Default email recipient</string>
+    <!-- Name of the setting for the subject of an email with an export. Max 40 characters. -->
+    <string name="settings_export_subject">Email subject</string>
+    <!-- Name of a setting: the privacy notice appears before an unprotected file is created. Max 60 characters. -->
+    <string name="settings_export_notice">Show privacy notice before export</string>
+    <!-- Name of a setting: a search finds letters with and without accents alike. Max 50 characters. -->
+    <string name="settings_search_accents">Search ignores accents</string>
+</resources>

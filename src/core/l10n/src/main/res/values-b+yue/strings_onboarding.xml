@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">揀你嘅語言</string>
+    <string name="onboarding_continue">繼續</string>
+    <string name="onboarding_adult_title">你係咪 18 歲或以上？</string>
+    <string name="onboarding_adult_body">呢個 app 只係俾成年人用。請確認你已經 18 歲或以上。</string>
+    <string name="onboarding_adult_yes">係，我 18 歲或以上</string>
+    <string name="onboarding_adult_no">唔係</string>
+    <string name="onboarding_not_adult_title">只限成年人</string>
+    <string name="onboarding_not_adult_body">你要 18 歲或以上先可以用呢個 app。</string>
+    <string name="onboarding_close_app">關閉 app</string>
+    <string name="onboarding_terms_title">條款同私隱</string>
+    <string name="onboarding_terms_body">請打開同閱讀下面每份文件。撳「接受」就代表你同意使用條款，同埋確認你已經睇過私隱政策。</string>
+    <string name="onboarding_terms_updated_title">條款已更新</string>
+    <string name="onboarding_terms_updated_body">我哋嘅法律文件已經改咗。請打開同閱讀下面每份文件，然後撳「接受」繼續用個 app。</string>
+    <string name="onboarding_terms_opened">已打開</string>
+    <string name="onboarding_terms_not_opened">未打開</string>
+    <string name="onboarding_terms_open_hint">打開每份文件先可以撳「接受」。</string>
+    <string name="onboarding_terms_accept">接受</string>
+    <string name="onboarding_encryption_title">你嘅資料同加密</string>
+    <string name="onboarding_encryption_body">預設情況下，你嘅資料會以未加密方式儲存喺呢部裝置。如果你想加密，請喺輸入敏感資料之前開啟：曾經以未加密方式儲存過嘅資料，之後冇辦法可靠噉由裝置儲存空間徹底刪除。</string>
+    <string name="onboarding_encryption_turn_on">開啟加密</string>
+    <string name="onboarding_encryption_not_now">遲啲先</string>
+    <string name="onboarding_region_title">國家同貨幣</string>
+    <string name="onboarding_region_body">你嘅國家會決定數字、日期同電話號碼點樣顯示。App 入面所有金額都會用呢種貨幣。</string>
+    <string name="onboarding_region_country_label">國家或地區</string>
+    <string name="onboarding_region_currency_choose">揀貨幣</string>
+</resources>

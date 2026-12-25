@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ਬੈਕਅੱਪ ਬਣਾਓ</string>
+    <string name="data_backup_content">ਬੈਕਅੱਪ ਵਿੱਚ ਤੁਹਾਡੇ ਸਾਰੇ ਰਿਕਾਰਡ, ਫ਼ੋਟੋਆਂ ਅਤੇ ਆਡੀਓ ਕਲਿੱਪ ਹੁੰਦੇ ਹਨ, ਪਰ ਸੈਟਿੰਗਾਂ ਨਹੀਂ।</string>
+    <string name="data_operation_running">ਦੂਜਾ ਕੰਮ ਹਾਲੇ ਚੱਲ ਰਿਹਾ ਹੈ। ਉਸਦੇ ਪੂਰਾ ਹੋਣ ਤੱਕ ਉਡੀਕ ਕਰੋ।</string>
+    <string name="data_restore">ਬੈਕਅੱਪ ਤੋਂ ਬਹਾਲ ਕਰੋ</string>
+    <string name="data_restore_choose">ਬੈਕਅੱਪ ਫਾਈਲ ਚੁਣੋ</string>
+    <string name="data_restore_wrong_password">ਪਾਸਵਰਡ ਗਲਤ ਹੈ</string>
+    <string name="data_restore_not_backup">ਇਹ ਫਾਈਲ ਖਰਾਬ ਹੈ ਜਾਂ ਇਸ ਐਪ ਦਾ ਬੈਕਅੱਪ ਨਹੀਂ ਹੈ।</string>
+    <string name="data_restore_newer">ਇਹ ਬੈਕਅੱਪ ਐਪ ਦੇ ਨਵੇਂ ਵਰਜਨ ਨਾਲ ਬਣਿਆ ਹੈ। ਪਹਿਲਾਂ ਐਪ ਅੱਪਡੇਟ ਕਰੋ।</string>
+    <string name="data_restore_merge">ਮੌਜੂਦਾ ਡਾਟੇ ਵਿੱਚ ਜੋੜੋ</string>
+    <string name="data_restore_merge_text">ਜੇ ਕੋਈ ਰਿਕਾਰਡ ਦੋਵਾਂ ਵਿੱਚ ਹੈ, ਤਾਂ ਆਖਰੀ ਵਾਰ ਬਦਲਿਆ ਵਰਜਨ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="data_restore_replace">ਮੌਜੂਦਾ ਡਾਟਾ ਬਦਲੋ</string>
+    <string name="data_restore_replace_text">ਐਪ ਵਿੱਚ ਹੁਣ ਮੌਜੂਦ ਸਾਰਾ ਡਾਟਾ ਪਹਿਲਾਂ ਮਿਟਾਇਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="data_restore_done">ਬੈਕਅੱਪ ਬਹਾਲ ਹੋ ਗਿਆ।</string>
+    <string name="data_restore_links">ਫ਼ੋਨ ਦੇ ਸੰਪਰਕ ਨਾਲ ਹੁਣ ਨਾ ਜੁੜੇ ਸੰਪਰਕ: %1$d</string>
+    <string name="data_retention_keep">ਰਿਕਾਰਡ ਰੱਖਣ ਦੀ ਮਿਆਦ</string>
+    <string name="data_retention_forever">ਹਮੇਸ਼ਾ</string>
+    <string name="data_retention_custom">ਆਪਣੇ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ</string>
+    <string name="data_retention_interval">ਮਿਆਦ ਪੁੱਗੇ ਰਿਕਾਰਡ ਮਿਟਾਓ</string>
+    <string name="data_interval_daily">ਰੋਜ਼ਾਨਾ</string>
+    <string name="data_interval_weekly">ਹਰ ਹਫ਼ਤੇ</string>
+    <string name="data_interval_biweekly">ਹਰ 2 ਹਫ਼ਤੇ</string>
+    <string name="data_interval_monthly">ਹਰ ਮਹੀਨੇ (30 ਦਿਨ)</string>
+    <string name="data_retention_tasks">ਮਿਆਦ ਪੁੱਗੇ ਕੰਮ ਮਿਟਾਓ</string>
+    <string name="data_retention_count">ਹੁਣ ਮਿਟਾਏ ਜਾਣ ਵਾਲੇ ਰਿਕਾਰਡ: %1$s</string>
+    <string name="data_retention_count_tasks">ਹੁਣ ਮਿਟਾਏ ਜਾਣ ਵਾਲੇ ਕੰਮ: %1$s</string>
+    <string name="data_retention_notice">ਕਈ ਦੇਸ਼ਾਂ ਵਿੱਚ ਟੈਕਸ ਅਤੇ ਲੇਖਾ ਕਨੂੰਨਾਂ ਮੁਤਾਬਕ ਕਾਰੋਬਾਰੀ ਰਿਕਾਰਡ ਕਈ ਸਾਲ ਰੱਖਣੇ ਪੈਂਦੇ ਹਨ। ਇਹਨਾਂ ਦੀ ਪਾਲਣਾ ਕਰਨਾ ਤੁਹਾਡੀ ਜ਼ਿੰਮੇਵਾਰੀ ਹੈ।</string>
+    <string name="data_reminder">ਬੈਕਅੱਪ ਦੀ ਯਾਦ</string>
+    <string name="data_reminder_off">ਬੰਦ</string>
+    <string name="data_reminder_text">ਕੁਝ ਸਮੇਂ ਤੋਂ ਬੈਕਅੱਪ ਨਹੀਂ ਬਣਾਇਆ ਗਿਆ। ਜੇ ਇਹ ਡੀਵਾਈਸ ਗੁਆਚ ਜਾਵੇ ਜਾਂ ਖ਼ਰਾਬ ਹੋ ਜਾਵੇ, ਤਾਂ ਤੁਹਾਡਾ ਡਾਟਾ ਵੀ ਗੁਆਚ ਜਾਵੇਗਾ।</string>
+    <string name="data_delete_all">ਸਾਰਾ ਡਾਟਾ ਮਿਟਾਓ</string>
+    <string name="data_delete_all_text">ਇਸ ਐਪ ਦਾ ਸਾਰਾ ਡਾਟਾ ਅਤੇ ਸੈਟਿੰਗਾਂ ਇਸ ਡੀਵਾਈਸ ਤੋਂ ਮਿਟਾ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ। ਤੁਹਾਡੀਆਂ ਸੇਵ ਕੀਤੀਆਂ ਜਾਂ ਭੇਜੀਆਂ ਫ਼ਾਈਲਾਂ ਰਹਿਣਗੀਆਂ।</string>
+    <string name="data_storage_alert">ਸਟੋਰੇਜ ਲਗਭਗ ਭਰ ਗਈ ਹੈ: %1$s ਖਾਲੀ। ਇਸ ਰਫ਼ਤਾਰ ਨਾਲ ਇਹ ਛੇਤੀ ਖ਼ਤਮ ਹੋ ਸਕਦੀ ਹੈ। ਥਾਂ ਖਾਲੀ ਕਰੋ, ਜਾਂ ਬੈਕਅੱਪ ਬਣਾ ਕੇ ਪੁਰਾਣੇ ਰਿਕਾਰਡ ਮਿਟਾਓ ਜਾਂ “%2$s” ਘਟਾਓ।</string>
+    <string name="data_storage_settings">ਸਟੋਰੇਜ ਸੈਟਿੰਗਾਂ</string>
+    <string name="data_settings_open">ਡਾਟਾ ਸੈਟਿੰਗਾਂ</string>
+    <string name="data_storage_close">ਬੰਦ ਕਰੋ</string>
+    <string name="data_damaged">ਇਸ ਐਪ ਦਾ ਡਾਟਾ ਖਰਾਬ ਹੋ ਗਿਆ ਹੈ। ਕੁਝ ਵੀ ਮਿਟਾਇਆ ਨਹੀਂ ਗਿਆ।</string>
+</resources>

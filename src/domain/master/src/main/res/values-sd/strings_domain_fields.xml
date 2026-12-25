@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">عنوان</string>
+    <string name="domain_fields_description_label">وضاحت</string>
+    <string name="domain_fields_rate_label">شرح</string>
+    <string name="domain_fields_enabled_label">چالو</string>
+    <string name="domain_fields_phone_label">فون</string>
+    <string name="domain_fields_photos_label">فوٽو</string>
+    <string name="domain_fields_voice_notes_label">وائس نوٽس</string>
+    <string name="domain_fields_reference_qr_label">حوالو QR</string>
+    <string name="domain_fields_barcode_label">بارڪوڊ</string>
+</resources>

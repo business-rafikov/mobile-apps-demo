@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">بڼه</string>
+    <string name="export_file_summary">لنډیز</string>
+    <string name="export_file_created">جوړ شوی</string>
+    <string name="export_count">ریکارډونه: %1$d</string>
+    <string name="export_format_xlsx">سپرېډشیټ (XLSX)</string>
+    <string name="export_format_csv">ساده جدول (CSV)</string>
+    <string name="export_format_txt">د لوستلو وړ متن (TXT)</string>
+    <string name="export_include_photos">انځورونه شامل کړئ</string>
+    <string name="export_include_audio">غږیز کلیپونه شامل کړئ</string>
+    <string name="export_state_protected">فایلونه به په پټنوم خوندي وي.</string>
+    <string name="export_state_unprotected">فایلونه به خوندي نه وي. هر څوک چې فایل ترلاسه کړي، لوستلی یې شي، د پیغام یا برېښنالیک خدمت هم.</string>
+    <string name="export_password_label">پټنوم</string>
+    <string name="export_password_show">پټنوم وښایئ</string>
+    <string name="export_password_hide">پټنوم پټ کړئ</string>
+    <string name="export_password_generate">پټنوم جوړ کړئ</string>
+    <string name="export_password_too_short">لږ تر لږه %1$d توري وکاروئ.</string>
+    <string name="export_password_weak">کمزوری پټنوم</string>
+    <string name="export_password_medium">منځنی پټنوم</string>
+    <string name="export_password_strong">پیاوړی پټنوم</string>
+    <string name="export_password_guidance">پټنوم له فایل نه په بېله لار ولېږئ. اخیستونکی داسې پروګرام ته اړتیا لري چې په AES کوډ شوي ZIP فایلونه پرانیزي، لکه 7-Zip، WinRAR یا Keka.</string>
+    <string name="export_notice_title">تر صادرولو وړاندې</string>
+    <string name="export_notice_body">• فایل د دې اپ له خوندیتوب نه وځي.\n• څوک یې ترلاسه کوي او تاسو یې څنګه لېږئ، مسؤلیت یې ستاسو دی.\n• په مسنجر یا برېښنالیک لېږل شوي شخصي معلومات د معلوماتو د خوندیتوب د قانون لاندې راتلای شي.</string>
+    <string name="export_notice_hide">بیا یې مه ښایئ</string>
+    <string name="export_create">فایل جوړ کړئ</string>
+    <string name="export_phase_preparing">چمتو کېږي…</string>
+    <string name="export_phase_records">ریکارډونه لیکل کېږي…</string>
+    <string name="export_phase_attachments">انځورونه او غږیز کلیپونه زیاتېږي…</string>
+    <string name="export_phase_finishing">بشپړېږي…</string>
+    <string name="export_failed">فایل جوړ نه شو. بیا هڅه وکړئ.</string>
+    <string name="export_storage_full">کافي ځای نشته. لږ تر لږه %1$s خالي کړئ او بیا هڅه وکړئ.</string>
+    <string name="export_ready">فایل چمتو دی.</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

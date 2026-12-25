@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kângbi na zêrö</string>
+    <string name="calculation_error_overflow">Nömörö akono mîngi</string>
+    <string name="calculation_error_invalid_input">Ye so mo sû ayeke nzönî pëpe</string>
+    <string name="calculation_verify_results">Bâa lêgë nî kôzo tî sâra kua na nî na letäa.</string>
+</resources>

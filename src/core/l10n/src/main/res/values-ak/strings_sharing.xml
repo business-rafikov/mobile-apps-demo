@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Foforɔ…</string>
+    <string name="sharing_target_save">Kora wɔ mfidie no so</string>
+    <string name="sharing_subject">%1$s – data a wɔayi akɔ abɔnten, %2$s</string>
+    <string name="sharing_body">Fael a ɛka ho: %2$s, nkyerɛwee: %1$d</string>
+    <string name="sharing_large_file">Fael yi yɛ kɛse (%1$s). Email adwumakuw pii nnye fael a ɛboro 20 MB.</string>
+    <string name="sharing_app_missing">Yɛantumi ammue app yi. Paw foforɔ.</string>
+    <string name="sharing_file_expired">Fael no nni hɔ bio. San yɛ.</string>
+    <string name="sharing_saved">Wɔakora fael no</string>
+    <string name="sharing_save_failed">Wɔantumi ankora fael no. San sɔ hwɛ.</string>
+    <string name="sharing_history_title">Fael a wɔayi akɔ ne nea wɔakyɛ</string>
+    <string name="sharing_history_empty">Fael biara nni hɔ</string>
+    <string name="sharing_history_note">Saa list yi nkyerɛ sɛ fael no aduru anaa.</string>
+    <string name="sharing_history_other_app">App foforɔ</string>
+    <string name="sharing_history_encrypted">Wɔde encryption abɔ ho ban</string>
+</resources>

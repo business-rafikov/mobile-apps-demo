@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">هنوز هیچ وظیفه‌ای نیست</string>
+    <string name="tasks_empty_body">وظایفی که اضافه می‌کنید اینجا نشان داده می‌شوند.</string>
+    <string name="tasks_no_match">هیچ وظیفه‌ای با فلتر شما مطابقت ندارد.</string>
+    <string name="tasks_new_title">وظیفه جدید</string>
+    <string name="tasks_show_done">نمایش وظایف انجام‌شده</string>
+    <string name="tasks_description_label">توضیح</string>
+    <string name="tasks_details_label">جزئیات</string>
+    <string name="tasks_severity_label">درجه اهمیت</string>
+    <string name="tasks_severity_standard">عادی</string>
+    <string name="tasks_severity_important">مهم</string>
+    <string name="tasks_severity_critical">بسیار مهم</string>
+    <string name="tasks_type_task">وظیفه</string>
+    <string name="tasks_type_issue">مشکل</string>
+    <string name="tasks_deadline_label">مهلت</string>
+    <string name="tasks_cost_label">هزینه</string>
+    <string name="tasks_done_label">انجام شد</string>
+    <string name="tasks_assignee_label">مسئول</string>
+    <string name="tasks_assignee_choose">انتخاب مسئول</string>
+    <string name="tasks_item_choose">انتخاب وظایف</string>
+</resources>

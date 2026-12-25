@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Akukabi neenhlobo</string>
+    <string name="categories_empty_body">Iinhlobo ozengezako zizokuvela lapha. Uhlobo ngalunye lungaba neenhlotjhwana.</string>
+    <string name="categories_no_match">Akunahlobo olufanako nalokho okufunako.</string>
+    <string name="categories_new_title">Uhlobo olutjha</string>
+    <string name="categories_name_label">Ibizo</string>
+    <string name="categories_parent_label">Uhlobo olukhulu</string>
+    <string name="categories_parent_none">Akukho (phezulu)</string>
+    <string name="categories_parent_locked">Uhlobo lolu lineenhlotjhwana, ngalokho luhlala phezulu.</string>
+    <string name="categories_unsaved_body">Amatjhugululo wakho kuhlobo lolu akakagcinwa. Nawuphuma nje, azokulahleka.</string>
+    <string name="categories_save_failed">Uhlobo alukwazanga ukugcinwa. Linga godu.</string>
+    <string name="categories_missing">Uhlobo lolu alusekho.</string>
+    <string name="categories_delete_title">Susa uhlobo lolu?</string>
+    <string name="categories_delete_body">Iinhlotjhwana zalo nazo zizokususwa. Amarekhodi azokusala; azokulahlekelwa ziinhlobo lezi kwaphela. Lokhu angekhe kubuyiswe.</string>
+    <string name="categories_delete_subcategories">Iinhlotjhwana: %1$d</string>
+    <string name="categories_delete_items">Amarekhodi atjhumanisiweko: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Akunahlobo</string>
+    <string name="categories_item_choose">Khetha iinhlobo</string>
+</resources>

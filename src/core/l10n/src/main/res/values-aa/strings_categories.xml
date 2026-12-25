@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Gurra mali</string>
+    <string name="categories_empty_body">Toosse gurra tan. Gurra inkih gurrisa luk tan.</string>
+    <string name="categories_no_match">Ku kawaaqat gurra hinna.</string>
+    <string name="categories_new_title">Qusba gurra</string>
+    <string name="categories_name_label">Migaq</string>
+    <string name="categories_parent_label">Abba gurra</string>
+    <string name="categories_parent_none">Mali (kaxxa gurra)</string>
+    <string name="categories_parent_locked">Ta gurra gurrisa le, tokkel kaxxa gurrat tan.</string>
+    <string name="categories_unsaved_body">Ta gurral abte korosiyya dirbimem mali. Away tewqe, baytaah.</string>
+    <string name="categories_save_failed">Gurra dirbimeweh. Qaagidih gid.</string>
+    <string name="categories_missing">Ta gurra yanaay mali.</string>
+    <string name="categories_delete_title">Ta gurra baxxisaa?</string>
+    <string name="categories_delete_body">Usuk gurrisa ikkal baxxisime. Xaafooca raaqa; tama gurra qeebite. Ta gacsimettam.</string>
+    <string name="categories_delete_subcategories">Gurrisa: %1$d</string>
+    <string name="categories_delete_items">Xaafooca: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Gurra mali</string>
+    <string name="categories_item_choose">Gurra door</string>
+</resources>

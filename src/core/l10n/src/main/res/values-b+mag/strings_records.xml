@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">अभी कोनो रिकॉर्ड न हे</string>
+    <string name="records_empty_body_add">अपने जोड़ल रिकॉर्ड हियाँ देखाई देत।</string>
+    <string name="records_load_failed">रिकॉर्ड लोड न हो सकल।</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">क्रम: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">कोनो भी</string>
+    <string name="records_no_match">अपने के खोज या फिल्टर से कोनो रिकॉर्ड मेल न खा हे।</string>
+    <string name="records_clear_search_and_filters">खोज आउ फिल्टर मेटावूँ</string>
+    <string name="records_delete_title">ई रिकॉर्ड मेटावल जाय?</string>
+    <string name="records_delete_body">एकर फोटो, ऑडियो क्लिप, लिंक आउ बिना सहेजल बदलाव भी मेटा जाएत। एकरा वापस न कइल जा सके हे।</string>
+    <string name="records_delete_photos">फोटो: %1$d</string>
+    <string name="records_delete_clips">ऑडियो क्लिप: %1$d</string>
+    <string name="records_delete_many_title">चुनल रिकॉर्ड मेटावल जाय?</string>
+    <string name="records_delete_many_body">ओकर फोटो, ऑडियो क्लिप, लिंक आउ बिना सहेजल बदलाव भी मेटा जाएत। एकरा वापस न कइल जा सके हे।</string>
+    <string name="records_selected_count">चुनल: %1$d</string>
+    <string name="records_select_all">सब चुनूँ</string>
+    <string name="records_delete_failed">मेटावल न जा सकल। फेर कोसिस करूँ।</string>
+    <string name="records_missing">ई रिकॉर्ड अब न हे।</string>
+    <string name="records_item_none">कोनो रिकॉर्ड न</string>
+    <string name="records_item_choose">रिकॉर्ड चुनूँ</string>
+    <string name="records_filter_more">आउ फ़िल्टर</string>
+    <string name="records_filter_form_body">अपने के हर समूह में कम से कम एगो चुनल से मेल खाए वाला रिकॉर्ड देखावऽ हे। श्रेणी में ओकर उपश्रेणी भी शामिल हे।</string>
+    <string name="records_filter_task_types">काम के प्रकार</string>
+    <string name="records_filter_apply">रिकॉर्ड देखावऽ</string>
+</resources>

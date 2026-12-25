@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kola backup</string>
+    <string name="data_backup_content">Backup erimu ebiwandiiko byo byonna, ebifaananyi n\'amaloboozi, naye terimu nteekateeka.</string>
+    <string name="data_operation_running">Omulimu omulala gukyagenda mu maaso. Linda guggwe.</string>
+    <string name="data_restore">Zzaawo okuva mu backup</string>
+    <string name="data_restore_choose">Londa fayiro ya backup</string>
+    <string name="data_restore_wrong_password">Ekigambo ky\'ekyama si kituufu</string>
+    <string name="data_restore_not_backup">Fayiro eno eyonoonese oba si backup ya app eno.</string>
+    <string name="data_restore_newer">Backup eno yakolebwa mu version ya app empya. Sooka ozze app ku mulembe.</string>
+    <string name="data_restore_merge">Yongera ku data eriwo</string>
+    <string name="data_restore_merge_text">Ekiwandiiko bwe kiba mu byombi, version eyasembayo okukyusibwa y\'ekuumibwa.</string>
+    <string name="data_restore_replace">Kyusa data eriwo</string>
+    <string name="data_restore_replace_text">Data yonna eri mu app kati esooka kusangulwa.</string>
+    <string name="data_restore_done">Backup ezziddwawo.</string>
+    <string name="data_restore_links">Abantu abatakyayungiddwa ku muntu wa mu ssimu: %1$d</string>
+    <string name="data_retention_keep">Kuuma ebiwandiiko okumala</string>
+    <string name="data_retention_forever">Emirembe gyonna</string>
+    <string name="data_retention_custom">Omuwendo gw\'ennaku gw\'oyagala</string>
+    <string name="data_retention_interval">Sangula ebiwandiiko ebiyiseeko</string>
+    <string name="data_interval_daily">Buli lunaku</string>
+    <string name="data_interval_weekly">Buli wiiki</string>
+    <string name="data_interval_biweekly">Buli wiiki 2</string>
+    <string name="data_interval_monthly">Buli mwezi (ennaku 30)</string>
+    <string name="data_retention_tasks">Sangula emirimu egiyiseeko</string>
+    <string name="data_retention_count">Ebiwandiiko ebinaasangulwa kati: %1$s</string>
+    <string name="data_retention_count_tasks">Emirimu eginaasangulwa kati: %1$s</string>
+    <string name="data_retention_notice">Mu nsi nnyingi, amateeka g\'emisolo n\'ag\'okubala ebitabo geetaaga okukuuma ebiwandiiko bya bizinensi okumala emyaka egiwerako. Buvunaanyizibwa bwo okugagoberera.</string>
+    <string name="data_reminder">Okujjukiza backup</string>
+    <string name="data_reminder_off">Kiggyiddwako</string>
+    <string name="data_reminder_text">Kimaze ekiseera nga backup tekolebwa. Ekyuma kino bwe kibula oba ne kyonooneka, data yo nayo ejja kubula.</string>
+    <string name="data_delete_all">Sangula data yonna</string>
+    <string name="data_delete_all_text">Data yonna n\'enteekateeka za app eno bijja kusangulwa ku kyuma kino. Fayiro ze watereka oba ze waweereza zijja kusigala.</string>
+    <string name="data_storage_alert">Etterekero linaatera okujjula: %1$s bisigadde. Ku sipiidi eno, liyinza okuggwaawo mu bbanga ttono. Ggyamu ebimu, oba kola backup osangule ebiwandiiko ebikadde oba kendeeza “%2$s”.</string>
+    <string name="data_storage_settings">Enteekateeka z\'etterekero</string>
+    <string name="data_settings_open">Enteekateeka za data</string>
+    <string name="data_storage_close">Ggalawo</string>
+    <string name="data_damaged">Data ya app eno eyonoonese. Tewali kisanguddwa.</string>
+</resources>

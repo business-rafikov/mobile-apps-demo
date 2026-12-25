@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">আপোনাৰ ভাষা বাছক</string>
+    <string name="onboarding_continue">অব্যাহত ৰাখক</string>
+    <string name="onboarding_adult_title">আপোনাৰ বয়স 18 বা তাতকৈ বেছিনে?</string>
+    <string name="onboarding_adult_body">এই এপ কেৱল প্ৰাপ্তবয়স্কৰ বাবে। অনুগ্ৰহ কৰি নিশ্চিত কৰক যে আপোনাৰ বয়স 18 বছৰ বা তাতকৈ বেছি।</string>
+    <string name="onboarding_adult_yes">হয়, মোৰ বয়স 18+</string>
+    <string name="onboarding_adult_no">নহয়</string>
+    <string name="onboarding_not_adult_title">কেৱল প্ৰাপ্তবয়স্কৰ বাবে</string>
+    <string name="onboarding_not_adult_body">এই এপ ব্যৱহাৰ কৰিবলৈ আপোনাৰ বয়স 18 বা তাতকৈ বেছি হ\'ব লাগিব।</string>
+    <string name="onboarding_close_app">এপ বন্ধ কৰক</string>
+    <string name="onboarding_terms_title">চৰ্ত আৰু গোপনীয়তা</string>
+    <string name="onboarding_terms_body">অনুগ্ৰহ কৰি তলৰ প্ৰতিখন নথি খুলি পঢ়ক। গ্ৰহণ কৰক টেপ কৰি আপুনি ব্যৱহাৰৰ চৰ্তাৱলীত সন্মতি দিয়ে আৰু গোপনীয়তা নীতি পঢ়াটো নিশ্চিত কৰে।</string>
+    <string name="onboarding_terms_updated_title">আপডেট কৰা চৰ্তাৱলী</string>
+    <string name="onboarding_terms_updated_body">আমাৰ আইনী নথি সলনি হৈছে। অনুগ্ৰহ কৰি তলৰ প্ৰতিখন নথি খুলি পঢ়ক, তাৰ পিছত এপ ব্যৱহাৰ অব্যাহত ৰাখিবলৈ গ্ৰহণ কৰক টেপ কৰক।</string>
+    <string name="onboarding_terms_opened">খোলা হ\'ল</string>
+    <string name="onboarding_terms_not_opened">এতিয়াও খোলা হোৱা নাই</string>
+    <string name="onboarding_terms_open_hint">গ্ৰহণ কৰক সক্ৰিয় কৰিবলৈ প্ৰতিখন নথি খোলক।</string>
+    <string name="onboarding_terms_accept">গ্ৰহণ কৰক</string>
+    <string name="onboarding_encryption_title">আপোনাৰ ডেটা আৰু এনক্ৰিপচন</string>
+    <string name="onboarding_encryption_body">ডিফল্টভাৱে আপোনাৰ ডেটা এই ডিভাইচত এনক্ৰিপচন অবিহনে ৰখা হয়। এনক্ৰিপচন বিচাৰিলে সংবেদনশীল ডেটা দিয়াৰ আগতেই ইয়াক অন কৰক: এবাৰ এনক্ৰিপচন অবিহনে ৰখা ডেটা পিছত ডিভাইচৰ ষ্ট\'ৰেজৰ পৰা নিৰ্ভৰযোগ্যভাৱে মচিব নোৱাৰি।</string>
+    <string name="onboarding_encryption_turn_on">এনক্ৰিপচন অন কৰক</string>
+    <string name="onboarding_encryption_not_now">এতিয়া নহয়</string>
+    <string name="onboarding_region_title">দেশ আৰু মুদ্ৰা</string>
+    <string name="onboarding_region_body">সংখ্যা, তাৰিখ আৰু ফোন নম্বৰ কেনেকৈ দেখুওৱা হ\'ব সেয়া আপোনাৰ দেশে নিৰ্ধাৰণ কৰে। মুদ্ৰাটো এপৰ সকলো পৰিমাণৰ বাবে ব্যৱহাৰ হয়।</string>
+    <string name="onboarding_region_country_label">দেশ বা অঞ্চল</string>
+    <string name="onboarding_region_currency_choose">মুদ্ৰা বাছক</string>
+</resources>

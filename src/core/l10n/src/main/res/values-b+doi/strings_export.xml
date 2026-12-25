@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">फार्मेट</string>
+    <string name="export_file_summary">सार</string>
+    <string name="export_file_created">बनाया गेआ</string>
+    <string name="export_count">रिकार्ड: %1$d</string>
+    <string name="export_format_xlsx">स्प्रेडशीट (XLSX)</string>
+    <string name="export_format_csv">सादी सारणी (CSV)</string>
+    <string name="export_format_txt">पढ़ने जोग पाठ (TXT)</string>
+    <string name="export_include_photos">फोटो शामल करो</string>
+    <string name="export_include_audio">ऑडियो क्लिप शामल करो</string>
+    <string name="export_state_protected">फाइलां पासवर्ड कन्नै सुरक्षत रौह्‌ङन।</string>
+    <string name="export_state_unprotected">फाइलां सुरक्षत नेईं रौह्‌ङन। जिसगी बी फाइल मिलै ओह् उसी पढ़ी सकदा ऐ, मैसेज जां ईमेल सेवा बी।</string>
+    <string name="export_password_label">पासवर्ड</string>
+    <string name="export_password_show">पासवर्ड दस्सो</string>
+    <string name="export_password_hide">पासवर्ड छपैलो</string>
+    <string name="export_password_generate">पासवर्ड बनाओ</string>
+    <string name="export_password_too_short">घट्टोघट्ट %1$d अक्खर रक्खो।</string>
+    <string name="export_password_weak">कमजोर पासवर्ड</string>
+    <string name="export_password_medium">दरम्याना पासवर्ड</string>
+    <string name="export_password_strong">मजबूत पासवर्ड</string>
+    <string name="export_password_guidance">पासवर्ड फाइल शा बक्खरे रस्ते भेजो। लैने आह्‌ले गी AES कन्नै एन्क्रिप्ट ZIP फाइलां खोह्‌लने आह्‌ला प्रोग्राम चाहिदा, जि\'यां 7-Zip, WinRAR जां Keka।</string>
+    <string name="export_notice_title">निर्यात शा पैह्‌लें</string>
+    <string name="export_notice_body">• फाइल इस ऐप दी सुरक्षा शा बाह्‌र उठी जंदी ऐ।\n• एह् कुसगी मिलदी ऐ ते तुस कि\'यां भेजदे ओ, इसदी जिम्मेवारी तुंʼदी ऐ।\n• मैसेंजर जां ईमेल राहें भेजे गेदे निजी डेटा पर डेटा सुरक्षा कनून लागू होई सकदा ऐ।</string>
+    <string name="export_notice_hide">फ्ही नेईं दस्सो</string>
+    <string name="export_create">फाइल बनाओ</string>
+    <string name="export_phase_preparing">त्यारी होआ करदी ऐ…</string>
+    <string name="export_phase_records">रिकार्ड लखोआ करदे न…</string>
+    <string name="export_phase_attachments">फोटो ते ऑडियो क्लिप जुड़ा करदे न…</string>
+    <string name="export_phase_finishing">पूरा होआ करदा ऐ…</string>
+    <string name="export_failed">फाइल नेईं बनी सकी। फ्ही कोशश करो।</string>
+    <string name="export_storage_full">थाह्‌र घट्ट ऐ। घट्टोघट्ट %1$s खाल्ली करो ते फ्ही कोशश करो।</string>
+    <string name="export_ready">फाइल त्यार ऐ।</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

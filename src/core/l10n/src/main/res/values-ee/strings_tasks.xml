@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Dɔ aɖeke meli haɖe o</string>
+    <string name="tasks_empty_body">Dɔ siwo nàtsɔ akpe ɖe eŋu la adze le afi sia.</string>
+    <string name="tasks_no_match">Dɔ aɖeke mewɔ ɖeka kple wò didi o.</string>
+    <string name="tasks_new_title">Dɔ yeye</string>
+    <string name="tasks_show_done">Ɖe dɔ siwo wowu nu la fia</string>
+    <string name="tasks_description_label">Numeɖeɖe</string>
+    <string name="tasks_details_label">Nyatakaka bubuwo</string>
+    <string name="tasks_severity_label">Vevienyenye</string>
+    <string name="tasks_severity_standard">Gbe sia gbe tɔ</string>
+    <string name="tasks_severity_important">Vevie</string>
+    <string name="tasks_severity_critical">Vevie ŋutɔ</string>
+    <string name="tasks_type_task">Dɔ</string>
+    <string name="tasks_type_issue">Kuxi</string>
+    <string name="tasks_deadline_label">Ɣeyiɣi mamlɛtɔ</string>
+    <string name="tasks_cost_label">Ga home</string>
+    <string name="tasks_done_label">Ewu enu</string>
+    <string name="tasks_assignee_label">Dɔwɔla</string>
+    <string name="tasks_assignee_choose">Tia dɔwɔla</string>
+    <string name="tasks_item_choose">Tia dɔwo</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">ჯერ ახალი</string>
+    <string name="domain_list_sort_oldest">ჯერ ძველი</string>
+    <string name="domain_list_sort_title">სათაური ა–ჰ</string>
+</resources>

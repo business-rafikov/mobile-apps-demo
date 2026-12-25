@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR చదవడం</string>
+    <string name="capture_qr_tips_body">QR మీ ఫోటో నుండి ఈ పరికరంలోనే చదవబడుతుంది. మంచి ఫలితం కోసం:\n• ఒకే QR ఫోటో తీయండి. ఫోటోలో అనేక వేర్వేరు QRలు ఉంటే, ఏదీ చదవబడదు.\n• చుట్టూ ఉన్న లేత అంచుతో సహా QR మొత్తం ఫోటోలో ఉంచండి.\n• QR స్పష్టంగా, మంచి వెలుతురులో, మరీ చిన్నగా కాకుండా, ఎదురుగా తీసినదిగా ఉండేలా చూడండి.\n• మెరుపులు, మడతలు, వంపు ఉపరితలాలను నివారించండి.\nకొన్ని QRలు చదవలేము: పాడైనవి లేదా బాగా అలంకరించినవి (పెద్ద లోగోలు, తక్కువ కాంట్రాస్ట్), Micro QR, దీర్ఘచతురస్ర QR వంటి చిన్న రకాలు, అనేక అనుసంధానిత కోడ్‌లుగా విభజించిన QRలు, ఇతర రకాల బార్‌కోడ్‌లు.</string>
+    <string name="capture_barcode_tips_title">బార్‌కోడ్ చదవడం</string>
+    <string name="capture_barcode_tips_body">బార్‌కోడ్ మీ ఫోటో నుండి ఈ పరికరంలోనే చదవబడుతుంది. మంచి ఫలితం కోసం:\n• ఒకే బార్‌కోడ్ ఫోటో తీయండి. ఫోటోలో అనేక వేర్వేరు బార్‌కోడ్‌లు ఉంటే, ఏదీ చదవబడదు.\n• రెండు చివర్లలోని లేత ఖాళీలతో సహా బార్‌కోడ్ మొత్తం ఫోటోలో ఉంచండి.\n• కెమెరాను నిటారుగా, గీతలు ఫోటో వెడల్పులో ఎక్కువ భాగాన్ని నింపేంత దగ్గరగా పట్టుకోండి, అవి స్పష్టంగా ఉండేలా చూడండి.\n• మెరుపులు, వంపు ఉపరితలాలను నివారించండి.\nకొన్ని బార్‌కోడ్‌లు చదవలేము: పాడైనవి, కత్తిరించినవి లేదా మరీ చిన్నవి, ఒకదానిపై ఒకటి ఉన్న బార్‌కోడ్‌లు, QR వంటి 2D కోడ్‌లు.</string>
+    <string name="capture_action_save">సేవ్ చేయండి</string>
+    <string name="capture_saved">రికార్డ్ సేవ్ అయింది</string>
+    <string name="capture_save_failed">రికార్డ్ సేవ్ కాలేదు. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="capture_unsaved_title">నమోదు చేసినవి తీసివేయాలా?</string>
+    <string name="capture_unsaved_body">ఈ రికార్డ్ ఇంకా సేవ్ కాలేదు. ఇప్పుడు బయటకు వెళ్తే, మీరు నమోదు చేసినవి పోతాయి.</string>
+    <string name="capture_unsaved_discard">తీసివేయండి</string>
+    <string name="capture_unsaved_keep">మార్చడం కొనసాగించండి</string>
+    <string name="capture_draft_resume_text">%1$s నాటి సేవ్ చేయని రికార్డ్ ఒకటి మీ దగ్గర ఉంది.</string>
+    <string name="capture_draft_resume_changes_text">%1$s నాటి సేవ్ చేయని మార్పులు మీ దగ్గర ఉన్నాయి.</string>
+    <string name="capture_draft_resume">కొనసాగించండి</string>
+    <string name="capture_draft_discard">దాన్ని తీసివేయండి</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d లో %1$d ఫోటో</item>
+        <item quantity="other">%2$d లో %1$d ఫోటోలు</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">కనీసం %d ఫోటో జోడించండి.</item>
+        <item quantity="other">కనీసం %d ఫోటోలు జోడించండి.</item>
+    </plurals>
+    <string name="capture_photo_take">ఫోటో తీయండి</string>
+    <string name="capture_photo_choose">ఫోటోలు ఎంచుకోండి</string>
+    <string name="capture_photo_description">ఫోటో %1$d</string>
+    <string name="capture_attachment_earlier">ముందుకు</string>
+    <string name="capture_attachment_later">వెనక్కు</string>
+    <string name="capture_attachment_remove">తీసివేయండి</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d లో %1$d ఆడియో క్లిప్</item>
+        <item quantity="other">%2$d లో %1$d ఆడియో క్లిప్‌లు</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">కనీసం %d ఆడియో క్లిప్ జోడించండి.</item>
+        <item quantity="other">కనీసం %d ఆడియో క్లిప్‌లు జోడించండి.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ఒక్కో క్లిప్ గరిష్టంగా %1$s</string>
+    <string name="capture_audio_clip">క్లిప్ %1$d, %2$s</string>
+    <string name="capture_audio_play">ప్లే చేయండి</string>
+    <string name="capture_audio_stop_playback">ఆపండి</string>
+    <string name="capture_audio_record">రికార్డ్ చేయండి</string>
+    <string name="capture_audio_choose">ఆడియో ఫైల్‌లు ఎంచుకోండి</string>
+    <string name="capture_audio_recording">రికార్డ్ అవుతోంది %1$s</string>
+    <string name="capture_audio_stop_recording">ఆపండి</string>
+    <string name="capture_media_processing">ప్రాసెస్ అవుతోంది…</string>
+    <string name="capture_microphone_title">మైక్రోఫోన్</string>
+    <string name="capture_microphone_explanation">ఆడియో క్లిప్‌లు రికార్డ్ చేయడానికి ఈ యాప్‌కు మైక్రోఫోన్ అవసరం. మీరు క్లిప్ రికార్డ్ చేస్తున్నప్పుడే ఇది రికార్డ్ చేస్తుంది, క్లిప్‌లను ఈ పరికరంలోనే ఉంచుతుంది.</string>
+    <string name="capture_microphone_continue">కొనసాగించండి</string>
+    <string name="capture_microphone_off">ఈ యాప్‌కు మైక్రోఫోన్ అనుమతి ఆఫ్‌లో ఉంది, కాబట్టి ఇది రికార్డ్ చేయలేదు. మీరు దాన్ని యాప్ సెట్టింగ్‌లలో ఆన్ చేయవచ్చు, లేదా బదులుగా ఆడియో ఫైల్‌లు జోడించవచ్చు.</string>
+    <string name="capture_microphone_settings">సెట్టింగ్‌లు తెరవండి</string>
+    <string name="capture_scan_take_picture">ఫోటో తీయండి</string>
+    <string name="capture_scan_choose_picture">ఫోటో ఎంచుకోండి</string>
+    <string name="capture_scan_not_found">ఫోటోలో ఏ కోడ్ కనిపించలేదు. సూచనలు చూసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="capture_scan_several">ఫోటోలో అనేక కోడ్‌లు ఉన్నాయి. ఒకే కోడ్ ఫోటో తీయండి.</string>
+    <string name="capture_scan_unreadable">ఈ ఫోటోను చదవలేము.</string>
+    <string name="capture_photo_limit">రికార్డ్‌లో ఇప్పటికే గరిష్ట సంఖ్యలో ఫోటోలు ఉన్నాయి.</string>
+    <string name="capture_photo_unreadable">ఈ ఫోటోను ఉపయోగించలేము.</string>
+    <string name="capture_audio_limit">రికార్డ్‌లో ఇప్పటికే గరిష్ట సంఖ్యలో ఆడియో క్లిప్‌లు ఉన్నాయి.</string>
+    <string name="capture_audio_too_long">ఈ ఆడియో క్లిప్ చాలా పొడవుగా ఉంది.</string>
+    <string name="capture_audio_unreadable">ఈ ఆడియో ఫైల్‌ను ఉపయోగించలేము.</string>
+    <string name="capture_audio_recording_failed">రికార్డింగ్ ప్రారంభం కాలేదు. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="capture_audio_playback_failed">ఈ ఆడియో క్లిప్‌ను ప్లే చేయలేము.</string>
+</resources>

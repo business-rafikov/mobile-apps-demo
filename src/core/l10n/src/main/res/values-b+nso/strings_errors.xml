@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Polokelo ya sedirišwa e tletše. Lokolla sebaka o leke gape.</string>
+    <string name="errors_save_failed">Go boloka go paletšwe. Leka gape.</string>
+    <string name="errors_settings_unreadable">Dipeakanyo ga di balege. Leka gape.</string>
+    <string name="errors_settings_reset">Dipeakanyo di be di senyegile gomme di beakantšwe lefsa. Di lekole.</string>
+</resources>

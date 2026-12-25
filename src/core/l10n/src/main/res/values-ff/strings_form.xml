@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Limoore telefon nde moƴƴaani. Feewnu nde, walla suɓo leydi mum, itto limooje ɓeydaaɗe.</string>
+    <string name="form_phone_country_choose">Suɓo leydi</string>
+    <string name="form_phone_country_title">Leydi limoore</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Huutoraaɗi ko ɓooyaani</string>
+    <string name="form_phone_country_all">Leyɗe e diiwaane fof</string>
+    <string name="form_error_required">Ina waɗɗii</string>
+    <string name="form_error_not_a_number">Naatnu limoore.</string>
+    <string name="form_error_ambiguous_number">Ndee limoore laaɓaani. Huutoro %1$s ngam desimal, tee wotaa naatnu seerndirɗe ujunaaje.</string>
+    <string name="form_error_format">Mbaydi nde moƴƴaani.</string>
+    <string name="form_error_below_min">Ena foti wonde %1$s hay sinno.</string>
+    <string name="form_error_above_max">Wotaa ɓur %1$s.</string>
+    <string name="form_error_phone_characters">Huutoro limooje, +, ɓolle, ceekolle e kaamiiji tan.</string>
+    <string name="form_error_email">Naatnu ñiiɓirde imeel wano innde@example.com.</string>
+    <string name="form_error_no_currency">Alaa kaalis suɓaa. Suɓo gootal e Teelte.</string>
+    <string name="form_error_scan">Ɗee koode waawaa huutoreede. Tar ɗe kadi.</string>
+    <string name="form_error_value">Ɗee keewal waawaa huutoreede. Naatnu ɗum kadi.</string>
+    <string name="form_error_messenger_no_phone">Ndee carwol yiylataa yimɓe e limoore telefon. Naatnu innde kuutoro.</string>
+    <string name="form_error_messenger_username">Ndee innde kuutoro walla ID moƴƴaani ngam ndee carwol.</string>
+    <string name="form_error_messenger_link">Ngol jokkorde wonaa jokkorde jaajngol ndee carwol.</string>
+    <string name="form_error_messenger_workspace">Naatnu innde workspace immorde e ñiiɓirde mum (innde.slack.com).</string>
+    <string name="form_error_messenger_name">Naatnu innde jaaɓnirgal mesaas (haa alkule 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Naatnu alkule %d hay sinno.</item>
+        <item quantity="other">Naatnu alkule %d hay sinno.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Wotaa ɓur alkule %d.</item>
+        <item quantity="other">Wotaa ɓur alkule %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Wotaa ɓur desimal %d.</item>
+        <item quantity="other">Wotaa ɓur desimal %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Suɓo cuɓi %d hay sinno.</item>
+        <item quantity="other">Suɓo cuɓi %d hay sinno.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Wotaa suɓo ko ɓuri cuɓi %d.</item>
+        <item quantity="other">Wotaa suɓo ko ɓuri cuɓi %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Teeltaaka</string>
+    <string name="form_boolean_yes">Eey</string>
+    <string name="form_boolean_no">Alaa</string>
+    <string name="form_action_clear">Momtu</string>
+    <string name="form_time_title">Suɓo waktu</string>
+    <string name="form_currency_title">Kaalis</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Limoore telefon</string>
+    <string name="form_messenger_kind_username">Innde kuutoro</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Jaaɓnirgal mesaas</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID terde</string>
+    <string name="form_scan_none">Alaa ko janngaa tawo</string>
+    <string name="form_scan_read">Tar e natal</string>
+    <string name="form_scan_read_again">Tar kadi</string>
+    <string name="form_scan_format">Mbaydi: %1$s</string>
+    <string name="form_photos_label">Nate</string>
+    <string name="form_clips_label">Hitooji</string>
+</resources>

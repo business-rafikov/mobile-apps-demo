@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Mbola tsy misy asa</string>
+    <string name="tasks_empty_body">Hiseho eto ireo asa ampianao.</string>
+    <string name="tasks_no_match">Tsy misy asa mifanaraka amin\'ny sivanao.</string>
+    <string name="tasks_new_title">Asa vaovao</string>
+    <string name="tasks_show_done">Asehoy ireo asa vita</string>
+    <string name="tasks_description_label">Famaritana</string>
+    <string name="tasks_details_label">Antsipiriany</string>
+    <string name="tasks_severity_label">Halehibeny</string>
+    <string name="tasks_severity_standard">Tsotra</string>
+    <string name="tasks_severity_important">Zava-dehibe</string>
+    <string name="tasks_severity_critical">Tena maika</string>
+    <string name="tasks_type_task">Asa</string>
+    <string name="tasks_type_issue">Olana</string>
+    <string name="tasks_deadline_label">Fe-potoana</string>
+    <string name="tasks_cost_label">Sandany</string>
+    <string name="tasks_done_label">Vita</string>
+    <string name="tasks_assignee_label">Tompon\'andraikitra</string>
+    <string name="tasks_assignee_choose">Mifidiana tompon\'andraikitra</string>
+    <string name="tasks_item_choose">Hifidy asa</string>
+</resources>

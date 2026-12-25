@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">عمومی</string>
+    <string name="settings_section_data">ڈیٹا</string>
+    <string name="settings_language">ایپ ءِ زبان</string>
+    <string name="settings_system_default">سسٹم ءِ ڈیفالٹ</string>
+    <string name="settings_region">دمگ ءِ فارمیٹ</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تہار</string>
+    <string name="settings_currency_change">پیسر ءَ نبشتہ کتگیں زرّ ءِ حساب ھما نمبر مانیت، تہنا نوکیں کرنسی ءَ پیش دارگ بیت۔</string>
+    <string name="settings_icon_style">آئیکن ءِ ڈول</string>
+    <string name="settings_icon_multicolored">باز رنگی</string>
+    <string name="settings_icon_black_white">سیاہ ءُ اسپیت</string>
+    <string name="settings_export_format">ڈیفالٹ فارمیٹ</string>
+    <string name="settings_export_delimiter">CSV ءِ جتا کنوک</string>
+    <string name="settings_delimiter_region">دمگ ءِ ردا</string>
+    <string name="settings_delimiter_comma">کوما (,)</string>
+    <string name="settings_delimiter_semicolon">سیمی کولن (;)</string>
+    <string name="settings_delimiter_tab">ٹیب</string>
+    <string name="settings_export_language">ایکسپورٹ ءِ زبان</string>
+    <string name="settings_same_as_app">ایپ ءِ ڈول ءَ</string>
+    <string name="settings_export_region">ایکسپورٹ ءِ دمگ فارمیٹ</string>
+    <string name="settings_export_machine">کمپیوٹر ءِ واستہ (ISO)</string>
+    <string name="settings_export_value_keys">ارزش ءِ کوڈاں ھوار کن</string>
+    <string name="settings_export_recipient">ڈیفالٹ ایمیل گروک</string>
+    <string name="settings_export_subject">ایمیل ءِ سرھال</string>
+    <string name="settings_export_notice">ایکسپورٹ ءَ پیسر رازداری ءِ جار ءَ پیش دار</string>
+    <string name="settings_search_accents">شوھاز اعراباں نہ چاریت</string>
+</resources>

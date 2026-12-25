@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Napno ti storage ti device. Mangwaya iti lugar ket padasem manen.</string>
+    <string name="errors_save_failed">Saan a naidulin. Padasem manen.</string>
+    <string name="errors_settings_unreadable">Saan a mabasa dagiti setting. Padasem manen.</string>
+    <string name="errors_settings_reset">Nadadael dagiti setting ket naisubli iti orihinal. Kitaenyo ida.</string>
+</resources>

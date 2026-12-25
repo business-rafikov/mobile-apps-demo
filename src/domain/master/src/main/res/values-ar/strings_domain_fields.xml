@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">العنوان</string>
+    <string name="domain_fields_description_label">الوصف</string>
+    <string name="domain_fields_rate_label">النسبة</string>
+    <string name="domain_fields_enabled_label">مفعّل</string>
+    <string name="domain_fields_phone_label">الهاتف</string>
+    <string name="domain_fields_photos_label">الصور</string>
+    <string name="domain_fields_voice_notes_label">ملاحظات صوتية</string>
+    <string name="domain_fields_reference_qr_label">QR المرجعي</string>
+    <string name="domain_fields_barcode_label">الرمز الشريطي</string>
+</resources>

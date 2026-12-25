@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Aapasu</string>
+    <string name="common_busy">Kriyaathmaka wemin…</string>
+    <string name="common_busy_still_working">Thawamath kriyaathmaka wemin. Mee sandahaa tika weelaawak gatha wiya haeka.</string>
+    <string name="common_action_ok">Hari</string>
+    <string name="common_action_cancel">Awalangu karanna</string>
+    <string name="common_search_label">Soyanna</string>
+    <string name="common_search_nothing_found">Kisiwak hamu noweeya</string>
+    <string name="common_action_retry">Naewatha uthsaaha</string>
+    <string name="common_action_home">Mulpituwa</string>
+    <string name="common_action_filter">Pereema</string>
+    <string name="common_action_add_new">Aluthin ekathu karanna</string>
+    <string name="common_action_delete">Makanna</string>
+    <string name="common_action_done">Avasan</string>
+    <string name="common_action_export">Apanayanaya</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Awalangu kerae…</string>
+    <string name="common_progress_cancel_title">Daen nawathwannada?</string>
+    <string name="common_progress_cancel_body">Methek kala dae iwatha damanu laebe.</string>
+    <string name="common_progress_cancel_confirm">Nawathwanna</string>
+    <string name="common_progress_cancel_keep">Idiriyata yanna</string>
+</resources>

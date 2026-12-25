@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Akukabikho ndawo</string>
+    <string name="locations_no_match">Akukho ndawo ihambelana nesihluzi sakho.</string>
+    <string name="locations_new_title">Indawo entsha</string>
+    <string name="locations_coordinates_label">Iikhodineyithi</string>
+    <string name="locations_coordinates_get">Fumana iikhodineyithi</string>
+    <string name="locations_latitude">I-latitude</string>
+    <string name="locations_longitude">I-longitude</string>
+    <string name="locations_accuracy">Ukuchaneka</string>
+    <string name="locations_accuracy_meters">Ukuchaneka (m)</string>
+    <string name="locations_measured">Ixesha lokulinganisa</string>
+    <string name="locations_coordinates_explanation">I-app ifunda indawo yesi sixhobo ukuya kwimizuzwana engama-30 ize igcine isiphumo esichaneke kakhulu.</string>
+    <string name="locations_precise">Echanekileyo</string>
+    <string name="locations_approximate">Eqikelelweyo</string>
+    <string name="locations_failed">Indawo ayikwazanga ukufunyanwa.</string>
+    <string name="locations_off">Indawo icinyiwe kwesi sixhobo.</string>
+    <string name="locations_permission_off">I-app ayinakuyisebenzisa indawo yesi sixhobo. Ungayivumela kwiisetingi.</string>
+    <string name="locations_item_choose">Khetha iindawo</string>
+</resources>

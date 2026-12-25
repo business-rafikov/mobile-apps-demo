@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Gaba ɗaya</string>
+    <string name="settings_section_data">Bayanai</string>
+    <string name="settings_language">Harshen manhaja</string>
+    <string name="settings_system_default">Na tsarin na\'ura</string>
+    <string name="settings_region">Tsarin yanki</string>
+    <string name="settings_theme">Jigo</string>
+    <string name="settings_theme_light">Mai haske</string>
+    <string name="settings_theme_dark">Mai duhu</string>
+    <string name="settings_currency_change">Kuɗaɗen da aka riga aka shigar suna nan da lambobinsu, ana nuna su ne kawai da sabon kuɗi.</string>
+    <string name="settings_icon_style">Salon alamomi</string>
+    <string name="settings_icon_multicolored">Launuka da yawa</string>
+    <string name="settings_icon_black_white">Baƙi da fari</string>
+    <string name="settings_export_format">Tsarin da aka saba</string>
+    <string name="settings_export_delimiter">Mai raba CSV</string>
+    <string name="settings_delimiter_region">Bisa ga yanki</string>
+    <string name="settings_delimiter_comma">Waƙafi (,)</string>
+    <string name="settings_delimiter_semicolon">Waƙafi mai ruwa (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Harshen fitarwa</string>
+    <string name="settings_same_as_app">Kamar manhaja</string>
+    <string name="settings_export_region">Tsarin yanki na fitarwa</string>
+    <string name="settings_export_machine">Don kwamfutoci (ISO)</string>
+    <string name="settings_export_value_keys">Haɗa lambobin ƙima</string>
+    <string name="settings_export_recipient">Mai karɓar imel na asali</string>
+    <string name="settings_export_subject">Batun imel</string>
+    <string name="settings_export_notice">Nuna sanarwar sirri kafin fitarwa</string>
+    <string name="settings_search_accents">Bincike ba ya kula da alamun sauti</string>
+</resources>

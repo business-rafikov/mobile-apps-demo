@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">فارمیٹ</string>
+    <string name="export_file_summary">خلاصہ</string>
+    <string name="export_file_created">بنایا گیا</string>
+    <string name="export_count">ریکارڈز: %1$d</string>
+    <string name="export_format_xlsx">اسپریڈشیٹ (XLSX)</string>
+    <string name="export_format_csv">سادہ جدول (CSV)</string>
+    <string name="export_format_txt">پڑھنے کے قابل متن (TXT)</string>
+    <string name="export_include_photos">تصاویر شامل کریں</string>
+    <string name="export_include_audio">آڈیو کلپس شامل کریں</string>
+    <string name="export_state_protected">فائلیں پاس ورڈ سے محفوظ ہوں گی۔</string>
+    <string name="export_state_unprotected">فائلیں محفوظ نہیں ہوں گی۔ جسے بھی فائل ملے وہ اسے پڑھ سکتا ہے، پیغام رسانی یا ای میل سروس بھی۔</string>
+    <string name="export_password_label">پاس ورڈ</string>
+    <string name="export_password_show">پاس ورڈ دکھائیں</string>
+    <string name="export_password_hide">پاس ورڈ چھپائیں</string>
+    <string name="export_password_generate">پاس ورڈ بنائیں</string>
+    <string name="export_password_too_short">کم از کم %1$d حروف استعمال کریں۔</string>
+    <string name="export_password_weak">کمزور پاس ورڈ</string>
+    <string name="export_password_medium">درمیانہ پاس ورڈ</string>
+    <string name="export_password_strong">مضبوط پاس ورڈ</string>
+    <string name="export_password_guidance">پاس ورڈ فائل سے الگ ذریعے سے بھیجیں۔ وصول کنندہ کو ایسا پروگرام چاہیے جو AES سے انکرپٹ شدہ ZIP فائلیں کھولے، جیسے 7-Zip، WinRAR یا Keka۔</string>
+    <string name="export_notice_title">برآمد سے پہلے</string>
+    <string name="export_notice_body">• فائل اس ایپ کے تحفظ سے باہر چلی جاتی ہے۔\n• یہ کسے ملتی ہے اور آپ کیسے بھیجتے ہیں، اس کے ذمہ دار آپ ہیں۔\n• میسنجر یا ای میل سے بھیجے گئے ذاتی ڈیٹا پر ڈیٹا کے تحفظ کا قانون لاگو ہو سکتا ہے۔</string>
+    <string name="export_notice_hide">دوبارہ نہ دکھائیں</string>
+    <string name="export_create">فائل بنائیں</string>
+    <string name="export_phase_preparing">تیاری ہو رہی ہے…</string>
+    <string name="export_phase_records">ریکارڈز لکھے جا رہے ہیں…</string>
+    <string name="export_phase_attachments">تصاویر اور آڈیو کلپس شامل ہو رہے ہیں…</string>
+    <string name="export_phase_finishing">مکمل ہو رہا ہے…</string>
+    <string name="export_failed">فائل نہیں بن سکی۔ دوبارہ کوشش کریں۔</string>
+    <string name="export_storage_full">کافی جگہ نہیں ہے۔ کم از کم %1$s خالی کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="export_ready">فائل تیار ہے۔</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

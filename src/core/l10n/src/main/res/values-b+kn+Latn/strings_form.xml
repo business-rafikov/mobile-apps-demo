@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Idu sariyaada phone sankhyeyalla. Saripadisi, athavaa deshavannu aaykemaadi hechchuvari ankigalannu tegeyiri.</string>
+    <string name="form_phone_country_choose">Deshavannu aaykemaadi</string>
+    <string name="form_phone_country_title">Sankhyeya desha</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Itteechege balasidavu</string>
+    <string name="form_phone_country_all">Ella deshagalu mattu pradeshagalu</string>
+    <string name="form_error_required">Agatya</string>
+    <string name="form_error_not_a_number">Ondu sankhyeyannu namoodisi.</string>
+    <string name="form_error_ambiguous_number">Ee sankhye spashtavaagilla. Dashamaanshakke %1$s balasi mattu saavirada vibhajakagalannu balasabedi.</string>
+    <string name="form_error_format">Phaarmyaat sariyilla.</string>
+    <string name="form_error_below_min">Kanishtha %1$s aagirabeku.</string>
+    <string name="form_error_above_max">Garishtha %1$s aagirabeku.</string>
+    <string name="form_error_phone_characters">Ankigalu, +, khaali jaagagalu, dyaashgalu mattu aavaranagalannu maatra balasi.</string>
+    <string name="form_error_email">Name@example.com nantaha email vilaasavannu namoodisi.</string>
+    <string name="form_error_no_currency">Yaavude karensi hondisilla. Settingsgalalli ondannu aaykemaadi.</string>
+    <string name="form_error_scan">Ee kod annu balasalaaguvudilla. Adannu matte odi.</string>
+    <string name="form_error_value">Ee maulyavannu balasalaaguvudilla. Adannu matte namoodisi.</string>
+    <string name="form_error_messenger_no_phone">Ee seve janarannu phone sankhyeyinda hudukuvudilla. Balakedaara hesarannu namoodisi.</string>
+    <string name="form_error_messenger_username">Ee balakedaara hesaru athavaa ID ee sevege sariyalla.</string>
+    <string name="form_error_messenger_link">Ee link ee seveya prophail link alla.</string>
+    <string name="form_error_messenger_workspace">Workspace hesarannu adara vilaasadinda namoodisi (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger hesarannu namoodisi (garishtha 50 aksharagalu).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kanishtha %d akshara namoodisi.</item>
+        <item quantity="other">Kanishtha %d aksharagalannu namoodisi.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Garishtha %d akshara balasi.</item>
+        <item quantity="other">Garishtha %d aksharagalannu balasi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dashamaanshada nantara garishtha %d anki balasi.</item>
+        <item quantity="other">Dashamaanshada nantara garishtha %d ankigalannu balasi.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kanishtha %d aayke maadi.</item>
+        <item quantity="other">Kanishtha %d aaykegalannu maadi.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Garishtha %d aayke maadi.</item>
+        <item quantity="other">Garishtha %d aaykegalannu maadi.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Hondisilla</string>
+    <string name="form_boolean_yes">Haudu</string>
+    <string name="form_boolean_no">Illa</string>
+    <string name="form_action_clear">Teravugolisi</string>
+    <string name="form_time_title">Samaya aaykemaadi</string>
+    <string name="form_currency_title">Karensi</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone sankhye</string>
+    <string name="form_messenger_kind_username">Balakedaara hesaru</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Sadasya ID</string>
+    <string name="form_scan_none">Innoo enannoo odilla</string>
+    <string name="form_scan_read">Photodinda odi</string>
+    <string name="form_scan_read_again">Matte odi</string>
+    <string name="form_scan_format">Phaarmyaat: %1$s</string>
+    <string name="form_photos_label">Photogalu</string>
+    <string name="form_clips_label">Audio clipgalu</string>
+</resources>

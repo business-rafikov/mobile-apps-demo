@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">තවම වාර්තා නැත</string>
+    <string name="records_empty_body_add">ඔබ එක් කරන වාර්තා මෙහි පෙන්වයි.</string>
+    <string name="records_load_failed">වාර්තා පූරණය කළ නොහැකි විය.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">අනුපිළිවෙළ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ඕනෑම</string>
+    <string name="records_no_match">ඔබගේ සෙවීමට හෝ පෙරහන්වලට ගැළපෙන වාර්තාවක් නැත.</string>
+    <string name="records_clear_search_and_filters">සෙවීම සහ පෙරහන් හිස් කරන්න</string>
+    <string name="records_delete_title">මෙම වාර්තාව මකන්නද?</string>
+    <string name="records_delete_body">එහි ඡායාරූප, ඕඩියෝ ක්ලිප්, සබැඳි සහ සුරැකී නැති වෙනස්කම් ද මැකී යයි. මෙය අහෝසි කළ නොහැක.</string>
+    <string name="records_delete_photos">ඡායාරූප: %1$d</string>
+    <string name="records_delete_clips">ඕඩියෝ ක්ලිප්: %1$d</string>
+    <string name="records_delete_many_title">තෝරාගත් වාර්තා මකන්නද?</string>
+    <string name="records_delete_many_body">ඒවායේ ඡායාරූප, ඕඩියෝ ක්ලිප්, සබැඳි සහ සුරැකී නැති වෙනස්කම් ද මැකී යයි. මෙය අහෝසි කළ නොහැක.</string>
+    <string name="records_selected_count">තෝරාගත්: %1$d</string>
+    <string name="records_select_all">සියල්ල තෝරන්න</string>
+    <string name="records_delete_failed">මැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න.</string>
+    <string name="records_missing">මෙම වාර්තාව තවදුරටත් නොමැත.</string>
+    <string name="records_item_none">වාර්තා නැත</string>
+    <string name="records_item_choose">වාර්තා තෝරන්න</string>
+    <string name="records_filter_more">තවත් පෙරහන්</string>
+    <string name="records_filter_form_body">ඔබ භාවිත කරන සෑම කණ්ඩායමකම අවම වශයෙන් එක් තේරීමකට ගැළපෙන වාර්තා පෙන්වයි. ප්‍රවර්ගයකට එහි උපප්‍රවර්ග ද ඇතුළත් වේ.</string>
+    <string name="records_filter_task_types">කාර්ය වර්ග</string>
+    <string name="records_filter_apply">වාර්තා පෙන්වන්න</string>
+</resources>

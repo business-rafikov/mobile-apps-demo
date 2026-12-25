@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Hapana nzvimbo parizvino</string>
+    <string name="locations_no_match">Hapana nzvimbo inoenderana nesefa yako.</string>
+    <string name="locations_new_title">Nzvimbo itsva</string>
+    <string name="locations_coordinates_label">Makodhineti</string>
+    <string name="locations_coordinates_get">Tora makodhineti</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Kururama</string>
+    <string name="locations_accuracy_meters">Kururama (m)</string>
+    <string name="locations_measured">Nguva yekuyera</string>
+    <string name="locations_coordinates_explanation">App inoverenga panzvimbo pane mudziyo uyu kwemasekonzi anosvika 30 yochengeta mhinduro yakarurama zvakanyanya.</string>
+    <string name="locations_precise">Chaiyo</string>
+    <string name="locations_approximate">Inofungidzirwa</string>
+    <string name="locations_failed">Nzvimbo haina kuzivikanwa.</string>
+    <string name="locations_off">Nzvimbo yakadzimwa pamudziyo uyu.</string>
+    <string name="locations_permission_off">App haigoni kushandisa nzvimbo yemudziyo uyu. Unogona kuitendera mumasetingi.</string>
+    <string name="locations_item_choose">Sarudza nzvimbo</string>
+</resources>

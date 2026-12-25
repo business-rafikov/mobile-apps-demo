@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Tintfo</string>
+    <string name="home_section_tasks">Imisebenti</string>
+    <string name="home_section_contacts">Labo uchumana nabo</string>
+    <string name="home_section_groups">Emacembu</string>
+    <string name="home_section_categories">Tinhlobo</string>
+    <string name="home_section_locations">Tindzawo</string>
+    <string name="home_section_settings">Emasethingi</string>
+    <string name="home_action_new_item">Intfo lensha</string>
+</resources>

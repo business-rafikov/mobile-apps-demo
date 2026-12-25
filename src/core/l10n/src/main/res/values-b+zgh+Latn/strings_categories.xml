@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ulac taggayin yakan</string>
+    <string name="categories_empty_body">Taggayin nna ternud ad d bayent da. Ku taggayt tzmer ad tesɛu taggayin timẓẓyanin.</string>
+    <string name="categories_no_match">Ula taggayt ur temsasa d urzzu nnek.</string>
+    <string name="categories_new_title">Taggayt tamaynut</string>
+    <string name="categories_name_label">Isem</string>
+    <string name="categories_parent_label">Taggayt tamqrant</string>
+    <string name="categories_parent_none">Ula yat (aswir afellani)</string>
+    <string name="categories_parent_locked">Taggayt a tesɛa taggayin timẓẓyanin, s uya ad teqqim g uswir afellani.</string>
+    <string name="categories_unsaved_body">Isnfal nnek g tggayt a ur ttwaḥḍan yakan. Mk tffɣed dɣi, ad ɣaben.</string>
+    <string name="categories_save_failed">Ur tezmir ad tettwaḥḍu tggayt. Ɛreḍ tikkelt nniḍen.</string>
+    <string name="categories_missing">Taggayt a ur telli ara.</string>
+    <string name="categories_delete_title">Ad tekksed taggayt a?</string>
+    <string name="categories_delete_body">Ad ttwakksent daɣ taggayin nnes timẓẓyanin. Ad qqimen iseklasen; ɣas taggayin a ad srsen ttwakksent. Aya ur yezmir ad yettwasefsex.</string>
+    <string name="categories_delete_subcategories">Taggayin timẓẓyanin: %1$d</string>
+    <string name="categories_delete_items">Iseklasen imslayen: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ulac taggayin</string>
+    <string name="categories_item_choose">Sti taggayin</string>
+</resources>

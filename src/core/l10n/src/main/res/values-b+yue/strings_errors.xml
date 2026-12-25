@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">裝置儲存空間已經滿咗。請騰出啲空間再試一次。</string>
+    <string name="errors_save_failed">儲存唔到。請再試一次。</string>
+    <string name="errors_settings_unreadable">讀取唔到設定。請再試一次。</string>
+    <string name="errors_settings_reset">設定已損壞並已重設。請檢查設定。</string>
+</resources>

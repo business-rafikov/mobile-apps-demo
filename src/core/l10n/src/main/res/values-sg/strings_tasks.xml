@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Kua ayeke ape</string>
+    <string name="tasks_empty_body">Akua so mo zia ayeke sigigi ge.</string>
+    <string name="tasks_no_match">Kua oko ague oko na gingo ti mo ape.</string>
+    <string name="tasks_new_title">Fini kua</string>
+    <string name="tasks_show_done">Fa akua so ahunzi</string>
+    <string name="tasks_description_label">Fango nda</string>
+    <string name="tasks_details_label">Atënë nde</string>
+    <string name="tasks_severity_label">Nengo</string>
+    <string name="tasks_severity_standard">Ti lâ ôko ôko</string>
+    <string name="tasks_severity_important">Kota</string>
+    <string name="tasks_severity_critical">Kota mingi</string>
+    <string name="tasks_type_task">Kua</string>
+    <string name="tasks_type_issue">Kpale</string>
+    <string name="tasks_deadline_label">Ndângbä lâ</string>
+    <string name="tasks_cost_label">Nginza</string>
+    <string name="tasks_done_label">Ahunzi</string>
+    <string name="tasks_assignee_label">Zo ti kua</string>
+    <string name="tasks_assignee_choose">Soro zo ti kua</string>
+    <string name="tasks_item_choose">Soro akua</string>
+</resources>

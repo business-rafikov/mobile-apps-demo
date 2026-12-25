@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Gi\' ta\' badha kategori</string>
+    <string name="categories_empty_body">Kategori se etambahi sampeyan bakal ngaleng e dinna\'. Saben kategori bisa andhi\' subkategori.</string>
+    <string name="categories_no_match">Ta\' badha kategori se cocok bik panyareyan sampeyan.</string>
+    <string name="categories_new_title">Kategori anyar</string>
+    <string name="categories_name_label">Nyama</string>
+    <string name="categories_parent_label">Kategori indhuk</string>
+    <string name="categories_parent_none">Ta\' badha (tingkat paleng attas)</string>
+    <string name="categories_parent_locked">Kategori reya andhi\' subkategori, daddi teptep e tingkat paleng attas.</string>
+    <string name="categories_unsaved_body">Parobaan sampeyan e kategori reya gi\' ta\' esimpen. Mon sampeyan kaloar samangken, parobaan ilang.</string>
+    <string name="categories_save_failed">Kategori ta\' bisa esimpen. Cobana pole.</string>
+    <string name="categories_missing">Kategori reya la ta\' bada.</string>
+    <string name="categories_delete_title">Ilangngagi kategori reya?</string>
+    <string name="categories_delete_body">Subkategorina jugan eilangngagi. Catetan teptep bada; pera\' ta\' andhi\' kategori reya. Reya ta\' bisa ebatalaghi.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Catetan se ahubung: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ta\' badha kategori</string>
+    <string name="categories_item_choose">Pele kategori</string>
+</resources>

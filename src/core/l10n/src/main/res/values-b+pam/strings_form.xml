@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">E tamang numero ning telepono. Ayusan me, o pilinan me ing bansa na at ilako me deng masobrang numero.</string>
+    <string name="form_phone_country_choose">Mamili bansa</string>
+    <string name="form_phone_country_title">Bansa ning numero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Bayu-bayung megamit</string>
+    <string name="form_phone_country_all">Eganagang bansa at rehiyun</string>
+    <string name="form_error_required">Kailangan</string>
+    <string name="form_error_not_a_number">Magpasok numero.</string>
+    <string name="form_error_ambiguous_number">E malino ing numero a iti. Gamitan me ing %1$s para king desimal at e me ibie deng pamaglaus ning libu.</string>
+    <string name="form_error_format">E tama ing format.</string>
+    <string name="form_error_below_min">Dapat e kukulang king %1$s.</string>
+    <string name="form_error_above_max">Dapat e lalampas king %1$s.</string>
+    <string name="form_error_phone_characters">Numero, +, espasyu, gitling at bracket mu ing gamitan.</string>
+    <string name="form_error_email">Magpasok email address anti ing name@example.com.</string>
+    <string name="form_error_no_currency">Alang pera a mepili. Mamili ka king Settings.</string>
+    <string name="form_error_scan">E magamit ing code a iti. Basan meng pasibayu.</string>
+    <string name="form_error_value">E magamit ing value a iti. Ipasok meng pasibayu.</string>
+    <string name="form_error_messenger_no_phone">Ing serbisyu a iti e manintun tau gamit ing numero ning telepono. Ipasok me ing username.</string>
+    <string name="form_error_messenger_username">E tama ing username o ID a iti para king serbisyu a iti.</string>
+    <string name="form_error_messenger_link">E link ning profile ning serbisyu a iti ing link a iti.</string>
+    <string name="form_error_messenger_workspace">Ipasok me ing lagyu ning workspace manibat king address na (name.slack.com).</string>
+    <string name="form_error_messenger_name">Ipasok me ing lagyu ning messenger (angga king 50 a karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Magpasok ning e kukulang king %d a karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Gumamit ning e lalampas king %d a karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Gumamit ning e lalampas king %d a desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Mamili ning e kukulang king %d a opsyun.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Mamili ning e lalampas king %d a opsyun.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">E metakda</string>
+    <string name="form_boolean_yes">Wa</string>
+    <string name="form_boolean_no">Ali</string>
+    <string name="form_action_clear">Buraran</string>
+    <string name="form_time_title">Pilinan ing oras</string>
+    <string name="form_currency_title">Pera</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Numero ning telepono</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Ala pang mebasa</string>
+    <string name="form_scan_read">Basan manibat king litratu</string>
+    <string name="form_scan_read_again">Basan pasibayu</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Litratu</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

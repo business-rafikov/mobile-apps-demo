@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ఇది సరైన ఫోన్ నంబర్ కాదు. దాన్ని సరిచేయండి, లేదా దాని దేశాన్ని ఎంచుకుని అదనపు అంకెలను తీసివేయండి.</string>
+    <string name="form_phone_country_choose">దేశం ఎంచుకోండి</string>
+    <string name="form_phone_country_title">నంబర్ దేశం</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ఇటీవల ఉపయోగించినవి</string>
+    <string name="form_phone_country_all">అన్ని దేశాలు మరియు ప్రాంతాలు</string>
+    <string name="form_error_required">అవసరం</string>
+    <string name="form_error_not_a_number">ఒక సంఖ్యను నమోదు చేయండి.</string>
+    <string name="form_error_ambiguous_number">ఈ సంఖ్య స్పష్టంగా లేదు. దశాంశాల కోసం %1$s ఉపయోగించండి, వేల విభాజకాలు వాడకండి.</string>
+    <string name="form_error_format">ఫార్మాట్ సరైనది కాదు.</string>
+    <string name="form_error_below_min">కనీసం %1$s ఉండాలి.</string>
+    <string name="form_error_above_max">గరిష్టంగా %1$s ఉండాలి.</string>
+    <string name="form_error_phone_characters">అంకెలు, +, ఖాళీలు, డాష్‌లు, బ్రాకెట్‌లు మాత్రమే ఉపయోగించండి.</string>
+    <string name="form_error_email">name@example.com వంటి ఈమెయిల్ చిరునామాను నమోదు చేయండి.</string>
+    <string name="form_error_no_currency">కరెన్సీ సెట్ చేయలేదు. సెట్టింగ్‌లలో ఒకదాన్ని ఎంచుకోండి.</string>
+    <string name="form_error_scan">ఈ కోడ్‌ను ఉపయోగించలేము. దాన్ని మళ్లీ చదవండి.</string>
+    <string name="form_error_value">ఈ విలువను ఉపయోగించలేము. దాన్ని మళ్లీ నమోదు చేయండి.</string>
+    <string name="form_error_messenger_no_phone">ఈ సేవ వ్యక్తులను ఫోన్ నంబర్‌తో కనుగొనదు. యూజర్‌నేమ్ నమోదు చేయండి.</string>
+    <string name="form_error_messenger_username">ఈ యూజర్‌నేమ్ లేదా ID ఈ సేవకు సరైనది కాదు.</string>
+    <string name="form_error_messenger_link">ఈ లింక్ ఈ సేవ యొక్క ప్రొఫైల్ లింక్ కాదు.</string>
+    <string name="form_error_messenger_workspace">వర్క్‌స్పేస్ పేరును దాని చిరునామా నుండి నమోదు చేయండి (name.slack.com).</string>
+    <string name="form_error_messenger_name">మెసెంజర్ పేరు నమోదు చేయండి (గరిష్టంగా 50 అక్షరాలు).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">కనీసం %d అక్షరం నమోదు చేయండి.</item>
+        <item quantity="other">కనీసం %d అక్షరాలు నమోదు చేయండి.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">గరిష్టంగా %d అక్షరం ఉపయోగించండి.</item>
+        <item quantity="other">గరిష్టంగా %d అక్షరాలు ఉపయోగించండి.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">దశాంశం తర్వాత గరిష్టంగా %d అంకె ఉపయోగించండి.</item>
+        <item quantity="other">దశాంశం తర్వాత గరిష్టంగా %d అంకెలు ఉపయోగించండి.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">కనీసం %d ఎంపిక ఎంచుకోండి.</item>
+        <item quantity="other">కనీసం %d ఎంపికలు ఎంచుకోండి.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">గరిష్టంగా %d ఎంపిక ఎంచుకోండి.</item>
+        <item quantity="other">గరిష్టంగా %d ఎంపికలు ఎంచుకోండి.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">సెట్ చేయలేదు</string>
+    <string name="form_boolean_yes">అవును</string>
+    <string name="form_boolean_no">కాదు</string>
+    <string name="form_action_clear">క్లియర్ చేయండి</string>
+    <string name="form_time_title">సమయం ఎంచుకోండి</string>
+    <string name="form_currency_title">కరెన్సీ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ఫోన్ నంబర్</string>
+    <string name="form_messenger_kind_username">యూజర్‌నేమ్</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">మెసెంజర్</string>
+    <string name="form_messenger_workspace_label">వర్క్‌స్పేస్</string>
+    <string name="form_messenger_member_id_label">మెంబర్ ID</string>
+    <string name="form_scan_none">ఇంకా ఏమీ చదవలేదు</string>
+    <string name="form_scan_read">ఫోటో నుండి చదవండి</string>
+    <string name="form_scan_read_again">మళ్లీ చదవండి</string>
+    <string name="form_scan_format">ఫార్మాట్: %1$s</string>
+    <string name="form_photos_label">ఫోటోలు</string>
+    <string name="form_clips_label">ఆడియో క్లిప్‌లు</string>
+</resources>

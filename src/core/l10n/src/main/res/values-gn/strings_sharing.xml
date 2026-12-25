@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Ñanduti veve</string>
+    <string name="sharing_target_more">Hetave…</string>
+    <string name="sharing_target_save">Eñongatu aparátope</string>
+    <string name="sharing_subject">%1$s – marandu guenohẽ, %2$s</string>
+    <string name="sharing_body">Marandurenda mbojoapypyre: %2$s, jehaikuéra: %1$d</string>
+    <string name="sharing_large_file">Ko marandurenda tuicha (%1$s). Heta ñanduti veve ñemomba\'apo nomoneĩri 20 MB ári.</string>
+    <string name="sharing_app_missing">Ko tembipuru\'i ndojepe\'ái. Eiporavo ambue.</string>
+    <string name="sharing_file_expired">Marandurenda ndaiporivéima. Ejapo jey.</string>
+    <string name="sharing_saved">Marandurenda oñeñongatu</string>
+    <string name="sharing_save_failed">Ndaikatúi oñeñongatu marandurenda. Eha\'ã jey.</string>
+    <string name="sharing_history_title">Marandurenda oñemondo ha oñemoherakuãva</string>
+    <string name="sharing_history_empty">Ndaipóri gueteri marandurenda</string>
+    <string name="sharing_history_note">Ko tysýi ndohechaukái oğuahẽpa marandurenda.</string>
+    <string name="sharing_history_other_app">Ambue tembipuru\'i</string>
+    <string name="sharing_history_encrypted">Oñecifra</string>
+</resources>

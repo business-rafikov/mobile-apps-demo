@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ഇത് ശരിയായ ഫോൺ നമ്പർ അല്ല. അത് തിരുത്തുക, അല്ലെങ്കിൽ അതിന്റെ രാജ്യം തിരഞ്ഞെടുത്ത് അധിക അക്കങ്ങൾ നീക്കുക.</string>
+    <string name="form_phone_country_choose">രാജ്യം തിരഞ്ഞെടുക്കുക</string>
+    <string name="form_phone_country_title">നമ്പറിന്റെ രാജ്യം</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">അടുത്തിടെ ഉപയോഗിച്ചവ</string>
+    <string name="form_phone_country_all">എല്ലാ രാജ്യങ്ങളും പ്രദേശങ്ങളും</string>
+    <string name="form_error_required">ആവശ്യമാണ്</string>
+    <string name="form_error_not_a_number">ഒരു സംഖ്യ നൽകുക.</string>
+    <string name="form_error_ambiguous_number">ഈ സംഖ്യ വ്യക്തമല്ല. ദശാംശത്തിന് %1$s ഉപയോഗിക്കുക, ആയിരം വേർതിരിക്കലുകൾ ഒഴിവാക്കുക.</string>
+    <string name="form_error_format">ഫോർമാറ്റ് ശരിയല്ല.</string>
+    <string name="form_error_below_min">കുറഞ്ഞത് %1$s ആയിരിക്കണം.</string>
+    <string name="form_error_above_max">പരമാവധി %1$s ആയിരിക്കണം.</string>
+    <string name="form_error_phone_characters">അക്കങ്ങൾ, +, സ്പേസുകൾ, ഡാഷുകൾ, ബ്രാക്കറ്റുകൾ എന്നിവ മാത്രം ഉപയോഗിക്കുക.</string>
+    <string name="form_error_email">name@example.com പോലുള്ള ഇമെയിൽ വിലാസം നൽകുക.</string>
+    <string name="form_error_no_currency">കറൻസി സജ്ജീകരിച്ചിട്ടില്ല. ക്രമീകരണങ്ങളിൽ ഒന്ന് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="form_error_scan">ഈ കോഡ് ഉപയോഗിക്കാനാകില്ല. അത് വീണ്ടും വായിക്കുക.</string>
+    <string name="form_error_value">ഈ മൂല്യം ഉപയോഗിക്കാനാകില്ല. അത് വീണ്ടും നൽകുക.</string>
+    <string name="form_error_messenger_no_phone">ഈ സേവനം ഫോൺ നമ്പർ വഴി ആളുകളെ കണ്ടെത്തുന്നില്ല. ഉപയോക്തൃനാമം നൽകുക.</string>
+    <string name="form_error_messenger_username">ഈ ഉപയോക്തൃനാമം അല്ലെങ്കിൽ ID ഈ സേവനത്തിന് ശരിയല്ല.</string>
+    <string name="form_error_messenger_link">ഈ ലിങ്ക് ഈ സേവനത്തിന്റെ പ്രൊഫൈൽ ലിങ്ക് അല്ല.</string>
+    <string name="form_error_messenger_workspace">വർക്ക്‌സ്പേസിന്റെ പേര് അതിന്റെ വിലാസത്തിൽ നിന്ന് നൽകുക (name.slack.com).</string>
+    <string name="form_error_messenger_name">മെസഞ്ചറിന്റെ പേര് നൽകുക (പരമാവധി 50 അക്ഷരങ്ങൾ).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">കുറഞ്ഞത് %d അക്ഷരം നൽകുക.</item>
+        <item quantity="other">കുറഞ്ഞത് %d അക്ഷരങ്ങൾ നൽകുക.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">പരമാവധി %d അക്ഷരം ഉപയോഗിക്കുക.</item>
+        <item quantity="other">പരമാവധി %d അക്ഷരങ്ങൾ ഉപയോഗിക്കുക.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">ദശാംശത്തിന് ശേഷം പരമാവധി %d അക്കം ഉപയോഗിക്കുക.</item>
+        <item quantity="other">ദശാംശത്തിന് ശേഷം പരമാവധി %d അക്കങ്ങൾ ഉപയോഗിക്കുക.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">കുറഞ്ഞത് %d ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക.</item>
+        <item quantity="other">കുറഞ്ഞത് %d ഓപ്ഷനുകൾ തിരഞ്ഞെടുക്കുക.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">പരമാവധി %d ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക.</item>
+        <item quantity="other">പരമാവധി %d ഓപ്ഷനുകൾ തിരഞ്ഞെടുക്കുക.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">സജ്ജീകരിച്ചിട്ടില്ല</string>
+    <string name="form_boolean_yes">അതെ</string>
+    <string name="form_boolean_no">ഇല്ല</string>
+    <string name="form_action_clear">മായ്ക്കുക</string>
+    <string name="form_time_title">സമയം തിരഞ്ഞെടുക്കുക</string>
+    <string name="form_currency_title">കറൻസി</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ഫോൺ നമ്പർ</string>
+    <string name="form_messenger_kind_username">ഉപയോക്തൃനാമം</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">മെസഞ്ചർ</string>
+    <string name="form_messenger_workspace_label">വർക്ക്‌സ്പേസ്</string>
+    <string name="form_messenger_member_id_label">അംഗ ID</string>
+    <string name="form_scan_none">ഇതുവരെ ഒന്നും വായിച്ചിട്ടില്ല</string>
+    <string name="form_scan_read">ഫോട്ടോയിൽ നിന്ന് വായിക്കുക</string>
+    <string name="form_scan_read_again">വീണ്ടും വായിക്കുക</string>
+    <string name="form_scan_format">ഫോർമാറ്റ്: %1$s</string>
+    <string name="form_photos_label">ഫോട്ടോകൾ</string>
+    <string name="form_clips_label">ഓഡിയോ ക്ലിപ്പുകൾ</string>
+</resources>

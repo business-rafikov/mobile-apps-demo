@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Feccere e meere</string>
+    <string name="calculation_error_overflow">Limoore ndee mawni no feewi</string>
+    <string name="calculation_error_invalid_input">Ko naatnaa koo moƴƴaani</string>
+    <string name="calculation_verify_results">Ƴeewtee njeñtudi ndii hade mon huutoraade ndi e laawol laamu.</string>
+</resources>

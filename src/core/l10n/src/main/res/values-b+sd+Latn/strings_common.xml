@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Wapas</string>
+    <string name="common_busy">Kam thi rahyo aahe…</string>
+    <string name="common_busy_still_working">Ajan kam thi rahyo aahe. Hin mein thoro waqt lagi saghe tho.</string>
+    <string name="common_action_ok">Theek aahe</string>
+    <string name="common_action_cancel">Mansookh karyo</string>
+    <string name="common_search_label">Gholyo</string>
+    <string name="common_search_nothing_found">Kujh bi na milyo</string>
+    <string name="common_action_retry">Biyhar koshish karyo</string>
+    <string name="common_action_home">Ghar</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nayon shamil kayo</string>
+    <string name="common_action_delete">Dahyo</string>
+    <string name="common_action_done">Thee viyo</string>
+    <string name="common_action_export">Baraamad</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Mansookh thi rahyo aahe…</string>
+    <string name="common_progress_cancel_title">Haane rokjey?</string>
+    <string name="common_progress_cancel_body">Haane taaeen kayal kam hataayo wendo.</string>
+    <string name="common_progress_cancel_confirm">Rokyo</string>
+    <string name="common_progress_cancel_keep">Jaari rakho</string>
+</resources>

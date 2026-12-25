@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Krokomɛi…</string>
+    <string name="sharing_target_save">Kɛto nɔ ni lɛ mli</string>
+    <string name="sharing_subject">%1$s – saji ni ajie kpo, %2$s</string>
+    <string name="sharing_body">Failo ni fata he: %2$s, saji: %1$d</string>
+    <string name="sharing_large_file">Failo nɛɛ da (%1$s). Email nitsumɔhei pii heee failo ni fe 20 MB.</string>
+    <string name="sharing_app_missing">Anyɛɛɛ agbele app nɛɛ. Halamɔ kroko.</string>
+    <string name="sharing_file_expired">Failo lɛ bɛ dɔŋŋ. Fee ekoŋŋ.</string>
+    <string name="sharing_saved">Akɛ failo lɛ eto</string>
+    <string name="sharing_save_failed">Anyɛɛɛ akɛ failo lɛ ato. Kaa ekoŋŋ.</string>
+    <string name="sharing_history_title">Fail ni ajie kɛ nii ni aja</string>
+    <string name="sharing_history_empty">Fail ko bɛ kɛbɛ</string>
+    <string name="sharing_history_note">List nɛɛ tsɔɔɔ akɛ fail lɛ eshɛ loo.</string>
+    <string name="sharing_history_other_app">App kroko</string>
+    <string name="sharing_history_encrypted">Atee</string>
+</resources>

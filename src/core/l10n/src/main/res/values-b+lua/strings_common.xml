@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Pingana</string>
+    <string name="common_busy">Badi benza mudimu…</string>
+    <string name="common_busy_still_working">Tshidi tshienza mudimu. Bidi mua kuangata tshikondo tshikese.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Lekela</string>
+    <string name="common_search_label">Keba</string>
+    <string name="common_search_nothing_found">Kabena bapete tshintu to</string>
+    <string name="common_action_retry">Teta kabidi</string>
+    <string name="common_action_home">Ku nzubu</string>
+    <string name="common_action_filter">Sungula</string>
+    <string name="common_action_add_new">Bueja tshipiatshipia</string>
+    <string name="common_action_delete">Jimija</string>
+    <string name="common_action_done">Biapu</string>
+    <string name="common_action_export">Patula</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Udi ulekela…</string>
+    <string name="common_progress_cancel_title">Kuimana mpindieu?</string>
+    <string name="common_progress_cancel_body">Bidi bienzeka too ne mpindieu nebimansha.</string>
+    <string name="common_progress_cancel_confirm">Imana</string>
+    <string name="common_progress_cancel_keep">Tungunuka</string>
+</resources>

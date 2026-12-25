@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Kaŋ</string>
+    <string name="home_section_tasks">Luɔi</string>
+    <string name="home_section_contacts">Kɔc ë jam</string>
+    <string name="home_section_groups">Kuat</string>
+    <string name="home_section_categories">Käjuɛ̈ɛ̈r</string>
+    <string name="home_section_locations">Kɛ̈ɛ̈k</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Kë ë yam</string>
+</resources>

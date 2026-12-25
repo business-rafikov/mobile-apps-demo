@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Հետ</string>
+    <string name="common_busy">Կատարվում է…</string>
+    <string name="common_busy_still_working">Դեռ կատարվում է։ Սա կարող է որոշ ժամանակ տևել։</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Չեղարկել</string>
+    <string name="common_search_label">Որոնում</string>
+    <string name="common_search_nothing_found">Ոչինչ չի գտնվել</string>
+    <string name="common_action_retry">Կրկին փորձել</string>
+    <string name="common_action_home">Գլխավոր</string>
+    <string name="common_action_filter">Զտել</string>
+    <string name="common_action_add_new">Ավելացնել նորը</string>
+    <string name="common_action_delete">Ջնջել</string>
+    <string name="common_action_done">Պատրաստ է</string>
+    <string name="common_action_export">Արտահանել</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Չեղարկվում է…</string>
+    <string name="common_progress_cancel_title">Կանգնեցնե՞լ հիմա</string>
+    <string name="common_progress_cancel_body">Մինչ այժմ արվածը կջնջվի։</string>
+    <string name="common_progress_cancel_confirm">Կանգնեցնել</string>
+    <string name="common_progress_cancel_keep">Շարունակել</string>
+</resources>

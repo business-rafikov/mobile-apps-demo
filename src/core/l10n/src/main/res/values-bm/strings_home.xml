@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Fɛnw</string>
+    <string name="home_section_tasks">Baarakɛtaw</string>
+    <string name="home_section_contacts">Kontakiw</string>
+    <string name="home_section_groups">Jɛkuluw</string>
+    <string name="home_section_categories">Suguyaw</string>
+    <string name="home_section_locations">Yɔrɔw</string>
+    <string name="home_section_settings">Labɛnw</string>
+    <string name="home_action_new_item">Fɛn kura</string>
+</resources>

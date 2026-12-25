@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Enweghị ndekọ ọ bụla</string>
+    <string name="records_empty_body_add">Ndekọ ị gbakwunyere ga-apụta ebe a.</string>
+    <string name="records_load_failed">Enweghị ike ibunye ndekọ ndị ahụ.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Nhazi: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nke ọ bụla</string>
+    <string name="records_no_match">Enweghị ndekọ dabara na nchọta ma ọ bụ nzacha gị.</string>
+    <string name="records_clear_search_and_filters">Hichapụ nchọta na nzacha</string>
+    <string name="records_delete_title">Hichapụ ndekọ a?</string>
+    <string name="records_delete_body">A ga-ehichapụkwa foto ya, ụda ya, njikọ ya na mgbanwe echekwabeghị. Enweghị ike imeghachi nke a.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Ụda: %1$d</string>
+    <string name="records_delete_many_title">Hichapụ ndekọ ndị ahọrọ?</string>
+    <string name="records_delete_many_body">A ga-ehichapụkwa foto ha, ụda ha, njikọ ha na mgbanwe echekwabeghị. Enweghị ike imeghachi nke a.</string>
+    <string name="records_selected_count">Ahọrọ: %1$d</string>
+    <string name="records_select_all">Họrọ ha niile</string>
+    <string name="records_delete_failed">Ihichapụ adaghị. Nwaa ọzọ.</string>
+    <string name="records_missing">Ndekọ a adịghị ọzọ.</string>
+    <string name="records_item_none">Enweghị ndekọ</string>
+    <string name="records_item_choose">Họrọ ndekọ</string>
+    <string name="records_filter_more">Nzacha ndị ọzọ</string>
+    <string name="records_filter_form_body">Na-egosi ndekọ dabara na opekata mpe otu nhọrọ n\'otu ọ bụla ị na-eji. Otu ụdị gụnyere obere ụdị ya.</string>
+    <string name="records_filter_task_types">Ụdị ọrụ</string>
+    <string name="records_filter_apply">Gosi ndekọ</string>
+</resources>

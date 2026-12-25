@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">إنشاء نسخة احتياطية</string>
+    <string name="data_backup_content">تحتوي النسخة الاحتياطية على جميع سجلاتك وصورك ومقاطعك الصوتية، ولكن ليس الإعدادات.</string>
+    <string name="data_operation_running">لا تزال هناك مهمة أخرى قيد التنفيذ. انتظر حتى تنتهي.</string>
+    <string name="data_restore">الاستعادة من نسخة احتياطية</string>
+    <string name="data_restore_choose">اختيار ملف النسخة الاحتياطية</string>
+    <string name="data_restore_wrong_password">كلمة المرور غير صحيحة</string>
+    <string name="data_restore_not_backup">هذا الملف تالف أو ليس نسخة احتياطية لهذا التطبيق.</string>
+    <string name="data_restore_newer">أُنشئت هذه النسخة الاحتياطية بإصدار أحدث من التطبيق. حدّث التطبيق أولاً.</string>
+    <string name="data_restore_merge">الإضافة إلى البيانات الحالية</string>
+    <string name="data_restore_merge_text">إذا كان السجل موجودًا في كليهما، يُحتفظ بآخر نسخة معدّلة.</string>
+    <string name="data_restore_replace">استبدال البيانات الحالية</string>
+    <string name="data_restore_replace_text">تُحذف أولاً جميع البيانات الموجودة الآن في التطبيق.</string>
+    <string name="data_restore_done">تمت استعادة النسخة الاحتياطية.</string>
+    <string name="data_restore_links">جهات اتصال لم تعد مرتبطة بجهة اتصال في الهاتف: %1$d</string>
+    <string name="data_retention_keep">مدة الاحتفاظ بالسجلات</string>
+    <string name="data_retention_forever">إلى الأبد</string>
+    <string name="data_retention_custom">عدد أيام مخصص</string>
+    <string name="data_retention_interval">حذف السجلات المنتهية</string>
+    <string name="data_interval_daily">يوميًا</string>
+    <string name="data_interval_weekly">أسبوعيًا</string>
+    <string name="data_interval_biweekly">كل أسبوعين</string>
+    <string name="data_interval_monthly">شهريًا (30 يومًا)</string>
+    <string name="data_retention_tasks">حذف المهام المنتهية</string>
+    <string name="data_retention_count">سجلات ستُحذف الآن: %1$s</string>
+    <string name="data_retention_count_tasks">مهام ستُحذف الآن: %1$s</string>
+    <string name="data_retention_notice">في كثير من البلدان، تفرض قوانين الضرائب والمحاسبة الاحتفاظ بسجلات الأعمال لعدة سنوات. أنت المسؤول عن الالتزام بها.</string>
+    <string name="data_reminder">تذكير بالنسخ الاحتياطي</string>
+    <string name="data_reminder_off">إيقاف</string>
+    <string name="data_reminder_text">لم تُنشأ نسخة احتياطية منذ فترة. إذا ضاع هذا الجهاز أو تعطل، فستضيع بياناتك أيضًا.</string>
+    <string name="data_delete_all">حذف جميع البيانات</string>
+    <string name="data_delete_all_text">ستُحذف جميع بيانات هذا التطبيق وإعداداته من هذا الجهاز. تبقى الملفات التي حفظتها أو أرسلتها.</string>
+    <string name="data_storage_alert">مساحة التخزين شبه ممتلئة: المتاح %1$s. بالمعدل الحالي قد تنفد قريبًا. أفرغ مساحة، أو أنشئ نسخة احتياطية واحذف السجلات القديمة أو قلّل «%2$s».</string>
+    <string name="data_storage_settings">إعدادات التخزين</string>
+    <string name="data_settings_open">إعدادات البيانات</string>
+    <string name="data_storage_close">إغلاق</string>
+    <string name="data_damaged">بيانات هذا التطبيق تالفة. لم يُحذف أي شيء.</string>
+</resources>

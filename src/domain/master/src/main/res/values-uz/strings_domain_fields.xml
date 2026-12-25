@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Sarlavha</string>
+    <string name="domain_fields_description_label">Tavsif</string>
+    <string name="domain_fields_rate_label">Foiz</string>
+    <string name="domain_fields_enabled_label">Yoqilgan</string>
+    <string name="domain_fields_phone_label">Telefon</string>
+    <string name="domain_fields_photos_label">Rasmlar</string>
+    <string name="domain_fields_voice_notes_label">Ovozli qaydlar</string>
+    <string name="domain_fields_reference_qr_label">Maʼlumotnoma QR</string>
+    <string name="domain_fields_barcode_label">Shtrix-kod</string>
+</resources>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Leer un QR</string>
+    <string name="capture_qr_tips_body">El QR se lee en este dispositivo a partir de su foto. Para obtener mejores resultados:\n• Tome una foto de un solo QR. Si la foto muestra varios QR distintos, no se lee ninguno.\n• Mantenga todo el QR en la foto, incluido el borde claro que lo rodea.\n• Asegúrese de que el QR esté nítido, bien iluminado, no sea demasiado pequeño y esté fotografiado de frente.\n• Evite reflejos, pliegues y superficies curvas.\nAlgunos QR no se pueden leer: los dañados o muy estilizados (logotipos grandes, poco contraste), variantes pequeñas como Micro QR y QR rectangular, QR divididos en varios códigos enlazados y otros tipos de códigos de barras.</string>
+    <string name="capture_barcode_tips_title">Leer un código de barras</string>
+    <string name="capture_barcode_tips_body">El código de barras se lee en este dispositivo a partir de su foto. Para obtener mejores resultados:\n• Tome una foto de un solo código de barras. Si la foto muestra varios códigos de barras distintos, no se lee ninguno.\n• Mantenga todo el código de barras en la foto, incluidos los márgenes claros de ambos extremos.\n• Sostenga la cámara derecha y lo bastante cerca para que las barras ocupen gran parte del ancho de la foto, y asegúrese de que estén nítidas.\n• Evite reflejos y superficies curvas.\nAlgunos códigos de barras no se pueden leer: los dañados, cortados o muy pequeños, los códigos de barras apilados y los códigos 2D como los QR.</string>
+    <string name="capture_action_save">Guardar</string>
+    <string name="capture_saved">Registro guardado</string>
+    <string name="capture_save_failed">No se pudo guardar el registro. Inténtelo de nuevo.</string>
+    <string name="capture_unsaved_title">¿Descartar los datos?</string>
+    <string name="capture_unsaved_body">Este registro aún no está guardado. Si sale ahora, perderá los datos ingresados.</string>
+    <string name="capture_unsaved_discard">Descartar</string>
+    <string name="capture_unsaved_keep">Seguir editando</string>
+    <string name="capture_draft_resume_text">Tiene un registro sin guardar del %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Tiene cambios sin guardar del %1$s.</string>
+    <string name="capture_draft_resume">Continuar</string>
+    <string name="capture_draft_discard">Descartarlo</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d de %2$d foto</item>
+        <item quantity="many">%1$d de %2$d fotos</item>
+        <item quantity="other">%1$d de %2$d fotos</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Agregue al menos %d foto.</item>
+        <item quantity="many">Agregue al menos %d fotos.</item>
+        <item quantity="other">Agregue al menos %d fotos.</item>
+    </plurals>
+    <string name="capture_photo_take">Tomar foto</string>
+    <string name="capture_photo_choose">Elegir fotos</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Antes</string>
+    <string name="capture_attachment_later">Después</string>
+    <string name="capture_attachment_remove">Quitar</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d de %2$d clip de audio</item>
+        <item quantity="many">%1$d de %2$d clips de audio</item>
+        <item quantity="other">%1$d de %2$d clips de audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Agregue al menos %d clip de audio.</item>
+        <item quantity="many">Agregue al menos %d clips de audio.</item>
+        <item quantity="other">Agregue al menos %d clips de audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Hasta %1$s por clip</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Reproducir</string>
+    <string name="capture_audio_stop_playback">Detener</string>
+    <string name="capture_audio_record">Grabar</string>
+    <string name="capture_audio_choose">Elegir archivos de audio</string>
+    <string name="capture_audio_recording">Grabando %1$s</string>
+    <string name="capture_audio_stop_recording">Detener</string>
+    <string name="capture_media_processing">Procesando…</string>
+    <string name="capture_microphone_title">Micrófono</string>
+    <string name="capture_microphone_explanation">Para grabar clips de audio, esta app necesita acceso al micrófono. Solo graba mientras usted graba un clip y guarda los clips en este dispositivo.</string>
+    <string name="capture_microphone_continue">Continuar</string>
+    <string name="capture_microphone_off">El acceso al micrófono está desactivado para esta app, así que no puede grabar. Puede activarlo en la configuración de la app o agregar archivos de audio.</string>
+    <string name="capture_microphone_settings">Abrir configuración</string>
+    <string name="capture_scan_take_picture">Tomar foto</string>
+    <string name="capture_scan_choose_picture">Elegir foto</string>
+    <string name="capture_scan_not_found">No se encontró ningún código en la foto. Vea los consejos e inténtelo de nuevo.</string>
+    <string name="capture_scan_several">La foto muestra varios códigos. Tome una foto de un solo código.</string>
+    <string name="capture_scan_unreadable">Esta foto no se puede leer.</string>
+    <string name="capture_photo_limit">El registro ya tiene el máximo de fotos permitido.</string>
+    <string name="capture_photo_unreadable">Esta foto no se puede usar.</string>
+    <string name="capture_audio_limit">El registro ya tiene el máximo de clips de audio permitido.</string>
+    <string name="capture_audio_too_long">Este clip de audio es demasiado largo.</string>
+    <string name="capture_audio_unreadable">Este archivo de audio no se puede usar.</string>
+    <string name="capture_audio_recording_failed">No se pudo iniciar la grabación. Inténtelo de nuevo.</string>
+    <string name="capture_audio_playback_failed">Este clip de audio no se puede reproducir.</string>
+</resources>

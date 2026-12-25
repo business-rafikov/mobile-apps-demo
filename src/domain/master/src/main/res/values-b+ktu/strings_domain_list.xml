@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Ya mpa na ntwala</string>
+    <string name="domain_list_sort_oldest">Ya ntama na ntwala</string>
+    <string name="domain_list_sort_title">Ntu ya mambu A–Z</string>
+</resources>

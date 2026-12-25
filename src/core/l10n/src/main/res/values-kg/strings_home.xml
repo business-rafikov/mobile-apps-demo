@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Bima</string>
+    <string name="home_section_tasks">Bisalu</string>
+    <string name="home_section_contacts">Bantu ya kuzaba</string>
+    <string name="home_section_groups">Bimvuka</string>
+    <string name="home_section_categories">Mitindu</string>
+    <string name="home_section_locations">Bisika</string>
+    <string name="home_section_settings">Ba paramètre</string>
+    <string name="home_action_new_item">Kima ya mpa</string>
+</resources>

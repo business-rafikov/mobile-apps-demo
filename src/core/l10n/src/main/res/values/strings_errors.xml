@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Short message when the device storage is full and nothing more can be saved. Max 100 characters. -->
+    <string name="errors_storage_full">The device storage is full. Free up some space and try again.</string>
+    <!-- Short message when a setting or an answer of the first start could not be saved for another reason than a full storage. Max 100 characters. -->
+    <string name="errors_save_failed">Saving failed. Try again.</string>
+    <!-- Error on the export and backup pages: the app cannot read its settings now, so it does not know whether the file must be protected and creates none. Max 160 characters. -->
+    <string name="errors_settings_unreadable">The settings cannot be read. Try again.</string>
+    <!-- One-time message at the start: the file with the app's settings was damaged, so all settings have their defaults again and the user should look through them. Max 200 characters. -->
+    <string name="errors_settings_reset">The settings were damaged and have been reset. Check them.</string>
+</resources>

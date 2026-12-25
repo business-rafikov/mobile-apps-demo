@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">بیک اپ بَنٲوِو</string>
+    <string name="data_backup_content">بیک اپَس منٛز چھِ تُہٕنٛدۍ سٲری ریکارڈ، فوٹوٗ تہٕ آڈیو کلِپ، مگر سیٹِنگ چھےٚ نہٕ۔</string>
+    <string name="data_operation_running">بیٛاکھ کٲم چھےٚ وُنہِ جٲری۔ مُکمَل گژھنس تام پرٛارِو۔</string>
+    <string name="data_restore">بیک اپ پیٹھٕ بحال کٔرِو</string>
+    <string name="data_restore_choose">بیک اپ فائل ژارِو</string>
+    <string name="data_restore_wrong_password">پاسورڈ چھُ غلط</string>
+    <string name="data_restore_not_backup">یہِ فائل چھےٚ خراب یا یہِ چھُ نہٕ یَتھ ایپہِ ہُنٛد بیک اپ۔</string>
+    <string name="data_restore_newer">یہِ بیک اپ چھُ ایپہِ ہٕنٛدِ نٔوِ ورژنہٕ سٟتۍ بنومُت۔ گۄڈٕ ایپ اَپڈیٹ کٔرِو۔</string>
+    <string name="data_restore_merge">موجوٗد ڈیٹاہَس منٛز رَلٲوِو</string>
+    <string name="data_restore_merge_text">اگر ریکارڈ دۄشوٕنی منٛز آسہِ، تیٚلہِ یِیہِ آخری بدلاونہٕ آمُت ورژن تھاونہٕ۔</string>
+    <string name="data_restore_replace">موجوٗد ڈیٹا بدلٲوِو</string>
+    <string name="data_restore_replace_text">ایپہِ منٛز وُنۍ موجوٗد سورُے ڈیٹا یِیہِ گۄڈٕ مِٹاونہٕ۔</string>
+    <string name="data_restore_done">بیک اپ آو بحال کرنہٕ۔</string>
+    <string name="data_restore_links">فونہٕ کِس رابطَس سٟتۍ وُنۍ نہٕ گنٛڈِتھ رابطہٕ: %1$d</string>
+    <string name="data_retention_keep">ریکارڈ تھاونُک وَقت</string>
+    <string name="data_retention_forever">ہمیشہٕ</string>
+    <string name="data_retention_custom">پَنٕنؠ دۄہَن ہُنٛد تعداد</string>
+    <string name="data_retention_interval">وَقت مۄکلیمٕتؠ ریکارڈ مِٹٲوِو</string>
+    <string name="data_interval_daily">پرٛؠتھ دۄہ</string>
+    <string name="data_interval_weekly">پرٛؠتھ ہفتہٕ</string>
+    <string name="data_interval_biweekly">پرٛؠتھ 2 ہفتہٕ</string>
+    <string name="data_interval_monthly">پرٛؠتھ رؠتھ (30 دۄہ)</string>
+    <string name="data_retention_tasks">وَقت مۄکلیمٕتؠ کٲم مِٹٲوِو</string>
+    <string name="data_retention_count">وُنؠ مِٹاونہٕ یِنہٕ وٲلؠ ریکارڈ: %1$s</string>
+    <string name="data_retention_count_tasks">وُنؠ مِٹاونہٕ یِنہٕ وٲلؠ کٲم: %1$s</string>
+    <string name="data_retention_notice">واریاہن مُلکن منٛز چھِ ٹیکس تہٕ حِسابہٕ کؠ قوٲنین کاروبٲری ریکارڈ کینٛہہ ؤری تھاونُک تقاضہٕ کران۔ تِمن پؠٹھ عمل کرُن چھےٚ تُہٕنٛز ذِمہٕ دٲری۔</string>
+    <string name="data_reminder">بیک اپ یاد دِہانی</string>
+    <string name="data_reminder_off">بَنٛد</string>
+    <string name="data_reminder_text">کینٛہہ کالہٕ پؠٹھہٕ چھُ نہٕ بیک اپ بَناونہٕ آمُت۔ اگر یہِ ڈیوائس راوِ یا خراب گژھِ، تُہُنٛد ڈیٹا تہِ راوِ۔</string>
+    <string name="data_delete_all">سورُے ڈیٹا مِٹٲوِو</string>
+    <string name="data_delete_all_text">یَمِ ایپُک سورُے ڈیٹا تہٕ سیٹِنگ یِیہِ اَمِ ڈیوائس پؠٹھہٕ مِٹاونہٕ۔ تُہٕنٛزٕ محفوٗظ کرِمژٕ یا سوزِمژٕ فائلہٕ روزن۔</string>
+    <string name="data_storage_alert">سٹوریج چھےٚ تقریٖباً بٔرِتھ: %1$s خٲلی۔ یَمہِ رفتارٕ ہیٚکہِ یہِ جَلدی ختم گژھِتھ۔ جاے کٔرِو خٲلی، یا بیک اپ بَنٲوِتھ پرٛٲنؠ ریکارڈ مِٹٲوِو یا ”%2$s“ کَم کٔرِو۔</string>
+    <string name="data_storage_settings">سٹوریج سیٹِنگ</string>
+    <string name="data_settings_open">ڈیٹا سیٹِنگ</string>
+    <string name="data_storage_close">بَنٛد کٔرِو</string>
+    <string name="data_damaged">یَمِ ایپُک ڈیٹا چھُ خراب گومُت۔ کینٛہہ تہِ چھُنہٕ مِٹاونہٕ آمُت۔</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Luganda</string>
+    <string name="languages_group_africa_european">Afirika – ennimi za Bulaaya</string>
+    <string name="languages_group_europe">Bulaaya</string>
+    <string name="languages_group_africa_indigenous">Afirika – ennimi z\'ennansi</string>
+    <string name="languages_group_central_asia">Asiya eya Wakati</string>
+    <string name="languages_group_east_asia">Asiya ey\'Ebuvanjuba</string>
+    <string name="languages_group_south_asia">Buyindi, Pakistan n\'ensi ezibiriraanye</string>
+    <string name="languages_group_latin_america">Latin America</string>
+    <string name="languages_group_middle_east">Ebuvanjuba bwa Wakati</string>
+    <string name="languages_group_southeast_asia">Asiya ey\'Ebukiikaddyo-Ebuvanjuba</string>
+    <string name="languages_country_section">Ennimi za %1$s</string>
+    <string name="languages_country_section_unknown">Ennimi eziweereddwa</string>
+</resources>

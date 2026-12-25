@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Hmun a la awm lo</string>
+    <string name="locations_no_match">I thlitna nen inmil hmun a awm lo.</string>
+    <string name="locations_new_title">Hmun thar</string>
+    <string name="locations_coordinates_label">Coordinate</string>
+    <string name="locations_coordinates_get">Coordinate la rawh</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Dik zawng</string>
+    <string name="locations_accuracy_meters">Dik zawng (m)</string>
+    <string name="locations_measured">Teh hun</string>
+    <string name="locations_coordinates_explanation">App hian he device awmna hi second 30 thleng a chhiar a, a dik ber chu a vawng ang.</string>
+    <string name="locations_precise">Dik tak</string>
+    <string name="locations_approximate">Hnaih</string>
+    <string name="locations_failed">Awmna hriat theih a ni lo.</string>
+    <string name="locations_off">He device-ah hian location a thi.</string>
+    <string name="locations_permission_off">App hian he device location hi a hmang thei lo. Settings-ah i phal thei ang.</string>
+    <string name="locations_item_choose">Hmun thlang rawh</string>
+</resources>

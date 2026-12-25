@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Ringkesan</string>
+    <string name="export_file_created">Digawe</string>
+    <string name="export_count">Cathetan: %1$d</string>
+    <string name="export_format_xlsx">Lembar kerja (XLSX)</string>
+    <string name="export_format_csv">Tabel prasaja (CSV)</string>
+    <string name="export_format_txt">Teks sing gampang diwaca (TXT)</string>
+    <string name="export_include_photos">Lebokake foto</string>
+    <string name="export_include_audio">Lebokake klip audio</string>
+    <string name="export_state_protected">File bakal dilindhungi nganggo tembung sandhi.</string>
+    <string name="export_state_unprotected">File ora dilindhungi. Sapa wae sing entuk file bisa maca, kalebu layanan pesen utawa email.</string>
+    <string name="export_password_label">Tembung sandhi</string>
+    <string name="export_password_show">Tuduhna tembung sandhi</string>
+    <string name="export_password_hide">Dhelikna tembung sandhi</string>
+    <string name="export_password_generate">Gawe tembung sandhi</string>
+    <string name="export_password_too_short">Gunakna paling ora %1$d karakter.</string>
+    <string name="export_password_weak">Tembung sandhi ringkih</string>
+    <string name="export_password_medium">Tembung sandhi sedheng</string>
+    <string name="export_password_strong">Tembung sandhi kuwat</string>
+    <string name="export_password_guidance">Kirimna tembung sandhi liwat dalan sing beda karo file. Sing nampa butuh program sing bisa mbukak file ZIP sing dienkripsi AES, kaya 7-Zip, WinRAR utawa Keka.</string>
+    <string name="export_notice_title">Sadurunge ngekspor</string>
+    <string name="export_notice_body">• File metu saka pangayoman aplikasi iki.\n• Sampeyan sing tanggung jawab sapa sing nampa lan kepriye ngirime.\n• Data pribadhi sing dikirim liwat aplikasi pesen utawa email bisa kena ukum pangayoman data.</string>
+    <string name="export_notice_hide">Aja dituduhake maneh</string>
+    <string name="export_create">Gawe file</string>
+    <string name="export_phase_preparing">Nyiapake…</string>
+    <string name="export_phase_records">Nulis cathetan…</string>
+    <string name="export_phase_attachments">Nambahake foto lan klip audio…</string>
+    <string name="export_phase_finishing">Ngrampungake…</string>
+    <string name="export_failed">File ora bisa digawe. Jajal maneh.</string>
+    <string name="export_storage_full">Papan ora cukup. Kosongna paling ora %1$s lan jajal maneh.</string>
+    <string name="export_ready">File wis siap.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Guud</string>
+    <string name="settings_section_data">Xogta</string>
+    <string name="settings_language">Luqadda app-ka</string>
+    <string name="settings_system_default">Habka nidaamka</string>
+    <string name="settings_region">Qaabka gobolka</string>
+    <string name="settings_theme">Muuqaalka</string>
+    <string name="settings_theme_light">Iftiin</string>
+    <string name="settings_theme_dark">Madow</string>
+    <string name="settings_currency_change">Lacagaha hore loo geliyay tirooyinkoodu isma beddelaan, waxaa keliya oo lagu muujiyaa lacagta cusub.</string>
+    <string name="settings_icon_style">Qaabka astaamaha</string>
+    <string name="settings_icon_multicolored">Midabbo badan</string>
+    <string name="settings_icon_black_white">Madow iyo caddaan</string>
+    <string name="settings_export_format">Qaabka caadiga ah</string>
+    <string name="settings_export_delimiter">Kala-saaraha CSV</string>
+    <string name="settings_delimiter_region">Sida gobolka</string>
+    <string name="settings_delimiter_comma">Hakad (,)</string>
+    <string name="settings_delimiter_semicolon">Hakad-dhibic (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Luqadda dhoofinta</string>
+    <string name="settings_same_as_app">La mid ah app-ka</string>
+    <string name="settings_export_region">Qaabka gobolka ee dhoofinta</string>
+    <string name="settings_export_machine">Kombiyuutarrada (ISO)</string>
+    <string name="settings_export_value_keys">Ku dar koodhadhka qiimaha</string>
+    <string name="settings_export_recipient">Qaataha iimaylka ee caadiga ah</string>
+    <string name="settings_export_subject">Mawduuca iimaylka</string>
+    <string name="settings_export_notice">Tus ogeysiiska asturnaanta ka hor dhoofinta</string>
+    <string name="settings_search_accents">Raadintu ma eegto calaamadaha codka</string>
+</resources>

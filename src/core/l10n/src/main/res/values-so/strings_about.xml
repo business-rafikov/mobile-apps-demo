@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code waa summad ganacsi oo diiwaangashan oo ay leedahay DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Shuruudaha Isticmaalka</string>
+    <string name="about_legal_privacy">Siyaasadda Arrimaha Gaarka</string>
+    <string name="about_legal_addendum">Shuruudo dheeraad ah</string>
+    <string name="about_title">Ku saabsan</string>
+    <string name="about_contacts">La xiriir horumariyaha</string>
+    <string name="about_contacts_subject">Su\'aal ku saabsan %1$s</string>
+    <string name="about_contacts_hint">Fariimaha waxaa lagu diraa app-ka aad doorato, waxaana khuseeya siyaasadda asturnaanta app-kaas. Ha dirin xogta shakhsiga ah ee dadka kale.</string>
+    <string name="about_open_failed">Ma jiro app furi kara kan.</string>
+    <string name="about_copy">Koobbi</string>
+    <string name="about_version">Nooca app-ka</string>
+    <string name="about_copyright">© %1$s %2$s. Dhammaan xuquuqdu way dhowran yihiin.</string>
+    <string name="about_licences">Ruqsadaha isha furan</string>
+    <string name="about_diagnostics_send">Dir baaritaanka cilladaha</string>
+    <string name="about_diagnostics_clear">Tirtir diiwaanka cilladaha</string>
+    <string name="about_diagnostics_preview">Waxaa la diri doonaa sidan oo kale.</string>
+    <string name="about_diagnostics_empty">Diiwaanku waa madhan yahay.</string>
+</resources>

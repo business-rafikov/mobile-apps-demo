@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeyili</string>
+    <string name="sharing_target_more">Ibindi…</string>
+    <string name="sharing_target_save">Bika ku gikoresho</string>
+    <string name="sharing_subject">%1$s – gusohora amakuru, %2$s</string>
+    <string name="sharing_body">Idosiye yometseko: %2$s, inyandiko: %1$d</string>
+    <string name="sharing_large_file">Iyi dosiye ni nini (%1$s). Ibikorwa vyinshi vya imeyili biranka ibirenza 20 MB.</string>
+    <string name="sharing_app_missing">Iyi porogarama ntiyuguruye. Hitamwo iyindi.</string>
+    <string name="sharing_file_expired">Idosiye ntikiboneka. Subira uyireme.</string>
+    <string name="sharing_saved">Idosiye yabitswe</string>
+    <string name="sharing_save_failed">Idosiye ntiyashoboye kubikwa. Usubire ugerageze.</string>
+    <string name="sharing_history_title">Amadosiye yarungitswe n\'ayasangiwe</string>
+    <string name="sharing_history_empty">Nta dosiye irabikwa</string>
+    <string name="sharing_history_note">Uru rutonde ntirwerekana ko dosiye yashitse.</string>
+    <string name="sharing_history_other_app">Iyindi porogarama</string>
+    <string name="sharing_history_encrypted">Vyanyegejwe</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ফিরে যান</string>
+    <string name="common_busy">কাজ চলছে…</string>
+    <string name="common_busy_still_working">এখনো কাজ চলছে। এতে কিছুটা সময় লাগতে পারে।</string>
+    <string name="common_action_ok">ঠিক আছে</string>
+    <string name="common_action_cancel">বাতিল</string>
+    <string name="common_search_label">খুঁজুন</string>
+    <string name="common_search_nothing_found">কিছু পাওয়া যায়নি</string>
+    <string name="common_action_retry">আবার চেষ্টা করুন</string>
+    <string name="common_action_home">হোম</string>
+    <string name="common_action_filter">ফিল্টার</string>
+    <string name="common_action_add_new">নতুন যোগ করুন</string>
+    <string name="common_action_delete">মুছুন</string>
+    <string name="common_action_done">সম্পন্ন</string>
+    <string name="common_action_export">রপ্তানি</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">বাতিল হচ্ছে…</string>
+    <string name="common_progress_cancel_title">এখন থামাবেন?</string>
+    <string name="common_progress_cancel_body">এ পর্যন্ত যা হয়েছে তা বাদ যাবে।</string>
+    <string name="common_progress_cancel_confirm">থামান</string>
+    <string name="common_progress_cancel_keep">চালিয়ে যান</string>
+</resources>

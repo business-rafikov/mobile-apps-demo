@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">رجوع</string>
+    <string name="common_busy">جارٍ العمل…</string>
+    <string name="common_busy_still_working">لا يزال العمل جاريًا. قد يستغرق ذلك بعض الوقت.</string>
+    <string name="common_action_ok">حسنًا</string>
+    <string name="common_action_cancel">إلغاء</string>
+    <string name="common_search_label">بحث</string>
+    <string name="common_search_nothing_found">لم يُعثر على شيء</string>
+    <string name="common_action_retry">إعادة المحاولة</string>
+    <string name="common_action_home">الرئيسية</string>
+    <string name="common_action_filter">تصفية</string>
+    <string name="common_action_add_new">إضافة جديد</string>
+    <string name="common_action_delete">حذف</string>
+    <string name="common_action_done">تم</string>
+    <string name="common_action_export">تصدير</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">جارٍ الإلغاء…</string>
+    <string name="common_progress_cancel_title">هل تريد الإيقاف الآن؟</string>
+    <string name="common_progress_cancel_body">سيتم تجاهل ما أُنجز حتى الآن.</string>
+    <string name="common_progress_cancel_confirm">إيقاف</string>
+    <string name="common_progress_cancel_keep">متابعة</string>
+</resources>

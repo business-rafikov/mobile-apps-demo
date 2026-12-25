@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Téra</string>
+    <string name="domain_fields_description_label">Ñemyesakã</string>
+    <string name="domain_fields_rate_label">Porcentaje</string>
+    <string name="domain_fields_enabled_label">Ojepuruhína</string>
+    <string name="domain_fields_phone_label">Pumbyry</string>
+    <string name="domain_fields_photos_label">Ta\'ãngakuéra</string>
+    <string name="domain_fields_voice_notes_label">Ñe\'ẽ jehai</string>
+    <string name="domain_fields_reference_qr_label">QR referencia</string>
+    <string name="domain_fields_barcode_label">Código de barras</string>
+</resources>

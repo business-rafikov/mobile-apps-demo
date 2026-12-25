@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Sungula muakulu webe</string>
+    <string name="onboarding_continue">Tungunuka</string>
+    <string name="onboarding_adult_title">Udi ne bidimu 18 anyi bipite?</string>
+    <string name="onboarding_adult_body">Application eu udi bua bantu bakole patupu. Jadika ne: udi ne bidimu 18 anyi bipite.</string>
+    <string name="onboarding_adult_yes">Eyowa, ndi ne bidimu 18+</string>
+    <string name="onboarding_adult_no">Tòo</string>
+    <string name="onboarding_not_adult_title">Bantu bakole patupu</string>
+    <string name="onboarding_not_adult_body">Bidi bikengela ikale ne bidimu 18 anyi bipite bua kuenza mudimu ne application eu.</string>
+    <string name="onboarding_close_app">Jibikila application</string>
+    <string name="onboarding_terms_title">Mikenji ne malu a musokoko</string>
+    <string name="onboarding_terms_body">Bulula ne bala mukanda yonso udi muinshi emu. Paudi utua pa Kuitaba, udi witaba Mikenji ya mudimu ne udi ujadika ne: wakabala Mukenji wa malu a musokoko.</string>
+    <string name="onboarding_terms_updated_title">Mikenji mishintulula</string>
+    <string name="onboarding_terms_updated_body">Mikanda yetu ya mikenji mmishintuluke. Bulula ne bala mukanda yonso udi muinshi emu, pashishe tua pa Kuitaba bua kutungunuka ne kuenza mudimu ne application.</string>
+    <string name="onboarding_terms_opened">Mmuibulula</string>
+    <string name="onboarding_terms_not_opened">Kanuena muibulula to</string>
+    <string name="onboarding_terms_open_hint">Bulula mukanda yonso bua Kuitaba kuenze mudimu.</string>
+    <string name="onboarding_terms_accept">Kuitaba</string>
+    <string name="onboarding_encryption_title">Malu ebe ne kuasokoka</string>
+    <string name="onboarding_encryption_body">Bua tshilele, malu ebe adi alamibua pa tshiamu etshi kaayi masokoka to. Biwikala musue kuasokoka, bulula busokoki kumpala kua kubueja malu a musokoko: malu akalamibua musangu umue kaayi masokoka kaena mua kujimijibua bimpe mu muaba wa kulamina malu wa tshiamu pashishe to.</string>
+    <string name="onboarding_encryption_turn_on">Bulula busokoki</string>
+    <string name="onboarding_encryption_not_now">Katataka to</string>
+    <string name="onboarding_region_title">Ditunga ne mfranga</string>
+    <string name="onboarding_region_body">Ditunga diebe ke didi dileja mudi nimero, matuku ne nimero ya telefone mua kumueneka. Mfranga udi wenza mudimu bua makuta onso mu aplikasion.</string>
+    <string name="onboarding_region_country_label">Ditunga anyi tshitupa</string>
+    <string name="onboarding_region_currency_choose">Sungula mfranga</string>
+</resources>

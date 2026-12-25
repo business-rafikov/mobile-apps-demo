@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">バックアップを作成</string>
+    <string name="data_backup_content">バックアップにはすべての記録、写真、音声クリップが含まれますが、設定は含まれません。</string>
+    <string name="data_operation_running">別の処理を実行中です。終了するまでお待ちください。</string>
+    <string name="data_restore">バックアップから復元</string>
+    <string name="data_restore_choose">バックアップファイルを選択</string>
+    <string name="data_restore_wrong_password">パスワードが違います</string>
+    <string name="data_restore_not_backup">このファイルは破損しているか、このアプリのバックアップではありません。</string>
+    <string name="data_restore_newer">このバックアップは新しいバージョンのアプリで作成されています。先にアプリを更新してください。</string>
+    <string name="data_restore_merge">既存のデータに追加</string>
+    <string name="data_restore_merge_text">同じ記録が両方にある場合は、最後に変更されたものが残ります。</string>
+    <string name="data_restore_replace">既存のデータを置き換え</string>
+    <string name="data_restore_replace_text">現在アプリにあるすべてのデータが最初に削除されます。</string>
+    <string name="data_restore_done">バックアップを復元しました。</string>
+    <string name="data_restore_links">電話の連絡先とのリンクが解除された連絡先: %1$d</string>
+    <string name="data_retention_keep">記録の保存期間</string>
+    <string name="data_retention_forever">無期限</string>
+    <string name="data_retention_custom">日数を指定</string>
+    <string name="data_retention_interval">期限切れの記録を削除</string>
+    <string name="data_interval_daily">毎日</string>
+    <string name="data_interval_weekly">毎週</string>
+    <string name="data_interval_biweekly">2 週間ごと</string>
+    <string name="data_interval_monthly">毎月（30 日）</string>
+    <string name="data_retention_tasks">期限切れのタスクを削除</string>
+    <string name="data_retention_count">今すぐ削除される記録: %1$s</string>
+    <string name="data_retention_count_tasks">今すぐ削除されるタスク: %1$s</string>
+    <string name="data_retention_notice">多くの国では、税法や会計法により業務記録を数年間保存することが義務付けられています。これらを守る責任はお客様にあります。</string>
+    <string name="data_reminder">バックアップの通知</string>
+    <string name="data_reminder_off">オフ</string>
+    <string name="data_reminder_text">しばらくバックアップが作成されていません。このデバイスを紛失したり故障したりすると、データも失われます。</string>
+    <string name="data_delete_all">すべてのデータを削除</string>
+    <string name="data_delete_all_text">このアプリのすべてのデータと設定がこのデバイスから削除されます。保存または送信したファイルは残ります。</string>
+    <string name="data_storage_alert">ストレージの空きがわずかです（残り%1$s）。このままでは間もなく不足する可能性があります。空き容量を増やすか、バックアップを作成して古い記録を削除するか、「%2$s」を短くしてください。</string>
+    <string name="data_storage_settings">ストレージの設定</string>
+    <string name="data_settings_open">データの設定</string>
+    <string name="data_storage_close">閉じる</string>
+    <string name="data_damaged">このアプリのデータが破損しています。何も削除されていません。</string>
+</resources>

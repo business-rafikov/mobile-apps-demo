@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilih bahasa anda</string>
+    <string name="onboarding_continue">Teruskan</string>
+    <string name="onboarding_adult_title">Adakah anda berumur 18 tahun ke atas?</string>
+    <string name="onboarding_adult_body">Apl ini untuk orang dewasa sahaja. Sila sahkan bahawa anda berumur 18 tahun atau lebih.</string>
+    <string name="onboarding_adult_yes">Ya, saya 18 tahun ke atas</string>
+    <string name="onboarding_adult_no">Tidak</string>
+    <string name="onboarding_not_adult_title">Dewasa sahaja</string>
+    <string name="onboarding_not_adult_body">Anda mesti berumur 18 tahun atau lebih untuk menggunakan apl ini.</string>
+    <string name="onboarding_close_app">Tutup apl</string>
+    <string name="onboarding_terms_title">Terma dan privasi</string>
+    <string name="onboarding_terms_body">Sila buka dan baca setiap dokumen di bawah. Dengan mengetik Terima, anda bersetuju dengan Terma Penggunaan dan mengesahkan bahawa anda telah membaca Dasar Privasi.</string>
+    <string name="onboarding_terms_updated_title">Terma dikemas kini</string>
+    <string name="onboarding_terms_updated_body">Dokumen undang-undang kami telah berubah. Sila buka dan baca setiap dokumen di bawah, kemudian ketik Terima untuk terus menggunakan apl.</string>
+    <string name="onboarding_terms_opened">Telah dibuka</string>
+    <string name="onboarding_terms_not_opened">Belum dibuka</string>
+    <string name="onboarding_terms_open_hint">Buka setiap dokumen untuk mendayakan Terima.</string>
+    <string name="onboarding_terms_accept">Terima</string>
+    <string name="onboarding_encryption_title">Data anda dan penyulitan</string>
+    <string name="onboarding_encryption_body">Secara lalai, data anda disimpan tanpa penyulitan pada peranti ini. Jika anda mahukan penyulitan, hidupkannya sebelum anda memasukkan data sensitif: data yang pernah disimpan tanpa penyulitan tidak dapat dipadamkan dengan pasti daripada storan peranti kemudian.</string>
+    <string name="onboarding_encryption_turn_on">Hidupkan penyulitan</string>
+    <string name="onboarding_encryption_not_now">Bukan sekarang</string>
+    <string name="onboarding_region_title">Negara dan mata wang</string>
+    <string name="onboarding_region_body">Negara anda menentukan cara nombor, tarikh dan nombor telefon dipaparkan. Mata wang digunakan untuk semua jumlah dalam aplikasi.</string>
+    <string name="onboarding_region_country_label">Negara atau wilayah</string>
+    <string name="onboarding_region_currency_choose">Pilih mata wang</string>
+</resources>

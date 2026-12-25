@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">وُنہِ چھے نہٕ کانٛہہ جاے</string>
+    <string name="locations_no_match">تُہٕنٛدِس فِلٹرس سٟتؠ میٖج نہٕ کانٛہہ جاے۔</string>
+    <string name="locations_new_title">نٔو جاے</string>
+    <string name="locations_coordinates_label">کوآرڈِنیٹ</string>
+    <string name="locations_coordinates_get">کوآرڈِنیٹ نِیِو</string>
+    <string name="locations_latitude">عرض بلد</string>
+    <string name="locations_longitude">طول بلد</string>
+    <string name="locations_accuracy">دُرُستی</string>
+    <string name="locations_accuracy_meters">دُرُستی (m)</string>
+    <string name="locations_measured">میننُک وَقت</string>
+    <string name="locations_coordinates_explanation">ایپ چھُ یَمہِ ڈِوایِسٕچ جاے 30 سیکَنٛڈَن تام پران تہٕ سارِوٕے کھۄتہٕ دُرُست نٔتیٖجہٕ تھاوان۔</string>
+    <string name="locations_precise">دُرُست</string>
+    <string name="locations_approximate">اَنٛدازَن</string>
+    <string name="locations_failed">جاے ہیٚچ نہٕ معلوٗم سَپدِتھ۔</string>
+    <string name="locations_off">یَتھ ڈِوایِسَس پؠٹھ چھُ لوکیشن بَنٛد۔</string>
+    <string name="locations_permission_off">ایپ ہیٚکہِ نہٕ یَمہِ ڈِوایِسٕچ لوکیشن اِستِعمال کٔرِتھ۔ تۄہہِ ہیٚکِو سیٹِنٛگَن منٛز اِجازت دِتھ۔</string>
+    <string name="locations_item_choose">جاے ژارِو</string>
+</resources>

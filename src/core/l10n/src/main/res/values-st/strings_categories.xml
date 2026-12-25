@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ha ho mefuta hajwale</string>
+    <string name="categories_empty_body">Mefuta eo o e eketsang e tla hlaha mona. Mofuta o mong le o mong o ka ba le mefutana.</string>
+    <string name="categories_no_match">Ha ho mofuta o tsamaellanang le seo o se batlang.</string>
+    <string name="categories_new_title">Mofuta o mocha</string>
+    <string name="categories_name_label">Lebitso</string>
+    <string name="categories_parent_label">Mofuta wa motswadi</string>
+    <string name="categories_parent_none">Ha ho (boemo bo hodimo)</string>
+    <string name="categories_parent_locked">Mofuta ona o na le mefutana, kahoo o dula boemong bo hodimo.</string>
+    <string name="categories_unsaved_body">Diphetoho tsa hao mofuteng ona ha di so bolokwe. Ha o ka tsamaya jwale, di tla lahleha.</string>
+    <string name="categories_save_failed">Mofuta ha o a ka wa bolokwa. Leka hape.</string>
+    <string name="categories_missing">Mofuta ona ha o sa le teng.</string>
+    <string name="categories_delete_title">Hlakola mofuta ona?</string>
+    <string name="categories_delete_body">Mefutana ya wona le yona e tla hlakolwa. Direkoto di tla sala; di tla lahlehelwa ke mefuta ena feela. Sena se ke ke sa etsollwa.</string>
+    <string name="categories_delete_subcategories">Mefutana: %1$d</string>
+    <string name="categories_delete_items">Direkoto tse hokahantsweng: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ha ho mefuta</string>
+    <string name="categories_item_choose">Kgetha mefuta</string>
+</resources>

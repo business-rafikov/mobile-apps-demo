@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Vutuka</string>
+    <string name="common_busy">Ke sala…</string>
+    <string name="common_busy_still_working">Ke sala ntete. Yai lenda baka ntangu fioti.</string>
+    <string name="common_action_ok">Mbote</string>
+    <string name="common_action_cancel">Kanga</string>
+    <string name="common_search_label">Sosa</string>
+    <string name="common_search_nothing_found">Kima ve me monana</string>
+    <string name="common_action_retry">Meka diaka</string>
+    <string name="common_action_home">Nzo</string>
+    <string name="common_action_filter">Sola</string>
+    <string name="common_action_add_new">Kotisa ya mpa</string>
+    <string name="common_action_delete">Katula</string>
+    <string name="common_action_done">Me mana</string>
+    <string name="common_action_export">Basisa</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ke kangama…</string>
+    <string name="common_progress_cancel_title">Kanga ntangu yai?</string>
+    <string name="common_progress_cancel_body">Mambu yina me salama tii bubu yai ta losama.</string>
+    <string name="common_progress_cancel_confirm">Kanga</string>
+    <string name="common_progress_cancel_keep">Landa</string>
+</resources>

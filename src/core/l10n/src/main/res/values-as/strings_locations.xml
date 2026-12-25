@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">এতিয়ালৈকে কোনো স্থান নাই</string>
+    <string name="locations_no_match">আপোনাৰ ফিল্টাৰৰ সৈতে কোনো স্থান নিমিলে।</string>
+    <string name="locations_new_title">নতুন স্থান</string>
+    <string name="locations_coordinates_label">স্থানাংক</string>
+    <string name="locations_coordinates_get">স্থানাংক লওক</string>
+    <string name="locations_latitude">অক্ষাংশ</string>
+    <string name="locations_longitude">দ্ৰাঘিমাংশ</string>
+    <string name="locations_accuracy">সঠিকতা</string>
+    <string name="locations_accuracy_meters">সঠিকতা (m)</string>
+    <string name="locations_measured">জোখা সময়</string>
+    <string name="locations_coordinates_explanation">এপটোৱে ৩০ ছেকেণ্ডলৈকে এই ডিভাইচৰ অৱস্থান পঢ়ে আৰু আটাইতকৈ সঠিক ফলাফলটো ৰাখে।</string>
+    <string name="locations_precise">সঠিক</string>
+    <string name="locations_approximate">আনুমানিক</string>
+    <string name="locations_failed">অৱস্থান নিৰ্ণয় কৰিব পৰা নগ\'ল।</string>
+    <string name="locations_off">এই ডিভাইচত অৱস্থান বন্ধ আছে।</string>
+    <string name="locations_permission_off">এপটোৱে এই ডিভাইচৰ অৱস্থান ব্যৱহাৰ কৰিব নোৱাৰে। আপুনি ছেটিংছত অনুমতি দিব পাৰে।</string>
+    <string name="locations_item_choose">স্থান বাছক</string>
+</resources>

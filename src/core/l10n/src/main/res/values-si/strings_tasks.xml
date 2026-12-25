@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">තවම කාර්ය නැත</string>
+    <string name="tasks_empty_body">ඔබ එක් කරන කාර්ය මෙහි පෙන්වයි.</string>
+    <string name="tasks_no_match">ඔබේ පෙරහනට ගැළපෙන කාර්ය නැත.</string>
+    <string name="tasks_new_title">නව කාර්යය</string>
+    <string name="tasks_show_done">අවසන් කළ කාර්ය පෙන්වන්න</string>
+    <string name="tasks_description_label">විස්තරය</string>
+    <string name="tasks_details_label">තොරතුරු</string>
+    <string name="tasks_severity_label">බැරෑරුම්කම</string>
+    <string name="tasks_severity_standard">සාමාන්‍ය</string>
+    <string name="tasks_severity_important">වැදගත්</string>
+    <string name="tasks_severity_critical">ඉතා වැදගත්</string>
+    <string name="tasks_type_task">කාර්යය</string>
+    <string name="tasks_type_issue">ගැටලුව</string>
+    <string name="tasks_deadline_label">අවසන් දිනය</string>
+    <string name="tasks_cost_label">වියදම</string>
+    <string name="tasks_done_label">අවසන්</string>
+    <string name="tasks_assignee_label">වගකිවයුත්තා</string>
+    <string name="tasks_assignee_choose">වගකිවයුත්තා තෝරන්න</string>
+    <string name="tasks_item_choose">කාර්ය තෝරන්න</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR parhibaa</string>
+    <string name="capture_qr_tips_body">QR aapanank photoru ehi deviceare hin parhaayaae. Bhal phalaaphal paain:\n• Kebal gotie QR ra photo niantu. Photore anek bhinn QR thile, kaunasiti parhaayaae naahin.\n• Chaaripatar haalukaa dhaar sahit sampoornn QR ku photore rakhantu.\n• QR spasht, bhal aalokare, bahut chhot nuhen eban saamnaaru niaayaaithibaa nishchit karantu.\n• Chamak, bhaang o bankaa prushtharu doorei ruhantu.\nKichhi QR parhaayaaipaare naahin: Kharaap baa bahut sajaa yaaithibaa (bar logo, kam kantraasht), Micro QR o aayataakaar QR bhali chhot prakaar, anek yoraa kodre bibhakt QR, eban any prakaarar barcode.</string>
+    <string name="capture_barcode_tips_title">Barcode parhibaa</string>
+    <string name="capture_barcode_tips_body">Barcode aapanank photoru ehi deviceare hin parhaayaae. Bhal phalaaphal paain:\n• Kebal gotie barcoder photo niantu. Photore anek bhinn barcode thile, kaunasiti parhaayaae naahin.\n• Dui mundar haalukaa ansh sahit sampoornn barcodeku photore rakhantu.\n• Cameraku sidhaa eban ete paakhare dharantu ye rekhaagurik photor adhikaansh osaaraku bharideb, eban segurik spasht thibaa nishchit karantu.\n• Chamak o bankaa prushtharu doorei ruhantu.\nKichhi barcode parhaayaaipaare naahin: Kharaap, kataa baa bahut chhot, gotie upare aau gotie sajaa barcode, eban QR bhali 2D kod.</string>
+    <string name="capture_action_save">Save karantu</string>
+    <string name="capture_saved">Record save helaa</string>
+    <string name="capture_save_failed">Record save hoipaarilaa naahin. Puni cheshtaa karantu.</string>
+    <string name="capture_unsaved_title">Diaayaaithibaa tathy baad debe?</string>
+    <string name="capture_unsaved_body">Ehi record apparyyant save hoinaahin. Ebe baahaarigale aapan deithibaa tathy hajiyib.</string>
+    <string name="capture_unsaved_discard">Baad diantu</string>
+    <string name="capture_unsaved_keep">Sampaadanaa jaari</string>
+    <string name="capture_draft_resume_text">%1$s ra gotie save hoinathibaa record aapanank paakhare achhi.</string>
+    <string name="capture_draft_resume_changes_text">%1$s ra save hoinathibaa paribartan aapanank paakhare achhi.</string>
+    <string name="capture_draft_resume">Jaari rakhantu</string>
+    <string name="capture_draft_discard">Ehaaku hataantu</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d ru %1$d photo</item>
+        <item quantity="other">%2$d ru %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ati kamare %d photo yorantu.</item>
+        <item quantity="other">Ati kamare %d photo yorantu.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo niantu</string>
+    <string name="capture_photo_choose">Photo baachhantu</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Aagaku</string>
+    <string name="capture_attachment_later">Pachhaku</string>
+    <string name="capture_attachment_remove">Hataantu</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d ru %1$d audio clip</item>
+        <item quantity="other">%2$d ru %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ati kamare %d audio clip yorantu.</item>
+        <item quantity="other">Ati kamare %d audio clip yorantu.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Prati clip sarbaadhik %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalaantu</string>
+    <string name="capture_audio_stop_playback">Band karantu</string>
+    <string name="capture_audio_record">Record karantu</string>
+    <string name="capture_audio_choose">Audio file baachhantu</string>
+    <string name="capture_audio_recording">Record heuchhi %1$s</string>
+    <string name="capture_audio_stop_recording">Band karantu</string>
+    <string name="capture_media_processing">Prakriyaa chaalichhi…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karibaa paain ehi appku microphone darakaar. Aapan clip record karuthibaa bele hin ehaa record kare, eban clipguriku ehi deviceare hin rakhe.</string>
+    <string name="capture_microphone_continue">Jaari rakhantu</string>
+    <string name="capture_microphone_off">Ehi app paain microphone anumati band achhi, tenu ehaa record karipaarib naahin. Aapan ehaaku app settingsare chaalu karipaaribe, kimbaa taa\' badalare audio file yoripaaribe.</string>
+    <string name="capture_microphone_settings">Settings kholantu</string>
+    <string name="capture_scan_take_picture">Photo niantu</string>
+    <string name="capture_scan_choose_picture">Photo baachhantu</string>
+    <string name="capture_scan_not_found">Photore kaunasi kod mililaa naahin. Paraamarsh dekhi puni cheshtaa karantu.</string>
+    <string name="capture_scan_several">Photore anek kod achhi. Kebal gotie kodr photo niantu.</string>
+    <string name="capture_scan_unreadable">Ehi photo parhaayaaipaarib naahin.</string>
+    <string name="capture_photo_limit">Recordre poorbaru sarbaadhik photo achhi.</string>
+    <string name="capture_photo_unreadable">Ehi photo byabahaar karaayaaipaarib naahin.</string>
+    <string name="capture_audio_limit">Recordre poorbaru sarbaadhik audio clip achhi.</string>
+    <string name="capture_audio_too_long">Ehi audio clip bahut lambaa.</string>
+    <string name="capture_audio_unreadable">Ehi audio file byabahaar karaayaaipaarib naahin.</string>
+    <string name="capture_audio_recording_failed">Recordin aarambh hoipaarilaa naahin. Puni cheshtaa karantu.</string>
+    <string name="capture_audio_playback_failed">Ehi audio clip chalaayaaipaarib naahin.</string>
+</resources>

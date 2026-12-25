@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Nor…</string>
+    <string name="sharing_target_save">Pa wasila ke save krai</string>
+    <string name="sharing_subject">%1$s – da data sadirawal, %2$s</string>
+    <string name="sharing_body">Mal file: %2$s, recordona: %1$d</string>
+    <string name="sharing_large_file">Da file loy dai (%1$s). Der email khidmatona la 20 MB na loy attachment na mani.</string>
+    <string name="sharing_app_missing">Da app pranistai na shu. Bal wattakai.</string>
+    <string name="sharing_file_expired">File nor shta na dai. Bya ye jor krai.</string>
+    <string name="sharing_saved">File save shu</string>
+    <string name="sharing_save_failed">File save na shu. Bya hatsa wakrai.</string>
+    <string name="sharing_history_title">Export aw share shawi fileuna</string>
+    <string name="sharing_history_empty">La hits file nishta</string>
+    <string name="sharing_history_note">Da list na shayi che file rasedalay ka na.</string>
+    <string name="sharing_history_other_app">Bal app</string>
+    <string name="sharing_history_encrypted">Encrypt shaway</string>
+</resources>

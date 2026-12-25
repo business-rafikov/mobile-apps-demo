@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code na trademak we DENSO WAVE INCORPORATED dɔn rɛjista.</string>
+    <string name="about_legal_terms">Rul dɛn fɔ Yuz</string>
+    <string name="about_legal_privacy">Polisi fɔ Prayvesi</string>
+    <string name="about_legal_addendum">Ɔda rul dɛn</string>
+    <string name="about_title">Bɔt di ap</string>
+    <string name="about_contacts">Di pipul dɛn we mek di ap</string>
+    <string name="about_contacts_subject">Kwɛstyɔn bɔt %1$s</string>
+    <string name="about_contacts_hint">Dɛn de sɛn mɛsej wit di ap we yu pik, ɛn na in prayvesi polisi de wok. Nɔ sɛn ɔda pipul dɛn pasɔnal data.</string>
+    <string name="about_open_failed">No ap nɔ de we ebul opin dis.</string>
+    <string name="about_copy">Kɔpi</string>
+    <string name="about_version">Di ap in vashɔn</string>
+    <string name="about_copyright">© %1$s %2$s. Ɔl rayt dɛn rizav.</string>
+    <string name="about_licences">Opin-sɔs laysɛns dɛn</string>
+    <string name="about_diagnostics_send">Sɛn dayagnɔstik</string>
+    <string name="about_diagnostics_clear">Klia dayagnɔstik lɔg</string>
+    <string name="about_diagnostics_preview">Na dis ɛksakli go go.</string>
+    <string name="about_diagnostics_empty">Di lɔg ɛmti.</string>
+</resources>

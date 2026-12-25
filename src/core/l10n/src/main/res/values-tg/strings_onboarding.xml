@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Забонро интихоб кунед</string>
+    <string name="onboarding_continue">Идома додан</string>
+    <string name="onboarding_adult_title">Шумо 18-сола ё калонтаред?</string>
+    <string name="onboarding_adult_body">Ин барнома танҳо барои калонсолон аст. Лутфан тасдиқ кунед, ки шумо 18-сола ё калонтаред.</string>
+    <string name="onboarding_adult_yes">Ҳа, ман 18-сола ё калонтарам</string>
+    <string name="onboarding_adult_no">Не</string>
+    <string name="onboarding_not_adult_title">Танҳо барои калонсолон</string>
+    <string name="onboarding_not_adult_body">Барои истифодаи ин барнома шумо бояд 18-сола ё калонтар бошед.</string>
+    <string name="onboarding_close_app">Пӯшидани барнома</string>
+    <string name="onboarding_terms_title">Шартҳо ва махфият</string>
+    <string name="onboarding_terms_body">Лутфан ҳар як ҳуҷҷати поёнро кушоед ва хонед. Бо пахш кардани Қабул шумо ба Шартҳои истифода розӣ мешавед ва тасдиқ мекунед, ки Сиёсати махфиятро хондаед.</string>
+    <string name="onboarding_terms_updated_title">Шартҳои навшуда</string>
+    <string name="onboarding_terms_updated_body">Ҳуҷҷатҳои ҳуқуқии мо тағйир ёфтанд. Лутфан ҳар як ҳуҷҷати поёнро кушоед ва хонед, сипас барои идомаи истифодаи барнома Қабулро пахш кунед.</string>
+    <string name="onboarding_terms_opened">Кушода шуд</string>
+    <string name="onboarding_terms_not_opened">Ҳанӯз кушода нашудааст</string>
+    <string name="onboarding_terms_open_hint">Барои фаъол кардани Қабул ҳар як ҳуҷҷатро кушоед.</string>
+    <string name="onboarding_terms_accept">Қабул</string>
+    <string name="onboarding_encryption_title">Маълумоти шумо ва рамзгузорӣ</string>
+    <string name="onboarding_encryption_body">Бо нобаёнӣ маълумоти шумо дар ҳамин дастгоҳ бе рамзгузорӣ нигоҳ дошта мешавад. Агар рамзгузорӣ хоҳед, онро пеш аз ворид кардани маълумоти ҳассос фаъол кунед: маълумоте, ки як бор бе рамзгузорӣ нигоҳ дошта шудааст, баъдтар аз хотираи дастгоҳ боэътимод нест карда намешавад.</string>
+    <string name="onboarding_encryption_turn_on">Фаъол кардани рамзгузорӣ</string>
+    <string name="onboarding_encryption_not_now">Ҳоло не</string>
+    <string name="onboarding_region_title">Кишвар ва асъор</string>
+    <string name="onboarding_region_body">Кишвари шумо муайян мекунад, ки рақамҳо, санаҳо ва рақамҳои телефон чӣ гуна нишон дода шаванд. Асъор барои ҳамаи маблағҳо дар барнома истифода мешавад.</string>
+    <string name="onboarding_region_country_label">Кишвар ё минтақа</string>
+    <string name="onboarding_region_currency_choose">Интихоби асъор</string>
+</resources>

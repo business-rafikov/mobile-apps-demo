@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Tseem tsis tau muaj pawg</string>
+    <string name="categories_empty_body">Cov pawg koj ntxiv yuav tshwm ntawm no. Txhua pawg muaj tau cov pawg me.</string>
+    <string name="categories_no_match">Tsis muaj pawg twg phim koj qhov nrhiav.</string>
+    <string name="categories_new_title">Pawg tshiab</string>
+    <string name="categories_name_label">Npe</string>
+    <string name="categories_parent_label">Pawg niam</string>
+    <string name="categories_parent_none">Tsis muaj (theem saum toj)</string>
+    <string name="categories_parent_locked">Pawg no muaj cov pawg me, yog li nws nyob theem saum toj.</string>
+    <string name="categories_unsaved_body">Koj cov kev hloov ntawm pawg no tseem tsis tau khaws. Yog koj tawm tam sim no, lawv yuav ploj.</string>
+    <string name="categories_save_failed">Khaws tsis tau pawg. Sim dua.</string>
+    <string name="categories_missing">Pawg no tsis muaj lawm.</string>
+    <string name="categories_delete_title">Rho pawg no tawm?</string>
+    <string name="categories_delete_body">Nws cov pawg me yuav raug rho tawm thiab. Cov ntaub ntawv tseem nyob; lawv tsuas poob cov pawg no xwb. Qhov no rov qab tsis tau.</string>
+    <string name="categories_delete_subcategories">Pawg me: %1$d</string>
+    <string name="categories_delete_items">Cov ntaub ntawv txuas: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Tsis muaj pawg</string>
+    <string name="categories_item_choose">Xaiv pawg</string>
+</resources>

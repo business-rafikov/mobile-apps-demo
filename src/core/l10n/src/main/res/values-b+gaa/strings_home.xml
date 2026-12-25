@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Nibii</string>
+    <string name="home_section_tasks">Nitsumɔi</string>
+    <string name="home_section_contacts">Mɛi ni ahe</string>
+    <string name="home_section_groups">Kuii</string>
+    <string name="home_section_categories">Shishijee</string>
+    <string name="home_section_locations">Hei</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Nɔ hee</string>
+</resources>

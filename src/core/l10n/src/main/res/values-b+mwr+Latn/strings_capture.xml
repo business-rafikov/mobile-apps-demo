@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR padhno</string>
+    <string name="capture_qr_tips_body">QR in device maathai thaari photu soon padheejai. Chokha nateeja saaroo:\n• Phagat ek QR ri photu kheencho. Je photu mein ghana nyaara-nyaara QR deekhai, to koi neen padheejaila.\n• Pooro QR photu mein raakho, unrai chyaaroon kaani rai ujlai kinaarai samet.\n• Dekh lo kai QR saaf huvai, ujaas pooro huvai, ghano chhoto neen huvai ar saami soon kheenchyo huvai.\n• Chamak, sal ar tedhi satah soon bacho.\nKeen QR neen padheej sakai: tootyoda ya ghana sajaayoda (mota logo, kam contrast), chhoti kismaan jiyaan Micro QR ar laambo QR, ghana judyoda code mein bantyoda QR, ar dooji kisam ra barcode.</string>
+    <string name="capture_barcode_tips_title">barcode padhno</string>
+    <string name="capture_barcode_tips_body">barcode in device maathai thaari photu soon padheejai. Chokha nateeja saaroo:\n• Phagat ek barcode ri photu kheencho. Je photu mein ghana nyaara-nyaara barcode deekhai, to koi neen padheejaila.\n• Pooro barcode photu mein raakho, donoon chhedaan rai ujlai kinaarai samet.\n• Camera seedho pakdo ar itto naido raakho kai lakeeraan photu ri chaudaai ro ghano hisso bhar devai, ar dekh lo kai vai saaf huvai.\n• Chamak ar tedhi satah soon bacho.\nKeen barcode neen padheej sakai: tootyoda, katyoda ya ghana chhota, ek maathai ek raakhyoda barcode, ar 2D code jiyaan QR.</string>
+    <string name="capture_action_save">Sahejo</string>
+    <string name="capture_saved">Record saheejgyo</string>
+    <string name="capture_save_failed">Record neen saheej sakyo. Paachho koshish karo.</string>
+    <string name="capture_unsaved_title">Bhari cheejaan hataavaan?</string>
+    <string name="capture_unsaved_body">O record haal sahejyo koni. Je the abaar jaavo, to thaari bhari cheejaan gam jaasi.</string>
+    <string name="capture_unsaved_discard">Hataavo</string>
+    <string name="capture_unsaved_keep">Badlaav chaalu raakho</string>
+    <string name="capture_draft_resume_text">Thaan kanai %1$s ro ek bina sahejyo record hai.</string>
+    <string name="capture_draft_resume_changes_text">Thaan kanai %1$s ra bina sahejya badlaav hai.</string>
+    <string name="capture_draft_resume">Chaalu raakho</string>
+    <string name="capture_draft_discard">Innai hataavo</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d mein soon %1$d photu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Kam soon kam %d photu jodo.</item>
+    </plurals>
+    <string name="capture_photo_take">Photu kheencho</string>
+    <string name="capture_photo_choose">Photu chuno</string>
+    <string name="capture_photo_description">Photu %1$d</string>
+    <string name="capture_attachment_earlier">Paili</string>
+    <string name="capture_attachment_later">Pachhai</string>
+    <string name="capture_attachment_remove">Hataavo</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d mein soon %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Kam soon kam %d audio clip jodo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip %1$s taanyi</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalaavo</string>
+    <string name="capture_audio_stop_playback">Roko</string>
+    <string name="capture_audio_record">Record karo</string>
+    <string name="capture_audio_choose">Audio file chuno</string>
+    <string name="capture_audio_recording">Recording %1$s</string>
+    <string name="capture_audio_stop_recording">Roko</string>
+    <string name="capture_media_processing">Process ho riyo hai…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karan saaroo in app nai microphone ri poog chaaeejai. O phagat jad record karai jad the clip record karo, ar clip in device maathai raakhai.</string>
+    <string name="capture_microphone_continue">Aagai badho</string>
+    <string name="capture_microphone_off">In app saaroo microphone ri poog band hai, in vaastai o record neen kar sakai. The app setting mein innai chaalu kar sako, ya audio file jod sako.</string>
+    <string name="capture_microphone_settings">Setting kholo</string>
+    <string name="capture_scan_take_picture">Photu kheencho</string>
+    <string name="capture_scan_choose_picture">Photu chuno</string>
+    <string name="capture_scan_not_found">Photu mein koi code neen milyo. Salaah dekho ar paachho koshish karo.</string>
+    <string name="capture_scan_several">Photu mein ghana code hai. Phagat ek code ri photu kheencho.</string>
+    <string name="capture_scan_unreadable">Aa photu neen padheej sakai.</string>
+    <string name="capture_photo_limit">Record mein paili soon sagla soon besi manjoor photu hai.</string>
+    <string name="capture_photo_unreadable">Aa photu kaam mein neen aa sakai.</string>
+    <string name="capture_audio_limit">Record mein paili soon sagla soon besi manjoor audio clip hai.</string>
+    <string name="capture_audio_too_long">Aa audio clip ghani laambi hai.</string>
+    <string name="capture_audio_unreadable">Aa audio file kaam mein neen aa sakai.</string>
+    <string name="capture_audio_recording_failed">Recording chaalu neen ho saki. Paachho koshish karo.</string>
+    <string name="capture_audio_playback_failed">Aa audio clip neen chaal sakai.</string>
+</resources>

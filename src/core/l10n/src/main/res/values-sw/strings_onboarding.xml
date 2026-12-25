@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Chagua lugha yako</string>
+    <string name="onboarding_continue">Endelea</string>
+    <string name="onboarding_adult_title">Una miaka 18 au zaidi?</string>
+    <string name="onboarding_adult_body">Programu hii ni ya watu wazima tu. Tafadhali thibitisha kuwa una umri wa miaka 18 au zaidi.</string>
+    <string name="onboarding_adult_yes">Ndiyo, nina miaka 18 au zaidi</string>
+    <string name="onboarding_adult_no">Hapana</string>
+    <string name="onboarding_not_adult_title">Watu wazima tu</string>
+    <string name="onboarding_not_adult_body">Lazima uwe na miaka 18 au zaidi ili kutumia programu hii.</string>
+    <string name="onboarding_close_app">Funga programu</string>
+    <string name="onboarding_terms_title">Masharti na faragha</string>
+    <string name="onboarding_terms_body">Tafadhali fungua na usome kila hati iliyo hapa chini. Kwa kugusa Kubali, unakubali Masharti ya Matumizi na unathibitisha kuwa umesoma Sera ya Faragha.</string>
+    <string name="onboarding_terms_updated_title">Masharti yaliyosasishwa</string>
+    <string name="onboarding_terms_updated_body">Hati zetu za kisheria zimebadilika. Tafadhali fungua na usome kila hati iliyo hapa chini, kisha uguse Kubali ili kuendelea kutumia programu.</string>
+    <string name="onboarding_terms_opened">Imefunguliwa</string>
+    <string name="onboarding_terms_not_opened">Bado haijafunguliwa</string>
+    <string name="onboarding_terms_open_hint">Fungua kila hati ili kuwezesha Kubali.</string>
+    <string name="onboarding_terms_accept">Kubali</string>
+    <string name="onboarding_encryption_title">Data yako na usimbaji fiche</string>
+    <string name="onboarding_encryption_body">Kwa chaguomsingi, data yako huhifadhiwa bila usimbaji fiche kwenye kifaa hiki. Ukitaka usimbaji fiche, uwashe kabla ya kuingiza data nyeti: data iliyowahi kuhifadhiwa bila usimbaji fiche haiwezi kufutwa kwa uhakika kwenye hifadhi ya kifaa baadaye.</string>
+    <string name="onboarding_encryption_turn_on">Washa usimbaji fiche</string>
+    <string name="onboarding_encryption_not_now">Si sasa</string>
+    <string name="onboarding_region_title">Nchi na sarafu</string>
+    <string name="onboarding_region_body">Nchi yako huamua jinsi nambari, tarehe na nambari za simu zinavyoonyeshwa. Sarafu hutumika kwa kiasi chote cha pesa kwenye programu.</string>
+    <string name="onboarding_region_country_label">Nchi au eneo</string>
+    <string name="onboarding_region_currency_choose">Chagua sarafu</string>
+</resources>

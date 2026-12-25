@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Saray bagay</string>
+    <string name="home_section_tasks">Saray kimey</string>
+    <string name="home_section_contacts">Saray kontak</string>
+    <string name="home_section_groups">Saray grupo</string>
+    <string name="home_section_categories">Saray kategorya</string>
+    <string name="home_section_locations">Saray lokasyon</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Balon bagay</string>
+</resources>

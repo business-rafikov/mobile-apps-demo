@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Pangkabilugan</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">Amanu ning app</string>
+    <string name="settings_system_default">Default ning sistema</string>
+    <string name="settings_region">Pormat ning rehiyun</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Masala</string>
+    <string name="settings_theme_dark">Madalumdum</string>
+    <string name="settings_currency_change">Manatili yang pareung numero deng alagang mibili na, mipakit la mu king bayung kuwalta.</string>
+    <string name="settings_icon_style">Istilu ning icon</string>
+    <string name="settings_icon_multicolored">Dakal a kule</string>
+    <string name="settings_icon_black_white">Matuling ampong maputi</string>
+    <string name="settings_export_format">Default a pormat</string>
+    <string name="settings_export_delimiter">Pamikawani ning CSV</string>
+    <string name="settings_delimiter_region">Agpang king rehiyun</string>
+    <string name="settings_delimiter_comma">Kuma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Amanu ning pamag-export</string>
+    <string name="settings_same_as_app">Kalupa ning app</string>
+    <string name="settings_export_region">Pormat ning rehiyun king pamag-export</string>
+    <string name="settings_export_machine">Para kareng computer (ISO)</string>
+    <string name="settings_export_value_keys">Iyabe la reng code ning alaga</string>
+    <string name="settings_export_recipient">Default a tatanggap ning email</string>
+    <string name="settings_export_subject">Paksa ning email</string>
+    <string name="settings_export_notice">Ipakit ing abiso king privacy bayu mag-export</string>
+    <string name="settings_search_accents">E no bibilangan ning pamanintun deng tuldik</string>
+</resources>

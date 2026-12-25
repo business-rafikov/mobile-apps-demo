@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Ompawil</string>
+    <string name="common_busy">Ompapasyak…</string>
+    <string name="common_busy_still_working">Ompapasyak ni. Nayarin naatagey ni.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kanselaen</string>
+    <string name="common_search_label">Anapen</string>
+    <string name="common_search_nothing_found">Anggapoy naanap</string>
+    <string name="common_action_retry">Pasubokan lamet</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Mangidagdag na balo</string>
+    <string name="common_action_delete">Pukasen</string>
+    <string name="common_action_done">Asumpal la</string>
+    <string name="common_action_export">I-export</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kakanselaen…</string>
+    <string name="common_progress_cancel_title">Patunda natan?</string>
+    <string name="common_progress_cancel_body">Nibantak so agawa la.</string>
+    <string name="common_progress_cancel_confirm">Patunda</string>
+    <string name="common_progress_cancel_keep">Itultuloy</string>
+</resources>

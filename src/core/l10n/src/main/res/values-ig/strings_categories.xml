@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Enweghị ụdị ọ bụla</string>
+    <string name="categories_empty_body">Ụdị ndị ị tinyere ga-apụta ebe a. Ụdị ọ bụla nwere ike inwe obere ụdị.</string>
+    <string name="categories_no_match">Enweghị ụdị dabara na ọchụchọ gị.</string>
+    <string name="categories_new_title">Ụdị ọhụrụ</string>
+    <string name="categories_name_label">Aha</string>
+    <string name="categories_parent_label">Ụdị nne</string>
+    <string name="categories_parent_none">Ọ dịghị (n\'elu)</string>
+    <string name="categories_parent_locked">Ụdị a nwere obere ụdị, ya mere ọ na-anọ n\'elu.</string>
+    <string name="categories_unsaved_body">Edebeghị mgbanwe ị mere n\'ụdị a. Ọ bụrụ na ị pụọ ugbu a, ha ga-efu.</string>
+    <string name="categories_save_failed">Enweghị ike ichekwa ụdị ahụ. Nwaa ọzọ.</string>
+    <string name="categories_missing">Ụdị a adịghị ọzọ.</string>
+    <string name="categories_delete_title">Hichapụ ụdị a?</string>
+    <string name="categories_delete_body">A ga-ehichapụkwa obere ụdị ya. Ndekọ ga-anọgide; ha ga-atụfu naanị ụdị ndị a. Enweghị ike imeghachi nke a.</string>
+    <string name="categories_delete_subcategories">Obere ụdị: %1$d</string>
+    <string name="categories_delete_items">Ndekọ ejikọrọ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Enweghị ụdị</string>
+    <string name="categories_item_choose">Họrọ ụdị</string>
+</resources>

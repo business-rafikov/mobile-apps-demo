@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umum</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Bahasa aplikasi</string>
+    <string name="settings_system_default">Bawaan sistem</string>
+    <string name="settings_region">Format wilayah</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Tarang</string>
+    <string name="settings_theme_dark">Kadap</string>
+    <string name="settings_currency_change">Jumlah nang sudah dimasukakan tatap angkanya, cuma ditampaiakan dalam mata uang hanyar.</string>
+    <string name="settings_icon_style">Gaya ikon</string>
+    <string name="settings_icon_multicolored">Banyak warna</string>
+    <string name="settings_icon_black_white">Hirang wan putih</string>
+    <string name="settings_export_format">Format bawaan</string>
+    <string name="settings_export_delimiter">Pamisah CSV</string>
+    <string name="settings_delimiter_region">Manurut wilayah</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Titik koma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Bahasa ekspor</string>
+    <string name="settings_same_as_app">Sama lawan aplikasi</string>
+    <string name="settings_export_region">Format wilayah ekspor</string>
+    <string name="settings_export_machine">Gasan komputer (ISO)</string>
+    <string name="settings_export_value_keys">Umpatakan kode nilai</string>
+    <string name="settings_export_recipient">Panarima email bawaan</string>
+    <string name="settings_export_subject">Subjek email</string>
+    <string name="settings_export_notice">Tampaiakan pamadahan privasi sabalum ekspor</string>
+    <string name="settings_search_accents">Pancarian kada mahitung aksen</string>
+</resources>

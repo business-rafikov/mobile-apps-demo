@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Barang</string>
+    <string name="home_section_tasks">Tugas</string>
+    <string name="home_section_contacts">Kontak</string>
+    <string name="home_section_groups">Grup</string>
+    <string name="home_section_categories">Kategori</string>
+    <string name="home_section_locations">Lokasi</string>
+    <string name="home_section_settings">Setelan</string>
+    <string name="home_action_new_item">Barang anyar</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Más…</string>
+    <string name="sharing_target_save">Guarda na aparelhu</string>
+    <string name="sharing_subject">%1$s – sportason di dadus, %2$s</string>
+    <string name="sharing_body">Fixeru neksu: %2$s, rejistus: %1$d</string>
+    <string name="sharing_large_file">Es fixeru e grandi (%1$s). Txeu sirvisu di email ta rekuza neksus di más di 20 MB.</string>
+    <string name="sharing_app_missing">Ka foi posível abri es aplikason. Skodje otu.</string>
+    <string name="sharing_file_expired">Fixeru ka sta disponível más. Krial otu bes.</string>
+    <string name="sharing_saved">Fixeru guardadu</string>
+    <string name="sharing_save_failed">Ka foi posível guarda fixeru. Tenta otu bes.</string>
+    <string name="sharing_history_title">Fixerus esportadu y partilhadu</string>
+    <string name="sharing_history_empty">Inda ka ten fixeru</string>
+    <string name="sharing_history_note">Es lista ka ta mostra si fixeru txiga.</string>
+    <string name="sharing_history_other_app">Otu aplikason</string>
+    <string name="sharing_history_encrypted">Kriptografadu</string>
+</resources>

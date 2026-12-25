@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR akriyuh</string>
+    <string name="capture_qr_tips_body">QR a qalat ku sawrak akriyime. Meqe xaqu geytamkeh:\n• Inki QR sawra bey. Sawrat dago QR inkih kalah tanih, inkiinah akriyimettam.\n• QR inkih sawrat culus, kaa yangulle iftoo dariimal.\n• QR baxxa-le, meqe iftoo le, sinni xiqqi maleeh, kaadu foocal bayte kinnim nabbax.\n• Iftoo gacsitta, laffoyta kee gonna tan barittek digir.\nQR tatrek akriyimettam: bayteemik wee sinni rakaakisime (logo naba, qaxxa kalah mali), Micro QR kee QR afar gooraa le xiqqi kastá, QR dago fanteh tanim, kee barcode tatrek.</string>
+    <string name="capture_barcode_tips_title">Barcode akriyuh</string>
+    <string name="capture_barcode_tips_body">Barcode a qalat ku sawrak akriyime. Meqe xaqu geytamkeh:\n• Inki barcode sawra bey. Sawrat dago barcode inkih kalah tanih, inkiinah akriyimettam.\n• Barcode inkih sawrat culus, namma gooral tan iftoo dariima.\n• Camera xiqqisak bey kaadu kaa xiqqis tet mangaatih laynat sawrak ballaxih caddok gibdi ken, kaadu baxxa-le kinnim nabbax.\n• Iftoo gacsitta kee gonna tan barittek digir.\nBarcode tatrek akriyimettam: bayteemik, faxxiteemik wee sinni xiqqi tan, barcode tatrek amol tan, kee QR celta 2D koodu.</string>
+    <string name="capture_action_save">Dirib</string>
+    <string name="capture_saved">Xaafa dirbime</string>
+    <string name="capture_save_failed">Xaafa dirbimeweh. Qaagidih gid.</string>
+    <string name="capture_unsaved_title">Culsitem baxxis?</string>
+    <string name="capture_unsaved_body">Ta xaafa dirbimem mali. Away tewqe, culsitem baytaah.</string>
+    <string name="capture_unsaved_discard">Baxxis</string>
+    <string name="capture_unsaved_keep">Gibdah sugtam</string>
+    <string name="capture_draft_resume_text">%1$s kak dirbimem mali xaafa liyo.</string>
+    <string name="capture_draft_resume_changes_text">%1$s kak dirbimem mali korosiyya liyo.</string>
+    <string name="capture_draft_resume">Sugtam</string>
+    <string name="capture_draft_discard">Baxxis</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Sawra %1$d %2$d addal</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Xiqqi lakal sawra %d osis.</item>
+    </plurals>
+    <string name="capture_photo_take">Sawra bey</string>
+    <string name="capture_photo_choose">Sawrooca dooris</string>
+    <string name="capture_photo_description">Sawra %1$d</string>
+    <string name="capture_attachment_earlier">Foocal</string>
+    <string name="capture_attachment_later">Gubal</string>
+    <string name="capture_attachment_remove">Kal</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Yangayu %1$d %2$d addal</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Xiqqi lakal yangayu %d osis.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Inki yangayuh %1$s fanah</string>
+    <string name="capture_audio_clip">Yangayu %1$d, %2$s</string>
+    <string name="capture_audio_play">Qabbis</string>
+    <string name="capture_audio_stop_playback">Soolis</string>
+    <string name="capture_audio_record">Yangayu dirib</string>
+    <string name="capture_audio_choose">Yangayu fayloota dooris</string>
+    <string name="capture_audio_recording">Dirbitah %1$s</string>
+    <string name="capture_audio_stop_recording">Soolis</string>
+    <string name="capture_media_processing">Taamitah…</string>
+    <string name="capture_microphone_title">Maykrofon</string>
+    <string name="capture_microphone_explanation">Yangayu dirbiyuh, ta app maykrofon faxxa. Yangayu dirbitta waqdi bicta dirbita, kaadu yangayu ta qalat dirbita.</string>
+    <string name="capture_microphone_continue">Sugtam</string>
+    <string name="capture_microphone_off">Maykrofon ta app-uh cufteh tan, toh tetek dirbiyam dudda. App ciggiile addal fakkam dudda, wee yangayu fayloota osis.</string>
+    <string name="capture_microphone_settings">Ciggiile fak</string>
+    <string name="capture_scan_take_picture">Sawra bey</string>
+    <string name="capture_scan_choose_picture">Sawra dooris</string>
+    <string name="capture_scan_not_found">Sawrat koodu mageytimiyo. Kaqaqa abaxxa ubul kaadu qaagidih gid.</string>
+    <string name="capture_scan_several">Sawrat dago koodu tan. Inki koodu sawra bey.</string>
+    <string name="capture_scan_unreadable">Ta sawra akriyimettam.</string>
+    <string name="capture_photo_limit">Xaafa fayyaa sawrooca lih tan.</string>
+    <string name="capture_photo_unreadable">Ta sawrat taamitam duddumetta.</string>
+    <string name="capture_audio_limit">Xaafa fayyaa yangayu lih tan.</string>
+    <string name="capture_audio_too_long">Ta yangayu sinni xer tan.</string>
+    <string name="capture_audio_unreadable">Ta yangayu fayla taamitam duddumetta.</string>
+    <string name="capture_audio_recording_failed">Dirbiyuh qimbisam duddumewa. Qaagidih gid.</string>
+    <string name="capture_audio_playback_failed">Ta yangayu qabbisam duddumetta.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Enkola</string>
+    <string name="export_file_summary">Mu bufunze</string>
+    <string name="export_file_created">Kyakolebwa</string>
+    <string name="export_count">Ebiwandiiko: %1$d</string>
+    <string name="export_format_xlsx">Olupapula lw\'emiwendo (XLSX)</string>
+    <string name="export_format_csv">Emmeeza ennyangu (CSV)</string>
+    <string name="export_format_txt">Ebigambo ebisomeka (TXT)</string>
+    <string name="export_include_photos">Gattako ebifaananyi</string>
+    <string name="export_include_audio">Gattako amaloboozi</string>
+    <string name="export_state_protected">Fayiro zijja kukuumibwa n\'ekigambo ky\'ekyama.</string>
+    <string name="export_state_unprotected">Fayiro tezijja kukuumibwa. Omuntu yenna afuna fayiro asobola okugisoma, n\'abakola ku bubaka oba email.</string>
+    <string name="export_password_label">Ekigambo ky\'ekyama</string>
+    <string name="export_password_show">Laga ekigambo ky\'ekyama</string>
+    <string name="export_password_hide">Kweka ekigambo ky\'ekyama</string>
+    <string name="export_password_generate">Kola ekigambo ky\'ekyama</string>
+    <string name="export_password_too_short">Kozesa waakiri ennukuta %1$d.</string>
+    <string name="export_password_weak">Ekigambo ekinafu</string>
+    <string name="export_password_medium">Ekigambo kya wakati</string>
+    <string name="export_password_strong">Ekigambo eky\'amaanyi</string>
+    <string name="export_password_guidance">Weereza ekigambo ky\'ekyama mu kkubo eddala eritali lya fayiro. Agifuna yeetaaga pulogulaamu eggulawo fayiro za ZIP ezisibiddwa ne AES, nga 7-Zip, WinRAR oba Keka.</string>
+    <string name="export_notice_title">Nga tonnafulumya</string>
+    <string name="export_notice_body">• Fayiro eva mu bukuumi bwa app eno.\n• Ggwe ovunaanyizibwa ku agifuna n\'engeri gy\'ogiweerezaamu.\n• Ebikwata ku muntu ebiweerezebwa mu bubaka oba email biyinza okuba wansi w\'etteeka ery\'okukuuma ebikwata ku bantu.</string>
+    <string name="export_notice_hide">Tolaga nate</string>
+    <string name="export_create">Kola fayiro</string>
+    <string name="export_phase_preparing">Kiteekateeka…</string>
+    <string name="export_phase_records">Kiwandiika ebiwandiiko…</string>
+    <string name="export_phase_attachments">Kyongerako ebifaananyi n\'amaloboozi…</string>
+    <string name="export_phase_finishing">Kimaliriza…</string>
+    <string name="export_failed">Fayiro tesobodde kukolebwa. Ddamu ogezeeko.</string>
+    <string name="export_storage_full">Ekifo tekimala. Ggyamu waakiri %1$s oddemu ogezeeko.</string>
+    <string name="export_ready">Fayiro ewedde.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

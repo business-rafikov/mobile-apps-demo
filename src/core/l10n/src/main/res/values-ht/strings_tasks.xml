@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Poko gen travay</string>
+    <string name="tasks_empty_body">Travay ou ajoute yo ap parèt isit la.</string>
+    <string name="tasks_no_match">Pa gen travay ki koresponn ak filt ou a.</string>
+    <string name="tasks_new_title">Nouvo travay</string>
+    <string name="tasks_show_done">Montre travay ki fini</string>
+    <string name="tasks_description_label">Deskripsyon</string>
+    <string name="tasks_details_label">Detay</string>
+    <string name="tasks_severity_label">Gravite</string>
+    <string name="tasks_severity_standard">Nòmal</string>
+    <string name="tasks_severity_important">Enpòtan</string>
+    <string name="tasks_severity_critical">Kritik</string>
+    <string name="tasks_type_task">Travay</string>
+    <string name="tasks_type_issue">Pwoblèm</string>
+    <string name="tasks_deadline_label">Dat limit</string>
+    <string name="tasks_cost_label">Pri</string>
+    <string name="tasks_done_label">Fini</string>
+    <string name="tasks_assignee_label">Responsab</string>
+    <string name="tasks_assignee_choose">Chwazi responsab</string>
+    <string name="tasks_item_choose">Chwazi travay</string>
+</resources>

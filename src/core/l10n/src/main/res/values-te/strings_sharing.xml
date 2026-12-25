@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ఇమెయిల్</string>
+    <string name="sharing_target_more">మరిన్ని…</string>
+    <string name="sharing_target_save">పరికరంలో సేవ్ చేయండి</string>
+    <string name="sharing_subject">%1$s – డేటా ఎగుమతి, %2$s</string>
+    <string name="sharing_body">జోడించిన ఫైల్: %2$s, రికార్డ్‌లు: %1$d</string>
+    <string name="sharing_large_file">ఈ ఫైల్ పెద్దది (%1$s). చాలా ఇమెయిల్ సేవలు 20 MB కంటే పెద్ద జోడింపులను తిరస్కరిస్తాయి.</string>
+    <string name="sharing_app_missing">ఈ యాప్ తెరవలేకపోయాము. మరొకటి ఎంచుకోండి.</string>
+    <string name="sharing_file_expired">ఫైల్ ఇప్పుడు అందుబాటులో లేదు. మళ్లీ సృష్టించండి.</string>
+    <string name="sharing_saved">ఫైల్ సేవ్ అయింది</string>
+    <string name="sharing_save_failed">ఫైల్‌ను సేవ్ చేయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="sharing_history_title">ఎగుమతి, షేర్ చేసిన ఫైళ్లు</string>
+    <string name="sharing_history_empty">ఇంకా ఫైళ్లు లేవు</string>
+    <string name="sharing_history_note">ఫైల్ చేరిందో లేదో ఈ జాబితా చూపదు.</string>
+    <string name="sharing_history_other_app">మరో యాప్</string>
+    <string name="sharing_history_encrypted">ఎన్‌క్రిప్ట్ చేయబడింది</string>
+</resources>

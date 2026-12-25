@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">戻る</string>
+    <string name="common_busy">処理中…</string>
+    <string name="common_busy_still_working">まだ処理中です。しばらくお待ちください。</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">キャンセル</string>
+    <string name="common_search_label">検索</string>
+    <string name="common_search_nothing_found">見つかりませんでした</string>
+    <string name="common_action_retry">再試行</string>
+    <string name="common_action_home">ホーム</string>
+    <string name="common_action_filter">絞り込み</string>
+    <string name="common_action_add_new">新規追加</string>
+    <string name="common_action_delete">削除</string>
+    <string name="common_action_done">完了</string>
+    <string name="common_action_export">エクスポート</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">キャンセルしています…</string>
+    <string name="common_progress_cancel_title">今すぐ停止しますか？</string>
+    <string name="common_progress_cancel_body">ここまでの処理内容は破棄されます。</string>
+    <string name="common_progress_cancel_confirm">停止</string>
+    <string name="common_progress_cancel_keep">続ける</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aur…</string>
+    <string name="sharing_target_save">Device par save karein</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Attached file: %2$s, records: %1$d</string>
+    <string name="sharing_large_file">Yeh file badi hai (%1$s). Kai email services 20 MB se bade attachment nahin leti hain.</string>
+    <string name="sharing_app_missing">Yeh app nahin khul saka. Koi doosra chunein.</string>
+    <string name="sharing_file_expired">File ab uplabdh nahin hai. Ise phir se banaayein.</string>
+    <string name="sharing_saved">File save ho gayi</string>
+    <string name="sharing_save_failed">File save nahin ho saki. Phir se koshish karein.</string>
+    <string name="sharing_history_title">Export aur share ki files</string>
+    <string name="sharing_history_empty">Abhi koi file nahin</string>
+    <string name="sharing_history_note">Yeh list nahin batati ki file pahunchi ya nahin.</string>
+    <string name="sharing_history_other_app">Doosra app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

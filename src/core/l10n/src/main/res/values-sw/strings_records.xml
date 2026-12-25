@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Bado hakuna rekodi</string>
+    <string name="records_empty_body_add">Rekodi unazoongeza zinaonekana hapa.</string>
+    <string name="records_load_failed">Rekodi hazikuweza kupakiwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Panga: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Zote</string>
+    <string name="records_no_match">Hakuna rekodi inayolingana na utafutaji au vichujio vyako.</string>
+    <string name="records_clear_search_and_filters">Futa utafutaji na vichujio</string>
+    <string name="records_delete_title">Ungependa kufuta rekodi hii?</string>
+    <string name="records_delete_body">Picha zake, klipu za sauti, viungo na mabadiliko ambayo hayajahifadhiwa pia yatafutwa. Hili haliwezi kutenduliwa.</string>
+    <string name="records_delete_photos">Picha: %1$d</string>
+    <string name="records_delete_clips">Klipu za sauti: %1$d</string>
+    <string name="records_delete_many_title">Ungependa kufuta rekodi ulizochagua?</string>
+    <string name="records_delete_many_body">Picha zake, klipu za sauti, viungo na mabadiliko ambayo hayajahifadhiwa pia yatafutwa. Hili haliwezi kutenduliwa.</string>
+    <string name="records_selected_count">Zilizochaguliwa: %1$d</string>
+    <string name="records_select_all">Chagua zote</string>
+    <string name="records_delete_failed">Imeshindwa kufuta. Jaribu tena.</string>
+    <string name="records_missing">Rekodi hii haipo tena.</string>
+    <string name="records_item_none">Hakuna rekodi</string>
+    <string name="records_item_choose">Chagua rekodi</string>
+    <string name="records_filter_more">Vichujio zaidi</string>
+    <string name="records_filter_form_body">Huonyesha rekodi zinazolingana na angalau chaguo moja katika kila kikundi unachotumia. Kategoria inajumuisha kategoria zake ndogo.</string>
+    <string name="records_filter_task_types">Aina za kazi</string>
+    <string name="records_filter_apply">Onyesha rekodi</string>
+</resources>

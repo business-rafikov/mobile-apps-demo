@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">آپݨی زبان چݨو</string>
+    <string name="onboarding_continue">اڳوں ودھو</string>
+    <string name="onboarding_adult_title">کیا تہاݙی عمر 18 سال یا ایں توں ودھ ہے؟</string>
+    <string name="onboarding_adult_body">ایہ ایپ صرف بالغاں کیتے ہے۔ مہربانی کر کے تصدیق کرو جو تہاݙی عمر 18 سال یا ایں توں ودھ ہے۔</string>
+    <string name="onboarding_adult_yes">ہا، میݙی عمر 18 یا ودھ ہے</string>
+    <string name="onboarding_adult_no">نہ</string>
+    <string name="onboarding_not_adult_title">صرف بالغاں کیتے</string>
+    <string name="onboarding_not_adult_body">ایں ایپ کوں ورتݨ کیتے تہاݙی عمر 18 سال یا ایں توں ودھ ہووݨی چاہیدی ہے۔</string>
+    <string name="onboarding_close_app">ایپ بند کرو</string>
+    <string name="onboarding_terms_title">شرطاں تے رازداری</string>
+    <string name="onboarding_terms_body">مہربانی کر کے تلے ہر دستاویز کھولو تے پڑھو۔ منظور دباوݨ نال تساں ورتݨ دیاں شرطاں نال متفق تھیندے ہو تے تصدیق کریندے ہو جو تساں رازداری پالیسی پڑھ گھدی ہے۔</string>
+    <string name="onboarding_terms_updated_title">تبدیل تھیاں شرطاں</string>
+    <string name="onboarding_terms_updated_body">ساݙیاں قانونی دستاویزاں تبدیل تھی ڳیاں ہن۔ مہربانی کر کے تلے ہر دستاویز کھولو تے پڑھو، ول ایپ ورتدے رہݨ کیتے منظور دباؤ۔</string>
+    <string name="onboarding_terms_opened">کھلی ڳئی</string>
+    <string name="onboarding_terms_not_opened">اڄݨ نہیں کھلی</string>
+    <string name="onboarding_terms_open_hint">منظور چالو کرݨ کیتے ہر دستاویز کھولو۔</string>
+    <string name="onboarding_terms_accept">منظور</string>
+    <string name="onboarding_encryption_title">تہاݙا ڈیٹا تے انکرپشن</string>
+    <string name="onboarding_encryption_body">شروع کنوں تہاݙا ڈیٹا ایں ڈیوائس تے بغیر انکرپشن دے محفوظ کیتا ویندا ہے۔ جے تساں انکرپشن چاہندے ہو، تاں حساس ڈیٹا لکھݨ کنوں پہلے ایکوں چالو کرو: جیہڑا ڈیٹا ہک واری بغیر انکرپشن دے محفوظ تھی ڳیا، او بعد وچ ڈیوائس دی سٹوریج کنوں بھروسے نال نہیں مٹایا ونڄ سڳدا۔</string>
+    <string name="onboarding_encryption_turn_on">انکرپشن چالو کرو</string>
+    <string name="onboarding_encryption_not_now">ہݨ نہیں</string>
+    <string name="onboarding_region_title">ملک تے کرنسی</string>
+    <string name="onboarding_region_body">تہاݙا ملک طے کریندے جو عدد، تریخاں تے فون نمبر کیویں ݙکھائے ویسن۔ کرنسی ایپ دیاں ساریاں رقماں کیتے ہے۔</string>
+    <string name="onboarding_region_country_label">ملک یا علاقہ</string>
+    <string name="onboarding_region_currency_choose">کرنسی چݨو</string>
+</resources>

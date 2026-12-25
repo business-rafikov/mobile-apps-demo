@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बैकअप बनाओ</string>
+    <string name="data_backup_content">बैकअप च तुंदे सारे रिकार्ड, फोटो ते ऑडियो क्लिप होंदे न, पर सेटिंग नेईं।</string>
+    <string name="data_operation_running">दूआ कम्म अजें चला करदा ऐ। ओह्दे पूरा होने तगर बलगो।</string>
+    <string name="data_restore">बैकअप थमां बापस लेई आओ</string>
+    <string name="data_restore_choose">बैकअप फाइल चुनो</string>
+    <string name="data_restore_wrong_password">पासवर्ड गलत ऐ</string>
+    <string name="data_restore_not_backup">एह् फाइल खराब ऐ जां इस ऐप दा बैकअप नेईं ऐ।</string>
+    <string name="data_restore_newer">एह् बैकअप ऐप दे नमें वर्जन कन्नै बने दा ऐ। पैह्लें ऐप अपडेट करो।</string>
+    <string name="data_restore_merge">मजूदा डेटा च जोड़ो</string>
+    <string name="data_restore_merge_text">जेकर रिकार्ड दौनें च ऐ, तां आखरी बारी बदलेआ वर्जन रक्खेआ जंदा ऐ।</string>
+    <string name="data_restore_replace">मजूदा डेटा बदलो</string>
+    <string name="data_restore_replace_text">ऐप च हून मजूद सारा डेटा पैह्लें मटाया जंदा ऐ।</string>
+    <string name="data_restore_done">बैकअप बापस आई गेआ।</string>
+    <string name="data_restore_links">फोन दे संपर्क कन्नै हून नेईं जुड़े दे संपर्क: %1$d</string>
+    <string name="data_retention_keep">रिकार्ड रक्खने दा समां</string>
+    <string name="data_retention_forever">हमेशा</string>
+    <string name="data_retention_custom">अपने दिनें दी गिनतरी</string>
+    <string name="data_retention_interval">म्याद मुक्के दे रिकार्ड मटाओ</string>
+    <string name="data_interval_daily">रोज</string>
+    <string name="data_interval_weekly">हर हफ्ते</string>
+    <string name="data_interval_biweekly">हर 2 हफ्ते</string>
+    <string name="data_interval_monthly">हर म्हीनै (30 दिन)</string>
+    <string name="data_retention_tasks">म्याद मुक्के दे कम्म मटाओ</string>
+    <string name="data_retention_count">हून मटाए जाने आह्‌ले रिकार्ड: %1$s</string>
+    <string name="data_retention_count_tasks">हून मटाए जाने आह्‌ले कम्म: %1$s</string>
+    <string name="data_retention_notice">मते सारे देशें च टैक्स ते लेखा कनून कारोबारी रिकार्ड केईं साल रक्खने आस्तै आखदे न। इंदा पालन करने दी जिम्मेदारी तुंदी ऐ।</string>
+    <string name="data_reminder">बैकअप दा चेता</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">किश समें थमां बैकअप नेईं बनेआ। जेकर एह् डिवाइस गुआची जा जां खराब होई जा, तां तुंदा डेटा बी गुआची जाह्‌ग।</string>
+    <string name="data_delete_all">सारा डेटा मटाओ</string>
+    <string name="data_delete_all_text">इस ऐप दा सारा डेटा ते सेटिंग इस डिवाइस थमां मटाई दित्ती जाह्‌ग। तुंदी सेव कीती दियां जां भेजी दियां फाइलां रौह्‌ङन।</string>
+    <string name="data_storage_alert">स्टोरेज लगभग भरोई गेई ऐ: %1$s खाल्ली। इस्सै रफ्तार कन्ने तौले मुक्की सकदी ऐ। थाह्‌र खाल्ली करो, जां बैकअप बनाइयै पराने रिकार्ड मटाओ जां “%2$s” घटाओ।</string>
+    <string name="data_storage_settings">स्टोरेज सेटिंग</string>
+    <string name="data_settings_open">डेटा सेटिंग</string>
+    <string name="data_storage_close">बंद करो</string>
+    <string name="data_damaged">इस ऐप दा डेटा खराब होई गेदा ऐ। किश बी मटाया नेईं गेदा।</string>
+</resources>

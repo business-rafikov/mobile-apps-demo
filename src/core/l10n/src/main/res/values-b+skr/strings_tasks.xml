@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">اڄݨ کوئی کم کائنی</string>
+    <string name="tasks_empty_body">تہاݙے جوڑے ہوئے کم اتھ ݙسسن۔</string>
+    <string name="tasks_no_match">تہاݙے فلٹر نال کوئی کم کائنی ملیا۔</string>
+    <string name="tasks_new_title">نواں کم</string>
+    <string name="tasks_show_done">پورے تھئے کم ݙکھاؤ</string>
+    <string name="tasks_description_label">وضاحت</string>
+    <string name="tasks_details_label">تفصیل</string>
+    <string name="tasks_severity_label">اہمیت</string>
+    <string name="tasks_severity_standard">عام</string>
+    <string name="tasks_severity_important">ضروری</string>
+    <string name="tasks_severity_critical">ٻہوں ضروری</string>
+    <string name="tasks_type_task">کم</string>
+    <string name="tasks_type_issue">مسئلہ</string>
+    <string name="tasks_deadline_label">چھیکڑی ویلا</string>
+    <string name="tasks_cost_label">خرچہ</string>
+    <string name="tasks_done_label">پورا</string>
+    <string name="tasks_assignee_label">ذمہ وار</string>
+    <string name="tasks_assignee_choose">ذمہ وار چݨو</string>
+    <string name="tasks_item_choose">کم چݨو</string>
+</resources>

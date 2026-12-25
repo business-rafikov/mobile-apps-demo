@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Seidauk iha rejistu</string>
+    <string name="records_empty_body_add">Rejistu ne\'ebé ita aumenta sei mosu iha ne\'e.</string>
+    <string name="records_load_failed">La bele karrega rejistu sira.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Orden: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Saida de\'it</string>
+    <string name="records_no_match">La iha rejistu ne\'ebé tuir ita-nia buka ka filtru.</string>
+    <string name="records_clear_search_and_filters">Hamoos buka no filtru</string>
+    <string name="records_delete_title">Hamoos rejistu ida-ne\'e?</string>
+    <string name="records_delete_body">Ninia foto, klipe áudiu, ligasaun no mudansa sira ne\'ebé seidauk rai mós sei hamoos. Ida-ne\'e labele fila fali.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klipe áudiu: %1$d</string>
+    <string name="records_delete_many_title">Hamoos rejistu sira ne\'ebé hili ona?</string>
+    <string name="records_delete_many_body">Sira-nia foto, klipe áudiu, ligasaun no mudansa sira ne\'ebé seidauk rai mós sei hamoos. Ida-ne\'e labele fila fali.</string>
+    <string name="records_selected_count">Hili ona: %1$d</string>
+    <string name="records_select_all">Hili hotu</string>
+    <string name="records_delete_failed">La konsege hamoos. Koko fali.</string>
+    <string name="records_missing">Rejistu ida-ne\'e la iha ona.</string>
+    <string name="records_item_none">La iha rejistu</string>
+    <string name="records_item_choose">Hili rejistu</string>
+    <string name="records_filter_more">Filtru seluk</string>
+    <string name="records_filter_form_body">Hatudu rejistu ne\'ebé tuir pelumenus hili ida iha kada grupu ne\'ebé ita uza. Kategoria inklui nia sub-kategoria sira.</string>
+    <string name="records_filter_task_types">Tipu knaar</string>
+    <string name="records_filter_apply">Hatudu rejistu</string>
+</resources>

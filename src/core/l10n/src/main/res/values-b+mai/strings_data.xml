@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बैकअप बनाउ</string>
+    <string name="data_backup_content">बैकअपमे अहाँक सभ रिकॉर्ड, फोटो आ ऑडियो क्लिप रहैत अछि, मुदा सेटिंग नहि।</string>
+    <string name="data_operation_running">दोसर काज एखनो चलि रहल अछि। ओकर पूरा होएबा धरि रुकू।</string>
+    <string name="data_restore">बैकअपसँ वापस आनू</string>
+    <string name="data_restore_choose">बैकअप फाइल चुनू</string>
+    <string name="data_restore_wrong_password">पासवर्ड गलत अछि</string>
+    <string name="data_restore_not_backup">ई फाइल खराब अछि वा एहि ऐपक बैकअप नहि अछि।</string>
+    <string name="data_restore_newer">ई बैकअप ऐपक नव संस्करणसँ बनल अछि। पहिने ऐप अपडेट करू।</string>
+    <string name="data_restore_merge">मौजूदा डेटामे जोड़ू</string>
+    <string name="data_restore_merge_text">जँ रिकॉर्ड दुनूमे अछि, तँ अंतिम बेर बदलल संस्करण राखल जाइत अछि।</string>
+    <string name="data_restore_replace">मौजूदा डेटा बदलू</string>
+    <string name="data_restore_replace_text">ऐपमे एखन मौजूद सभ डेटा पहिने मेटाओल जाइत अछि।</string>
+    <string name="data_restore_done">बैकअप वापस आबि गेल।</string>
+    <string name="data_restore_links">फोनक संपर्कसँ आब नहि जुड़ल संपर्क: %1$d</string>
+    <string name="data_retention_keep">रिकॉर्ड रखबाक अवधि</string>
+    <string name="data_retention_forever">सदिखन</string>
+    <string name="data_retention_custom">अपन दिनक संख्या</string>
+    <string name="data_retention_interval">अवधि समाप्त रिकॉर्ड मेटाउ</string>
+    <string name="data_interval_daily">प्रतिदिन</string>
+    <string name="data_interval_weekly">प्रति सप्ताह</string>
+    <string name="data_interval_biweekly">प्रति 2 सप्ताह</string>
+    <string name="data_interval_monthly">प्रति मास (30 दिन)</string>
+    <string name="data_retention_tasks">अवधि समाप्त काज मेटाउ</string>
+    <string name="data_retention_count">एखन मेटाओल जाएबला रिकॉर्ड: %1$s</string>
+    <string name="data_retention_count_tasks">एखन मेटाओल जाएबला काज: %1$s</string>
+    <string name="data_retention_notice">बहुत देशमे कर आ लेखा कानून व्यवसायक रिकॉर्ड कतेको वर्ष धरि रखबाक माँग करैत अछि। एकर पालन करब अहाँक जिम्मेदारी अछि।</string>
+    <string name="data_reminder">बैकअपक स्मरण</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">किछु समयसँ बैकअप नहि बनल अछि। जँ ई डिवाइस हेरा जाए वा खराब भऽ जाए, तँ अहाँक डेटा सेहो हेरा जाएत।</string>
+    <string name="data_delete_all">सभ डेटा मेटाउ</string>
+    <string name="data_delete_all_text">एहि ऐपक सभ डेटा आ सेटिंग एहि डिवाइससँ मेटाओल जाएत। अहाँक सेव कएल वा पठाओल फाइल रहत।</string>
+    <string name="data_storage_alert">स्टोरेज लगभग भरि गेल अछि: %1$s खाली। एहि गतिसँ ई जल्दी समाप्त भऽ सकैत अछि। जगह खाली करू, वा बैकअप बनाकऽ पुरान रिकॉर्ड मेटाउ वा “%2$s” घटाउ।</string>
+    <string name="data_storage_settings">स्टोरेज सेटिंग</string>
+    <string name="data_settings_open">डेटा सेटिंग</string>
+    <string name="data_storage_close">बंद करू</string>
+    <string name="data_damaged">एहि ऐपक डेटा खराब भ\' गेल अछि। किछु मेटाओल नहि गेल अछि।</string>
+</resources>

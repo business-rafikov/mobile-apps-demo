@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ຍັງບໍ່ມີສະຖານທີ່</string>
+    <string name="locations_no_match">ບໍ່ມີສະຖານທີ່ທີ່ກົງກັບຕົວກອງຂອງທ່ານ.</string>
+    <string name="locations_new_title">ສະຖານທີ່ໃໝ່</string>
+    <string name="locations_coordinates_label">ພິກັດ</string>
+    <string name="locations_coordinates_get">ເອົາພິກັດ</string>
+    <string name="locations_latitude">ເສັ້ນຂະໜານ</string>
+    <string name="locations_longitude">ເສັ້ນແວງ</string>
+    <string name="locations_accuracy">ຄວາມຖືກຕ້ອງ</string>
+    <string name="locations_accuracy_meters">ຄວາມຖືກຕ້ອງ (m)</string>
+    <string name="locations_measured">ເວລາທີ່ວັດແທກ</string>
+    <string name="locations_coordinates_explanation">ແອັບຈະອ່ານຕຳແໜ່ງຂອງອຸປະກອນນີ້ສູງສຸດ 30 ວິນາທີ ແລະ ເກັບຜົນທີ່ຖືກຕ້ອງທີ່ສຸດໄວ້.</string>
+    <string name="locations_precise">ຊັດເຈນ</string>
+    <string name="locations_approximate">ປະມານ</string>
+    <string name="locations_failed">ບໍ່ສາມາດລະບຸຕຳແໜ່ງໄດ້.</string>
+    <string name="locations_off">ສະຖານທີ່ຖືກປິດຢູ່ໃນອຸປະກອນນີ້.</string>
+    <string name="locations_permission_off">ແອັບບໍ່ສາມາດໃຊ້ສະຖານທີ່ຂອງອຸປະກອນນີ້ໄດ້. ທ່ານສາມາດອະນຸຍາດໄດ້ໃນການຕັ້ງຄ່າ.</string>
+    <string name="locations_item_choose">ເລືອກສະຖານທີ່</string>
+</resources>

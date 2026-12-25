@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ajan ko kam naahe</string>
+    <string name="tasks_empty_body">Jeke kam awhan wadhaaeendaa, se hite nazar eendaa.</string>
+    <string name="tasks_no_match">Awhaan je filter saan ko kam naaho milyo.</string>
+    <string name="tasks_new_title">Nayo kam</string>
+    <string name="tasks_show_done">Poora thiyal kam dekhaaryo</string>
+    <string name="tasks_description_label">Wazaahat</string>
+    <string name="tasks_details_label">Tafseel</string>
+    <string name="tasks_severity_label">Ahmiyat</string>
+    <string name="tasks_severity_standard">Aam</string>
+    <string name="tasks_severity_important">Aham</string>
+    <string name="tasks_severity_critical">Tamaam aham</string>
+    <string name="tasks_type_task">Kam</string>
+    <string name="tasks_type_issue">Maslo</string>
+    <string name="tasks_deadline_label">Aakhri waqt</string>
+    <string name="tasks_cost_label">Kharch</string>
+    <string name="tasks_done_label">Pooro</string>
+    <string name="tasks_assignee_label">Zimmewaar</string>
+    <string name="tasks_assignee_choose">Zimmewaar chundyo</string>
+    <string name="tasks_item_choose">Kam chundyo</string>
+</resources>

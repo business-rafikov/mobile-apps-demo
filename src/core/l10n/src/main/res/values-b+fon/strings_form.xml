@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nǔ elɔ ma nyí telefɔnu sín nɔ́mɛ̌lo ɖagbe ǎ. Ðɔ́ ɖo jlɔ̌, alǒ sɔ́ to tɔn bo ɖe nɔ́mɛ̌lo e hú lɛ é síin.</string>
+    <string name="form_phone_country_choose">Sɔ́ to</string>
+    <string name="form_phone_country_title">Nɔ́mɛ̌lo ɔ sín to</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Ée è zán ɖò sɔ́ mɛ é</string>
+    <string name="form_phone_country_all">To lɛ kpo tɛn lɛ kpo bǐ</string>
+    <string name="form_error_required">Ɖó hudo</string>
+    <string name="form_error_not_a_number">Byɔ́ nɔ́mɛ̌lo ɖé.</string>
+    <string name="form_error_ambiguous_number">Nɔ́mɛ̌lo elɔ jɛ wě ǎ. Zán %1$s nú desimal bo ma zé nǔ e nɔ má afatɔ́n lɛ é dó ǎ.</string>
+    <string name="form_error_format">Fɔ́mu ɔ ma ɖó ǎ.</string>
+    <string name="form_error_below_min">É ɖó ná nyí %1$s ɖò kpɛ́ví mɛ.</string>
+    <string name="form_error_above_max">É ɖó ná hú %1$s ǎ.</string>
+    <string name="form_error_phone_characters">Zán nɔ́mɛ̌lo lɛ, +, tɛn vɔ̌, tlé kpo parantɛzi kpo ɖeɖe.</string>
+    <string name="form_error_email">Byɔ́ email ɖi nyikɔ@example.com.</string>
+    <string name="form_error_no_currency">È ko sɔ́ akwɛ ɖě ǎ. Sɔ́ ɖokpo ɖò Paramɛtri lɛ mɛ.</string>
+    <string name="form_error_scan">È sixu zán code elɔ ǎ. Lɛ́ xa.</string>
+    <string name="form_error_value">È sixu zán nǔ elɔ ǎ. Lɛ́ byɔ́ ɛ.</string>
+    <string name="form_error_messenger_no_phone">Azɔ̌ elɔ ma nɔ ba mɛ gbɔn telefɔnu sín nɔ́mɛ̌lo jí ǎ. Byɔ́ mɛ e nɔ zán é sín nyikɔ.</string>
+    <string name="form_error_messenger_username">Nyikɔ elɔ alǒ ID elɔ ma ɖó nú azɔ̌ elɔ ǎ.</string>
+    <string name="form_error_messenger_link">Kanxixo elɔ ma nyí azɔ̌ elɔ sín profil kanxixo ǎ.</string>
+    <string name="form_error_messenger_workspace">Byɔ́ workspace sín nyikɔ sín adrɛsi tɔn mɛ (nyikɔ.slack.com).</string>
+    <string name="form_error_messenger_name">Byɔ́ aplikasiɔ̃ wɛn tɔn sín nyikɔ (kaka jɛ wěkwín 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Byɔ́ wěkwín %d ɖò kpɛ́ví mɛ.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Ma hú wěkwín %d ǎ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ma hú desimal %d ǎ.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Sɔ́ nǔ %d ɖò kpɛ́ví mɛ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Ma sɔ́ nǔ e hú %d ǎ.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">È ko zé dó ǎ</string>
+    <string name="form_boolean_yes">Ɛɛn</string>
+    <string name="form_boolean_no">Eǒ</string>
+    <string name="form_action_clear">Sú</string>
+    <string name="form_time_title">Sɔ́ gan</string>
+    <string name="form_currency_title">Akwɛ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefɔnu nɔ́mɛ̌lo</string>
+    <string name="form_messenger_kind_username">Nyikɔ</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Aplikasiɔ̃ wɛn tɔn</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Hagbɛ sín ID</string>
+    <string name="form_scan_none">È ko xa nǔ ɖě ǎ</string>
+    <string name="form_scan_read">Xa sín foto mɛ</string>
+    <string name="form_scan_read_again">Lɛ́ xa</string>
+    <string name="form_scan_format">Fɔ́mu: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Gbe</string>
+</resources>

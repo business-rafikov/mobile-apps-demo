@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Uxxurte</string>
+    <string name="export_file_created">Yan-ginni</string>
+    <string name="export_count">Xaafa: %1$d</string>
+    <string name="export_format_xlsx">Loowoh gabatay (XLSX)</string>
+    <string name="export_format_csv">Sahlin gabatay (CSV)</string>
+    <string name="export_format_txt">Kaadu duudan kutbe (TXT)</string>
+    <string name="export_include_photos">Sawra edde haysis</string>
+    <string name="export_include_audio">Yangayu edde haysis</string>
+    <string name="export_state_protected">Faylitte cooxi qangaraalih dacrisimele.</string>
+    <string name="export_state_unprotected">Faylitte madacrisimta. Fayla geya num inkih kaah kaadu dudah, farmoy hinnay email taama luk.</string>
+    <string name="export_password_label">Cooxi qangara</string>
+    <string name="export_password_show">Cooxi qangara uybulluy</string>
+    <string name="export_password_hide">Cooxi qangara qelliso</string>
+    <string name="export_password_generate">Cooxi qangara gin</string>
+    <string name="export_password_too_short">Dago wak %1$d astaaruf edde haysit.</string>
+    <string name="export_password_weak">Gibdi alle cooxi qangara</string>
+    <string name="export_password_medium">Fanteynaati cooxi qangara</string>
+    <string name="export_password_strong">Gibdi cooxi qangara</string>
+    <string name="export_password_guidance">Cooxi qangara fayla rubtek baxsa le gital rub. Gara num AES edde alfeh yan ZIP faylitte fakta programih faxa, 7-Zip, WinRAR hinnay Keka ceelah.</string>
+    <string name="export_notice_title">Iroh beytaamak dumal</string>
+    <string name="export_notice_body">• Fayla ta appih dacayrik iroh yawqe.\n• Iyyi kaa geyam kee mannal kaa rubtam ku aagitah tan.\n• Farmoy hinnay email gital rubsiimeh yan numih oyta oytih dacayrih madqal gacu duddah.</string>
+    <string name="export_notice_hide">Qagitak mayballayay</string>
+    <string name="export_create">Fayla gin</string>
+    <string name="export_phase_preparing">Massoowah…</string>
+    <string name="export_phase_records">Xaafa yaktubeh…</string>
+    <string name="export_phase_attachments">Sawra kee yangayu osissah…</string>
+    <string name="export_phase_finishing">Gaba kala…</string>
+    <string name="export_failed">Fayla ginam duude waytem. Qagitak gab cul.</string>
+    <string name="export_storage_full">Arac maduda. Dago wak %1$s foyyeis kay qagitak gab cul.</string>
+    <string name="export_ready">Fayla massoowteh.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

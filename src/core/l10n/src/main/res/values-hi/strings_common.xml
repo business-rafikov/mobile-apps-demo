@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">वापस</string>
+    <string name="common_busy">काम चल रहा है…</string>
+    <string name="common_busy_still_working">अभी भी काम चल रहा है। इसमें थोड़ा समय लग सकता है।</string>
+    <string name="common_action_ok">ठीक है</string>
+    <string name="common_action_cancel">रद्द करें</string>
+    <string name="common_search_label">खोजें</string>
+    <string name="common_search_nothing_found">कुछ नहीं मिला</string>
+    <string name="common_action_retry">फिर से कोशिश करें</string>
+    <string name="common_action_home">होम</string>
+    <string name="common_action_filter">फ़िल्टर</string>
+    <string name="common_action_add_new">नया जोड़ें</string>
+    <string name="common_action_delete">हटाएँ</string>
+    <string name="common_action_done">हो गया</string>
+    <string name="common_action_export">निर्यात</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">रद्द हो रहा है…</string>
+    <string name="common_progress_cancel_title">अभी रोकें?</string>
+    <string name="common_progress_cancel_body">अब तक किया गया काम हटा दिया जाएगा।</string>
+    <string name="common_progress_cancel_confirm">रोकें</string>
+    <string name="common_progress_cancel_keep">जारी रखें</string>
+</resources>

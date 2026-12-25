@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formaat</string>
+    <string name="export_file_summary">Opsomming</string>
+    <string name="export_file_created">Geskep</string>
+    <string name="export_count">Rekords: %1$d</string>
+    <string name="export_format_xlsx">Sigblad (XLSX)</string>
+    <string name="export_format_csv">Eenvoudige tabel (CSV)</string>
+    <string name="export_format_txt">Leesbare teks (TXT)</string>
+    <string name="export_include_photos">Sluit foto\'s in</string>
+    <string name="export_include_audio">Sluit klankgrepe in</string>
+    <string name="export_state_protected">Lêers word met \'n wagwoord beskerm.</string>
+    <string name="export_state_unprotected">Lêers word nie beskerm nie. Enigiemand wat die lêer kry, kan dit lees, ook die boodskap- of e-posdiens.</string>
+    <string name="export_password_label">Wagwoord</string>
+    <string name="export_password_show">Wys wagwoord</string>
+    <string name="export_password_hide">Versteek wagwoord</string>
+    <string name="export_password_generate">Skep wagwoord</string>
+    <string name="export_password_too_short">Gebruik ten minste %1$d karakters.</string>
+    <string name="export_password_weak">Swak wagwoord</string>
+    <string name="export_password_medium">Medium wagwoord</string>
+    <string name="export_password_strong">Sterk wagwoord</string>
+    <string name="export_password_guidance">Stuur die wagwoord deur \'n ander kanaal as die lêer. Die ontvanger het \'n program nodig wat AES-geënkripteerde ZIP-lêers oopmaak, soos 7-Zip, WinRAR of Keka.</string>
+    <string name="export_notice_title">Voor u uitvoer</string>
+    <string name="export_notice_body">• Die lêer verlaat die beskerming van hierdie app.\n• U is verantwoordelik vir wie dit ontvang en hoe u dit stuur.\n• Persoonlike data wat per boodskapapp of e-pos gestuur word, kan onder databeskermingswette val.</string>
+    <string name="export_notice_hide">Moenie weer wys nie</string>
+    <string name="export_create">Skep lêer</string>
+    <string name="export_phase_preparing">Berei voor…</string>
+    <string name="export_phase_records">Skryf rekords…</string>
+    <string name="export_phase_attachments">Voeg foto\'s en klankgrepe by…</string>
+    <string name="export_phase_finishing">Voltooi…</string>
+    <string name="export_failed">Die lêer kon nie geskep word nie. Probeer weer.</string>
+    <string name="export_storage_full">Nie genoeg spasie nie. Maak ten minste %1$s vry en probeer weer.</string>
+    <string name="export_ready">Die lêer is gereed.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

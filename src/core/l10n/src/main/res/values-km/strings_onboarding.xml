@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ជ្រើសភាសារបស់អ្នក</string>
+    <string name="onboarding_continue">បន្ត</string>
+    <string name="onboarding_adult_title">តើអ្នកមានអាយុ 18 ឆ្នាំឡើងទេ?</string>
+    <string name="onboarding_adult_body">កម្មវិធីនេះសម្រាប់មនុស្សពេញវ័យតែប៉ុណ្ណោះ។ សូមបញ្ជាក់ថាអ្នកមានអាយុ 18 ឆ្នាំ ឬច្រើនជាងនេះ។</string>
+    <string name="onboarding_adult_yes">បាទ/ចាស ខ្ញុំអាយុ 18 ឆ្នាំឡើង</string>
+    <string name="onboarding_adult_no">ទេ</string>
+    <string name="onboarding_not_adult_title">សម្រាប់មនុស្សពេញវ័យប៉ុណ្ណោះ</string>
+    <string name="onboarding_not_adult_body">អ្នកត្រូវតែមានអាយុ 18 ឆ្នាំ ឬច្រើនជាងនេះ ដើម្បីប្រើកម្មវិធីនេះ។</string>
+    <string name="onboarding_close_app">បិទកម្មវិធី</string>
+    <string name="onboarding_terms_title">លក្ខខណ្ឌ និងឯកជនភាព</string>
+    <string name="onboarding_terms_body">សូមបើក និងអានឯកសារនីមួយៗខាងក្រោម។ ដោយចុចទទួលយក អ្នកយល់ព្រមនឹងលក្ខខណ្ឌប្រើប្រាស់ ហើយបញ្ជាក់ថាអ្នកបានអានគោលការណ៍ឯកជនភាពហើយ។</string>
+    <string name="onboarding_terms_updated_title">លក្ខខណ្ឌបានធ្វើបច្ចុប្បន្នភាព</string>
+    <string name="onboarding_terms_updated_body">ឯកសារច្បាប់របស់យើងបានផ្លាស់ប្តូរ។ សូមបើក និងអានឯកសារនីមួយៗខាងក្រោម រួចចុចទទួលយក ដើម្បីបន្តប្រើកម្មវិធី។</string>
+    <string name="onboarding_terms_opened">បានបើក</string>
+    <string name="onboarding_terms_not_opened">មិនទាន់បើក</string>
+    <string name="onboarding_terms_open_hint">បើកឯកសារនីមួយៗ ដើម្បីបើកប៊ូតុងទទួលយក។</string>
+    <string name="onboarding_terms_accept">ទទួលយក</string>
+    <string name="onboarding_encryption_title">ទិន្នន័យរបស់អ្នក និងការអ៊ិនគ្រីប</string>
+    <string name="onboarding_encryption_body">តាមលំនាំដើម ទិន្នន័យរបស់អ្នកត្រូវបានរក្សាទុកដោយមិនអ៊ិនគ្រីបនៅលើឧបករណ៍នេះ។ ប្រសិនបើអ្នកចង់អ៊ិនគ្រីប សូមបើកវាមុនពេលបញ្ចូលទិន្នន័យរសើប៖ ទិន្នន័យដែលធ្លាប់រក្សាទុកដោយមិនអ៊ិនគ្រីប មិនអាចលុបចេញពីទំហំផ្ទុកឧបករណ៍បានយ៉ាងប្រាកដនៅពេលក្រោយទេ។</string>
+    <string name="onboarding_encryption_turn_on">បើកការអ៊ិនគ្រីប</string>
+    <string name="onboarding_encryption_not_now">ពេលក្រោយ</string>
+    <string name="onboarding_region_title">ប្រទេស និងរូបិយប័ណ្ណ</string>
+    <string name="onboarding_region_body">ប្រទេសរបស់អ្នកកំណត់របៀបបង្ហាញលេខ កាលបរិច្ឆេទ និងលេខទូរសព្ទ។ រូបិយប័ណ្ណប្រើសម្រាប់ចំនួនទឹកប្រាក់ទាំងអស់ក្នុងកម្មវិធី។</string>
+    <string name="onboarding_region_country_label">ប្រទេស ឬតំបន់</string>
+    <string name="onboarding_region_currency_choose">ជ្រើសរូបិយប័ណ្ណ</string>
+</resources>

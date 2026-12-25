@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Peugöt cadangan</string>
+    <string name="data_backup_content">Cadangan na asoe mandum catatan, foto ngon klip audio droeneuh, tapi hana pengaturan.</string>
+    <string name="data_operation_running">Buet laén mantong jijak. Preh sampoe seuleusoe.</string>
+    <string name="data_restore">Peuwoe nibak cadangan</string>
+    <string name="data_restore_choose">Pilèh file cadangan</string>
+    <string name="data_restore_wrong_password">Kata sandi salah</string>
+    <string name="data_restore_not_backup">File nyoe ka reuloh atawa kon cadangan aplikasi nyoe.</string>
+    <string name="data_restore_newer">Cadangan nyoe geupeugöt ngon versi aplikasi nyang leubèh barô. Peubarô aplikasi dilèe.</string>
+    <string name="data_restore_merge">Tamah bak data nyang na</string>
+    <string name="data_restore_merge_text">Meunyoe catatan na bak bandua, versi nyang keuneulheueh geuubah nyang geukeubah.</string>
+    <string name="data_restore_replace">Gantoe data nyang na</string>
+    <string name="data_restore_replace_text">Mandum data nyang jinoe na lam aplikasi geusampôh dilèe.</string>
+    <string name="data_restore_done">Cadangan ka geupeuwoe.</string>
+    <string name="data_restore_links">Kontak nyang hana lé meusambông ngon kontak telpon: %1$d</string>
+    <string name="data_retention_keep">Keubah catatan silawét</string>
+    <string name="data_retention_forever">Sabé</string>
+    <string name="data_retention_custom">Jumeulah uroe droe</string>
+    <string name="data_retention_interval">Sampôh catatan nyang ka abéh watèe</string>
+    <string name="data_interval_daily">Tiep uroe</string>
+    <string name="data_interval_weekly">Tiep minggu</string>
+    <string name="data_interval_biweekly">Tiep 2 minggu</string>
+    <string name="data_interval_monthly">Tiep buleuen (30 uroe)</string>
+    <string name="data_retention_tasks">Sampôh tugaih nyang ka abéh watèe</string>
+    <string name="data_retention_count">Catatan nyang geusampôh jinoe: %1$s</string>
+    <string name="data_retention_count_tasks">Tugaih nyang geusampôh jinoe: %1$s</string>
+    <string name="data_retention_notice">Bak le nanggroe, hukôm pajak ngon akuntansi geuyue keubah catatan usaha padub-padub thôn. Droeneuh nyang tanggong jaweueb keu nyan.</string>
+    <string name="data_reminder">Peuingat cadangan</string>
+    <string name="data_reminder_off">Maté</string>
+    <string name="data_reminder_text">Ka trép hana geupeugöt cadangan. Meunyo alat nyoe gadoh atawa reulöh, data droeneuh gadoh cit.</string>
+    <string name="data_delete_all">Sampôh mandum data</string>
+    <string name="data_delete_all_text">Mandum data ngon pengaturan aplikasi nyoe geusampôh dari alat nyoe. File nyang ka neukeubah atawa neukirém teutap na.</string>
+    <string name="data_storage_alert">Teumpat keubah ka rap peunoh: %1$s soh. Meunyo lagèe nyoe laju, jeuet abéh bacut treuk. Peusoh teumpat, atawa peugöt cadangan dan sampôh catatan awai atawa peupaneuk “%2$s”.</string>
+    <string name="data_storage_settings">Pengaturan teumpat keubah</string>
+    <string name="data_settings_open">Pengaturan data</string>
+    <string name="data_storage_close">Tôp</string>
+    <string name="data_damaged">Data aplikasi nyoe ka reulôh. Hana sapue yang geusampôh.</string>
+</resources>

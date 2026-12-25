@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Nta mice irahari</string>
+    <string name="categories_empty_body">Imice wongeyeko izoboneka ng\'aha. Umuce wose urashobora kugira imice mitoyi.</string>
+    <string name="categories_no_match">Nta muce uhuye n\'ivyo urondera.</string>
+    <string name="categories_new_title">Umuce mushasha</string>
+    <string name="categories_name_label">Izina</string>
+    <string name="categories_parent_label">Umuce mukuru</string>
+    <string name="categories_parent_none">Nta na kimwe (hejuru)</string>
+    <string name="categories_parent_locked">Uyu muce ufise imice mitoyi, ni co gituma ugumye hejuru.</string>
+    <string name="categories_unsaved_body">Amahinduka wakoze kuri uyu muce ntarabikwa. Nuvako ubu, azotakara.</string>
+    <string name="categories_save_failed">Umuce ntiwashoboye kubikwa. Subira ugerageze.</string>
+    <string name="categories_missing">Uyu muce ntukiriho.</string>
+    <string name="categories_delete_title">Gufuta uyu muce?</string>
+    <string name="categories_delete_body">Imice yawo mitoyi na yo izofutwa. Inyandiko zizoguma; zizotakaza gusa iyi mice. Ivyo ntibishobora gusubizwa inyuma.</string>
+    <string name="categories_delete_subcategories">Imice mitoyi: %1$d</string>
+    <string name="categories_delete_items">Inyandiko zifatanye: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Nta mice</string>
+    <string name="categories_item_choose">Hitamwo imice</string>
+</resources>

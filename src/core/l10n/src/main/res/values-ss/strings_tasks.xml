@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Kute imisebenti okwanyalo</string>
+    <string name="tasks_empty_body">Imisebenti loyengetako itawuvela lapha.</string>
+    <string name="tasks_no_match">Kute umsebenti lohambelana nesihlungi sakho.</string>
+    <string name="tasks_new_title">Umsebenti lomusha</string>
+    <string name="tasks_show_done">Khombisa imisebenti lephelile</string>
+    <string name="tasks_description_label">Inchazelo</string>
+    <string name="tasks_details_label">Imininingwane</string>
+    <string name="tasks_severity_label">Kubaluleka</string>
+    <string name="tasks_severity_standard">Lojwayelekile</string>
+    <string name="tasks_severity_important">Lobalulekile</string>
+    <string name="tasks_severity_critical">Lobaluleke kakhulu</string>
+    <string name="tasks_type_task">Umsebenti</string>
+    <string name="tasks_type_issue">Inkinga</string>
+    <string name="tasks_deadline_label">Sikhatsi sekugcina</string>
+    <string name="tasks_cost_label">Tindleko</string>
+    <string name="tasks_done_label">Uphelile</string>
+    <string name="tasks_assignee_label">Lowentako</string>
+    <string name="tasks_assignee_choose">Khetsa lowentako</string>
+    <string name="tasks_item_choose">Khetsa imisebenti</string>
+</resources>

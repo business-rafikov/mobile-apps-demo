@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Ti kue</string>
+    <string name="settings_section_data">Asango</string>
+    <string name="settings_language">Yanga ti app</string>
+    <string name="settings_system_default">Tongana ti sisteme</string>
+    <string name="settings_region">Lege ti kodoro</string>
+    <string name="settings_theme">Lege</string>
+    <string name="settings_theme_light">Lumiere</string>
+    <string name="settings_theme_dark">Bingo</string>
+    <string name="settings_currency_change">Nginza so a sû ni awe angbâ na oko nzoroko ni, a yeke fa ni gi na fini nginza.</string>
+    <string name="settings_icon_style">Lege ti afoto</string>
+    <string name="settings_icon_multicolored">Akulere mingi</string>
+    <string name="settings_icon_black_white">Vuko na vuru</string>
+    <string name="settings_export_format">Lege ti kozo</string>
+    <string name="settings_export_delimiter">Ye ti kangbi CSV</string>
+    <string name="settings_delimiter_region">Tongana ti kodoro</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Yanga ti sigi na ni</string>
+    <string name="settings_same_as_app">Oko na app</string>
+    <string name="settings_export_region">Lege ti kodoro ti sigi na ni</string>
+    <string name="settings_export_machine">Teti aordinatere (ISO)</string>
+    <string name="settings_export_value_keys">Zia akode ti ngere</string>
+    <string name="settings_export_recipient">Wawarango email ti kozo</string>
+    <string name="settings_export_subject">Li ti tene ti email</string>
+    <string name="settings_export_notice">Fa hunda ti ye ti hondengo kozo na sigingo</string>
+    <string name="settings_search_accents">Gingo ye abâ afä ti gô pëpe</string>
+</resources>

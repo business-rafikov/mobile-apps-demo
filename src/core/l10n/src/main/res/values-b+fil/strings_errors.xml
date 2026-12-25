@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Puno na ang storage ng device. Magbakante ng espasyo at subukan ulit.</string>
+    <string name="errors_save_failed">Hindi na-save. Subukan ulit.</string>
+    <string name="errors_settings_unreadable">Hindi mabasa ang mga setting. Subukan ulit.</string>
+    <string name="errors_settings_reset">Nasira ang mga setting at na-reset na. Suriin ang mga ito.</string>
+</resources>

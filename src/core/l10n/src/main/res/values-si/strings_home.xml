@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">අයිතම</string>
+    <string name="home_section_tasks">කාර්ය</string>
+    <string name="home_section_contacts">සම්බන්ධතා</string>
+    <string name="home_section_groups">කණ්ඩායම්</string>
+    <string name="home_section_categories">ප්‍රවර්ග</string>
+    <string name="home_section_locations">ස්ථාන</string>
+    <string name="home_section_settings">සැකසීම්</string>
+    <string name="home_action_new_item">නව අයිතමය</string>
+</resources>

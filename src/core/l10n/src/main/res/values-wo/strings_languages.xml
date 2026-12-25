@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Wolof</string>
+    <string name="languages_group_africa_european">Afrig – làkki Tugal</string>
+    <string name="languages_group_europe">Tugal</string>
+    <string name="languages_group_africa_indigenous">Afrig – làkki réew mi</string>
+    <string name="languages_group_central_asia">Digg Asi</string>
+    <string name="languages_group_east_asia">Penku Asi</string>
+    <string name="languages_group_south_asia">End, Pakistaan ak réew yi ko wër</string>
+    <string name="languages_group_latin_america">Amerig Latin</string>
+    <string name="languages_group_middle_east">Digg Penku</string>
+    <string name="languages_group_southeast_asia">Penku-Bëj-saalumu Asi</string>
+    <string name="languages_country_section">Làkki %1$s</string>
+    <string name="languages_country_section_unknown">Làkk yi ñu digle</string>
+</resources>

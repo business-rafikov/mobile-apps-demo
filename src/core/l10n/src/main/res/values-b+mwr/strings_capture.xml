@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR पढ़णो</string>
+    <string name="capture_qr_tips_body">QR इण डिवाइस माथै थांरी फोटू सूं पढ़ीजै। चोखा नतीजा सारू:\n• फगत एक QR री फोटू खींचो। जे फोटू में घणा न्यारा-न्यारा QR दीखै, तो कोई नीं पढ़ीजैला।\n• पूरो QR फोटू में राखो, उणरै च्यारूं कानी रै उजळै किनारै समेत।\n• देख लो कै QR साफ हुवै, उजास पूरो हुवै, घणो छोटो नीं हुवै अर सामी सूं खींच्यो हुवै।\n• चमक, सळ अर टेढ़ी सतह सूं बचो।\nकीं QR नीं पढ़ीज सकै: टूट्योड़ा या घणा सजायोड़ा (मोटा लोगो, कम कंट्रास्ट), छोटी किसमां जियां Micro QR अर लांबो QR, घणा जुड़्योड़ा code में बंट्योड़ा QR, अर दूजी किसम रा barcode।</string>
+    <string name="capture_barcode_tips_title">barcode पढ़णो</string>
+    <string name="capture_barcode_tips_body">barcode इण डिवाइस माथै थांरी फोटू सूं पढ़ीजै। चोखा नतीजा सारू:\n• फगत एक barcode री फोटू खींचो। जे फोटू में घणा न्यारा-न्यारा barcode दीखै, तो कोई नीं पढ़ीजैला।\n• पूरो barcode फोटू में राखो, दोनूं छेड़ां रै उजळै किनारै समेत।\n• कैमरो सीधो पकड़ो अर इत्तो नैड़ो राखो कै लकीरां फोटू री चौड़ाई रो घणो हिस्सो भर देवै, अर देख लो कै वै साफ हुवै।\n• चमक अर टेढ़ी सतह सूं बचो।\nकीं barcode नीं पढ़ीज सकै: टूट्योड़ा, कट्योड़ा या घणा छोटा, एक माथै एक राख्योड़ा barcode, अर 2D code जियां QR।</string>
+    <string name="capture_action_save">सहेजो</string>
+    <string name="capture_saved">रिकॉर्ड सहेजीज ग्यो</string>
+    <string name="capture_save_failed">रिकॉर्ड नीं सहेजीज सक्यो। पाछो कोसिस करो।</string>
+    <string name="capture_unsaved_title">भरी चीजां हटावां?</string>
+    <string name="capture_unsaved_body">ओ रिकॉर्ड हाल सहेज्यो कोनी। जे थे अबार जावो, तो थांरी भरी चीजां गम जासी।</string>
+    <string name="capture_unsaved_discard">हटावो</string>
+    <string name="capture_unsaved_keep">बदळाव चालू राखो</string>
+    <string name="capture_draft_resume_text">थां कनै %1$s रो एक बिना सहेज्यो रिकॉर्ड है।</string>
+    <string name="capture_draft_resume_changes_text">थां कनै %1$s रा बिना सहेज्या बदळाव है।</string>
+    <string name="capture_draft_resume">चालू राखो</string>
+    <string name="capture_draft_discard">इणनै हटावो</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d में सूं %1$d फोटू</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">कम सूं कम %d फोटू जोड़ो।</item>
+    </plurals>
+    <string name="capture_photo_take">फोटू खींचो</string>
+    <string name="capture_photo_choose">फोटू चुणो</string>
+    <string name="capture_photo_description">फोटू %1$d</string>
+    <string name="capture_attachment_earlier">पैली</string>
+    <string name="capture_attachment_later">पछै</string>
+    <string name="capture_attachment_remove">हटावो</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d में सूं %1$d ऑडियो क्लिप</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">कम सूं कम %d ऑडियो क्लिप जोड़ो।</item>
+    </plurals>
+    <string name="capture_audio_max_duration">हर क्लिप %1$s तांई</string>
+    <string name="capture_audio_clip">क्लिप %1$d, %2$s</string>
+    <string name="capture_audio_play">चलावो</string>
+    <string name="capture_audio_stop_playback">रोको</string>
+    <string name="capture_audio_record">रिकॉर्ड करो</string>
+    <string name="capture_audio_choose">ऑडियो फाइल चुणो</string>
+    <string name="capture_audio_recording">रिकॉर्डिंग %1$s</string>
+    <string name="capture_audio_stop_recording">रोको</string>
+    <string name="capture_media_processing">प्रोसेस हो रियो है…</string>
+    <string name="capture_microphone_title">माइक्रोफोन</string>
+    <string name="capture_microphone_explanation">ऑडियो क्लिप रिकॉर्ड करण सारू इण ऐप नै माइक्रोफोन री पूग चाईजै। ओ फगत जद रिकॉर्ड करै जद थे क्लिप रिकॉर्ड करो, अर क्लिप इण डिवाइस माथै राखै।</string>
+    <string name="capture_microphone_continue">आगै बधो</string>
+    <string name="capture_microphone_off">इण ऐप सारू माइक्रोफोन री पूग बंद है, इण वास्तै ओ रिकॉर्ड नीं कर सकै। थे ऐप सेटिंग में इणनै चालू कर सको, या ऑडियो फाइल जोड़ सको।</string>
+    <string name="capture_microphone_settings">सेटिंग खोलो</string>
+    <string name="capture_scan_take_picture">फोटू खींचो</string>
+    <string name="capture_scan_choose_picture">फोटू चुणो</string>
+    <string name="capture_scan_not_found">फोटू में कोई code नीं मिल्यो। सलाह देखो अर पाछो कोसिस करो।</string>
+    <string name="capture_scan_several">फोटू में घणा code है। फगत एक code री फोटू खींचो।</string>
+    <string name="capture_scan_unreadable">आ फोटू नीं पढ़ीज सकै।</string>
+    <string name="capture_photo_limit">रिकॉर्ड में पैली सूं सगळा सूं बेसी मंजूर फोटू है।</string>
+    <string name="capture_photo_unreadable">आ फोटू काम में नीं आ सकै।</string>
+    <string name="capture_audio_limit">रिकॉर्ड में पैली सूं सगळा सूं बेसी मंजूर ऑडियो क्लिप है।</string>
+    <string name="capture_audio_too_long">आ ऑडियो क्लिप घणी लांबी है।</string>
+    <string name="capture_audio_unreadable">आ ऑडियो फाइल काम में नीं आ सकै।</string>
+    <string name="capture_audio_recording_failed">रिकॉर्डिंग चालू नीं हो सकी। पाछो कोसिस करो।</string>
+    <string name="capture_audio_playback_failed">आ ऑडियो क्लिप नीं चाल सकै।</string>
+</resources>

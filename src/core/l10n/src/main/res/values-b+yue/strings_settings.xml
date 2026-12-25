@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">一般</string>
+    <string name="settings_section_data">資料</string>
+    <string name="settings_language">App 語言</string>
+    <string name="settings_system_default">跟系統預設</string>
+    <string name="settings_region">地區格式</string>
+    <string name="settings_theme">主題</string>
+    <string name="settings_theme_light">淺色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_currency_change">已經輸入嘅金額數字唔會變，只係用新貨幣顯示。</string>
+    <string name="settings_icon_style">圖示風格</string>
+    <string name="settings_icon_multicolored">彩色</string>
+    <string name="settings_icon_black_white">黑白</string>
+    <string name="settings_export_format">預設格式</string>
+    <string name="settings_export_delimiter">CSV 分隔符號</string>
+    <string name="settings_delimiter_region">跟地區</string>
+    <string name="settings_delimiter_comma">逗號 (,)</string>
+    <string name="settings_delimiter_semicolon">分號 (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">匯出語言</string>
+    <string name="settings_same_as_app">同 App 一樣</string>
+    <string name="settings_export_region">匯出地區格式</string>
+    <string name="settings_export_machine">俾電腦用 (ISO)</string>
+    <string name="settings_export_value_keys">包括數值代碼</string>
+    <string name="settings_export_recipient">預設電郵收件人</string>
+    <string name="settings_export_subject">電郵主旨</string>
+    <string name="settings_export_notice">匯出前顯示私隱通知</string>
+    <string name="settings_search_accents">搜尋時忽略重音符號</string>
+</resources>

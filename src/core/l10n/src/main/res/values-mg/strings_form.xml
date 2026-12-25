@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Tsy laharan-telefaona mety. Ahitsio, na safidio ny fireneny ary esory ny isa tafahoatra.</string>
+    <string name="form_phone_country_choose">Hisafidy firenena</string>
+    <string name="form_phone_country_title">Firenen\'ny laharana</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Nampiasaina vao haingana</string>
+    <string name="form_phone_country_all">Firenena sy faritra rehetra</string>
+    <string name="form_error_required">Ilaina</string>
+    <string name="form_error_not_a_number">Ampidiro isa.</string>
+    <string name="form_error_ambiguous_number">Tsy mazava ity isa ity. Ampiasao %1$s ho an\'ny desimaly ary aza ampiasaina ny mpanasaraka arivo.</string>
+    <string name="form_error_format">Tsy mety ny endrika.</string>
+    <string name="form_error_below_min">Tsy maintsy %1$s farafahakeliny.</string>
+    <string name="form_error_above_max">Tsy maintsy %1$s farafahabetsany.</string>
+    <string name="form_error_phone_characters">Isa, +, elanelana, tsipika fohy ary fononteny ihany no ampiasao.</string>
+    <string name="form_error_email">Ampidiro adiresy mailaka toy ny anarana@ohatra.com.</string>
+    <string name="form_error_no_currency">Tsy misy vola voafidy. Misafidiana iray ao amin\'ny Fikirana.</string>
+    <string name="form_error_scan">Tsy azo ampiasaina ity kaody ity. Vakio indray.</string>
+    <string name="form_error_value">Tsy azo ampiasaina ity sanda ity. Ampidiro indray.</string>
+    <string name="form_error_messenger_no_phone">Tsy mitady olona amin\'ny laharan-telefaona ity tolotra ity. Ampidiro ny anaran\'ny mpampiasa.</string>
+    <string name="form_error_messenger_username">Tsy mety ho an\'ity tolotra ity ity anaran\'ny mpampiasa na ID ity.</string>
+    <string name="form_error_messenger_link">Tsy rohy mombamomba an\'ity tolotra ity ity rohy ity.</string>
+    <string name="form_error_messenger_workspace">Ampidiro ny anaran\'ny toeram-piasana avy amin\'ny adiresiny (anarana.slack.com).</string>
+    <string name="form_error_messenger_name">Ampidiro ny anaran\'ny serivisy hafatra (hatramin\'ny litera 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ampidiro litera %d farafahakeliny.</item>
+        <item quantity="other">Ampidiro litera %d farafahakeliny.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Ampiasao litera %d farafahabetsany.</item>
+        <item quantity="other">Ampiasao litera %d farafahabetsany.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Ampiasao isa %d farafahabetsany aorian\'ny faingo.</item>
+        <item quantity="other">Ampiasao isa %d farafahabetsany aorian\'ny faingo.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Misafidiana safidy %d farafahakeliny.</item>
+        <item quantity="other">Misafidiana safidy %d farafahakeliny.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Misafidiana safidy %d farafahabetsany.</item>
+        <item quantity="other">Misafidiana safidy %d farafahabetsany.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Tsy voafaritra</string>
+    <string name="form_boolean_yes">Eny</string>
+    <string name="form_boolean_no">Tsia</string>
+    <string name="form_action_clear">Fafao</string>
+    <string name="form_time_title">Safidio ny ora</string>
+    <string name="form_currency_title">Vola</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Laharan-telefaona</string>
+    <string name="form_messenger_kind_username">Anaran\'ny mpampiasa</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Serivisy hafatra</string>
+    <string name="form_messenger_workspace_label">Toeram-piasana</string>
+    <string name="form_messenger_member_id_label">ID mpikambana</string>
+    <string name="form_scan_none">Mbola tsy nisy novakiana</string>
+    <string name="form_scan_read">Vakio avy amin\'ny sary</string>
+    <string name="form_scan_read_again">Vakio indray</string>
+    <string name="form_scan_format">Endrika: %1$s</string>
+    <string name="form_photos_label">Sary</string>
+    <string name="form_clips_label">Feo</string>
+</resources>

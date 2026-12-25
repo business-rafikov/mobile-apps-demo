@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">لا توجد مواقع بعد</string>
+    <string name="locations_no_match">لا توجد مواقع تطابق عامل التصفية.</string>
+    <string name="locations_new_title">موقع جديد</string>
+    <string name="locations_coordinates_label">الإحداثيات</string>
+    <string name="locations_coordinates_get">الحصول على الإحداثيات</string>
+    <string name="locations_latitude">خط العرض</string>
+    <string name="locations_longitude">خط الطول</string>
+    <string name="locations_accuracy">الدقة</string>
+    <string name="locations_accuracy_meters">الدقة (م)</string>
+    <string name="locations_measured">وقت القياس</string>
+    <string name="locations_coordinates_explanation">يقرأ التطبيق موقع هذا الجهاز لمدة تصل إلى 30 ثانية ويحتفظ بالنتيجة الأكثر دقة.</string>
+    <string name="locations_precise">دقيق</string>
+    <string name="locations_approximate">تقريبي</string>
+    <string name="locations_failed">تعذّر تحديد الموقع.</string>
+    <string name="locations_off">خدمة الموقع متوقفة على هذا الجهاز.</string>
+    <string name="locations_permission_off">لا يُسمح للتطبيق باستخدام موقع هذا الجهاز. يمكنك السماح بذلك في الإعدادات.</string>
+    <string name="locations_item_choose">اختيار المواقع</string>
+</resources>

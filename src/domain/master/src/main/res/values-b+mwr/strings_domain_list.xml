@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">नूवा पैली</string>
+    <string name="domain_list_sort_oldest">जूना पैली</string>
+    <string name="domain_list_sort_title">सिरैनांव A–Z</string>
+</resources>

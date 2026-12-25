@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Inda ka ten katiguria</string>
+    <string name="categories_empty_body">Katigurias ki bu djunta ta parse li. Kada katiguria podi ten subkatigurias.</string>
+    <string name="categories_no_match">Ninhun katiguria ka ta kombina ku bu buska.</string>
+    <string name="categories_new_title">Katiguria nobu</string>
+    <string name="categories_name_label">Nomi</string>
+    <string name="categories_parent_label">Katiguria mai</string>
+    <string name="categories_parent_none">Ninhun (nível di riba)</string>
+    <string name="categories_parent_locked">Es katiguria ten subkatigurias, purisu el ta fika na nível di riba.</string>
+    <string name="categories_unsaved_body">Bu mudansas na es katiguria inda ka sta guardadu. Si bu sai gosi, es ta perdedu.</string>
+    <string name="categories_save_failed">Ka foi posível guarda katiguria. Tenta otu bes.</string>
+    <string name="categories_missing">Es katiguria dja ka ta izisti.</string>
+    <string name="categories_delete_title">Apaga es katiguria?</string>
+    <string name="categories_delete_body">Se subkatigurias ta apagadu tanbe. Rejistus ta fika; es ta perde so es katigurias. Kel-li ka ta podi disfazedu.</string>
+    <string name="categories_delete_subcategories">Subkatigurias: %1$d</string>
+    <string name="categories_delete_items">Rejistus ligadu: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ninhun katiguria</string>
+    <string name="categories_item_choose">Skodje katigurias</string>
+</resources>

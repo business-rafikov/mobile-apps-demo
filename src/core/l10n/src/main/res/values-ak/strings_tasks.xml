@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Nnwuma biara nni hɔ</string>
+    <string name="tasks_empty_body">Nnwuma a wode bɛka ho no bɛda ha.</string>
+    <string name="tasks_no_match">Adwuma biara ne wo nhwehwɛmu nhyia.</string>
+    <string name="tasks_new_title">Adwuma foforɔ</string>
+    <string name="tasks_show_done">Kyerɛ nnwuma a wɔawie</string>
+    <string name="tasks_description_label">Nkyerɛkyerɛmu</string>
+    <string name="tasks_details_label">Nsɛm pii</string>
+    <string name="tasks_severity_label">Ne hia</string>
+    <string name="tasks_severity_standard">Daa deɛ</string>
+    <string name="tasks_severity_important">Ɛho hia</string>
+    <string name="tasks_severity_critical">Ɛho hia paa</string>
+    <string name="tasks_type_task">Adwuma</string>
+    <string name="tasks_type_issue">Ɔhaw</string>
+    <string name="tasks_deadline_label">Da a ɛtwa toɔ</string>
+    <string name="tasks_cost_label">Ɛka</string>
+    <string name="tasks_done_label">Awie</string>
+    <string name="tasks_assignee_label">Obi a ɔyɛ</string>
+    <string name="tasks_assignee_choose">Yi obi a ɔyɛ</string>
+    <string name="tasks_item_choose">Yi nnwuma</string>
+</resources>

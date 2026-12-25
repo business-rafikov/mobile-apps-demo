@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Sitoreji selidivayisi sigcwele. Khulula sikhala bese uzama futsi.</string>
+    <string name="errors_save_failed">Kugcina kwehlulekile. Zama futsi.</string>
+    <string name="errors_settings_unreadable">Emasethingi akafundzeki. Zama futsi.</string>
+    <string name="errors_settings_reset">Emasethingi bekonakele futsi abuyiselwe ekucaleni. Wahlole.</string>
+</resources>

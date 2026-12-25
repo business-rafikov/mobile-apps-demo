@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ڈِوایسٕچ سٹوریج چھےٚ بٔرِتھ۔ کینٛہہ جاے خٲلی کٔرِو تہٕ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="errors_save_failed">محفوٗظ ہیوٚک نہٕ گٔژھِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="errors_settings_unreadable">سیٹِنگ ہیٚکو نہٕ پٔرِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="errors_settings_reset">سیٹِنگ ٲس خراب گٔمٕژ تہٕ ریٖسیٹ آیہِ کرنہٕ۔ سۄ وُچھِو۔</string>
+</resources>

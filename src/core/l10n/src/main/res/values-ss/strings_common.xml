@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Emuva</string>
+    <string name="common_busy">Iyasebenta…</string>
+    <string name="common_busy_still_working">Isasebenta. Loku kungatsatsa sikhashana.</string>
+    <string name="common_action_ok">KULUNGILE</string>
+    <string name="common_action_cancel">Khansela</string>
+    <string name="common_search_label">Sesha</string>
+    <string name="common_search_nothing_found">Kute lokutfolakele</string>
+    <string name="common_action_retry">Zama futsi</string>
+    <string name="common_action_home">Ekhaya</string>
+    <string name="common_action_filter">Hlunga</string>
+    <string name="common_action_add_new">Engeta lokusha</string>
+    <string name="common_action_delete">Susa</string>
+    <string name="common_action_done">Kuphelile</string>
+    <string name="common_action_export">Khipha</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Iyakhansela…</string>
+    <string name="common_progress_cancel_title">Kumiswe nyalo?</string>
+    <string name="common_progress_cancel_body">Lokwentiwe kute kube nyalo kutawulahlwa.</string>
+    <string name="common_progress_cancel_confirm">Misa</string>
+    <string name="common_progress_cancel_keep">Chubeka</string>
+</resources>

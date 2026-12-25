@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Dîkongö QR</string>
+    <string name="capture_qr_tips_body">A yeke dîko QR na ndö ti telefôni so na yâ ti foto ti mo. Teti sï a sâra nzönî:\n• Mû foto ti QR ôko gï. Tongana foto ni afa QR mîngi so ayeke ndë ndë, a yeke dîko ôko pëpe.\n• Zîa QR ni kûê na yâ ti foto, na ndurü ndo so ayeke vurü so angbâ na tërë ni.\n• Bâ so QR ni ayeke polêlê, wâlêgündia ayeke dä nzönî, lo yeke kêtê mîngi pëpe, na mo mû foto ni na lê ni.\n• Mo kpë wâlêgündia so ayeke kpêngba na ndö ni, ndo so a fûti ni na ndo so akuru.\nA lîngbi ti dîko ambênî QR pëpe: so abûba wala so a leke ni mîngi (logo so ayeke kota, alêngö so ayeke ndë ndë pëpe), akêtê QR tongana Micro QR na QR so ayo, QR so a kängbi ni na mîngi ti ambâgë so andu terê, na ambênî marä ti barcode nde.</string>
+    <string name="capture_barcode_tips_title">Dîkongö barcode</string>
+    <string name="capture_barcode_tips_body">A yeke dîko barcode na ndö ti telefôni so na yâ ti foto ti mo. Teti sï a sâra nzönî:\n• Mû foto ti barcode ôko gï. Tongana foto ni afa barcode mîngi so ayeke ndë ndë, a yeke dîko ôko pëpe.\n• Zîa barcode ni kûê na yâ ti foto, na ndo so ayeke vurü na ngbonga use ni.\n• Gbû kamera ni na lege ni, mo ga ndurü sï akâ ni asï na mbâgë ti foto mîngi, na bâ so ayeke polêlê.\n• Mo kpë wâlêgündia so ayeke kpêngba na ndö ni na ndo so akuru.\nA lîngbi ti dîko ambênî barcode pëpe: so abûba, so a fâ ni wala so ayeke kêtê mîngi, barcode so a zîa na ndö ti terê, na code ti 2D tongana QR.</string>
+    <string name="capture_action_save">Bata</string>
+    <string name="capture_saved">A bata mbëtï ni awe</string>
+    <string name="capture_save_failed">A lîngbi ti bata mbëtï ni pëpe. Tara ni ngâ.</string>
+    <string name="capture_unsaved_title">Zîa ye so mo sû?</string>
+    <string name="capture_unsaved_body">A bata mbëtï so ape. Tongana mo sigîgî fadësô, ye so mo sû ayeke girisa.</string>
+    <string name="capture_unsaved_discard">Zîa ni</string>
+    <string name="capture_unsaved_keep">Ngbâ ti sû</string>
+    <string name="capture_draft_resume_text">Mo yeke na mbëtï so a bata ni pëpe ti %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Mo yeke na aye so mo sara so a bata ni pëpe ti %1$s.</string>
+    <string name="capture_draft_resume">Ngbâ na ni</string>
+    <string name="capture_draft_discard">Hûnzi ni</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Foto %1$d na yâ ti %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Zîa foto %d na ndö ni, kêtê ahon so pëpe.</item>
+    </plurals>
+    <string name="capture_photo_take">Mû foto</string>
+    <string name="capture_photo_choose">Soro afoto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Na kêtê</string>
+    <string name="capture_attachment_later">Na pekô</string>
+    <string name="capture_attachment_remove">Zî ni</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Go %1$d na yâ ti %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Zîa go %d na ndö ni, kêtê ahon so pëpe.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Juska %1$s teti go ôko</string>
+    <string name="capture_audio_clip">Go %1$d, %2$s</string>
+    <string name="capture_audio_play">Mä ni</string>
+    <string name="capture_audio_stop_playback">Kanga</string>
+    <string name="capture_audio_record">Gbû go</string>
+    <string name="capture_audio_choose">Soro afichier ti go</string>
+    <string name="capture_audio_recording">A yeke gbû go %1$s</string>
+    <string name="capture_audio_stop_recording">Kanga</string>
+    <string name="capture_media_processing">A yeke leke ni…</string>
+    <string name="capture_microphone_title">Micro</string>
+    <string name="capture_microphone_explanation">Teti ti gbû go, application so aye ti sâra kua na micro. Lo gbû go gï na ngoi so mo yeke gbû go, na lo bata ago ni na ndö ti telefôni so.</string>
+    <string name="capture_microphone_continue">Ngbâ na ni</string>
+    <string name="capture_microphone_off">A kânga micro teti application so, ndâli ni lo lîngbi ti gbû go pëpe. Mo lîngbi ti zî ni na yâ ti aparamètre ti application, wala mo zîa afichier ti go.</string>
+    <string name="capture_microphone_settings">Zî aparamètre</string>
+    <string name="capture_scan_take_picture">Mû foto</string>
+    <string name="capture_scan_choose_picture">Soro foto</string>
+    <string name="capture_scan_not_found">A wara code oko na yâ ti foto ni pëpe. Bâ awango sï mo tara ni ngâ.</string>
+    <string name="capture_scan_several">Foto ni afa code mîngi. Mû foto ti code ôko gï.</string>
+    <string name="capture_scan_unreadable">A lîngbi ti dîko foto so pëpe.</string>
+    <string name="capture_photo_limit">Mbëtï ni ayeke na foto kûê so a mû lege na ni awe.</string>
+    <string name="capture_photo_unreadable">A lîngbi ti sâra kua na foto so pëpe.</string>
+    <string name="capture_audio_limit">Mbëtï ni ayeke na go kûê so a mû lege na ni awe.</string>
+    <string name="capture_audio_too_long">Go so ayo mîngi.</string>
+    <string name="capture_audio_unreadable">A lîngbi ti sâra kua na fichier ti go so pëpe.</string>
+    <string name="capture_audio_recording_failed">Gbüngö go ni amû yâ ni pëpe. Tara ni ngâ.</string>
+    <string name="capture_audio_playback_failed">A lîngbi ti mä go so pëpe.</string>
+</resources>

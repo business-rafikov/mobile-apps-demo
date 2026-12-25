@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Wuni chhe ne kanh jaay</string>
+    <string name="locations_no_match">Tuhindis filter seeth meej ne kanh jaay.</string>
+    <string name="locations_new_title">Nav jaay</string>
+    <string name="locations_coordinates_label">Coordinates</string>
+    <string name="locations_coordinates_get">Coordinates niyiv</string>
+    <string name="locations_latitude">Arz-ul-balad</string>
+    <string name="locations_longitude">Tool-ul-balad</string>
+    <string name="locations_accuracy">Durusti</string>
+    <string name="locations_accuracy_meters">Durusti (m)</string>
+    <string name="locations_measured">Meenanuk waqt</string>
+    <string name="locations_coordinates_explanation">App chhu yemi devicech jaay 30 secondas taam paraan te saarivey khote durust nateeje thavaan.</string>
+    <string name="locations_precise">Durust</string>
+    <string name="locations_approximate">Andaaze</string>
+    <string name="locations_failed">Jaay hech ne maloom sapdith.</string>
+    <string name="locations_off">Yath device peth chhu location band.</string>
+    <string name="locations_permission_off">App hekih ne yemi devicech location istemaal karith. Tohi hekiv settings manz ijaazat dith.</string>
+    <string name="locations_item_choose">Jaay chaariv</string>
+</resources>

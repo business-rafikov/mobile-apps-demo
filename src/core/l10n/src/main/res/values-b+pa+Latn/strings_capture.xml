@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR padhna</string>
+    <string name="capture_qr_tips_body">QR tuhadi photo ton ise device te padhia janda hai. Vadhia nateeje layi:\n• Sirf ikk QR di photo lao. Je photo vich kai vakh-vakh QR hon, tan koi vi nahin padhia janda.\n• Poora QR photo vich rakho, usde aale-duale da halka kinara vi.\n• Dhian rakho ki QR saaf hove, changi roshni vich hove, bahut chhota na hove ate saahmne ton lia gia hove.\n• Chamak, vattan ate mudian sathan ton bacho.\nKujh QR nahin padhe ja sakde: kharab jan bahut sajaye hoye (vadde logo, ghatt contrast), Micro QR ate aaitakar QR vargian chhotian kisman, kai jude codes vich vande QR, ate barcode dian hor kisman.</string>
+    <string name="capture_barcode_tips_title">Barcode padhna</string>
+    <string name="capture_barcode_tips_body">Barcode tuhadi photo ton ise device te padhia janda hai. Vadhia nateeje layi:\n• Sirf ikk barcode di photo lao. Je photo vich kai vakh-vakh barcode hon, tan koi vi nahin padhia janda.\n• Poora barcode photo vich rakho, dovan sirian de halke hisse vi.\n• Camera sidha ate inna nede rakho ki lines photo di ziadatar chaudai bhar den, ate dhian rakho ki uh saaf hon.\n• Chamak ate mudian sathan ton bacho.\nKujh barcode nahin padhe ja sakde: kharab, katte hoye jan bahut chhote, ikk duje utte rakhe barcode, ate QR varge 2D codes.</string>
+    <string name="capture_action_save">Save karo</string>
+    <string name="capture_saved">Record save ho gia</string>
+    <string name="capture_save_failed">Record save nahin ho sakia. Dubara koshish karo.</string>
+    <string name="capture_unsaved_title">Bhari jankari hatauni hai?</string>
+    <string name="capture_unsaved_body">Ih record haale save nahin hoia. Hune bahar jaan te tuhadi bhari jankari gum ho javegi.</string>
+    <string name="capture_unsaved_discard">Hatao</string>
+    <string name="capture_unsaved_keep">Sodh jaari rakho</string>
+    <string name="capture_draft_resume_text">Tuhade kol %1$s da ikk bina save kita record hai.</string>
+    <string name="capture_draft_resume_changes_text">Tuhade kol %1$s diaan bina save kitiaan tabdeeliaan han.</string>
+    <string name="capture_draft_resume">Jaari rakho</string>
+    <string name="capture_draft_discard">Isnu hatao</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d vichon %1$d photo</item>
+        <item quantity="other">%2$d vichon %1$d photoan</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ghatto-ghatt %d photo jodo.</item>
+        <item quantity="other">Ghatto-ghatt %d photoan jodo.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo lao</string>
+    <string name="capture_photo_choose">Photoan chuno</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Pehlan</string>
+    <string name="capture_attachment_later">Baad vich</string>
+    <string name="capture_attachment_remove">Hatao</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d vichon %1$d audio clip</item>
+        <item quantity="other">%2$d vichon %1$d audio clipan</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ghatto-ghatt %d audio clip jodo.</item>
+        <item quantity="other">Ghatto-ghatt %d audio clipan jodo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip vadh ton vadh %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalao</string>
+    <string name="capture_audio_stop_playback">Roko</string>
+    <string name="capture_audio_record">Record karo</string>
+    <string name="capture_audio_choose">Audio filean chuno</string>
+    <string name="capture_audio_recording">Record ho riha hai %1$s</string>
+    <string name="capture_audio_stop_recording">Roko</string>
+    <string name="capture_media_processing">Process ho riha hai…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clipan record karan layi is app nu microphone di lod hai. Ih sirf udon record kardi hai jadon tusin clip record karde ho, ate clipan ise device te rakhdi hai.</string>
+    <string name="capture_microphone_continue">Jaari rakho</string>
+    <string name="capture_microphone_off">Is app layi microphone di ijazat band hai, is layi ih record nahin kar sakdi. Tusin isnu app dian settings vich chalu kar sakde ho, jan isdi thaan audio filean jod sakde ho.</string>
+    <string name="capture_microphone_settings">Settings kholo</string>
+    <string name="capture_scan_take_picture">Photo lao</string>
+    <string name="capture_scan_choose_picture">Photo chuno</string>
+    <string name="capture_scan_not_found">Photo vich koi code nahin milia. Sujhaa vekho ate dubara koshish karo.</string>
+    <string name="capture_scan_several">Photo vich kai codes han. Sirf ikk code di photo lao.</string>
+    <string name="capture_scan_unreadable">Ih photo padhi nahin ja sakdi.</string>
+    <string name="capture_photo_limit">Record vich pehlan hi vadh ton vadh photoan han.</string>
+    <string name="capture_photo_unreadable">Ih photo varti nahin ja sakdi.</string>
+    <string name="capture_audio_limit">Record vich pehlan hi vadh ton vadh audio clipan han.</string>
+    <string name="capture_audio_too_long">Ih audio clip bahut lammi hai.</string>
+    <string name="capture_audio_unreadable">Ih audio file varti nahin ja sakdi.</string>
+    <string name="capture_audio_recording_failed">Recording shuru nahin ho saki. Dubara koshish karo.</string>
+    <string name="capture_audio_playback_failed">Ih audio clip chalai nahin ja sakdi.</string>
+</resources>

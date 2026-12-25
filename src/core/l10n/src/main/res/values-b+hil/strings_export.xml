@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Sumaryo</string>
+    <string name="export_file_created">Ginhimo</string>
+    <string name="export_count">Mga rekord: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Simple nga talaan (CSV)</string>
+    <string name="export_format_txt">Mabasa nga teksto (TXT)</string>
+    <string name="export_include_photos">Ilakip ang mga litrato</string>
+    <string name="export_include_audio">Ilakip ang mga audio clip</string>
+    <string name="export_state_protected">Protektahan sang password ang mga file.</string>
+    <string name="export_state_unprotected">Indi protektahan ang mga file. Bisan sin-o nga makabaton sang file makabasa sini, pati ang serbisyo sang mensahe ukon email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ipakita ang password</string>
+    <string name="export_password_hide">Itago ang password</string>
+    <string name="export_password_generate">Maghimo sang password</string>
+    <string name="export_password_too_short">Maggamit sang indi magnubo sa %1$d ka karakter.</string>
+    <string name="export_password_weak">Maluya nga password</string>
+    <string name="export_password_medium">Kasarangan nga password</string>
+    <string name="export_password_strong">Mabakod nga password</string>
+    <string name="export_password_guidance">Ipadala ang password sa iban nga paagi sangsa file. Ang makabaton nagakinahanglan sang programa nga nagabukas sang ZIP file nga gin-encrypt sa AES, pareho sang 7-Zip, WinRAR ukon Keka.</string>
+    <string name="export_notice_title">Antes mag-export</string>
+    <string name="export_notice_body">• Magguwa ang file sa proteksyon sining app.\n• Ikaw ang may salabton kon sin-o ang makabaton sini kag kon paano mo ini ipadala.\n• Ang personal nga datos nga ginpadala sa messenger ukon email mahimo nga sakop sang layi sa proteksyon sang datos.</string>
+    <string name="export_notice_hide">Indi na pag-ipakita liwat</string>
+    <string name="export_create">Himuon ang file</string>
+    <string name="export_phase_preparing">Nagahanda…</string>
+    <string name="export_phase_records">Ginasulat ang mga rekord…</string>
+    <string name="export_phase_attachments">Ginadugang ang mga litrato kag audio clip…</string>
+    <string name="export_phase_finishing">Ginatapos…</string>
+    <string name="export_failed">Indi mahimo ang file. Tilawi liwat.</string>
+    <string name="export_storage_full">Kulang ang lugar. Maghaw-as sang indi magnubo sa %1$s kag tilawi liwat.</string>
+    <string name="export_ready">Handa na ang file.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

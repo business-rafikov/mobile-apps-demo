@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ububiko bw\'igikoresho bwuzuye. Kurako ibintu bimwe hanyuma usubire ugerageze.</string>
+    <string name="errors_save_failed">Kubika ntivyashobotse. Subira ugerageze.</string>
+    <string name="errors_settings_unreadable">Itunganya ntirishobora gusomwa. Subira ugerageze.</string>
+    <string name="errors_settings_reset">Itunganya ryari ryononekaye kandi ryasubijwe uko ryahoze. Risuzume.</string>
+</resources>

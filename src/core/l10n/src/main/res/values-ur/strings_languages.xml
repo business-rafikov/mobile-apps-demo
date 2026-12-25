@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">اردو</string>
+    <string name="languages_group_africa_european">افریقہ – یورپی زبانیں</string>
+    <string name="languages_group_europe">یورپ</string>
+    <string name="languages_group_africa_indigenous">افریقہ – مقامی زبانیں</string>
+    <string name="languages_group_central_asia">وسطی ایشیا</string>
+    <string name="languages_group_east_asia">مشرقی ایشیا</string>
+    <string name="languages_group_south_asia">بھارت، پاکستان اور ہمسایہ ممالک</string>
+    <string name="languages_group_latin_america">لاطینی امریکہ</string>
+    <string name="languages_group_middle_east">مشرقِ وسطیٰ</string>
+    <string name="languages_group_southeast_asia">جنوب مشرقی ایشیا</string>
+    <string name="languages_country_section">%1$s کی زبانیں</string>
+    <string name="languages_country_section_unknown">تجویز کردہ زبانیں</string>
+</resources>

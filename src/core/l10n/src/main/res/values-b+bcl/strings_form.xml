@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Bakong tamang numero nin telepono. Tadongon ini, o pilion an nasyon kaini asin halion an sobrang numero.</string>
+    <string name="form_phone_country_choose">Magpili nin nasyon</string>
+    <string name="form_phone_country_title">Nasyon kan numero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Bago pa sanang ginamit</string>
+    <string name="form_phone_country_all">Gabos na nasyon asin rehiyon</string>
+    <string name="form_error_required">Kaipuhan</string>
+    <string name="form_error_not_a_number">Maglaag nin numero.</string>
+    <string name="form_error_ambiguous_number">Dai malinaw ining numero. Gamiton an %1$s para sa desimal asin dai ibali an mga pambulag nin libo.</string>
+    <string name="form_error_format">Bakong tama an format.</string>
+    <string name="form_error_below_min">Dapat dai mababa sa %1$s.</string>
+    <string name="form_error_above_max">Dapat dai lalampas sa %1$s.</string>
+    <string name="form_error_phone_characters">Numero, +, espasyo, gitling asin bracket sana an gamiton.</string>
+    <string name="form_error_email">Maglaag nin email address arog kan name@example.com.</string>
+    <string name="form_error_no_currency">Mayong kwartang napili. Magpili sa Settings.</string>
+    <string name="form_error_scan">Dai magagamit ining code. Basahon giraray.</string>
+    <string name="form_error_value">Dai magagamit ining value. Ilaag giraray.</string>
+    <string name="form_error_messenger_no_phone">An serbisyong ini dai naghahanap nin tawo paagi sa numero nin telepono. Ilaag an username.</string>
+    <string name="form_error_messenger_username">Bakong tama ining username o ID para sa serbisyong ini.</string>
+    <string name="form_error_messenger_link">Bakong link kan profile kan serbisyong ini an link na ini.</string>
+    <string name="form_error_messenger_workspace">Ilaag an pangaran kan workspace hale sa address kaini (name.slack.com).</string>
+    <string name="form_error_messenger_name">Ilaag an pangaran kan messenger (sagkod 50 na karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Maglaag nin dai mababa sa %d na karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Maggamit nin dai lalampas sa %d na karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Maggamit nin dai lalampas sa %d na desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Magpili nin dai mababa sa %d na opsyon.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Magpili nin dai lalampas sa %d na opsyon.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Dai itinakda</string>
+    <string name="form_boolean_yes">Iyo</string>
+    <string name="form_boolean_no">Dai</string>
+    <string name="form_action_clear">Pahiron</string>
+    <string name="form_time_title">Pilion an oras</string>
+    <string name="form_currency_title">Kwarta</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Numero nin telepono</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Mayo pang nababasa</string>
+    <string name="form_scan_read">Basahon hale sa litrato</string>
+    <string name="form_scan_read_again">Basahon giraray</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Litrato</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

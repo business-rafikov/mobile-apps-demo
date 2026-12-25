@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code hi DENSO WAVE INCORPORATED-in a register trademark a ni.</string>
+    <string name="about_legal_terms">Hmanna Tur Dan</string>
+    <string name="about_legal_privacy">Mimal Thil Venhimna Dan</string>
+    <string name="about_legal_addendum">Dan dang belhna</string>
+    <string name="about_title">App chungchang</string>
+    <string name="about_contacts">Developer biak pawhna</string>
+    <string name="about_contacts_subject">%1$s chungchanga zawhna</string>
+    <string name="about_contacts_hint">I app thlan hmangin thuchah thawn a ni a, chu app privacy policy chu hman a ni. Mi dangte mimal data thawn suh.</string>
+    <string name="about_open_failed">He hi hawng thei app a awm lo.</string>
+    <string name="about_copy">Copy rawh</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Dikna zawng zawng humhalh a ni.</string>
+    <string name="about_licences">Open-source phalna</string>
+    <string name="about_diagnostics_send">Diagnostics thawn rawh</string>
+    <string name="about_diagnostics_clear">Diagnostics log paih rawh</string>
+    <string name="about_diagnostics_preview">Hei ngei hi thawn a ni ang.</string>
+    <string name="about_diagnostics_empty">Log a ruak.</string>
+</resources>

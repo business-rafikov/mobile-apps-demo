@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code chhu DENSO WAVE INCORPORATED hund registered trademark.</string>
+    <string name="about_legal_terms">Istemaluk shart</string>
+    <string name="about_legal_privacy">Razdari policy</string>
+    <string name="about_legal_addendum">Izafi shart</string>
+    <string name="about_title">App mutalliq</string>
+    <string name="about_contacts">Developer sund raabte</string>
+    <string name="about_contacts_subject">%1$s mutalliq sawaal</string>
+    <string name="about_contacts_hint">Paigaam chhi tath app zariye yivaan soznæ yus tohi tsaariv, te tami app-ich privacy policy chhe laagu. Beyan lookan hund zaati data ma soziv.</string>
+    <string name="about_open_failed">Kanh app hekyi ne yi khulith.</string>
+    <string name="about_copy">Copy kariv</string>
+    <string name="about_version">Appuk version</string>
+    <string name="about_copyright">© %1$s %2$s. Saari haqooq mahfooz.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics soziv</string>
+    <string name="about_diagnostics_clear">Diagnostics log saaf kariv</string>
+    <string name="about_diagnostics_preview">Yihoy yiyi bilkul soznæ.</string>
+    <string name="about_diagnostics_empty">Log chhu khaali.</string>
+</resources>

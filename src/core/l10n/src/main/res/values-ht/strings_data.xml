@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kreye sovgad</string>
+    <string name="data_backup_content">Sovgad la gen tout anrejistreman, foto ak klip odyo ou yo, men li pa gen paramèt yo.</string>
+    <string name="data_operation_running">Yon lòt travay ap fèt toujou. Tann li fini.</string>
+    <string name="data_restore">Retabli nan sovgad</string>
+    <string name="data_restore_choose">Chwazi fichye sovgad la</string>
+    <string name="data_restore_wrong_password">Modpas la pa bon</string>
+    <string name="data_restore_not_backup">Fichye sa a gate oswa li pa yon sovgad aplikasyon sa a.</string>
+    <string name="data_restore_newer">Sovgad sa a fèt ak yon vèsyon pi resan aplikasyon an. Mete aplikasyon an ajou anvan.</string>
+    <string name="data_restore_merge">Ajoute sou done ki la deja</string>
+    <string name="data_restore_merge_text">Si yon anrejistreman nan toude, se dènye vèsyon ki chanje a ki rete.</string>
+    <string name="data_restore_replace">Ranplase done ki la deja</string>
+    <string name="data_restore_replace_text">Tout done ki nan aplikasyon an kounye a efase anvan.</string>
+    <string name="data_restore_done">Sovgad la retabli.</string>
+    <string name="data_restore_links">Kontak ki pa konekte ak yon kontak telefòn ankò: %1$d</string>
+    <string name="data_retention_keep">Kenbe anrejistreman pandan</string>
+    <string name="data_retention_forever">Pou tout tan</string>
+    <string name="data_retention_custom">Kantite jou ou vle</string>
+    <string name="data_retention_interval">Efase anrejistreman ki ekspire</string>
+    <string name="data_interval_daily">Chak jou</string>
+    <string name="data_interval_weekly">Chak semèn</string>
+    <string name="data_interval_biweekly">Chak 2 semèn</string>
+    <string name="data_interval_monthly">Chak mwa (30 jou)</string>
+    <string name="data_retention_tasks">Efase travay ki ekspire</string>
+    <string name="data_retention_count">Anrejistreman k ap efase kounye a: %1$s</string>
+    <string name="data_retention_count_tasks">Travay k ap efase kounye a: %1$s</string>
+    <string name="data_retention_notice">Nan anpil peyi, lwa sou taks ak kontablite mande pou yo kenbe dosye biznis pandan plizyè ane. Se ou ki responsab pou respekte yo.</string>
+    <string name="data_reminder">Rapèl sovgad</string>
+    <string name="data_reminder_off">Etenn</string>
+    <string name="data_reminder_text">Gen kèk tan depi yo pa fè sovgad. Si aparèy sa a pèdi oswa kraze, done ou yo ap pèdi tou.</string>
+    <string name="data_delete_all">Efase tout done</string>
+    <string name="data_delete_all_text">Tout done ak paramèt app sa a pral efase sou aparèy sa a. Fichye ou te anrejistre oswa voye yo ap rete.</string>
+    <string name="data_storage_alert">Depo a prèske plen: %1$s lib. Nan ritm sa a, li ka fini talè. Libere espas, oswa fè yon sovgad epi efase ansyen anrejistreman oswa diminye “%2$s”.</string>
+    <string name="data_storage_settings">Paramèt depo</string>
+    <string name="data_settings_open">Paramèt done</string>
+    <string name="data_storage_close">Fèmen</string>
+    <string name="data_damaged">Done app sa a domaje. Anyen pa efase.</string>
+</resources>

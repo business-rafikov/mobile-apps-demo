@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Anggapo ni so lokasyon</string>
+    <string name="locations_no_match">Anggapoy lokasyon ya mitunosan ed filter mo.</string>
+    <string name="locations_new_title">Balon lokasyon</string>
+    <string name="locations_coordinates_label">Saray koordinado</string>
+    <string name="locations_coordinates_get">Alaen iray koordinado</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Kaptegan</string>
+    <string name="locations_accuracy_meters">Kaptegan (m)</string>
+    <string name="locations_measured">Oras na panagsukat</string>
+    <string name="locations_coordinates_explanation">Babasaen na app so lokasyon na sayan aparato anggad 30 segundo tan iyan to so sankaptegan ya resulta.</string>
+    <string name="locations_precise">Eksakto</string>
+    <string name="locations_approximate">Ngalngali</string>
+    <string name="locations_failed">Agnaamtaan so lokasyon.</string>
+    <string name="locations_off">Akapatey so lokasyon ed sayan aparato.</string>
+    <string name="locations_permission_off">Ag nausar na app so lokasyon na sayan aparato. Sarag mon iyabuloy ed settings.</string>
+    <string name="locations_item_choose">Mamili na saray lokasyon</string>
+</resources>

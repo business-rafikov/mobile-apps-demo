@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Nayaan pahile</string>
+    <string name="domain_list_sort_oldest">Puraanaa pahile</string>
+    <string name="domain_list_sort_title">Sheershak ka–jn</string>
+</resources>

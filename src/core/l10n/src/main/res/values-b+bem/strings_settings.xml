@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Fyonse</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Ululimi lwa app</string>
+    <string name="settings_system_default">Ifyabela mu cibombelo</string>
+    <string name="settings_region">Imimonekele ya cifulo</string>
+    <string name="settings_theme">Imimonekele</string>
+    <string name="settings_theme_light">Ulubuuto</string>
+    <string name="settings_theme_dark">Imfifi</string>
+    <string name="settings_currency_change">Impendwa sha ndalama ishalembwa kale tashaaluke, shilelangwa fye mu ndalama shipya.</string>
+    <string name="settings_icon_style">Imimonekele ya tushimbo</string>
+    <string name="settings_icon_multicolored">Amalangi ayengi</string>
+    <string name="settings_icon_black_white">Ifiifi no kubuuta</string>
+    <string name="settings_export_format">Format ya lyonse</string>
+    <string name="settings_export_delimiter">Icakanya CSV</string>
+    <string name="settings_delimiter_region">Ukulingana ne cifulo</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Ululimi lwa kufumishamo</string>
+    <string name="settings_same_as_app">Ukupala app</string>
+    <string name="settings_export_region">Format ya cifulo ya kufumishamo</string>
+    <string name="settings_export_machine">Ku ma kompyuta (ISO)</string>
+    <string name="settings_export_value_keys">Biikamo amakodi ya fyacindama</string>
+    <string name="settings_export_recipient">Uupokelela email lyonse</string>
+    <string name="settings_export_subject">Umutwe wa email</string>
+    <string name="settings_export_notice">Langa icisoko ca nkaama ilyo ushilafumyamo</string>
+    <string name="settings_search_accents">Ukufwaya takulolesha utushimbo twa mashiwi</string>
+</resources>

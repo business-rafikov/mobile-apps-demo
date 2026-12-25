@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Aur…</string>
+    <string name="sharing_target_save">Device par sahejo</string>
+    <string name="sharing_subject">%1$s – data niryaat, %2$s</string>
+    <string name="sharing_body">Judiyodi file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Aa file badi hai (%1$s). Ghani email sevaavaan 20 MB soon bada attachment neen levai.</string>
+    <string name="sharing_app_missing">O app neen khul sakyo. Doojo chuno.</string>
+    <string name="sharing_file_expired">File ab koni. Paachhi banaao.</string>
+    <string name="sharing_saved">File sahejeejgi</string>
+    <string name="sharing_save_failed">File sahejeej neen saki. Paachho koshish karo.</string>
+    <string name="sharing_history_title">Export ar share filaan</string>
+    <string name="sharing_history_empty">Haal koi file koni</string>
+    <string name="sharing_history_note">File poogi kai neen, aa soochi neen bataavai.</string>
+    <string name="sharing_history_other_app">Doojo app</string>
+    <string name="sharing_history_encrypted">Encrypted</string>
+</resources>

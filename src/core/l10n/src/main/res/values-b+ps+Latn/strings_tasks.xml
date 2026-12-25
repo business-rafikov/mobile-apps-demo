@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">La hits danda nishta</string>
+    <string name="tasks_empty_body">Hagha dande che taso yey zyatawai, dalta ba skaari.</string>
+    <string name="tasks_no_match">Staaso la filter sara hits danda samoon na khori.</string>
+    <string name="tasks_new_title">Nawe danda</string>
+    <string name="tasks_show_done">Bashpar shawi dande wukhayai</string>
+    <string name="tasks_description_label">Tashreeh</string>
+    <string name="tasks_details_label">Tafseel</string>
+    <string name="tasks_severity_label">Ahmiyat</string>
+    <string name="tasks_severity_standard">Aam</string>
+    <string name="tasks_severity_important">Muhim</string>
+    <string name="tasks_severity_critical">Der jiddi</string>
+    <string name="tasks_type_task">Danda</string>
+    <string name="tasks_type_issue">Stunza</string>
+    <string name="tasks_deadline_label">Wrustai neta</string>
+    <string name="tasks_cost_label">Lagakht</string>
+    <string name="tasks_done_label">Bashpar</string>
+    <string name="tasks_assignee_label">Mas\'ool</string>
+    <string name="tasks_assignee_choose">Mas\'ool wotakai</string>
+    <string name="tasks_item_choose">Danday wotakai</string>
+</resources>

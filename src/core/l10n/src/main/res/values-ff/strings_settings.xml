@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Kuuɓal</string>
+    <string name="settings_section_data">Keɓe</string>
+    <string name="settings_language">Ɗemngal app</string>
+    <string name="settings_system_default">Woowaango yuɓɓo</string>
+    <string name="settings_region">Mbaydi diiwaan</string>
+    <string name="settings_theme">Mbaydi</string>
+    <string name="settings_theme_light">Laaɓngo</string>
+    <string name="settings_theme_dark">Niɓɓere</string>
+    <string name="settings_currency_change">Limooje kaalis binndaaɗe ɗee mbayliitaako, ko e kaalis keso oo tan kollirtee.</string>
+    <string name="settings_icon_style">Mbaydi maande</string>
+    <string name="settings_icon_multicolored">Goobi keewɗi</string>
+    <string name="settings_icon_black_white">Ɓaleejo e daneejo</string>
+    <string name="settings_export_format">Mbaydi woowaandi</string>
+    <string name="settings_export_delimiter">Ceerndoowel CSV</string>
+    <string name="settings_delimiter_region">E diiwaan</string>
+    <string name="settings_delimiter_comma">Wirgul (,)</string>
+    <string name="settings_delimiter_semicolon">Tobbere-wirgul (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Ɗemngal jiggingol</string>
+    <string name="settings_same_as_app">Hono app nii</string>
+    <string name="settings_export_region">Mbaydi diiwaan jiggingol</string>
+    <string name="settings_export_machine">Ngam ordinateruuji (ISO)</string>
+    <string name="settings_export_value_keys">Naatnu koodeeji nafooje</string>
+    <string name="settings_export_recipient">Jaɓoowo iimeel woowaaɗo</string>
+    <string name="settings_export_subject">Tiitoonde iimeel</string>
+    <string name="settings_export_notice">Hollu tintinol suturo hade jiggingol</string>
+    <string name="settings_search_accents">Yiylo yejjitat maale daaɗe</string>
+</resources>

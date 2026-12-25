@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code é uma marca registrada da DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Termos de uso</string>
+    <string name="about_legal_privacy">Política de privacidade</string>
+    <string name="about_legal_addendum">Termos adicionais</string>
+    <string name="about_title">Sobre</string>
+    <string name="about_contacts">Contatos do desenvolvedor</string>
+    <string name="about_contacts_subject">Pergunta sobre %1$s</string>
+    <string name="about_contacts_hint">As mensagens são enviadas pelo aplicativo que você escolher, e vale a política de privacidade dele. Não envie dados pessoais de outras pessoas.</string>
+    <string name="about_open_failed">Nenhum aplicativo pode abrir isto.</string>
+    <string name="about_copy">Copiar</string>
+    <string name="about_version">Versão do app</string>
+    <string name="about_copyright">© %1$s %2$s. Todos os direitos reservados.</string>
+    <string name="about_licences">Licenças de código aberto</string>
+    <string name="about_diagnostics_send">Enviar diagnóstico</string>
+    <string name="about_diagnostics_clear">Limpar registro de diagnóstico</string>
+    <string name="about_diagnostics_preview">É exatamente isto que será enviado.</string>
+    <string name="about_diagnostics_empty">O registro está vazio.</string>
+</resources>

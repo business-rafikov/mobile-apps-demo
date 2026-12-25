@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ای میل</string>
+    <string name="sharing_target_more">مزید…</string>
+    <string name="sharing_target_save">ڈیوائس میں محفوظ کریں</string>
+    <string name="sharing_subject">%1$s – ڈیٹا برآمد، %2$s</string>
+    <string name="sharing_body">منسلک فائل: %2$s، ریکارڈز: %1$d</string>
+    <string name="sharing_large_file">یہ فائل بڑی ہے (%1$s)۔ بہت سی ای میل سروسز 20 MB سے بڑی منسلکات قبول نہیں کرتیں۔</string>
+    <string name="sharing_app_missing">یہ ایپ نہیں کھل سکی۔ کوئی اور منتخب کریں۔</string>
+    <string name="sharing_file_expired">فائل اب دستیاب نہیں۔ اسے دوبارہ بنائیں۔</string>
+    <string name="sharing_saved">فائل محفوظ ہو گئی</string>
+    <string name="sharing_save_failed">فائل محفوظ نہیں ہو سکی۔ دوبارہ کوشش کریں۔</string>
+    <string name="sharing_history_title">ایکسپورٹ اور شیئر کی گئی فائلیں</string>
+    <string name="sharing_history_empty">ابھی کوئی فائل نہیں</string>
+    <string name="sharing_history_note">یہ فہرست نہیں بتاتی کہ فائل پہنچی یا نہیں۔</string>
+    <string name="sharing_history_other_app">کوئی اور ایپ</string>
+    <string name="sharing_history_encrypted">انکرپٹڈ</string>
+</resources>

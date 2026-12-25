@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Kakuena mishindu to</string>
+    <string name="categories_empty_body">Mishindu yudi usakidila neyimueke muaba emu. Mushindu wonso udi mua kuikala ne mishindu mikese.</string>
+    <string name="categories_no_match">Kakuena mushindu udi wakumbangana ne bualu buudi ukeba to.</string>
+    <string name="categories_new_title">Mushindu mupiamupia</string>
+    <string name="categories_name_label">Dîna</string>
+    <string name="categories_parent_label">Mushindu munene</string>
+    <string name="categories_parent_none">Kakuena (kuulu)</string>
+    <string name="categories_parent_locked">Mushindu eu udi ne mishindu mikese, nunku udi ushala kuulu.</string>
+    <string name="categories_unsaved_body">Bishintuluka biudi muenze mu mushindu eu kabiyi bilama to. Paudi upatuka katataka, nebijimine.</string>
+    <string name="categories_save_failed">Mushindu kauvua mulama to. Teta kabidi.</string>
+    <string name="categories_missing">Mushindu eu kauena kabidi to.</string>
+    <string name="categories_delete_title">Ujimije mushindu eu anyi?</string>
+    <string name="categories_delete_body">Mishindu yawu mikese neyijimine pabi. Mikanda neishale; neijimije mishindu eyi patupu. Bualu ebu kabuena mua kupingana to.</string>
+    <string name="categories_delete_subcategories">Mishindu mikese: %1$d</string>
+    <string name="categories_delete_items">Mikanda milamakana: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kakuena mishindu to</string>
+    <string name="categories_item_choose">Sungula mishindu</string>
+</resources>

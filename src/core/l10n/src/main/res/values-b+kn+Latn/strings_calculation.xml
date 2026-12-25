@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Sonneyinda bhaagaakaara</string>
+    <string name="calculation_error_overflow">Sankhye tunbaa doddadaagide</string>
+    <string name="calculation_error_invalid_input">Amaanya maahiti</string>
+    <string name="calculation_verify_results">Adhikrta balakege munche phalitaanshagalannu parisheelisi.</string>
+</resources>

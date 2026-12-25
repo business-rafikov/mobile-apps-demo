@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">புதியவை முதலில்</string>
+    <string name="domain_list_sort_oldest">பழையவை முதலில்</string>
+    <string name="domain_list_sort_title">தலைப்பு அ–ஔ</string>
+</resources>

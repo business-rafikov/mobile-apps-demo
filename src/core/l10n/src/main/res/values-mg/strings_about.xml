@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code dia marika ara-barotra voasoratra an\'ny DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Fepetra fampiasana</string>
+    <string name="about_legal_privacy">Politikan\'ny fiainana manokana</string>
+    <string name="about_legal_addendum">Fepetra fanampiny</string>
+    <string name="about_title">Mombamomba</string>
+    <string name="about_contacts">Fifandraisana amin\'ny mpamorona</string>
+    <string name="about_contacts_subject">Fanontaniana momba ny %1$s</string>
+    <string name="about_contacts_hint">Alefa amin\'ny app fidinao ny hafatra, ary ny politikan\'ny fiainana manokany no mihatra. Aza mandefa angona manokan\'olon-kafa.</string>
+    <string name="about_open_failed">Tsy misy app afaka manokatra ity.</string>
+    <string name="about_copy">Adikao</string>
+    <string name="about_version">Dikan\'ny app</string>
+    <string name="about_copyright">© %1$s %2$s. Zo rehetra voatokana.</string>
+    <string name="about_licences">Fahazoan-dalana open-source</string>
+    <string name="about_diagnostics_send">Alefaso ny diagnostika</string>
+    <string name="about_diagnostics_clear">Fafao ny diarin\'ny diagnostika</string>
+    <string name="about_diagnostics_preview">Ity indrindra no halefa.</string>
+    <string name="about_diagnostics_empty">Foana ny diary.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ga go na mafelo</string>
+    <string name="locations_no_match">Ga go na lefelo leo le sepelelanago le sefa sa gago.</string>
+    <string name="locations_new_title">Lefelo le leswa</string>
+    <string name="locations_coordinates_label">Dikokhoodineite</string>
+    <string name="locations_coordinates_get">Tšea dikokhoodineite</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Nepagalo</string>
+    <string name="locations_accuracy_meters">Nepagalo (m)</string>
+    <string name="locations_measured">Nako ya go ela</string>
+    <string name="locations_coordinates_explanation">App e bala lefelo la sedirišwa se go fihla metsotswana ye 30 gomme e boloka sephetho se se nepagetšego kudu.</string>
+    <string name="locations_precise">Nepagetšego</string>
+    <string name="locations_approximate">Tekanyetšo</string>
+    <string name="locations_failed">Lefelo ga se la kgona go hwetšwa.</string>
+    <string name="locations_off">Lefelo le timilwe sedirišweng se.</string>
+    <string name="locations_permission_off">App ga e a dumelelwa go šomiša lefelo la sedirišwa se. O ka e dumelela dipeakanyong.</string>
+    <string name="locations_item_choose">Kgetha mafelo</string>
+</resources>

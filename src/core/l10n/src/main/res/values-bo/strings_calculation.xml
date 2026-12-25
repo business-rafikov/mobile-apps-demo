@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ཀླད་ཀོར་གྱིས་བགོས་པ།</string>
+    <string name="calculation_error_overflow">ཨང་གྲངས་ཆེ་དྲགས།</string>
+    <string name="calculation_error_invalid_input">ནང་འཇུག་ཡང་དག་མིན།</string>
+    <string name="calculation_verify_results">གཞུང་འབྲེལ་བེད་སྤྱོད་མ་བྱས་གོང་གྲུབ་འབྲས་ཞིབ་བཤེར་གནང་རོགས།</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Iferdisen</string>
+    <string name="home_section_tasks">Tiwuriwin</string>
+    <string name="home_section_contacts">Inermisen</string>
+    <string name="home_section_groups">Igrawen</string>
+    <string name="home_section_categories">Taggayin</string>
+    <string name="home_section_locations">Imukan</string>
+    <string name="home_section_settings">Iɣewwaren</string>
+    <string name="home_action_new_item">Aferdis amaynut</string>
+</resources>

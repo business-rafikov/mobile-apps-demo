@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Saaraamsham</string>
+    <string name="export_file_created">Srushtinchinadi</string>
+    <string name="export_count">Recordlu: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadhaarana pattika (CSV)</string>
+    <string name="export_format_txt">Chadavagala paathyam (TXT)</string>
+    <string name="export_include_photos">Photolanu cherchandi</string>
+    <string name="export_include_audio">Audio cliplanu cherchandi</string>
+    <string name="export_state_protected">Filelu passwordtho rakshinchabadathaayi.</string>
+    <string name="export_state_unprotected">Filelu rakshinchabadavu. File pondina evaraina daanni chadavagalaru, sandesha leda email seva kooda.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password choopandi</string>
+    <string name="export_password_hide">Password daachandi</string>
+    <string name="export_password_generate">Password srushtinchandi</string>
+    <string name="export_password_too_short">Kaneesam %1$d aksharaalu vaadandi.</string>
+    <string name="export_password_weak">Balaheena password</string>
+    <string name="export_password_medium">Madhyastha password</string>
+    <string name="export_password_strong">Balamaina password</string>
+    <string name="export_password_guidance">Passwordnu file kante vere maargamlo pampandi. Graheethaku 7-Zip, WinRAR leda Keka vanti, AEStho encrypt chesina ZIP filelanu theriche program kaavaali.</string>
+    <string name="export_notice_title">Egumathiki mundu</string>
+    <string name="export_notice_body">• File ee app rakshana nundi bayataku velthundi.\n• Daanni evaru pondutaaru, meeru ela pamputaaru anedaaniki meede baadhyatha.\n• Messenger leda email dvaaraa pampe vyakthigatha dataku data rakshana chattam varthinchavachchu.</string>
+    <string name="export_notice_hide">Mallee choopavaddu</string>
+    <string name="export_create">File srushtinchandi</string>
+    <string name="export_phase_preparing">Siddhamavuthondi…</string>
+    <string name="export_phase_records">Recordlu raasthondi…</string>
+    <string name="export_phase_attachments">Photolu, audio cliplu cherusthondi…</string>
+    <string name="export_phase_finishing">Poorthavuthondi…</string>
+    <string name="export_failed">Filenu srushtinchalekapoyaamu. Mallee prayatninchandi.</string>
+    <string name="export_storage_full">Thaginantha sthalam ledu. Kaneesam %1$s khaalee chesi mallee prayatninchandi.</string>
+    <string name="export_ready">File siddhamgaa undi.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code da DENSO WAVE INCORPORATED sabt shawey sawdagariz nakhan dey.</string>
+    <string name="about_legal_terms">Da karawalo sharayet</string>
+    <string name="about_legal_privacy">Da mahramiyat tagalara</string>
+    <string name="about_legal_addendum">Izafi sharayet</string>
+    <string name="about_title">Da app pa ara</string>
+    <string name="about_contacts">Da jorawunki aria</string>
+    <string name="about_contacts_subject">Da %1$s pa ara pokhtana</string>
+    <string name="about_contacts_hint">Paighamuna da hagha app la lari legal kegi che taso ye takai, aw da hagha app da mahramiyat policy pre pali kegi. Da nooro khalko shakhsi maloomat ma legai.</string>
+    <string name="about_open_failed">Hits app da na shi pranistai.</string>
+    <string name="about_copy">Copy krai</string>
+    <string name="about_version">Da app version</string>
+    <string name="about_copyright">© %1$s %2$s. Tol haquna khwandi di.</string>
+    <string name="about_licences">Da open-source ijazaliki</string>
+    <string name="about_diagnostics_send">Diagnostics legal</string>
+    <string name="about_diagnostics_clear">Diagnostics log pakawal</string>
+    <string name="about_diagnostics_preview">Tash hamda ba legal kegi.</string>
+    <string name="about_diagnostics_empty">Log khali dai.</string>
+</resources>

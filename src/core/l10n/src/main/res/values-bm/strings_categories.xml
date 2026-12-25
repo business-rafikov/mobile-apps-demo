@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Suguya si tɛ yen fɔlɔ</string>
+    <string name="categories_empty_body">I bɛ suguya minnu fara a kan, olu bɛna bɔ yan. Suguya kelen-kelen bɛɛ bɛ se ka suguya dɔgɔmanninw sɔrɔ.</string>
+    <string name="categories_no_match">Suguya si ma bɛn i ka ɲinini ma.</string>
+    <string name="categories_new_title">Suguya kura</string>
+    <string name="categories_name_label">Tɔgɔ</string>
+    <string name="categories_parent_label">Suguya ba</string>
+    <string name="categories_parent_none">Foyi (sanfɛ)</string>
+    <string name="categories_parent_locked">Suguya nin ye suguya dɔgɔmanninw sɔrɔ, o de kosɔn a bɛ to sanfɛ.</string>
+    <string name="categories_unsaved_body">I ye yɛlɛmali minnu kɛ suguya nin na, olu ma mara fɔlɔ. Ni i bɔra sisan, u bɛna tunun.</string>
+    <string name="categories_save_failed">Suguya ma se ka mara. A lajɛ tugun.</string>
+    <string name="categories_missing">Suguya nin tɛ yen tugun.</string>
+    <string name="categories_delete_title">Suguya nin jɔsi?</string>
+    <string name="categories_delete_body">A ka suguya dɔgɔmanninw fana bɛna jɔsi. Sɛbɛnw bɛ to yen; suguya ninnu dɔrɔn bɛ bɔ u la. Nin tɛ se ka segin kɔ.</string>
+    <string name="categories_delete_subcategories">Suguya dɔgɔmanninw: %1$d</string>
+    <string name="categories_delete_items">Sɛbɛn minnu jɛra: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Suguya si tɛ</string>
+    <string name="categories_item_choose">Suguyaw sugandi</string>
+</resources>

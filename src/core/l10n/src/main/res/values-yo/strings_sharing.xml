@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Ímeèlì</string>
+    <string name="sharing_target_more">Síi…</string>
+    <string name="sharing_target_save">Fi pamọ́ sórí ẹ̀rọ</string>
+    <string name="sharing_subject">%1$s – ìgbéjáde dátà, %2$s</string>
+    <string name="sharing_body">Fáìlì tí a so mọ́ ọn: %2$s, àkọsílẹ̀: %1$d</string>
+    <string name="sharing_large_file">Fáìlì yìí tóbi (%1$s). Ọ̀pọ̀ iṣẹ́ ímeèlì kì í gba ohun tó ju 20 MB lọ.</string>
+    <string name="sharing_app_missing">Áàpù yìí kò ṣí. Yan òmíràn.</string>
+    <string name="sharing_file_expired">Fáìlì náà kò sí mọ́. Tún ṣẹ̀dá rẹ̀.</string>
+    <string name="sharing_saved">A ti fi fáìlì pamọ́</string>
+    <string name="sharing_save_failed">A kò lè fi fáìlì náà pamọ́. Tún gbìyànjú.</string>
+    <string name="sharing_history_title">Fáìlì tí a kó jáde àti tí a pín</string>
+    <string name="sharing_history_empty">Kò sí fáìlì síbẹ̀</string>
+    <string name="sharing_history_note">Àkójọ yìí kò fi hàn bóyá fáìlì ti dé.</string>
+    <string name="sharing_history_other_app">Áàpù mìíràn</string>
+    <string name="sharing_history_encrypted">A fi sí àṣírí</string>
+</resources>

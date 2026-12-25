@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ເບີໂທລະສັບບໍ່ຖືກຕ້ອງ. ກະລຸນາແກ້ໄຂ, ຫຼື ເລືອກປະເທດ ແລະ ລຶບຕົວເລກທີ່ເກີນ.</string>
+    <string name="form_phone_country_choose">ເລືອກປະເທດ</string>
+    <string name="form_phone_country_title">ປະເທດຂອງເບີ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ໃຊ້ຫຼ້າສຸດ</string>
+    <string name="form_phone_country_all">ທຸກປະເທດ ແລະ ພາກພື້ນ</string>
+    <string name="form_error_required">ຈຳເປັນ</string>
+    <string name="form_error_not_a_number">ປ້ອນຕົວເລກ.</string>
+    <string name="form_error_ambiguous_number">ຕົວເລກນີ້ບໍ່ຊັດເຈນ. ໃຊ້ %1$s ສຳລັບທົດສະນິຍົມ ແລະ ບໍ່ຕ້ອງໃສ່ຕົວຂັ້ນຫຼັກພັນ.</string>
+    <string name="form_error_format">ຮູບແບບບໍ່ຖືກຕ້ອງ.</string>
+    <string name="form_error_below_min">ຕ້ອງບໍ່ໜ້ອຍກວ່າ %1$s.</string>
+    <string name="form_error_above_max">ຕ້ອງບໍ່ເກີນ %1$s.</string>
+    <string name="form_error_phone_characters">ໃຊ້ສະເພາະຕົວເລກ, +, ຍະຫວ່າງ, ຂີດ ແລະ ວົງເລັບ.</string>
+    <string name="form_error_email">ປ້ອນອີເມວ ເຊັ່ນ name@example.com.</string>
+    <string name="form_error_no_currency">ຍັງບໍ່ໄດ້ຕັ້ງສະກຸນເງິນ. ເລືອກໄດ້ໃນການຕັ້ງຄ່າ.</string>
+    <string name="form_error_scan">ໃຊ້ລະຫັດນີ້ບໍ່ໄດ້. ກະລຸນາອ່ານໃໝ່.</string>
+    <string name="form_error_value">ໃຊ້ຄ່ານີ້ບໍ່ໄດ້. ກະລຸນາປ້ອນໃໝ່.</string>
+    <string name="form_error_messenger_no_phone">ບໍລິການນີ້ບໍ່ຊອກຫາຄົນດ້ວຍເບີໂທລະສັບ. ກະລຸນາປ້ອນຊື່ຜູ້ໃຊ້.</string>
+    <string name="form_error_messenger_username">ຊື່ຜູ້ໃຊ້ ຫຼື ID ນີ້ໃຊ້ກັບບໍລິການນີ້ບໍ່ໄດ້.</string>
+    <string name="form_error_messenger_link">ລິ້ງນີ້ບໍ່ແມ່ນລິ້ງໂປຣໄຟລ໌ຂອງບໍລິການນີ້.</string>
+    <string name="form_error_messenger_workspace">ປ້ອນຊື່ workspace ຈາກທີ່ຢູ່ (name.slack.com).</string>
+    <string name="form_error_messenger_name">ປ້ອນຊື່ແອັບສົ່ງຂໍ້ຄວາມ (ບໍ່ເກີນ 50 ຕົວອັກສອນ).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">ປ້ອນຢ່າງໜ້ອຍ %d ຕົວອັກສອນ.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">ໃຊ້ໄດ້ບໍ່ເກີນ %d ຕົວອັກສອນ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">ໃຊ້ທົດສະນິຍົມໄດ້ບໍ່ເກີນ %d ຕຳແໜ່ງ.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">ເລືອກຢ່າງໜ້ອຍ %d ຕົວເລືອກ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">ເລືອກໄດ້ບໍ່ເກີນ %d ຕົວເລືອກ.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">ບໍ່ໄດ້ຕັ້ງ</string>
+    <string name="form_boolean_yes">ແມ່ນ</string>
+    <string name="form_boolean_no">ບໍ່</string>
+    <string name="form_action_clear">ລ້າງ</string>
+    <string name="form_time_title">ເລືອກເວລາ</string>
+    <string name="form_currency_title">ສະກຸນເງິນ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ເບີໂທລະສັບ</string>
+    <string name="form_messenger_kind_username">ຊື່ຜູ້ໃຊ້</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">ແອັບສົ່ງຂໍ້ຄວາມ</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ສະມາຊິກ</string>
+    <string name="form_scan_none">ຍັງບໍ່ໄດ້ອ່ານ</string>
+    <string name="form_scan_read">ອ່ານຈາກຮູບ</string>
+    <string name="form_scan_read_again">ອ່ານໃໝ່</string>
+    <string name="form_scan_format">ຮູບແບບ: %1$s</string>
+    <string name="form_photos_label">ຮູບ</string>
+    <string name="form_clips_label">ຄລິບສຽງ</string>
+</resources>

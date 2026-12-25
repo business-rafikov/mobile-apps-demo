@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Defal sauvegarde</string>
+    <string name="data_backup_content">Sauvegarde bi ëmb na say bind, nataal ak baat yépp, waaye amul tànneef yi.</string>
+    <string name="data_operation_running">Beneen liggéey mu ngi doon dox ba tey. Xaaral ba mu jeex.</string>
+    <string name="data_restore">Delloo ci sauvegarde</string>
+    <string name="data_restore_choose">Tànnal fisiye sauvegarde bi</string>
+    <string name="data_restore_wrong_password">Baatu-jàll bi baaxul</string>
+    <string name="data_restore_not_backup">Fisiye bii dafa yàqu walla du sauvegarde bu app bii.</string>
+    <string name="data_restore_newer">Sauvegarde bii ñu ngi ko defe ak version bu gëna bees bu app bi. Yeesalal app bi njëkk.</string>
+    <string name="data_restore_merge">Yokk ci done yi fi nekk</string>
+    <string name="data_restore_merge_text">Su bind nekkee ci ñaar yépp, version bi ñu mujj a soppi lañuy denc.</string>
+    <string name="data_restore_replace">Wuutal done yi fi nekk</string>
+    <string name="data_restore_replace_text">Done yi nekk léegi ci app bi yépp lañuy njëkk a far.</string>
+    <string name="data_restore_done">Delloo nañu sauvegarde bi.</string>
+    <string name="data_restore_links">Ñi ngay jokkool te lëkkaloowuñu ak telefon bi: %1$d</string>
+    <string name="data_retention_keep">Denc bind yi diirub</string>
+    <string name="data_retention_forever">Ba fàww</string>
+    <string name="data_retention_custom">Limu fan yi nga bëgg</string>
+    <string name="data_retention_interval">Far bind yi seen jamono weesu</string>
+    <string name="data_interval_daily">Bis bu nekk</string>
+    <string name="data_interval_weekly">Ayu-bis bu nekk</string>
+    <string name="data_interval_biweekly">2 ayu-bis yu nekk</string>
+    <string name="data_interval_monthly">Weer wu nekk (30 fan)</string>
+    <string name="data_retention_tasks">Far liggéey yi seen jamono weesu</string>
+    <string name="data_retention_count">Bind yi ñuy far léegi: %1$s</string>
+    <string name="data_retention_count_tasks">Liggéey yi ñuy far léegi: %1$s</string>
+    <string name="data_retention_notice">Ci réew yu bari, sàrti juuti ak kontaabilite dañuy laaj ñu denc bindi yëngu-yëngu njaay ay at. Yaa wara topp sàrt yooyu.</string>
+    <string name="data_reminder">Fàttalikaayu sauvegarde</string>
+    <string name="data_reminder_off">Fey</string>
+    <string name="data_reminder_text">Yàgg na ñu deful sauvegarde. Su aparey bii réeree walla mu yàqu, say done it dinañu réer.</string>
+    <string name="data_delete_all">Far done yépp</string>
+    <string name="data_delete_all_text">Done yépp ak tànneefi app bii dinañu leen far ci aparey bii. Fichier yi nga denc walla nga yónnee dinañu des.</string>
+    <string name="data_storage_alert">Dencukaay bi daanaka fees na: %1$s a des. Su demee nii, mën na jeex balaa yàgg. Wàcceel bérab, walla nga def sauvegarde te far bind yu yàgg yi walla wàññi “%2$s”.</string>
+    <string name="data_storage_settings">Tànneefi dencukaay</string>
+    <string name="data_settings_open">Tànneefi done</string>
+    <string name="data_storage_close">Tëj</string>
+    <string name="data_damaged">Done app bii dañoo yàqu. Dara fariwul.</string>
+</resources>

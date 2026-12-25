@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Hna a la awm lo</string>
+    <string name="tasks_empty_body">I hna belhte hi hetah hian a lang ang.</string>
+    <string name="tasks_no_match">I thlitna nen inmil hna a awm lo.</string>
+    <string name="tasks_new_title">Hna thar</string>
+    <string name="tasks_show_done">Hna zawh tawhte entir rawh</string>
+    <string name="tasks_description_label">Hrilhfiahna</string>
+    <string name="tasks_details_label">A kimchang</string>
+    <string name="tasks_severity_label">Pawimawh zawng</string>
+    <string name="tasks_severity_standard">Pangngai</string>
+    <string name="tasks_severity_important">Pawimawh</string>
+    <string name="tasks_severity_critical">Pawimawh lutuk</string>
+    <string name="tasks_type_task">Hna</string>
+    <string name="tasks_type_issue">Harsatna</string>
+    <string name="tasks_deadline_label">Hun tawp</string>
+    <string name="tasks_cost_label">Senso</string>
+    <string name="tasks_done_label">Zawh tawh</string>
+    <string name="tasks_assignee_label">Mawhphurtu</string>
+    <string name="tasks_assignee_choose">Mawhphurtu thlang rawh</string>
+    <string name="tasks_item_choose">Hna thlang rawh</string>
+</resources>

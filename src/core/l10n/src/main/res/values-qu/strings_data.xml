@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backupta ruway</string>
+    <string name="data_backup_content">Backupqa tukuy qillqaykikunata, fotoykikunata, audioykikunatawan hap\'in, ajustesta mana.</string>
+    <string name="data_operation_running">Huk ruwayraqmi purichkan. Tukukunankama suyay.</string>
+    <string name="data_restore">Backupmanta kutichiy</string>
+    <string name="data_restore_choose">Backup archivota akllay</string>
+    <string name="data_restore_wrong_password">Pakasqa simi mana allinchu</string>
+    <string name="data_restore_not_backup">Kay archivoqa waqllisqa utaq manam kay apppa backupninchu.</string>
+    <string name="data_restore_newer">Kay backupqa apppa aswan musuq versionninwan ruwasqa. Ñawpaqta appta musuqyachiy.</string>
+    <string name="data_restore_merge">Kaq willakuykunaman yapay</string>
+    <string name="data_restore_merge_text">Qillqa iskayninpi kaptinqa, qhipa tikrasqa version waqaychasqa kanqa.</string>
+    <string name="data_restore_replace">Kaq willakuykunata rantiy</string>
+    <string name="data_restore_replace_text">Kunan apppi kaq tukuy willakuykuna ñawpaqta qichusqa kanqa.</string>
+    <string name="data_restore_done">Backupqa kutichisqañam.</string>
+    <string name="data_restore_links">Telefonopi tinkinakuywan mana t\'inkisqañachu willanakuykuna: %1$d</string>
+    <string name="data_retention_keep">Qillqakunata waqaychay</string>
+    <string name="data_retention_forever">Wiñaypaq</string>
+    <string name="data_retention_custom">Munasqayki p\'unchay yupay</string>
+    <string name="data_retention_interval">Tukukuq qillqakunata chinkachiy</string>
+    <string name="data_interval_daily">Sapa p\'unchay</string>
+    <string name="data_interval_weekly">Sapa simana</string>
+    <string name="data_interval_biweekly">Sapa 2 simana</string>
+    <string name="data_interval_monthly">Sapa killa (30 p\'unchay)</string>
+    <string name="data_retention_tasks">Tukukuq llamk\'aykunata chinkachiy</string>
+    <string name="data_retention_count">Kunan chinkachina qillqakuna: %1$s</string>
+    <string name="data_retention_count_tasks">Kunan chinkachina llamk\'aykuna: %1$s</string>
+    <string name="data_retention_notice">Achka suyukunapi, impuestomanta contabilidadmantapas kamachiykunaqa negocio qillqakunata achka wata waqaychanata mañakun. Qanmi chaykunata hunt\'anayki.</string>
+    <string name="data_reminder">Backup yuyachiq</string>
+    <string name="data_reminder_off">Wañuchisqa</string>
+    <string name="data_reminder_text">Unayñam mana backup rurasqachu. Kay dispositivo chinkaptin utaq p\'akikuptin, willayniykikunapas chinkanqam.</string>
+    <string name="data_delete_all">Tukuy willaykunata chinkachiy</string>
+    <string name="data_delete_all_text">Kay appmanta tukuy willaykuna ajusteskunapas kay dispositivomanta chinkachisqa kanqa. Waqaychasqayki utaq apachisqayki archivokunaqa qhipanqam.</string>
+    <string name="data_storage_alert">Waqaychanaqa yaqa huntasqañam: %1$s chusaq. Kayna kaptinqa utqaymi tukukunman. Kitita chusaqyachiy, utaq backupta ruraspa mawk\'a qillqakunata chinkachiy utaq “%2$s” pisiyachiy.</string>
+    <string name="data_storage_settings">Waqaychana ajustes</string>
+    <string name="data_settings_open">Willaykuna ajustes</string>
+    <string name="data_storage_close">Wichqay</string>
+    <string name="data_damaged">Kay apppa willaykunan waqllisqa. Manan imapas chinkachisqachu.</string>
+</resources>

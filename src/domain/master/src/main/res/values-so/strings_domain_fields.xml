@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Cinwaan</string>
+    <string name="domain_fields_description_label">Sharraxaad</string>
+    <string name="domain_fields_rate_label">Heerka</string>
+    <string name="domain_fields_enabled_label">Shidan</string>
+    <string name="domain_fields_phone_label">Taleefan</string>
+    <string name="domain_fields_photos_label">Sawirro</string>
+    <string name="domain_fields_voice_notes_label">Qoraallo cod ah</string>
+    <string name="domain_fields_reference_qr_label">QR tixraac</string>
+    <string name="domain_fields_barcode_label">Baarkood</string>
+</resources>

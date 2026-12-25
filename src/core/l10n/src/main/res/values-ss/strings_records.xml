@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Kute emarekhodi okwanyalo</string>
+    <string name="records_empty_body_add">Emarekhodi lowengetako atawuvela lapha.</string>
+    <string name="records_load_failed">Emarekhodi akhonanga kulayishwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Hlela: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nobe yini</string>
+    <string name="records_no_match">Kute emarekhodi lafana nekusesha noma netihlungi takho.</string>
+    <string name="records_clear_search_and_filters">Sula kusesha netihlungi</string>
+    <string name="records_delete_title">Sula lirekhodi leli?</string>
+    <string name="records_delete_body">Titfombe talo, imisindvo, tixhumanisi kanye netinguco letingakagcinwa nato titawusulwa. Loku akukhoni kubuyiselwa emuva.</string>
+    <string name="records_delete_photos">Titfombe: %1$d</string>
+    <string name="records_delete_clips">Imisindvo: %1$d</string>
+    <string name="records_delete_many_title">Sula emarekhodi lakhetsiwe?</string>
+    <string name="records_delete_many_body">Titfombe tawo, imisindvo, tixhumanisi kanye netinguco letingakagcinwa nato titawusulwa. Loku akukhoni kubuyiselwa emuva.</string>
+    <string name="records_selected_count">Lakhetsiwe: %1$d</string>
+    <string name="records_select_all">Khetsa konkhe</string>
+    <string name="records_delete_failed">Kusula kwehlulekile. Zama futsi.</string>
+    <string name="records_missing">Lirekhodi leli alisekho.</string>
+    <string name="records_item_none">Kute emarekhodi</string>
+    <string name="records_item_choose">Khetsa emarekhodi</string>
+    <string name="records_filter_more">Letinye tihlungi</string>
+    <string name="records_filter_form_body">Ikhombisa emarekhodi lahambelana nalokungenani kukhetsa kunye ecenjini ngalinye lolisebentisako. Sigaba sifaka tigatjana taso.</string>
+    <string name="records_filter_task_types">Tinhlobo temisebenti</string>
+    <string name="records_filter_apply">Khombisa emarekhodi</string>
+</resources>

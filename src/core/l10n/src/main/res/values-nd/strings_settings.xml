@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Okuvamileyo</string>
+    <string name="settings_section_data">Idatha</string>
+    <string name="settings_language">Ulimi lwe-app</string>
+    <string name="settings_system_default">Okwesistimu</string>
+    <string name="settings_region">Isimo sesigaba</string>
+    <string name="settings_theme">Isimo</string>
+    <string name="settings_theme_light">Ukukhanya</string>
+    <string name="settings_theme_dark">Ubumnyama</string>
+    <string name="settings_currency_change">Izimali esezifakiwe zihlala zilenombolo ezifananayo, zitshengiswa kuphela ngemali entsha.</string>
+    <string name="settings_icon_style">Isimo sezithonjana</string>
+    <string name="settings_icon_multicolored">Imibala eminengi</string>
+    <string name="settings_icon_black_white">Okumnyama lokumhlophe</string>
+    <string name="settings_export_format">Isimo esijwayelekileyo</string>
+    <string name="settings_export_delimiter">Isehlukanisi se-CSV</string>
+    <string name="settings_delimiter_region">Ngokwesigaba</string>
+    <string name="settings_delimiter_comma">Ikhoma (,)</string>
+    <string name="settings_delimiter_semicolon">Isemikholoni (;)</string>
+    <string name="settings_delimiter_tab">Ithebhu</string>
+    <string name="settings_export_language">Ulimi lokukhupha</string>
+    <string name="settings_same_as_app">Njenge-app</string>
+    <string name="settings_export_region">Isimo sesigaba sokukhupha</string>
+    <string name="settings_export_machine">Okwamakhompiyutha (ISO)</string>
+    <string name="settings_export_value_keys">Faka amakhodi amanani</string>
+    <string name="settings_export_recipient">Umamukeli we-imeyili ojwayelekileyo</string>
+    <string name="settings_export_subject">Isihloko se-imeyili</string>
+    <string name="settings_export_notice">Tshengisa isaziso semfihlo mandulo kokukhupha</string>
+    <string name="settings_search_accents">Ukudinga akunanzi izimpawu zelizwi</string>
+</resources>

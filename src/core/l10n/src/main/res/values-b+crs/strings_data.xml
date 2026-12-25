@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Fer en backup</string>
+    <string name="data_backup_content">Backup i annan tou ou rezistr, foto ek klip odyo, me pa paramet.</string>
+    <string name="data_operation_running">En lot travay i ankor pe marse. Esper ziska i fini.</string>
+    <string name="data_restore">Restor depi backup</string>
+    <string name="data_restore_choose">Swazir fisye backup</string>
+    <string name="data_restore_wrong_password">Modpas pa korek</string>
+    <string name="data_restore_not_backup">Sa fisye in domaze oubyen i pa en backup sa app.</string>
+    <string name="data_restore_newer">Sa backup in ganny fer avek en version app pli nouvo. Met app azour avan.</string>
+    <string name="data_restore_merge">Azout avek bann done ki la</string>
+    <string name="data_restore_merge_text">Si en rezistr i dan tou le de, dernyen version ki\'n sanze i reste.</string>
+    <string name="data_restore_replace">Ranplas bann done ki la</string>
+    <string name="data_restore_replace_text">Tou done ki dan app aprezan i ganny efase avan.</string>
+    <string name="data_restore_done">Backup in ganny restore.</string>
+    <string name="data_restore_links">Bann kontak ki nepli lyen avek en kontak telefonn: %1$d</string>
+    <string name="data_retention_keep">Gard rezistr pandan</string>
+    <string name="data_retention_forever">Pour touzour</string>
+    <string name="data_retention_custom">Ou prop kantite zour</string>
+    <string name="data_retention_interval">Efase rezistr ki\'n expire</string>
+    <string name="data_interval_daily">Toulezour</string>
+    <string name="data_interval_weekly">Tou le semenn</string>
+    <string name="data_interval_biweekly">Tou le 2 semenn</string>
+    <string name="data_interval_monthly">Tou le mwan (30 zour)</string>
+    <string name="data_retention_tasks">Efase travay ki\'n expire</string>
+    <string name="data_retention_count">Rezistr pour efase aprezan: %1$s</string>
+    <string name="data_retention_count_tasks">Travay pour efase aprezan: %1$s</string>
+    <string name="data_retention_notice">Dan bokou pei, lalwa lo taks ek kontabilite i demande ki rezistr biznes i ganny garde pandan plizyer lannen. Ou responsab pour swiv sa bann lalwa.</string>
+    <string name="data_reminder">Rapel backup</string>
+    <string name="data_reminder_off">Etenn</string>
+    <string name="data_reminder_text">Napa backup ki\'n ganny fer depi en pe letan. Si sa laparey i perdi oubyen kase, ou done osi i perdi.</string>
+    <string name="data_delete_all">Efase tou done</string>
+    <string name="data_delete_all_text">Tou done ek paramet sa app pou ganny efase lo sa laparey. Bann fisye ki ou\'n sov oubyen avoye i reste.</string>
+    <string name="data_storage_alert">Stokaz i preski plen: %1$s lib. Dan sa ritm, i kapab fini byento. Liber lespas, oubyen fer en backup e efase vye rezistr oubyen redwir “%2$s”.</string>
+    <string name="data_storage_settings">Paramet stokaz</string>
+    <string name="data_settings_open">Paramet done</string>
+    <string name="data_storage_close">Fermen</string>
+    <string name="data_damaged">Done sa app in andomaze. Nanryen pa\'n ganny efase.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Vyose</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Chiyowoyero cha app</string>
+    <string name="settings_system_default">Vya sistemu</string>
+    <string name="settings_region">Kawonekero ka chigaŵa</string>
+    <string name="settings_theme">Kawonekero</string>
+    <string name="settings_theme_light">Kungweruka</string>
+    <string name="settings_theme_dark">Mdima</string>
+    <string name="settings_currency_change">Ndalama izo zalembeka kale zikhalenge manambara gheneghara, zikuŵoneka waka mu ndalama ziphya.</string>
+    <string name="settings_icon_style">Kawonekero ka vithuzi</string>
+    <string name="settings_icon_multicolored">Mitundu yinandi</string>
+    <string name="settings_icon_black_white">Mfipa na mtuŵa</string>
+    <string name="settings_export_format">Kapangiro ka nyengo zose</string>
+    <string name="settings_export_delimiter">Chakupatulira CSV</string>
+    <string name="settings_delimiter_region">Mwakuyana na chigaŵa</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Chiyowoyero chakufumiskira</string>
+    <string name="settings_same_as_app">Nga ni app</string>
+    <string name="settings_export_region">Kawonekero ka chigaŵa kakufumiskira</string>
+    <string name="settings_export_machine">Vya makompyuta (ISO)</string>
+    <string name="settings_export_value_keys">Sazgamo makodi gha mitengo</string>
+    <string name="settings_export_recipient">Wakupokera email nyengo zose</string>
+    <string name="settings_export_subject">Mutu wa email</string>
+    <string name="settings_export_notice">Longorani chimanyisko cha chisisi pambere mundafumiske</string>
+    <string name="settings_search_accents">Kupenja kukulekako vimanyikwiro vya mazgu</string>
+</resources>

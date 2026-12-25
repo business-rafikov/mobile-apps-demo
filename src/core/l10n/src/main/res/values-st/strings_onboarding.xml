@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Kgetha puo ya hao</string>
+    <string name="onboarding_continue">Tswela pele</string>
+    <string name="onboarding_adult_title">Na o dilemo tse 18 kapa ho feta?</string>
+    <string name="onboarding_adult_body">App ena ke ya batho ba baholo feela. Ka kopo netefatsa hore o dilemo tse 18 kapa ho feta.</string>
+    <string name="onboarding_adult_yes">E, ke dilemo tse 18+</string>
+    <string name="onboarding_adult_no">Tjhe</string>
+    <string name="onboarding_not_adult_title">Batho ba baholo feela</string>
+    <string name="onboarding_not_adult_body">O tlameha ho ba dilemo tse 18 kapa ho feta ho sebedisa app ena.</string>
+    <string name="onboarding_close_app">Kwala app</string>
+    <string name="onboarding_terms_title">Melawana le lekunutu</string>
+    <string name="onboarding_terms_body">Ka kopo bula mme o bale tokomane ka nngwe e ka tlase. Ka ho tobetsa Amohela, o dumellana le Melawana ya Tshebediso mme o netefatsa hore o badile Leano la Lekunutu.</string>
+    <string name="onboarding_terms_updated_title">Melawana e ntjhafaditsweng</string>
+    <string name="onboarding_terms_updated_body">Ditokomane tsa rona tsa molao di fetohile. Ka kopo bula mme o bale tokomane ka nngwe e ka tlase, ebe o tobetsa Amohela ho tswela pele ho sebedisa app.</string>
+    <string name="onboarding_terms_opened">E butswe</string>
+    <string name="onboarding_terms_not_opened">Ha e eso bulwe</string>
+    <string name="onboarding_terms_open_hint">Bula tokomane ka nngwe hore Amohela e sebetse.</string>
+    <string name="onboarding_terms_accept">Amohela</string>
+    <string name="onboarding_encryption_title">Dintlha tsa hao le ho pata</string>
+    <string name="onboarding_encryption_body">Ka ho iketsahalla, dintlha tsa hao di bolokwa di sa patwa sesebedisweng sena. Haeba o batla ho pata, e bule pele o kenya dintlha tsa bohlokwa: dintlha tse kileng tsa bolokwa di sa patwa di ke ke tsa hlakolwa ka botshepehi polokelong ya sesebediswa hamorao.</string>
+    <string name="onboarding_encryption_turn_on">Bula ho pata</string>
+    <string name="onboarding_encryption_not_now">Eseng hona jwale</string>
+    <string name="onboarding_region_title">Naha le tjhelete</string>
+    <string name="onboarding_region_body">Naha ya hao e laola kamoo dinomoro, matsatsi le dinomoro tsa mohala di bontshwang kateng. Tjhelete e sebediswa bakeng sa ditjhelete tsohle ka hara app.</string>
+    <string name="onboarding_region_country_label">Naha kapa sebaka</string>
+    <string name="onboarding_region_currency_choose">Kgetha tjhelete</string>
+</resources>

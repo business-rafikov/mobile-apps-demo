@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">بیک اپ جوړول</string>
+    <string name="data_backup_content">بیک اپ ستاسو ټول ریکارډونه، انځورونه او غږیز کلیپونه لري، خو ترتیبات نه لري.</string>
+    <string name="data_operation_running">بل کار لا روان دی. تر پای ته رسېدو پورې یې انتظار وکړئ.</string>
+    <string name="data_restore">له بیک اپ بېرته راګرځول</string>
+    <string name="data_restore_choose">د بیک اپ فایل ټاکل</string>
+    <string name="data_restore_wrong_password">پټنوم ناسم دی</string>
+    <string name="data_restore_not_backup">دا فایل خراب دی یا د دې اپ بیک اپ نه دی.</string>
+    <string name="data_restore_newer">دا بیک اپ د اپ په نوې نسخه جوړ شوی دی. لومړی اپ تازه کړئ.</string>
+    <string name="data_restore_merge">موجودو معلوماتو ته زیاتول</string>
+    <string name="data_restore_merge_text">که یو ریکارډ په دواړو کې وي، وروستۍ بدله شوې نسخه ساتل کېږي.</string>
+    <string name="data_restore_replace">د موجودو معلوماتو ځای نیول</string>
+    <string name="data_restore_replace_text">لومړی ټول هغه معلومات ړنګېږي چې اوس په اپ کې دي.</string>
+    <string name="data_restore_done">بیک اپ بېرته راوګرځول شو.</string>
+    <string name="data_restore_links">هغه اړیکې چې نور د تلیفون له اړیکې سره نه دي نښلول شوې: %1$d</string>
+    <string name="data_retention_keep">د ریکارډونو د ساتلو موده</string>
+    <string name="data_retention_forever">د تل لپاره</string>
+    <string name="data_retention_custom">د ورځو خپله شمېره</string>
+    <string name="data_retention_interval">تېر شوي ریکارډونه ړنګول</string>
+    <string name="data_interval_daily">هره ورځ</string>
+    <string name="data_interval_weekly">هره اونۍ</string>
+    <string name="data_interval_biweekly">هرې ۲ اونۍ</string>
+    <string name="data_interval_monthly">هره میاشت (۳۰ ورځې)</string>
+    <string name="data_retention_tasks">تېرې شوې دندې ړنګول</string>
+    <string name="data_retention_count">ریکارډونه چې اوس ړنګېږي: %1$s</string>
+    <string name="data_retention_count_tasks">دندې چې اوس ړنګېږي: %1$s</string>
+    <string name="data_retention_notice">په ډېرو هېوادونو کې د مالیې او محاسبې قوانین غواړي چې د سوداګرۍ ریکارډونه څو کاله وساتل شي. د هغوی پلي کول ستاسو مسؤولیت دی.</string>
+    <string name="data_reminder">د بیک اپ یادونه</string>
+    <string name="data_reminder_off">بند</string>
+    <string name="data_reminder_text">له یوې مودې راهیسې بیک اپ نه دی جوړ شوی. که دا وسیله ورکه یا خرابه شي، ستاسو معلومات به هم ورک شي.</string>
+    <string name="data_delete_all">ټول معلومات ړنګول</string>
+    <string name="data_delete_all_text">د دې اپ ټول معلومات او ترتیبات به له دې وسیلې ړنګ شي. هغه فایلونه چې تاسو خوندي کړي یا لېږلي دي، پاتې کېږي.</string>
+    <string name="data_storage_alert">زېرمه نږدې ډکه ده: %1$s خالي. په دې چټکتیا به ژر خلاصه شي. ځای خالي کړئ، یا بیک اپ جوړ کړئ او زاړه ریکارډونه ړنګ کړئ یا «%2$s» لنډ کړئ.</string>
+    <string name="data_storage_settings">د زېرمې ترتیبات</string>
+    <string name="data_settings_open">د معلوماتو ترتیبات</string>
+    <string name="data_storage_close">بندول</string>
+    <string name="data_damaged">د دې اپ معلومات خراب شوي دي. هېڅ شی نه دی ړنګ شوی.</string>
+</resources>

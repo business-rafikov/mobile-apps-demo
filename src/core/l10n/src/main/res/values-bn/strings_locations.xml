@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">এখনো কোনো অবস্থান নেই</string>
+    <string name="locations_no_match">আপনার ফিল্টারের সঙ্গে কোনো অবস্থান মেলেনি।</string>
+    <string name="locations_new_title">নতুন অবস্থান</string>
+    <string name="locations_coordinates_label">স্থানাঙ্ক</string>
+    <string name="locations_coordinates_get">স্থানাঙ্ক নিন</string>
+    <string name="locations_latitude">অক্ষাংশ</string>
+    <string name="locations_longitude">দ্রাঘিমাংশ</string>
+    <string name="locations_accuracy">নির্ভুলতা</string>
+    <string name="locations_accuracy_meters">নির্ভুলতা (m)</string>
+    <string name="locations_measured">পরিমাপের সময়</string>
+    <string name="locations_coordinates_explanation">অ্যাপটি সর্বোচ্চ ৩০ সেকেন্ড এই ডিভাইসের অবস্থান পড়ে এবং সবচেয়ে নির্ভুল ফলাফলটি রাখে।</string>
+    <string name="locations_precise">নির্ভুল</string>
+    <string name="locations_approximate">আনুমানিক</string>
+    <string name="locations_failed">অবস্থান নির্ণয় করা যায়নি।</string>
+    <string name="locations_off">এই ডিভাইসে লোকেশন বন্ধ আছে।</string>
+    <string name="locations_permission_off">অ্যাপটি এই ডিভাইসের লোকেশন ব্যবহার করতে পারে না। আপনি সেটিংসে অনুমতি দিতে পারেন।</string>
+    <string name="locations_item_choose">অবস্থান বাছুন</string>
+</resources>

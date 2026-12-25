@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Etiyaalaike kono record naai</string>
+    <string name="records_empty_body_add">Apuni jog karaa record iyaat dekhaa yaay.</string>
+    <string name="records_load_failed">Record laod karib paraa nagol.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Yikono</string>
+    <string name="records_no_match">Aaponaar xandhaan baa philtaarar xaite kono record nimile.</string>
+    <string name="records_clear_search_and_filters">Xandhaan aaru philtaar masak</string>
+    <string name="records_delete_title">Ei recordto masibane?</string>
+    <string name="records_delete_body">Iyaar photo, audio clip, sanjog aaru save nakaraa salsalanio masaa hob. Eito ubhataab nowaari.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Baachani karaa recordbor masibane?</string>
+    <string name="records_delete_many_body">Seibor photo, audio clip, sanjog aaru save nakaraa salsalanio masaa hob. Eito ubhataab nowaari.</string>
+    <string name="records_selected_count">Baachani karaa: %1$d</string>
+    <string name="records_select_all">Sakalo baachak</string>
+    <string name="records_delete_failed">Masib paraa nagol. Punar sextaa karak.</string>
+    <string name="records_missing">Ei recordto aaru naai.</string>
+    <string name="records_item_none">Kono record naai</string>
+    <string name="records_item_choose">Record baachak</string>
+    <string name="records_filter_more">Adhik filter</string>
+    <string name="records_filter_form_body">Aapuni byawahaar karaa pratito gotar ati kameo etaa baachanir soite milaa record dekhuwaay. Srenit iyaar upasreniyo antarbhukta.</string>
+    <string name="records_filter_task_types">Kaamar prakaar</string>
+    <string name="records_filter_apply">Record dekhuwaaok</string>
+</resources>

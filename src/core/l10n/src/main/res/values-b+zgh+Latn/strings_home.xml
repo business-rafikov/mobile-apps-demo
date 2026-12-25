@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ifrdisn</string>
+    <string name="home_section_tasks">Tiwuriwin</string>
+    <string name="home_section_contacts">Inmyawaḍn</string>
+    <string name="home_section_groups">Tirabbutin</string>
+    <string name="home_section_categories">Taggayin</string>
+    <string name="home_section_locations">Idɣarn</string>
+    <string name="home_section_settings">Iɣewwaren</string>
+    <string name="home_action_new_item">Afrdis amaynu</string>
+</resources>

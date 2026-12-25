@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Amagul benn xeet</string>
+    <string name="categories_empty_body">Xeet yi nga yokk dinañu feeñ fii. Benn-benn xeet mën na am ay xeet yu ndaw.</string>
+    <string name="categories_no_match">Amul benn xeet bu dëppoo ak li ngay seet.</string>
+    <string name="categories_new_title">Xeet bu bees</string>
+    <string name="categories_name_label">Tur</string>
+    <string name="categories_parent_label">Xeet bu mag</string>
+    <string name="categories_parent_none">Dara (kaw)</string>
+    <string name="categories_parent_locked">Xeet bii am na ay xeet yu ndaw, moo tax mu des ci kaw.</string>
+    <string name="categories_unsaved_body">Coppite yi nga def ci xeet bii dencuñu leen ba tey. Bu ngeen génnee leegi, dinañu réer.</string>
+    <string name="categories_save_failed">Mënuñu woon a denc xeet bi. Jéemaatal.</string>
+    <string name="categories_missing">Xeet bii amatul.</string>
+    <string name="categories_delete_title">Far xeet bii?</string>
+    <string name="categories_delete_body">Ay xeet yu ndaw yi dinañu leen far itam. Bind yi dinañu des; dinañu ñàkk xeet yii rekk. Loolu manuñu ko dellu ginnaaw.</string>
+    <string name="categories_delete_subcategories">Xeet yu ndaw: %1$d</string>
+    <string name="categories_delete_items">Bind yu ñu lëkkale: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Amul xeet</string>
+    <string name="categories_item_choose">Tànn xeet yi</string>
+</resources>

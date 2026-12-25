@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR vaanchavun</string>
+    <string name="capture_qr_tips_body">QR tamaaraa photaamaanthee aa ja device par vanchaay chhe. Saaraa parinaam maate:\n• Maatr ek QR no photo lo. Photaamaan anek alag-alag QR hoy to ekey vanchaato nathee.\n• Aakho QR photaamaan raakho, tenee aasapaasanee aachhee kinaaree sahit.\n• Khaataree karo ke QR spasht, saaraa prakaashamaan, bahu naano naheen ane saamethee leedhelo hoy.\n• Chamak, gadee ane valelee sapaateeo taalo.\nKetalaak QR vaanchee shakaataa nathee: Kharaab thayelaa athavaa bahu shanagaarelaa (motaa logo, ochho contrast), Micro QR ane lanbachoras QR jevaa naanaa prakaaro, anek jodaayelaa kodamaan vahenchaayelaa QR ane barcodenaa any prakaaro.</string>
+    <string name="capture_barcode_tips_title">Barcode vaanchavo</string>
+    <string name="capture_barcode_tips_body">Barcode tamaaraa photaamaanthee aa ja device par vanchaay chhe. Saaraa parinaam maate:\n• Maatr ek barcodeno photo lo. Photaamaan anek alag-alag barcode hoy to ekey vanchaato nathee.\n• Aakho barcode photaamaan raakho, banne chhedaanaa aachhaa bhaag sahit.\n• Camera seedho ane etalo najeek raakho ke rekhaao photaanee paholaaeeno moto bhaag bharee de, ane te spasht hovaanee khaataree karo.\n• Chamak ane valelee sapaateeo taalo.\nKetalaak barcode vaanchee shakaataa nathee: Kharaab thayelaa, kapaayelaa ke bahu naanaa, ekabeejaa par gothavelaa barcode ane QR jevaa 2D kod.</string>
+    <string name="capture_action_save">Save karo</string>
+    <string name="capture_saved">Record save thayo</string>
+    <string name="capture_save_failed">Record sev thaee shakyo naheen. Pharee prayaas karo.</string>
+    <string name="capture_unsaved_title">Bharelee maahitee kaadhee naakho?</string>
+    <string name="capture_unsaved_body">Aa record hajee save thayo nathee. Hamanaan bahaar jasho to tamaaree bharelee maahitee khovaaee jashe.</string>
+    <string name="capture_unsaved_discard">Kaadhee naakho</string>
+    <string name="capture_unsaved_keep">Pheraphaar chaalu</string>
+    <string name="capture_draft_resume_text">Tamaaree paase %1$s no ek sev na thayelo record chhe.</string>
+    <string name="capture_draft_resume_changes_text">Tamaaree paase %1$s naa sev na thayelaa pheraphaaro chhe.</string>
+    <string name="capture_draft_resume">Chaalu raakho</string>
+    <string name="capture_draft_discard">Tene kaadhee naakho</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d maanthee %1$d photo</item>
+        <item quantity="other">%2$d maanthee %1$d photaa</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ochhaamaan ochho %d photo umero.</item>
+        <item quantity="other">Ochhaamaan ochhaa %d photaa umero.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo lo</string>
+    <string name="capture_photo_choose">Photaa pasand karo</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Aagal</string>
+    <string name="capture_attachment_later">Paachhal</string>
+    <string name="capture_attachment_remove">Door karo</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d maanthee %1$d audio clip</item>
+        <item quantity="other">%2$d maanthee %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ochhaamaan ochhee %d audio clip umero.</item>
+        <item quantity="other">Ochhaamaan ochhee %d audio clip umero.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Darek clip vadhumaan vadhu %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalaavo</string>
+    <string name="capture_audio_stop_playback">Roko</string>
+    <string name="capture_audio_record">Record karo</string>
+    <string name="capture_audio_choose">Audio fileo pasand karo</string>
+    <string name="capture_audio_recording">Record thaee rahyun chhe %1$s</string>
+    <string name="capture_audio_stop_recording">Roko</string>
+    <string name="capture_media_processing">Prakriyaa chaalu chhe…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karavaa maate aa appane microphonenee jaroor chhe. Tame clip record karo tyaare ja te record kare chhe ane clip aa ja device par raakhe chhe.</string>
+    <string name="capture_microphone_continue">Chaalu raakho</string>
+    <string name="capture_microphone_off">Aa app maate microphonenee paravaanagee bandh chhe, tethee te record karee shakatee nathee. Tame appanaa settingsamaan te chaalu karee shako chho, athavaa tenaa badale audio fileo umeree shako chho.</string>
+    <string name="capture_microphone_settings">Settings kholo</string>
+    <string name="capture_scan_take_picture">Photo lo</string>
+    <string name="capture_scan_choose_picture">Photo pasand karo</string>
+    <string name="capture_scan_not_found">Photaamaan koee kod malyo nathee. Soochano juo ane pharee prayaas karo.</string>
+    <string name="capture_scan_several">Photaamaan anek kod chhe. Maatr ek kodano photo lo.</string>
+    <string name="capture_scan_unreadable">Aa photo vaanchee shakaato nathee.</string>
+    <string name="capture_photo_limit">Recordmaan pahelethee ja mahattam photaa chhe.</string>
+    <string name="capture_photo_unreadable">Aa photo vaaparee shakaato nathee.</string>
+    <string name="capture_audio_limit">Recordmaan pahelethee ja mahattam audio clip chhe.</string>
+    <string name="capture_audio_too_long">Aa audio clip bahu laanbee chhe.</string>
+    <string name="capture_audio_unreadable">Aa audio file vaaparee shakaatee nathee.</string>
+    <string name="capture_audio_recording_failed">Recording sharoo thaee shakyun naheen. Pharee prayaas karo.</string>
+    <string name="capture_audio_playback_failed">Aa audio clip chalaavee shakaatee nathee.</string>
+</resources>

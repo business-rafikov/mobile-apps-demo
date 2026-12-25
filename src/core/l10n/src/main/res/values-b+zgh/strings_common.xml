@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ⵓⵖⴰⵍ</string>
+    <string name="common_busy">ⴰⵅⴷⴷⵉⵎ…</string>
+    <string name="common_busy_still_working">ⵎⴰⵣⴰⵍ ⴰⵅⴷⴷⵉⵎ. ⵢⵣⵎⵔ ⴰⴷ ⵢⵟⵟⴼ ⴽⵔⴰ ⵏ ⵡⴰⴽⵓⴷ.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">ⵙⵙⵔ</string>
+    <string name="common_search_label">ⵔⵣⵓ</string>
+    <string name="common_search_nothing_found">ⵓⵍⴰⵛ ⴰⵢⵏ ⵢⵜⵜⵡⴰⴼⵏ</string>
+    <string name="common_action_retry">ⵄⵔⴹ ⵜⵉⴽⴽⵍⵜ ⵏⵏⵉⴹⵏ</string>
+    <string name="common_action_home">ⴰⵙⵏⵓⴱⴳ</string>
+    <string name="common_action_filter">ⵙⵣⴷⴳ</string>
+    <string name="common_action_add_new">ⵔⵏⵓ ⴰⵎⴰⵢⵏⵓ</string>
+    <string name="common_action_delete">ⴽⴽⵙ</string>
+    <string name="common_action_done">ⵉⴽⵎⵎⵍ</string>
+    <string name="common_action_export">ⵙⵙⵓⴼⵖ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">ⴰⵙⵙⵔ…</string>
+    <string name="common_progress_cancel_title">ⵉⵙ ⴰⴷ ⵉⵃⴱⵙ ⴷⵖⵉ?</string>
+    <string name="common_progress_cancel_body">ⴰⵢⵏⵏⴰ ⵉⵜⵜⵓⵙⴽⴰⵔⵏ ⴰⵔ ⴷⵖⵉ ⴰⴷ ⵉⵜⵜⵓⴽⴽⵙ.</string>
+    <string name="common_progress_cancel_confirm">ⵃⴱⵙ</string>
+    <string name="common_progress_cancel_keep">ⴽⵎⵎⵍ</string>
+</resources>

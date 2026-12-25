@@ -1,0 +1,11 @@
+{"version": 1, "groups": [
+    {"id": "africa_european", "languages": ["en", "fr", "pt", "af"]},
+    {"id": "africa_indigenous", "languages": ["ar", "am", "om", "so", "mg", "sw", "ln", "ha", "yo", "ig", "zu", "ff", "ak", "bm", "wo", "ti", "lg", "ktu", "xh", "sn", "ny", "umb", "din", "ee", "fon", "ki", "aa", "st", "tn", "bem", "dje", "ts", "zgh", "rw", "rn", "af", "nso", "lua", "sg", "kri", "nd", "ss", "nr", "ve", "luo", "kab", "kg", "gaa", "tum", "kea", "crs", "wes"]},
+    {"id": "central_asia", "languages": ["kk", "ky", "uz", "tg"]},
+    {"id": "east_asia", "languages": ["zh-Hans", "ja", "ko", "mn", "bo", "yue"]},
+    {"id": "europe", "languages": ["en", "fr", "es", "pt"]},
+    {"id": "south_asia", "languages": ["en", "pa", "ur", "hi", "mr", "te", "ta", "bn", "gu", "kn", "or", "ml", "si", "fa-AF", "ps", "sd", "mai", "ne", "as", "ks", "bal", "awa", "mwr", "doi", "gom", "hne", "mag", "skr", "dv", "lus", "bo"]},
+    {"id": "latin_america", "languages": ["es", "pt", "ht", "qu", "gn", "ay", "nah"]},
+    {"id": "middle_east", "languages": ["ar", "tr", "hy", "ka"]},
+    {"id": "southeast_asia", "languages": ["id", "vi", "lo", "km", "th", "fil", "ms", "jv", "su", "ceb", "mad", "ilo", "hil", "min", "tet", "ace", "ban", "pag", "bjn", "war", "bcl", "pam", "mww"]}
+]}

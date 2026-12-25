@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Chưa có danh mục</string>
+    <string name="categories_empty_body">Các danh mục bạn thêm sẽ hiển thị ở đây. Mỗi danh mục có thể có danh mục con.</string>
+    <string name="categories_no_match">Không có danh mục nào khớp với tìm kiếm của bạn.</string>
+    <string name="categories_new_title">Danh mục mới</string>
+    <string name="categories_name_label">Tên</string>
+    <string name="categories_parent_label">Danh mục cha</string>
+    <string name="categories_parent_none">Không có (cấp cao nhất)</string>
+    <string name="categories_parent_locked">Danh mục này có danh mục con nên vẫn ở cấp cao nhất.</string>
+    <string name="categories_unsaved_body">Các thay đổi của bạn với danh mục này chưa được lưu. Nếu rời đi bây giờ, chúng sẽ bị mất.</string>
+    <string name="categories_save_failed">Không lưu được danh mục. Hãy thử lại.</string>
+    <string name="categories_missing">Danh mục này không còn tồn tại.</string>
+    <string name="categories_delete_title">Xóa danh mục này?</string>
+    <string name="categories_delete_body">Các danh mục con cũng sẽ bị xóa. Bản ghi vẫn được giữ; chỉ mất các danh mục này. Không thể hoàn tác thao tác này.</string>
+    <string name="categories_delete_subcategories">Danh mục con: %1$d</string>
+    <string name="categories_delete_items">Bản ghi liên kết: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Không có danh mục</string>
+    <string name="categories_item_choose">Chọn danh mục</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Umbundu</string>
+    <string name="languages_group_africa_european">Afrika – olomalimi via Europa</string>
+    <string name="languages_group_europe">Europa</string>
+    <string name="languages_group_africa_indigenous">Afrika – olomalimi viofeka</string>
+    <string name="languages_group_central_asia">Asia yo pokati</string>
+    <string name="languages_group_east_asia">Asia yokutundilo</string>
+    <string name="languages_group_south_asia">Índia, Paquistão lolofeka vi sukila</string>
+    <string name="languages_group_latin_america">América Latina</string>
+    <string name="languages_group_middle_east">Kutundilo yo pokati</string>
+    <string name="languages_group_southeast_asia">Asia yo sule-kutundilo</string>
+    <string name="languages_country_section">Olomalimi via %1$s</string>
+    <string name="languages_country_section_unknown">Olomalimi a lekisiwa</string>
+</resources>

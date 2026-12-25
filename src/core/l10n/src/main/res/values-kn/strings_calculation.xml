@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ಸೊನ್ನೆಯಿಂದ ಭಾಗಾಕಾರ</string>
+    <string name="calculation_error_overflow">ಸಂಖ್ಯೆ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ</string>
+    <string name="calculation_error_invalid_input">ಅಮಾನ್ಯ ಮಾಹಿತಿ</string>
+    <string name="calculation_verify_results">ಅಧಿಕೃತ ಬಳಕೆಗೆ ಮುನ್ನ ಫಲಿತಾಂಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Beuet QR</string>
+    <string name="capture_qr_tips_body">QR geubeuet bak peurangkat nyoe nibak gamba droeneuh. Mangat hasé got:\n• Foto saboh QR mantong. Meunyoe gamba geupeuleumah lé QR nyang meubida, hana nyang geubeuet.\n• Peutamong mandum QR u dalam gamba, termasok binéh nyang trang di sikeuliléng jih.\n• Pasti QR jeulaih, cukop trang, h\'an that ubit ngon geufoto nibak keue.\n• Bek na pantolan cahaya, lipatan ngon peurmukaan nyang bungkok.\nNa QR nyang h\'an jeuet geubeuet: nyang reuloh atawa lé hiasan jih (logo rayek, kontras rendah), jeunèh ubit lagée Micro QR ngon QR pasagoe panyang, QR nyang geubagi u lé code nyang meusambong, ngon jeunèh barcode laén.</string>
+    <string name="capture_barcode_tips_title">Beuet barcode</string>
+    <string name="capture_barcode_tips_body">Barcode geubeuet bak peurangkat nyoe nibak gamba droeneuh. Mangat hasé got:\n• Foto saboh barcode mantong. Meunyoe gamba geupeuleumah lé barcode nyang meubida, hana nyang geubeuet.\n• Peutamong mandum barcode u dalam gamba, termasok binéh nyang trang bak dua ujông jih.\n• Mat kamera lurôh ngon cukop toe mangat garéh-garéh jih peupeunoh sibagian rayek luah gamba, ngon pasti garéh-garéh nyan jeulaih.\n• Bek na pantolan cahaya ngon peurmukaan nyang bungkok.\nNa barcode nyang h\'an jeuet geubeuet: nyang reuloh, teukoh atawa ubit that, barcode nyang meutumpok, ngon code 2D lagée QR.</string>
+    <string name="capture_action_save">Simpan</string>
+    <string name="capture_saved">Catatan ka geusimpan</string>
+    <string name="capture_save_failed">Catatan h\'an jeuet geusimpan. Cuba lom.</string>
+    <string name="capture_unsaved_title">Boh isian?</string>
+    <string name="capture_unsaved_body">Catatan nyoe goh lom geusimpan. Meunyoe droeneuh teubiet jinoe, isian droeneuh gadoh.</string>
+    <string name="capture_unsaved_discard">Boh</string>
+    <string name="capture_unsaved_keep">Lanjut edit</string>
+    <string name="capture_draft_resume_text">Droeneuh na catatan nyang goh lom geusimpan nibak %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Droeneuh na neuubah nyang goh lom geusimpan nibak %1$s.</string>
+    <string name="capture_draft_resume">Lanjut</string>
+    <string name="capture_draft_discard">Boh mantong</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d nibak %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tamah paléng siteuk %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Cok foto</string>
+    <string name="capture_photo_choose">Piléh foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Leubèh dilèe</string>
+    <string name="capture_attachment_later">Leubèh lheuh</string>
+    <string name="capture_attachment_remove">Sampôh</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d nibak %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tamah paléng siteuk %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Troh %1$s tiep klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Puta</string>
+    <string name="capture_audio_stop_playback">Piyôh</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Piléh file audio</string>
+    <string name="capture_audio_recording">Teungoh rekam %1$s</string>
+    <string name="capture_audio_stop_recording">Piyôh</string>
+    <string name="capture_media_processing">Teungoh geuproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Keu rekam klip audio, aplikasi nyoe peureulee akses u mikrofon. Aplikasi nyoe rekam watèe droeneuh rekam klip mantong, ngon simpan klip bak peurangkat nyoe.</string>
+    <string name="capture_microphone_continue">Lanjut</string>
+    <string name="capture_microphone_off">Akses mikrofon geupeumate keu aplikasi nyoe, jadi h\'an jeuet rekam. Droeneuh jeuet peuudép bak pengaturan aplikasi, atawa tamah file audio mantong.</string>
+    <string name="capture_microphone_settings">Buka pengaturan</string>
+    <string name="capture_scan_take_picture">Cok gamba</string>
+    <string name="capture_scan_choose_picture">Piléh gamba</string>
+    <string name="capture_scan_not_found">Hana code nyang meureumpok bak gamba. Kalon tips ngon cuba lom.</string>
+    <string name="capture_scan_several">Gamba geupeuleumah lé code. Foto saboh code mantong.</string>
+    <string name="capture_scan_unreadable">Gamba nyoe h\'an jeuet geubeuet.</string>
+    <string name="capture_photo_limit">Catatan nyoe ka na foto paléng lé nyang geuizin.</string>
+    <string name="capture_photo_unreadable">Foto nyoe h\'an jeuet geungui.</string>
+    <string name="capture_audio_limit">Catatan nyoe ka na klip audio paléng lé nyang geuizin.</string>
+    <string name="capture_audio_too_long">Klip audio nyoe panyang that.</string>
+    <string name="capture_audio_unreadable">File audio nyoe h\'an jeuet geungui.</string>
+    <string name="capture_audio_recording_failed">Rekaman h\'an jeuet geupeuphon. Cuba lom.</string>
+    <string name="capture_audio_playback_failed">Klip audio nyoe h\'an jeuet geuputa.</string>
+</resources>

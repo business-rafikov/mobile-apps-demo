@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Wala pa sang rekord</string>
+    <string name="records_empty_body_add">Ang mga rekord nga imo gindugang makita diri.</string>
+    <string name="records_load_failed">Indi makarga ang mga rekord.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Han-ay: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Bisan ano</string>
+    <string name="records_no_match">Wala sang rekord nga nagaangay sa imo pangita ukon filter.</string>
+    <string name="records_clear_search_and_filters">Panasan ang pangita kag filter</string>
+    <string name="records_delete_title">Panasan ini nga rekord?</string>
+    <string name="records_delete_body">Mapanas man ang iya mga litrato, audio clip, link kag mga pagbag-o nga wala na-save. Indi na ini mabawi.</string>
+    <string name="records_delete_photos">Litrato: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Panasan ang mga ginpili nga rekord?</string>
+    <string name="records_delete_many_body">Mapanas man ang ila mga litrato, audio clip, link kag mga pagbag-o nga wala na-save. Indi na ini mabawi.</string>
+    <string name="records_selected_count">Ginpili: %1$d</string>
+    <string name="records_select_all">Pilia tanan</string>
+    <string name="records_delete_failed">Indi mapanas. Tilawi liwat.</string>
+    <string name="records_missing">Wala na ini nga rekord.</string>
+    <string name="records_item_none">Wala sang rekord</string>
+    <string name="records_item_choose">Magpili sang mga rekord</string>
+    <string name="records_filter_more">Dugang nga filter</string>
+    <string name="records_filter_form_body">Ginapakita ang mga rekord nga nagasanto sa indi magnubo sa isa ka pinili sa kada grupo nga imo ginagamit. Ang kategorya nagalakip sang mga subkategorya sini.</string>
+    <string name="records_filter_task_types">Mga klase sang hilikuton</string>
+    <string name="records_filter_apply">Ipakita ang mga rekord</string>
+</resources>

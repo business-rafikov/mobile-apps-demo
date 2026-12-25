@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Plis…</string>
+    <string name="sharing_target_save">Sov lo aparey</string>
+    <string name="sharing_subject">%1$s – eksportasyon done, %2$s</string>
+    <string name="sharing_body">Fisye atase: %2$s, rezistr: %1$d</string>
+    <string name="sharing_large_file">Sa fisye i gro (%1$s). Bokou servis email i refize bann fisye plis ki 20 MB.</string>
+    <string name="sharing_app_missing">Pa\'n kapab ouver sa aplikasyon. Swazir en lot.</string>
+    <string name="sharing_file_expired">Fisye nepli disponib. Fer li ankor.</string>
+    <string name="sharing_saved">Fisye in ganny sove</string>
+    <string name="sharing_save_failed">Pa\'n kapab sov fisye. Esey ankor.</string>
+    <string name="sharing_history_title">Fisye eksporte ek partaze</string>
+    <string name="sharing_history_empty">Pa ankor annan fisye</string>
+    <string name="sharing_history_note">Sa lalis pa montre si en fisye in arive.</string>
+    <string name="sharing_history_other_app">En lot aplikasyon</string>
+    <string name="sharing_history_encrypted">Ankripte</string>
+</resources>

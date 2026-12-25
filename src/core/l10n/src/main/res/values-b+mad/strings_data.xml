@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Gabay cadangan</string>
+    <string name="data_backup_content">Cadangan aessè kabbhi catetan, foto ban klip audio sampeyan, tapè ta\' aessè pangaturan.</string>
+    <string name="data_operation_running">Kalakowan laèn ghi\' ajhalan. Antos sampè\' mare.</string>
+    <string name="data_restore">Bali\'aghi dhari cadangan</string>
+    <string name="data_restore_choose">Pele berkas cadangan</string>
+    <string name="data_restore_wrong_password">Sandi sala</string>
+    <string name="data_restore_not_backup">Berkas rèya rosak otaba banne cadangan aplikasi rèya.</string>
+    <string name="data_restore_newer">Cadangan rèya egabay kalaban versi aplikasi sè lebbi anyar. Anyarè aplikasina gallu.</string>
+    <string name="data_restore_merge">Tambhâi ka data sè bada</string>
+    <string name="data_restore_merge_text">Mon catetan bada è kaduana, versi sè dhi-budhi eoba sè esimpen.</string>
+    <string name="data_restore_replace">Gantè data sè bada</string>
+    <string name="data_restore_replace_text">Kabbhi data sè sateya bada è aplikasi eapos gallu.</string>
+    <string name="data_restore_done">Cadangan ampon epabali.</string>
+    <string name="data_restore_links">Kontak sè ta\' asambung polè ka kontak telpon: %1$d</string>
+    <string name="data_retention_keep">Sempen catetan salaèt</string>
+    <string name="data_retention_forever">Saterrossa</string>
+    <string name="data_retention_custom">Bannya\'na arè dhibi\'</string>
+    <string name="data_retention_interval">Ilangngagi catetan sè ella ka-lèbat</string>
+    <string name="data_interval_daily">Sabbhân arè</string>
+    <string name="data_interval_weekly">Sabbhân mènggu</string>
+    <string name="data_interval_biweekly">Sabbhân 2 mènggu</string>
+    <string name="data_interval_monthly">Sabbhân bulân (30 arè)</string>
+    <string name="data_retention_tasks">Ilangngagi lalakon sè ella ka-lèbat</string>
+    <string name="data_retention_count">Catetan sè èpos satèya: %1$s</string>
+    <string name="data_retention_count_tasks">Lalakon sè èpos satèya: %1$s</string>
+    <string name="data_retention_notice">È bannya\' nagârâ, okom pajek bân akuntansi majibhaghi catetan usaha èsempen pan-saponapan taon. Sampeyan sè atanggung jawab noro\' atoran ghâpanèka.</string>
+    <string name="data_reminder">Pangèngèt cadangan</string>
+    <string name="data_reminder_off">Matè</string>
+    <string name="data_reminder_text">Ampon abit ta\' bâdâ cadangan. Mon parangkat panèka èlang otabâ rosak, data sampeyan èlang kèya.</string>
+    <string name="data_delete_all">Ilangngagi kabbhi data</string>
+    <string name="data_delete_all_text">Kabbhi data bân pangaturan aplikasi panèka bhâkal èpos dâri parangkat panèka. Berkas sè ampon èsempen otabâ èkèrèm paggun bâdâ.</string>
+    <string name="data_storage_alert">Kennengngan nyimpen parak pennoa: %1$s kosong. Mon tros akanta rèya, bisa tadâ\' sakejjhâ\' agghi\'. Kosongngagi kennengngan, otabâ aghabay cadangan ban ilangngagi catetan lamba\' otabâ papandâ\' “%2$s”.</string>
+    <string name="data_storage_settings">Pangaturan panyimpenan</string>
+    <string name="data_settings_open">Pangaturan data</string>
+    <string name="data_storage_close">Totop</string>
+    <string name="data_damaged">Data aplikasi panèka rosak. Tadâ\' sè èpos.</string>
+</resources>

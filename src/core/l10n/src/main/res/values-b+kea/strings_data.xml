@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kria backup</string>
+    <string name="data_backup_content">Backup ten tudu bu rejistus, fotu y klip di áudiu, mas ka ten konfigurason.</string>
+    <string name="data_operation_running">Otu tarefa inda sta ta kóre. Spera ti ki el kaba.</string>
+    <string name="data_restore">Restaura di backup</string>
+    <string name="data_restore_choose">Skodje fixeru di backup</string>
+    <string name="data_restore_wrong_password">Palavra-pasi sta eradu</string>
+    <string name="data_restore_not_backup">Es fixeru sta stragadu ô e ka backup di es app.</string>
+    <string name="data_restore_newer">Es backup fasedu ku un verson más nobu di app. Atualiza app primeru.</string>
+    <string name="data_restore_merge">Kresenta na dadus ki sta la</string>
+    <string name="data_restore_merge_text">Si un rijistu sta na tudu dos, ta fika kel últimu verson mudadu.</string>
+    <string name="data_restore_replace">Troka dadus ki sta la</string>
+    <string name="data_restore_replace_text">Tudu dadus ki sta gósi na app ta apagadu primeru.</string>
+    <string name="data_restore_done">Backup restauradu.</string>
+    <string name="data_restore_links">Kontatus ki dja ka sta ligadu ku kontatu di telefoni: %1$d</string>
+    <string name="data_retention_keep">Guarda rejistus pa</string>
+    <string name="data_retention_forever">Pa sénpri</string>
+    <string name="data_retention_custom">Númeru di dia ki bu kre</string>
+    <string name="data_retention_interval">Apaga rejistus spiradu</string>
+    <string name="data_interval_daily">Tudu dia</string>
+    <string name="data_interval_weekly">Tudu simana</string>
+    <string name="data_interval_biweekly">Kada 2 simana</string>
+    <string name="data_interval_monthly">Tudu mes (30 dia)</string>
+    <string name="data_retention_tasks">Apaga tarefas spiradu</string>
+    <string name="data_retention_count">Rejistus pa apaga gósi: %1$s</string>
+    <string name="data_retention_count_tasks">Tarefas pa apaga gósi: %1$s</string>
+    <string name="data_retention_notice">Na txeu país, lei di impostu y kontabilidadi ta iziji guarda rejistus di negósiu pa alguns anu. Bo ki e responsável pa kunpri-s.</string>
+    <string name="data_reminder">Lenbreti di backup</string>
+    <string name="data_reminder_off">Dizligadu</string>
+    <string name="data_reminder_text">Dja ten ténpu ki ka fasedu backup. Si es aparelhu perde ô straga, bus dadus tanbe ta perde.</string>
+    <string name="data_delete_all">Apaga tudu dadus</string>
+    <string name="data_delete_all_text">Tudu dadus y konfigurason di es app ta apagadu di es aparelhu. Fixerus ki bu guarda ô manda ta fika.</string>
+    <string name="data_storage_alert">Armazenamentu sta kuazi txeiu: %1$s livri. Na es ritmu, el pode kaba logu. Libra spasu, ô faze un backup y apaga rejistus bedju ô diminui “%2$s”.</string>
+    <string name="data_storage_settings">Konfigurason di armazenamentu</string>
+    <string name="data_settings_open">Konfigurason di dadus</string>
+    <string name="data_storage_close">Fitxa</string>
+    <string name="data_damaged">Dadus di es app sta stragadu. Nada ka foi apagadu.</string>
+</resources>

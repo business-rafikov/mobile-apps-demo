@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Tia wò gbe</string>
+    <string name="onboarding_continue">Yi edzi</string>
+    <string name="onboarding_adult_title">Èxɔ ƒe 18 alo wu?</string>
+    <string name="onboarding_adult_body">App sia nye ame tsitsiwo tɔ ko. Taflatse ɖo kpe edzi be èxɔ ƒe 18 alo wu.</string>
+    <string name="onboarding_adult_yes">Ɛ̃, mexɔ ƒe 18 alo wu</string>
+    <string name="onboarding_adult_no">Ao</string>
+    <string name="onboarding_not_adult_title">Ame tsitsiwo ko</string>
+    <string name="onboarding_not_adult_body">Ele be nàxɔ ƒe 18 alo wu hafi azã app sia.</string>
+    <string name="onboarding_close_app">Tu app la</string>
+    <string name="onboarding_terms_title">Ɖoɖowo kple ameŋunyawo</string>
+    <string name="onboarding_terms_body">Taflatse ʋu eye nàxlẽ agbalẽ ɖesiaɖe si le ete. Ne èzi Xɔe le la, èlɔ̃ ɖe Zãzã ƒe Ɖoɖowo dzi eye nèɖo kpe edzi be èxlẽ Ameŋunyawo Dzidzɔkpɔkpɔ ƒe Ɖoɖo.</string>
+    <string name="onboarding_terms_updated_title">Ɖoɖo yeyewo</string>
+    <string name="onboarding_terms_updated_body">Míaƒe se ŋuti agbalẽwo trɔ. Taflatse ʋu eye nàxlẽ agbalẽ ɖesiaɖe si le ete, emegbe nàzi Xɔe le be nàyi edzi azã app la.</string>
+    <string name="onboarding_terms_opened">Woʋui</string>
+    <string name="onboarding_terms_not_opened">Womeʋui haɖe o</string>
+    <string name="onboarding_terms_open_hint">Ʋu agbalẽ ɖesiaɖe be Xɔe le nawɔ dɔ.</string>
+    <string name="onboarding_terms_accept">Xɔe le</string>
+    <string name="onboarding_encryption_title">Wò nyatakakawo kple ɣaɣla</string>
+    <string name="onboarding_encryption_body">Le gɔmedzedzea me la, wodzraa wò nyatakakawo ɖo ɖe mɔ̃ sia dzi evɔ womeɣlae o. Ne èdi ɣaɣla la, ʋui hafi nàŋlɔ nyatakaka vevi aɖewo: nyatakaka siwo wodzra ɖo zi ɖeka evɔ womeɣla o la, womate ŋu atutu wo keŋkeŋ le mɔ̃a ƒe nudzraɖoƒe emegbe o.</string>
+    <string name="onboarding_encryption_turn_on">Ʋu ɣaɣla</string>
+    <string name="onboarding_encryption_not_now">Menye fifia o</string>
+    <string name="onboarding_region_title">Dukɔ kple ga</string>
+    <string name="onboarding_region_body">Wò dukɔ ye fiana ale si woaɖe xexlẽdzesiwo, ŋkekewo kple kaƒoŋkɔwo afia. Ga la nu wowɔna na ga home ɖe sia ɖe le app la me.</string>
+    <string name="onboarding_region_country_label">Dukɔ alo nuto</string>
+    <string name="onboarding_region_currency_choose">Tia ga</string>
+</resources>

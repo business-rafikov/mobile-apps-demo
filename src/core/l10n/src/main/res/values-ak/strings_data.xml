@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Yɛ backup</string>
+    <string name="data_backup_content">Backup no kura wo nkyerɛwee, mfonini ne nne nyinaa, nanso ɛnkura nhyehyɛe.</string>
+    <string name="data_operation_running">Adwuma foforɔ da so rekɔ so. Twɛn kɔsi sɛ ɛbɛwie.</string>
+    <string name="data_restore">San fa fi backup mu</string>
+    <string name="data_restore_choose">Yi backup fael no</string>
+    <string name="data_restore_wrong_password">Password no nyɛ nokware</string>
+    <string name="data_restore_not_backup">Fael yi asɛe anaa ɛnyɛ app yi backup.</string>
+    <string name="data_restore_newer">Wɔde app no version foforɔ na ɛyɛɛ backup yi. Di kan yɛ app no foforɔ.</string>
+    <string name="data_restore_merge">Fa ka data a ɛwɔ hɔ ho</string>
+    <string name="data_restore_merge_text">Sɛ nkyerɛwee bi wɔ mmienu no nyinaa mu a, wɔkora nea wɔsesaa no akyire no.</string>
+    <string name="data_restore_replace">Fa si data a ɛwɔ hɔ ananmu</string>
+    <string name="data_restore_replace_text">Wɔdi kan popa data a ɛwɔ app no mu seesei nyinaa.</string>
+    <string name="data_restore_done">Wɔasan de backup no aba.</string>
+    <string name="data_restore_links">Nkitahodifoɔ a wɔne fon so deɛ nni nkitahodi bio: %1$d</string>
+    <string name="data_retention_keep">Kora nkyerɛwee kosi</string>
+    <string name="data_retention_forever">Daa</string>
+    <string name="data_retention_custom">Nnafua a wopɛ</string>
+    <string name="data_retention_interval">Popa nkyerɛwee a ne berɛ atwam</string>
+    <string name="data_interval_daily">Da biara</string>
+    <string name="data_interval_weekly">Dapɛn biara</string>
+    <string name="data_interval_biweekly">Adapɛn 2 biara</string>
+    <string name="data_interval_monthly">Bosome biara (nnafua 30)</string>
+    <string name="data_retention_tasks">Popa nnwuma a ne berɛ atwam</string>
+    <string name="data_retention_count">Nkyerɛwee a wɔbɛpopa seesei: %1$s</string>
+    <string name="data_retention_count_tasks">Nnwuma a wɔbɛpopa seesei: %1$s</string>
+    <string name="data_retention_notice">Aman pii mu no, tow ne akontabuo mmara hwehwɛ sɛ wɔkora adwuma nkyerɛwee mfeɛ pii. Wo na ɛyɛ w\'asɛdeɛ sɛ wodi so.</string>
+    <string name="data_reminder">Backup nkaeɛ</string>
+    <string name="data_reminder_off">Adum</string>
+    <string name="data_reminder_text">Ɛkyɛ a wɔnyɛɛ backup. Sɛ afidie yi yera anaa ɛsɛe a, wo data nso bɛyera.</string>
+    <string name="data_delete_all">Popa data nyinaa</string>
+    <string name="data_delete_all_text">Wɔbɛpopa app yi data ne nhyehyɛe nyinaa afiri afidie yi so. Fael a woakora anaa woamena no bɛka hɔ.</string>
+    <string name="data_storage_alert">Sikoraeɛ reyɛ ayɛ ma: aka %1$s. Sɛ ɛkɔ so saa a, ɛbɛsa nnansa yi ara. Yi baabi, anaa yɛ backup na popa nkyerɛwee dada anaa te “%2$s” so.</string>
+    <string name="data_storage_settings">Sikoraeɛ nhyehyɛe</string>
+    <string name="data_settings_open">Data nhyehyɛe</string>
+    <string name="data_storage_close">To mu</string>
+    <string name="data_damaged">App yi data asɛeɛ. Wɔmpopaa hwee.</string>
+</resources>

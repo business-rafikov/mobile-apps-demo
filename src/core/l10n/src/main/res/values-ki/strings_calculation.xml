@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kũgaya na kĩbũgũ</string>
+    <string name="calculation_error_overflow">Namba nĩ nene mũno</string>
+    <string name="calculation_error_invalid_input">Ũhoro ti mwega</string>
+    <string name="calculation_verify_results">Rora maumĩrĩra mbere ya kũmahũthĩra wĩra-inĩ wa thirikari.</string>
+</resources>

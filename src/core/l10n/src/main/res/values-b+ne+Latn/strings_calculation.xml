@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Shoonyale bhaag</string>
+    <string name="calculation_error_overflow">Sankhyaa dherai thulo chha</string>
+    <string name="calculation_error_invalid_input">Amaanya vivaran</string>
+    <string name="calculation_verify_results">Aadhikaarik prayog garnu aghi natijaa jaanchnuhos.</string>
+</resources>

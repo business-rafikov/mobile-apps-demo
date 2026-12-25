@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Uɣal</string>
+    <string name="common_busy">Axeddim…</string>
+    <string name="common_busy_still_working">Mazal axeddim. Yezmer ad yeṭṭef kra n wakud.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Sser</string>
+    <string name="common_search_label">Rzu</string>
+    <string name="common_search_nothing_found">Ulac ayen yettwafen</string>
+    <string name="common_action_retry">Ɛreḍ tikkelt nniḍen</string>
+    <string name="common_action_home">Asnubg</string>
+    <string name="common_action_filter">Szdg</string>
+    <string name="common_action_add_new">Rnu amaynu</string>
+    <string name="common_action_delete">Kkes</string>
+    <string name="common_action_done">Ikmmel</string>
+    <string name="common_action_export">Ssufeɣ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Asser…</string>
+    <string name="common_progress_cancel_title">Is ad iḥbes dɣi?</string>
+    <string name="common_progress_cancel_body">Ayenna ittuskaren ar dɣi ad ittukkes.</string>
+    <string name="common_progress_cancel_confirm">Ḥbes</string>
+    <string name="common_progress_cancel_keep">Kemmel</string>
+</resources>

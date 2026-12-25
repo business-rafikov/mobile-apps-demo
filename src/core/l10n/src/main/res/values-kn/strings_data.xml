@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ಬ್ಯಾಕಪ್ ರಚಿಸಿ</string>
+    <string name="data_backup_content">ಬ್ಯಾಕಪ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಎಲ್ಲಾ ದಾಖಲೆಗಳು, ಫೋಟೋಗಳು ಮತ್ತು ಆಡಿಯೋ ಕ್ಲಿಪ್‌ಗಳಿವೆ, ಆದರೆ ಸೆಟ್ಟಿಂಗ್ಸ್ ಇಲ್ಲ.</string>
+    <string name="data_operation_running">ಇನ್ನೊಂದು ಕೆಲಸ ಇನ್ನೂ ನಡೆಯುತ್ತಿದೆ. ಅದು ಮುಗಿಯುವವರೆಗೆ ಕಾಯಿರಿ.</string>
+    <string name="data_restore">ಬ್ಯಾಕಪ್‌ನಿಂದ ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="data_restore_choose">ಬ್ಯಾಕಪ್ ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="data_restore_wrong_password">ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ</string>
+    <string name="data_restore_not_backup">ಈ ಫೈಲ್ ಹಾಳಾಗಿದೆ ಅಥವಾ ಈ ಆ್ಯಪ್‌ನ ಬ್ಯಾಕಪ್ ಅಲ್ಲ.</string>
+    <string name="data_restore_newer">ಈ ಬ್ಯಾಕಪ್ ಆ್ಯಪ್‌ನ ಹೊಸ ಆವೃತ್ತಿಯಲ್ಲಿ ರಚಿಸಲಾಗಿದೆ. ಮೊದಲು ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.</string>
+    <string name="data_restore_merge">ಈಗಿರುವ ಡೇಟಾಗೆ ಸೇರಿಸಿ</string>
+    <string name="data_restore_merge_text">ದಾಖಲೆ ಎರಡರಲ್ಲೂ ಇದ್ದರೆ, ಕೊನೆಯದಾಗಿ ಬದಲಾದ ಆವೃತ್ತಿಯನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="data_restore_replace">ಈಗಿರುವ ಡೇಟಾ ಬದಲಿಸಿ</string>
+    <string name="data_restore_replace_text">ಆ್ಯಪ್‌ನಲ್ಲಿ ಈಗಿರುವ ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಮೊದಲು ಅಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="data_restore_done">ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ.</string>
+    <string name="data_restore_links">ಫೋನ್ ಸಂಪರ್ಕದೊಂದಿಗೆ ಈಗ ಜೋಡಣೆಯಿಲ್ಲದ ಸಂಪರ್ಕಗಳು: %1$d</string>
+    <string name="data_retention_keep">ದಾಖಲೆಗಳನ್ನು ಇಡುವ ಅವಧಿ</string>
+    <string name="data_retention_forever">ಶಾಶ್ವತವಾಗಿ</string>
+    <string name="data_retention_custom">ನಿಮ್ಮ ದಿನಗಳ ಸಂಖ್ಯೆ</string>
+    <string name="data_retention_interval">ಅವಧಿ ಮುಗಿದ ದಾಖಲೆಗಳನ್ನು ಅಳಿಸಿ</string>
+    <string name="data_interval_daily">ಪ್ರತಿದಿನ</string>
+    <string name="data_interval_weekly">ಪ್ರತಿ ವಾರ</string>
+    <string name="data_interval_biweekly">ಪ್ರತಿ 2 ವಾರಕ್ಕೆ</string>
+    <string name="data_interval_monthly">ಪ್ರತಿ ತಿಂಗಳು (30 ದಿನ)</string>
+    <string name="data_retention_tasks">ಅವಧಿ ಮುಗಿದ ಕಾರ್ಯಗಳನ್ನು ಅಳಿಸಿ</string>
+    <string name="data_retention_count">ಈಗ ಅಳಿಸಲಾಗುವ ದಾಖಲೆಗಳು: %1$s</string>
+    <string name="data_retention_count_tasks">ಈಗ ಅಳಿಸಲಾಗುವ ಕಾರ್ಯಗಳು: %1$s</string>
+    <string name="data_retention_notice">ಅನೇಕ ದೇಶಗಳಲ್ಲಿ ತೆರಿಗೆ ಮತ್ತು ಲೆಕ್ಕಪತ್ರ ಕಾನೂನುಗಳ ಪ್ರಕಾರ ವ್ಯವಹಾರದ ದಾಖಲೆಗಳನ್ನು ಹಲವು ವರ್ಷ ಇಡಬೇಕು. ಅವುಗಳನ್ನು ಪಾಲಿಸುವುದು ನಿಮ್ಮ ಜವಾಬ್ದಾರಿ.</string>
+    <string name="data_reminder">ಬ್ಯಾಕಪ್ ಜ್ಞಾಪನೆ</string>
+    <string name="data_reminder_off">ಆಫ್</string>
+    <string name="data_reminder_text">ಸ್ವಲ್ಪ ಸಮಯದಿಂದ ಬ್ಯಾಕಪ್ ಮಾಡಿಲ್ಲ. ಈ ಸಾಧನ ಕಳೆದುಹೋದರೆ ಅಥವಾ ಹಾಳಾದರೆ, ನಿಮ್ಮ ಡೇಟಾ ಕೂಡ ಕಳೆದುಹೋಗುತ್ತದೆ.</string>
+    <string name="data_delete_all">ಎಲ್ಲಾ ಡೇಟಾ ಅಳಿಸಿ</string>
+    <string name="data_delete_all_text">ಈ ಆ್ಯಪ್‌ನ ಎಲ್ಲಾ ಡೇಟಾ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್ಸ್ ಅನ್ನು ಈ ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ನೀವು ಉಳಿಸಿದ ಅಥವಾ ಕಳುಹಿಸಿದ ಫೈಲ್‌ಗಳು ಉಳಿಯುತ್ತವೆ.</string>
+    <string name="data_storage_alert">ಸಂಗ್ರಹಣೆ ಬಹುತೇಕ ತುಂಬಿದೆ: %1$s ಖಾಲಿ. ಈ ವೇಗದಲ್ಲಿ ಅದು ಶೀಘ್ರವೇ ಮುಗಿಯಬಹುದು. ಜಾಗ ಖಾಲಿ ಮಾಡಿ, ಅಥವಾ ಬ್ಯಾಕಪ್ ಮಾಡಿ ಹಳೆಯ ದಾಖಲೆಗಳನ್ನು ಅಳಿಸಿ ಅಥವಾ “%2$s” ಕಡಿಮೆ ಮಾಡಿ.</string>
+    <string name="data_storage_settings">ಸಂಗ್ರಹಣೆ ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="data_settings_open">ಡೇಟಾ ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="data_storage_close">ಮುಚ್ಚಿ</string>
+    <string name="data_damaged">ಈ ಆ್ಯಪ್‌ನ ಡೇಟಾ ಹಾಳಾಗಿದೆ. ಯಾವುದನ್ನೂ ಅಳಿಸಲಾಗಿಲ್ಲ.</string>
+</resources>

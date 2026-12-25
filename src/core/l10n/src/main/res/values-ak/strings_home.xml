@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Nneɛma</string>
+    <string name="home_section_tasks">Nnwuma</string>
+    <string name="home_section_contacts">Nkitahodifoɔ</string>
+    <string name="home_section_groups">Akuo</string>
+    <string name="home_section_categories">Nkyekyɛmu</string>
+    <string name="home_section_locations">Mmeaeɛ</string>
+    <string name="home_section_settings">Nhyehyɛe</string>
+    <string name="home_action_new_item">Adeɛ foforɔ</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Títulu</string>
+    <string name="domain_fields_description_label">Deskrisaun</string>
+    <string name="domain_fields_rate_label">Taxa</string>
+    <string name="domain_fields_enabled_label">Ativu</string>
+    <string name="domain_fields_phone_label">Telefone</string>
+    <string name="domain_fields_photos_label">Foto</string>
+    <string name="domain_fields_voice_notes_label">Nota lian</string>
+    <string name="domain_fields_reference_qr_label">QR referénsia</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

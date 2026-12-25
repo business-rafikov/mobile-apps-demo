@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">หมายเลขโทรศัพท์ไม่ถูกต้อง โปรดแก้ไข หรือเลือกประเทศและลบตัวเลขที่เกิน</string>
+    <string name="form_phone_country_choose">เลือกประเทศ</string>
+    <string name="form_phone_country_title">ประเทศของหมายเลข</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ใช้ล่าสุด</string>
+    <string name="form_phone_country_all">ทุกประเทศและภูมิภาค</string>
+    <string name="form_error_required">จำเป็น</string>
+    <string name="form_error_not_a_number">ป้อนตัวเลข</string>
+    <string name="form_error_ambiguous_number">ตัวเลขนี้ไม่ชัดเจน ใช้ %1$s สำหรับทศนิยม และไม่ต้องใส่ตัวคั่นหลักพัน</string>
+    <string name="form_error_format">รูปแบบไม่ถูกต้อง</string>
+    <string name="form_error_below_min">ต้องไม่น้อยกว่า %1$s</string>
+    <string name="form_error_above_max">ต้องไม่เกิน %1$s</string>
+    <string name="form_error_phone_characters">ใช้เฉพาะตัวเลข + ช่องว่าง ขีด และวงเล็บ</string>
+    <string name="form_error_email">ป้อนอีเมล เช่น name@example.com</string>
+    <string name="form_error_no_currency">ยังไม่ได้ตั้งค่าสกุลเงิน เลือกได้ในการตั้งค่า</string>
+    <string name="form_error_scan">ใช้รหัสนี้ไม่ได้ โปรดอ่านอีกครั้ง</string>
+    <string name="form_error_value">ใช้ค่านี้ไม่ได้ โปรดป้อนอีกครั้ง</string>
+    <string name="form_error_messenger_no_phone">บริการนี้ไม่ค้นหาผู้คนด้วยหมายเลขโทรศัพท์ โปรดป้อนชื่อผู้ใช้</string>
+    <string name="form_error_messenger_username">ชื่อผู้ใช้หรือ ID นี้ใช้กับบริการนี้ไม่ได้</string>
+    <string name="form_error_messenger_link">ลิงก์นี้ไม่ใช่ลิงก์โปรไฟล์ของบริการนี้</string>
+    <string name="form_error_messenger_workspace">ป้อนชื่อ workspace จากที่อยู่ (name.slack.com)</string>
+    <string name="form_error_messenger_name">ป้อนชื่อแอปส่งข้อความ (ไม่เกิน 50 ตัวอักษร)</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">ป้อนอย่างน้อย %d ตัวอักษร</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">ใช้ได้ไม่เกิน %d ตัวอักษร</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">ใช้ทศนิยมได้ไม่เกิน %d ตำแหน่ง</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">เลือกอย่างน้อย %d ตัวเลือก</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">เลือกได้ไม่เกิน %d ตัวเลือก</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">ไม่ได้ตั้งค่า</string>
+    <string name="form_boolean_yes">ใช่</string>
+    <string name="form_boolean_no">ไม่ใช่</string>
+    <string name="form_action_clear">ล้าง</string>
+    <string name="form_time_title">เลือกเวลา</string>
+    <string name="form_currency_title">สกุลเงิน</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">หมายเลขโทรศัพท์</string>
+    <string name="form_messenger_kind_username">ชื่อผู้ใช้</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">แอปส่งข้อความ</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID สมาชิก</string>
+    <string name="form_scan_none">ยังไม่ได้อ่าน</string>
+    <string name="form_scan_read">อ่านจากรูปภาพ</string>
+    <string name="form_scan_read_again">อ่านอีกครั้ง</string>
+    <string name="form_scan_format">รูปแบบ: %1$s</string>
+    <string name="form_photos_label">รูปภาพ</string>
+    <string name="form_clips_label">คลิปเสียง</string>
+</resources>

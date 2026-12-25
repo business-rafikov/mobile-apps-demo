@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ຍັງບໍ່ມີລາຍການ</string>
+    <string name="records_empty_body_add">ລາຍການທີ່ທ່ານເພີ່ມຈະສະແດງຢູ່ນີ້.</string>
+    <string name="records_load_failed">ໂຫຼດລາຍການບໍ່ໄດ້.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ຮຽງ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ທັງໝົດ</string>
+    <string name="records_no_match">ບໍ່ມີລາຍການທີ່ກົງກັບການຄົ້ນຫາ ຫຼື ຕົວກັ່ນຕອງ.</string>
+    <string name="records_clear_search_and_filters">ລ້າງການຄົ້ນຫາ ແລະ ຕົວກັ່ນຕອງ</string>
+    <string name="records_delete_title">ລຶບລາຍການນີ້ບໍ?</string>
+    <string name="records_delete_body">ຮູບ, ຄລິບສຽງ, ການເຊື່ອມໂຍງ ແລະ ການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກຂອງມັນຈະຖືກລຶບນຳ. ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້.</string>
+    <string name="records_delete_photos">ຮູບ: %1$d</string>
+    <string name="records_delete_clips">ຄລິບສຽງ: %1$d</string>
+    <string name="records_delete_many_title">ລຶບລາຍການທີ່ເລືອກບໍ?</string>
+    <string name="records_delete_many_body">ຮູບ, ຄລິບສຽງ, ການເຊື່ອມໂຍງ ແລະ ການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກຂອງພວກມັນຈະຖືກລຶບນຳ. ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້.</string>
+    <string name="records_selected_count">ເລືອກແລ້ວ: %1$d</string>
+    <string name="records_select_all">ເລືອກທັງໝົດ</string>
+    <string name="records_delete_failed">ລຶບບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="records_missing">ລາຍການນີ້ບໍ່ມີອີກແລ້ວ.</string>
+    <string name="records_item_none">ບໍ່ມີລາຍການ</string>
+    <string name="records_item_choose">ເລືອກລາຍການ</string>
+    <string name="records_filter_more">ຕົວກອງເພີ່ມເຕີມ</string>
+    <string name="records_filter_form_body">ສະແດງລາຍການທີ່ກົງກັບຢ່າງໜ້ອຍໜຶ່ງຕົວເລືອກໃນແຕ່ລະກຸ່ມທີ່ທ່ານໃຊ້. ໝວດໝູ່ລວມມີໝວດໝູ່ຍ່ອຍຂອງມັນ.</string>
+    <string name="records_filter_task_types">ປະເພດໜ້າວຽກ</string>
+    <string name="records_filter_apply">ສະແດງລາຍການ</string>
+</resources>

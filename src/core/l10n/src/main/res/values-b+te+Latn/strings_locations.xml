@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Inkaa pradeshaalu levu</string>
+    <string name="locations_no_match">Mee filterku saripoye pradeshaalu levu.</string>
+    <string name="locations_new_title">Kotta pradesham</string>
+    <string name="locations_coordinates_label">Nirdeshaankaalu</string>
+    <string name="locations_coordinates_get">Nirdeshaankaalu teesuko</string>
+    <string name="locations_latitude">Akshaamsham</string>
+    <string name="locations_longitude">Rekhaamsham</string>
+    <string name="locations_accuracy">Kachchitatvam</string>
+    <string name="locations_accuracy_meters">Kachchitatvam (m)</string>
+    <string name="locations_measured">Kolichina samayam</string>
+    <string name="locations_coordinates_explanation">App ee device sthaanaanni 30 secondla varaku chadivi atyanta kachchitamaina phalitaanni unchutundi.</string>
+    <string name="locations_precise">Kachchitam</string>
+    <string name="locations_approximate">Sumaaru</string>
+    <string name="locations_failed">Sthaanaanni telusukolekapoyaam.</string>
+    <string name="locations_off">Ee devicelo location off lo undi.</string>
+    <string name="locations_permission_off">App ee device locationnu vaadaledu. Meeru settingslo anumatinchavachchu.</string>
+    <string name="locations_item_choose">Pradeshaalu enchukondi</string>
+</resources>

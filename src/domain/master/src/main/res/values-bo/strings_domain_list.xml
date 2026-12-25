@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">གསར་ཤོས་སྔོན་ལ།</string>
+    <string name="domain_list_sort_oldest">རྙིང་ཤོས་སྔོན་ལ།</string>
+    <string name="domain_list_sort_title">ཁ་བྱང་། A–Z</string>
+</resources>

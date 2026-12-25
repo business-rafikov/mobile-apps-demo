@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ee sahee phone number nahi achhi. Ekaraa theek karoo, vaa ekar desh chunoo aa besee ank hataau.</string>
+    <string name="form_phone_country_choose">Desh chunoo</string>
+    <string name="form_phone_country_title">Numberak desh</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Haaleme upayog kael</string>
+    <string name="form_phone_country_all">Sabh desh aa kshetr</string>
+    <string name="form_error_required">Aavashyak</string>
+    <string name="form_error_not_a_number">Kono sankhyaa likhoo.</string>
+    <string name="form_error_ambiguous_number">Ee sankhyaa saaph nahi achhi. Dashamalavak lel %1$s upayog karoo aa hajaarak vibhaajak nahi lagaau.</string>
+    <string name="form_error_format">Format sahee nahi achhi.</string>
+    <string name="form_error_below_min">Kamasan kam %1$s hebaak chaahee.</string>
+    <string name="form_error_above_max">Beseesan besee %1$s hebaak chaahee.</string>
+    <string name="form_error_phone_characters">Maatr ank, +, spes, daish aa koshthak upayog karoo.</string>
+    <string name="form_error_email">Name@example.com san email pataa likhoo.</string>
+    <string name="form_error_no_currency">Kono mudraa set nahi achhi. Settingsame ekataa chunoo.</string>
+    <string name="form_error_scan">Ee kod upayog nahi kael jaa sakait achhi. Ekaraa pher parhoo.</string>
+    <string name="form_error_value">Ee maan upayog nahi kael jaa sakait achhi. Ekaraa pher likhoo.</string>
+    <string name="form_error_messenger_no_phone">Ee sevaa lok sabhaken phone numberasan nahi khojait achhi. Yoojaranem likhoo.</string>
+    <string name="form_error_messenger_username">Ee yoojaranem vaa ID ehi sevaak lel sahee nahi achhi.</string>
+    <string name="form_error_messenger_link">Ee link ehi sevaak profile link nahi achhi.</string>
+    <string name="form_error_messenger_workspace">Workspacek naam okar pataasan likhoo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Maisenjarak naam likhoo (beseesan besee 50 akshar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Kamasan kam %d akshar likhoo.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Beseesan besee %d akshar upayog karoo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Dashamalavak baad beseesan besee %d ank upayog karoo.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Kamasan kam %d vikalp chunoo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Beseesan besee %d vikalp chunoo.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set nahi</string>
+    <string name="form_boolean_yes">Han</string>
+    <string name="form_boolean_no">Nahi</string>
+    <string name="form_action_clear">Saaph karoo</string>
+    <string name="form_time_title">Samay chunoo</string>
+    <string name="form_currency_title">Mudraa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Maisenjar</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Menbar ID</string>
+    <string name="form_scan_none">Ekhan dhari kichhu nahi parhal gel</string>
+    <string name="form_scan_read">Photosan parhoo</string>
+    <string name="form_scan_read_again">Pher parhoo</string>
+    <string name="form_scan_format">Formait: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

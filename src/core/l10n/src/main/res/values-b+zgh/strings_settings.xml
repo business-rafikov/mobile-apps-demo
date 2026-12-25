@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">ⴰⵎⴰⵜⴰⵢ</string>
+    <string name="settings_section_data">ⵉⵙⴼⴽⴰ</string>
+    <string name="settings_language">ⵜⵓⵜⵍⴰⵢⵜ ⵏ ⵜⵙⵏⵙⵉ</string>
+    <string name="settings_system_default">ⴰⵎⵣⵡⴰⵔ ⵏ ⵓⵏⴳⵔⴰⵡ</string>
+    <string name="settings_region">ⵜⴰⵍⵖⴰ ⵏ ⵜⵙⴳⴰ</string>
+    <string name="settings_theme">ⴰⵙⵏⵜⵍ</string>
+    <string name="settings_theme_light">ⵓⵙⵎⵉⴷ</string>
+    <string name="settings_theme_dark">ⵓⵍⵍⵓⵙ</string>
+    <string name="settings_currency_change">ⵉⴷⵔⵉⵎⵏ ⵉⵜⵜⵓⴽⵛⵎⵏ ⵢⴰⴷ ⵇⵇⵉⵎⵏ ⵙ ⵢⵉⵡⵏ ⵓⵎⴹⴰⵏ, ⵜⵜⵓⵎⵍⴰⵏ ⵖⴰⵙ ⵙ ⵜⴷⵔⵉⵎⵜ ⵜⴰⵎⴰⵢⵏⵓⵜ.</string>
+    <string name="settings_icon_style">ⴰⵖⴰⵏⵉⴱ ⵏ ⵜⵎⵙⵙⵓⵎⴰⵏⵉⵏ</string>
+    <string name="settings_icon_multicolored">ⵎⵎ ⵉⴽⵍⴰⵏ</string>
+    <string name="settings_icon_black_white">ⴰⴱⵔⴽⴰⵏ ⴷ ⵓⵎⵍⵍⴰⵍ</string>
+    <string name="settings_export_format">ⵜⴰⵍⵖⴰ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ</string>
+    <string name="settings_export_delimiter">ⴰⵎⵙⴱⴹⵓ CSV</string>
+    <string name="settings_delimiter_region">ⵙ ⵜⵙⴳⴰ</string>
+    <string name="settings_delimiter_comma">ⵜⴰⵙⴽⵍⴰ (,)</string>
+    <string name="settings_delimiter_semicolon">ⵜⴰⵙⴽⵍⴰ ⴷ ⵓⵏⵇⵇⵉⴹ (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">ⵜⵓⵜⵍⴰⵢⵜ ⵏ ⵓⵙⵙⵓⴼⵖ</string>
+    <string name="settings_same_as_app">ⵣⵓⵏⴷ ⵜⴰⵙⵏⵙⵉ</string>
+    <string name="settings_export_region">ⵜⴰⵍⵖⴰ ⵏ ⵜⵙⴳⴰ ⵉ ⵓⵙⵙⵓⴼⵖ</string>
+    <string name="settings_export_machine">ⵉ ⵉⵎⵙⵙⵓⴷⵙⵏ (ISO)</string>
+    <string name="settings_export_value_keys">ⵙⵙⵉⴷⴼ ⵜⵉⵏⴳⴰⵍⵉⵏ ⵏ ⵡⴰⵜⵉⴳⵏ</string>
+    <string name="settings_export_recipient">ⴰⵎⵙⵔⵎⵙ ⴰⵎⵣⵡⴰⵔⵓ ⵏ ⵉⵎⴰⵢⵍ</string>
+    <string name="settings_export_subject">ⴰⵙⵏⵜⵍ ⵏ ⵉⵎⴰⵢⵍ</string>
+    <string name="settings_export_notice">ⵙⵎⵍ ⴰⵍⵖⵓ ⵏ ⵜⵉⵏⵏⵓⵜⵍⴰ ⴷⴰⵜ ⵓⵙⵙⵓⴼⵖ</string>
+    <string name="settings_search_accents">ⴰⵔⵣⵣⵓ ⵓⵔ ⴷⴰ ⵉⵙⵙⵉⴹⵉⵏ ⵜⵉⵖⵔⵉ</string>
+</resources>

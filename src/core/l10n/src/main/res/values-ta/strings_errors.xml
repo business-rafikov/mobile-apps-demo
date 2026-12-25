@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">சாதனச் சேமிப்பகம் நிரம்பியுள்ளது. சிறிது இடத்தைக் காலிசெய்து மீண்டும் முயலுங்கள்.</string>
+    <string name="errors_save_failed">சேமிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="errors_settings_unreadable">அமைப்புகளைப் படிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="errors_settings_reset">அமைப்புகள் சேதமடைந்ததால் மீட்டமைக்கப்பட்டன. அவற்றைச் சரிபாருங்கள்.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Choose ya language</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_adult_title">You get 18 years or pass?</string>
+    <string name="onboarding_adult_body">Dis app na for big people only. Abeg confirm say you get 18 years or pass.</string>
+    <string name="onboarding_adult_yes">Yes, I get 18 years or pass</string>
+    <string name="onboarding_adult_no">No</string>
+    <string name="onboarding_not_adult_title">For big people only</string>
+    <string name="onboarding_not_adult_body">You must get 18 years or pass for use dis app.</string>
+    <string name="onboarding_close_app">Close app</string>
+    <string name="onboarding_terms_title">Rules and privacy</string>
+    <string name="onboarding_terms_body">Abeg open and read each paper for down. When you touch Accept, you agree with di Rules for Yus and you confirm say you don read di Privacy Policy.</string>
+    <string name="onboarding_terms_updated_title">Rules don change</string>
+    <string name="onboarding_terms_updated_body">We law paper dem don change. Abeg open and read each paper for down, then touch Accept for continue for use di app.</string>
+    <string name="onboarding_terms_opened">E don open</string>
+    <string name="onboarding_terms_not_opened">E never open</string>
+    <string name="onboarding_terms_open_hint">Open each paper so dat Accept go work.</string>
+    <string name="onboarding_terms_accept">Accept</string>
+    <string name="onboarding_encryption_title">Ya data and encryption</string>
+    <string name="onboarding_encryption_body">From start, dem di keep ya data without encryption for dis device. If you want encryption, on am before you put data weh e get secret: data weh dem don keep without encryption no fit clean well from device storage after.</string>
+    <string name="onboarding_encryption_turn_on">On encryption</string>
+    <string name="onboarding_encryption_not_now">No be now</string>
+    <string name="onboarding_region_title">Country and money</string>
+    <string name="onboarding_region_body">Your country go decide how number, date and phone number go show. The money type na for all amount for inside the app.</string>
+    <string name="onboarding_region_country_label">Country or region</string>
+    <string name="onboarding_region_currency_choose">Choose money</string>
+</resources>

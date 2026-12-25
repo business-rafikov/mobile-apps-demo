@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Tewali bifo</string>
+    <string name="locations_no_match">Tewali kifo kikwatagana n\'ekisengejja kyo.</string>
+    <string name="locations_new_title">Ekifo ekipya</string>
+    <string name="locations_coordinates_label">Ennamba z\'ekifo</string>
+    <string name="locations_coordinates_get">Funa ennamba z\'ekifo</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Obutuufu</string>
+    <string name="locations_accuracy_meters">Obutuufu (m)</string>
+    <string name="locations_measured">Obudde bw\'okupima</string>
+    <string name="locations_coordinates_explanation">App esoma ekifo ky\'essimu eno okutuusa ku sikonda 30 n\'etereka ekisinga obutuufu.</string>
+    <string name="locations_precise">Ekituufu</string>
+    <string name="locations_approximate">Ekigeraageranye</string>
+    <string name="locations_failed">Ekifo tekizuuliddwa.</string>
+    <string name="locations_off">Location eggyiddwako ku ssimu eno.</string>
+    <string name="locations_permission_off">App teyinza kukozesa location ya ssimu eno. Osobola okugikkiriza mu nteekateeka.</string>
+    <string name="locations_item_choose">Londa ebifo</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">अभी कोनो श्रेनी नइ हे</string>
+    <string name="categories_empty_body">तुंहर जोड़े श्रेनी इहाँ दिखही। हर श्रेनी के उप-श्रेनी हो सकत हे।</string>
+    <string name="categories_no_match">तुंहर खोज ले कोनो श्रेनी नइ मिलिस।</string>
+    <string name="categories_new_title">नवा श्रेनी</string>
+    <string name="categories_name_label">नाँव</string>
+    <string name="categories_parent_label">मूल श्रेनी</string>
+    <string name="categories_parent_none">कोनो नइ (सबले ऊपर)</string>
+    <string name="categories_parent_locked">ए श्रेनी के उप-श्रेनी हे, एकरे सेती ए सबले ऊपर रहिथे।</string>
+    <string name="categories_unsaved_body">ए श्रेनी म तुंहर बदलाव अभी सहेजाय नइ हे। कहूँ अभी चल देहू, त ए गँवा जाही।</string>
+    <string name="categories_save_failed">श्रेनी नइ सहेजा सकिस। फेर कोसिस करव।</string>
+    <string name="categories_missing">ए श्रेनी अब नइ हे।</string>
+    <string name="categories_delete_title">ए श्रेनी ल मेटाना हे?</string>
+    <string name="categories_delete_body">एखर उप-श्रेनी घलो मेटा जाही। रिकॉर्ड बने रहही; ओमन ले बस ए श्रेनी हट जाही। एला वापिस नइ करे जा सकय।</string>
+    <string name="categories_delete_subcategories">उप-श्रेनी: %1$d</string>
+    <string name="categories_delete_items">जुड़े रिकॉर्ड: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">कोनो श्रेनी नइ</string>
+    <string name="categories_item_choose">श्रेनी चुनव</string>
+</resources>

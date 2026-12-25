@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Gi\' ta\' badha lokasi</string>
+    <string name="locations_no_match">Ta\' badha lokasi se cocog ban filter sampeyan.</string>
+    <string name="locations_new_title">Lokasi anyar</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Kala\' koordinat</string>
+    <string name="locations_latitude">Lintang</string>
+    <string name="locations_longitude">Bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Bâkto ngokor</string>
+    <string name="locations_coordinates_explanation">Aplikasi maca lokasi alat reya sampe\' 30 detik ban nyempen hasel se paleng akurat.</string>
+    <string name="locations_precise">Teppa\'</string>
+    <string name="locations_approximate">Kera-kera</string>
+    <string name="locations_failed">Lokasi ta\' bisa etantowagi.</string>
+    <string name="locations_off">Lokasi mate e alat reya.</string>
+    <string name="locations_permission_off">Aplikasi ta\' olle ngangguy lokasi alat reya. Sampeyan bisa aberri\' idin e setelan.</string>
+    <string name="locations_item_choose">Pele lokasi</string>
+</resources>

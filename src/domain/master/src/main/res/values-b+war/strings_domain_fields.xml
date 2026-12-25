@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Titulo</string>
+    <string name="domain_fields_description_label">Paghulagway</string>
+    <string name="domain_fields_rate_label">Porsyento</string>
+    <string name="domain_fields_enabled_label">Aktibo</string>
+    <string name="domain_fields_phone_label">Telepono</string>
+    <string name="domain_fields_photos_label">Mga litrato</string>
+    <string name="domain_fields_voice_notes_label">Mga voice note</string>
+    <string name="domain_fields_reference_qr_label">QR han reperensya</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

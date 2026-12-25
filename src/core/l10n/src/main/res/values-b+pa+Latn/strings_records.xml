@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Haale koi record nahin</string>
+    <string name="records_empty_body_add">Tuhaade jode records ithe disde han.</string>
+    <string name="records_load_failed">Records load nahin ho sake.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Koi vi</string>
+    <string name="records_no_match">Tuhadi khoj jan filtran naal koi record mel nahin khanda.</string>
+    <string name="records_clear_search_and_filters">Khoj ate filter hatao</string>
+    <string name="records_delete_title">Kee ih record mitauna hai?</string>
+    <string name="records_delete_body">Is dian photoan, audio clipan, link ate bina save kitiaan tabdeeliaan vi mit jaangiaan. Ih vapas nahin kita ja sakda.</string>
+    <string name="records_delete_photos">Photoan: %1$d</string>
+    <string name="records_delete_clips">Audio clipan: %1$d</string>
+    <string name="records_delete_many_title">Kee chune record mitaune han?</string>
+    <string name="records_delete_many_body">Unhaan dian photoan, audio clipan, link ate bina save kitiaan tabdeeliaan vi mit jaangiaan. Ih vapas nahin kita ja sakda.</string>
+    <string name="records_selected_count">Chune gae: %1$d</string>
+    <string name="records_select_all">Sabh chuno</string>
+    <string name="records_delete_failed">Mitaaia nahin ja sakia. Dubara koshish karo.</string>
+    <string name="records_missing">Ih record hun maujood nahin hai.</string>
+    <string name="records_item_none">Koi record nahin</string>
+    <string name="records_item_choose">Record chuno</string>
+    <string name="records_filter_more">Hor filter</string>
+    <string name="records_filter_form_body">Tuhaade varte har samooh vich ghatto-ghatt ikk chon naal milde record dikhaaunda hai. Shreni vich usdiaan up-shreniaan vi shaamil han.</string>
+    <string name="records_filter_task_types">Kamm diaan kismaan</string>
+    <string name="records_filter_apply">Record dikhaao</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Kaappuppiradhi uruvaakku</string>
+    <string name="data_backup_content">Kaappuppiradhiyil ungal ellaap padhivugalum padangalum audio clipkalum irukkum, amaippugal irukkaadhu.</string>
+    <string name="data_operation_running">Veroru pani innum nadakkiradhu. Adhu mudiyum varai kaatthirungal.</string>
+    <string name="data_restore">Kaappuppiradhiyilirundhu meettamai</string>
+    <string name="data_restore_choose">Kaappuppiradhik koppaith thervusei</string>
+    <string name="data_restore_wrong_password">Thavaraana kadavuchchol</string>
+    <string name="data_restore_not_backup">Indhak koppu sedhamadaindhulladhu alladhu indha appin kaappuppiradhi alla.</string>
+    <string name="data_restore_newer">Indhak kaappuppiradhi appin pudhiya padhippil uruvaakkappattadhu. Mudhalil appaip pudhuppiyungal.</string>
+    <string name="data_restore_merge">Irukkum tharavil ser</string>
+    <string name="data_restore_merge_text">Oru padhivu irandilum irundhaal, kadaisiyaaga maatriya padhippu vaikkappadum.</string>
+    <string name="data_restore_replace">Irukkum tharavai maatru</string>
+    <string name="data_restore_replace_text">Ippodhu appil ulla ellaath tharavum mudhalil neekkappadum.</string>
+    <string name="data_restore_done">Kaappuppiradhi meettamaikkappattadhu.</string>
+    <string name="data_restore_links">Tholaipesi thodarbudan ini inaikkappadaadha thodarbugal: %1$d</string>
+    <string name="data_retention_keep">Padhivugalai vaithirukkum kaalam</string>
+    <string name="data_retention_forever">Eppodhum</string>
+    <string name="data_retention_custom">Virumbiya naatkalin ennikkai</string>
+    <string name="data_retention_interval">Kaalaavadhiyaana padhivugalai neekku</string>
+    <string name="data_interval_daily">Dhinamum</string>
+    <string name="data_interval_weekly">Vaarandhorum</string>
+    <string name="data_interval_biweekly">2 vaarangalukku orumurai</string>
+    <string name="data_interval_monthly">Maadhandhorum (30 naatkal)</string>
+    <string name="data_retention_tasks">Kaalaavadhiyaana panigalai neekku</string>
+    <string name="data_retention_count">Ippodhu neekkappadum padhivugal: %1$s</string>
+    <string name="data_retention_count_tasks">Ippodhu neekkappadum panigal: %1$s</string>
+    <string name="data_retention_notice">Pala naadugalil vari matrum kanakkiyal sattangal vanigap padhivugalai pala aandugal vaithirukkach cholgindrana. Avatraip pinpatruvadhu ungal poruppu.</string>
+    <string name="data_reminder">Kaappuppiradhi ninaivoottal</string>
+    <string name="data_reminder_off">Off</string>
+    <string name="data_reminder_text">Sila kaalamaagak kaappuppiradhi edukkavillai. Indhach saadhanam tholaindhaalo pazhudhadaindhaalo ungal tharavum tholaindhuvidum.</string>
+    <string name="data_delete_all">Ellaath tharavaiyum neekku</string>
+    <string name="data_delete_all_text">Indha appin ellaath tharavum amaippugalum indhach saadhanathilirundhu neekkappadum. Neengal semitha alladhu anuppiya kopugal irukkum.</string>
+    <string name="data_storage_alert">Semippidam kittaththatta nirambivittadhu: %1$s kaali. Indha vegaththil viraivil theerndhuvidalaam. Idaththai kaaliseyyungal, alladhu kaappuppiradhi eduththu pazhaiya padhivugalai neekkungal alladhu “%2$s”-ai kuraiyungal.</string>
+    <string name="data_storage_settings">Semippida amaippugal</string>
+    <string name="data_settings_open">Tharavu amaippugal</string>
+    <string name="data_storage_close">Moodu</string>
+    <string name="data_damaged">Indha appin tharavu sedhamadaindhulladhu. Edhuvum neekkappadavillai.</string>
+</resources>

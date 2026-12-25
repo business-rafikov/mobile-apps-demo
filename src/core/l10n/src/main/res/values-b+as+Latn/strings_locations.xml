@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Etiyaalaike kono location naai</string>
+    <string name="locations_no_match">Aaponaar filteror soite kono location nimile.</string>
+    <string name="locations_new_title">Notun location</string>
+    <string name="locations_coordinates_label">Sthaanaanko</string>
+    <string name="locations_coordinates_get">Sthaanaanko laok</string>
+    <string name="locations_latitude">Akshaansho</string>
+    <string name="locations_longitude">Draaghimaansho</string>
+    <string name="locations_accuracy">Sothikotaa</string>
+    <string name="locations_accuracy_meters">Sothikotaa (m)</string>
+    <string name="locations_measured">Jokha xomoy</string>
+    <string name="locations_coordinates_explanation">App-tuwe 30 second-loike ei deviceor location porhe aaru aataaitkoi sothik pholaaphol raakhe.</string>
+    <string name="locations_precise">Sothik</string>
+    <string name="locations_approximate">Aanumaanik</string>
+    <string name="locations_failed">Location nirnoy karibo poraa nagol.</string>
+    <string name="locations_off">Ei deviceot location bandho aase.</string>
+    <string name="locations_permission_off">App-tuwe ei deviceor location byawahaar karibo nuwaare. Aapuni settingsot anumati dibo paare.</string>
+    <string name="locations_item_choose">Location baachak</string>
+</resources>

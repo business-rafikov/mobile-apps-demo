@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ha ho dibaka hajwale</string>
+    <string name="locations_no_match">Ha ho sebaka se tsamaelanang le sefe ya hao.</string>
+    <string name="locations_new_title">Sebaka se setjha</string>
+    <string name="locations_coordinates_label">Dikhoodineite</string>
+    <string name="locations_coordinates_get">Fumana dikhoodineite</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ho nepahala</string>
+    <string name="locations_accuracy_meters">Ho nepahala (m)</string>
+    <string name="locations_measured">Nako ya tekanyo</string>
+    <string name="locations_coordinates_explanation">App e bala sebaka sa sesebediswa sena ho fihla metsotswana e 30 mme e boloka sephetho se nepahetseng ka ho fetisisa.</string>
+    <string name="locations_precise">Se nepahetseng</string>
+    <string name="locations_approximate">Se hakantsweng</string>
+    <string name="locations_failed">Sebaka ha se a fumaneha.</string>
+    <string name="locations_off">Sebaka se timilwe sesebedisweng sena.</string>
+    <string name="locations_permission_off">App e ke ke ya sebedisa sebaka sa sesebediswa sena. O ka e dumella disetting.</string>
+    <string name="locations_item_choose">Kgetha dibaka</string>
+</resources>

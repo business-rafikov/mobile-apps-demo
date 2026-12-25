@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Abali</string>
+    <string name="common_busy">Gi\' alakoh…</string>
+    <string name="common_busy_still_working">Gi\' alakoh. Reya bisa rada abit.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Batal</string>
+    <string name="common_search_label">Sare</string>
+    <string name="common_search_nothing_found">Ta\' badha se etemmo</string>
+    <string name="common_action_retry">Cobana pole</string>
+    <string name="common_action_home">Beranda</string>
+    <string name="common_action_filter">Saring</string>
+    <string name="common_action_add_new">Tambâ anyar</string>
+    <string name="common_action_delete">Ilangngagi</string>
+    <string name="common_action_done">Mare</string>
+    <string name="common_action_export">Ekspor</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Èbatalaghi…</string>
+    <string name="common_progress_cancel_title">Mandhegghaghi satèya?</string>
+    <string name="common_progress_cancel_body">Sè ella èlakonè è buwang.</string>
+    <string name="common_progress_cancel_confirm">Mandhegghaghi</string>
+    <string name="common_progress_cancel_keep">Terrosaghi</string>
+</resources>

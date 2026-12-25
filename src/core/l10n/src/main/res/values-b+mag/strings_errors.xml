@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">डिवाइस के स्टोरेज भर गेल हे। तनि जगह खाली करूँ आउ फेर कोसिस करूँ।</string>
+    <string name="errors_save_failed">सहेजल न जा सकल। फेर कोसिस करूँ।</string>
+    <string name="errors_settings_unreadable">सेटिंग पढ़ल न जा सकऽ हे। फेर कोसिस करूँ।</string>
+    <string name="errors_settings_reset">सेटिंग खराब हो गेल हल आउ रीसेट कर देल गेल हे। ओकरा जाँचूँ।</string>
+</resources>

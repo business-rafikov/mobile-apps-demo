@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Pod onge ndiko</string>
+    <string name="records_empty_body_add">Ndiko mimedo biro nenore ka.</string>
+    <string name="records_load_failed">Ndiko ok onyal yawore.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Chan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Moro amora</string>
+    <string name="records_no_match">Onge ndiko mowinjore gi manyo kata filter mari.</string>
+    <string name="records_clear_search_and_filters">Ruch manyo kod filter</string>
+    <string name="records_delete_title">Ruch ndikoni?</string>
+    <string name="records_delete_body">Picha mage, twak mage, tudruok mage kod lokruok ma pod ok okan bende ibiro ruchi. Mano ok nyal duogi.</string>
+    <string name="records_delete_photos">Picha: %1$d</string>
+    <string name="records_delete_clips">Twak: %1$d</string>
+    <string name="records_delete_many_title">Ruch ndiko mayiero?</string>
+    <string name="records_delete_many_body">Picha mag-gi, twak mag-gi, tudruok mag-gi kod lokruok ma pod ok okan bende ibiro ruchi. Mano ok nyal duogi.</string>
+    <string name="records_selected_count">Moyier: %1$d</string>
+    <string name="records_select_all">Yier duto</string>
+    <string name="records_delete_failed">Ruchoni ok otimore. Tem kendo.</string>
+    <string name="records_missing">Ndikoni onge kendo.</string>
+    <string name="records_item_none">Onge ndiko</string>
+    <string name="records_item_choose">Yier ndiko</string>
+    <string name="records_filter_more">Filta mamoko</string>
+    <string name="records_filter_form_body">Onyiso ndiko ma winjore gi kata achiel kuom gik miyiero e grup ka grup mitiyogo. Migawo oriwo migepe matindo mage.</string>
+    <string name="records_filter_task_types">Kit tije</string>
+    <string name="records_filter_apply">Nyis ndiko</string>
+</resources>

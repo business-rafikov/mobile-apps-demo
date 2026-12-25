@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Jinay gaabuyan nangu toonu. Hay fooyaŋ kaa ka ceeci koyne.</string>
+    <string name="errors_save_failed">Gaabuyan mana hin. Ceeci koyne.</string>
+    <string name="errors_settings_unreadable">Parameterey si hin ka caw. Ceeci koyne.</string>
+    <string name="errors_settings_reset">Parameterey hasara nga i n\'i yeti sintinoo ga. Guna-ey.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Wapas</string>
+    <string name="common_busy">Kaem chhe jaari…</string>
+    <string name="common_busy_still_working">Kaem chhe wuni ti jaari. Ami manz heki kenh waq lagith.</string>
+    <string name="common_action_ok">Theek</string>
+    <string name="common_action_cancel">Mansookh kariv</string>
+    <string name="common_search_label">Tshandiv</string>
+    <string name="common_search_nothing_found">Kenh myul ne</string>
+    <string name="common_action_retry">Dobara koshish kariv</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Nov shaamil kariv</string>
+    <string name="common_action_delete">Mitaaviv</string>
+    <string name="common_action_done">Gav</string>
+    <string name="common_action_export">Baraamad</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Mansookh gatshaan…</string>
+    <string name="common_progress_cancel_title">Wuni rukaavun?</string>
+    <string name="common_progress_cancel_body">Wuni taam kormut kaem yiyi hatavni.</string>
+    <string name="common_progress_cancel_confirm">Rukaviv</string>
+    <string name="common_progress_cancel_keep">Jaeri thaviv</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nenhum registro ainda</string>
+    <string name="records_empty_body_add">Os registros que você adicionar aparecem aqui.</string>
+    <string name="records_load_failed">Não foi possível carregar os registros.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ordem: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Qualquer</string>
+    <string name="records_no_match">Nenhum registro corresponde à pesquisa ou aos filtros.</string>
+    <string name="records_clear_search_and_filters">Limpar pesquisa e filtros</string>
+    <string name="records_delete_title">Excluir este registro?</string>
+    <string name="records_delete_body">As fotos, os clipes de áudio, os vínculos e as alterações não salvas dele também serão excluídos. Esta ação não pode ser desfeita.</string>
+    <string name="records_delete_photos">Fotos: %1$d</string>
+    <string name="records_delete_clips">Clipes de áudio: %1$d</string>
+    <string name="records_delete_many_title">Excluir os registros selecionados?</string>
+    <string name="records_delete_many_body">As fotos, os clipes de áudio, os vínculos e as alterações não salvas deles também serão excluídos. Esta ação não pode ser desfeita.</string>
+    <string name="records_selected_count">Selecionados: %1$d</string>
+    <string name="records_select_all">Selecionar tudo</string>
+    <string name="records_delete_failed">Não foi possível excluir. Tente novamente.</string>
+    <string name="records_missing">Este registro não existe mais.</string>
+    <string name="records_item_none">Nenhum registro</string>
+    <string name="records_item_choose">Escolher registros</string>
+    <string name="records_filter_more">Mais filtros</string>
+    <string name="records_filter_form_body">Mostra os registros que correspondem a pelo menos uma opção em cada grupo usado. Uma categoria inclui suas subcategorias.</string>
+    <string name="records_filter_task_types">Tipos de tarefa</string>
+    <string name="records_filter_apply">Mostrar registros</string>
+</resources>

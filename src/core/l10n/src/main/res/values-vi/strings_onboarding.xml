@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Chọn ngôn ngữ của bạn</string>
+    <string name="onboarding_continue">Tiếp tục</string>
+    <string name="onboarding_adult_title">Bạn từ 18 tuổi trở lên?</string>
+    <string name="onboarding_adult_body">Ứng dụng này chỉ dành cho người lớn. Vui lòng xác nhận bạn từ 18 tuổi trở lên.</string>
+    <string name="onboarding_adult_yes">Có, tôi từ 18 tuổi trở lên</string>
+    <string name="onboarding_adult_no">Không</string>
+    <string name="onboarding_not_adult_title">Chỉ dành cho người lớn</string>
+    <string name="onboarding_not_adult_body">Bạn phải từ 18 tuổi trở lên để dùng ứng dụng này.</string>
+    <string name="onboarding_close_app">Đóng ứng dụng</string>
+    <string name="onboarding_terms_title">Điều khoản và quyền riêng tư</string>
+    <string name="onboarding_terms_body">Vui lòng mở và đọc từng tài liệu bên dưới. Khi nhấn Chấp nhận, bạn đồng ý với Điều khoản sử dụng và xác nhận đã đọc Chính sách quyền riêng tư.</string>
+    <string name="onboarding_terms_updated_title">Điều khoản đã cập nhật</string>
+    <string name="onboarding_terms_updated_body">Các tài liệu pháp lý của chúng tôi đã thay đổi. Vui lòng mở và đọc từng tài liệu bên dưới, sau đó nhấn Chấp nhận để tiếp tục dùng ứng dụng.</string>
+    <string name="onboarding_terms_opened">Đã mở</string>
+    <string name="onboarding_terms_not_opened">Chưa mở</string>
+    <string name="onboarding_terms_open_hint">Mở từng tài liệu để bật nút Chấp nhận.</string>
+    <string name="onboarding_terms_accept">Chấp nhận</string>
+    <string name="onboarding_encryption_title">Dữ liệu của bạn và mã hóa</string>
+    <string name="onboarding_encryption_body">Theo mặc định, dữ liệu của bạn được lưu trên thiết bị này mà không mã hóa. Nếu muốn mã hóa, hãy bật trước khi nhập dữ liệu nhạy cảm: dữ liệu đã từng lưu không mã hóa thì sau này không thể xóa sạch một cách chắc chắn khỏi bộ nhớ thiết bị.</string>
+    <string name="onboarding_encryption_turn_on">Bật mã hóa</string>
+    <string name="onboarding_encryption_not_now">Để sau</string>
+    <string name="onboarding_region_title">Quốc gia và tiền tệ</string>
+    <string name="onboarding_region_body">Quốc gia của bạn quyết định cách hiển thị số, ngày và số điện thoại. Đơn vị tiền tệ được dùng cho mọi số tiền trong ứng dụng.</string>
+    <string name="onboarding_region_country_label">Quốc gia hoặc vùng</string>
+    <string name="onboarding_region_currency_choose">Chọn tiền tệ</string>
+</resources>

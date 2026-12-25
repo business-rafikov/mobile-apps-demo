@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ekhano kono category nei</string>
+    <string name="categories_empty_body">Aapani yog kara categoryguli ekhaane dekhaa yaabe. Pratiti categoryr upa-category thaakte paare.</string>
+    <string name="categories_no_match">Aapanaar anusandhaaner saathe kono category mele naa.</string>
+    <string name="categories_new_title">Natun category</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mool category</string>
+    <string name="categories_parent_none">Kono naa (shirsha star)</string>
+    <string name="categories_parent_locked">Ei categoryr upa-category aachhe, taai eti shirsha stare thaake.</string>
+    <string name="categories_unsaved_body">Ei categorytey aapanaar paribartan ekhano sanrakshit hayani. Ekhan beriye gele segulo haariye yaabe.</string>
+    <string name="categories_save_failed">Category sanrakshan karaa yaayani. Aabaar cheshtaa karun.</string>
+    <string name="categories_missing">Ei categoryti aar nei.</string>
+    <string name="categories_delete_title">Ei categoryti muchhben?</string>
+    <string name="categories_delete_body">Etir upa-categoryguliyo muchhe yaabe. Recordguli thaakbe; segulo shudhu ei categoryguli haaraabe. Eti aar pheraano yaabe naa.</string>
+    <string name="categories_delete_subcategories">Upa-category: %1$d</string>
+    <string name="categories_delete_items">Yukta record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kono category nei</string>
+    <string name="categories_item_choose">Category nirbaachan karun</string>
+</resources>

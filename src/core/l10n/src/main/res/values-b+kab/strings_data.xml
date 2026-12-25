@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Rnu aḥraz</string>
+    <string name="data_backup_content">Aḥraz deg-s akk ikalasen, tugniwin d tmeslayin-ik n imesli, maca ur deg-s ara iɣewwaren.</string>
+    <string name="data_operation_running">Tella twuri-nniḍen mazal tteddu. Rǧu alamma tfukk.</string>
+    <string name="data_restore">Err-d seg uḥraz</string>
+    <string name="data_restore_choose">Fren afaylu n uḥraz</string>
+    <string name="data_restore_wrong_password">Awal uffir d arameɣtu</string>
+    <string name="data_restore_not_backup">Afaylu-a yexseṛ neɣ mačči d aḥraz n usnas-a.</string>
+    <string name="data_restore_newer">Aḥraz-a yettwarna s lqem amaynut n usnas. Leqqem asnas qbel.</string>
+    <string name="data_restore_merge">Rnu ɣer isefka yellan</string>
+    <string name="data_restore_merge_text">Ma yella ukalas deg sin, ad yeqqim lqem aneggaru yettwabeddlen.</string>
+    <string name="data_restore_replace">Semselsi isefka yellan</string>
+    <string name="data_restore_replace_text">Akk isefka yellan tura deg usnas ad ttwakksen qbel.</string>
+    <string name="data_restore_done">Aḥraz yettwarr-d.</string>
+    <string name="data_restore_links">Inermisen ur neqqin ara ɣer unermis n tiliɣri: %1$d</string>
+    <string name="data_retention_keep">Ḥrez ikalasen i</string>
+    <string name="data_retention_forever">I lebda</string>
+    <string name="data_retention_custom">Amḍan n wussan i tebɣiḍ</string>
+    <string name="data_retention_interval">Kkes ikalasen yezrin</string>
+    <string name="data_interval_daily">Yal ass</string>
+    <string name="data_interval_weekly">Yal dduṛt</string>
+    <string name="data_interval_biweekly">Yal 2 n dduṛtat</string>
+    <string name="data_interval_monthly">Yal ayyur (30 n wussan)</string>
+    <string name="data_retention_tasks">Kkes tiwuriwin yezrin</string>
+    <string name="data_retention_count">Ikalasen ara yettwakksen tura: %1$s</string>
+    <string name="data_retention_count_tasks">Tiwuriwin ara yettwakksen tura: %1$s</string>
+    <string name="data_retention_notice">Deg waṭas n tmura, isuḍaf n tebzert d tesnemhalt suturen aḥraz n ikalasen n ccɣel i kra n yiseggasen. D kečč i d amasay ɣef uqader-nsen.</string>
+    <string name="data_reminder">Asmekti n weḥraz</string>
+    <string name="data_reminder_off">Yensa</string>
+    <string name="data_reminder_text">Aṭas aya ur yettwaxdem ara weḥraz. Ma yettwaṭṭaf neɣ yerreẓ yibenk-a, ula d isefka-k ad ruḥen.</string>
+    <string name="data_delete_all">Kkes akk isefka</string>
+    <string name="data_delete_all_text">Akk isefka d iɣewwaren n usnas-a ad ttwakksen seg yibenk-a. Ifuyla i teskelseḍ neɣ i tuzneḍ ad qqimen.</string>
+    <string name="data_storage_alert">Aḥraz qrib ad yeččar: %1$s i d-yeqqimen. S urured-a, izmer ad yekfu qrib. Silem tallunt, neɣ xdem aḥraz tekkseḍ ikalasen iqburen neɣ ssewzel “%2$s”.</string>
+    <string name="data_storage_settings">Iɣewwaren n uḥraz</string>
+    <string name="data_settings_open">Iɣewwaren n yisefka</string>
+    <string name="data_storage_close">Mdel</string>
+    <string name="data_damaged">Isefka n usnas-a xesren. Ulac ayen yettwakksen.</string>
+</resources>

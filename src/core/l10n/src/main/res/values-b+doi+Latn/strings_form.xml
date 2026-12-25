@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Eh sehi phone number nei ai. Isgi theek karo, jaan isda desh chuno te phaaltu ank hatao.</string>
+    <string name="form_phone_country_choose">Desh chuno</string>
+    <string name="form_phone_country_title">Number da desh</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Haal ch barte de</string>
+    <string name="form_phone_country_all">Saare desh te ilaake</string>
+    <string name="form_error_required">Jaroori</string>
+    <string name="form_error_not_a_number">Number bharo.</string>
+    <string name="form_error_ambiguous_number">Eh number saaf nei ai. Dashamlav aastai %1$s lao te jhaar de bandne aale nishaan nei lao.</string>
+    <string name="form_error_format">Format sehi nei ai.</string>
+    <string name="form_error_below_min">Ghattoghatt %1$s hona chaahida ai.</string>
+    <string name="form_error_above_max">Baddhobaddh %1$s hona chaahida ai.</string>
+    <string name="form_error_phone_characters">Sirf ank, +, khaalli thaahr, dash te bracket lao.</string>
+    <string name="form_error_email">name@example.com janeha email pata bharo.</string>
+    <string name="form_error_no_currency">Koi mudra taih nei ai. Setting ch ikk chuno.</string>
+    <string name="form_error_scan">Eh code barteya nei jaai sakda. Phi padho.</string>
+    <string name="form_error_value">Eh mull barteya nei jaai sakda. Phi bharo.</string>
+    <string name="form_error_messenger_no_phone">Eh seva phone number kannai lokan gi nei tuppdi. Username bharo.</string>
+    <string name="form_error_messenger_username">Eh username jaan ID is seva aastai sehi nei ai.</string>
+    <string name="form_error_messenger_link">Eh link is seva da profile link nei ai.</string>
+    <string name="form_error_messenger_workspace">Workspace da naan usde pate thamaan bharo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger da naan bharo (50 akkharen tagar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ghattoghatt %d akkhar bharo.</item>
+        <item quantity="other">Ghattoghatt %d akkhar bharo.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Baddhobaddh %d akkhar lao.</item>
+        <item quantity="other">Baddhobaddh %d akkhar lao.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Baddhobaddh %d dashamlav ank lao.</item>
+        <item quantity="other">Baddhobaddh %d dashamlav ank lao.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Ghattoghatt %d vikalp chuno.</item>
+        <item quantity="other">Ghattoghatt %d vikalp chuno.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Baddhobaddh %d vikalp chuno.</item>
+        <item quantity="other">Baddhobaddh %d vikalp chuno.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Taih nei</string>
+    <string name="form_boolean_yes">Haan</string>
+    <string name="form_boolean_no">Nei</string>
+    <string name="form_action_clear">Matao</string>
+    <string name="form_time_title">Samaan chuno</string>
+    <string name="form_currency_title">Mudra</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Sadasya ID</string>
+    <string name="form_scan_none">Ajen kish nei padheya</string>
+    <string name="form_scan_read">Photo thamaan padho</string>
+    <string name="form_scan_read_again">Phi padho</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

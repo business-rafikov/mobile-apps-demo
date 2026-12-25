@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Ocitumba coku lunda vocikuata ca yuluka. Tundisa ovina vimue kuenda eca vali.</string>
+    <string name="errors_save_failed">Oku solekela ka ku tẽlehele. Eca vali.</string>
+    <string name="errors_settings_unreadable">Definição ka yi tẽla oku tangiwa. Eca vali.</string>
+    <string name="errors_settings_reset">Definição ya nyõlẽhele kuenda ya sokiyiwa vali. Yi konomuisa.</string>
+</resources>

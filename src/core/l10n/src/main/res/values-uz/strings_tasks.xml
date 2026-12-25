@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Hali vazifa yoʻq</string>
+    <string name="tasks_empty_body">Siz qoʻshgan vazifalar shu yerda koʻrinadi.</string>
+    <string name="tasks_no_match">Filtringizga mos vazifa yoʻq.</string>
+    <string name="tasks_new_title">Yangi vazifa</string>
+    <string name="tasks_show_done">Bajarilgan vazifalarni koʻrsatish</string>
+    <string name="tasks_description_label">Tavsif</string>
+    <string name="tasks_details_label">Tafsilotlar</string>
+    <string name="tasks_severity_label">Muhimligi</string>
+    <string name="tasks_severity_standard">Oddiy</string>
+    <string name="tasks_severity_important">Muhim</string>
+    <string name="tasks_severity_critical">Oʻta muhim</string>
+    <string name="tasks_type_task">Vazifa</string>
+    <string name="tasks_type_issue">Muammo</string>
+    <string name="tasks_deadline_label">Muddat</string>
+    <string name="tasks_cost_label">Xarajat</string>
+    <string name="tasks_done_label">Bajarildi</string>
+    <string name="tasks_assignee_label">Masʼul</string>
+    <string name="tasks_assignee_choose">Masʼulni tanlash</string>
+    <string name="tasks_item_choose">Vazifalarni tanlash</string>
+</resources>

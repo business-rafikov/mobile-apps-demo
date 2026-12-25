@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code yɛ DENSO WAVE INCORPORATED aguadi agyiraeɛ a wɔakyerɛw din.</string>
+    <string name="about_legal_terms">Mmara a Ɛfa Dwumadi Ho</string>
+    <string name="about_legal_privacy">Kokoamsɛm Ho Nhyehyɛe</string>
+    <string name="about_legal_addendum">Mmara foforɔ a wɔde aka ho</string>
+    <string name="about_title">Ɛfa ho</string>
+    <string name="about_contacts">App yɛfoɔ no nkitahodie</string>
+    <string name="about_contacts_subject">Asɛmmisa fa %1$s ho</string>
+    <string name="about_contacts_hint">Nkrasɛm fa app a wopaw no so, na ɛno kokoam nsɛm nhyehyɛeɛ na ɛyɛ adwuma. Nfa afoforɔ ho nsɛm mmrɛ.</string>
+    <string name="about_open_failed">App biara ntumi mmue yei.</string>
+    <string name="about_copy">Kɔpi</string>
+    <string name="about_version">App version</string>
+    <string name="about_copyright">© %1$s %2$s. Wɔakora tumi nyinaa so.</string>
+    <string name="about_licences">Open-source tumi krataa</string>
+    <string name="about_diagnostics_send">Soma diagnostics</string>
+    <string name="about_diagnostics_clear">Popa diagnostics log</string>
+    <string name="about_diagnostics_preview">Yei pɛpɛɛpɛ na wɔde bɛkɔ.</string>
+    <string name="about_diagnostics_empty">Log no mu da mpan.</string>
+</resources>

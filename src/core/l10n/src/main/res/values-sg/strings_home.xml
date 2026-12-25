@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Aye</string>
+    <string name="home_section_tasks">Akusala</string>
+    <string name="home_section_contacts">Azo ti sarango tënë na ala</string>
+    <string name="home_section_groups">Abungbi</string>
+    <string name="home_section_categories">Amarä</string>
+    <string name="home_section_locations">Ando</string>
+    <string name="home_section_settings">Aparamètre</string>
+    <string name="home_action_new_item">Ye ti fini</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nomer telepon nenten patut. Becikang, utawi pilih negaranipun tur ilangang angka sane lebih.</string>
+    <string name="form_phone_country_choose">Pilih negara</string>
+    <string name="form_phone_country_title">Negara nomer</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Wau kanggen</string>
+    <string name="form_phone_country_all">Sami negara miwah wewidangan</string>
+    <string name="form_error_required">Patut kaisi</string>
+    <string name="form_error_not_a_number">Ranjingang angka.</string>
+    <string name="form_error_ambiguous_number">Angka puniki nenten jelas. Anggen %1$s anggen desimal tur sampunang nganggen pamisah ribuan.</string>
+    <string name="form_error_format">Formatipun nenten patut.</string>
+    <string name="form_error_below_min">Paling akidik %1$s.</string>
+    <string name="form_error_above_max">Paling akeh %1$s.</string>
+    <string name="form_error_phone_characters">Anggen angka, +, spasi, tanda hubung miwah kurung kemanten.</string>
+    <string name="form_error_email">Ranjingang alamat email minakadi name@example.com.</string>
+    <string name="form_error_no_currency">Durung wenten jinah sane kaatur. Pilih ring Pangaturan.</string>
+    <string name="form_error_scan">Code puniki nenten prasida kanggen. Wacen malih.</string>
+    <string name="form_error_value">Nilai puniki nenten prasida kanggen. Ranjingang malih.</string>
+    <string name="form_error_messenger_no_phone">Layanan puniki nenten ngrereh anak nganggen nomer telepon. Ranjingang wastan pangangge.</string>
+    <string name="form_error_messenger_username">Wastan pangangge utawi ID puniki nenten patut anggen layanan puniki.</string>
+    <string name="form_error_messenger_link">Tautan puniki nenten tautan profil layanan puniki.</string>
+    <string name="form_error_messenger_workspace">Ranjingang wastan workspace saking alamatipun (name.slack.com).</string>
+    <string name="form_error_messenger_name">Ranjingang wastan messenger (paling akeh 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Ranjingang paling akidik %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Anggen paling akeh %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Anggen paling akeh %d angka desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pilih paling akidik %d pilihan.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pilih paling akeh %d pilihan.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Durung kaatur</string>
+    <string name="form_boolean_yes">Inggih</string>
+    <string name="form_boolean_no">Nenten</string>
+    <string name="form_action_clear">Ilangang</string>
+    <string name="form_time_title">Pilih galah</string>
+    <string name="form_currency_title">Jinah</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomer telepon</string>
+    <string name="form_messenger_kind_username">Wastan pangangge</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID anggota</string>
+    <string name="form_scan_none">Durung wenten sane kawacen</string>
+    <string name="form_scan_read">Wacen saking gambar</string>
+    <string name="form_scan_read_again">Wacen malih</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip audio</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Amasal</string>
+    <string name="export_file_summary">Agzul</string>
+    <string name="export_file_created">Yettwarna</string>
+    <string name="export_count">Ikalasen: %1$d</string>
+    <string name="export_format_xlsx">Tawriqt n usiḍen (XLSX)</string>
+    <string name="export_format_csv">Tafelwit tafessast (CSV)</string>
+    <string name="export_format_txt">Aḍris i tɣuri (TXT)</string>
+    <string name="export_include_photos">Seddu tugniwin</string>
+    <string name="export_include_audio">Seddu timeslayin</string>
+    <string name="export_state_protected">Ifuyla ad ttwaḥerzen s wawal uffir.</string>
+    <string name="export_state_unprotected">Ifuyla ur ttwaḥerzen ara. Win ara iṭṭfen afaylu yezmer ad t-iɣer, ula d ameẓlu n yiznan neɣ n yimayl.</string>
+    <string name="export_password_label">Awal uffir</string>
+    <string name="export_password_show">Sken awal uffir</string>
+    <string name="export_password_hide">Ffer awal uffir</string>
+    <string name="export_password_generate">Rnu awal uffir</string>
+    <string name="export_password_too_short">Seqdec ma drus %1$d n yisekkilen.</string>
+    <string name="export_password_weak">Awal uffir afessas</string>
+    <string name="export_password_medium">Awal uffir alemmas</string>
+    <string name="export_password_strong">Awal uffir iǧehden</string>
+    <string name="export_password_guidance">Azen awal uffir s ubrid-nniḍen, mačči win n ufaylu. Win ara t-iṭṭfen yesra ahil i yeldin ifuyla ZIP yettwawgelhen s AES, am 7-Zip, WinRAR neɣ Keka.</string>
+    <string name="export_notice_title">Uqbel asifeḍ</string>
+    <string name="export_notice_body">• Afaylu ad yeffeɣ seg umḥezzeb n usnas-a.\n• D kečč i d amasay ɣef win ara t-iṭṭfen d wamek ara t-tazneḍ.\n• Isefka udmawanen yettwaznen s usnas n yiznan neɣ s yimayl zemren ad ddun s usaḍuf n uḥraz n yisefka.</string>
+    <string name="export_notice_hide">Ur skan ara tikkelt-nniḍen</string>
+    <string name="export_create">Rnu afaylu</string>
+    <string name="export_phase_preparing">Aheggi…</string>
+    <string name="export_phase_records">Tira n yikalasen…</string>
+    <string name="export_phase_attachments">Timerna n tugniwin d tmeslayin…</string>
+    <string name="export_phase_finishing">Tagara…</string>
+    <string name="export_failed">Ur yezmir ara ad d-yennulfu ufaylu. Ɛreḍ tikkelt-nniḍen.</string>
+    <string name="export_storage_full">Ur tella ara tallunt i iwulmen. Silem ma drus %1$s u ɛreḍ tikkelt-nniḍen.</string>
+    <string name="export_ready">Afaylu yewjed.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

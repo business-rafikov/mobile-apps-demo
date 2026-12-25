@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Kuwa cusub marka hore</string>
+    <string name="domain_list_sort_oldest">Kuwa hore marka hore</string>
+    <string name="domain_list_sort_title">Cinwaanka A–Z</string>
+</resources>

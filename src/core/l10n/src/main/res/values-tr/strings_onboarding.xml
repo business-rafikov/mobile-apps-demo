@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Dilinizi seçin</string>
+    <string name="onboarding_continue">Devam et</string>
+    <string name="onboarding_adult_title">18 yaşında veya daha büyük müsünüz?</string>
+    <string name="onboarding_adult_body">Bu uygulama yalnızca yetişkinler içindir. Lütfen 18 yaşında veya daha büyük olduğunuzu onaylayın.</string>
+    <string name="onboarding_adult_yes">Evet, 18 yaşında veya büyüğüm</string>
+    <string name="onboarding_adult_no">Hayır</string>
+    <string name="onboarding_not_adult_title">Yalnızca yetişkinler</string>
+    <string name="onboarding_not_adult_body">Bu uygulamayı kullanmak için 18 yaşında veya daha büyük olmalısınız.</string>
+    <string name="onboarding_close_app">Uygulamayı kapat</string>
+    <string name="onboarding_terms_title">Koşullar ve gizlilik</string>
+    <string name="onboarding_terms_body">Lütfen aşağıdaki her belgeyi açıp okuyun. Kabul Et\'e dokunarak Kullanım Koşulları\'nı kabul etmiş ve Gizlilik Politikası\'nı okuduğunuzu onaylamış olursunuz.</string>
+    <string name="onboarding_terms_updated_title">Güncellenen koşullar</string>
+    <string name="onboarding_terms_updated_body">Yasal belgelerimiz değişti. Lütfen aşağıdaki her belgeyi açıp okuyun, ardından uygulamayı kullanmaya devam etmek için Kabul Et\'e dokunun.</string>
+    <string name="onboarding_terms_opened">Açıldı</string>
+    <string name="onboarding_terms_not_opened">Henüz açılmadı</string>
+    <string name="onboarding_terms_open_hint">Kabul Et\'i etkinleştirmek için her belgeyi açın.</string>
+    <string name="onboarding_terms_accept">Kabul Et</string>
+    <string name="onboarding_encryption_title">Verileriniz ve şifreleme</string>
+    <string name="onboarding_encryption_body">Verileriniz varsayılan olarak bu cihazda şifrelenmeden saklanır. Şifreleme istiyorsanız, hassas veriler girmeden önce açın: bir kez şifrelenmeden saklanan veriler daha sonra cihazın belleğinden güvenilir şekilde silinemez.</string>
+    <string name="onboarding_encryption_turn_on">Şifrelemeyi aç</string>
+    <string name="onboarding_encryption_not_now">Şimdi değil</string>
+    <string name="onboarding_region_title">Ülke ve para birimi</string>
+    <string name="onboarding_region_body">Ülkeniz sayıların, tarihlerin ve telefon numaralarının nasıl gösterileceğini belirler. Para birimi uygulamadaki tüm tutarlar için kullanılır.</string>
+    <string name="onboarding_region_country_label">Ülke veya bölge</string>
+    <string name="onboarding_region_currency_choose">Para birimi seç</string>
+</resources>

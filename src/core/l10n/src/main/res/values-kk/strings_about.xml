@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code – DENSO WAVE INCORPORATED компаниясының тіркелген сауда белгісі.</string>
+    <string name="about_legal_terms">Пайдалану шарттары</string>
+    <string name="about_legal_privacy">Құпиялық саясаты</string>
+    <string name="about_legal_addendum">Қосымша шарттар</string>
+    <string name="about_title">Қолданба туралы</string>
+    <string name="about_contacts">Әзірлеуші байланыстары</string>
+    <string name="about_contacts_subject">%1$s туралы сұрақ</string>
+    <string name="about_contacts_hint">Хабарлар сіз таңдаған қолданба арқылы жіберіледі және сол қолданбаның құпиялылық саясаты қолданылады. Басқа адамдардың жеке деректерін жібермеңіз.</string>
+    <string name="about_open_failed">Мұны аша алатын қолданба жоқ.</string>
+    <string name="about_copy">Көшіру</string>
+    <string name="about_version">Қолданба нұсқасы</string>
+    <string name="about_copyright">© %1$s %2$s. Барлық құқықтары қорғалған.</string>
+    <string name="about_licences">Ашық код лицензиялары</string>
+    <string name="about_diagnostics_send">Диагностиканы жіберу</string>
+    <string name="about_diagnostics_clear">Диагностика журналын тазалау</string>
+    <string name="about_diagnostics_preview">Дәл осы жіберіледі.</string>
+    <string name="about_diagnostics_empty">Журнал бос.</string>
+</resources>

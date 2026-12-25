@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Zonse</string>
+    <string name="settings_section_data">Deta</string>
+    <string name="settings_language">Chilankhulo cha app</string>
+    <string name="settings_system_default">Monga makina alili</string>
+    <string name="settings_region">Kaonekedwe ka dera</string>
+    <string name="settings_theme">Maonekedwe</string>
+    <string name="settings_theme_light">Kuwala</string>
+    <string name="settings_theme_dark">Mdima</string>
+    <string name="settings_currency_change">Ndalama zolembedwa kale zimakhalabe manambala omwewo, zimangoonetsedwa mu ndalama zatsopano.</string>
+    <string name="settings_icon_style">Kaonekedwe ka zizindikiro</string>
+    <string name="settings_icon_multicolored">Mitundu yambiri</string>
+    <string name="settings_icon_black_white">Wakuda ndi woyera</string>
+    <string name="settings_export_format">Mtundu wa nthawi zonse</string>
+    <string name="settings_export_delimiter">Cholekanitsa CSV</string>
+    <string name="settings_delimiter_region">Malinga ndi dera</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikoloni (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Chilankhulo chotulutsira</string>
+    <string name="settings_same_as_app">Monga app</string>
+    <string name="settings_export_region">Kaonekedwe ka dera potulutsa</string>
+    <string name="settings_export_machine">Za makompyuta (ISO)</string>
+    <string name="settings_export_value_keys">Phatikizani makhodi a mitengo</string>
+    <string name="settings_export_recipient">Wolandira imelo wa nthawi zonse</string>
+    <string name="settings_export_subject">Mutu wa imelo</string>
+    <string name="settings_export_notice">Onetsani chidziwitso cha chinsinsi musanatulutse</string>
+    <string name="settings_search_accents">Kufufuza kumanyalanyaza zizindikiro za mawu</string>
+</resources>

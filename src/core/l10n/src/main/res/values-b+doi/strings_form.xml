@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">एह् सेही फोन नंबर नेईं ऐ। इसगी ठीक करो, जां इसदा देश चुनो ते फालतू अंक हटाओ।</string>
+    <string name="form_phone_country_choose">देश चुनो</string>
+    <string name="form_phone_country_title">नंबर दा देश</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">हाल च बरते दे</string>
+    <string name="form_phone_country_all">सारे देश ते इलाके</string>
+    <string name="form_error_required">जरूरी</string>
+    <string name="form_error_not_a_number">नंबर भरो।</string>
+    <string name="form_error_ambiguous_number">एह् नंबर साफ नेईं ऐ। दशमलव आस्तै %1$s लाओ ते ज्हार दे बंडने आह्‌ले निशान नेईं लाओ।</string>
+    <string name="form_error_format">फार्मेट सेही नेईं ऐ।</string>
+    <string name="form_error_below_min">घट्टोघट्ट %1$s होना चाहिदा ऐ।</string>
+    <string name="form_error_above_max">बद्धोबद्ध %1$s होना चाहिदा ऐ।</string>
+    <string name="form_error_phone_characters">सिर्फ अंक, +, खाल्ली थाह्‌र, डैश ते ब्रैकेट लाओ।</string>
+    <string name="form_error_email">name@example.com जनेहा ईमेल पता भरो।</string>
+    <string name="form_error_no_currency">कोई मुद्रा तैह् नेईं ऐ। सेटिंग च इक्क चुनो।</string>
+    <string name="form_error_scan">एह् code बरतेआ नेईं जाई सकदा। फ्ही पढ़ो।</string>
+    <string name="form_error_value">एह् मुल्ल बरतेआ नेईं जाई सकदा। फ्ही भरो।</string>
+    <string name="form_error_messenger_no_phone">एह् सेवा फोन नंबर कन्नै लोकें गी नेईं तुप्पदी। यूजरनेम भरो।</string>
+    <string name="form_error_messenger_username">एह् यूजरनेम जां ID इस सेवा आस्तै सेही नेईं ऐ।</string>
+    <string name="form_error_messenger_link">एह् लिंक इस सेवा दा प्रोफाइल लिंक नेईं ऐ।</string>
+    <string name="form_error_messenger_workspace">workspace दा नांऽ उसदे पते थमां भरो (name.slack.com)।</string>
+    <string name="form_error_messenger_name">मैसेंजर दा नांऽ भरो (50 अक्खरें तगर)।</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">घट्टोघट्ट %d अक्खर भरो।</item>
+        <item quantity="other">घट्टोघट्ट %d अक्खर भरो।</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">बद्धोबद्ध %d अक्खर लाओ।</item>
+        <item quantity="other">बद्धोबद्ध %d अक्खर लाओ।</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">बद्धोबद्ध %d दशमलव अंक लाओ।</item>
+        <item quantity="other">बद्धोबद्ध %d दशमलव अंक लाओ।</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">घट्टोघट्ट %d विकल्प चुनो।</item>
+        <item quantity="other">घट्टोघट्ट %d विकल्प चुनो।</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">बद्धोबद्ध %d विकल्प चुनो।</item>
+        <item quantity="other">बद्धोबद्ध %d विकल्प चुनो।</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">तैह् नेईं</string>
+    <string name="form_boolean_yes">हां</string>
+    <string name="form_boolean_no">नेईं</string>
+    <string name="form_action_clear">मटाओ</string>
+    <string name="form_time_title">समां चुनो</string>
+    <string name="form_currency_title">मुद्रा</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">फोन नंबर</string>
+    <string name="form_messenger_kind_username">यूजरनेम</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">मैसेंजर</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">सदस्य ID</string>
+    <string name="form_scan_none">अजें किश नेईं पढ़ेआ</string>
+    <string name="form_scan_read">फोटो थमां पढ़ो</string>
+    <string name="form_scan_read_again">फ्ही पढ़ो</string>
+    <string name="form_scan_format">फार्मेट: %1$s</string>
+    <string name="form_photos_label">फोटो</string>
+    <string name="form_clips_label">ऑडियो क्लिप</string>
+</resources>

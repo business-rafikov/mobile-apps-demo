@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Bumalik</string>
+    <string name="common_busy">Gagawa…</string>
+    <string name="common_busy_still_working">Gagawa pa. Malyaring mabayat ini.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kanselan</string>
+    <string name="common_search_label">Manintun</string>
+    <string name="common_search_nothing_found">Alang akit</string>
+    <string name="common_action_retry">Subukan pasibayu</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Salain</string>
+    <string name="common_action_add_new">Magdagdag bayu</string>
+    <string name="common_action_delete">Buraran</string>
+    <string name="common_action_done">Mayari ne</string>
+    <string name="common_action_export">I-export</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Kakanselan…</string>
+    <string name="common_progress_cancel_title">Pigilan na ngeni?</string>
+    <string name="common_progress_cancel_body">Itapun ing megawa na.</string>
+    <string name="common_progress_cancel_confirm">Pigilan</string>
+    <string name="common_progress_cancel_keep">Ituluy</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Aún no hay categorías</string>
+    <string name="categories_empty_body">Aquí aparecerán las categorías que agregue. Cada categoría puede tener subcategorías.</string>
+    <string name="categories_no_match">Ninguna categoría coincide con su búsqueda.</string>
+    <string name="categories_new_title">Nueva categoría</string>
+    <string name="categories_name_label">Nombre</string>
+    <string name="categories_parent_label">Categoría superior</string>
+    <string name="categories_parent_none">Ninguna (nivel superior)</string>
+    <string name="categories_parent_locked">Esta categoría tiene subcategorías, por lo que permanece en el nivel superior.</string>
+    <string name="categories_unsaved_body">Los cambios en esta categoría aún no se han guardado. Si sale ahora, se perderán.</string>
+    <string name="categories_save_failed">No se pudo guardar la categoría. Inténtelo de nuevo.</string>
+    <string name="categories_missing">Esta categoría ya no existe.</string>
+    <string name="categories_delete_title">¿Eliminar esta categoría?</string>
+    <string name="categories_delete_body">También se eliminarán sus subcategorías. Los registros se conservan; solo pierden estas categorías. Esta acción no se puede deshacer.</string>
+    <string name="categories_delete_subcategories">Subcategorías: %1$d</string>
+    <string name="categories_delete_items">Registros vinculados: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Sin categorías</string>
+    <string name="categories_item_choose">Elegir categorías</string>
+</resources>

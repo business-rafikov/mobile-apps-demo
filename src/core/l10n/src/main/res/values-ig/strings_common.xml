@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Laghachi</string>
+    <string name="common_busy">Na-arụ ọrụ…</string>
+    <string name="common_busy_still_working">Ka na-arụ ọrụ. Nke a nwere ike iwe obere oge.</string>
+    <string name="common_action_ok">Ọ dị mma</string>
+    <string name="common_action_cancel">Kagbuo</string>
+    <string name="common_search_label">Chọọ</string>
+    <string name="common_search_nothing_found">Ahụghị ihe ọ bụla</string>
+    <string name="common_action_retry">Nwaa ọzọ</string>
+    <string name="common_action_home">Ụlọ</string>
+    <string name="common_action_filter">Họrọ</string>
+    <string name="common_action_add_new">Tinye ọhụrụ</string>
+    <string name="common_action_delete">Hichapụ</string>
+    <string name="common_action_done">Emechaala</string>
+    <string name="common_action_export">Bupụ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Na-akagbu…</string>
+    <string name="common_progress_cancel_title">Kwụsị ugbu a?</string>
+    <string name="common_progress_cancel_body">A ga-atụfu ihe emeworo ruo ugbu a.</string>
+    <string name="common_progress_cancel_confirm">Kwụsị</string>
+    <string name="common_progress_cancel_keep">Gaa n\'ihu</string>
+</resources>

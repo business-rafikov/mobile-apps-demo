@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ka é un númeru di telefoni válidu. Koriji-l, o kodje se país y tra kes dijitu ki sta di más.</string>
+    <string name="form_phone_country_choose">Kodje país</string>
+    <string name="form_phone_country_title">País di númeru</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Uzadu resentimenti</string>
+    <string name="form_phone_country_all">Tudu país y rejion</string>
+    <string name="form_error_required">Obrigatóriu</string>
+    <string name="form_error_not_a_number">Skrebe un númeru.</string>
+    <string name="form_error_ambiguous_number">Es númeru ka sta klaru. Uza %1$s pa desimal y ka bu pô separador di milhar.</string>
+    <string name="form_error_format">Formatu ka sta válidu.</string>
+    <string name="form_error_below_min">Ten ki ser pelu ménus %1$s.</string>
+    <string name="form_error_above_max">Ten ki ser nu máximu %1$s.</string>
+    <string name="form_error_phone_characters">Uza só dijitu, +, spasu, trasu y paréntizi.</string>
+    <string name="form_error_email">Skrebe un enderesu di email sima name@example.com.</string>
+    <string name="form_error_no_currency">Ka ten nenhun moeda difinidu. Kodje un na Konfigurason.</string>
+    <string name="form_error_scan">Es code ka ta podu uzadu. Lé-l otu bes.</string>
+    <string name="form_error_value">Es valor ka ta podu uzadu. Skrebe-l otu bes.</string>
+    <string name="form_error_messenger_no_phone">Es servisu ka ta atxa algen pa númeru di telefoni. Skrebe nómi di utilizador.</string>
+    <string name="form_error_messenger_username">Es nómi di utilizador o ID ka é válidu pa es servisu.</string>
+    <string name="form_error_messenger_link">Es link ka é link di perfil di es servisu.</string>
+    <string name="form_error_messenger_workspace">Skrebe nómi di workspace di se enderesu (name.slack.com).</string>
+    <string name="form_error_messenger_name">Skrebe nómi di messenger (ti 50 karákter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Skrebe pelu ménus %d karákter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Uza nu máximu %d karákter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Uza nu máximu %d kaza desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Kodje pelu ménus %d opson.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Kodje nu máximu %d opson.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ka difinidu</string>
+    <string name="form_boolean_yes">Sin</string>
+    <string name="form_boolean_no">Nau</string>
+    <string name="form_action_clear">Limpa</string>
+    <string name="form_time_title">Kodje ora</string>
+    <string name="form_currency_title">Moeda</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Númeru di telefoni</string>
+    <string name="form_messenger_kind_username">Nómi di utilizador</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID di mébru</string>
+    <string name="form_scan_none">Inda nada ka ledu</string>
+    <string name="form_scan_read">Lé di fotu</string>
+    <string name="form_scan_read_again">Lé otu bes</string>
+    <string name="form_scan_format">Formatu: %1$s</string>
+    <string name="form_photos_label">Fotus</string>
+    <string name="form_clips_label">Klips di áudiu</string>
+</resources>

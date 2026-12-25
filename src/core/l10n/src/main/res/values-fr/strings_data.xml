@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Créer une sauvegarde</string>
+    <string name="data_backup_content">La sauvegarde contient toutes vos fiches, photos et clips audio, mais pas les paramètres.</string>
+    <string name="data_operation_running">Une autre tâche est encore en cours. Attendez qu\'elle soit terminée.</string>
+    <string name="data_restore">Restaurer une sauvegarde</string>
+    <string name="data_restore_choose">Choisir la sauvegarde</string>
+    <string name="data_restore_wrong_password">Mot de passe incorrect</string>
+    <string name="data_restore_not_backup">Ce fichier est endommagé ou n\'est pas une sauvegarde de cette appli.</string>
+    <string name="data_restore_newer">Cette sauvegarde vient d\'une version plus récente de l\'appli. Mettez d\'abord l\'appli à jour.</string>
+    <string name="data_restore_merge">Ajouter aux données existantes</string>
+    <string name="data_restore_merge_text">Si une fiche existe des deux côtés, la dernière version modifiée est conservée.</string>
+    <string name="data_restore_replace">Remplacer les données existantes</string>
+    <string name="data_restore_replace_text">Toutes les données actuelles de l\'appli sont d\'abord supprimées.</string>
+    <string name="data_restore_done">La sauvegarde a été restaurée.</string>
+    <string name="data_restore_links">Contacts qui ne sont plus liés à un contact du téléphone : %1$d</string>
+    <string name="data_retention_keep">Conserver les fiches pendant</string>
+    <string name="data_retention_forever">Toujours</string>
+    <string name="data_retention_custom">Nombre de jours personnalisé</string>
+    <string name="data_retention_interval">Supprimer les fiches expirées</string>
+    <string name="data_interval_daily">Chaque jour</string>
+    <string name="data_interval_weekly">Chaque semaine</string>
+    <string name="data_interval_biweekly">Toutes les 2 semaines</string>
+    <string name="data_interval_monthly">Chaque mois (30 jours)</string>
+    <string name="data_retention_tasks">Supprimer les tâches expirées</string>
+    <string name="data_retention_count">Fiches à supprimer maintenant : %1$s</string>
+    <string name="data_retention_count_tasks">Tâches à supprimer maintenant : %1$s</string>
+    <string name="data_retention_notice">Dans de nombreux pays, les lois fiscales et comptables imposent de conserver les documents professionnels pendant plusieurs années. Vous êtes responsable de leur respect.</string>
+    <string name="data_reminder">Rappel de sauvegarde</string>
+    <string name="data_reminder_off">Désactivé</string>
+    <string name="data_reminder_text">Aucune sauvegarde n\'a été faite depuis un certain temps. Si cet appareil est perdu ou tombe en panne, vos données le seront aussi.</string>
+    <string name="data_delete_all">Supprimer toutes les données</string>
+    <string name="data_delete_all_text">Toutes les données et tous les paramètres de cette appli seront supprimés de cet appareil. Les fichiers que vous avez enregistrés ou envoyés sont conservés.</string>
+    <string name="data_storage_alert">Le stockage est presque plein : %1$s libres. À ce rythme, il pourrait bientôt être saturé. Libérez de l\'espace, ou créez une sauvegarde puis supprimez d\'anciennes fiches ou réduisez « %2$s ».</string>
+    <string name="data_storage_settings">Paramètres de stockage</string>
+    <string name="data_settings_open">Paramètres des données</string>
+    <string name="data_storage_close">Fermer</string>
+    <string name="data_damaged">Les données de cette appli sont endommagées. Rien n\'a été supprimé.</string>
+</resources>

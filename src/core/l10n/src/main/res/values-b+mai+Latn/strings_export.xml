@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formait</string>
+    <string name="export_file_summary">Saaraansh</string>
+    <string name="export_file_created">Banaol gel</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadhaaran taalikaa (CSV)</string>
+    <string name="export_format_txt">Padhbaa yogya paath (TXT)</string>
+    <string name="export_include_photos">Photo joroo</string>
+    <string name="export_include_audio">Audio clip joroo</string>
+    <string name="export_state_protected">File passwordsan surakshit rahat.</string>
+    <string name="export_state_unprotected">File surakshit nahi rahat. Jakaraa file bhetat o okaraa padhi sakait achhi, sandesh vaa email sevaa seho.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dekhaau</string>
+    <string name="export_password_hide">Password nukaau</string>
+    <string name="export_password_generate">Password banaau</string>
+    <string name="export_password_too_short">Kamsan kam %1$d akshar raakhoo.</string>
+    <string name="export_password_weak">Kamjor password</string>
+    <string name="export_password_medium">Madhyam password</string>
+    <string name="export_password_strong">Majaboot password</string>
+    <string name="export_password_guidance">Password filesan alag maadhyamsan pathaau. Paabayvalaaken AES san encrypt ZIP file kholayvalaa program chaahee, jenaa 7-Zip, WinRAR vaa Keka.</string>
+    <string name="export_notice_title">Niryaatsan pahine</string>
+    <string name="export_notice_body">• File ehi appak surakshaasan baahar chali jaait achhi.\n• Ee kakaraa bhetait achhi aa ahaan konaa pathabait chhee, takar jimmedaaree ahaank achhi.\n• Messenger vaa emailsan pathaaol nijee data par data surakshaa kaanoon laagoo bha\' sakait achhi.</string>
+    <string name="export_notice_hide">Pher nahi dekhaau</string>
+    <string name="export_create">File banaau</string>
+    <string name="export_phase_preparing">Taiyaaree bha\' rahal achhi…</string>
+    <string name="export_phase_records">Record likhal jaa rahal achhi…</string>
+    <string name="export_phase_attachments">Photo aa audio clip joral jaa rahal achhi…</string>
+    <string name="export_phase_finishing">Pooraa bha\' rahal achhi…</string>
+    <string name="export_failed">File nahi bani sakal. Pher prayaas karoo.</string>
+    <string name="export_storage_full">Jagah kam achhi. Kamsan kam %1$s khaalee karoo aa pher prayaas karoo.</string>
+    <string name="export_ready">File taiyaar achhi.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

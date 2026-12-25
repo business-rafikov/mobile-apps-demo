@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">डिवायसाचें स्टोरेज भरलां. थोडी सुवात मोकळी करात आनी परत यत्न करात.</string>
+    <string name="errors_save_failed">सांबाळूंक जमलें ना. परत यत्न करात.</string>
+    <string name="errors_settings_unreadable">सेटिंग वाचूंक जायना. परत यत्न करात.</string>
+    <string name="errors_settings_reset">सेटिंग इबाडिल्लें आनी तें रीसेट केलां. तें तपासात.</string>
+</resources>

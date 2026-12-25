@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Pharamyaat</string>
+    <string name="export_file_summary">Saaraangsha</string>
+    <string name="export_file_created">Toirir samay</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadhaaran table (CSV)</string>
+    <string name="export_format_txt">Paraar upajogee lekhaa (TXT)</string>
+    <string name="export_include_photos">Chhabi jog karun</string>
+    <string name="export_include_audio">Audio clip jog karun</string>
+    <string name="export_state_protected">File password diye surakshita thaakbe.</string>
+    <string name="export_state_unprotected">File surakshita thaakbe naa. Je fileti paabe se-i parte paarbe, message baa email parishebaao.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dekhaan</string>
+    <string name="export_password_hide">Password lukaan</string>
+    <string name="export_password_generate">Password tairi karun</string>
+    <string name="export_password_too_short">Antata %1$dti akshar byabahaar karun.</string>
+    <string name="export_password_weak">Durbal password</string>
+    <string name="export_password_medium">Maajhaari password</string>
+    <string name="export_password_strong">Shaktishaalee password</string>
+    <string name="export_password_guidance">Passwordti filer cheye aalaadaa maadhyame paathaan. Praapaker emon ekti program darkaar jaa AES-encrypt karaa ZIP file khole, jeman 7-Zip, WinRAR baa Keka.</string>
+    <string name="export_notice_title">Raptaanir aage</string>
+    <string name="export_notice_body">• Fileti ei apper surakshaar baaire chale jaay.\n• Ke eti paabe ebong keebhaabe paathaaben, taar daayitva aapnaar.\n• Messenger baa emaile paathaano byaktigata tathya tathya surakshaa aainer aaotaay parte paare.</string>
+    <string name="export_notice_hide">Aar dekhaaben naa</string>
+    <string name="export_create">File tairi karun</string>
+    <string name="export_phase_preparing">Prastut hachchhe…</string>
+    <string name="export_phase_records">Record lekhaa hachchhe…</string>
+    <string name="export_phase_attachments">Chhabi o audio clip jog hachchhe…</string>
+    <string name="export_phase_finishing">Shesh hachchhe…</string>
+    <string name="export_failed">File tairi karaa jaayni. Aabaar cheshtaa karun.</string>
+    <string name="export_storage_full">Jathesta jaayagaa nei. Antata %1$s khaali kare aabaar cheshtaa karun.</string>
+    <string name="export_ready">File tairi.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

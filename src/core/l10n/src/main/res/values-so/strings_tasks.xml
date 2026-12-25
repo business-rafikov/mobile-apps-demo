@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Weli hawl ma jirto</string>
+    <string name="tasks_empty_body">Hawlaha aad ku darto halkan ayay ka muuqan doonaan.</string>
+    <string name="tasks_no_match">Ma jirto hawl ku habboon shaandhadaada.</string>
+    <string name="tasks_new_title">Hawl cusub</string>
+    <string name="tasks_show_done">Tus hawlaha dhammaaday</string>
+    <string name="tasks_description_label">Sharaxaad</string>
+    <string name="tasks_details_label">Faahfaahin</string>
+    <string name="tasks_severity_label">Muhiimadda</string>
+    <string name="tasks_severity_standard">Caadi</string>
+    <string name="tasks_severity_important">Muhiim</string>
+    <string name="tasks_severity_critical">Aad u muhiim ah</string>
+    <string name="tasks_type_task">Hawl</string>
+    <string name="tasks_type_issue">Dhibaato</string>
+    <string name="tasks_deadline_label">Waqtiga ugu dambeeya</string>
+    <string name="tasks_cost_label">Kharash</string>
+    <string name="tasks_done_label">Dhammaatay</string>
+    <string name="tasks_assignee_label">Mas\'uulka</string>
+    <string name="tasks_assignee_choose">Dooro mas\'uulka</string>
+    <string name="tasks_item_choose">Dooro hawlo</string>
+</resources>

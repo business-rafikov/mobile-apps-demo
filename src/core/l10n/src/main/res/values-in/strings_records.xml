@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Belum ada catatan</string>
+    <string name="records_empty_body_add">Catatan yang Anda tambahkan muncul di sini.</string>
+    <string name="records_load_failed">Catatan tidak dapat dimuat.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Semua</string>
+    <string name="records_no_match">Tidak ada catatan yang cocok dengan pencarian atau filter Anda.</string>
+    <string name="records_clear_search_and_filters">Hapus pencarian dan filter</string>
+    <string name="records_delete_title">Hapus catatan ini?</string>
+    <string name="records_delete_body">Foto, klip audio, tautan, dan perubahan yang belum disimpan juga akan dihapus. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip audio: %1$d</string>
+    <string name="records_delete_many_title">Hapus catatan yang dipilih?</string>
+    <string name="records_delete_many_body">Foto, klip audio, tautan, dan perubahan yang belum disimpan juga akan dihapus. Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="records_selected_count">Dipilih: %1$d</string>
+    <string name="records_select_all">Pilih semua</string>
+    <string name="records_delete_failed">Gagal menghapus. Coba lagi.</string>
+    <string name="records_missing">Catatan ini sudah tidak ada.</string>
+    <string name="records_item_none">Tidak ada catatan</string>
+    <string name="records_item_choose">Pilih catatan</string>
+    <string name="records_filter_more">Filter lainnya</string>
+    <string name="records_filter_form_body">Menampilkan catatan yang cocok dengan setidaknya satu pilihan di setiap kelompok yang Anda gunakan. Kategori mencakup subkategorinya.</string>
+    <string name="records_filter_task_types">Jenis tugas</string>
+    <string name="records_filter_apply">Tampilkan catatan</string>
+</resources>

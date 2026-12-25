@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">لا توجد سجلات بعد</string>
+    <string name="records_empty_body_add">تظهر هنا السجلات التي تضيفها.</string>
+    <string name="records_load_failed">تعذر تحميل السجلات.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">الترتيب: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">الكل</string>
+    <string name="records_no_match">لا توجد سجلات تطابق البحث أو عوامل التصفية.</string>
+    <string name="records_clear_search_and_filters">مسح البحث والتصفية</string>
+    <string name="records_delete_title">هل تريد حذف هذا السجل؟</string>
+    <string name="records_delete_body">ستُحذف أيضًا صوره ومقاطعه الصوتية وروابطه وتغييراته غير المحفوظة. لا يمكن التراجع عن ذلك.</string>
+    <string name="records_delete_photos">الصور: %1$d</string>
+    <string name="records_delete_clips">المقاطع الصوتية: %1$d</string>
+    <string name="records_delete_many_title">هل تريد حذف السجلات المحددة؟</string>
+    <string name="records_delete_many_body">ستُحذف أيضًا صورها ومقاطعها الصوتية وروابطها وتغييراتها غير المحفوظة. لا يمكن التراجع عن ذلك.</string>
+    <string name="records_selected_count">المحدد: %1$d</string>
+    <string name="records_select_all">تحديد الكل</string>
+    <string name="records_delete_failed">تعذر الحذف. حاول مرة أخرى.</string>
+    <string name="records_missing">لم يعد هذا السجل موجودًا.</string>
+    <string name="records_item_none">لا توجد سجلات</string>
+    <string name="records_item_choose">اختيار السجلات</string>
+    <string name="records_filter_more">عوامل تصفية أخرى</string>
+    <string name="records_filter_form_body">تظهر السجلات التي تطابق خيارًا واحدًا على الأقل في كل مجموعة تستخدمها. وتشمل الفئة فئاتها الفرعية.</string>
+    <string name="records_filter_task_types">أنواع المهام</string>
+    <string name="records_filter_apply">عرض السجلات</string>
+</resources>

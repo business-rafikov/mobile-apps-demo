@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Membaca QR</string>
+    <string name="capture_qr_tips_body">QR dibaca di perangkat ini dari gambar Anda. Agar hasilnya terbaik:\n• Foto satu QR saja. Jika gambar memuat beberapa QR yang berbeda, tidak ada yang dibaca.\n• Pastikan seluruh QR ada di gambar, termasuk tepi terang di sekelilingnya.\n• Pastikan QR tajam, cukup terang, tidak terlalu kecil, dan difoto dari depan.\n• Hindari pantulan, lipatan, dan permukaan melengkung.\nBeberapa QR tidak dapat dibaca: yang rusak atau sangat didekorasi (logo besar, kontras rendah), varian kecil seperti Micro QR dan QR persegi panjang, QR yang terbagi ke beberapa kode yang saling terhubung, serta jenis barcode lain.</string>
+    <string name="capture_barcode_tips_title">Membaca barcode</string>
+    <string name="capture_barcode_tips_body">Barcode dibaca di perangkat ini dari gambar Anda. Agar hasilnya terbaik:\n• Foto satu barcode saja. Jika gambar memuat beberapa barcode yang berbeda, tidak ada yang dibaca.\n• Pastikan seluruh barcode ada di gambar, termasuk margin terang di kedua ujungnya.\n• Pegang kamera lurus dan cukup dekat agar garis-garisnya mengisi sebagian besar lebar gambar, dan pastikan tajam.\n• Hindari pantulan dan permukaan melengkung.\nBeberapa barcode tidak dapat dibaca: yang rusak, terpotong, atau sangat kecil, barcode bertumpuk, dan kode 2D seperti QR.</string>
+    <string name="capture_action_save">Simpan</string>
+    <string name="capture_saved">Catatan disimpan</string>
+    <string name="capture_save_failed">Catatan tidak dapat disimpan. Coba lagi.</string>
+    <string name="capture_unsaved_title">Buang isian?</string>
+    <string name="capture_unsaved_body">Catatan ini belum disimpan. Jika Anda keluar sekarang, isian Anda akan hilang.</string>
+    <string name="capture_unsaved_discard">Buang</string>
+    <string name="capture_unsaved_keep">Lanjut mengedit</string>
+    <string name="capture_draft_resume_text">Ada catatan yang belum disimpan dari %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ada perubahan yang belum disimpan dari %1$s.</string>
+    <string name="capture_draft_resume">Lanjutkan</string>
+    <string name="capture_draft_discard">Buang</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d dari %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahkan minimal %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Ambil foto</string>
+    <string name="capture_photo_choose">Pilih foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Sebelumnya</string>
+    <string name="capture_attachment_later">Sesudahnya</string>
+    <string name="capture_attachment_remove">Hapus</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d dari %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahkan minimal %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Maksimal %1$s per klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Putar</string>
+    <string name="capture_audio_stop_playback">Berhenti</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Pilih file audio</string>
+    <string name="capture_audio_recording">Merekam %1$s</string>
+    <string name="capture_audio_stop_recording">Berhenti</string>
+    <string name="capture_media_processing">Memproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Untuk merekam klip audio, aplikasi ini memerlukan akses ke mikrofon. Aplikasi hanya merekam saat Anda merekam klip, dan menyimpan klip di perangkat ini.</string>
+    <string name="capture_microphone_continue">Lanjutkan</string>
+    <string name="capture_microphone_off">Akses mikrofon dinonaktifkan untuk aplikasi ini, jadi aplikasi tidak dapat merekam. Anda dapat mengaktifkannya di setelan aplikasi, atau menambahkan file audio.</string>
+    <string name="capture_microphone_settings">Buka setelan</string>
+    <string name="capture_scan_take_picture">Ambil gambar</string>
+    <string name="capture_scan_choose_picture">Pilih gambar</string>
+    <string name="capture_scan_not_found">Tidak ada kode di gambar. Lihat tipsnya dan coba lagi.</string>
+    <string name="capture_scan_several">Gambar memuat beberapa kode. Foto satu kode saja.</string>
+    <string name="capture_scan_unreadable">Gambar ini tidak dapat dibaca.</string>
+    <string name="capture_photo_limit">Catatan ini sudah memiliki jumlah foto maksimum.</string>
+    <string name="capture_photo_unreadable">Foto ini tidak dapat digunakan.</string>
+    <string name="capture_audio_limit">Catatan ini sudah memiliki jumlah klip audio maksimum.</string>
+    <string name="capture_audio_too_long">Klip audio ini terlalu panjang.</string>
+    <string name="capture_audio_unreadable">File audio ini tidak dapat digunakan.</string>
+    <string name="capture_audio_recording_failed">Perekaman tidak dapat dimulai. Coba lagi.</string>
+    <string name="capture_audio_playback_failed">Klip audio ini tidak dapat diputar.</string>
+</resources>

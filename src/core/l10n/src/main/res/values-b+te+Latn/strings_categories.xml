@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Inkaa vargaalu levu</string>
+    <string name="categories_empty_body">Meeru jodinchina vargaalu ikkada kanipistaayi. Prati vargaaniki upavargaalu undavachchu.</string>
+    <string name="categories_no_match">Mee shodhanaku saripoye vargaalu levu.</string>
+    <string name="categories_new_title">Kotta vargam</string>
+    <string name="categories_name_label">Peru</string>
+    <string name="categories_parent_label">Maatru vargam</string>
+    <string name="categories_parent_none">Edee ledu (pai sthaayi)</string>
+    <string name="categories_parent_locked">Ee vargaaniki upavargaalu unnaayi, kaabatti idi pai sthaayilone untundi.</string>
+    <string name="categories_unsaved_body">Ee vargamlo mee maarpulu inkaa save kaaledu. Ippudu bayataku velte avi pothaayi.</string>
+    <string name="categories_save_failed">Vargaanni save cheyalekapoyaamu. Mallee prayatninchandi.</string>
+    <string name="categories_missing">Ee vargam ika ledu.</string>
+    <string name="categories_delete_title">Ee vargaanni tolaginchaalaa?</string>
+    <string name="categories_delete_body">Deeni upavargaalu kooda tolagincabadataayi. Recordlu untaayi; vaatiki ee vargaalu maatrame potaayi. Deenni raddu cheyalemu.</string>
+    <string name="categories_delete_subcategories">Upavargaalu: %1$d</string>
+    <string name="categories_delete_items">Linked recordlu: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Vargaalu levu</string>
+    <string name="categories_item_choose">Vargaalanu enchukondi</string>
+</resources>

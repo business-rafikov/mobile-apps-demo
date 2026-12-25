@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ފޯމެޓް</string>
+    <string name="export_file_summary">ޚުލާޞާ</string>
+    <string name="export_file_created">އުފެއްދި ތާރީޚު</string>
+    <string name="export_count">ރެކޯޑު: %1$d</string>
+    <string name="export_format_xlsx">ސްޕްރެޑްޝީޓް (XLSX)</string>
+    <string name="export_format_csv">އާދައިގެ ތާވަލް (CSV)</string>
+    <string name="export_format_txt">ކިޔަން ފަސޭހަ ލިޔުން (TXT)</string>
+    <string name="export_include_photos">ފޮޓޯ ހިމަނުއްވާ</string>
+    <string name="export_include_audio">އޯޑިއޯ ކްލިޕް ހިމަނުއްވާ</string>
+    <string name="export_state_protected">ފައިލުތައް ޕާސްވޯޑަކުން ރައްކާތެރިކުރެވޭނެ.</string>
+    <string name="export_state_unprotected">ފައިލުތަކެއް ރައްކާތެރިއެއް ނުކުރެވޭނެ. ފައިލު ލިބޭ ކޮންމެ މީހަކަށް، މެސެޖް ނުވަތަ އީމެއިލް ޚިދުމަތަށް ވެސް، އެ ކިޔޭނެ.</string>
+    <string name="export_password_label">ޕާސްވޯޑް</string>
+    <string name="export_password_show">ޕާސްވޯޑް ދައްކަވާ</string>
+    <string name="export_password_hide">ޕާސްވޯޑް ފޮރުއްވާ</string>
+    <string name="export_password_generate">ޕާސްވޯޑެއް އުފައްދަވާ</string>
+    <string name="export_password_too_short">މަދުވެގެން %1$d އަކުރު ބޭނުންކުރައްވާ.</string>
+    <string name="export_password_weak">ބަލިކަށި ޕާސްވޯޑެއް</string>
+    <string name="export_password_medium">މެދުމިން ޕާސްވޯޑެއް</string>
+    <string name="export_password_strong">ވަރުގަދަ ޕާސްވޯޑެއް</string>
+    <string name="export_password_guidance">ޕާސްވޯޑް ފޮނުއްވާނީ ފައިލު ފޮނުވި ގޮތާ ތަފާތު ގޮތަކުންނެވެ. ލިބޭ މީހާ އަށް AES އިން އެންކްރިޕްޓްކޮށްފައިވާ ZIP ފައިލު ހުޅުވޭ ޕްރޮގްރާމެއް ބޭނުންވެއެވެ. މިސާލަކަށް 7-Zip، WinRAR ނުވަތަ Keka.</string>
+    <string name="export_notice_title">އެކްސްޕޯޓްކުރުމުގެ ކުރިން</string>
+    <string name="export_notice_body">• ފައިލު މި އެޕްގެ ރައްކާތެރިކަމުން ބޭރަށް ދެއެވެ.\n• އެ ލިބޭނީ ކާކަށްކަމާއި ފޮނުއްވާ ގޮތުގެ ޒިންމާ އޮންނަނީ ތިޔަބޭފުޅާގެ މައްޗަށެވެ.\n• މެސެންޖަރު ނުވަތަ އީމެއިލުން ފޮނުއްވާ އަމިއްލަ މަޢުލޫމާތަށް ޑޭޓާ ރައްކާތެރިކުރުމުގެ ޤާނޫނު ޙިނގުން އެކަށީގެންވެދާނެއެވެ.</string>
+    <string name="export_notice_hide">އަލުން ނުދައްކަވާ</string>
+    <string name="export_create">ފައިލު އުފައްދަވާ</string>
+    <string name="export_phase_preparing">ތައްޔާރުވަނީ…</string>
+    <string name="export_phase_records">ރެކޯޑު ލިޔަނީ…</string>
+    <string name="export_phase_attachments">ފޮޓޯއާއި އޯޑިއޯ ކްލިޕް އިތުރުކުރަނީ…</string>
+    <string name="export_phase_finishing">ނިންމަނީ…</string>
+    <string name="export_failed">ފައިލު އުފެއްދޭކަށް ނެތް. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="export_storage_full">އެކަށީގެންވާ ޖާގައެއް ނެތް. މަދުވެގެން %1$s ހުސްކޮށް އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="export_ready">ފައިލު ތައްޔާރު.</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

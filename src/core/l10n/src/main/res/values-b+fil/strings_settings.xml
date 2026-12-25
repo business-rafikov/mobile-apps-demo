@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Pangkalahatan</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Wika ng app</string>
+    <string name="settings_system_default">Default ng system</string>
+    <string name="settings_region">Format ng rehiyon</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Maliwanag</string>
+    <string name="settings_theme_dark">Madilim</string>
+    <string name="settings_currency_change">Mananatiling pareho ang numero ng mga halagang nailagay na at ipapakita lang sa bagong currency.</string>
+    <string name="settings_icon_style">Estilo ng icon</string>
+    <string name="settings_icon_multicolored">Maraming kulay</string>
+    <string name="settings_icon_black_white">Itim at puti</string>
+    <string name="settings_export_format">Default na format</string>
+    <string name="settings_export_delimiter">Panghiwalay ng CSV</string>
+    <string name="settings_delimiter_region">Ayon sa rehiyon</string>
+    <string name="settings_delimiter_comma">Kuwit (,)</string>
+    <string name="settings_delimiter_semicolon">Tuldok-kuwit (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Wika ng pag-export</string>
+    <string name="settings_same_as_app">Pareho sa app</string>
+    <string name="settings_export_region">Format ng rehiyon sa pag-export</string>
+    <string name="settings_export_machine">Para sa mga computer (ISO)</string>
+    <string name="settings_export_value_keys">Isama ang mga code ng value</string>
+    <string name="settings_export_recipient">Default na tatanggap ng email</string>
+    <string name="settings_export_subject">Paksa ng email</string>
+    <string name="settings_export_notice">Ipakita ang abiso sa privacy bago mag-export</string>
+    <string name="settings_search_accents">Binabalewala ng paghahanap ang mga tuldik</string>
+</resources>

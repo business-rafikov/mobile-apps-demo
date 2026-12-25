@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Saamaanya</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App-ak bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Kshetrak format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Ijot</string>
+    <string name="settings_theme_dark">Anhaar</string>
+    <string name="settings_currency_change">Pahine san bharal rakamak ank ohina rahait achhi, keval nav mudra me dekhaol jait achhi.</string>
+    <string name="settings_icon_style">Icon-ak shaili</string>
+    <string name="settings_icon_multicolored">Bahurangi</string>
+    <string name="settings_icon_black_white">Kaari aa ujjar</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV vibhajak</string>
+    <string name="settings_delimiter_region">Kshetrak anusaar</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Niryaatak bhasha</string>
+    <string name="settings_same_as_app">App jakan</string>
+    <string name="settings_export_region">Niryaatak kshetra format</string>
+    <string name="settings_export_machine">Computerak lel (ISO)</string>
+    <string name="settings_export_value_keys">Maanak code joru</string>
+    <string name="settings_export_recipient">Default email praaptkarta</string>
+    <string name="settings_export_subject">Emailak vishay</string>
+    <string name="settings_export_notice">Niryaat san pahine gopniyata suchna dekhau</string>
+    <string name="settings_search_accents">Khoj me accent par dhyaan nahi</string>
+</resources>

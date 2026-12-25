@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code тамғаи молии ба қайд гирифташудаи DENSO WAVE INCORPORATED мебошад.</string>
+    <string name="about_legal_terms">Шартҳои истифода</string>
+    <string name="about_legal_privacy">Сиёсати махфият</string>
+    <string name="about_legal_addendum">Шартҳои иловагӣ</string>
+    <string name="about_title">Дар бораи барнома</string>
+    <string name="about_contacts">Тамос бо таҳиягар</string>
+    <string name="about_contacts_subject">Савол дар бораи %1$s</string>
+    <string name="about_contacts_hint">Паёмҳо тавассути барномаи интихобкардаи Шумо фиристода мешаванд ва сиёсати махфияти он амал мекунад. Маълумоти шахсии дигаронро нафиристед.</string>
+    <string name="about_open_failed">Ягон барнома инро кушода наметавонад.</string>
+    <string name="about_copy">Нусха бардоштан</string>
+    <string name="about_version">Версияи барнома</string>
+    <string name="about_copyright">© %1$s %2$s. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</string>
+    <string name="about_licences">Иҷозатномаҳои коди кушода</string>
+    <string name="about_diagnostics_send">Фиристодани ташхис</string>
+    <string name="about_diagnostics_clear">Тоза кардани сабти ташхис</string>
+    <string name="about_diagnostics_preview">Маҳз ҳамин фиристода мешавад.</string>
+    <string name="about_diagnostics_empty">Сабт холӣ аст.</string>
+</resources>

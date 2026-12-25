@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Weli qaybo ma jiraan</string>
+    <string name="categories_empty_body">Qaybaha aad ku darto halkan ayay ka muuqan doonaan. Qayb kastaa waxay yeelan kartaa qaybo hoose.</string>
+    <string name="categories_no_match">Ma jirto qayb la mid ah waxa aad raadinayso.</string>
+    <string name="categories_new_title">Qayb cusub</string>
+    <string name="categories_name_label">Magac</string>
+    <string name="categories_parent_label">Qaybta waalidka</string>
+    <string name="categories_parent_none">Midna (heerka sare)</string>
+    <string name="categories_parent_locked">Qaybtani waxay leedahay qaybo hoose, sidaas darteed waxay ku jirtaa heerka sare.</string>
+    <string name="categories_unsaved_body">Isbeddelladaada qaybtan weli lama kaydin. Haddaad hadda baxdo, way lumi doonaan.</string>
+    <string name="categories_save_failed">Qaybta lama kaydin karin. Mar kale isku day.</string>
+    <string name="categories_missing">Qaybtani ma jirto mar dambe.</string>
+    <string name="categories_delete_title">Ma tirtirtaa qaybtan?</string>
+    <string name="categories_delete_body">Qaybaheeda hoose sidoo kale waa la tirtiri doonaa. Diiwaannadu way sii jiri doonaan; waxay lumin doonaan qaybahan oo keliya. Tan lama celin karo.</string>
+    <string name="categories_delete_subcategories">Qaybo hoose: %1$d</string>
+    <string name="categories_delete_items">Diiwaanno ku xiran: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Qaybo ma jiraan</string>
+    <string name="categories_item_choose">Dooro qaybo</string>
+</resources>

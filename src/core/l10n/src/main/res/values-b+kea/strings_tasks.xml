@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Inda ka ten tarefa</string>
+    <string name="tasks_empty_body">Tarefas ki bu djunta ta parse li.</string>
+    <string name="tasks_no_match">Ninhun tarefa ka ta kumbina ku bu filtru.</string>
+    <string name="tasks_new_title">Tarefa nobu</string>
+    <string name="tasks_show_done">Mostra tarefas dja feitu</string>
+    <string name="tasks_description_label">Diskrison</string>
+    <string name="tasks_details_label">Detadjis</string>
+    <string name="tasks_severity_label">Gravidadi</string>
+    <string name="tasks_severity_standard">Normal</string>
+    <string name="tasks_severity_important">Inportanti</string>
+    <string name="tasks_severity_critical">Kritiku</string>
+    <string name="tasks_type_task">Tarefa</string>
+    <string name="tasks_type_issue">Prublema</string>
+    <string name="tasks_deadline_label">Prazu</string>
+    <string name="tasks_cost_label">Kustu</string>
+    <string name="tasks_done_label">Feitu</string>
+    <string name="tasks_assignee_label">Responsavel</string>
+    <string name="tasks_assignee_choose">Skodje responsavel</string>
+    <string name="tasks_item_choose">Skodje tarefas</string>
+</resources>

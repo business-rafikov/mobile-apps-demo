@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ብዜሮ ምምቃል</string>
+    <string name="calculation_error_overflow">እቲ ቁጽሪ ኣዝዩ ዓቢ እዩ</string>
+    <string name="calculation_error_invalid_input">ዘይቅኑዕ እቶት</string>
+    <string name="calculation_verify_results">ቅድሚ ወግዓዊ ኣጠቓቕማ ውጽኢታት ኣረጋግጹ።</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Fɔ rid QR</string>
+    <string name="capture_qr_tips_body">Na dis fon go rid di QR frɔm yu pikchɔ. Fɔ mek i wok fayn:\n• Tek pikchɔ fɔ wan QR nɔmɔ. If di pikchɔ sho bɔku difrɛn QR, i nɔ go rid ɛni wan.\n• Mek ɔl di QR de insay di pikchɔ, wit di layt bɔda we de rawnd am.\n• Mek shɔ se di QR klia, layt de pan am fayn, i nɔ tu smɔl, ɛn yu tek di pikchɔ frɔm in fes.\n• Nɔ mek layt shayn pan am, ɛn nɔ tek am we i fol ɔ bɛnd.\nSɔm QR nɔ go rid: di wan dɛn we dɔn pwɛl ɔ we dɛn dɔn dizayn tumɔs (big logo, kɔlɔ dɛn we nɔ difrɛn fayn), smɔl kayn dɛn lɛk Micro QR ɛn QR we lɔng lɛk rɛktangul, QR we dɛn sheb pan bɔku pat dɛn we jɔyn, ɛn ɔda kayn bakod.</string>
+    <string name="capture_barcode_tips_title">Fɔ rid bakod</string>
+    <string name="capture_barcode_tips_body">Na dis fon go rid di bakod frɔm yu pikchɔ. Fɔ mek i wok fayn:\n• Tek pikchɔ fɔ wan bakod nɔmɔ. If di pikchɔ sho bɔku difrɛn bakod, i nɔ go rid ɛni wan.\n• Mek ɔl di bakod de insay di pikchɔ, wit di layt ples dɛn na di tu ɛnd.\n• Ol di kamɛra strɛt ɛn kam nia so dat di layn dɛn ful bɔku pan di pikchɔ in waydnɛs, ɛn mek shɔ se dɛn klia.\n• Nɔ mek layt shayn pan am, ɛn nɔ tek am pan ples we bɛnd.\nSɔm bakod nɔ go rid: di wan dɛn we dɔn pwɛl, we dɔn kɔt ɔ we smɔl tumɔs, bakod dɛn we dɛn stak ɔp, ɛn 2D kod dɛn lɛk QR.</string>
+    <string name="capture_action_save">Sev</string>
+    <string name="capture_saved">Rɛkɔd dɔn sev</string>
+    <string name="capture_save_failed">Di rɛkɔd nɔ ebul sev. Tray bak.</string>
+    <string name="capture_unsaved_title">Trowe wetin yu rayt?</string>
+    <string name="capture_unsaved_body">Dis rɛkɔd nɔ sev yet. If yu kɔmɔt naw, wetin yu rayt go lɔs.</string>
+    <string name="capture_unsaved_discard">Trowe am</string>
+    <string name="capture_unsaved_keep">Kɔntinyu fɔ rayt</string>
+    <string name="capture_draft_resume_text">Yu gɛt rɛkɔd we nɔ sev yet frɔm %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Yu gɛt chenj dɛn we yu nɔ sev yet frɔm %1$s.</string>
+    <string name="capture_draft_resume">Kɔntinyu</string>
+    <string name="capture_draft_discard">Trowe am</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d pan %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Ad pan ɔlmɔst %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Tek foto</string>
+    <string name="capture_photo_choose">Pik foto dɛn</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Bifo</string>
+    <string name="capture_attachment_later">Afta</string>
+    <string name="capture_attachment_remove">Pul am</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d pan %2$d odio klip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Ad pan ɔlmɔst %d odio klip.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Te %1$s fɔ wan klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ple</string>
+    <string name="capture_audio_stop_playback">Stɔp</string>
+    <string name="capture_audio_record">Rɛkɔd</string>
+    <string name="capture_audio_choose">Pik odio fayl dɛn</string>
+    <string name="capture_audio_recording">I de rɛkɔd %1$s</string>
+    <string name="capture_audio_stop_recording">Stɔp</string>
+    <string name="capture_media_processing">I de wok pan am…</string>
+    <string name="capture_microphone_title">Maykrofon</string>
+    <string name="capture_microphone_explanation">Fɔ rɛkɔd odio klip, dis ap nid fɔ yuz di maykrofon. I de rɛkɔd jɛs we yu de rɛkɔd klip, ɛn i de kip di klip dɛn pan dis fon.</string>
+    <string name="capture_microphone_continue">Kɔntinyu</string>
+    <string name="capture_microphone_off">Dɛn dɔn ɔf maykrofon fɔ dis ap, so i nɔ kin rɛkɔd. Yu kin ɔn am bak na di ap sɛtin dɛn, ɔ yu kin ad odio fayl dɛn insted.</string>
+    <string name="capture_microphone_settings">Opin sɛtin dɛn</string>
+    <string name="capture_scan_take_picture">Tek pikchɔ</string>
+    <string name="capture_scan_choose_picture">Pik pikchɔ</string>
+    <string name="capture_scan_not_found">Nɔ kod nɔ de na di pikchɔ. Luk di advays dɛn ɛn tray bak.</string>
+    <string name="capture_scan_several">Di pikchɔ sho bɔku kod. Tek pikchɔ fɔ wan kod nɔmɔ.</string>
+    <string name="capture_scan_unreadable">Dis pikchɔ nɔ go rid.</string>
+    <string name="capture_photo_limit">Di rɛkɔd dɔn gɛt ɔl di foto dɛn we dɛn alaw.</string>
+    <string name="capture_photo_unreadable">Yu nɔ go ebul yuz dis foto.</string>
+    <string name="capture_audio_limit">Di rɛkɔd dɔn gɛt ɔl di odio klip dɛn we dɛn alaw.</string>
+    <string name="capture_audio_too_long">Dis odio klip lɔng tumɔs.</string>
+    <string name="capture_audio_unreadable">Yu nɔ go ebul yuz dis odio fayl.</string>
+    <string name="capture_audio_recording_failed">Di rɛkɔd nɔ ebul bigin. Tray bak.</string>
+    <string name="capture_audio_playback_failed">Dis odio klip nɔ go ple.</string>
+</resources>

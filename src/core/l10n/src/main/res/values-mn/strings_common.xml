@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Буцах</string>
+    <string name="common_busy">Ажиллаж байна…</string>
+    <string name="common_busy_still_working">Одоо ч ажиллаж байна. Бага зэрэг хугацаа шаардаж магадгүй.</string>
+    <string name="common_action_ok">За</string>
+    <string name="common_action_cancel">Цуцлах</string>
+    <string name="common_search_label">Хайх</string>
+    <string name="common_search_nothing_found">Юу ч олдсонгүй</string>
+    <string name="common_action_retry">Дахин оролдох</string>
+    <string name="common_action_home">Нүүр</string>
+    <string name="common_action_filter">Шүүх</string>
+    <string name="common_action_add_new">Шинээр нэмэх</string>
+    <string name="common_action_delete">Устгах</string>
+    <string name="common_action_done">Болсон</string>
+    <string name="common_action_export">Экспортлох</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Цуцалж байна…</string>
+    <string name="common_progress_cancel_title">Одоо зогсоох уу?</string>
+    <string name="common_progress_cancel_body">Одоог хүртэл хийснийг устгана.</string>
+    <string name="common_progress_cancel_confirm">Зогсоох</string>
+    <string name="common_progress_cancel_keep">Үргэлжлүүлэх</string>
+</resources>

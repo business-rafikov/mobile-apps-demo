@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ifintu</string>
+    <string name="home_section_tasks">Imilimo</string>
+    <string name="home_section_contacts">Abo mwishibana</string>
+    <string name="home_section_groups">Amabumba</string>
+    <string name="home_section_categories">Imisango</string>
+    <string name="home_section_locations">Ififulo</string>
+    <string name="home_section_settings">Ifyakupanga</string>
+    <string name="home_action_new_item">Icintu icipya</string>
+</resources>

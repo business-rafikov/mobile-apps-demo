@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">हाल कोई काम कोनी</string>
+    <string name="tasks_empty_body">थां जोड़्या काम अठै दीखसी।</string>
+    <string name="tasks_no_match">थारै फ़िल्टर सूं कोई काम कोनी मिल्यो।</string>
+    <string name="tasks_new_title">नूंवो काम</string>
+    <string name="tasks_show_done">पूरा होयोड़ा काम दिखावो</string>
+    <string name="tasks_description_label">विवरण</string>
+    <string name="tasks_details_label">ब्यौरो</string>
+    <string name="tasks_severity_label">गंभीरता</string>
+    <string name="tasks_severity_standard">साधारण</string>
+    <string name="tasks_severity_important">जरूरी</string>
+    <string name="tasks_severity_critical">घणो जरूरी</string>
+    <string name="tasks_type_task">काम</string>
+    <string name="tasks_type_issue">समस्या</string>
+    <string name="tasks_deadline_label">आखरी बगत</string>
+    <string name="tasks_cost_label">खरचो</string>
+    <string name="tasks_done_label">पूरो</string>
+    <string name="tasks_assignee_label">जिम्मेदार</string>
+    <string name="tasks_assignee_choose">जिम्मेदार चुणो</string>
+    <string name="tasks_item_choose">काम चुणो</string>
+</resources>

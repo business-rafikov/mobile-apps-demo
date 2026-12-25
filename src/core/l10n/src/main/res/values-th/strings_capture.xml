@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">การอ่าน QR</string>
+    <string name="capture_qr_tips_body">QR จะถูกอ่านบนอุปกรณ์นี้จากรูปภาพของคุณ เพื่อผลลัพธ์ที่ดีที่สุด:\n• ถ่ายรูป QR เพียงอันเดียว หากรูปมี QR หลายอันที่ต่างกัน จะไม่มีอันใดถูกอ่าน\n• ให้ QR อยู่ในรูปทั้งหมด รวมถึงขอบสีอ่อนรอบ ๆ\n• ตรวจสอบว่า QR คมชัด มีแสงเพียงพอ ไม่เล็กเกินไป และถ่ายจากด้านหน้า\n• หลีกเลี่ยงแสงสะท้อน รอยพับ และพื้นผิวโค้ง\nQR บางอันอ่านไม่ได้: อันที่เสียหายหรือตกแต่งมาก (โลโก้ใหญ่ ความคมชัดต่ำ) รุ่นขนาดเล็กเช่น Micro QR และ QR ทรงสี่เหลี่ยมผืนผ้า QR ที่แบ่งเป็นหลายส่วนเชื่อมกัน และบาร์โค้ดประเภทอื่น</string>
+    <string name="capture_barcode_tips_title">การอ่านบาร์โค้ด</string>
+    <string name="capture_barcode_tips_body">บาร์โค้ดจะถูกอ่านบนอุปกรณ์นี้จากรูปภาพของคุณ เพื่อผลลัพธ์ที่ดีที่สุด:\n• ถ่ายรูปบาร์โค้ดเพียงอันเดียว หากรูปมีบาร์โค้ดหลายอันที่ต่างกัน จะไม่มีอันใดถูกอ่าน\n• ให้บาร์โค้ดอยู่ในรูปทั้งหมด รวมถึงขอบว่างสีอ่อนทั้งสองด้าน\n• ถือกล้องให้ตรงและใกล้พอให้แถบเต็มความกว้างของรูปเป็นส่วนใหญ่ และตรวจสอบว่าคมชัด\n• หลีกเลี่ยงแสงสะท้อนและพื้นผิวโค้ง\nบาร์โค้ดบางอันอ่านไม่ได้: อันที่เสียหาย ถูกตัด หรือเล็กมาก บาร์โค้ดแบบซ้อน และรหัส 2 มิติเช่น QR</string>
+    <string name="capture_action_save">บันทึก</string>
+    <string name="capture_saved">บันทึกแล้ว</string>
+    <string name="capture_save_failed">บันทึกไม่สำเร็จ โปรดลองอีกครั้ง</string>
+    <string name="capture_unsaved_title">ทิ้งข้อมูลที่กรอก?</string>
+    <string name="capture_unsaved_body">รายการนี้ยังไม่ได้บันทึก หากออกตอนนี้ ข้อมูลที่กรอกจะหายไป</string>
+    <string name="capture_unsaved_discard">ทิ้ง</string>
+    <string name="capture_unsaved_keep">แก้ไขต่อ</string>
+    <string name="capture_draft_resume_text">คุณมีรายการที่ยังไม่ได้บันทึกจาก %1$s</string>
+    <string name="capture_draft_resume_changes_text">คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึกจาก %1$s</string>
+    <string name="capture_draft_resume">ทำต่อ</string>
+    <string name="capture_draft_discard">ทิ้งรายการนี้</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">รูปภาพ %1$d จาก %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">เพิ่มรูปภาพอย่างน้อย %d รูป</item>
+    </plurals>
+    <string name="capture_photo_take">ถ่ายรูป</string>
+    <string name="capture_photo_choose">เลือกรูปภาพ</string>
+    <string name="capture_photo_description">รูปภาพ %1$d</string>
+    <string name="capture_attachment_earlier">เลื่อนขึ้น</string>
+    <string name="capture_attachment_later">เลื่อนลง</string>
+    <string name="capture_attachment_remove">นำออก</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">คลิปเสียง %1$d จาก %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">เพิ่มคลิปเสียงอย่างน้อย %d คลิป</item>
+    </plurals>
+    <string name="capture_audio_max_duration">สูงสุด %1$s ต่อคลิป</string>
+    <string name="capture_audio_clip">คลิป %1$d, %2$s</string>
+    <string name="capture_audio_play">เล่น</string>
+    <string name="capture_audio_stop_playback">หยุด</string>
+    <string name="capture_audio_record">อัดเสียง</string>
+    <string name="capture_audio_choose">เลือกไฟล์เสียง</string>
+    <string name="capture_audio_recording">กำลังอัด %1$s</string>
+    <string name="capture_audio_stop_recording">หยุด</string>
+    <string name="capture_media_processing">กำลังประมวลผล…</string>
+    <string name="capture_microphone_title">ไมโครโฟน</string>
+    <string name="capture_microphone_explanation">แอปนี้ต้องเข้าถึงไมโครโฟนเพื่ออัดคลิปเสียง แอปจะอัดเฉพาะขณะที่คุณอัดคลิป และเก็บคลิปไว้ในอุปกรณ์นี้</string>
+    <string name="capture_microphone_continue">ดำเนินการต่อ</string>
+    <string name="capture_microphone_off">การเข้าถึงไมโครโฟนถูกปิดสำหรับแอปนี้ จึงอัดเสียงไม่ได้ คุณสามารถเปิดได้ในการตั้งค่าแอป หรือเพิ่มไฟล์เสียงแทน</string>
+    <string name="capture_microphone_settings">เปิดการตั้งค่า</string>
+    <string name="capture_scan_take_picture">ถ่ายรูป</string>
+    <string name="capture_scan_choose_picture">เลือกรูปภาพ</string>
+    <string name="capture_scan_not_found">ไม่พบรหัสในรูป ดูคำแนะนำแล้วลองอีกครั้ง</string>
+    <string name="capture_scan_several">รูปมีหลายรหัส ถ่ายรูปรหัสเพียงอันเดียว</string>
+    <string name="capture_scan_unreadable">อ่านรูปนี้ไม่ได้</string>
+    <string name="capture_photo_limit">รายการนี้มีรูปภาพครบจำนวนสูงสุดแล้ว</string>
+    <string name="capture_photo_unreadable">ใช้รูปภาพนี้ไม่ได้</string>
+    <string name="capture_audio_limit">รายการนี้มีคลิปเสียงครบจำนวนสูงสุดแล้ว</string>
+    <string name="capture_audio_too_long">คลิปเสียงนี้ยาวเกินไป</string>
+    <string name="capture_audio_unreadable">ใช้ไฟล์เสียงนี้ไม่ได้</string>
+    <string name="capture_audio_recording_failed">เริ่มอัดเสียงไม่ได้ โปรดลองอีกครั้ง</string>
+    <string name="capture_audio_playback_failed">เล่นคลิปเสียงนี้ไม่ได้</string>
+</resources>

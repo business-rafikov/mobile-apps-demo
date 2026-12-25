@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Idhu sariyaana tholaipesi en alla. Thirutthungal, alladhu naattaith thervuseydhu koodudhal ilakkangalai agatrungal.</string>
+    <string name="form_phone_country_choose">Naattaidh thervusey</string>
+    <string name="form_phone_country_title">Ennin naadu</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Sameepatthil payanpadutthiyavai</string>
+    <string name="form_phone_country_all">Ellaa naadugalum pagudhigalum</string>
+    <string name="form_error_required">Thevai</string>
+    <string name="form_error_not_a_number">Oru ennai ullidungal.</string>
+    <string name="form_error_ambiguous_number">Indha en thelivaaga illai. Thasamatthirku %1$s payanpadutthungal, aayirap pirippaangalaidh thavirungal.</string>
+    <string name="form_error_format">Vadivam sariyillai.</string>
+    <string name="form_error_below_min">Kuraindhadhu %1$s aaga irukka vendum.</string>
+    <string name="form_error_above_max">Adhigapadsam %1$s aaga irukka vendum.</string>
+    <string name="form_error_phone_characters">Ilakkangal, +, idaiveligal, kodugal, adaippukkurigalai mattum payanpadutthungal.</string>
+    <string name="form_error_email">Name@example.com pondra minnanjal mugavariyai ullidungal.</string>
+    <string name="form_error_no_currency">Naanayam amaikkappadavillai. Amaippugalil ondraidh thervuseyyungal.</string>
+    <string name="form_error_scan">Indhag kodaip payanpaduttha mudiyaadhu. Adhai meendum padiyungal.</string>
+    <string name="form_error_value">Indha madhippaip payanpaduttha mudiyaadhu. Adhai meendum ullidungal.</string>
+    <string name="form_error_messenger_no_phone">Indhas sevai tholaipesi en moolam napargalaig kandariyaadhu. Payanarpeyarai ullidungal.</string>
+    <string name="form_error_messenger_username">Indhap payanarpeyar alladhu ID indhas sevaikkus sariyaanadhalla.</string>
+    <string name="form_error_messenger_link">Indha inaippu indhas sevaiyin suyavivara inaippu alla.</string>
+    <string name="form_error_messenger_workspace">Paniyidap peyarai adhan mugavariyilirundhu ullidungal (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messengerin peyarai ullidungal (adhigapadsam 50 ezhutthugal).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kuraindhadhu %d ezhutthai ullidungal.</item>
+        <item quantity="other">Kuraindhadhu %d ezhutthugalai ullidungal.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Adhigapadsam %d ezhutthaip payanpadutthungal.</item>
+        <item quantity="other">Adhigapadsam %d ezhutthugalaip payanpadutthungal.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Thasamatthirkup pin adhigapadsam %d ilakkam payanpadutthungal.</item>
+        <item quantity="other">Thasamatthirkup pin adhigapadsam %d ilakkangal payanpadutthungal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kuraindhadhu %d viruppatthaidh thervuseyyungal.</item>
+        <item quantity="other">Kuraindhadhu %d viruppangalaidh thervuseyyungal.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Adhigapadsam %d viruppatthaidh thervuseyyungal.</item>
+        <item quantity="other">Adhigapadsam %d viruppangalaidh thervuseyyungal.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Amaikkappadavillai</string>
+    <string name="form_boolean_yes">Aam</string>
+    <string name="form_boolean_no">Illai</string>
+    <string name="form_action_clear">Azhi</string>
+    <string name="form_time_title">Neratthaidh thervuseyyungal</string>
+    <string name="form_currency_title">Naanayam</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Tholaipesi en</string>
+    <string name="form_messenger_kind_username">Payanarpeyar</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Paniyidam</string>
+    <string name="form_messenger_member_id_label">Uruppinar ID</string>
+    <string name="form_scan_none">Innum edhuvum padikkappadavillai</string>
+    <string name="form_scan_read">Padatthilirundhu padi</string>
+    <string name="form_scan_read_again">Meendum padi</string>
+    <string name="form_scan_format">Vadivam: %1$s</string>
+    <string name="form_photos_label">Padangal</string>
+    <string name="form_clips_label">Audio clipkal</string>
+</resources>

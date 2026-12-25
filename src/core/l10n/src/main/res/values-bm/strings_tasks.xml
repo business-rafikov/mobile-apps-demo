@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Baara si tɛ yen fɔlɔ</string>
+    <string name="tasks_empty_body">I bɛ baara minnu fara a kan, olu bɛna bɔ yan.</string>
+    <string name="tasks_no_match">Baara si tɛ bɛn i ka ɲinini ma.</string>
+    <string name="tasks_new_title">Baara kura</string>
+    <string name="tasks_show_done">Baara bannenw jira</string>
+    <string name="tasks_description_label">Ɲɛfɔli</string>
+    <string name="tasks_details_label">Kunnafoni wɛrɛw</string>
+    <string name="tasks_severity_label">Nafa</string>
+    <string name="tasks_severity_standard">Kɔrɔlen</string>
+    <string name="tasks_severity_important">Nafama</string>
+    <string name="tasks_severity_critical">Nafama kosɛbɛ</string>
+    <string name="tasks_type_task">Baara</string>
+    <string name="tasks_type_issue">Gɛlɛya</string>
+    <string name="tasks_deadline_label">Waati laban</string>
+    <string name="tasks_cost_label">Musaka</string>
+    <string name="tasks_done_label">A bannen</string>
+    <string name="tasks_assignee_label">Baarakɛla</string>
+    <string name="tasks_assignee_choose">Baarakɛla sugandi</string>
+    <string name="tasks_item_choose">Baaraw sugandi</string>
+</resources>

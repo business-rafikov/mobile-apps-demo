@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Goh lom na kategori</string>
+    <string name="categories_empty_body">Kategori nyang droeneuh tamah muncul disinoe. Tiep kategori jeuet na subkategori.</string>
+    <string name="categories_no_match">Hana kategori nyang pah ngon mita droeneuh.</string>
+    <string name="categories_new_title">Kategori barô</string>
+    <string name="categories_name_label">Nan</string>
+    <string name="categories_parent_label">Kategori induk</string>
+    <string name="categories_parent_none">Hana (level ateueh)</string>
+    <string name="categories_parent_locked">Kategori nyoe na subkategori, jadi jih teutap bak level ateueh.</string>
+    <string name="categories_unsaved_body">Neuubah droeneuh bak kategori nyoe goh lom geusimpan. Meunyoe droeneuh teubiet jinoe, gadoh.</string>
+    <string name="categories_save_failed">Kategori h\'an jeuet geusimpan. Cuba lom.</string>
+    <string name="categories_missing">Kategori nyoe ka hana lé.</string>
+    <string name="categories_delete_title">Sampôh kategori nyoe?</string>
+    <string name="categories_delete_body">Subkategori jih pih geusampôh. Catatan teutap; catatan nyan cuma gadoh kategori nyoe. Nyoe h\'an jeuet geubatai.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Catatan nyang meuhubong: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Hana kategori</string>
+    <string name="categories_item_choose">Pilèh kategori</string>
+</resources>

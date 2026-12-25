@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Азырынча жай жок</string>
+    <string name="locations_no_match">Чыпкаңызга дал келген жай жок.</string>
+    <string name="locations_new_title">Жаңы жай</string>
+    <string name="locations_coordinates_label">Координаттар</string>
+    <string name="locations_coordinates_get">Координаттарды алуу</string>
+    <string name="locations_latitude">Кеңдик</string>
+    <string name="locations_longitude">Узундук</string>
+    <string name="locations_accuracy">Тактык</string>
+    <string name="locations_accuracy_meters">Тактык (м)</string>
+    <string name="locations_measured">Өлчөнгөн убакыт</string>
+    <string name="locations_coordinates_explanation">Колдонмо бул түзмөктүн ордун 30 секундага чейин окуп, эң так натыйжаны сактайт.</string>
+    <string name="locations_precise">Так</string>
+    <string name="locations_approximate">Болжолдуу</string>
+    <string name="locations_failed">Орду аныкталган жок.</string>
+    <string name="locations_off">Бул түзмөктө геолокация өчүк.</string>
+    <string name="locations_permission_off">Колдонмо бул түзмөктүн геолокациясын колдоно албайт. Жөндөөлөрдөн уруксат бере аласыз.</string>
+    <string name="locations_item_choose">Жайларды тандоо</string>
+</resources>

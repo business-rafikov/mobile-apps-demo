@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Itemharoo</string>
+    <string name="home_section_tasks">Kaamharoo</string>
+    <string name="home_section_contacts">Samparkaharoo</string>
+    <string name="home_section_groups">Samoohaharoo</string>
+    <string name="home_section_categories">Shreniharoo</string>
+    <string name="home_section_locations">Sthaanaharoo</string>
+    <string name="home_section_settings">Setting</string>
+    <string name="home_action_new_item">Nayaan item</string>
+</resources>

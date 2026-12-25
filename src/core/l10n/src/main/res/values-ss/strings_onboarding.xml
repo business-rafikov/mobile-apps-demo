@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Khetsa lulwimi lwakho</string>
+    <string name="onboarding_continue">Chubeka</string>
+    <string name="onboarding_adult_title">Uneminyaka lengu-18 nobe ngetulu?</string>
+    <string name="onboarding_adult_body">Loluhlelo ngelwebantfu labadzala kuphela. Sicela uciniseke kutsi uneminyaka lengu-18 nobe ngetulu.</string>
+    <string name="onboarding_adult_yes">Yebo, ngineminyaka lengu-18+</string>
+    <string name="onboarding_adult_no">Cha</string>
+    <string name="onboarding_not_adult_title">Labadzala kuphela</string>
+    <string name="onboarding_not_adult_body">Kufanele ube neminyaka lengu-18 nobe ngetulu kute usebentise loluhlelo.</string>
+    <string name="onboarding_close_app">Vala luhlelo</string>
+    <string name="onboarding_terms_title">Imigomo nemfihlo</string>
+    <string name="onboarding_terms_body">Sicela uvule futsi ufundze lidokhumente ngalinye lelingentasi. Ngekuthepha Yemukela, uyavumelana neMigomo Yekusebentisa futsi uyacinisekisa kutsi ufundzile Inchubomgomo Yemfihlo.</string>
+    <string name="onboarding_terms_updated_title">Imigomo lebuyeketiwe</string>
+    <string name="onboarding_terms_updated_body">Emadokhumente etfu emtsetfo ashintjile. Sicela uvule futsi ufundze lidokhumente ngalinye lelingentasi, bese uthepha Yemukela kute uchubeke usebentisa luhlelo.</string>
+    <string name="onboarding_terms_opened">Kuvuliwe</string>
+    <string name="onboarding_terms_not_opened">Akukavulwa</string>
+    <string name="onboarding_terms_open_hint">Vula lidokhumente ngalinye kute Yemukela isebente.</string>
+    <string name="onboarding_terms_accept">Yemukela</string>
+    <string name="onboarding_encryption_title">Idatha yakho nekubetsela</string>
+    <string name="onboarding_encryption_body">Ngekwesimiso, idatha yakho igcinwa ingakabetselwa kulelidivayisi. Nawufuna kubetsela, kuvule ngaphambi kwekufaka idatha lebucayi: idatha leke yagcinwa ingakabetselwa ayikhoni kususwa ngalokutsembekile esitorejini selidivayisi kamuva.</string>
+    <string name="onboarding_encryption_turn_on">Vula kubetsela</string>
+    <string name="onboarding_encryption_not_now">Hhayi nyalo</string>
+    <string name="onboarding_region_title">Live nemali</string>
+    <string name="onboarding_region_body">Live lakho lincuma kutsi tinombolo, emalanga netinombolo telucingo kuvela njani. Imali isetjentiselwa onkhe emanani emali ku-app.</string>
+    <string name="onboarding_region_country_label">Live nobe sifundza</string>
+    <string name="onboarding_region_currency_choose">Khetsa imali</string>
+</resources>

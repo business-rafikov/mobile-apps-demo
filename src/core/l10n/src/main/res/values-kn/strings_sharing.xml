@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ಇಮೇಲ್</string>
+    <string name="sharing_target_more">ಇನ್ನಷ್ಟು…</string>
+    <string name="sharing_target_save">ಸಾಧನದಲ್ಲಿ ಉಳಿಸಿ</string>
+    <string name="sharing_subject">%1$s – ಡೇಟಾ ರಫ್ತು, %2$s</string>
+    <string name="sharing_body">ಲಗತ್ತಿಸಿದ ಫೈಲ್: %2$s, ದಾಖಲೆಗಳು: %1$d</string>
+    <string name="sharing_large_file">ಈ ಫೈಲ್ ದೊಡ್ಡದು (%1$s). ಹಲವು ಇಮೇಲ್ ಸೇವೆಗಳು 20 MB ಗಿಂತ ದೊಡ್ಡ ಲಗತ್ತುಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ.</string>
+    <string name="sharing_app_missing">ಈ ಆ್ಯಪ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಬೇರೊಂದನ್ನು ಆರಿಸಿ.</string>
+    <string name="sharing_file_expired">ಫೈಲ್ ಈಗ ಲಭ್ಯವಿಲ್ಲ. ಮತ್ತೆ ರಚಿಸಿ.</string>
+    <string name="sharing_saved">ಫೈಲ್ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="sharing_save_failed">ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="sharing_history_title">ರಫ್ತು ಮತ್ತು ಹಂಚಿದ ಫೈಲ್‌ಗಳು</string>
+    <string name="sharing_history_empty">ಇನ್ನೂ ಫೈಲ್‌ಗಳಿಲ್ಲ</string>
+    <string name="sharing_history_note">ಫೈಲ್ ತಲುಪಿದೆಯೇ ಎಂಬುದನ್ನು ಈ ಪಟ್ಟಿ ತೋರಿಸುವುದಿಲ್ಲ.</string>
+    <string name="sharing_history_other_app">ಬೇರೆ ಆ್ಯಪ್</string>
+    <string name="sharing_history_encrypted">ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಲಾಗಿದೆ</string>
+</resources>

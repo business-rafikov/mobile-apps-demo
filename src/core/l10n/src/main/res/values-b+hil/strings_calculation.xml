@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Pagtunga sa sero</string>
+    <string name="calculation_error_overflow">Tama kadako ang numero</string>
+    <string name="calculation_error_invalid_input">Indi husto nga ginsulod</string>
+    <string name="calculation_verify_results">Usisaa ang mga resulta antes gamiton sing opisyal.</string>
+</resources>

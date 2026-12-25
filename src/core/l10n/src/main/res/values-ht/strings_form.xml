@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nimewo telefòn nan pa valab. Korije l, oswa chwazi peyi li epi retire chif ki an plis yo.</string>
+    <string name="form_phone_country_choose">Chwazi peyi</string>
+    <string name="form_phone_country_title">Peyi nimewo a</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Itilize dènyèman</string>
+    <string name="form_phone_country_all">Tout peyi ak rejyon</string>
+    <string name="form_error_required">Obligatwa</string>
+    <string name="form_error_not_a_number">Antre yon nimewo.</string>
+    <string name="form_error_ambiguous_number">Nimewo sa a pa klè. Itilize %1$s pou desimal epi pa mete separatè milye.</string>
+    <string name="form_error_format">Fòma a pa valab.</string>
+    <string name="form_error_below_min">Dwe omwen %1$s.</string>
+    <string name="form_error_above_max">Pa dwe depase %1$s.</string>
+    <string name="form_error_phone_characters">Itilize sèlman chif, +, espas, tirè ak parantèz.</string>
+    <string name="form_error_email">Antre yon adrès imèl tankou non@example.com.</string>
+    <string name="form_error_no_currency">Pa gen okenn lajan ki chwazi. Chwazi youn nan Paramèt.</string>
+    <string name="form_error_scan">Nou pa ka itilize kòd sa a. Li l ankò.</string>
+    <string name="form_error_value">Nou pa ka itilize valè sa a. Antre l ankò.</string>
+    <string name="form_error_messenger_no_phone">Sèvis sa a pa chèche moun ak nimewo telefòn. Antre non itilizatè a.</string>
+    <string name="form_error_messenger_username">Non itilizatè oswa ID sa a pa valab pou sèvis sa a.</string>
+    <string name="form_error_messenger_link">Lyen sa a pa yon lyen pwofil sèvis sa a.</string>
+    <string name="form_error_messenger_workspace">Antre non workspace la ki nan adrès li (non.slack.com).</string>
+    <string name="form_error_messenger_name">Antre non mesajri a (jiska 50 karaktè).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Antre omwen %d karaktè.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Pa itilize plis pase %d karaktè.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Pa itilize plis pase %d chif apre vigil.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Chwazi omwen %d opsyon.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Pa chwazi plis pase %d opsyon.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Pa defini</string>
+    <string name="form_boolean_yes">Wi</string>
+    <string name="form_boolean_no">Non</string>
+    <string name="form_action_clear">Efase</string>
+    <string name="form_time_title">Chwazi lè a</string>
+    <string name="form_currency_title">Lajan</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nimewo telefòn</string>
+    <string name="form_messenger_kind_username">Non itilizatè</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mesajri</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID manm</string>
+    <string name="form_scan_none">Poko li anyen</string>
+    <string name="form_scan_read">Li nan foto</string>
+    <string name="form_scan_read_again">Li ankò</string>
+    <string name="form_scan_format">Fòma: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip odyo</string>
+</resources>

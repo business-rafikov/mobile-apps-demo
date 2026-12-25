@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ቋንቋዎን ይምረጡ</string>
+    <string name="onboarding_continue">ቀጥል</string>
+    <string name="onboarding_adult_title">ዕድሜዎ 18 ወይም ከዚያ በላይ ነው?</string>
+    <string name="onboarding_adult_body">ይህ መተግበሪያ ለአዋቂዎች ብቻ ነው። እባክዎ ዕድሜዎ 18 ዓመት ወይም ከዚያ በላይ መሆኑን ያረጋግጡ።</string>
+    <string name="onboarding_adult_yes">አዎ፣ 18 ወይም ከዚያ በላይ ነኝ</string>
+    <string name="onboarding_adult_no">አይ</string>
+    <string name="onboarding_not_adult_title">ለአዋቂዎች ብቻ</string>
+    <string name="onboarding_not_adult_body">ይህን መተግበሪያ ለመጠቀም ዕድሜዎ 18 ወይም ከዚያ በላይ መሆን አለበት።</string>
+    <string name="onboarding_close_app">መተግበሪያውን ዝጋ</string>
+    <string name="onboarding_terms_title">ውሎች እና ግላዊነት</string>
+    <string name="onboarding_terms_body">እባክዎ ከታች ያለውን እያንዳንዱን ሰነድ ከፍተው ያንብቡ። ተቀበልን በመንካት የአጠቃቀም ውሎችን ይቀበላሉ እና የግላዊነት መመሪያውን ማንበብዎን ያረጋግጣሉ።</string>
+    <string name="onboarding_terms_updated_title">የተሻሻሉ ውሎች</string>
+    <string name="onboarding_terms_updated_body">የሕግ ሰነዶቻችን ተለውጠዋል። እባክዎ ከታች ያለውን እያንዳንዱን ሰነድ ከፍተው ያንብቡ፣ ከዚያም መተግበሪያውን መጠቀም ለመቀጠል ተቀበልን ይንኩ።</string>
+    <string name="onboarding_terms_opened">ተከፍቷል</string>
+    <string name="onboarding_terms_not_opened">ገና አልተከፈተም</string>
+    <string name="onboarding_terms_open_hint">ተቀበልን ለማንቃት እያንዳንዱን ሰነድ ይክፈቱ።</string>
+    <string name="onboarding_terms_accept">ተቀበል</string>
+    <string name="onboarding_encryption_title">የእርስዎ ውሂብ እና ምስጠራ</string>
+    <string name="onboarding_encryption_body">በነባሪ ውሂብዎ በዚህ መሣሪያ ላይ ሳይመሰጠር ይቀመጣል። ምስጠራ ከፈለጉ፣ ሚስጥራዊ ውሂብ ከማስገባትዎ በፊት ያብሩት፦ አንድ ጊዜ ሳይመሰጠር የተቀመጠ ውሂብ በኋላ ከመሣሪያው ማከማቻ በአስተማማኝ ሁኔታ ሊሰረዝ አይችልም።</string>
+    <string name="onboarding_encryption_turn_on">ምስጠራን አብራ</string>
+    <string name="onboarding_encryption_not_now">አሁን አይደለም</string>
+    <string name="onboarding_region_title">አገር እና ገንዘብ</string>
+    <string name="onboarding_region_body">አገርዎ ቁጥሮች፣ ቀኖች እና ስልክ ቁጥሮች እንዴት እንደሚታዩ ይወስናል። ገንዘቡ በመተግበሪያው ውስጥ ላሉ ሁሉም መጠኖች ያገለግላል።</string>
+    <string name="onboarding_region_country_label">አገር ወይም ክልል</string>
+    <string name="onboarding_region_currency_choose">ገንዘብ ምረጥ</string>
+</resources>

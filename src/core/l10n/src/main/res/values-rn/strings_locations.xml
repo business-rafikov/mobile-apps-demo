@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Nta bibanza birahari</string>
+    <string name="locations_no_match">Nta kibanza gihuye n\'akayunguruzo kawe.</string>
+    <string name="locations_new_title">Ikibanza gishasha</string>
+    <string name="locations_coordinates_label">Ama koordone</string>
+    <string name="locations_coordinates_get">Fata ama koordone</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ukuri</string>
+    <string name="locations_accuracy_meters">Ukuri (m)</string>
+    <string name="locations_measured">Isaha yo gupima</string>
+    <string name="locations_coordinates_explanation">Porogarama isoma aho iki gikoresho kiri gushika ku masegonda 30 ikabika ibikwiye kuruta ibindi.</string>
+    <string name="locations_precise">Nyakuri</string>
+    <string name="locations_approximate">Bigereranije</string>
+    <string name="locations_failed">Aho kiri ntihashoboye kumenyekana.</string>
+    <string name="locations_off">Ikibanza kizimije kuri iki gikoresho.</string>
+    <string name="locations_permission_off">Porogarama ntishobora gukoresha aho iki gikoresho kiri. Urashobora kuyemerera mu mitunganyirize.</string>
+    <string name="locations_item_choose">Hitamwo ibibanza</string>
+</resources>

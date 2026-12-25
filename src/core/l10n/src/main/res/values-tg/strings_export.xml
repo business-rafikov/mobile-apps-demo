@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Формат</string>
+    <string name="export_file_summary">Хулоса</string>
+    <string name="export_file_created">Сохта шуд</string>
+    <string name="export_count">Сабтҳо: %1$d</string>
+    <string name="export_format_xlsx">Ҷадвали электронӣ (XLSX)</string>
+    <string name="export_format_csv">Ҷадвали содда (CSV)</string>
+    <string name="export_format_txt">Матни хондашаванда (TXT)</string>
+    <string name="export_include_photos">Иловаи аксҳо</string>
+    <string name="export_include_audio">Иловаи клипҳои аудио</string>
+    <string name="export_state_protected">Файлҳо бо парол ҳифз мешаванд.</string>
+    <string name="export_state_unprotected">Файлҳо ҳифз намешаванд. Ҳар касе ки файлро мегирад, метавонад онро хонад, аз ҷумла хидмати паём ё почтаи электронӣ.</string>
+    <string name="export_password_label">Парол</string>
+    <string name="export_password_show">Намоиши парол</string>
+    <string name="export_password_hide">Пинҳон кардани парол</string>
+    <string name="export_password_generate">Сохтани парол</string>
+    <string name="export_password_too_short">Ҳадди ақал %1$d аломат истифода баред.</string>
+    <string name="export_password_weak">Пароли заиф</string>
+    <string name="export_password_medium">Пароли миёна</string>
+    <string name="export_password_strong">Пароли қавӣ</string>
+    <string name="export_password_guidance">Паролро бо роҳи дигар аз файл фиристед. Ба гиранда барномае лозим аст, ки файлҳои ZIP-и бо AES рамзгузоришударо мекушояд, масалан 7-Zip, WinRAR ё Keka.</string>
+    <string name="export_notice_title">Пеш аз содирот</string>
+    <string name="export_notice_body">• Файл аз ҳифзи ин барнома берун меравад.\n• Шумо масъул ҳастед, ки онро кӣ мегирад ва чӣ тавр мефиристед.\n• Маълумоти шахсӣ, ки бо мессенҷер ё почтаи электронӣ фиристода мешавад, метавонад таҳти қонуни ҳифзи маълумот бошад.</string>
+    <string name="export_notice_hide">Дигар нишон надиҳед</string>
+    <string name="export_create">Сохтани файл</string>
+    <string name="export_phase_preparing">Омода мешавад…</string>
+    <string name="export_phase_records">Сабтҳо навишта мешаванд…</string>
+    <string name="export_phase_attachments">Аксҳо ва клипҳои аудио илова мешаванд…</string>
+    <string name="export_phase_finishing">Анҷом меёбад…</string>
+    <string name="export_failed">Файл сохта нашуд. Аз нав кӯшиш кунед.</string>
+    <string name="export_storage_full">Ҷой кифоя нест. Ҳадди ақал %1$s холӣ кунед ва аз нав кӯшиш кунед.</string>
+    <string name="export_ready">Файл омода аст.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

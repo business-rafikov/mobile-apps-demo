@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">I ṭawng thlang rawh</string>
+    <string name="onboarding_continue">Zawm zel</string>
+    <string name="onboarding_adult_title">Kum 18 emaw a aia upa i ni em?</string>
+    <string name="onboarding_adult_body">He app hi puitling tan chauh a ni. Kum 18 emaw a aia upa i nih tih min nemnghet sak rawh.</string>
+    <string name="onboarding_adult_yes">Aw, kum 18 emaw a aia upa ka ni</string>
+    <string name="onboarding_adult_no">Aih</string>
+    <string name="onboarding_not_adult_title">Puitling tan chauh</string>
+    <string name="onboarding_not_adult_body">He app hman tur chuan kum 18 emaw a aia upa i ni tur a ni.</string>
+    <string name="onboarding_close_app">App khar rawh</string>
+    <string name="onboarding_terms_title">Dan leh mimal thil</string>
+    <string name="onboarding_terms_body">A hnuaia dokumen tin hawng la chhiar rawh. Pawm i hmeh chuan Hmanna Tur Dan i pawm a, Mimal Thil Venhimna Dan i chhiar tawh tih i nemnghet a ni.</string>
+    <string name="onboarding_terms_updated_title">Dan thlak thar</string>
+    <string name="onboarding_terms_updated_body">Kan dan lam dokumen te a inthlak tawh. A hnuaia dokumen tin hawng la chhiar rawh, chumi hnuah app hman zawm zel nan Pawm hmet rawh.</string>
+    <string name="onboarding_terms_opened">Hawn a ni</string>
+    <string name="onboarding_terms_not_opened">Hawn a la ni lo</string>
+    <string name="onboarding_terms_open_hint">Pawm hman theih nan dokumen tin hawng rawh.</string>
+    <string name="onboarding_terms_accept">Pawm</string>
+    <string name="onboarding_encryption_title">I data leh encryption</string>
+    <string name="onboarding_encryption_body">A tirah i data chu encryption tel lovin he device-ah hian vawn a ni. Encryption i duh chuan data pawimawh i dah luh hmain tivul rawh: encryption tel lova vawn tawh data chu a hnuah device storage atangin rintlak takin paih theih a ni lo.</string>
+    <string name="onboarding_encryption_turn_on">Encryption tivul rawh</string>
+    <string name="onboarding_encryption_not_now">Tunah ni lovin</string>
+    <string name="onboarding_region_title">Ram leh pawisa</string>
+    <string name="onboarding_region_body">Number, ni leh thla, leh phone number lan dan tur chu i ramin a ruat a ni. Pawisa hi app-a sum zat zawng zawng atan hman a ni.</string>
+    <string name="onboarding_region_country_label">Ram emaw bial emaw</string>
+    <string name="onboarding_region_currency_choose">Pawisa thlang rawh</string>
+</resources>

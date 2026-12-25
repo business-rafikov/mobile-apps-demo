@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Título</string>
+    <string name="domain_fields_description_label">Descrição</string>
+    <string name="domain_fields_rate_label">Taxa</string>
+    <string name="domain_fields_enabled_label">Ativado</string>
+    <string name="domain_fields_phone_label">Telefone</string>
+    <string name="domain_fields_photos_label">Fotos</string>
+    <string name="domain_fields_voice_notes_label">Notas de voz</string>
+    <string name="domain_fields_reference_qr_label">QR de referência</string>
+    <string name="domain_fields_barcode_label">Código de barras</string>
+</resources>

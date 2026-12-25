@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Lakkoofsa bilbilaa sirrii miti. Sirreessaa, ykn biyya isaa filadhaatii lakkoofsota dabalataa balleessaa.</string>
+    <string name="form_phone_country_choose">Biyya filadhu</string>
+    <string name="form_phone_country_title">Biyya lakkoofsichaa</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Dhiyeenya kana kan fayyadaman</string>
+    <string name="form_phone_country_all">Biyyoota fi naannolee hunda</string>
+    <string name="form_error_required">Barbaachisaadha</string>
+    <string name="form_error_not_a_number">Lakkoofsa galchaa.</string>
+    <string name="form_error_ambiguous_number">Lakkoofsi kun ifa miti. Dheessimaaliif %1$s fayyadamaa, qoqqooddii kumaa hin fayyadaminaa.</string>
+    <string name="form_error_format">Bifti isaa sirrii miti.</string>
+    <string name="form_error_below_min">Yoo xiqqaate %1$s ta\'uu qaba.</string>
+    <string name="form_error_above_max">Yoo baay\'ate %1$s ta\'uu qaba.</string>
+    <string name="form_error_phone_characters">Lakkoofsota, +, iddoo duwwaa, sarara gabaabaa fi qabduu qofa fayyadamaa.</string>
+    <string name="form_error_email">Teessoo imeelii kan akka maqaa@fakkeenya.com galchaa.</string>
+    <string name="form_error_no_currency">Maallaqni hin filatamne. Qindaa\'ina keessatti tokko filadhaa.</string>
+    <string name="form_error_scan">Koodii kana fayyadamuun hin danda\'amu. Irra deebi\'aa dubbisaa.</string>
+    <string name="form_error_value">Gatii kana fayyadamuun hin danda\'amu. Irra deebi\'aa galchaa.</string>
+    <string name="form_error_messenger_no_phone">Tajaajilli kun namoota lakkoofsa bilbilaatiin hin barbaadu. Maqaa fayyadamaa galchaa.</string>
+    <string name="form_error_messenger_username">Maqaan fayyadamaa ykn ID kun tajaajila kanaaf sirrii miti.</string>
+    <string name="form_error_messenger_link">Liinkiin kun liinkii piroofaayilii tajaajila kanaa miti.</string>
+    <string name="form_error_messenger_workspace">Maqaa bakka hojii teessoo isaa irraa galchaa (maqaa.slack.com).</string>
+    <string name="form_error_messenger_name">Maqaa tajaajila ergaa galchaa (hanga qubee 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Yoo xiqqaate qubee %d galchaa.</item>
+        <item quantity="other">Yoo xiqqaate qubee %d galchaa.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Qubee %d hin caalle fayyadamaa.</item>
+        <item quantity="other">Qubee %d hin caalle fayyadamaa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Bakka dheessimaalii %d hin caalle fayyadamaa.</item>
+        <item quantity="other">Bakka dheessimaalii %d hin caalle fayyadamaa.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Yoo xiqqaate filannoo %d filadhaa.</item>
+        <item quantity="other">Yoo xiqqaate filannoo %d filadhaa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Filannoo %d hin caalle filadhaa.</item>
+        <item quantity="other">Filannoo %d hin caalle filadhaa.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Hin murtoofne</string>
+    <string name="form_boolean_yes">Eeyyee</string>
+    <string name="form_boolean_no">Lakki</string>
+    <string name="form_action_clear">Qulqulleessi</string>
+    <string name="form_time_title">Sa\'aatii filadhaa</string>
+    <string name="form_currency_title">Maallaqa</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Lakkoofsa bilbilaa</string>
+    <string name="form_messenger_kind_username">Maqaa fayyadamaa</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Tajaajila ergaa</string>
+    <string name="form_messenger_workspace_label">Bakka hojii</string>
+    <string name="form_messenger_member_id_label">ID miseensaa</string>
+    <string name="form_scan_none">Ammallee homtuu hin dubbifamne</string>
+    <string name="form_scan_read">Suuraa irraa dubbisi</string>
+    <string name="form_scan_read_again">Irra deebi\'i dubbisi</string>
+    <string name="form_scan_format">Bifa: %1$s</string>
+    <string name="form_photos_label">Suuraalee</string>
+    <string name="form_clips_label">Kutaa sagalee</string>
+</resources>

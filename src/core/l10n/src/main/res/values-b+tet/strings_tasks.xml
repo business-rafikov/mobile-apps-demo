@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Seidauk iha knaar</string>
+    <string name="tasks_empty_body">Knaar sira ne\'ebé ita aumenta sei mosu iha ne\'e.</string>
+    <string name="tasks_no_match">La iha knaar ne\'ebé tuir ita-nia filtru.</string>
+    <string name="tasks_new_title">Knaar foun</string>
+    <string name="tasks_show_done">Hatudu knaar ne\'ebé hotu ona</string>
+    <string name="tasks_description_label">Deskrisaun</string>
+    <string name="tasks_details_label">Detalle</string>
+    <string name="tasks_severity_label">Importánsia</string>
+    <string name="tasks_severity_standard">Normál</string>
+    <string name="tasks_severity_important">Importante</string>
+    <string name="tasks_severity_critical">Krítiku</string>
+    <string name="tasks_type_task">Knaar</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Prazu</string>
+    <string name="tasks_cost_label">Kustu</string>
+    <string name="tasks_done_label">Hotu ona</string>
+    <string name="tasks_assignee_label">Responsavel</string>
+    <string name="tasks_assignee_choose">Hili responsavel</string>
+    <string name="tasks_item_choose">Hili knaar</string>
+</resources>

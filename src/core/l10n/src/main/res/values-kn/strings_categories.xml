@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ಇನ್ನೂ ವರ್ಗಗಳಿಲ್ಲ</string>
+    <string name="categories_empty_body">ನೀವು ಸೇರಿಸುವ ವರ್ಗಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ. ಪ್ರತಿಯೊಂದು ವರ್ಗಕ್ಕೂ ಉಪವರ್ಗಗಳು ಇರಬಹುದು.</string>
+    <string name="categories_no_match">ನಿಮ್ಮ ಹುಡುಕಾಟಕ್ಕೆ ಯಾವುದೇ ವರ್ಗ ಹೊಂದುತ್ತಿಲ್ಲ.</string>
+    <string name="categories_new_title">ಹೊಸ ವರ್ಗ</string>
+    <string name="categories_name_label">ಹೆಸರು</string>
+    <string name="categories_parent_label">ಮುಖ್ಯ ವರ್ಗ</string>
+    <string name="categories_parent_none">ಯಾವುದೂ ಇಲ್ಲ (ಮೇಲ್ ಹಂತ)</string>
+    <string name="categories_parent_locked">ಈ ವರ್ಗಕ್ಕೆ ಉಪವರ್ಗಗಳಿವೆ, ಆದ್ದರಿಂದ ಇದು ಮೇಲ್ ಹಂತದಲ್ಲೇ ಉಳಿಯುತ್ತದೆ.</string>
+    <string name="categories_unsaved_body">ಈ ವರ್ಗದಲ್ಲಿ ನಿಮ್ಮ ಬದಲಾವಣೆಗಳು ಇನ್ನೂ ಉಳಿಸಿಲ್ಲ. ಈಗ ಹೊರಗೆ ಹೋದರೆ, ಅವು ಕಳೆದುಹೋಗುತ್ತವೆ.</string>
+    <string name="categories_save_failed">ವರ್ಗವನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="categories_missing">ಈ ವರ್ಗ ಇನ್ನು ಇಲ್ಲ.</string>
+    <string name="categories_delete_title">ಈ ವರ್ಗವನ್ನು ಅಳಿಸುವಿರೇ?</string>
+    <string name="categories_delete_body">ಇದರ ಉಪವರ್ಗಗಳೂ ಅಳಿಸಲ್ಪಡುತ್ತವೆ. ದಾಖಲೆಗಳು ಉಳಿಯುತ್ತವೆ; ಅವು ಈ ವರ್ಗಗಳನ್ನು ಮಾತ್ರ ಕಳೆದುಕೊಳ್ಳುತ್ತವೆ. ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗದು.</string>
+    <string name="categories_delete_subcategories">ಉಪವರ್ಗಗಳು: %1$d</string>
+    <string name="categories_delete_items">ಸಂಪರ್ಕಿತ ದಾಖಲೆಗಳು: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ಯಾವುದೇ ವರ್ಗಗಳಿಲ್ಲ</string>
+    <string name="categories_item_choose">ವರ್ಗಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+</resources>

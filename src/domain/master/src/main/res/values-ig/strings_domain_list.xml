@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Nke ọhụrụ mbụ</string>
+    <string name="domain_list_sort_oldest">Nke ochie mbụ</string>
+    <string name="domain_list_sort_title">Aha A–Z</string>
+</resources>

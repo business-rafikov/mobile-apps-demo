@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ബാക്കപ്പ് സൃഷ്ടിക്കുക</string>
+    <string name="data_backup_content">ബാക്കപ്പിൽ നിങ്ങളുടെ എല്ലാ റെക്കോർഡുകളും ഫോട്ടോകളും ഓഡിയോ ക്ലിപ്പുകളുമുണ്ട്, പക്ഷേ ക്രമീകരണങ്ങളില്ല.</string>
+    <string name="data_operation_running">മറ്റൊരു ജോലി ഇപ്പോഴും നടക്കുന്നു. അത് തീരുന്നതുവരെ കാത്തിരിക്കുക.</string>
+    <string name="data_restore">ബാക്കപ്പിൽ നിന്ന് പുനഃസ്ഥാപിക്കുക</string>
+    <string name="data_restore_choose">ബാക്കപ്പ് ഫയൽ തിരഞ്ഞെടുക്കുക</string>
+    <string name="data_restore_wrong_password">പാസ്‌വേഡ് തെറ്റാണ്</string>
+    <string name="data_restore_not_backup">ഈ ഫയൽ കേടായതാണ് അല്ലെങ്കിൽ ഈ ആപ്പിന്റെ ബാക്കപ്പല്ല.</string>
+    <string name="data_restore_newer">ഈ ബാക്കപ്പ് ആപ്പിന്റെ പുതിയ പതിപ്പിൽ സൃഷ്ടിച്ചതാണ്. ആദ്യം ആപ്പ് അപ്ഡേറ്റ് ചെയ്യുക.</string>
+    <string name="data_restore_merge">നിലവിലുള്ള ഡാറ്റയിൽ ചേർക്കുക</string>
+    <string name="data_restore_merge_text">റെക്കോർഡ് രണ്ടിലുമുണ്ടെങ്കിൽ, അവസാനം മാറ്റിയ പതിപ്പ് നിലനിർത്തും.</string>
+    <string name="data_restore_replace">നിലവിലുള്ള ഡാറ്റ മാറ്റുക</string>
+    <string name="data_restore_replace_text">ആപ്പിൽ ഇപ്പോഴുള്ള എല്ലാ ഡാറ്റയും ആദ്യം ഇല്ലാതാക്കും.</string>
+    <string name="data_restore_done">ബാക്കപ്പ് പുനഃസ്ഥാപിച്ചു.</string>
+    <string name="data_restore_links">ഫോൺ കോൺടാക്റ്റുമായി ഇനി ബന്ധമില്ലാത്ത കോൺടാക്റ്റുകൾ: %1$d</string>
+    <string name="data_retention_keep">റെക്കോർഡുകൾ സൂക്ഷിക്കുന്ന കാലം</string>
+    <string name="data_retention_forever">എന്നും</string>
+    <string name="data_retention_custom">സ്വന്തം ദിവസങ്ങളുടെ എണ്ണം</string>
+    <string name="data_retention_interval">കാലഹരണപ്പെട്ടവ ഇല്ലാതാക്കുക</string>
+    <string name="data_interval_daily">ദിവസവും</string>
+    <string name="data_interval_weekly">ആഴ്ചതോറും</string>
+    <string name="data_interval_biweekly">2 ആഴ്ചയിലൊരിക്കൽ</string>
+    <string name="data_interval_monthly">മാസംതോറും (30 ദിവസം)</string>
+    <string name="data_retention_tasks">കാലഹരണപ്പെട്ട ജോലികൾ ഇല്ലാതാക്കുക</string>
+    <string name="data_retention_count">ഇപ്പോൾ ഇല്ലാതാക്കുന്ന റെക്കോർഡുകൾ: %1$s</string>
+    <string name="data_retention_count_tasks">ഇപ്പോൾ ഇല്ലാതാക്കുന്ന ജോലികൾ: %1$s</string>
+    <string name="data_retention_notice">പല രാജ്യങ്ങളിലും നികുതി, അക്കൗണ്ടിംഗ് നിയമങ്ങൾ പ്രകാരം ബിസിനസ് റെക്കോർഡുകൾ വർഷങ്ങളോളം സൂക്ഷിക്കണം. അവ പാലിക്കേണ്ടത് നിങ്ങളുടെ ഉത്തരവാദിത്തമാണ്.</string>
+    <string name="data_reminder">ബാക്കപ്പ് ഓർമ്മപ്പെടുത്തൽ</string>
+    <string name="data_reminder_off">ഓഫ്</string>
+    <string name="data_reminder_text">കുറച്ചുകാലമായി ബാക്കപ്പ് സൃഷ്ടിച്ചിട്ടില്ല. ഈ ഉപകരണം നഷ്ടപ്പെട്ടാലോ കേടായാലോ നിങ്ങളുടെ ഡാറ്റയും നഷ്ടമാകും.</string>
+    <string name="data_delete_all">എല്ലാ ഡാറ്റയും ഇല്ലാതാക്കുക</string>
+    <string name="data_delete_all_text">ഈ ആപ്പിന്റെ എല്ലാ ഡാറ്റയും ക്രമീകരണങ്ങളും ഈ ഉപകരണത്തിൽ നിന്ന് ഇല്ലാതാക്കും. നിങ്ങൾ സംരക്ഷിച്ചതോ അയച്ചതോ ആയ ഫയലുകൾ നിലനിൽക്കും.</string>
+    <string name="data_storage_alert">സ്റ്റോറേജ് ഏകദേശം നിറഞ്ഞു: %1$s ബാക്കി. ഈ നിലയിൽ ഇത് ഉടൻ തീർന്നേക്കാം. ഇടം ഒഴിവാക്കുക, അല്ലെങ്കിൽ ബാക്കപ്പ് സൃഷ്ടിച്ച് പഴയ റെക്കോർഡുകൾ ഇല്ലാതാക്കുക, അല്ലെങ്കിൽ “%2$s” കുറയ്ക്കുക.</string>
+    <string name="data_storage_settings">സ്റ്റോറേജ് ക്രമീകരണങ്ങൾ</string>
+    <string name="data_settings_open">ഡാറ്റ ക്രമീകരണങ്ങൾ</string>
+    <string name="data_storage_close">അടയ്ക്കുക</string>
+    <string name="data_damaged">ഈ ആപ്പിന്റെ ഡാറ്റ കേടായി. ഒന്നും ഇല്ലാതാക്കിയിട്ടില്ല.</string>
+</resources>

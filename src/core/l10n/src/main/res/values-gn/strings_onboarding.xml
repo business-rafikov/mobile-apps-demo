@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Eiporavo ne ñe\'ẽ</string>
+    <string name="onboarding_continue">Ku\'ejey</string>
+    <string name="onboarding_adult_title">Rerekópa 18 ary térã hetave?</string>
+    <string name="onboarding_adult_body">Ko aplicación ojeporu tapicha tuichávape g̃uarã añónte. Emoneĩ rerekoha 18 ary térã hetave.</string>
+    <string name="onboarding_adult_yes">Héẽ, areko 18 ary térã hetave</string>
+    <string name="onboarding_adult_no">Nahániri</string>
+    <string name="onboarding_not_adult_title">Tuichakuéra añónte</string>
+    <string name="onboarding_not_adult_body">Reiporu hag̃ua ko aplicación, rerekova\'erã 18 ary térã hetave.</string>
+    <string name="onboarding_close_app">Emboty aplicación</string>
+    <string name="onboarding_terms_title">Tekorã ha ñemigua</string>
+    <string name="onboarding_terms_body">Eipe\'a ha emoñe\'ẽ peteĩteĩ kuatia oĩva yvy gotyo. Rejopývo Moneĩ, remoneĩ Jeporu rehegua tekorã ha ehechakuaa remoñe\'ẽmaha Ñemigua rehegua política.</string>
+    <string name="onboarding_terms_updated_title">Tekorã pyahu</string>
+    <string name="onboarding_terms_updated_body">Ore kuatia léi rehegua oñemoambue. Eipe\'a ha emoñe\'ẽ peteĩteĩ kuatia oĩva yvy gotyo, upéi ejopy Moneĩ reiporu jey hag̃ua aplicación.</string>
+    <string name="onboarding_terms_opened">Ojeipe\'áma</string>
+    <string name="onboarding_terms_not_opened">Ndojeipe\'ái gueteri</string>
+    <string name="onboarding_terms_open_hint">Eipe\'a peteĩteĩ kuatia ikatu hag̃ua remoneĩ.</string>
+    <string name="onboarding_terms_accept">Moneĩ</string>
+    <string name="onboarding_encryption_title">Ne marandu ha cifrado</string>
+    <string name="onboarding_encryption_body">Ñepyrũrãme, ne marandu oñeñongatu cifrado\'ỹre ko aparato-pe. Reipotáramo cifrado, embojuruja remoinge mboyve marandu ñemiguáva: marandu oñeñongatu vaekue cifrado\'ỹre peteĩ jey ndaikatumo\'ãi oñembogue hekopete aparato ñongatuhágui upéi.</string>
+    <string name="onboarding_encryption_turn_on">Embojuruja cifrado</string>
+    <string name="onboarding_encryption_not_now">Ko\'ág̃a nahániri</string>
+    <string name="onboarding_region_title">Tetã ha viru</string>
+    <string name="onboarding_region_body">Nde retã ohechauka mba\'éichapa ojehecháta papapy, arange ha pumbyry papapy. Pe viru ojeporu opaite hepykuépe aplicación-pe.</string>
+    <string name="onboarding_region_country_label">Tetã térã tenda</string>
+    <string name="onboarding_region_currency_choose">Eiporavo viru</string>
+</resources>

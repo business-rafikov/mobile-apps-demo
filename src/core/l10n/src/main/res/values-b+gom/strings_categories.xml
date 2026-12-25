@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">अजून वर्ग नात</string>
+    <string name="categories_empty_body">तुमी जोडिल्ले वर्ग हांगा दिसतले. दर एका वर्गाक उप-वर्ग आसूंक शकतात.</string>
+    <string name="categories_no_match">तुमच्या सोदाक जुळपी वर्ग ना.</string>
+    <string name="categories_new_title">नवो वर्ग</string>
+    <string name="categories_name_label">नांव</string>
+    <string name="categories_parent_label">मूळ वर्ग</string>
+    <string name="categories_parent_none">कांयच ना (सगळ्यांत वयलो स्तर)</string>
+    <string name="categories_parent_locked">ह्या वर्गाक उप-वर्ग आसात, देखून तो सगळ्यांत वयल्या स्तराचेर उरता.</string>
+    <string name="categories_unsaved_body">ह्या वर्गांत केल्ले तुमचे बदल अजून सांबाळूंक नात. तुमी आतां भायर सरले जाल्यार ते ना जातले.</string>
+    <string name="categories_save_failed">वर्ग सांबाळूंक जालो ना. परत यत्न करात.</string>
+    <string name="categories_missing">हो वर्ग आतां ना.</string>
+    <string name="categories_delete_title">हो वर्ग पुसून उडोवचो?</string>
+    <string name="categories_delete_body">ताचे उप-वर्गूय पुसून उडयतले. नोंदी उरतल्यो; तांचे कडल्यान फकत हे वर्ग वतले. हें परत करूंक मेळना.</string>
+    <string name="categories_delete_subcategories">उप-वर्ग: %1$d</string>
+    <string name="categories_delete_items">जोडिल्ल्यो नोंदी: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">वर्ग नात</string>
+    <string name="categories_item_choose">वर्ग वेंचात</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ũyũ ti mũrũgamo wa thimu ũrĩ wega. Ũtherie, kana ũthuure bũrũri waguo na ũrute namba iria ciongereku.</string>
+    <string name="form_phone_country_choose">Thuura bũrũri</string>
+    <string name="form_phone_country_title">Bũrũri wa namba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Iria ihũthĩrĩtwo hĩndĩ ĩno</string>
+    <string name="form_phone_country_all">Mabũrũri na icigo ciothe</string>
+    <string name="form_error_required">Nĩ bata</string>
+    <string name="form_error_not_a_number">Ĩkĩra namba.</string>
+    <string name="form_error_ambiguous_number">Namba ĩno ndĩrĩ na ũtheri. Hũthĩra %1$s harĩ decimal na ndũkaĩkĩre ngayania cia ngiri.</string>
+    <string name="form_error_format">Mũhianĩre ti mwega.</string>
+    <string name="form_error_below_min">Ĩbatarĩte gũkorwo %1$s o na nini.</string>
+    <string name="form_error_above_max">Ndĩkĩrĩte gũkĩra %1$s.</string>
+    <string name="form_error_phone_characters">Hũthĩra namba, +, kũndũ gũtheri, mĩtararĩ na mabraket tu.</string>
+    <string name="form_error_email">Ĩkĩra email ta rĩĩtwa@example.com.</string>
+    <string name="form_error_no_currency">Gũtirĩ mbeeca ithuurĩtwo. Thuura ĩmwe Mabataro-inĩ.</string>
+    <string name="form_error_scan">Code ĩno ndĩngĩhũthĩrwo. Mĩthome rĩngĩ.</string>
+    <string name="form_error_value">Ũndũ ũyũ ndũngĩhũthĩrwo. Wĩkĩre rĩngĩ.</string>
+    <string name="form_error_messenger_no_phone">Ũtungata ũyũ ndũcaragia andũ na namba ya thimu. Ĩkĩra rĩĩtwa rĩa mũhũthĩri.</string>
+    <string name="form_error_messenger_username">Rĩĩtwa rĩĩrĩ rĩa mũhũthĩri kana ID ti rĩega harĩ ũtungata ũyũ.</string>
+    <string name="form_error_messenger_link">Link ĩno ti link ya profile ya ũtungata ũyũ.</string>
+    <string name="form_error_messenger_workspace">Ĩkĩra rĩĩtwa rĩa workspace kuuma adrĩthi-inĩ yayo (rĩĩtwa.slack.com).</string>
+    <string name="form_error_messenger_name">Ĩkĩra rĩĩtwa rĩa app ya ndũmĩrĩri (nginya ndemwa 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Ĩkĩra ndemwa %d o na nini.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Ndũgakĩrie ndemwa %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ndũgakĩrie decimal %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Thuura maũndũ %d o na nini.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Ndũgathuure makĩria ma %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Gũtirĩ kĩĩkĩrĩtwo</string>
+    <string name="form_boolean_yes">Ĩĩ</string>
+    <string name="form_boolean_no">Aca</string>
+    <string name="form_action_clear">Theria</string>
+    <string name="form_time_title">Thuura ihinda</string>
+    <string name="form_currency_title">Mbeeca</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Namba ya thimu</string>
+    <string name="form_messenger_kind_username">Rĩĩtwa rĩa mũhũthĩri</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App ya ndũmĩrĩri</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya mũndũ</string>
+    <string name="form_scan_none">Gũtirĩ kĩthomeku</string>
+    <string name="form_scan_read">Thoma kuuma mbica</string>
+    <string name="form_scan_read_again">Thoma rĩngĩ</string>
+    <string name="form_scan_format">Mũhianĩre: %1$s</string>
+    <string name="form_photos_label">Mbica</string>
+    <string name="form_clips_label">Mĩgambo</string>
+</resources>

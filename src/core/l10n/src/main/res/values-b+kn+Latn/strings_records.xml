@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Innoo daakhalegalilla</string>
+    <string name="records_empty_body_add">Neevu serisida daakhalegalu illi kaanisuttave.</string>
+    <string name="records_load_failed">Daakhalegalannu load maadalaagalilla.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Krama: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Yaavudaadaroo</string>
+    <string name="records_no_match">Nimma hudukaata athavaa filtergalige honduva daakhale illa.</string>
+    <string name="records_clear_search_and_filters">Hudukaata, filter teravugolisi</string>
+    <string name="records_delete_title">Ee daakhaleyannu alisuvire?</string>
+    <string name="records_delete_body">Idara photogalu, audio clipgalu, linkgalu mattu ulisada badalaavanegalu kooda alisalpaduttave. Idannu raddugolisalaagadu.</string>
+    <string name="records_delete_photos">Photogalu: %1$d</string>
+    <string name="records_delete_clips">Audio clipgalu: %1$d</string>
+    <string name="records_delete_many_title">Aayda daakhalegalannu alisuvire?</string>
+    <string name="records_delete_many_body">Avugala photogalu, audio clipgalu, linkgalu mattu ulisada badalaavanegalu kooda alisalpaduttave. Idannu raddugolisalaagadu.</string>
+    <string name="records_selected_count">Aaykeyaagiruvavu: %1$d</string>
+    <string name="records_select_all">Ellavannu aayke maadi</string>
+    <string name="records_delete_failed">Alisalaagalilla. Matte prayatnisi.</string>
+    <string name="records_missing">Ee daakhale ini illa.</string>
+    <string name="records_item_none">Yaavude daakhalegalilla</string>
+    <string name="records_item_choose">Daakhalegalannu aayke maadi</string>
+    <string name="records_filter_more">Innashtu filtergalu</string>
+    <string name="records_filter_form_body">Neevu balasuva pratiyondu gumpinalli kanishtha ondu aaykege hondaaguva daakhalegalannu torisuttade. Vargavu adara upavargagalannoo olagondide.</string>
+    <string name="records_filter_task_types">Kelasada vidhagalu</string>
+    <string name="records_filter_apply">Daakhalegalannu torisi</string>
+</resources>

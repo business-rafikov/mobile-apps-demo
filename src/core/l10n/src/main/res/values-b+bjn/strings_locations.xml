@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Balum ada lokasi</string>
+    <string name="locations_no_match">Kadada lokasi nang cucuk lawan filter pian.</string>
+    <string name="locations_new_title">Lokasi hanyar</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Ambil koordinat</string>
+    <string name="locations_latitude">Lintang</string>
+    <string name="locations_longitude">Bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Waktu maukur</string>
+    <string name="locations_coordinates_explanation">Aplikasi mambaca lokasi alat ngini sampai 30 datik wan manyimpan hasil nang paling akurat.</string>
+    <string name="locations_precise">Tapat</string>
+    <string name="locations_approximate">Kira-kira</string>
+    <string name="locations_failed">Lokasi kada kawa ditantuakan.</string>
+    <string name="locations_off">Lokasi mati di alat ngini.</string>
+    <string name="locations_permission_off">Aplikasi kada bulih mamakai lokasi alat ngini. Pian kawa maijinakan di setelan.</string>
+    <string name="locations_item_choose">Pilih lokasi</string>
+</resources>

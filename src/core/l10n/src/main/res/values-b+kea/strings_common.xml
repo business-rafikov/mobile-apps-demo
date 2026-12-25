@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Volta</string>
+    <string name="common_busy">Ta trabadja…</string>
+    <string name="common_busy_still_working">Inda ta trabadja. Kel-li podi dura un bokadu.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kansela</string>
+    <string name="common_search_label">Buska</string>
+    <string name="common_search_nothing_found">Nada ka atxadu</string>
+    <string name="common_action_retry">Tenta otu bes</string>
+    <string name="common_action_home">Inísiu</string>
+    <string name="common_action_filter">Filtra</string>
+    <string name="common_action_add_new">Djunta novu</string>
+    <string name="common_action_delete">Apaga</string>
+    <string name="common_action_done">Prontu</string>
+    <string name="common_action_export">Sporta</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ta kansela…</string>
+    <string name="common_progress_cancel_title">Para gosi?</string>
+    <string name="common_progress_cancel_body">Kel ki dja fazedu ti gosi ta ba ta botadu fora.</string>
+    <string name="common_progress_cancel_confirm">Para</string>
+    <string name="common_progress_cancel_keep">Kontinua</string>
+</resources>

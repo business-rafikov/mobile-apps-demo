@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Angat hich category nest</string>
+    <string name="categories_empty_body">Shumay gesh kutageen category idda pesh daarit. Har categorya gon kasaaneen category but kant.</string>
+    <string name="categories_no_match">Shumay shohaaz a gon hich category hamgranch na ant.</string>
+    <string name="categories_new_title">Nokeen category</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mastareen category</string>
+    <string name="categories_parent_none">Hich (burzi darja)</string>
+    <string name="categories_parent_locked">Ay categorya kasaaneen category hast, pameshka burzi darja a maanit.</string>
+    <string name="categories_unsaved_body">Ay category e tahaa shumay badli angat save na butag ant. Agan nun dar bait, gaar bant.</string>
+    <string name="categories_save_failed">Category save kanag na but. Padha jahd bikanit.</string>
+    <string name="categories_missing">Ay category nun nest.</string>
+    <string name="categories_delete_title">Ay category gaar bebit?</string>
+    <string name="categories_delete_body">Aiye kasaaneen category ham gaar bant. Record maanit; aa bas ay categoryaan begaar kanant. Ay padha gardaing na bit.</string>
+    <string name="categories_delete_subcategories">Kasaaneen category: %1$d</string>
+    <string name="categories_delete_items">Link butageen record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Hich category nest</string>
+    <string name="categories_item_choose">Category gachin bikanit</string>
+</resources>

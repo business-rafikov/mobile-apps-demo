@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Hee sahi phone number nahe. Un khe durust karyo, ya un jo mulk chundyo ain izafi ang hatayo.</string>
+    <string name="form_phone_country_choose">Mulk chundyo</string>
+    <string name="form_phone_country_title">Number jo mulk</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Taazo istemal thiyal</string>
+    <string name="form_phone_country_all">Sabh mulk ain ilaiqa</string>
+    <string name="form_error_required">Zaroori</string>
+    <string name="form_error_not_a_number">Ko ang dakhil karyo.</string>
+    <string name="form_error_ambiguous_number">Hee ang wazeh nahe. Dahai lai %1$s istemal karyo ain hazaran ja faasla na lagayo.</string>
+    <string name="form_error_format">Format sahi nahe.</string>
+    <string name="form_error_below_min">Ghatt mein ghatt %1$s hujan ghurje.</string>
+    <string name="form_error_above_max">Wadh mein wadh %1$s hujan ghurje.</string>
+    <string name="form_error_phone_characters">Rugo ang, +, khal, dash ain bracket istemal karyo.</string>
+    <string name="form_error_email">name@example.com jahro email pato dakhil karyo.</string>
+    <string name="form_error_no_currency">Ka currency set nahe. Settings mein hik chundyo.</string>
+    <string name="form_error_scan">Hee code istemal nathi thi saghe. Un khe biyhar parho.</string>
+    <string name="form_error_value">Hee qadar istemal nathi thi saghe. Un khe biyhar dakhil karyo.</string>
+    <string name="form_error_messenger_no_phone">Hee service maanhun khe phone number saan nathi gholey. Username dakhil karyo.</string>
+    <string name="form_error_messenger_username">Hee username ya ID hin service lai sahi nahe.</string>
+    <string name="form_error_messenger_link">Hee link hin service ji profile link nahe.</string>
+    <string name="form_error_messenger_workspace">Workspace jo nalo un je pate maan dakhil karyo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger jo nalo dakhil karyo (wadh mein wadh 50 akhar).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ghatt mein ghatt %d akhar dakhil karyo.</item>
+        <item quantity="other">Ghatt mein ghatt %d akhar dakhil karyo.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Wadh mein wadh %d akhar istemal karyo.</item>
+        <item quantity="other">Wadh mein wadh %d akhar istemal karyo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Dahai khaan poi wadh mein wadh %d ang istemal karyo.</item>
+        <item quantity="other">Dahai khaan poi wadh mein wadh %d ang istemal karyo.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Ghatt mein ghatt %d option chundyo.</item>
+        <item quantity="other">Ghatt mein ghatt %d option chundyo.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Wadh mein wadh %d option chundyo.</item>
+        <item quantity="other">Wadh mein wadh %d option chundyo.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set nahe</string>
+    <string name="form_boolean_yes">Haa</string>
+    <string name="form_boolean_no">Na</string>
+    <string name="form_action_clear">Saaf karyo</string>
+    <string name="form_time_title">Waqt chundyo</string>
+    <string name="form_currency_title">Currency</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Ajan kujh bi na parhiyo wiyo</string>
+    <string name="form_scan_read">Photo maan parho</string>
+    <string name="form_scan_read_again">Biyhar parho</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

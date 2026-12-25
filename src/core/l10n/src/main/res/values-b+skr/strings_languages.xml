@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">سرائیکی</string>
+    <string name="languages_group_africa_european">افریقہ – یورپی زباناں</string>
+    <string name="languages_group_europe">یورپ</string>
+    <string name="languages_group_africa_indigenous">افریقہ – مقامی زباناں</string>
+    <string name="languages_group_central_asia">وسطی ایشیا</string>
+    <string name="languages_group_east_asia">مشرقی ایشیا</string>
+    <string name="languages_group_south_asia">بھارت، پاکستان تے ہمسایہ ملک</string>
+    <string name="languages_group_latin_america">لاطینی امریکہ</string>
+    <string name="languages_group_middle_east">مشرق وسطیٰ</string>
+    <string name="languages_group_southeast_asia">جنوب مشرقی ایشیا</string>
+    <string name="languages_country_section">%1$s دیاں زباناں</string>
+    <string name="languages_country_section_unknown">تجویز کیتیاں زباناں</string>
+</resources>

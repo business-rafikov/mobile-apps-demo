@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ni chimanyikwiro cha malonda icho DENSO WAVE INCORPORATED yikalembeska.</string>
+    <string name="about_legal_terms">Malango gha Kugwiriskira Ntchito</string>
+    <string name="about_legal_privacy">Ndondomeko ya Vyachisisi</string>
+    <string name="about_legal_addendum">Malango ghanyake</string>
+    <string name="about_title">Vya app</string>
+    <string name="about_contacts">Kudumbiskana na wakupanga app</string>
+    <string name="about_contacts_subject">Fumbo la %1$s</string>
+    <string name="about_contacts_hint">Mauthenga ghakutumika na app iyo mwasankha, ndipo ndondomeko ya chinsinsi ya app iyo ndiyo yikugwira ntchito. Mungatumanga yayi vyakukhwaskana na ŵanthu ŵanyake.</string>
+    <string name="about_open_failed">Palije app iyo yingajura ichi.</string>
+    <string name="about_copy">Kopani</string>
+    <string name="about_version">Version ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Wanangwa wose ngwakusungika.</string>
+    <string name="about_licences">Malayisensi gha open-source</string>
+    <string name="about_diagnostics_send">Tumani diagnostics</string>
+    <string name="about_diagnostics_clear">Fumiskani log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Ichi ndicho chitumikenge nadi.</string>
+    <string name="about_diagnostics_empty">Log yilije kanthu.</string>
+</resources>

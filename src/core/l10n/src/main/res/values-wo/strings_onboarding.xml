@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Tànn sa làkk</string>
+    <string name="onboarding_continue">Wéy</string>
+    <string name="onboarding_adult_title">Ndax am nga 18 at walla lu ëpp?</string>
+    <string name="onboarding_adult_body">Aplikaasiyoŋ bii ñu mag ñi rekk la jagoo. Dëggalal ne am nga 18 at walla lu ëpp.</string>
+    <string name="onboarding_adult_yes">Waaw, am naa 18 at</string>
+    <string name="onboarding_adult_no">Déedéet</string>
+    <string name="onboarding_not_adult_title">Mag ñi rekk</string>
+    <string name="onboarding_not_adult_body">War nga am 18 at walla lu ëpp ngir jëfandikoo aplikaasiyoŋ bii.</string>
+    <string name="onboarding_close_app">Tëj aplikaasiyoŋ bi</string>
+    <string name="onboarding_terms_title">Sàrt ak sutura</string>
+    <string name="onboarding_terms_body">Ubbil te jàng dokimaa bu nekk ci suuf. Bu nga bësee Nangu, nangu nga Sàrti jëfandikoo yi te dëggal nga ne jàng nga Politigu sutura bi.</string>
+    <string name="onboarding_terms_updated_title">Sàrt yu ñu yeesal</string>
+    <string name="onboarding_terms_updated_body">Sunu dokimaay yoon soppiku nañu. Ubbil te jàng dokimaa bu nekk ci suuf, ginnaaw bi bës Nangu ngir wéy ci jëfandikoo aplikaasiyoŋ bi.</string>
+    <string name="onboarding_terms_opened">Ubbi nañu ko</string>
+    <string name="onboarding_terms_not_opened">Ubbiguñu ko</string>
+    <string name="onboarding_terms_open_hint">Ubbil dokimaa bu nekk ngir Nangu dox.</string>
+    <string name="onboarding_terms_accept">Nangu</string>
+    <string name="onboarding_encryption_title">Say done ak kiiraay</string>
+    <string name="onboarding_encryption_body">Ci njëlbéen, say done dañu leen di denc ci masin bii te kiiraayuñu leen. Bu nga bëggee kiiraay, ubbil ko balaa nga dugal done yu am solo: done yu ñu dencoon benn yoon te kiiraayuñu leen, manuñu leen far bu wér ci dencukaayu masin bi ginnaaw bi.</string>
+    <string name="onboarding_encryption_turn_on">Ubbi kiiraay</string>
+    <string name="onboarding_encryption_not_now">Du leegi</string>
+    <string name="onboarding_region_title">Réew ak xaalis</string>
+    <string name="onboarding_region_body">Sa réew mooy wone ni ñuy wonee lim yi, bis yi ak nimero telefon yi. Xaalis bi ñu ko jëfandikoo ci bépp xaalis bu nekk ci app bi.</string>
+    <string name="onboarding_region_country_label">Réew walla diiwaan</string>
+    <string name="onboarding_region_currency_choose">Tànn xaalis</string>
+</resources>

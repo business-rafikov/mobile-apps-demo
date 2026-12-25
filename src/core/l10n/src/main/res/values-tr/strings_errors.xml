@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Cihaz depolama alanı dolu. Biraz yer açıp tekrar deneyin.</string>
+    <string name="errors_save_failed">Kaydedilemedi. Tekrar deneyin.</string>
+    <string name="errors_settings_unreadable">Ayarlar okunamıyor. Tekrar deneyin.</string>
+    <string name="errors_settings_reset">Ayarlar bozulmuştu ve sıfırlandı. Ayarları kontrol edin.</string>
+</resources>

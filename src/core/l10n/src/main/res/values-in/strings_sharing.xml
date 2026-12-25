@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Lainnya…</string>
+    <string name="sharing_target_save">Simpan ke perangkat</string>
+    <string name="sharing_subject">%1$s – ekspor data, %2$s</string>
+    <string name="sharing_body">File terlampir: %2$s, catatan: %1$d</string>
+    <string name="sharing_large_file">File ini besar (%1$s). Banyak layanan email menolak lampiran lebih dari 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi ini tidak dapat dibuka. Pilih yang lain.</string>
+    <string name="sharing_file_expired">File tidak lagi tersedia. Buat lagi.</string>
+    <string name="sharing_saved">File disimpan</string>
+    <string name="sharing_save_failed">File tidak dapat disimpan. Coba lagi.</string>
+    <string name="sharing_history_title">File yang diekspor dan dibagikan</string>
+    <string name="sharing_history_empty">Belum ada file</string>
+    <string name="sharing_history_note">Daftar ini tidak menunjukkan apakah file sudah sampai.</string>
+    <string name="sharing_history_other_app">Aplikasi lain</string>
+    <string name="sharing_history_encrypted">Terenkripsi</string>
+</resources>

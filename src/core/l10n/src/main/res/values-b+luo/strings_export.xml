@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Kit</string>
+    <string name="export_file_summary">Weche machuok</string>
+    <string name="export_file_created">Olos</string>
+    <string name="export_count">Ndiko: %1$d</string>
+    <string name="export_format_xlsx">Ot mar kwan (XLSX)</string>
+    <string name="export_format_csv">Tebol mayot (CSV)</string>
+    <string name="export_format_txt">Ndiko misomo (TXT)</string>
+    <string name="export_include_photos">Med picha</string>
+    <string name="export_include_audio">Med twak</string>
+    <string name="export_state_protected">Faile ibiro rit gi password.</string>
+    <string name="export_state_unprotected">Faile ok bi rit. Ng\'ato ang\'ata moyudo faile nyalo some, kaka kompani mar ote kata email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Nyis password</string>
+    <string name="export_password_hide">Pand password</string>
+    <string name="export_password_generate">Los password</string>
+    <string name="export_password_too_short">Ti gi nyuta %1$d kata moloyo.</string>
+    <string name="export_password_weak">Password mayom yom</string>
+    <string name="export_password_medium">Password madiere</string>
+    <string name="export_password_strong">Password motegno</string>
+    <string name="export_password_guidance">Or password gi yo machielo mopogore gi mar faile. Ng\'at mayude dwaro program mayawo faile mag ZIP molor gi AES, kaka 7-Zip, WinRAR kata Keka.</string>
+    <string name="export_notice_title">Kapok igolo oko</string>
+    <string name="export_notice_body">• Faile wuok e rit mar app ni.\n• In ema in gi ting\' kuom ng\'at mayude kod kaka iore.\n• Weche mag ji moor gi app mar ote kata email nyalo bet e bwo chik mar rito weche.</string>
+    <string name="export_notice_hide">Kik inyis kendo</string>
+    <string name="export_create">Los faile</string>
+    <string name="export_phase_preparing">Iikore…</string>
+    <string name="export_phase_records">Indiko ndiko…</string>
+    <string name="export_phase_attachments">Imedo picha gi twak…</string>
+    <string name="export_phase_finishing">Itieko…</string>
+    <string name="export_failed">Faile ok onyal losi. Item kendo.</string>
+    <string name="export_storage_full">Thuolo ok oromo. Wit %1$s kata moloyo kendo item kendo.</string>
+    <string name="export_ready">Faile oseikore.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

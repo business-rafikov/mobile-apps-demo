@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Balum ada gawian</string>
+    <string name="tasks_empty_body">Gawian nang pian tambahakan muncul di sini.</string>
+    <string name="tasks_no_match">Kadada gawian nang cucuk lawan filter pian.</string>
+    <string name="tasks_new_title">Gawian hanyar</string>
+    <string name="tasks_show_done">Tampaiakan gawian nang sudah tuntung</string>
+    <string name="tasks_description_label">Katarangan</string>
+    <string name="tasks_details_label">Rincian</string>
+    <string name="tasks_severity_label">Tingkat panting</string>
+    <string name="tasks_severity_standard">Biasa</string>
+    <string name="tasks_severity_important">Panting</string>
+    <string name="tasks_severity_critical">Panting banar</string>
+    <string name="tasks_type_task">Gawian</string>
+    <string name="tasks_type_issue">Masalah</string>
+    <string name="tasks_deadline_label">Batas waktu</string>
+    <string name="tasks_cost_label">Biaya</string>
+    <string name="tasks_done_label">Tuntung</string>
+    <string name="tasks_assignee_label">Panangguung jawab</string>
+    <string name="tasks_assignee_choose">Pilih panangguung jawab</string>
+    <string name="tasks_item_choose">Pilih gawian</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बॅकअप तयार करात</string>
+    <string name="data_backup_content">बॅकअपांत तुमच्यो सगळ्यो नोंदी, फोटो आनी ऑडियो क्लिपी आसतात, पूण सेटिंग ना.</string>
+    <string name="data_operation_running">दुसरें काम अजून चालू आसा. तें सोंपसर रावात.</string>
+    <string name="data_restore">बॅकअपांतल्यान परत हाडात</string>
+    <string name="data_restore_choose">बॅकअप फायल वेंचात</string>
+    <string name="data_restore_wrong_password">पासवर्ड चुकीचो</string>
+    <string name="data_restore_not_backup">ही फायल इबाडल्या वा ह्या ॲपाचो बॅकअप न्हय.</string>
+    <string name="data_restore_newer">हो बॅकअप ॲपाच्या नव्या आवृत्तीन केला. पयलीं ॲप अपडेट करात.</string>
+    <string name="data_restore_merge">आशिल्ल्या डेटांत जोडात</string>
+    <string name="data_restore_merge_text">नोंद दोनूय कडेन आसल्यार निमाणी बदलिल्ली आवृत्ती दवरतात.</string>
+    <string name="data_restore_replace">आशिल्लो डेटा बदलात</string>
+    <string name="data_restore_replace_text">ॲपांत आतां आशिल्लो सगळो डेटा पयलीं पुसून उडयतात.</string>
+    <string name="data_restore_done">बॅकअप परत हाडलो.</string>
+    <string name="data_restore_links">फोनांतल्या संपर्काक आतां जोडूंक नाशिल्ले संपर्क: %1$d</string>
+    <string name="data_retention_keep">नोंदी सांबाळपाचो काळ</string>
+    <string name="data_retention_forever">सदांकाळ</string>
+    <string name="data_retention_custom">स्वताची दिसांची संख्या</string>
+    <string name="data_retention_interval">मुजत सोंपिल्ल्यो नोंदी पुसून उडय</string>
+    <string name="data_interval_daily">दिसाळें</string>
+    <string name="data_interval_weekly">सप्तकाळें</string>
+    <string name="data_interval_biweekly">दर 2 सप्तकांनी</string>
+    <string name="data_interval_monthly">म्हयन्याळें (30 दीस)</string>
+    <string name="data_retention_tasks">मुजत सोंपिल्लीं कामां पुसून उडय</string>
+    <string name="data_retention_count">आतां पुसून उडोवपाच्यो नोंदी: %1$s</string>
+    <string name="data_retention_count_tasks">आतां पुसून उडोवपाचीं कामां: %1$s</string>
+    <string name="data_retention_notice">जायत्या देशांनी कर आनी हिशेब कायद्यांक लागून वेवसायाच्यो नोंदी जायतीं वर्सां सांबाळच्यो पडटात. ते पाळपाची जापसालदारकी तुमची.</string>
+    <string name="data_reminder">बॅकअपाची याद</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">कांय काळ बॅकअप केल्लो ना. हें उपकरण शेणलें वा मोडलें जाल्यार तुमचो डेटाय शेणटलो.</string>
+    <string name="data_delete_all">सगळो डेटा पुसून उडय</string>
+    <string name="data_delete_all_text">ह्या ॲपाचो सगळो डेटा आनी सेटिंग ह्या उपकरणावेल्यान पुसून उडयतले. तुमी सांबाळिल्ल्यो वा धाडिल्ल्यो फायली उरतल्यो.</string>
+    <string name="data_storage_alert">साठवण चडशी भरल्या: %1$s मोकळी. ह्या वेगान ती बेगीन सोंपूं येता. सुवात मोकळी करात, वा बॅकअप करून पोरन्यो नोंदी पुसात वा “%2$s” उणें करात.</string>
+    <string name="data_storage_settings">साठवण सेटिंग</string>
+    <string name="data_settings_open">डेटा सेटिंग</string>
+    <string name="data_storage_close">बंद करात</string>
+    <string name="data_damaged">ह्या ॲपाचो डेटा इबाडला. कांयच पुसून उडयिल्लें ना.</string>
+</resources>

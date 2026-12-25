@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Nɔ ni atoɔ nii yɛ mli lɛ eyi. Jie nibii komɛi ni oka ekoŋŋ.</string>
+    <string name="errors_save_failed">Too lɛ nyɛɛɛ. Ka ekoŋŋ.</string>
+    <string name="errors_settings_unreadable">Anyɛɛɛ akane settings lɛ. Ka ekoŋŋ.</string>
+    <string name="errors_settings_reset">Settings lɛ fite ni aku sɛɛ ato lɛ ekoŋŋ. Kwɛmɔ mli.</string>
+</resources>

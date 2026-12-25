@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Malagasy</string>
+    <string name="languages_group_africa_european">Afrika – Fiteny eoropeanina</string>
+    <string name="languages_group_europe">Eoropa</string>
+    <string name="languages_group_africa_indigenous">Afrika – Fiteny teratany</string>
+    <string name="languages_group_central_asia">Azia Afovoany</string>
+    <string name="languages_group_east_asia">Azia Atsinanana</string>
+    <string name="languages_group_south_asia">India, Pakistana sy ireo firenena manodidina</string>
+    <string name="languages_group_latin_america">Amerika Latina</string>
+    <string name="languages_group_middle_east">Moyen-Orient</string>
+    <string name="languages_group_southeast_asia">Azia Atsimo-Atsinanana</string>
+    <string name="languages_country_section">Fitenin\'i %1$s</string>
+    <string name="languages_country_section_unknown">Fiteny atolotra</string>
+</resources>

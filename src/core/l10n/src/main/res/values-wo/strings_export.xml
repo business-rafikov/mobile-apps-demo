@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Melo</string>
+    <string name="export_file_summary">Tënk</string>
+    <string name="export_file_created">Sos nañu ko</string>
+    <string name="export_count">Bind yi: %1$d</string>
+    <string name="export_format_xlsx">Xëtu waññi (XLSX)</string>
+    <string name="export_format_csv">Tablo bu yomb (CSV)</string>
+    <string name="export_format_txt">Mbind mu ñuy jàng (TXT)</string>
+    <string name="export_include_photos">Boole ci nataal yi</string>
+    <string name="export_include_audio">Boole ci baat yi</string>
+    <string name="export_state_protected">Dees na aar fisiye yi ak baatu-jàll.</string>
+    <string name="export_state_unprotected">Deesul aar fisiye yi. Képp ku am fisiye bi mën na ko jàng, ba ci liggéeykati bataaxal walla imeel.</string>
+    <string name="export_password_label">Baatu-jàll</string>
+    <string name="export_password_show">Wone baatu-jàll</string>
+    <string name="export_password_hide">Nëbb baatu-jàll</string>
+    <string name="export_password_generate">Sos baatu-jàll</string>
+    <string name="export_password_too_short">Jëfandikool lu gëna néew %1$d araf.</string>
+    <string name="export_password_weak">Baatu-jàll bu néew doole</string>
+    <string name="export_password_medium">Baatu-jàll bu yem</string>
+    <string name="export_password_strong">Baatu-jàll bu am doole</string>
+    <string name="export_password_guidance">Yónnee baatu-jàll bi ci beneen yoon bu wuute ak bu fisiye bi. Ki koy jot dafa soxla porogaraam buy ubbi fisiye ZIP yi ñu tëj ak AES, lu mel ni 7-Zip, WinRAR walla Keka.</string>
+    <string name="export_notice_title">Balaa ngay génne</string>
+    <string name="export_notice_body">• Fisiye bi dafay génn ci kaaraange aplikasioŋ bii.\n• Yaa wara topptoo ku koy jot ak ni nga koy yónnee.\n• Xibaar yu ñeel nit yi ñu yónnee ci bataaxal walla imeel mën nañu nekk ci yoonu kaaraangeg xibaar yi.</string>
+    <string name="export_notice_hide">Bul ko wonewaat</string>
+    <string name="export_create">Sos fisiye</string>
+    <string name="export_phase_preparing">Mu ngi waajal…</string>
+    <string name="export_phase_records">Mu ngi bind bind yi…</string>
+    <string name="export_phase_attachments">Mu ngi yokk nataal yi ak baat yi…</string>
+    <string name="export_phase_finishing">Mu ngi jeexal…</string>
+    <string name="export_failed">Manuñu woon sos fisiye bi. Jéemaat.</string>
+    <string name="export_storage_full">Bérab bi doyul. Wàcceel lu gëna néew %1$s te jéemaat.</string>
+    <string name="export_ready">Fisiye bi pare na.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

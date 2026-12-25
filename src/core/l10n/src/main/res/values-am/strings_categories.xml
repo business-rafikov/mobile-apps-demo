@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">እስካሁን ምንም ምድብ የለም</string>
+    <string name="categories_empty_body">የሚያክሏቸው ምድቦች እዚህ ይታያሉ። እያንዳንዱ ምድብ ንዑስ ምድቦች ሊኖሩት ይችላሉ።</string>
+    <string name="categories_no_match">ከፍለጋዎ ጋር የሚዛመድ ምድብ የለም።</string>
+    <string name="categories_new_title">አዲስ ምድብ</string>
+    <string name="categories_name_label">ስም</string>
+    <string name="categories_parent_label">ወላጅ ምድብ</string>
+    <string name="categories_parent_none">የለም (ከፍተኛ ደረጃ)</string>
+    <string name="categories_parent_locked">ይህ ምድብ ንዑስ ምድቦች ስላሉት በከፍተኛ ደረጃ ይቆያል።</string>
+    <string name="categories_unsaved_body">በዚህ ምድብ ላይ ያደረጓቸው ለውጦች ገና አልተቀመጡም። አሁን ከወጡ ይጠፋሉ።</string>
+    <string name="categories_save_failed">ምድቡ ሊቀመጥ አልቻለም። እንደገና ይሞክሩ።</string>
+    <string name="categories_missing">ይህ ምድብ ከእንግዲህ የለም።</string>
+    <string name="categories_delete_title">ይህ ምድብ ይሰረዝ?</string>
+    <string name="categories_delete_body">ንዑስ ምድቦቹም ይሰረዛሉ። መዝገቦቹ ይቆያሉ፤ እነዚህን ምድቦች ብቻ ያጣሉ። ይህ ሊቀለበስ አይችልም።</string>
+    <string name="categories_delete_subcategories">ንዑስ ምድቦች፦ %1$d</string>
+    <string name="categories_delete_items">የተገናኙ መዝገቦች፦ %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ምንም ምድብ የለም</string>
+    <string name="categories_item_choose">ምድቦችን ምረጥ</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">वस्तू</string>
+    <string name="home_section_tasks">कामां</string>
+    <string name="home_section_contacts">संपर्क</string>
+    <string name="home_section_groups">गट</string>
+    <string name="home_section_categories">वर्ग</string>
+    <string name="home_section_locations">सुवाती</string>
+    <string name="home_section_settings">सेटिंग</string>
+    <string name="home_action_new_item">नवी वस्त</string>
+</resources>

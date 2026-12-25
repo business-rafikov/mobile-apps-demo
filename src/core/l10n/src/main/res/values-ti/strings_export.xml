@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ቅርጺ</string>
+    <string name="export_file_summary">ጽማቝ</string>
+    <string name="export_file_created">ዝተፈጥረሉ</string>
+    <string name="export_count">መዛግብ፦ %1$d</string>
+    <string name="export_format_xlsx">ናይ ሕሳብ ወረቐት (XLSX)</string>
+    <string name="export_format_csv">ቀሊል ሰንጠረዥ (CSV)</string>
+    <string name="export_format_txt">ዝንበብ ጽሑፍ (TXT)</string>
+    <string name="export_include_photos">ስእልታት ኣእትው</string>
+    <string name="export_include_audio">ናይ ድምጺ ቅንጣባት ኣእትው</string>
+    <string name="export_state_protected">ፋይላት ብመሕለፊ ቃል ክሕለዉ እዮም።</string>
+    <string name="export_state_unprotected">ፋይላት ኣይክሕለዉን እዮም። ነቲ ፋይል ዝረኸበ ዝኾነ ሰብ ከንብቦ ይኽእል፡ ናይ መልእኽቲ ወይ ኢመይል ኣገልግሎት እውን።</string>
+    <string name="export_password_label">መሕለፊ ቃል</string>
+    <string name="export_password_show">መሕለፊ ቃል ኣርኢ</string>
+    <string name="export_password_hide">መሕለፊ ቃል ሕባእ</string>
+    <string name="export_password_generate">መሕለፊ ቃል ፍጠር</string>
+    <string name="export_password_too_short">እንተወሓደ %1$d ፊደላት ተጠቐም።</string>
+    <string name="export_password_weak">ድኹም መሕለፊ ቃል</string>
+    <string name="export_password_medium">ማእከላይ መሕለፊ ቃል</string>
+    <string name="export_password_strong">ድልዱል መሕለፊ ቃል</string>
+    <string name="export_password_guidance">ነቲ መሕለፊ ቃል ካብቲ ፋይል ብዝተፈልየ መንገዲ ስደድዎ። ተቐባሊ ብAES ዝተመስጠሩ ZIP ፋይላት ዝኸፍት ፕሮግራም የድልዮ፡ ከም 7-Zip፡ WinRAR ወይ Keka።</string>
+    <string name="export_notice_title">ቅድሚ ናብ ደገ ምስዳድ</string>
+    <string name="export_notice_body">• እቲ ፋይል ካብ ሓለዋ እዚ መተግበሪ ይወጽእ።\n• መን ከም ዝቕበሎን ብኸመይ ከም እትሰድዎን ሓላፍነት ናትኩም እዩ።\n• ብመልእኽቲ መተግበሪ ወይ ኢመይል ዝስደድ ውልቃዊ ሓበሬታ ኣብ ትሕቲ ሕጊ ሓለዋ ሓበሬታ ክኸውን ይኽእል።</string>
+    <string name="export_notice_hide">ዳግማይ ኣይተርኢ</string>
+    <string name="export_create">ፋይል ፍጠር</string>
+    <string name="export_phase_preparing">ይዳሎ ኣሎ…</string>
+    <string name="export_phase_records">መዛግብ ይጽሓፉ ኣለዉ…</string>
+    <string name="export_phase_attachments">ስእልታትን ድምጽታትን ይውሰኹ ኣለዉ…</string>
+    <string name="export_phase_finishing">ይዛዘም ኣሎ…</string>
+    <string name="export_failed">እቲ ፋይል ክፍጠር ኣይከኣለን። እንደገና ፈትን።</string>
+    <string name="export_storage_full">እኹል ቦታ የለን። እንተወሓደ %1$s ኣናጽፍ፡ እንደገና ፈትን።</string>
+    <string name="export_ready">እቲ ፋይል ድሉው እዩ።</string>
+    <string name="export_ready_details">%1$s፡ %2$s</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ammallee ramaddiin hin jiru</string>
+    <string name="categories_empty_body">Ramaddiiwwan ati dabaltu as ni mul\'atu. Ramaddiin hundi ramaddiiwwan xixiqqoo qabaachuu danda\'a.</string>
+    <string name="categories_no_match">Ramaddiin barbaacha kee wajjin walsimu hin jiru.</string>
+    <string name="categories_new_title">Ramaddii haaraa</string>
+    <string name="categories_name_label">Maqaa</string>
+    <string name="categories_parent_label">Ramaddii maatii</string>
+    <string name="categories_parent_none">Homaa (sadarkaa olaanaa)</string>
+    <string name="categories_parent_locked">Ramaddiin kun ramaddiiwwan xixiqqoo qaba, kanaafuu sadarkaa olaanaa irratti hafa.</string>
+    <string name="categories_unsaved_body">Jijjiiramni ramaddii kana irratti gootu hin olkaa\'amne. Amma yoo baate, ni bada.</string>
+    <string name="categories_save_failed">Ramaddiin olkaa\'amuu hin dandeenye. Irra deebi\'aa yaalaa.</string>
+    <string name="categories_missing">Ramaddiin kun kana booda hin jiru.</string>
+    <string name="categories_delete_title">Ramaddii kana haqii?</string>
+    <string name="categories_delete_body">Ramaddiiwwan isaa xixiqqoon illee ni haqamu. Galmeewwan ni hafu; ramaddiiwwan kana qofa dhabu. Kun deebi\'uu hin danda\'u.</string>
+    <string name="categories_delete_subcategories">Ramaddiiwwan xixiqqoo: %1$d</string>
+    <string name="categories_delete_items">Galmeewwan walqabatan: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ramaddiin hin jiru</string>
+    <string name="categories_item_choose">Ramaddiiwwan fili</string>
+</resources>

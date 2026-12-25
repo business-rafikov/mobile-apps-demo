@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ڈیوائس کی اسٹوریج بھر گئی ہے۔ کچھ جگہ خالی کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="errors_save_failed">محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="errors_settings_unreadable">ترتیبات پڑھی نہیں جا سکتیں۔ دوبارہ کوشش کریں۔</string>
+    <string name="errors_settings_reset">ترتیبات خراب ہو گئی تھیں اور ری سیٹ کر دی گئی ہیں۔ انہیں چیک کریں۔</string>
+</resources>

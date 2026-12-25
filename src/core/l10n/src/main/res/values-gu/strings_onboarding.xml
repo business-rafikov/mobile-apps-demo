@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">તમારી ભાષા પસંદ કરો</string>
+    <string name="onboarding_continue">ચાલુ રાખો</string>
+    <string name="onboarding_adult_title">શું તમારી ઉંમર 18 વર્ષ કે તેથી વધુ છે?</string>
+    <string name="onboarding_adult_body">આ ઍપ માત્ર પુખ્ત વયના લોકો માટે છે. કૃપા કરીને ખાતરી કરો કે તમારી ઉંમર 18 વર્ષ કે તેથી વધુ છે.</string>
+    <string name="onboarding_adult_yes">હા, મારી ઉંમર 18+ છે</string>
+    <string name="onboarding_adult_no">ના</string>
+    <string name="onboarding_not_adult_title">માત્ર પુખ્ત વયના લોકો માટે</string>
+    <string name="onboarding_not_adult_body">આ ઍપ વાપરવા માટે તમારી ઉંમર 18 વર્ષ કે તેથી વધુ હોવી જોઈએ.</string>
+    <string name="onboarding_close_app">ઍપ બંધ કરો</string>
+    <string name="onboarding_terms_title">શરતો અને ગોપનીયતા</string>
+    <string name="onboarding_terms_body">કૃપા કરીને નીચેનો દરેક દસ્તાવેજ ખોલીને વાંચો. સ્વીકારો પર ટૅપ કરીને તમે ઉપયોગની શરતો સાથે સંમત થાઓ છો અને ખાતરી આપો છો કે તમે ગોપનીયતા નીતિ વાંચી છે.</string>
+    <string name="onboarding_terms_updated_title">અપડેટ કરેલી શરતો</string>
+    <string name="onboarding_terms_updated_body">અમારા કાનૂની દસ્તાવેજો બદલાયા છે. કૃપા કરીને નીચેનો દરેક દસ્તાવેજ ખોલીને વાંચો, પછી ઍપ વાપરવાનું ચાલુ રાખવા સ્વીકારો પર ટૅપ કરો.</string>
+    <string name="onboarding_terms_opened">ખોલ્યું</string>
+    <string name="onboarding_terms_not_opened">હજી ખોલ્યું નથી</string>
+    <string name="onboarding_terms_open_hint">સ્વીકારો ચાલુ કરવા માટે દરેક દસ્તાવેજ ખોલો.</string>
+    <string name="onboarding_terms_accept">સ્વીકારો</string>
+    <string name="onboarding_encryption_title">તમારો ડેટા અને એન્ક્રિપ્શન</string>
+    <string name="onboarding_encryption_body">ડિફૉલ્ટ રીતે તમારો ડેટા આ ડિવાઇસ પર એન્ક્રિપ્શન વિના રાખવામાં આવે છે. જો તમારે એન્ક્રિપ્શન જોઈએ, તો સંવેદનશીલ ડેટા દાખલ કરતા પહેલાં તે ચાલુ કરો: એકવાર એન્ક્રિપ્શન વિના રાખેલો ડેટા પછીથી ડિવાઇસના સ્ટોરેજમાંથી ભરોસાપાત્ર રીતે ભૂંસી શકાતો નથી.</string>
+    <string name="onboarding_encryption_turn_on">એન્ક્રિપ્શન ચાલુ કરો</string>
+    <string name="onboarding_encryption_not_now">હમણાં નહીં</string>
+    <string name="onboarding_region_title">દેશ અને ચલણ</string>
+    <string name="onboarding_region_body">સંખ્યાઓ, તારીખો અને ફોન નંબર કેવી રીતે દેખાય તે તમારો દેશ નક્કી કરે છે. ચલણ ઍપની બધી રકમ માટે વપરાય છે.</string>
+    <string name="onboarding_region_country_label">દેશ અથવા પ્રદેશ</string>
+    <string name="onboarding_region_currency_choose">ચલણ પસંદ કરો</string>
+</resources>

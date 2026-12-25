@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pona ndinga na nge</string>
+    <string name="onboarding_continue">Landa</string>
+    <string name="onboarding_adult_title">Nge ke na bamvula 18 to kuluta?</string>
+    <string name="onboarding_adult_body">Aplikasio yai kele kaka sambu na bambuta. Ndima nde nge ke na bamvula 18 to kuluta.</string>
+    <string name="onboarding_adult_yes">Ee, mono ke na bamvula 18</string>
+    <string name="onboarding_adult_no">Ve</string>
+    <string name="onboarding_not_adult_title">Kaka bambuta</string>
+    <string name="onboarding_not_adult_body">Nge fweti vanda na bamvula 18 to kuluta sambu na kusadila aplikasio yai.</string>
+    <string name="onboarding_close_app">Kanga aplikasio</string>
+    <string name="onboarding_terms_title">Mansiku mpi kinsweki</string>
+    <string name="onboarding_terms_body">Kangula mpi tanga konso mukanda yina kele na nsi. Kana nge fina Ndima, nge ke ndima Mansiku ya kusadila mpi nge ke ndima nde nge tangaka Politiki ya mambu ya kinsweki.</string>
+    <string name="onboarding_terms_updated_title">Mansiku ya mpa</string>
+    <string name="onboarding_terms_updated_body">Mikanda na beto ya mansiku me soba. Kangula mpi tanga konso mukanda yina kele na nsi, na nima fina Ndima sambu na kulanda kusadila aplikasio.</string>
+    <string name="onboarding_terms_opened">Me kanguka</string>
+    <string name="onboarding_terms_not_opened">Kangukaka ntete ve</string>
+    <string name="onboarding_terms_open_hint">Kangula konso mukanda sambu Ndima kusala.</string>
+    <string name="onboarding_terms_accept">Ndima</string>
+    <string name="onboarding_encryption_title">Bansangu na nge mpi kubumba na kinsweki</string>
+    <string name="onboarding_encryption_body">Na luyantiku, bansangu na nge ke bumbama kukonda kinsweki na aparey yai. Kana nge zola kinsweki, kangula yo ntete ya kukotisa bansangu ya mfunu: bansangu yina bumbamaka kukonda kinsweki mbala mosi lenda kombolama ve mbote na kisika ya kubumba ya aparey na nima.</string>
+    <string name="onboarding_encryption_turn_on">Kangula kinsweki</string>
+    <string name="onboarding_encryption_not_now">Ntangu yai ve</string>
+    <string name="onboarding_region_title">Insi mpi mbongo</string>
+    <string name="onboarding_region_body">Insi na nge kesonga mutindu ntalu, bilumbu mpi nimero ya telefone ta monika. Mbongo kesadila yo sambu na mbongo yonso na aplikasio.</string>
+    <string name="onboarding_region_country_label">Insi to kisika</string>
+    <string name="onboarding_region_currency_choose">Pona mbongo</string>
+</resources>

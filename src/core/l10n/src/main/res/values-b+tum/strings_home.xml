@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Vinthu</string>
+    <string name="home_section_tasks">Milimo</string>
+    <string name="home_section_contacts">Ŵanthu ŵakukolerana</string>
+    <string name="home_section_groups">Magulu</string>
+    <string name="home_section_categories">Mitundu</string>
+    <string name="home_section_locations">Malo</string>
+    <string name="home_section_settings">Masetingi</string>
+    <string name="home_action_new_item">Chinthu chiphya</string>
+</resources>

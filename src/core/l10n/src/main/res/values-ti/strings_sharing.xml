@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ኢመይል</string>
+    <string name="sharing_target_more">ተወሳኺ…</string>
+    <string name="sharing_target_save">ኣብ መሳርሒ ዓቅብ</string>
+    <string name="sharing_subject">%1$s – ሓበሬታ ናብ ደገ፡ %2$s</string>
+    <string name="sharing_body">ዝተተሓሓዘ ፋይል፦ %2$s፡ መዛግብ፦ %1$d</string>
+    <string name="sharing_large_file">እዚ ፋይል ዓቢ እዩ (%1$s)። ብዙሓት ኣገልግሎታት ኢመይል ልዕሊ 20 MB ኣይቅበሉን።</string>
+    <string name="sharing_app_missing">እዚ መተግበሪ ክኽፈት ኣይከኣለን። ካልእ ምረጽ።</string>
+    <string name="sharing_file_expired">እቲ ፋይል ድሕሪ ሕጂ የለን። እንደገና ፍጠሮ።</string>
+    <string name="sharing_saved">ፋይል ተዓቂቡ</string>
+    <string name="sharing_save_failed">እቲ ፋይል ክዕቀብ ኣይከኣለን። እንደገና ፈትን።</string>
+    <string name="sharing_history_title">ዝወጹን ዝተኻፈሉን ፋይላት</string>
+    <string name="sharing_history_empty">ገና ፋይል የለን</string>
+    <string name="sharing_history_note">እዚ ዝርዝር ፋይል ከም ዝበጽሐ ኣየርእይን።</string>
+    <string name="sharing_history_other_app">ካልእ መተግበሪ</string>
+    <string name="sharing_history_encrypted">ምስጢራዊ ዝተገብረ</string>
+</resources>

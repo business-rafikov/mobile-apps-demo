@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">እስካሁን ምንም መዝገብ የለም</string>
+    <string name="records_empty_body_add">የሚያክሏቸው መዝገቦች እዚህ ይታያሉ።</string>
+    <string name="records_load_failed">መዝገቦቹ ሊጫኑ አልቻሉም።</string>
+    <string name="records_list_field">%1$s፦ %2$s</string>
+    <string name="records_sort_label">ቅደም ተከተል፦ %1$s</string>
+    <string name="records_filter_value">%1$s፦ %2$s</string>
+    <string name="records_filter_any">ማንኛውም</string>
+    <string name="records_no_match">ከፍለጋዎ ወይም ከማጣሪያዎችዎ ጋር የሚዛመድ መዝገብ የለም።</string>
+    <string name="records_clear_search_and_filters">ፍለጋና ማጣሪያዎችን አጽዳ</string>
+    <string name="records_delete_title">ይህ መዝገብ ይሰረዝ?</string>
+    <string name="records_delete_body">ፎቶዎቹ፣ የድምፅ ቅንጥቦቹ፣ አገናኞቹ እና ያልተቀመጡ ለውጦቹም ይሰረዛሉ። ይህ ሊቀለበስ አይችልም።</string>
+    <string name="records_delete_photos">ፎቶዎች፦ %1$d</string>
+    <string name="records_delete_clips">የድምፅ ቅንጥቦች፦ %1$d</string>
+    <string name="records_delete_many_title">የተመረጡት መዝገቦች ይሰረዙ?</string>
+    <string name="records_delete_many_body">ፎቶዎቻቸው፣ የድምፅ ቅንጥቦቻቸው፣ አገናኞቻቸው እና ያልተቀመጡ ለውጦቻቸውም ይሰረዛሉ። ይህ ሊቀለበስ አይችልም።</string>
+    <string name="records_selected_count">የተመረጡ፦ %1$d</string>
+    <string name="records_select_all">ሁሉንም ምረጥ</string>
+    <string name="records_delete_failed">መሰረዝ አልተሳካም። እንደገና ይሞክሩ።</string>
+    <string name="records_missing">ይህ መዝገብ ከእንግዲህ የለም።</string>
+    <string name="records_item_none">ምንም መዝገብ የለም</string>
+    <string name="records_item_choose">መዝገቦችን ምረጥ</string>
+    <string name="records_filter_more">ተጨማሪ ማጣሪያዎች</string>
+    <string name="records_filter_form_body">በሚጠቀሙት በእያንዳንዱ ቡድን ውስጥ ቢያንስ ከአንድ ምርጫ ጋር የሚዛመዱ መዝገቦችን ያሳያል። ምድብ ንዑስ ምድቦቹን ያካትታል።</string>
+    <string name="records_filter_task_types">የተግባር ዓይነቶች</string>
+    <string name="records_filter_apply">መዝገቦችን አሳይ</string>
+</resources>

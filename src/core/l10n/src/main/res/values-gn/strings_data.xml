@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Ejapo backup</string>
+    <string name="data_backup_content">Backup oguereko opaite ne jehai, ta\'ãnga ha audio, ha katu ndoguerekói ñemboheko.</string>
+    <string name="data_operation_running">Ambue tembiapo oñemboguata gueteri. Eha\'arõ opa peve.</string>
+    <string name="data_restore">Backup-gui emoĩjey</string>
+    <string name="data_restore_choose">Eiporavo backup marandurenda</string>
+    <string name="data_restore_wrong_password">Ñe\'ẽñemi ndoikói</string>
+    <string name="data_restore_not_backup">Ko marandurenda oñembyai térã ndaha\'éi ko app backup.</string>
+    <string name="data_restore_newer">Ko backup ojejapo app versión pyahuvévape. Embopyahu raẽ app.</string>
+    <string name="data_restore_merge">Embojoapy marandu oĩva ndive</string>
+    <string name="data_restore_merge_text">Peteĩ jehai oĩramo mokõivépe, opyta versión oñemoambue pahaguéva.</string>
+    <string name="data_restore_replace">Emyengovia marandu oĩva</string>
+    <string name="data_restore_replace_text">Raẽ oñembogue opa marandu oĩva ko\'ágã app-pe.</string>
+    <string name="data_restore_done">Backup oñemoĩjey.</string>
+    <string name="data_restore_links">Ñemoañuikuéra noñembojoajuvéima pumbyry jehe\'a ndive: %1$d</string>
+    <string name="data_retention_keep">Eñongatu jehai</string>
+    <string name="data_retention_forever">Opa ára g̃uarã</string>
+    <string name="data_retention_custom">Mboy ára reipotáva</string>
+    <string name="data_retention_interval">Embogue jehai opámava iára</string>
+    <string name="data_interval_daily">Ára ha ára</string>
+    <string name="data_interval_weekly">Arapokõindy ha arapokõindy</string>
+    <string name="data_interval_biweekly">2 arapokõindy vove</string>
+    <string name="data_interval_monthly">Jasy ha jasy (30 ára)</string>
+    <string name="data_retention_tasks">Embogue tembiapo opámava iára</string>
+    <string name="data_retention_count">Jehai oñembogüétava ko\'ág̃a: %1$s</string>
+    <string name="data_retention_count_tasks">Tembiapo oñembogüétava ko\'ág̃a: %1$s</string>
+    <string name="data_retention_notice">Heta tetãme, léi impuesto ha contabilidad rehegua ojerure oñeñongatu hag̃ua ñemuha jehai heta ary aja. Nde rehe opyta rejapo hag̃ua upéva.</string>
+    <string name="data_reminder">Backup mandu\'arã</string>
+    <string name="data_reminder_off">Mboguepyre</string>
+    <string name="data_reminder_text">Aréma ndojejapói backup. Ko mba\'e\'oka okañy térã oñembyaírõ, nde dáto avei okañýta.</string>
+    <string name="data_delete_all">Embogue opaite dáto</string>
+    <string name="data_delete_all_text">Oñembogüéta ko mba\'e\'okágui opaite dáto ha ñemboheko ko app rehegua. Umi marandurenda reñongatu térã remondova\'ekue opytáta.</string>
+    <string name="data_storage_alert">Ñongatuha henyhẽmbotáma: %1$s nandi. Péicha ohóramo, pya\'e ikatu opa. Emopotĩ tenda, térã ejapo backup ha embogue jehai tuja térã emombyky “%2$s”.</string>
+    <string name="data_storage_settings">Ñongatuha ñemboheko</string>
+    <string name="data_settings_open">Dáto ñemboheko</string>
+    <string name="data_storage_close">Emboty</string>
+    <string name="data_damaged">Ko app dáto oñembyai. Ndaipóri mba\'eve oñemboguéva.</string>
+</resources>

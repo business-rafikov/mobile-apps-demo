@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ລາຍການ</string>
+    <string name="home_section_tasks">ໜ້າວຽກ</string>
+    <string name="home_section_contacts">ຜູ້ຕິດຕໍ່</string>
+    <string name="home_section_groups">ກຸ່ມ</string>
+    <string name="home_section_categories">ໝວດໝູ່</string>
+    <string name="home_section_locations">ສະຖານທີ່</string>
+    <string name="home_section_settings">ການຕັ້ງຄ່າ</string>
+    <string name="home_action_new_item">ລາຍການໃໝ່</string>
+</resources>

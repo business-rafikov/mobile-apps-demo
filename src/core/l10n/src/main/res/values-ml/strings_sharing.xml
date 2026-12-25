@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ഇമെയിൽ</string>
+    <string name="sharing_target_more">കൂടുതൽ…</string>
+    <string name="sharing_target_save">ഉപകരണത്തിൽ സേവ് ചെയ്യുക</string>
+    <string name="sharing_subject">%1$s – ഡാറ്റാ കയറ്റുമതി, %2$s</string>
+    <string name="sharing_body">ചേർത്ത ഫയൽ: %2$s, റെക്കോർഡുകൾ: %1$d</string>
+    <string name="sharing_large_file">ഈ ഫയൽ വലുതാണ് (%1$s). പല ഇമെയിൽ സേവനങ്ങളും 20 MB-യിൽ കൂടുതലുള്ള അറ്റാച്ച്മെന്റുകൾ സ്വീകരിക്കില്ല.</string>
+    <string name="sharing_app_missing">ഈ ആപ്പ് തുറക്കാനായില്ല. മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="sharing_file_expired">ഫയൽ ഇപ്പോൾ ലഭ്യമല്ല. വീണ്ടും സൃഷ്ടിക്കുക.</string>
+    <string name="sharing_saved">ഫയൽ സേവ് ചെയ്തു</string>
+    <string name="sharing_save_failed">ഫയൽ സേവ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="sharing_history_title">എക്സ്പോർട്ട് ചെയ്തതും പങ്കിട്ടതുമായ ഫയലുകൾ</string>
+    <string name="sharing_history_empty">ഇതുവരെ ഫയലുകളില്ല</string>
+    <string name="sharing_history_note">ഫയൽ എത്തിയോ എന്ന് ഈ പട്ടിക കാണിക്കുന്നില്ല.</string>
+    <string name="sharing_history_other_app">മറ്റൊരു ആപ്പ്</string>
+    <string name="sharing_history_encrypted">എൻക്രിപ്റ്റ് ചെയ്തത്</string>
+</resources>

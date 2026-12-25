@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Miverina</string>
+    <string name="common_busy">Miasa…</string>
+    <string name="common_busy_still_working">Mbola miasa. Mety haharitra kely izany.</string>
+    <string name="common_action_ok">Eny</string>
+    <string name="common_action_cancel">Foano</string>
+    <string name="common_search_label">Hikaroka</string>
+    <string name="common_search_nothing_found">Tsy nisy hita</string>
+    <string name="common_action_retry">Andramo indray</string>
+    <string name="common_action_home">Fandraisana</string>
+    <string name="common_action_filter">Sivana</string>
+    <string name="common_action_add_new">Hanampy vaovao</string>
+    <string name="common_action_delete">Fafao</string>
+    <string name="common_action_done">Vita</string>
+    <string name="common_action_export">Avoaka</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Eo am-panafoanana…</string>
+    <string name="common_progress_cancel_title">Ajanony izao?</string>
+    <string name="common_progress_cancel_body">Hariana izay efa vita hatreto.</string>
+    <string name="common_progress_cancel_confirm">Ajanony</string>
+    <string name="common_progress_cancel_keep">Tohizana</string>
+</resources>

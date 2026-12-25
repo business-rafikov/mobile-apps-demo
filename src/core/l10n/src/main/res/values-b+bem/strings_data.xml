@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Panga backup</string>
+    <string name="data_backup_content">Mu backup muli ifilembwa fyenu fyonse, ifikope na mashiwi, lelo temuli ifyakupanga.</string>
+    <string name="data_operation_running">Kuli umulimo umbi uulebomba. Loleleni mpaka upwe.</string>
+    <string name="data_restore">Bwesha ukufuma ku backup</string>
+    <string name="data_restore_choose">Saleni ifailo lya backup</string>
+    <string name="data_restore_wrong_password">Password taili bwino</string>
+    <string name="data_restore_not_backup">Ili ifailo nalyonaika nelyo te backup ya iyi app.</string>
+    <string name="data_restore_newer">Iyi backup yapangilwe na version ya app iipya. Balilapo ukufudumuna app.</string>
+    <string name="data_restore_merge">Lundeni ku data iilipo</string>
+    <string name="data_restore_merge_text">Nga icilembwa cili mu fyonse fibili, balasunga version iyacincilwe pa kulekelesha.</string>
+    <string name="data_restore_replace">Pyanikeni data iilipo</string>
+    <string name="data_restore_replace_text">Data yonse iili mu app nomba ilabalilapo ukufumishiwa.</string>
+    <string name="data_restore_done">Backup nayibwekeshiwa.</string>
+    <string name="data_restore_links">Abo mwishibana abashilundilwe ku muntu wa pa foni: %1$d</string>
+    <string name="data_retention_keep">Sungeni ifilembwa pa</string>
+    <string name="data_retention_forever">Umuyayaya</string>
+    <string name="data_retention_custom">Impendwa ya nshiku iyo mulefwaya</string>
+    <string name="data_retention_interval">Fumyapo ifilembwa ifyapwa inshita</string>
+    <string name="data_interval_daily">Cila bushiku</string>
+    <string name="data_interval_weekly">Cila mulungu</string>
+    <string name="data_interval_biweekly">Cila milungu 2</string>
+    <string name="data_interval_monthly">Cila mweshi (inshiku 30)</string>
+    <string name="data_retention_tasks">Fumyapo imilimo iyapwa inshita</string>
+    <string name="data_retention_count">Ifilembwa ifyakufumyapo nomba: %1$s</string>
+    <string name="data_retention_count_tasks">Imilimo iyakufumyapo nomba: %1$s</string>
+    <string name="data_retention_notice">Mu fyalo ifingi, amafunde ya musonko na accounting yafwaya ukusunga ifilembwa fya makwebo pa myaka iingi. Mwebo mwe mulingile ukuyakonka.</string>
+    <string name="data_reminder">Icakwibukishako backup</string>
+    <string name="data_reminder_off">Icashimwa</string>
+    <string name="data_reminder_text">Papita inshita ukwabula ukupanga backup. Nga ici cibombelo calufwa nelyo caonaika, na data yenu ikaluba.</string>
+    <string name="data_delete_all">Fumyapo data yonse</string>
+    <string name="data_delete_all_text">Data yonse ne fyakupanga fya iyi app fikafumishiwa pa cibombelo ici. Amafailo ayo mwasungile nelyo mwatumine yakashala.</string>
+    <string name="data_storage_alert">Incende ili mupepi no kwisula: pashele %1$s. Nga caba ifi, kuti yapwa nomba line. Fumyeniko fimo, nelyo pangeni backup no kufumyapo ifilembwa fya kale nelyo ipifyeni “%2$s”.</string>
+    <string name="data_storage_settings">Ifyakupanga fya ncende</string>
+    <string name="data_settings_open">Ifyakupanga fya data</string>
+    <string name="data_storage_close">Isaleni</string>
+    <string name="data_damaged">Data ya iyi app yalonaika. Tapali icafumishiwapo.</string>
+</resources>

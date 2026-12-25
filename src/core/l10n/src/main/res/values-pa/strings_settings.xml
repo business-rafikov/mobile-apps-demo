@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">ਆਮ</string>
+    <string name="settings_section_data">ਡਾਟਾ</string>
+    <string name="settings_language">ਐਪ ਦੀ ਭਾਸ਼ਾ</string>
+    <string name="settings_system_default">ਸਿਸਟਮ ਡਿਫਾਲਟ</string>
+    <string name="settings_region">ਖੇਤਰ ਦਾ ਫਾਰਮੈਟ</string>
+    <string name="settings_theme">ਥੀਮ</string>
+    <string name="settings_theme_light">ਹਲਕਾ</string>
+    <string name="settings_theme_dark">ਗੂੜ੍ਹਾ</string>
+    <string name="settings_currency_change">ਪਹਿਲਾਂ ਭਰੀਆਂ ਰਕਮਾਂ ਦੇ ਅੰਕ ਉਹੀ ਰਹਿੰਦੇ ਹਨ, ਸਿਰਫ਼ ਨਵੀਂ ਮੁਦਰਾ ਵਿੱਚ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ।</string>
+    <string name="settings_icon_style">ਆਈਕਨ ਦੀ ਸ਼ੈਲੀ</string>
+    <string name="settings_icon_multicolored">ਬਹੁਰੰਗੀ</string>
+    <string name="settings_icon_black_white">ਕਾਲਾ ਅਤੇ ਚਿੱਟਾ</string>
+    <string name="settings_export_format">ਡਿਫਾਲਟ ਫਾਰਮੈਟ</string>
+    <string name="settings_export_delimiter">CSV ਵੱਖ ਕਰਨ ਵਾਲਾ</string>
+    <string name="settings_delimiter_region">ਖੇਤਰ ਮੁਤਾਬਕ</string>
+    <string name="settings_delimiter_comma">ਕਾਮਾ (,)</string>
+    <string name="settings_delimiter_semicolon">ਸੈਮੀਕੋਲਨ (;)</string>
+    <string name="settings_delimiter_tab">ਟੈਬ</string>
+    <string name="settings_export_language">ਨਿਰਯਾਤ ਦੀ ਭਾਸ਼ਾ</string>
+    <string name="settings_same_as_app">ਐਪ ਵਰਗਾ</string>
+    <string name="settings_export_region">ਨਿਰਯਾਤ ਦਾ ਖੇਤਰ ਫਾਰਮੈਟ</string>
+    <string name="settings_export_machine">ਕੰਪਿਊਟਰਾਂ ਲਈ (ISO)</string>
+    <string name="settings_export_value_keys">ਮੁੱਲਾਂ ਦੇ ਕੋਡ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="settings_export_recipient">ਡਿਫਾਲਟ ਈਮੇਲ ਪ੍ਰਾਪਤਕਰਤਾ</string>
+    <string name="settings_export_subject">ਈਮੇਲ ਦਾ ਵਿਸ਼ਾ</string>
+    <string name="settings_export_notice">ਨਿਰਯਾਤ ਤੋਂ ਪਹਿਲਾਂ ਪਰਦੇਦਾਰੀ ਸੂਚਨਾ ਦਿਖਾਓ</string>
+    <string name="settings_search_accents">ਖੋਜ ਲਹਿਜ਼ਾ ਚਿੰਨ੍ਹਾਂ ਨੂੰ ਅਣਡਿੱਠ ਕਰਦੀ ਹੈ</string>
+</resources>

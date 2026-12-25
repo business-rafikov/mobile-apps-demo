@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">タイトル</string>
+    <string name="domain_fields_description_label">説明</string>
+    <string name="domain_fields_rate_label">割合</string>
+    <string name="domain_fields_enabled_label">有効</string>
+    <string name="domain_fields_phone_label">電話</string>
+    <string name="domain_fields_photos_label">写真</string>
+    <string name="domain_fields_voice_notes_label">ボイスメモ</string>
+    <string name="domain_fields_reference_qr_label">参照用 QR</string>
+    <string name="domain_fields_barcode_label">バーコード</string>
+</resources>

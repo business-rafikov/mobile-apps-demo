@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ବ୍ୟାକଅପ୍ ତିଆରି କରନ୍ତୁ</string>
+    <string name="data_backup_content">ବ୍ୟାକଅପ୍‌ରେ ଆପଣଙ୍କ ସମସ୍ତ ରେକର୍ଡ, ଫଟୋ ଓ ଅଡିଓ କ୍ଲିପ୍ ଥାଏ, କିନ୍ତୁ ସେଟିଂସ ନଥାଏ।</string>
+    <string name="data_operation_running">ଅନ୍ୟ ଏକ କାମ ଏବେ ବି ଚାଲୁଛି। ଶେଷ ହେବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରନ୍ତୁ।</string>
+    <string name="data_restore">ବ୍ୟାକଅପ୍‌ରୁ ପୁନରୁଦ୍ଧାର</string>
+    <string name="data_restore_choose">ବ୍ୟାକଅପ୍ ଫାଇଲ୍ ବାଛନ୍ତୁ</string>
+    <string name="data_restore_wrong_password">ପାସୱାର୍ଡ ଭୁଲ</string>
+    <string name="data_restore_not_backup">ଏହି ଫାଇଲ୍ ଖରାପ କିମ୍ବା ଏହି ଆପ୍‌ର ବ୍ୟାକଅପ୍ ନୁହେଁ।</string>
+    <string name="data_restore_newer">ଏହି ବ୍ୟାକଅପ୍ ଆପ୍‌ର ନୂଆ ସଂସ୍କରଣରେ ତିଆରି। ପ୍ରଥମେ ଆପ୍ ଅପଡେଟ୍ କରନ୍ତୁ।</string>
+    <string name="data_restore_merge">ଥିବା ଡାଟାରେ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="data_restore_merge_text">ରେକର୍ଡ ଉଭୟରେ ଥିଲେ ଶେଷରେ ବଦଳାଯାଇଥିବା ସଂସ୍କରଣ ରଖାଯାଏ।</string>
+    <string name="data_restore_replace">ଥିବା ଡାଟା ବଦଳାନ୍ତୁ</string>
+    <string name="data_restore_replace_text">ଆପ୍‌ରେ ଏବେ ଥିବା ସମସ୍ତ ଡାଟା ପ୍ରଥମେ ଡିଲିଟ୍ ହୁଏ।</string>
+    <string name="data_restore_done">ବ୍ୟାକଅପ୍ ପୁନରୁଦ୍ଧାର ହୋଇଛି।</string>
+    <string name="data_restore_links">ଫୋନ ଯୋଗାଯୋଗ ସହ ଆଉ ଯୋଡ଼ା ନଥିବା ଯୋଗାଯୋଗ: %1$d</string>
+    <string name="data_retention_keep">ରେକର୍ଡ ରଖିବା ଅବଧି</string>
+    <string name="data_retention_forever">ସବୁଦିନ</string>
+    <string name="data_retention_custom">ନିଜର ଦିନ ସଂଖ୍ୟା</string>
+    <string name="data_retention_interval">ମିଆଦ ସରିଥିବା ରେକର୍ଡ ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="data_interval_daily">ପ୍ରତିଦିନ</string>
+    <string name="data_interval_weekly">ପ୍ରତି ସପ୍ତାହ</string>
+    <string name="data_interval_biweekly">ପ୍ରତି 2 ସପ୍ତାହରେ</string>
+    <string name="data_interval_monthly">ପ୍ରତି ମାସ (30 ଦିନ)</string>
+    <string name="data_retention_tasks">ମିଆଦ ସରିଥିବା କାର୍ଯ୍ୟ ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="data_retention_count">ବର୍ତ୍ତମାନ ଡିଲିଟ୍ ହେବାକୁ ଥିବା ରେକର୍ଡ: %1$s</string>
+    <string name="data_retention_count_tasks">ବର୍ତ୍ତମାନ ଡିଲିଟ୍ ହେବାକୁ ଥିବା କାର୍ଯ୍ୟ: %1$s</string>
+    <string name="data_retention_notice">ଅନେକ ଦେଶରେ କର ଓ ହିସାବ ଆଇନ ଅନୁସାରେ ବ୍ୟବସାୟ ରେକର୍ଡ ଅନେକ ବର୍ଷ ରଖିବାକୁ ପଡ଼େ। ସେଗୁଡ଼ିକ ମାନିବା ଆପଣଙ୍କ ଦାୟିତ୍ୱ।</string>
+    <string name="data_reminder">ବ୍ୟାକଅପ୍ ସ୍ମାରକ</string>
+    <string name="data_reminder_off">ବନ୍ଦ</string>
+    <string name="data_reminder_text">କିଛି ସମୟ ହେଲା ବ୍ୟାକଅପ୍ ହୋଇନାହିଁ। ଏହି ଡିଭାଇସ୍ ହଜିଗଲେ ବା ଖରାପ ହେଲେ ଆପଣଙ୍କ ଡାଟା ମଧ୍ୟ ହଜିଯିବ।</string>
+    <string name="data_delete_all">ସମସ୍ତ ଡାଟା ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="data_delete_all_text">ଏହି ଆପ୍‌ର ସମସ୍ତ ଡାଟା ଓ ସେଟିଂସ ଏହି ଡିଭାଇସରୁ ଡିଲିଟ୍ ହେବ। ଆପଣ ସେଭ୍ କରିଥିବା ବା ପଠାଇଥିବା ଫାଇଲ୍ ରହିବ।</string>
+    <string name="data_storage_alert">ଷ୍ଟୋରେଜ୍ ପ୍ରାୟ ଭରିଯାଇଛି: %1$s ଖାଲି। ଏହି ଗତିରେ ଏହା ଶୀଘ୍ର ସରିପାରେ। ସ୍ଥାନ ଖାଲି କରନ୍ତୁ, କିମ୍ବା ବ୍ୟାକଅପ୍ କରି ପୁରୁଣା ରେକର୍ଡ ଡିଲିଟ୍ କରନ୍ତୁ କିମ୍ବା “%2$s” କମାନ୍ତୁ।</string>
+    <string name="data_storage_settings">ଷ୍ଟୋରେଜ୍ ସେଟିଂସ</string>
+    <string name="data_settings_open">ଡାଟା ସେଟିଂସ</string>
+    <string name="data_storage_close">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="data_damaged">ଏହି ଆପ୍‌ର ଡାଟା ଖରାପ ହୋଇଯାଇଛି। କିଛି ଡିଲିଟ୍ ହୋଇନାହିଁ।</string>
+</resources>

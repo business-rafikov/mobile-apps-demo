@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Nta hantu hahari</string>
+    <string name="locations_no_match">Nta hantu hahuye n\'akayunguruzo kawe.</string>
+    <string name="locations_new_title">Ahantu hashya</string>
+    <string name="locations_coordinates_label">Imibare y\'ahantu</string>
+    <string name="locations_coordinates_get">Fata imibare y\'ahantu</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ukuri</string>
+    <string name="locations_accuracy_meters">Ukuri (m)</string>
+    <string name="locations_measured">Igihe byapimiwe</string>
+    <string name="locations_coordinates_explanation">Porogaramu isoma aho iki gikoresho kiri mu gihe kitarenze amasegonda 30 ikabika igisubizo cyizewe kurusha ibindi.</string>
+    <string name="locations_precise">Nyakuri</string>
+    <string name="locations_approximate">Bigereranyije</string>
+    <string name="locations_failed">Aho kiri ntihashoboye kumenyekana.</string>
+    <string name="locations_off">Serivisi y\'ahantu irazimije kuri iki gikoresho.</string>
+    <string name="locations_permission_off">Porogaramu ntishobora gukoresha aho iki gikoresho kiri. Ushobora kubyemera mu igenamiterere.</string>
+    <string name="locations_item_choose">Hitamo ahantu</string>
+</resources>

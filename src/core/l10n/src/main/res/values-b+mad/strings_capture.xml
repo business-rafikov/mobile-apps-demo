@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Maca QR</string>
+    <string name="capture_qr_tips_body">QR ebaca e parangkat reya dhari gambar sampeyan. Sopaja asella bagus:\n• Foto settong QR beih. Mon gambar mapanggi bannya QR se bidha, ta\' badha se ebaca.\n• Lebbhagi sadaja QR ka dhalem gambar, tamaso\' pengghir se terrang e sakobhengnga.\n• Pastiyagi QR tajem, cokop terrang, ta\' talalo kene\' ban efoto dhari adha\'.\n• Hindari pantolan cahaya, lempedhan ban permukaan se bengko\'.\nBadha QR se ta\' bisa ebaca: se rosak otaba bannya\' hiyasanna (logo raja, kontras mababa), jenis kene\' akadi Micro QR ban QR pasaghi lanjhang, QR se ebagi ka bannya\' code se asambung, ban jenis barcode laenna.</string>
+    <string name="capture_barcode_tips_title">Maca barcode</string>
+    <string name="capture_barcode_tips_body">Barcode ebaca e parangkat reya dhari gambar sampeyan. Sopaja asella bagus:\n• Foto settong barcode beih. Mon gambar mapanggi bannya\' barcode se bidha, ta\' badha se ebaca.\n• Lebbhagi sadaja barcode ka dhalem gambar, tamaso\' pengghir se terrang e duwa\' pocona.\n• Gheggem kamera lurus ban cokop semma\' sopaja garis-garisna mapenno sabagian raja lebbarra gambar, ban pastiyagi garis-garis jareya tajem.\n• Hindari pantolan cahaya ban permukaan se bengko\'.\nBadha barcode se ta\' bisa ebaca: se rosak, tapotong otaba kene\' ongghu, barcode se atompo\', ban code 2D akadi QR.</string>
+    <string name="capture_action_save">Simpen</string>
+    <string name="capture_saved">Catetan la esimpen</string>
+    <string name="capture_save_failed">Catetan ta\' bisa esimpen. Cobana pole.</string>
+    <string name="capture_unsaved_title">Buwang essean?</string>
+    <string name="capture_unsaved_body">Catetan reya gi\' ta\' esimpen. Mon sampeyan kaloar samangken, essean sampeyan elang.</string>
+    <string name="capture_unsaved_discard">Buwang</string>
+    <string name="capture_unsaved_keep">Terrosaghi ngedit</string>
+    <string name="capture_draft_resume_text">Sampeyan andhi\' catetan se gi\' ta\' esimpen dhari %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Sampeyan andhi\' parobaan se gi\' ta\' esimpen dhari %1$s.</string>
+    <string name="capture_draft_resume">Terrosaghi</string>
+    <string name="capture_draft_discard">Buwang beih</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d dhari %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahi paleng sakone\' %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Ngala\' foto</string>
+    <string name="capture_photo_choose">Pele foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Lebbi dhimen</string>
+    <string name="capture_attachment_later">Lebbi budi</string>
+    <string name="capture_attachment_remove">Ilangngagi</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d dhari %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahi paleng sakone\' %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Sampe\' %1$s per klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Puter</string>
+    <string name="capture_audio_stop_playback">Mandhegghaghi</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Pele file audio</string>
+    <string name="capture_audio_recording">Arekam %1$s</string>
+    <string name="capture_audio_stop_recording">Mandhegghaghi</string>
+    <string name="capture_media_processing">Gi\' eproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Kaangguy arekam klip audio, aplikasi reya parlo akses ka mikrofon. Aplikasi reya arekam pas sampeyan arekam klip beih, ban nyimpen klip e parangkat reya.</string>
+    <string name="capture_microphone_continue">Terrosaghi</string>
+    <string name="capture_microphone_off">Akses mikrofon epatee kaangguy aplikasi reya, dhaddhi ta\' bisa arekam. Sampeyan bisa ngodhi\'aghi e pangaturan aplikasi, otaba namba file audio beih.</string>
+    <string name="capture_microphone_settings">Bukka\' pangaturan</string>
+    <string name="capture_scan_take_picture">Ngala\' gambar</string>
+    <string name="capture_scan_choose_picture">Pele gambar</string>
+    <string name="capture_scan_not_found">Ta\' badha code se etemmo e gambar. Tengngoe tips ban cobana pole.</string>
+    <string name="capture_scan_several">Gambar mapanggi bannya\' code. Foto settong code beih.</string>
+    <string name="capture_scan_unreadable">Gambar reya ta\' bisa ebaca.</string>
+    <string name="capture_photo_limit">Catetan reya la andhi\' foto paleng bannya\' se eparenge.</string>
+    <string name="capture_photo_unreadable">Foto reya ta\' bisa eangguy.</string>
+    <string name="capture_audio_limit">Catetan reya la andhi\' klip audio paleng bannya\' se eparenge.</string>
+    <string name="capture_audio_too_long">Klip audio reya talalo lanjhang.</string>
+    <string name="capture_audio_unreadable">File audio reya ta\' bisa eangguy.</string>
+    <string name="capture_audio_recording_failed">Rekaman ta\' bisa emolae. Cobana pole.</string>
+    <string name="capture_audio_playback_failed">Klip audio reya ta\' bisa eputer.</string>
+</resources>

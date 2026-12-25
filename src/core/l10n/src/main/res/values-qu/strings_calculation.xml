@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Ch\'usaqwan rakiy</string>
+    <string name="calculation_error_overflow">Yupayqa ancha hatun</string>
+    <string name="calculation_error_invalid_input">Qillqasqa manam allinchu</string>
+    <string name="calculation_verify_results">Manaraq oficialpi llamk\'achkaspa qhaway.</string>
+</resources>

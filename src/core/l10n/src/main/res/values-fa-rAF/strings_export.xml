@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">قالب</string>
+    <string name="export_file_summary">خلاصه</string>
+    <string name="export_file_created">تاریخ ایجاد</string>
+    <string name="export_count">سوابق: %1$d</string>
+    <string name="export_format_xlsx">صفحهٔ گسترده (XLSX)</string>
+    <string name="export_format_csv">جدول ساده (CSV)</string>
+    <string name="export_format_txt">متن خوانا (TXT)</string>
+    <string name="export_include_photos">افزودن عکس‌ها</string>
+    <string name="export_include_audio">افزودن فایل‌های صوتی</string>
+    <string name="export_state_protected">فایل‌ها با رمز عبور محافظت می‌شوند.</string>
+    <string name="export_state_unprotected">فایل‌ها محافظت نمی‌شوند. هر کسی که فایل را به دست آورد می‌تواند آن را بخواند، از جمله خدمات پیام‌رسانی یا ایمیل.</string>
+    <string name="export_password_label">رمز عبور</string>
+    <string name="export_password_show">نمایش رمز عبور</string>
+    <string name="export_password_hide">پنهان کردن رمز عبور</string>
+    <string name="export_password_generate">ساختن رمز عبور</string>
+    <string name="export_password_too_short">دست‌کم %1$d نویسه به کار ببرید.</string>
+    <string name="export_password_weak">رمز عبور ضعیف</string>
+    <string name="export_password_medium">رمز عبور متوسط</string>
+    <string name="export_password_strong">رمز عبور قوی</string>
+    <string name="export_password_guidance">رمز عبور را از راهی جدا از فایل بفرستید. گیرنده به برنامه‌ای نیاز دارد که فایل‌های ZIP رمزشده با AES را باز کند، مانند 7-Zip، WinRAR یا Keka.</string>
+    <string name="export_notice_title">پیش از صادر کردن</string>
+    <string name="export_notice_body">• فایل از حفاظت این برنامه بیرون می‌شود.\n• مسئولیت این که چه کسی آن را می‌گیرد و چگونه آن را می‌فرستید با شماست.\n• اطلاعات شخصی که با پیام‌رسان یا ایمیل فرستاده می‌شود ممکن است تابع قانون حفاظت از داده‌ها باشد.</string>
+    <string name="export_notice_hide">دوباره نشان نده</string>
+    <string name="export_create">ساختن فایل</string>
+    <string name="export_phase_preparing">در حال آماده‌سازی…</string>
+    <string name="export_phase_records">در حال نوشتن سوابق…</string>
+    <string name="export_phase_attachments">در حال افزودن عکس‌ها و فایل‌های صوتی…</string>
+    <string name="export_phase_finishing">در حال تکمیل…</string>
+    <string name="export_failed">فایل ساخته نشد. دوباره کوشش کنید.</string>
+    <string name="export_storage_full">جای خالی کافی نیست. دست‌کم %1$s خالی کنید و دوباره کوشش کنید.</string>
+    <string name="export_ready">فایل آماده است.</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

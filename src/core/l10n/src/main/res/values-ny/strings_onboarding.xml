@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Sankhani chilankhulo chanu</string>
+    <string name="onboarding_continue">Pitirizani</string>
+    <string name="onboarding_adult_title">Muli ndi zaka 18 kapena kuposa?</string>
+    <string name="onboarding_adult_body">Pulogalamuyi ndi ya akuluakulu okha. Chonde tsimikizirani kuti muli ndi zaka 18 kapena kuposa.</string>
+    <string name="onboarding_adult_yes">Inde, ndili ndi zaka 18+</string>
+    <string name="onboarding_adult_no">Ayi</string>
+    <string name="onboarding_not_adult_title">Akuluakulu okha</string>
+    <string name="onboarding_not_adult_body">Muyenera kukhala ndi zaka 18 kapena kuposa kuti mugwiritse ntchito pulogalamuyi.</string>
+    <string name="onboarding_close_app">Tsekani pulogalamu</string>
+    <string name="onboarding_terms_title">Malamulo ndi chinsinsi</string>
+    <string name="onboarding_terms_body">Chonde tsegulani ndipo werengani chikalata chilichonse pansipa. Mukadina Vomerezani, mukuvomereza Malamulo Ogwiritsira Ntchito ndipo mukutsimikizira kuti mwawerenga Mfundo Zachinsinsi.</string>
+    <string name="onboarding_terms_updated_title">Malamulo osinthidwa</string>
+    <string name="onboarding_terms_updated_body">Zikalata zathu zamalamulo zasintha. Chonde tsegulani ndipo werengani chikalata chilichonse pansipa, kenako dinani Vomerezani kuti mupitirize kugwiritsa ntchito pulogalamu.</string>
+    <string name="onboarding_terms_opened">Chatsegulidwa</string>
+    <string name="onboarding_terms_not_opened">Sichinatsegulidwe</string>
+    <string name="onboarding_terms_open_hint">Tsegulani chikalata chilichonse kuti Vomerezani igwire ntchito.</string>
+    <string name="onboarding_terms_accept">Vomerezani</string>
+    <string name="onboarding_encryption_title">Deta yanu ndi kubisa</string>
+    <string name="onboarding_encryption_body">Mwachisawawa, deta yanu imasungidwa yosabisidwa pa chipangizochi. Ngati mukufuna kubisa, yatsani musanalowetse deta yofunika: deta imene inasungidwapo yosabisidwa singathe kufufutidwa mokhulupirika m\'malo osungira a chipangizo pambuyo pake.</string>
+    <string name="onboarding_encryption_turn_on">Yatsani kubisa</string>
+    <string name="onboarding_encryption_not_now">Osati pano</string>
+    <string name="onboarding_region_title">Dziko ndi ndalama</string>
+    <string name="onboarding_region_body">Dziko lanu limasonyeza mmene manambala, masiku ndi manambala a foni amaonekera. Ndalamazi zimagwiritsidwa ntchito pa mitengo yonse mu pulogalamuyi.</string>
+    <string name="onboarding_region_country_label">Dziko kapena dera</string>
+    <string name="onboarding_region_currency_choose">Sankhani ndalama</string>
+</resources>

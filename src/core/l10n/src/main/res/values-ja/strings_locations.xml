@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">場所はまだありません</string>
+    <string name="locations_no_match">フィルターに一致する場所はありません。</string>
+    <string name="locations_new_title">新しい場所</string>
+    <string name="locations_coordinates_label">座標</string>
+    <string name="locations_coordinates_get">座標を取得</string>
+    <string name="locations_latitude">緯度</string>
+    <string name="locations_longitude">経度</string>
+    <string name="locations_accuracy">精度</string>
+    <string name="locations_accuracy_meters">精度 (m)</string>
+    <string name="locations_measured">測定日時</string>
+    <string name="locations_coordinates_explanation">アプリはこの端末の位置を最大30秒間読み取り、最も正確な結果を保存します。</string>
+    <string name="locations_precise">正確</string>
+    <string name="locations_approximate">おおよそ</string>
+    <string name="locations_failed">位置を特定できませんでした。</string>
+    <string name="locations_off">この端末の位置情報はオフになっています。</string>
+    <string name="locations_permission_off">アプリはこの端末の位置情報を使用できません。設定で許可できます。</string>
+    <string name="locations_item_choose">場所を選択</string>
+</resources>

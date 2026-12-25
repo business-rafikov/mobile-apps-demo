@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Correo</string>
+    <string name="sharing_target_more">Aswan…</string>
+    <string name="sharing_target_save">Aparatopi waqaychay</string>
+    <string name="sharing_subject">%1$s – datos hurquy, %2$s</string>
+    <string name="sharing_body">K\'askachisqa archivo: %2$s, qillqakuna: %1$d</string>
+    <string name="sharing_large_file">Kay archivoqa hatunmi (%1$s). Achka correo serviciokuna 20 MB aswan hatunta mana chaskinchu.</string>
+    <string name="sharing_app_missing">Kay aplicacionqa mana kichakurqanchu. Hukta akllay.</string>
+    <string name="sharing_file_expired">Archivoqa manaña kanchu. Watiqmanta ruray.</string>
+    <string name="sharing_saved">Archivo waqaychasqa</string>
+    <string name="sharing_save_failed">Archivoqa mana waqaychakuyta atirqanchu. Watiqmanta ruway.</string>
+    <string name="sharing_history_title">Apachisqa, rakisqa archivokuna</string>
+    <string name="sharing_history_empty">Manaraq archivo kanchu</string>
+    <string name="sharing_history_note">Kay listaqa manam rikuchinchu archivo chayasqantachu.</string>
+    <string name="sharing_history_other_app">Huk aplicación</string>
+    <string name="sharing_history_encrypted">Cifrasqa</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">A hu athu vha na tshaka</string>
+    <string name="categories_empty_body">Tshaka dze na dzi engedza dzi ḓo bvelela fhano. Tshaka iṅwe na iṅwe i nga vha na tshakana.</string>
+    <string name="categories_no_match">A hu na tshaka i tshimbilelanaho na zwine na zwi ṱoḓa.</string>
+    <string name="categories_new_title">Tshaka ntswa</string>
+    <string name="categories_name_label">Dzina</string>
+    <string name="categories_parent_label">Tshaka khulwane</string>
+    <string name="categories_parent_none">A hu na (nṱha)</string>
+    <string name="categories_parent_locked">Tshaka iyi i na tshakana, ngauralo i dzula nṱha.</string>
+    <string name="categories_unsaved_body">Tshanduko dzaṋu kha tshaka iyi a dzi athu vhulungwa. Arali na bva zwino, dzi ḓo xela.</string>
+    <string name="categories_save_failed">Tshaka a yo ngo vhulungwa. Lingedzani hafhu.</string>
+    <string name="categories_missing">Tshaka iyi a i tsha vha hone.</string>
+    <string name="categories_delete_title">U phumula tshaka iyi?</string>
+    <string name="categories_delete_body">Tshakana dzayo na dzone dzi ḓo phumulwa. Rekhodo dzi ḓo sala; dzi ḓo xelelwa nga tshaka idzi fhedzi. Izwi a zwi vhuyiswi.</string>
+    <string name="categories_delete_subcategories">Tshakana: %1$d</string>
+    <string name="categories_delete_items">Rekhodo dzo ṱumanaho: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">A hu na tshaka</string>
+    <string name="categories_item_choose">Nangani tshaka</string>
+</resources>

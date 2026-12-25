@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR の読み取り</string>
+    <string name="capture_qr_tips_body">QR は写真からこの端末上で読み取られます。うまく読み取るには：\n• QR を 1 つだけ撮影してください。写真に異なる QR が複数あると、どれも読み取られません。\n• 周囲の明るい余白も含めて、QR 全体を写真に収めてください。\n• QR が鮮明で、明るく、小さすぎず、正面から撮影されていることを確認してください。\n• 反射、折れ目、曲面は避けてください。\n読み取れない QR もあります：破損したものや装飾の多いもの（大きなロゴ、低コントラスト）、Micro QR や長方形 QR などの小型の種類、複数の連結コードに分割された QR、その他の種類のバーコード。</string>
+    <string name="capture_barcode_tips_title">バーコードの読み取り</string>
+    <string name="capture_barcode_tips_body">バーコードは写真からこの端末上で読み取られます。うまく読み取るには：\n• バーコードを 1 つだけ撮影してください。写真に異なるバーコードが複数あると、どれも読み取られません。\n• 両端の明るい余白も含めて、バーコード全体を写真に収めてください。\n• カメラをまっすぐに構え、バーが写真の幅の大部分を占めるくらい近づけて、鮮明であることを確認してください。\n• 反射と曲面は避けてください。\n読み取れないバーコードもあります：破損したもの、切れているもの、小さすぎるもの、積み重ね型バーコード、QR などの 2 次元コード。</string>
+    <string name="capture_action_save">保存</string>
+    <string name="capture_saved">記録を保存しました</string>
+    <string name="capture_save_failed">記録を保存できませんでした。もう一度お試しください。</string>
+    <string name="capture_unsaved_title">入力内容を破棄しますか？</string>
+    <string name="capture_unsaved_body">この記録はまだ保存されていません。今移動すると、入力内容は失われます。</string>
+    <string name="capture_unsaved_discard">破棄</string>
+    <string name="capture_unsaved_keep">編集を続ける</string>
+    <string name="capture_draft_resume_text">%1$s の未保存の記録があります。</string>
+    <string name="capture_draft_resume_changes_text">%1$s の未保存の変更があります。</string>
+    <string name="capture_draft_resume">続ける</string>
+    <string name="capture_draft_discard">削除</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">写真 %1$d / %2$d 枚</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">写真を %d 枚以上追加してください。</item>
+    </plurals>
+    <string name="capture_photo_take">写真を撮る</string>
+    <string name="capture_photo_choose">写真を選択</string>
+    <string name="capture_photo_description">写真 %1$d</string>
+    <string name="capture_attachment_earlier">前へ</string>
+    <string name="capture_attachment_later">後へ</string>
+    <string name="capture_attachment_remove">削除</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">音声クリップ %1$d / %2$d 件</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">音声クリップを %d 件以上追加してください。</item>
+    </plurals>
+    <string name="capture_audio_max_duration">1 クリップ最大 %1$s</string>
+    <string name="capture_audio_clip">クリップ %1$d、%2$s</string>
+    <string name="capture_audio_play">再生</string>
+    <string name="capture_audio_stop_playback">停止</string>
+    <string name="capture_audio_record">録音</string>
+    <string name="capture_audio_choose">音声ファイルを選択</string>
+    <string name="capture_audio_recording">録音中 %1$s</string>
+    <string name="capture_audio_stop_recording">停止</string>
+    <string name="capture_media_processing">処理中…</string>
+    <string name="capture_microphone_title">マイク</string>
+    <string name="capture_microphone_explanation">音声クリップを録音するには、マイクへのアクセスが必要です。このアプリはクリップの録音中にのみ録音し、クリップはこの端末に保存します。</string>
+    <string name="capture_microphone_continue">続ける</string>
+    <string name="capture_microphone_off">このアプリのマイクへのアクセスがオフになっているため、録音できません。アプリの設定でオンにするか、代わりに音声ファイルを追加してください。</string>
+    <string name="capture_microphone_settings">設定を開く</string>
+    <string name="capture_scan_take_picture">写真を撮る</string>
+    <string name="capture_scan_choose_picture">写真を選択</string>
+    <string name="capture_scan_not_found">写真にコードが見つかりませんでした。ヒントを確認して、もう一度お試しください。</string>
+    <string name="capture_scan_several">写真に複数のコードがあります。コードを 1 つだけ撮影してください。</string>
+    <string name="capture_scan_unreadable">この写真は読み取れません。</string>
+    <string name="capture_photo_limit">この記録の写真はすでに上限に達しています。</string>
+    <string name="capture_photo_unreadable">この写真は使用できません。</string>
+    <string name="capture_audio_limit">この記録の音声クリップはすでに上限に達しています。</string>
+    <string name="capture_audio_too_long">この音声クリップは長すぎます。</string>
+    <string name="capture_audio_unreadable">この音声ファイルは使用できません。</string>
+    <string name="capture_audio_recording_failed">録音を開始できませんでした。もう一度お試しください。</string>
+    <string name="capture_audio_playback_failed">この音声クリップは再生できません。</string>
+</resources>

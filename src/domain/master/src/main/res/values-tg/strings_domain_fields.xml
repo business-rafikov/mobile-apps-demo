@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Сарлавҳа</string>
+    <string name="domain_fields_description_label">Тавсиф</string>
+    <string name="domain_fields_rate_label">Фоиз</string>
+    <string name="domain_fields_enabled_label">Фаъол</string>
+    <string name="domain_fields_phone_label">Телефон</string>
+    <string name="domain_fields_photos_label">Аксҳо</string>
+    <string name="domain_fields_voice_notes_label">Қайдҳои овозӣ</string>
+    <string name="domain_fields_reference_qr_label">QR-и истинодӣ</string>
+    <string name="domain_fields_barcode_label">Штрих-код</string>
+</resources>

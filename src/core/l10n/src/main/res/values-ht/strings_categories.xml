@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Poko gen kategori</string>
+    <string name="categories_empty_body">Kategori ou ajoute yo ap parèt isit la. Chak kategori ka gen sou-kategori.</string>
+    <string name="categories_no_match">Okenn kategori pa koresponn ak rechèch ou.</string>
+    <string name="categories_new_title">Nouvo kategori</string>
+    <string name="categories_name_label">Non</string>
+    <string name="categories_parent_label">Kategori paran</string>
+    <string name="categories_parent_none">Okenn (nivo anlè)</string>
+    <string name="categories_parent_locked">Kategori sa a gen sou-kategori, kidonk li rete nan nivo anlè.</string>
+    <string name="categories_unsaved_body">Chanjman ou fè nan kategori sa a poko sove. Si ou ale kounye a, yo ap pèdi.</string>
+    <string name="categories_save_failed">Nou pa t ka sove kategori a. Eseye ankò.</string>
+    <string name="categories_missing">Kategori sa a pa egziste ankò.</string>
+    <string name="categories_delete_title">Efase kategori sa a?</string>
+    <string name="categories_delete_body">Sou-kategori li yo ap efase tou. Anrejistreman yo rete; yo jis pèdi kategori sa yo. Ou pa ka defèt sa.</string>
+    <string name="categories_delete_subcategories">Sou-kategori: %1$d</string>
+    <string name="categories_delete_items">Anrejistreman ki konekte: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Okenn kategori</string>
+    <string name="categories_item_choose">Chwazi kategori</string>
+</resources>

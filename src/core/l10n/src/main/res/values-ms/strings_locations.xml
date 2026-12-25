@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Belum ada lokasi</string>
+    <string name="locations_no_match">Tiada lokasi yang sepadan dengan penapis anda.</string>
+    <string name="locations_new_title">Lokasi baharu</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Dapatkan koordinat</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Ketepatan</string>
+    <string name="locations_accuracy_meters">Ketepatan (m)</string>
+    <string name="locations_measured">Masa diukur</string>
+    <string name="locations_coordinates_explanation">Aplikasi membaca kedudukan peranti ini sehingga 30 saat dan menyimpan hasil yang paling tepat.</string>
+    <string name="locations_precise">Tepat</string>
+    <string name="locations_approximate">Anggaran</string>
+    <string name="locations_failed">Kedudukan tidak dapat ditentukan.</string>
+    <string name="locations_off">Lokasi dimatikan pada peranti ini.</string>
+    <string name="locations_permission_off">Aplikasi tidak boleh menggunakan lokasi peranti ini. Anda boleh membenarkannya dalam tetapan.</string>
+    <string name="locations_item_choose">Pilih lokasi</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Kabuuan</string>
+    <string name="export_file_created">Ginawa</string>
+    <string name="export_count">Deng rekord: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Simpling tabla (CSV)</string>
+    <string name="export_format_txt">Mabasang teksto (TXT)</string>
+    <string name="export_include_photos">Iyabe deng litratu</string>
+    <string name="export_include_audio">Iyabe deng audio clip</string>
+    <string name="export_state_protected">Protektan na ning password deng file.</string>
+    <string name="export_state_unprotected">E la protektan deng file. Ninu mang makakua king file mabasa na ini, pati ing serbisyu ning mensahi o email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Pakit ing password</string>
+    <string name="export_password_hide">Isalikut ing password</string>
+    <string name="export_password_generate">Gawang password</string>
+    <string name="export_password_too_short">Gumamit kang e bababa king %1$d a karakter.</string>
+    <string name="export_password_weak">Maynang password</string>
+    <string name="export_password_medium">Katamtaman a password</string>
+    <string name="export_password_strong">Masikan a password</string>
+    <string name="export_password_guidance">Iparala me ing password king aliwang paralan kesa king file. Kailangan ning tatanggap ing programang magbuklat king ZIP file a maka-encrypt king AES, kalupa ning 7-Zip, WinRAR o Keka.</string>
+    <string name="export_notice_title">Bayu mag-export</string>
+    <string name="export_notice_body">• Lual ya ing file king proteksyun na ning app a ini.\n• Ika ing maki pakibat nung ninu ing tatanggap at makananu meng iparala.\n• Ing personal a data a meparala king messenger o email malyaring sakup ning batas king proteksyun ning data.</string>
+    <string name="export_notice_hide">E na pakit pasibayu</string>
+    <string name="export_create">Gawan ing file</string>
+    <string name="export_phase_preparing">Maghahanda…</string>
+    <string name="export_phase_records">Susulat la deng rekord…</string>
+    <string name="export_phase_attachments">Darakdag la deng litratu at audio clip…</string>
+    <string name="export_phase_finishing">Tatapusan…</string>
+    <string name="export_failed">E megawa ing file. Subukan meng pasibayu.</string>
+    <string name="export_storage_full">Kulang ing lugal. Magluwag kang e bababa king %1$s at subukan meng pasibayu.</string>
+    <string name="export_ready">Handa ne ing file.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">뒤로</string>
+    <string name="common_busy">처리 중…</string>
+    <string name="common_busy_still_working">아직 처리 중입니다. 잠시 시간이 걸릴 수 있습니다.</string>
+    <string name="common_action_ok">확인</string>
+    <string name="common_action_cancel">취소</string>
+    <string name="common_search_label">검색</string>
+    <string name="common_search_nothing_found">검색 결과가 없습니다</string>
+    <string name="common_action_retry">다시 시도</string>
+    <string name="common_action_home">홈</string>
+    <string name="common_action_filter">필터</string>
+    <string name="common_action_add_new">새로 추가</string>
+    <string name="common_action_delete">삭제</string>
+    <string name="common_action_done">완료</string>
+    <string name="common_action_export">내보내기</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">취소하는 중…</string>
+    <string name="common_progress_cancel_title">지금 정지할까요?</string>
+    <string name="common_progress_cancel_body">지금까지 처리한 내용이 삭제됩니다.</string>
+    <string name="common_progress_cancel_confirm">정지</string>
+    <string name="common_progress_cancel_keep">계속</string>
+</resources>

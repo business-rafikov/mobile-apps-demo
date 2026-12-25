@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ទម្រង់</string>
+    <string name="export_file_summary">សង្ខេប</string>
+    <string name="export_file_created">បានបង្កើត</string>
+    <string name="export_count">កំណត់ត្រា៖ %1$d</string>
+    <string name="export_format_xlsx">សៀវភៅបញ្ជី (XLSX)</string>
+    <string name="export_format_csv">តារាងសាមញ្ញ (CSV)</string>
+    <string name="export_format_txt">អត្ថបទងាយអាន (TXT)</string>
+    <string name="export_include_photos">រួមបញ្ចូលរូបថត</string>
+    <string name="export_include_audio">រួមបញ្ចូលឃ្លីបសំឡេង</string>
+    <string name="export_state_protected">ឯកសារនឹងត្រូវការពារដោយពាក្យសម្ងាត់។</string>
+    <string name="export_state_unprotected">ឯកសារនឹងមិនត្រូវបានការពារទេ។ អ្នកណាដែលបានឯកសារអាចអានវាបាន រួមទាំងសេវាផ្ញើសារ ឬអ៊ីមែល។</string>
+    <string name="export_password_label">ពាក្យសម្ងាត់</string>
+    <string name="export_password_show">បង្ហាញពាក្យសម្ងាត់</string>
+    <string name="export_password_hide">លាក់ពាក្យសម្ងាត់</string>
+    <string name="export_password_generate">បង្កើតពាក្យសម្ងាត់</string>
+    <string name="export_password_too_short">ប្រើយ៉ាងតិច %1$d តួអក្សរ។</string>
+    <string name="export_password_weak">ពាក្យសម្ងាត់ខ្សោយ</string>
+    <string name="export_password_medium">ពាក្យសម្ងាត់មធ្យម</string>
+    <string name="export_password_strong">ពាក្យសម្ងាត់ខ្លាំង</string>
+    <string name="export_password_guidance">សូមផ្ញើពាក្យសម្ងាត់តាមមធ្យោបាយផ្សេងពីឯកសារ។ អ្នកទទួលត្រូវការកម្មវិធីដែលអាចបើកឯកសារ ZIP ដែលអ៊ិនគ្រីបដោយ AES ដូចជា 7-Zip, WinRAR ឬ Keka។</string>
+    <string name="export_notice_title">មុនពេលនាំចេញ</string>
+    <string name="export_notice_body">• ឯកសារចេញផុតពីការការពាររបស់កម្មវិធីនេះ។\n• អ្នកទទួលខុសត្រូវលើអ្នកដែលទទួលវា និងរបៀបដែលអ្នកផ្ញើវា។\n• ទិន្នន័យផ្ទាល់ខ្លួនដែលផ្ញើតាមកម្មវិធីផ្ញើសារ ឬអ៊ីមែល អាចស្ថិតក្រោមច្បាប់ការពារទិន្នន័យ។</string>
+    <string name="export_notice_hide">កុំបង្ហាញម្តងទៀត</string>
+    <string name="export_create">បង្កើតឯកសារ</string>
+    <string name="export_phase_preparing">កំពុងរៀបចំ…</string>
+    <string name="export_phase_records">កំពុងសរសេរកំណត់ត្រា…</string>
+    <string name="export_phase_attachments">កំពុងបន្ថែមរូបថត និងឃ្លីបសំឡេង…</string>
+    <string name="export_phase_finishing">កំពុងបញ្ចប់…</string>
+    <string name="export_failed">មិនអាចបង្កើតឯកសារបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="export_storage_full">ទំហំមិនគ្រប់គ្រាន់ទេ។ សូមសម្អាតយ៉ាងតិច %1$s ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="export_ready">ឯកសាររួចរាល់ហើយ។</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

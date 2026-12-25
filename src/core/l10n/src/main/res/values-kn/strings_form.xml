@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ಇದು ಸರಿಯಾದ ಫೋನ್ ಸಂಖ್ಯೆಯಲ್ಲ. ಅದನ್ನು ಸರಿಪಡಿಸಿ, ಅಥವಾ ಅದರ ದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಹೆಚ್ಚುವರಿ ಅಂಕಿಗಳನ್ನು ತೆಗೆದುಹಾಕಿ.</string>
+    <string name="form_phone_country_choose">ದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="form_phone_country_title">ಸಂಖ್ಯೆಯ ದೇಶ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ಇತ್ತೀಚೆಗೆ ಬಳಸಿದವು</string>
+    <string name="form_phone_country_all">ಎಲ್ಲ ದೇಶಗಳು ಮತ್ತು ಪ್ರದೇಶಗಳು</string>
+    <string name="form_error_required">ಅಗತ್ಯ</string>
+    <string name="form_error_not_a_number">ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="form_error_ambiguous_number">ಈ ಸಂಖ್ಯೆ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ. ದಶಮಾಂಶಕ್ಕೆ %1$s ಬಳಸಿ ಮತ್ತು ಸಾವಿರದ ವಿಭಜಕಗಳನ್ನು ಬಳಸಬೇಡಿ.</string>
+    <string name="form_error_format">ಫಾರ್ಮ್ಯಾಟ್ ಸರಿಯಿಲ್ಲ.</string>
+    <string name="form_error_below_min">ಕನಿಷ್ಠ %1$s ಆಗಿರಬೇಕು.</string>
+    <string name="form_error_above_max">ಗರಿಷ್ಠ %1$s ಆಗಿರಬೇಕು.</string>
+    <string name="form_error_phone_characters">ಅಂಕಿಗಳು, +, ಖಾಲಿ ಜಾಗಗಳು, ಡ್ಯಾಶ್‌ಗಳು ಮತ್ತು ಆವರಣಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ.</string>
+    <string name="form_error_email">name@example.com ನಂತಹ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="form_error_no_currency">ಯಾವುದೇ ಕರೆನ್ಸಿ ಹೊಂದಿಸಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="form_error_scan">ಈ ಕೋಡ್ ಅನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ. ಅದನ್ನು ಮತ್ತೆ ಓದಿ.</string>
+    <string name="form_error_value">ಈ ಮೌಲ್ಯವನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ. ಅದನ್ನು ಮತ್ತೆ ನಮೂದಿಸಿ.</string>
+    <string name="form_error_messenger_no_phone">ಈ ಸೇವೆ ಜನರನ್ನು ಫೋನ್ ಸಂಖ್ಯೆಯಿಂದ ಹುಡುಕುವುದಿಲ್ಲ. ಬಳಕೆದಾರ ಹೆಸರನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="form_error_messenger_username">ಈ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ID ಈ ಸೇವೆಗೆ ಸರಿಯಲ್ಲ.</string>
+    <string name="form_error_messenger_link">ಈ ಲಿಂಕ್ ಈ ಸೇವೆಯ ಪ್ರೊಫೈಲ್ ಲಿಂಕ್ ಅಲ್ಲ.</string>
+    <string name="form_error_messenger_workspace">ವರ್ಕ್‌ಸ್ಪೇಸ್ ಹೆಸರನ್ನು ಅದರ ವಿಳಾಸದಿಂದ ನಮೂದಿಸಿ (name.slack.com).</string>
+    <string name="form_error_messenger_name">ಮೆಸೆಂಜರ್ ಹೆಸರನ್ನು ನಮೂದಿಸಿ (ಗರಿಷ್ಠ 50 ಅಕ್ಷರಗಳು).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">ಕನಿಷ್ಠ %d ಅಕ್ಷರ ನಮೂದಿಸಿ.</item>
+        <item quantity="other">ಕನಿಷ್ಠ %d ಅಕ್ಷರಗಳನ್ನು ನಮೂದಿಸಿ.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">ಗರಿಷ್ಠ %d ಅಕ್ಷರ ಬಳಸಿ.</item>
+        <item quantity="other">ಗರಿಷ್ಠ %d ಅಕ್ಷರಗಳನ್ನು ಬಳಸಿ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">ದಶಮಾಂಶದ ನಂತರ ಗರಿಷ್ಠ %d ಅಂಕಿ ಬಳಸಿ.</item>
+        <item quantity="other">ದಶಮಾಂಶದ ನಂತರ ಗರಿಷ್ಠ %d ಅಂಕಿಗಳನ್ನು ಬಳಸಿ.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">ಕನಿಷ್ಠ %d ಆಯ್ಕೆ ಮಾಡಿ.</item>
+        <item quantity="other">ಕನಿಷ್ಠ %d ಆಯ್ಕೆಗಳನ್ನು ಮಾಡಿ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">ಗರಿಷ್ಠ %d ಆಯ್ಕೆ ಮಾಡಿ.</item>
+        <item quantity="other">ಗರಿಷ್ಠ %d ಆಯ್ಕೆಗಳನ್ನು ಮಾಡಿ.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">ಹೊಂದಿಸಿಲ್ಲ</string>
+    <string name="form_boolean_yes">ಹೌದು</string>
+    <string name="form_boolean_no">ಇಲ್ಲ</string>
+    <string name="form_action_clear">ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="form_time_title">ಸಮಯ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="form_currency_title">ಕರೆನ್ಸಿ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="form_messenger_kind_username">ಬಳಕೆದಾರ ಹೆಸರು</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">ಮೆಸೆಂಜರ್</string>
+    <string name="form_messenger_workspace_label">ವರ್ಕ್‌ಸ್ಪೇಸ್</string>
+    <string name="form_messenger_member_id_label">ಸದಸ್ಯ ID</string>
+    <string name="form_scan_none">ಇನ್ನೂ ಏನನ್ನೂ ಓದಿಲ್ಲ</string>
+    <string name="form_scan_read">ಫೋಟೋದಿಂದ ಓದಿ</string>
+    <string name="form_scan_read_again">ಮತ್ತೆ ಓದಿ</string>
+    <string name="form_scan_format">ಫಾರ್ಮ್ಯಾಟ್: %1$s</string>
+    <string name="form_photos_label">ಫೋಟೋಗಳು</string>
+    <string name="form_clips_label">ಆಡಿಯೋ ಕ್ಲಿಪ್‌ಗಳು</string>
+</resources>

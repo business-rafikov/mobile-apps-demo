@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">گوں سفرا بہر</string>
+    <string name="calculation_error_overflow">نمبر باز مزن اِنت</string>
+    <string name="calculation_error_invalid_input">ردیں مالومات</string>
+    <string name="calculation_verify_results">سرکاری کارمرزا پیسر آسراں بچار اِت.</string>
+</resources>

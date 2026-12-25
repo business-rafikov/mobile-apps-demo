@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Manaraq kitikuna kanchu</string>
+    <string name="locations_no_match">Mana ima kitipas suysunaykiwan tupanchu.</string>
+    <string name="locations_new_title">Musuq kiti</string>
+    <string name="locations_coordinates_label">Coordenadakuna</string>
+    <string name="locations_coordinates_get">Coordenadakunata hap\'iy</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Chiqap kaynin</string>
+    <string name="locations_accuracy_meters">Chiqap kaynin (m)</string>
+    <string name="locations_measured">Tupusqa pacha</string>
+    <string name="locations_coordinates_explanation">App kay dispositivop kitinta 30 segundokama ñawirin, aswan chiqap kaqta waqaychan.</string>
+    <string name="locations_precise">Chiqap</string>
+    <string name="locations_approximate">Yaqa chiqap</string>
+    <string name="locations_failed">Kitiqa mana tarikunchu.</string>
+    <string name="locations_off">Kay dispositivopi ubicación wisq\'asqa kachkan.</string>
+    <string name="locations_permission_off">App mana kay dispositivop kitinta llamk\'achiyta atinchu. Churanakunapi saqillawaqmi.</string>
+    <string name="locations_item_choose">Kitikunata akllay</string>
+</resources>

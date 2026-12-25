@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Khulaasa</string>
+    <string name="export_file_created">Banovmut</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadi jadwal (CSV)</string>
+    <string name="export_format_txt">Parnas laayaq matn (TXT)</string>
+    <string name="export_include_photos">Photo shaamil kariv</string>
+    <string name="export_include_audio">Audio clip shaamil kariv</string>
+    <string name="export_state_protected">File aasan password seet mehfooz.</string>
+    <string name="export_state_unprotected">File aasan ne mehfooz. Yemis file meli su heki parith, message ya email service ti.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password haaviv</string>
+    <string name="export_password_hide">Password khateev</string>
+    <string name="export_password_generate">Password banaaviv</string>
+    <string name="export_password_too_short">Kam az kam %1$d harf istimaal kariv.</string>
+    <string name="export_password_weak">Kamzor password</string>
+    <string name="export_password_medium">Darmyaan password</string>
+    <string name="export_password_strong">Mazboot password</string>
+    <string name="export_password_guidance">Password sooziv file nishi alag zariyi. Haasil karan vaelis pazi program yus AES encrypt ZIP file kholi, yithi 7-Zip, WinRAR ya Keka.</string>
+    <string name="export_notice_title">Baraamad karni bronth</string>
+    <string name="export_notice_body">• File chhe yemi app chi hifaazat nishi nebar gatshaan.\n• Yi kamis meli te tohi kithi paeth sooziv, tamich zimedaeri chhe tuhunz.\n• Messenger ya email zariyi sozmatis zaeti data-has peth heki data hifaazat qaanoon laagu gatshith.</string>
+    <string name="export_notice_hide">Dobara ma haaviv</string>
+    <string name="export_create">File banaaviv</string>
+    <string name="export_phase_preparing">Tayaeri gatshaan…</string>
+    <string name="export_phase_records">Record lekhaan…</string>
+    <string name="export_phase_attachments">Photo te audio clip ralaavaan…</string>
+    <string name="export_phase_finishing">Mukamal gatshaan…</string>
+    <string name="export_failed">File haech ne banith. Dobara koshish kariv.</string>
+    <string name="export_storage_full">Jaay chhe kam. Kam az kam %1$s khaali kariv te dobara koshish kariv.</string>
+    <string name="export_ready">File chhe tayaar.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

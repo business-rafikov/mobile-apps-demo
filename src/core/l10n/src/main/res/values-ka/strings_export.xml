@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ფორმატი</string>
+    <string name="export_file_summary">შეჯამება</string>
+    <string name="export_file_created">შექმნილია</string>
+    <string name="export_count">ჩანაწერები: %1$d</string>
+    <string name="export_format_xlsx">ელცხრილი (XLSX)</string>
+    <string name="export_format_csv">მარტივი ცხრილი (CSV)</string>
+    <string name="export_format_txt">წასაკითხი ტექსტი (TXT)</string>
+    <string name="export_include_photos">ფოტოების დამატება</string>
+    <string name="export_include_audio">აუდიოჩანაწერების დამატება</string>
+    <string name="export_state_protected">ფაილები დაცული იქნება პაროლით.</string>
+    <string name="export_state_unprotected">ფაილები დაცული არ იქნება. მისი წაკითხვა შეუძლია ყველას, ვინც ფაილს მიიღებს, მათ შორის შეტყობინებების ან ელფოსტის სერვისს.</string>
+    <string name="export_password_label">პაროლი</string>
+    <string name="export_password_show">პაროლის ჩვენება</string>
+    <string name="export_password_hide">პაროლის დამალვა</string>
+    <string name="export_password_generate">პაროლის შექმნა</string>
+    <string name="export_password_too_short">გამოიყენეთ მინიმუმ %1$d სიმბოლო.</string>
+    <string name="export_password_weak">სუსტი პაროლი</string>
+    <string name="export_password_medium">საშუალო პაროლი</string>
+    <string name="export_password_strong">ძლიერი პაროლი</string>
+    <string name="export_password_guidance">პაროლი გაგზავნეთ ფაილისგან განსხვავებული გზით. მიმღებს სჭირდება პროგრამა, რომელიც ხსნის AES-ით დაშიფრულ ZIP ფაილებს, მაგალითად 7-Zip, WinRAR ან Keka.</string>
+    <string name="export_notice_title">ექსპორტამდე</string>
+    <string name="export_notice_body">• ფაილი ტოვებს ამ აპის დაცვას.\n• თქვენ ხართ პასუხისმგებელი იმაზე, ვინ მიიღებს მას და როგორ გაგზავნით.\n• მესენჯერით ან ელფოსტით გაგზავნილ პერსონალურ მონაცემებზე შეიძლება ვრცელდებოდეს მონაცემთა დაცვის კანონი.</string>
+    <string name="export_notice_hide">აღარ მაჩვენო</string>
+    <string name="export_create">ფაილის შექმნა</string>
+    <string name="export_phase_preparing">მზადდება…</string>
+    <string name="export_phase_records">ჩანაწერები იწერება…</string>
+    <string name="export_phase_attachments">ემატება ფოტოები და აუდიოჩანაწერები…</string>
+    <string name="export_phase_finishing">სრულდება…</string>
+    <string name="export_failed">ფაილის შექმნა ვერ მოხერხდა. სცადეთ ხელახლა.</string>
+    <string name="export_storage_full">ადგილი არ არის საკმარისი. გაათავისუფლეთ მინიმუმ %1$s და სცადეთ ხელახლა.</string>
+    <string name="export_ready">ფაილი მზადაა.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

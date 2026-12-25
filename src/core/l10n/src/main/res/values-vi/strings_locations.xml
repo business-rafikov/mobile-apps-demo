@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Chưa có địa điểm</string>
+    <string name="locations_no_match">Không có địa điểm nào khớp với bộ lọc.</string>
+    <string name="locations_new_title">Địa điểm mới</string>
+    <string name="locations_coordinates_label">Tọa độ</string>
+    <string name="locations_coordinates_get">Lấy tọa độ</string>
+    <string name="locations_latitude">Vĩ độ</string>
+    <string name="locations_longitude">Kinh độ</string>
+    <string name="locations_accuracy">Độ chính xác</string>
+    <string name="locations_accuracy_meters">Độ chính xác (m)</string>
+    <string name="locations_measured">Thời gian đo</string>
+    <string name="locations_coordinates_explanation">Ứng dụng đọc vị trí của thiết bị này trong tối đa 30 giây và giữ lại kết quả chính xác nhất.</string>
+    <string name="locations_precise">Chính xác</string>
+    <string name="locations_approximate">Gần đúng</string>
+    <string name="locations_failed">Không xác định được vị trí.</string>
+    <string name="locations_off">Vị trí đang tắt trên thiết bị này.</string>
+    <string name="locations_permission_off">Ứng dụng không được phép dùng vị trí của thiết bị này. Bạn có thể cho phép trong phần cài đặt.</string>
+    <string name="locations_item_choose">Chọn địa điểm</string>
+</resources>

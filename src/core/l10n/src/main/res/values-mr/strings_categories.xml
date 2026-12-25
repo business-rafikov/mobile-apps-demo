@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">अजून कोणतीही श्रेणी नाही</string>
+    <string name="categories_empty_body">तुम्ही जोडलेल्या श्रेण्या इथे दिसतील. प्रत्येक श्रेणीला उप-श्रेण्या असू शकतात.</string>
+    <string name="categories_no_match">तुमच्या शोधाशी कोणतीही श्रेणी जुळत नाही.</string>
+    <string name="categories_new_title">नवीन श्रेणी</string>
+    <string name="categories_name_label">नाव</string>
+    <string name="categories_parent_label">मूळ श्रेणी</string>
+    <string name="categories_parent_none">काहीच नाही (सर्वात वरचा स्तर)</string>
+    <string name="categories_parent_locked">या श्रेणीला उप-श्रेण्या आहेत, त्यामुळे ती सर्वात वरच्या स्तरावर राहते.</string>
+    <string name="categories_unsaved_body">या श्रेणीतील तुमचे बदल अजून सेव्ह झालेले नाहीत. आता बाहेर पडल्यास ते गमावले जातील.</string>
+    <string name="categories_save_failed">श्रेणी सेव्ह होऊ शकली नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="categories_missing">ही श्रेणी आता अस्तित्वात नाही.</string>
+    <string name="categories_delete_title">ही श्रेणी हटवायची?</string>
+    <string name="categories_delete_body">तिच्या उप-श्रेण्याही हटवल्या जातील. रेकॉर्ड राहतील; त्यांच्याकडून फक्त या श्रेण्या जातील. हे पूर्ववत करता येत नाही.</string>
+    <string name="categories_delete_subcategories">उप-श्रेण्या: %1$d</string>
+    <string name="categories_delete_items">जोडलेले रेकॉर्ड: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">कोणतीही श्रेणी नाही</string>
+    <string name="categories_item_choose">श्रेण्या निवडा</string>
+</resources>

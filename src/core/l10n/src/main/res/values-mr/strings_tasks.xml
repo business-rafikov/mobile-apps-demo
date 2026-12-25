@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">अजून कोणतेही कार्य नाही</string>
+    <string name="tasks_empty_body">तुम्ही जोडलेली कार्ये इथे दिसतील.</string>
+    <string name="tasks_no_match">तुमच्या फिल्टरशी जुळणारे कार्य नाही.</string>
+    <string name="tasks_new_title">नवीन कार्य</string>
+    <string name="tasks_show_done">पूर्ण झालेली कार्ये दाखवा</string>
+    <string name="tasks_description_label">वर्णन</string>
+    <string name="tasks_details_label">तपशील</string>
+    <string name="tasks_severity_label">गंभीरता</string>
+    <string name="tasks_severity_standard">सामान्य</string>
+    <string name="tasks_severity_important">महत्त्वाचे</string>
+    <string name="tasks_severity_critical">अत्यंत गंभीर</string>
+    <string name="tasks_type_task">कार्य</string>
+    <string name="tasks_type_issue">समस्या</string>
+    <string name="tasks_deadline_label">अंतिम मुदत</string>
+    <string name="tasks_cost_label">खर्च</string>
+    <string name="tasks_done_label">पूर्ण</string>
+    <string name="tasks_assignee_label">जबाबदार</string>
+    <string name="tasks_assignee_choose">जबाबदार निवडा</string>
+    <string name="tasks_item_choose">कार्ये निवडा</string>
+</resources>

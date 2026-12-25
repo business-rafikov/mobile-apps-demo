@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">सामान्य</string>
+    <string name="settings_section_data">डेटा</string>
+    <string name="settings_language">ॲपाची भास</string>
+    <string name="settings_system_default">सिस्टम डिफॉल्ट</string>
+    <string name="settings_region">प्रदेशाचें स्वरूप</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_light">उजवाड</string>
+    <string name="settings_theme_dark">काळोख</string>
+    <string name="settings_currency_change">पयलीं भरिल्ले रकमेचे आंकडे तशेच उरतात, फकत नव्या चलनांत दाखयतात.</string>
+    <string name="settings_icon_style">आयकॉनाची शैली</string>
+    <string name="settings_icon_multicolored">जायते रंग</string>
+    <string name="settings_icon_black_white">काळो आनी धवो</string>
+    <string name="settings_export_format">डिफॉल्ट स्वरूप</string>
+    <string name="settings_export_delimiter">CSV विभाजक</string>
+    <string name="settings_delimiter_region">प्रदेशा प्रमाण</string>
+    <string name="settings_delimiter_comma">स्वल्पविराम (,)</string>
+    <string name="settings_delimiter_semicolon">अर्धविराम (;)</string>
+    <string name="settings_delimiter_tab">टॅब</string>
+    <string name="settings_export_language">निर्यातीची भास</string>
+    <string name="settings_same_as_app">ॲपा सारकें</string>
+    <string name="settings_export_region">निर्यातीचें प्रदेश स्वरूप</string>
+    <string name="settings_export_machine">संगणकां खातीर (ISO)</string>
+    <string name="settings_export_value_keys">मोलांचे कोड आसपाव करात</string>
+    <string name="settings_export_recipient">डिफॉल्ट ईमेल घेवपी</string>
+    <string name="settings_export_subject">ईमेलाचो विशय</string>
+    <string name="settings_export_notice">निर्याती पयलीं गुप्ततायेची सुचोवणी दाखयात</string>
+    <string name="settings_search_accents">सोदांत स्वरचिन्नां लेखिनात</string>
+</resources>

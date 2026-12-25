@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">हाल कोई जगां कोनी</string>
+    <string name="locations_no_match">थारै फ़िल्टर सूं कोई जगां कोनी मिली।</string>
+    <string name="locations_new_title">नूंवी जगां</string>
+    <string name="locations_coordinates_label">निर्देशांक</string>
+    <string name="locations_coordinates_get">निर्देशांक लेवो</string>
+    <string name="locations_latitude">अक्षांश</string>
+    <string name="locations_longitude">देशांतर</string>
+    <string name="locations_accuracy">सटीकता</string>
+    <string name="locations_accuracy_meters">सटीकता (m)</string>
+    <string name="locations_measured">नापण रो समै</string>
+    <string name="locations_coordinates_explanation">ऐप इण डिवाइस री जगां 30 सेकंड तांई पढ़ै अर सगळां सूं सटीक नतीजो राखै।</string>
+    <string name="locations_precise">सटीक</string>
+    <string name="locations_approximate">अंदाजन</string>
+    <string name="locations_failed">जगां रो पतो कोनी लाग्यो।</string>
+    <string name="locations_off">इण डिवाइस माथै लोकेशन बंद है।</string>
+    <string name="locations_permission_off">ऐप इण डिवाइस री लोकेशन कोनी बरत सकै। थां सेटिंग में इजाजत दे सको।</string>
+    <string name="locations_item_choose">जगां चुणो</string>
+</resources>

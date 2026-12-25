@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Hlawula ririmi ra wena</string>
+    <string name="onboarding_continue">Yana emahlweni</string>
+    <string name="onboarding_adult_title">Xana u na malembe ya 18 kumbe ku tlula?</string>
+    <string name="onboarding_adult_body">App leyi i ya vanhu lavakulu ntsena. Hi kombela u tiyisisa leswaku u na malembe ya 18 kumbe ku tlula.</string>
+    <string name="onboarding_adult_yes">Ina, ndzi na 18 kumbe ku tlula</string>
+    <string name="onboarding_adult_no">E-e</string>
+    <string name="onboarding_not_adult_title">Vanhu lavakulu ntsena</string>
+    <string name="onboarding_not_adult_body">U fanele ku va na malembe ya 18 kumbe ku tlula leswaku u tirhisa app leyi.</string>
+    <string name="onboarding_close_app">Pfala app</string>
+    <string name="onboarding_terms_title">Swiboho ni vuhlayiseki</string>
+    <string name="onboarding_terms_body">Hi kombela u pfula u hlaya dokumente rin\'wana na rin\'wana leri nga laha hansi. Hi ku tsindzhiya Amukela, u pfumela Swiboho swa Matirhisele naswona u tiyisisa leswaku u hlayile Pholisi ya Vuhlayiseki.</string>
+    <string name="onboarding_terms_updated_title">Swiboho leswi pfuxetiweke</string>
+    <string name="onboarding_terms_updated_body">Tidokumente ta hina ta nawu ti cincile. Hi kombela u pfula u hlaya dokumente rin\'wana na rin\'wana leri nga laha hansi, kutani u tsindzhiya Amukela ku ya emahlweni u tirhisa app.</string>
+    <string name="onboarding_terms_opened">Ri pfuriwile</string>
+    <string name="onboarding_terms_not_opened">A ri si pfuriwa</string>
+    <string name="onboarding_terms_open_hint">Pfula dokumente rin\'wana na rin\'wana leswaku Amukela yi tirha.</string>
+    <string name="onboarding_terms_accept">Amukela</string>
+    <string name="onboarding_encryption_title">Data ya wena ni ku yi fihla</string>
+    <string name="onboarding_encryption_body">Hi ku tolovelekeka, data ya wena yi hlayisiwa eka xitirhisiwa lexi yi nga fihliwanga. Loko u lava ku fihla, ku pfula u nga si nghenisa data ya xihundla: data leyi tshameke yi hlayisiwa yi nga fihliwanga a yi nge suriwi hi ku tiyiseka eka vuhlayiselo bya xitirhisiwa endzhaku.</string>
+    <string name="onboarding_encryption_turn_on">Pfula ku fihla</string>
+    <string name="onboarding_encryption_not_now">Ku nga ri sweswi</string>
+    <string name="onboarding_region_title">Tiko na mali</string>
+    <string name="onboarding_region_body">Tiko ra wena ri vula ndlela leyi tinomboro, masiku na tinomboro ta riqingho swi kombisiwaka ha yona. Mali yi tirhiseriwa mintsengo hinkwayo ya mali eka app.</string>
+    <string name="onboarding_region_country_label">Tiko kumbe xifundza</string>
+    <string name="onboarding_region_currency_choose">Hlawula mali</string>
+</resources>

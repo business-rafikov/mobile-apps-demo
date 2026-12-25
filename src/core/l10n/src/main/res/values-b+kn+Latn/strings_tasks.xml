@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Innoo kelasagalilla</string>
+    <string name="tasks_empty_body">Neevu serisuva kelasagalu illi kaanisuttave.</string>
+    <string name="tasks_no_match">Nimma filterge hondaaguva kelasagalilla.</string>
+    <string name="tasks_new_title">Hosa kelasa</string>
+    <string name="tasks_show_done">Mugida kelasagalannu torisi</string>
+    <string name="tasks_description_label">Vivarane</string>
+    <string name="tasks_details_label">Vivaragalu</string>
+    <string name="tasks_severity_label">Gambheerate</string>
+    <string name="tasks_severity_standard">Saamaanya</string>
+    <string name="tasks_severity_important">Mukhya</string>
+    <string name="tasks_severity_critical">Ati mukhya</string>
+    <string name="tasks_type_task">Kelasa</string>
+    <string name="tasks_type_issue">Samasye</string>
+    <string name="tasks_deadline_label">Gaduvu</string>
+    <string name="tasks_cost_label">Vechcha</string>
+    <string name="tasks_done_label">Mugidide</string>
+    <string name="tasks_assignee_label">Javaabdaararu</string>
+    <string name="tasks_assignee_choose">Javaabdaararannu aayke maadi</string>
+    <string name="tasks_item_choose">Kelasagalannu aayke maadi</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilinan me ing amanu mu</string>
+    <string name="onboarding_continue">Ituloy</string>
+    <string name="onboarding_adult_title">18 banua ka na o mas matua?</string>
+    <string name="onboarding_adult_body">Ing app a iti para mu kareng matua. Pakikumpirma me pu nung 18 banua ka na o mas matua.</string>
+    <string name="onboarding_adult_yes">Wa, 18 banua ku na o mas matua</string>
+    <string name="onboarding_adult_no">Ali</string>
+    <string name="onboarding_not_adult_title">Para mu king matua</string>
+    <string name="onboarding_not_adult_body">Dapat 18 banua ka o mas matua ba mung magamit ing app a iti.</string>
+    <string name="onboarding_close_app">Isara ing app</string>
+    <string name="onboarding_terms_title">Termino at privacy</string>
+    <string name="onboarding_terms_body">Buksan me pu at basan ing balang dokumentu king lalam. Nung pindutan me ing Tanggapan, sang-ayun ka kareng Termino ning Pamangamit at kumpirman mu a binasa me ing Patakaran king Privacy.</string>
+    <string name="onboarding_terms_updated_title">Mibayung termino</string>
+    <string name="onboarding_terms_updated_body">Mebayu la deng legal a dokumentu mi. Buksan me pu at basan ing balang dokumentu king lalam, kaybat pindutan me ing Tanggapan ba meng ituloy ing pamangamit king app.</string>
+    <string name="onboarding_terms_opened">Mebuksan</string>
+    <string name="onboarding_terms_not_opened">E pa mebuksan</string>
+    <string name="onboarding_terms_open_hint">Buksan me ing balang dokumentu ba magamit ing Tanggapan.</string>
+    <string name="onboarding_terms_accept">Tanggapan</string>
+    <string name="onboarding_encryption_title">Ing data mu at encryption</string>
+    <string name="onboarding_encryption_body">Kapilitan, itatagu ya ing data mu a e naka-encrypt king device a iti. Nung buri mu ing encryption, buksan me bayu ka magpasok sensitibung data: ing data a metagu kanita a e naka-encrypt e na masiguradung mabura king storage ning device king tauli.</string>
+    <string name="onboarding_encryption_turn_on">Buksan ing encryption</string>
+    <string name="onboarding_encryption_not_now">E pa ngeni</string>
+    <string name="onboarding_region_title">Bansa at pera</string>
+    <string name="onboarding_region_body">Ing bansa mu ing magpasya nung makananu lang pakit deng numeru, petsa at numeru ning telepunu. Gagamitan ing pera king eganagang alaga king app.</string>
+    <string name="onboarding_region_country_label">Bansa o rehiyun</string>
+    <string name="onboarding_region_currency_choose">Mamili pera</string>
+</resources>

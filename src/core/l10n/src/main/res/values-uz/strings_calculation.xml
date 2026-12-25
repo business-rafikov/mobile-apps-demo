@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Nolga boʻlish</string>
+    <string name="calculation_error_overflow">Son juda katta</string>
+    <string name="calculation_error_invalid_input">Notoʻgʻri maʼlumot</string>
+    <string name="calculation_verify_results">Rasmiy foydalanishdan oldin natijalarni tekshiring.</string>
+</resources>

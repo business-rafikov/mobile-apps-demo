@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ab màndarga njaay la bu DENSO WAVE INCORPORATED bindal.</string>
+    <string name="about_legal_terms">Sàrti jëfandikoo</string>
+    <string name="about_legal_privacy">Politigu sutura</string>
+    <string name="about_legal_addendum">Sàrti yu ñu yokk</string>
+    <string name="about_title">Ci mbirum app bi</string>
+    <string name="about_contacts">Jokkoo ak ki defar app bi</string>
+    <string name="about_contacts_subject">Laaj ci %1$s</string>
+    <string name="about_contacts_hint">Bataaxal yi dañu leen di yónnee ak app bi nga tànn, te politigu sutura bu app boobu mooy dox. Bul yónnee done yu yeneen nit.</string>
+    <string name="about_open_failed">Amul app bu mëna ubbi lii.</string>
+    <string name="about_copy">Duppi</string>
+    <string name="about_version">Sumbu app bi</string>
+    <string name="about_copyright">© %1$s %2$s. Sañ-sañ yépp ñoo ngi aar.</string>
+    <string name="about_licences">Lisaansu open-source</string>
+    <string name="about_diagnostics_send">Yónnee jàngat bi</string>
+    <string name="about_diagnostics_clear">Far log jàngat bi</string>
+    <string name="about_diagnostics_preview">Lii rekk lañuy yónnee.</string>
+    <string name="about_diagnostics_empty">Log bi dafa neen.</string>
+</resources>

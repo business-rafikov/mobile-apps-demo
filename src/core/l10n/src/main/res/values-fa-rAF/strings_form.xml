@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">این شمارهٔ تلیفون معتبر نیست. آن را اصلاح کنید، یا کشور آن را انتخاب کنید و رقم‌های اضافی را حذف کنید.</string>
+    <string name="form_phone_country_choose">انتخاب کشور</string>
+    <string name="form_phone_country_title">کشور شماره</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">به‌تازگی استفاده‌شده</string>
+    <string name="form_phone_country_all">همهٔ کشورها و مناطق</string>
+    <string name="form_error_required">ضروری</string>
+    <string name="form_error_not_a_number">یک عدد وارد کنید.</string>
+    <string name="form_error_ambiguous_number">این عدد واضح نیست. برای اعشار از %1$s استفاده کنید و جداکنندهٔ هزارگان نگذارید.</string>
+    <string name="form_error_format">قالب معتبر نیست.</string>
+    <string name="form_error_below_min">باید دست‌کم %1$s باشد.</string>
+    <string name="form_error_above_max">باید حداکثر %1$s باشد.</string>
+    <string name="form_error_phone_characters">تنها از رقم، +، فاصله، خط تیره و قوس استفاده کنید.</string>
+    <string name="form_error_email">یک آدرس ایمیل مانند name@example.com وارد کنید.</string>
+    <string name="form_error_no_currency">هیچ پولی تنظیم نشده است. یکی را در تنظیمات انتخاب کنید.</string>
+    <string name="form_error_scan">از این کد استفاده شده نمی‌تواند. آن را دوباره بخوانید.</string>
+    <string name="form_error_value">از این مقدار استفاده شده نمی‌تواند. آن را دوباره وارد کنید.</string>
+    <string name="form_error_messenger_no_phone">این خدمت افراد را با شمارهٔ تلیفون پیدا نمی‌کند. نام کاربری را وارد کنید.</string>
+    <string name="form_error_messenger_username">این نام کاربری یا ID برای این خدمت معتبر نیست.</string>
+    <string name="form_error_messenger_link">این لینک، لینک پروفایل این خدمت نیست.</string>
+    <string name="form_error_messenger_workspace">نام فضای کاری را از آدرس آن وارد کنید (name.slack.com).</string>
+    <string name="form_error_messenger_name">نام پیام‌رسان را وارد کنید (حداکثر 50 حرف).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">دست‌کم %d حرف وارد کنید.</item>
+        <item quantity="other">دست‌کم %d حرف وارد کنید.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">حداکثر %d حرف استفاده کنید.</item>
+        <item quantity="other">حداکثر %d حرف استفاده کنید.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">حداکثر %d رقم اعشار استفاده کنید.</item>
+        <item quantity="other">حداکثر %d رقم اعشار استفاده کنید.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">دست‌کم %d گزینه انتخاب کنید.</item>
+        <item quantity="other">دست‌کم %d گزینه انتخاب کنید.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">حداکثر %d گزینه انتخاب کنید.</item>
+        <item quantity="other">حداکثر %d گزینه انتخاب کنید.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">تعیین نشده</string>
+    <string name="form_boolean_yes">بلی</string>
+    <string name="form_boolean_no">نخیر</string>
+    <string name="form_action_clear">پاک کردن</string>
+    <string name="form_time_title">انتخاب وقت</string>
+    <string name="form_currency_title">پول</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">شمارهٔ تلیفون</string>
+    <string name="form_messenger_kind_username">نام کاربری</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">پیام‌رسان</string>
+    <string name="form_messenger_workspace_label">فضای کاری</string>
+    <string name="form_messenger_member_id_label">ID عضو</string>
+    <string name="form_scan_none">هنوز چیزی خوانده نشده</string>
+    <string name="form_scan_read">خواندن از عکس</string>
+    <string name="form_scan_read_again">خواندن دوباره</string>
+    <string name="form_scan_format">قالب: %1$s</string>
+    <string name="form_photos_label">عکس‌ها</string>
+    <string name="form_clips_label">فایل‌های صوتی</string>
+</resources>

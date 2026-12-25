@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Mek bakɔp</string>
+    <string name="data_backup_content">Di bakɔp gɛt ɔl yu rɛkɔd, foto ɛn odio klip dɛn, bɔt i nɔ gɛt di sɛtin dɛn.</string>
+    <string name="data_operation_running">Ɔda wok stil de rɔn. Wet te i dɔn.</string>
+    <string name="data_restore">Put bak frɔm bakɔp</string>
+    <string name="data_restore_choose">Pik bakɔp fayl</string>
+    <string name="data_restore_wrong_password">Di paswɔd nɔ rayt</string>
+    <string name="data_restore_not_backup">Dis fayl dɔn pwɛl ɔ i nɔ to bakɔp fɔ dis ap.</string>
+    <string name="data_restore_newer">Dɛn mek dis bakɔp wit nyu vashɔn ɔf di ap. Ɔpdet di ap fɔs.</string>
+    <string name="data_restore_merge">Ad to di data we de</string>
+    <string name="data_restore_merge_text">If wan rɛkɔd de na ɔl tu, dɛn go kip di wan we chenj las.</string>
+    <string name="data_restore_replace">Chenj di data we de</string>
+    <string name="data_restore_replace_text">Dɛn go dilit ɔl di data we de insay di ap naw fɔs.</string>
+    <string name="data_restore_done">Di bakɔp dɔn kam bak.</string>
+    <string name="data_restore_links">Kɔntakt dɛn we nɔ jɔyn to fon kɔntakt igen: %1$d</string>
+    <string name="data_retention_keep">Kip di rɛkɔd dɛn fɔ</string>
+    <string name="data_retention_forever">Sote go</string>
+    <string name="data_retention_custom">Yu yon nɔmba fɔ dez</string>
+    <string name="data_retention_interval">Dilit rɛkɔd dɛn we dɛn tɛm dɔn pas</string>
+    <string name="data_interval_daily">Ɛvri de</string>
+    <string name="data_interval_weekly">Ɛvri wik</string>
+    <string name="data_interval_biweekly">Ɛvri 2 wik</string>
+    <string name="data_interval_monthly">Ɛvri mɔnt (30 dez)</string>
+    <string name="data_retention_tasks">Dilit wok dɛn we dɛn tɛm dɔn pas</string>
+    <string name="data_retention_count">Rɛkɔd dɛn fɔ dilit naw: %1$s</string>
+    <string name="data_retention_count_tasks">Wok dɛn fɔ dilit naw: %1$s</string>
+    <string name="data_retention_notice">Na bɔku kɔntri dɛn, taks ɛn akawnt lɔ dɛn se fɔ kip biznɛs rɛkɔd fɔ sɔm ia. Na yu gɛt fɔ fala dɛn lɔ ya.</string>
+    <string name="data_reminder">Bakɔp rimɛmba</string>
+    <string name="data_reminder_off">Ɔf</string>
+    <string name="data_reminder_text">I dɔn te we nɔbɔdi nɔ mek bakɔp. If dis divays lɔs ɔ brok, yu data go lɔs bak.</string>
+    <string name="data_delete_all">Dilit ɔl di data</string>
+    <string name="data_delete_all_text">Dɛn go dilit ɔl di data ɛn sɛtin dɛn fɔ dis ap pan dis divays. Fayl dɛn we yu dɔn sev ɔ sɛn go de.</string>
+    <string name="data_storage_alert">Stɔrej dɔn lɛk fɔ ful: %1$s fri. If i kɔntinyu so, i go dɔn jisnɔ. Mek spes, ɔ mek bakɔp ɛn dilit ol rɛkɔd dɛn ɔ shɔt “%2$s”.</string>
+    <string name="data_storage_settings">Stɔrej sɛtin dɛn</string>
+    <string name="data_settings_open">Data sɛtin dɛn</string>
+    <string name="data_storage_close">Lɔk</string>
+    <string name="data_damaged">Di data fɔ dis ap dɔn pwɛl. Natin nɔ dilit.</string>
+</resources>

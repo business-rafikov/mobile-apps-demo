@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Alaabooyin</string>
+    <string name="home_section_tasks">Hawlo</string>
+    <string name="home_section_contacts">Xiriirro</string>
+    <string name="home_section_groups">Kooxo</string>
+    <string name="home_section_categories">Qaybo</string>
+    <string name="home_section_locations">Goobo</string>
+    <string name="home_section_settings">Dejinta</string>
+    <string name="home_action_new_item">Alaab cusub</string>
+</resources>

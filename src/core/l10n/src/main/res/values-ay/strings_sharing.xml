@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Juk\'ampi…</string>
+    <string name="sharing_target_save">Aparaturu imaña</string>
+    <string name="sharing_subject">%1$s – datos apsuta, %2$s</string>
+    <string name="sharing_body">Archivo yapxatata: %2$s, qillqatanaka: %1$d</string>
+    <string name="sharing_large_file">Aka archivox jach\'awa (%1$s). Walja email servicionakax 20 MB jilat archivonak janiw katuqkiti.</string>
+    <string name="sharing_app_missing">Aka aplicacionax janiw jist\'araskiti. Yaqha ajllim.</string>
+    <string name="sharing_file_expired">Archivox janiw utjxiti. Wasitat luram.</string>
+    <string name="sharing_saved">Archivox imatawa</string>
+    <string name="sharing_save_failed">Archivox janiw imaskaspati. Wasitat yant\'am.</string>
+    <string name="sharing_history_title">Apayat ukat laqit archivonaka</string>
+    <string name="sharing_history_empty">Janiw archivonakax utjkiti</string>
+    <string name="sharing_history_note">Aka listax janiw archivo puritapa uñachaykiti.</string>
+    <string name="sharing_history_other_app">Yaqha aplicación</string>
+    <string name="sharing_history_encrypted">Cifrata</string>
+</resources>

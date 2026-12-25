@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Minɛn marayɔrɔ fara. Yɔrɔ dɔ lankolon ka a lajɛ tugun.</string>
+    <string name="errors_save_failed">Marali ma se ka kɛ. A lajɛ tugun.</string>
+    <string name="errors_settings_unreadable">Labɛnw tɛ se ka kalan. A lajɛ tugun.</string>
+    <string name="errors_settings_reset">Labɛnw tiɲɛna, u seginna u cogo kɔrɔ la. U lajɛ.</string>
+</resources>

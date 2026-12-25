@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">هنوز هیچ موقعیتی نیست</string>
+    <string name="locations_no_match">هیچ موقعیتی با فلتر شما مطابقت ندارد.</string>
+    <string name="locations_new_title">موقعیت جدید</string>
+    <string name="locations_coordinates_label">مختصات</string>
+    <string name="locations_coordinates_get">دریافت مختصات</string>
+    <string name="locations_latitude">عرض جغرافیایی</string>
+    <string name="locations_longitude">طول جغرافیایی</string>
+    <string name="locations_accuracy">دقت</string>
+    <string name="locations_accuracy_meters">دقت (m)</string>
+    <string name="locations_measured">زمان اندازه‌گیری</string>
+    <string name="locations_coordinates_explanation">برنامه موقعیت این دستگاه را تا ۳۰ ثانیه می‌خواند و دقیق‌ترین نتیجه را نگه می‌دارد.</string>
+    <string name="locations_precise">دقیق</string>
+    <string name="locations_approximate">تقریبی</string>
+    <string name="locations_failed">موقعیت مشخص نشد.</string>
+    <string name="locations_off">موقعیت‌یابی در این دستگاه خاموش است.</string>
+    <string name="locations_permission_off">برنامه اجازه استفاده از موقعیت این دستگاه را ندارد. می‌توانید در تنظیمات اجازه دهید.</string>
+    <string name="locations_item_choose">انتخاب موقعیت‌ها</string>
+</resources>

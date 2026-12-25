@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Janiw chiqanakax utjkiti</string>
+    <string name="locations_no_match">Janiw kuna chiqas thaqatamampix chikañchaskiti.</string>
+    <string name="locations_new_title">Machaq chiqa</string>
+    <string name="locations_coordinates_label">Coordenadanaka</string>
+    <string name="locations_coordinates_get">Coordenadanak apsuña</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Chiqapa</string>
+    <string name="locations_accuracy_meters">Chiqapa (m)</string>
+    <string name="locations_measured">Tupuwi pacha</string>
+    <string name="locations_coordinates_explanation">Aplicacionax aka dispositivon chiqap 30 segundokam uñji ukat juk\'amp chiqap apsutap imi.</string>
+    <string name="locations_precise">Chiqapa</string>
+    <string name="locations_approximate">Niya chiqapa</string>
+    <string name="locations_failed">Janiw chiqax uñt\'askänti.</string>
+    <string name="locations_off">Aka dispositivonx ubicacionax jist\'antatawa.</string>
+    <string name="locations_permission_off">Aplicacionax janiw aka dispositivon chiqap apnaqkaspati. Configuracionan jaysasmawa.</string>
+    <string name="locations_item_choose">Chiqanak ajlliña</string>
+</resources>

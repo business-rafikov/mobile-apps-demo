@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Sâra sauvegarde</string>
+    <string name="data_backup_content">Sauvegarde ni ayeke na ambëtï, afoto na ago ti mo kue, me aparamètre ayeke dä pëpe.</string>
+    <string name="data_operation_running">Mbeni kua nde ayeke tambûla ngbâ. Ku juska a hûnzi.</string>
+    <string name="data_restore">Kîri na sauvegarde</string>
+    <string name="data_restore_choose">Soro fishie ti sauvegarde</string>
+    <string name="data_restore_wrong_password">Mot de passe ni ayeke nzoni pëpe</string>
+    <string name="data_restore_not_backup">Fishie so abuba wala ayeke sauvegarde ti app so pëpe.</string>
+    <string name="data_restore_newer">A sâra sauvegarde so na finî version ti app ni. Leke app ni kôzo.</string>
+    <string name="data_restore_merge">Zia na ndö ti aye so ayeke dä</string>
+    <string name="data_restore_merge_text">Tongana mbëtï ayeke na yâ ti use kue, a yeke bata version so a changé ndângbâ ni.</string>
+    <string name="data_restore_replace">Changé aye so ayeke dä</string>
+    <string name="data_restore_replace_text">A yeke hûnzi kôzo aye kue so ayeke na yâ ti app ni fadesô.</string>
+    <string name="data_restore_done">A kîri na sauvegarde ni awe.</string>
+    <string name="data_restore_links">Azo ti sarango tënë so atingbi na zo ti telefône mbeni pëpe: %1$d</string>
+    <string name="data_retention_keep">Bata ambëtï ngoi</string>
+    <string name="data_retention_forever">Lâkûê lâkûê</string>
+    <string name="data_retention_custom">Wüngö tî lâ sô mo yê</string>
+    <string name="data_retention_interval">Hûnzi ambëtï sô ngoi nî ahön</string>
+    <string name="data_interval_daily">Lâ ôko ôko</string>
+    <string name="data_interval_weekly">Yenga ôko ôko</string>
+    <string name="data_interval_biweekly">Yenga 2 ôko ôko</string>
+    <string name="data_interval_monthly">Nze ôko ôko (lâ 30)</string>
+    <string name="data_retention_tasks">Hûnzi akusala sô ngoi nî ahön</string>
+    <string name="data_retention_count">Ambëtï tî hûnzi fadesô: %1$s</string>
+    <string name="data_retention_count_tasks">Akusala tî hûnzi fadesô: %1$s</string>
+    <string name="data_retention_notice">Na yâ tî akodro mîngi, andia tî lapôo na tî kontabilitë ahûnda tî bata ambëtï tî büzë ngû mîngi. A yeke kua tî mo tî sâra ye alîngbi na âla.</string>
+    <string name="data_reminder">Dango bê tî sauvegarde</string>
+    <string name="data_reminder_off">Akânga</string>
+    <string name="data_reminder_text">Aninga awe sauvegarde asâra pëpe. Töngana masïni sô agirisa wala afûti, asango tî mo ngâ ayeke girisa.</string>
+    <string name="data_delete_all">Hûnzi asango kûê</string>
+    <string name="data_delete_all_text">Asango kûê na aparamètre tî app sô ayeke hûnzi na ndö tî masïni sô. Afichier sô mo bata wala mo tokua ayeke ngbâ.</string>
+    <string name="data_storage_alert">Ndo ti batango ye ayeke nduru ti si: %1$s angba. Na lege so, a lingbi ti hunzi fade fade. Zi mbeni ndo, wala sara sauvegarde na mo hûnzi ambëtï ti giriri wala kiri na “%2$s” na gbe ni.</string>
+    <string name="data_storage_settings">Aparamètre ti ndo ti batango</string>
+    <string name="data_settings_open">Aparamètre ti asango</string>
+    <string name="data_storage_close">Kanga</string>
+    <string name="data_damaged">Asango tî app sô abuba. A hûnzi ye oko pëpe.</string>
+</resources>

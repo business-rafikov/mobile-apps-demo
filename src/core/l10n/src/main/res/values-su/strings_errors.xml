@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Panyimpenan alat pinuh. Kosongkeun sababaraha rohangan sarta cobian deui.</string>
+    <string name="errors_save_failed">Gagal nyimpen. Cobian deui.</string>
+    <string name="errors_settings_unreadable">Setélan teu bisa dibaca. Cobian deui.</string>
+    <string name="errors_settings_reset">Setélan ruksak sarta geus direset. Pariksa deui.</string>
+</resources>

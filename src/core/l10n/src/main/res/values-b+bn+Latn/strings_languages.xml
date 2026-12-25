@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Bengali (Latin)</string>
+    <string name="languages_group_africa_european">Offrikaa – iuropeey bhaashaa</string>
+    <string name="languages_group_europe">Iurop</string>
+    <string name="languages_group_africa_indigenous">Offrikaa – sthaaneey bhaashaa</string>
+    <string name="languages_group_central_asia">Madhy eshiyaa</string>
+    <string name="languages_group_east_asia">Poorb eshiyaa</string>
+    <string name="languages_group_south_asia">Bhaarat, paakistaan o pratibeshee desh</string>
+    <string name="languages_group_latin_america">Laatin aamerikaa</string>
+    <string name="languages_group_middle_east">Moddhyopraachy</string>
+    <string name="languages_group_southeast_asia">Dakshin-poorb eshiyaa</string>
+    <string name="languages_country_section">%1$s-er bhaashaa</string>
+    <string name="languages_country_section_unknown">Prostabito bhaashaa</string>
+</resources>

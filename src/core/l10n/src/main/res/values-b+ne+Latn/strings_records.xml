@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ahilesamm kunai record chhain</string>
+    <string name="records_empty_body_add">Tapaailey thapekaa recordharoo yahaan dekhinchhan.</string>
+    <string name="records_load_failed">Recordharoo load hun sakenan.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kunai pani</string>
+    <string name="records_no_match">Tapaaeenko khoj vaa filtersang milne kunai record chhain.</string>
+    <string name="records_clear_search_and_filters">Khoj ra filter hataaunuhos</string>
+    <string name="records_delete_title">Yo record metaaune?</string>
+    <string name="records_delete_body">Yasakaa photo, audio clip, link ra save nagarieka parivartan pani metaaine chhan. Yasalaaee phirtaa garn sakindain.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Chhaanieka recordharu metaaune?</string>
+    <string name="records_delete_many_body">Tiniharuka photo, audio clip, link ra save nagarieka parivartan pani metaaine chhan. Yasalaaee phirtaa garn sakindain.</string>
+    <string name="records_selected_count">Chhaanieka: %1$d</string>
+    <string name="records_select_all">Sabai chhaannuhos</string>
+    <string name="records_delete_failed">Metaauna sakiena. Pheri prayaas garnuhos.</string>
+    <string name="records_missing">Yo record ab chhaina.</string>
+    <string name="records_item_none">Kunai record chhaina</string>
+    <string name="records_item_choose">Record chhaannuhos</string>
+    <string name="records_filter_more">Thap filter</string>
+    <string name="records_filter_form_body">Tapaaeenle prayog gareko pratyek samoohmaa kamteemaa ek chhanotsanga milne record dekhaaunchha. Shreneemaa tyasakaa upashrenee pani samaavesh hunchhan.</string>
+    <string name="records_filter_task_types">Kaamkaa prakaar</string>
+    <string name="records_filter_apply">Record dekhaaunuhos</string>
+</resources>

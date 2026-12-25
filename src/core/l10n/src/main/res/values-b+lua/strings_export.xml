@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Mushindu</string>
+    <string name="export_file_summary">Mu tshikoso</string>
+    <string name="export_file_created">Tshienzela</string>
+    <string name="export_count">Mikanda: %1$d</string>
+    <string name="export_format_xlsx">Dibeji dia makumi (XLSX)</string>
+    <string name="export_format_csv">Tablo mupepele (CSV)</string>
+    <string name="export_format_txt">Mufundu wa kubala (TXT)</string>
+    <string name="export_include_photos">Tekamu bafoto</string>
+    <string name="export_include_audio">Tekamu mêyi</string>
+    <string name="export_state_protected">Nebakube bifishie ne dîyi disokoka.</string>
+    <string name="export_state_unprotected">Kabakukuba bifishie to. Muntu yonso wapeta fishie udi mua kumubala, nansha mudimu wa mikenji anyi wa email.</string>
+    <string name="export_password_label">Mot de passe</string>
+    <string name="export_password_show">Leja mot de passe</string>
+    <string name="export_password_hide">Sokoka mot de passe</string>
+    <string name="export_password_generate">Enza mot de passe</string>
+    <string name="export_password_too_short">Enza ne maleta %1$d anyi kupita.</string>
+    <string name="export_password_weak">Mot de passe mutekete</string>
+    <string name="export_password_medium">Mot de passe wa munkatshi</string>
+    <string name="export_password_strong">Mot de passe mukole</string>
+    <string name="export_password_guidance">Tuma mot de passe mu njila mukuabu, ki ng\'wa fishie to. Muntu wamuangata udi dijinga ne programe udi unzulula bifishie bia ZIP bikanga ne AES, bu 7-Zip, WinRAR anyi Keka.</string>
+    <string name="export_notice_title">Kumpala kua kupatula</string>
+    <string name="export_notice_body">• Fishie udi upatuka mu bukubi bua aplikasion eu.\n• Wewe ke udi ne bujitu bua muntu udi umuangata ne mushindu uudi umutuma.\n• Malu a muntu matuma ku mikenji anyi ku email adi mua kuikala ku mukenji wa bukubi bua malu.</string>
+    <string name="export_notice_hide">Kuleji kabidi to</string>
+    <string name="export_create">Enza fishie</string>
+    <string name="export_phase_preparing">Udi ulongolola…</string>
+    <string name="export_phase_records">Udi ufunda mikanda…</string>
+    <string name="export_phase_attachments">Udi usakidila bafoto ne mêyi…</string>
+    <string name="export_phase_finishing">Udi ujikija…</string>
+    <string name="export_failed">Fishie kenzeki to. Teta kabidi.</string>
+    <string name="export_storage_full">Muaba kawukumbani to. Umbusha %1$s anyi kupita, pashishe teta kabidi.</string>
+    <string name="export_ready">Fishie mmulongolola.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

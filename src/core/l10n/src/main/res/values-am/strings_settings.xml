@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">አጠቃላይ</string>
+    <string name="settings_section_data">ውሂብ</string>
+    <string name="settings_language">የመተግበሪያ ቋንቋ</string>
+    <string name="settings_system_default">የስርዓት ነባሪ</string>
+    <string name="settings_region">የክልል ቅርጸት</string>
+    <string name="settings_theme">ገጽታ</string>
+    <string name="settings_theme_light">ብሩህ</string>
+    <string name="settings_theme_dark">ጨለማ</string>
+    <string name="settings_currency_change">አስቀድመው የገቡ መጠኖች ቁጥራቸው አይቀየርም፣ በአዲሱ ገንዘብ ብቻ ይታያሉ።</string>
+    <string name="settings_icon_style">የአዶ ዘይቤ</string>
+    <string name="settings_icon_multicolored">ባለብዙ ቀለም</string>
+    <string name="settings_icon_black_white">ጥቁር እና ነጭ</string>
+    <string name="settings_export_format">ነባሪ ቅርጸት</string>
+    <string name="settings_export_delimiter">የCSV መለያ</string>
+    <string name="settings_delimiter_region">በክልል መሠረት</string>
+    <string name="settings_delimiter_comma">ኮማ (,)</string>
+    <string name="settings_delimiter_semicolon">ሰሚኮለን (;)</string>
+    <string name="settings_delimiter_tab">ታብ</string>
+    <string name="settings_export_language">የመላኪያ ቋንቋ</string>
+    <string name="settings_same_as_app">ከመተግበሪያው ጋር ተመሳሳይ</string>
+    <string name="settings_export_region">የመላኪያ ክልል ቅርጸት</string>
+    <string name="settings_export_machine">ለኮምፒውተሮች (ISO)</string>
+    <string name="settings_export_value_keys">የእሴት ኮዶችን አካትት</string>
+    <string name="settings_export_recipient">ነባሪ የኢሜይል ተቀባይ</string>
+    <string name="settings_export_subject">የኢሜይል ርዕሰ ጉዳይ</string>
+    <string name="settings_export_notice">ከመላክ በፊት የግላዊነት ማስታወቂያ አሳይ</string>
+    <string name="settings_search_accents">ፍለጋ የድምፅ ምልክቶችን ችላ ይላል</string>
+</resources>

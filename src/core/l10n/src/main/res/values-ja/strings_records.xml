@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">記録はまだありません</string>
+    <string name="records_empty_body_add">追加した記録がここに表示されます。</string>
+    <string name="records_load_failed">記録を読み込めませんでした。</string>
+    <string name="records_list_field">%1$s：%2$s</string>
+    <string name="records_sort_label">並べ替え：%1$s</string>
+    <string name="records_filter_value">%1$s：%2$s</string>
+    <string name="records_filter_any">すべて</string>
+    <string name="records_no_match">検索またはフィルタに一致する記録はありません。</string>
+    <string name="records_clear_search_and_filters">検索とフィルタをクリア</string>
+    <string name="records_delete_title">この記録を削除しますか？</string>
+    <string name="records_delete_body">写真、音声クリップ、関連付け、未保存の変更も削除されます。この操作は元に戻せません。</string>
+    <string name="records_delete_photos">写真：%1$d</string>
+    <string name="records_delete_clips">音声クリップ：%1$d</string>
+    <string name="records_delete_many_title">選択した記録を削除しますか？</string>
+    <string name="records_delete_many_body">それらの写真、音声クリップ、関連付け、未保存の変更も削除されます。この操作は元に戻せません。</string>
+    <string name="records_selected_count">選択中：%1$d</string>
+    <string name="records_select_all">すべて選択</string>
+    <string name="records_delete_failed">削除できませんでした。もう一度お試しください。</string>
+    <string name="records_missing">この記録はもう存在しません。</string>
+    <string name="records_item_none">記録なし</string>
+    <string name="records_item_choose">記録を選択</string>
+    <string name="records_filter_more">その他のフィルター</string>
+    <string name="records_filter_form_body">使用する各グループで、選択肢の少なくとも1つに一致する記録を表示します。カテゴリにはサブカテゴリも含まれます。</string>
+    <string name="records_filter_task_types">タスクの種類</string>
+    <string name="records_filter_apply">記録を表示</string>
+</resources>

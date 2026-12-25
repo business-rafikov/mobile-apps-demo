@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Ïrï</string>
+    <string name="domain_fields_description_label">Tënë na ndö ni</string>
+    <string name="domain_fields_rate_label">Pourcentage</string>
+    <string name="domain_fields_enabled_label">A zî ni</string>
+    <string name="domain_fields_phone_label">Telefôni</string>
+    <string name="domain_fields_photos_label">Afoto</string>
+    <string name="domain_fields_voice_notes_label">Go so a gbû</string>
+    <string name="domain_fields_reference_qr_label">QR ti référence</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

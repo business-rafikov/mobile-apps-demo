@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Looi backup</string>
+    <string name="data_backup_content">Backup anɔŋ gɔ̈tdu ëbɛ̈n, thura ku rööl, ku acïn settings thïn.</string>
+    <string name="data_operation_running">Luɔi dɛ̈t aŋot ke luui. Tit ɣɛt të thök yen.</string>
+    <string name="data_restore">Dhuk tënë backup</string>
+    <string name="data_restore_choose">Lɔc athör backup</string>
+    <string name="data_restore_wrong_password">Password acïï la cök</string>
+    <string name="data_restore_not_backup">Athör kënë acï riääk wala acie backup de app kënë.</string>
+    <string name="data_restore_newer">Backup kënë acï looi në version yam de app. Kɔŋ app cɔl aye yam.</string>
+    <string name="data_restore_merge">Mat në käŋ tɔ̈u</string>
+    <string name="data_restore_merge_text">Te tɔ̈u gät kedhie karou, ka muk version cï waar ciëën.</string>
+    <string name="data_restore_replace">Waar käŋ tɔ̈u</string>
+    <string name="data_restore_replace_text">Käŋ ëbɛ̈n tɔ̈u në app yic emɛn aa kɔŋ nyaai.</string>
+    <string name="data_restore_done">Backup acï dhuk.</string>
+    <string name="data_restore_links">Kɔc ë jam këc bɛɛr rek ke raan ë telepon: %1$d</string>
+    <string name="data_retention_keep">Tɔ̈ɔ̈u gɔ̈t ɣän</string>
+    <string name="data_retention_forever">Akölriɛ̈ɛ̈c</string>
+    <string name="data_retention_custom">Akuën ë nïn kuany yïn</string>
+    <string name="data_retention_interval">Nyaai gɔ̈t cï thöök</string>
+    <string name="data_interval_daily">Aköl thok</string>
+    <string name="data_interval_weekly">Wïk thok</string>
+    <string name="data_interval_biweekly">Wïk 2 thok</string>
+    <string name="data_interval_monthly">Pɛɛi thok (nïn 30)</string>
+    <string name="data_retention_tasks">Nyaai luɔi cï thöök</string>
+    <string name="data_retention_count">Gɔ̈t bï nyaai emɛn: %1$s</string>
+    <string name="data_retention_count_tasks">Luɔi bï nyaai emɛn: %1$s</string>
+    <string name="data_retention_notice">Bɛ̈ɛ̈i juëc yiic, lööŋ ke athör ku kuën wëu aa wïc bï gɔ̈t ke luɔi tɔ̈ɔ̈u run juëc. Ee luɔidu bï yïn lööŋ kuany cök.</string>
+    <string name="data_reminder">Tääu nhom backup</string>
+    <string name="data_reminder_off">Acï thiɔ̈k</string>
+    <string name="data_reminder_text">Acïn backup cï looi nïn juëc. Na määr kë luɔi kënë ka riääk, ke käkku aa määr aya.</string>
+    <string name="data_delete_all">Nyaai käŋ ëbɛ̈n</string>
+    <string name="data_delete_all_text">Käŋ ëbɛ̈n ku settings ke app kënë aabï nyaai në kë luɔi kënë yic. Pail cï ke tɔ̈ɔ̈u ka cï ke tooc aa döŋ.</string>
+    <string name="data_storage_alert">Tɛ̈ de muk acï thiɔ̈k ke thiäŋ: %1$s adɔ̈ŋ. Na lɔ këlä, ke abï thök ëmën. Nyaai käŋ, tɛ̈dë looi backup ku nyaai gɔ̈t thɛɛr tɛ̈dë kuɔr “%2$s”.</string>
+    <string name="data_storage_settings">Settings ke tɛ̈ de muk</string>
+    <string name="data_settings_open">Settings ke data</string>
+    <string name="data_storage_close">Thiök</string>
+    <string name="data_damaged">Käŋ ke app kënë aacï riääk. Acïn kë cï nyaai.</string>
+</resources>

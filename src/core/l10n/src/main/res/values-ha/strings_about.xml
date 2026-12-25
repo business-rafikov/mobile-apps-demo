@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code alamar kasuwanci ce mai rijista ta DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Sharuɗɗan Amfani</string>
+    <string name="about_legal_privacy">Manufar Sirri</string>
+    <string name="about_legal_addendum">Ƙarin sharuɗɗa</string>
+    <string name="about_title">Game da manhaja</string>
+    <string name="about_contacts">Tuntuɓar mai haɓakawa</string>
+    <string name="about_contacts_subject">Tambaya game da %1$s</string>
+    <string name="about_contacts_hint">Ana aika saƙonni ta manhajar da kuka zaɓa, kuma manufar sirrinta ce ke aiki. Kada ku aika bayanan sirri na wasu mutane.</string>
+    <string name="about_open_failed">Babu manhajar da za ta iya buɗe wannan.</string>
+    <string name="about_copy">Kwafa</string>
+    <string name="about_version">Sigar manhaja</string>
+    <string name="about_copyright">© %1$s %2$s. An kiyaye duk haƙƙoƙi.</string>
+    <string name="about_licences">Lasisin open-source</string>
+    <string name="about_diagnostics_send">Aika bayanan bincike</string>
+    <string name="about_diagnostics_clear">Share rikodin bincike</string>
+    <string name="about_diagnostics_preview">Wannan ne daidai abin da za a aika.</string>
+    <string name="about_diagnostics_empty">Rikodin babu komai.</string>
+</resources>

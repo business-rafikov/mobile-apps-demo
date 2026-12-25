@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Mailaka</string>
+    <string name="sharing_target_more">Hafa…</string>
+    <string name="sharing_target_save">Tehirizo ao amin\'ny fitaovana</string>
+    <string name="sharing_subject">%1$s – famoahana angona, %2$s</string>
+    <string name="sharing_body">Rakitra miaraka: %2$s, firaketana: %1$d</string>
+    <string name="sharing_large_file">Lehibe ity rakitra ity (%1$s). Maro ny serivisy mailaka tsy mandray mihoatra ny 20 MB.</string>
+    <string name="sharing_app_missing">Tsy nisokatra ity rindranasa ity. Misafidiana hafa.</string>
+    <string name="sharing_file_expired">Tsy misy intsony ny rakitra. Mamorona indray.</string>
+    <string name="sharing_saved">Voatahiry ny rakitra</string>
+    <string name="sharing_save_failed">Tsy voatahiry ny rakitra. Andramo indray.</string>
+    <string name="sharing_history_title">Rakitra naondrana sy nozaraina</string>
+    <string name="sharing_history_empty">Mbola tsy misy rakitra</string>
+    <string name="sharing_history_note">Tsy asehon\'ity lisitra ity raha tonga ny rakitra.</string>
+    <string name="sharing_history_other_app">Rindranasa hafa</string>
+    <string name="sharing_history_encrypted">Voafina</string>
+</resources>

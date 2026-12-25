@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Vipengee</string>
+    <string name="home_section_tasks">Kazi</string>
+    <string name="home_section_contacts">Anwani</string>
+    <string name="home_section_groups">Vikundi</string>
+    <string name="home_section_categories">Kategoria</string>
+    <string name="home_section_locations">Maeneo</string>
+    <string name="home_section_settings">Mipangilio</string>
+    <string name="home_action_new_item">Kipengee kipya</string>
+</resources>

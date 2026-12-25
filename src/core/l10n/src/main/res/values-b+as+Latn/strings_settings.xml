@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Xadharon</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Appor bhaxa</string>
+    <string name="settings_system_default">Systemor default</string>
+    <string name="settings_region">Onsolor format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Pohor</string>
+    <string name="settings_theme_dark">Garh</string>
+    <string name="settings_currency_change">Itimodhye bhorowa porimanor xonkhya ekei thake, kewol notun mudrat dekhuwa hoy.</string>
+    <string name="settings_icon_style">Iconor xoili</string>
+    <string name="settings_icon_multicolored">Bohurongi</string>
+    <string name="settings_icon_black_white">Kola aru boga</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV bibhajok</string>
+    <string name="settings_delimiter_region">Onsol onuxori</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Roptanir bhaxa</string>
+    <string name="settings_same_as_app">Appor dore eke</string>
+    <string name="settings_export_region">Roptanir onsol format</string>
+    <string name="settings_export_machine">Computeror babe (ISO)</string>
+    <string name="settings_export_value_keys">Manor code ontorbhukto korok</string>
+    <string name="settings_export_recipient">Default email prapok</string>
+    <string name="settings_export_subject">Emailor bixoy</string>
+    <string name="settings_export_notice">Roptanir agote goponiyotar janoni dekhuwaok</string>
+    <string name="settings_search_accents">Xondhane accent upekkha kore</string>
+</resources>

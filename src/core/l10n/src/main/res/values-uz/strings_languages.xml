@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Oʻzbekcha</string>
+    <string name="languages_group_africa_european">Afrika – Yevropa tillari</string>
+    <string name="languages_group_europe">Yevropa</string>
+    <string name="languages_group_africa_indigenous">Afrika – mahalliy tillar</string>
+    <string name="languages_group_central_asia">Markaziy Osiyo</string>
+    <string name="languages_group_east_asia">Sharqiy Osiyo</string>
+    <string name="languages_group_south_asia">Hindiston, Pokiston va qoʻshni mamlakatlar</string>
+    <string name="languages_group_latin_america">Lotin Amerikasi</string>
+    <string name="languages_group_middle_east">Yaqin Sharq</string>
+    <string name="languages_group_southeast_asia">Janubi-Sharqiy Osiyo</string>
+    <string name="languages_country_section">%1$s tillari</string>
+    <string name="languages_country_section_unknown">Tavsiya etilgan tillar</string>
+</resources>

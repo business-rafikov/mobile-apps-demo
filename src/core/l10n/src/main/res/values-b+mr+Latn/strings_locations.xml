@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ajoon konatehee thikaan naahee</string>
+    <string name="locations_no_match">Tumachyaa filterashee julanaare thikaan naahee.</string>
+    <string name="locations_new_title">Naveen thikaan</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank ghyaa</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Rekhaansh</string>
+    <string name="locations_accuracy">Achookataa</string>
+    <string name="locations_accuracy_meters">Achookataa (m)</string>
+    <string name="locations_measured">Mojnyachi vel</string>
+    <string name="locations_coordinates_explanation">App yaa devicechee jaagaa 30 secondaanparyant vaachate aani sarvaat achook nikaal thevate.</string>
+    <string name="locations_precise">Achook</string>
+    <string name="locations_approximate">Andaaje</string>
+    <string name="locations_failed">Jaagaa thharavataa aalee naahee.</string>
+    <string name="locations_off">Yaa devicevar location band aahe.</string>
+    <string name="locations_permission_off">App yaa device-che location vaaparoo shakat naahee. Tumhee settingsmadhye paravaanagee deoo shakataa.</string>
+    <string name="locations_item_choose">Thikaane nivadaa</string>
+</resources>

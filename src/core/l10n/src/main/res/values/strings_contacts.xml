@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown instead of the list while no contact exists. Max 40 characters. -->
+    <string name="contacts_empty_title">No contacts yet</string>
+    <!-- Shown under contacts_empty_title. Max 120 characters. -->
+    <string name="contacts_empty_body">Contacts you add appear here.</string>
+    <!-- Shown instead of the list when the filter matches no contact by name or phone number; a Clear button follows. Max 80 characters. -->
+    <string name="contacts_no_match">No contacts match your search.</string>
+    <!-- Title of the form of a new contact. Max 30 characters. -->
+    <string name="contacts_new_title">New contact</string>
+    <!-- Button in the contact form that opens the menu of messaging services to add a field for. Max 30 characters. -->
+    <string name="contacts_add_messenger">Add messenger</string>
+    <!-- Label of the contact field for any other messaging service (the user enters its name and the ID). Max 30 characters. -->
+    <string name="contacts_messenger_other">Other messenger</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_whatsapp">WhatsApp</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_telegram">Telegram</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_wechat">WeChat</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_facebook">Facebook</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_snapchat">Snapchat</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_zalo">Zalo</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_line">LINE</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_kakaotalk">KakaoTalk</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_viber">Viber</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_discord">Discord</string>
+    <!-- Brand name of the messaging service; never translated. -->
+    <string name="contacts_messenger_slack">Slack</string>
+    <!-- Button in the form of a new contact that opens the phone's contacts to copy a name and number from. Max 40 characters. -->
+    <string name="contacts_from_phone">Choose from phone contacts</string>
+    <!-- Short message when the picked phone contact cannot be read, or no contacts app exists. Max 60 characters. -->
+    <string name="contacts_from_phone_failed">This phone contact cannot be read.</string>
+    <!-- Title of the dialog when the picked phone contact was copied before. Max 30 characters. -->
+    <string name="contacts_already_copied_title">Already copied</string>
+    <!-- Text of that dialog. %1$s = the name of the existing contact in the app. Max 120 characters. -->
+    <string name="contacts_already_copied_body">This phone contact was already copied to %1$s. Open that contact?</string>
+    <!-- Button of that dialog that opens the existing contact. Max 20 characters. -->
+    <string name="contacts_open">Open</string>
+    <!-- Note above the form of a contact when its phone contact was picked again; buttons to take over the name and the number follow. Max 100 characters. -->
+    <string name="contacts_offer_text">This phone contact was picked again. Take over its details?</string>
+    <!-- Button of that note. %1$s = the name in the phone contact. Max 60 characters. -->
+    <string name="contacts_offer_use_name">Use name: %1$s</string>
+    <!-- Button of that note. %1$s = the phone number in the phone contact. Max 60 characters. -->
+    <string name="contacts_offer_use_phone">Use number: %1$s</string>
+    <!-- Line in the contact form of a contact copied from the phone's contacts. Max 40 characters. -->
+    <string name="contacts_device_link">Copied from a phone contact</string>
+    <!-- Button next to contacts_device_link that removes the link to the phone contact; the values stay. Max 20 characters. -->
+    <string name="contacts_device_unlink">Remove link</string>
+    <!-- In a contact's form, when it is in no group. Max 40 characters. -->
+    <string name="contacts_groups_none">No groups</string>
+    <!-- Button in a contact's form that opens the list of groups to choose several. Max 30 characters. -->
+    <string name="contacts_groups_choose">Choose groups</string>
+    <!-- In a record's form, when it has no related contacts. Max 40 characters. -->
+    <string name="contacts_item_none">No contacts</string>
+    <!-- Button in a record's form that opens the list of contacts to choose several. Max 30 characters. -->
+    <string name="contacts_item_choose">Choose contacts</string>
+    <!-- Text of the dialog when leaving the contact form with unsaved changes. Max 120 characters. -->
+    <string name="contacts_unsaved_body">Your changes to this contact are not saved yet. If you leave now, they are lost.</string>
+    <!-- Short message when saving a contact failed. Max 60 characters. -->
+    <string name="contacts_save_failed">The contact could not be saved. Try again.</string>
+    <!-- Shown instead of the form when the opened contact was deleted meanwhile. Max 80 characters. -->
+    <string name="contacts_missing">This contact no longer exists.</string>
+    <!-- Title of the confirmation before a contact is deleted. Max 40 characters. -->
+    <string name="contacts_delete_title">Delete this contact?</string>
+    <!-- Text of the confirmation before a contact is deleted; the numbers of assigned tasks and linked records may follow. Max 200 characters. -->
+    <string name="contacts_delete_body">Its group memberships and links are deleted too. Tasks and records stay; tasks assigned to it lose their assignee. This cannot be undone.</string>
+    <!-- Line in the delete confirmation. %1$d = number of tasks assigned to the contact (at least 1). Max 40 characters. -->
+    <string name="contacts_delete_tasks">Tasks assigned to it: %1$d</string>
+    <!-- Shown instead of the group list while no group exists. Max 40 characters. -->
+    <string name="contacts_group_empty_title">No groups yet</string>
+    <!-- Shown under contacts_group_empty_title. Max 120 characters. -->
+    <string name="contacts_group_empty_body">Groups you add appear here.</string>
+    <!-- Shown instead of the group list when the filter matches no group; a Clear button follows. Max 80 characters. -->
+    <string name="contacts_group_no_match">No groups match your search.</string>
+    <!-- Title of the form of a new group of contacts. Max 30 characters. -->
+    <string name="contacts_group_new_title">New group</string>
+    <!-- Label of the group's type (Sellers, Buyers, …). Max 20 characters. -->
+    <string name="contacts_group_type_label">Type</string>
+    <!-- Number of contacts in a group, in its list and form. %1$d = the number (may be 0). Max 30 characters. -->
+    <string name="contacts_group_members">Members: %1$d</string>
+    <!-- Text of the dialog when leaving the group form with unsaved changes. Max 120 characters. -->
+    <string name="contacts_group_unsaved_body">Your changes to this group are not saved yet. If you leave now, they are lost.</string>
+    <!-- Short message when saving a group failed. Max 60 characters. -->
+    <string name="contacts_group_save_failed">The group could not be saved. Try again.</string>
+    <!-- Shown instead of the form when the opened group was deleted meanwhile. Max 80 characters. -->
+    <string name="contacts_group_missing">This group no longer exists.</string>
+    <!-- Title of the confirmation before a group is deleted. Max 40 characters. -->
+    <string name="contacts_group_delete_title">Delete this group?</string>
+    <!-- Text of the confirmation before a group is deleted; the number of members may follow. Max 160 characters. -->
+    <string name="contacts_group_delete_body">The contacts stay; they only leave this group. This cannot be undone.</string>
+    <!-- Group type: people or businesses that sell to the user. Also the name of the default group. Max 30 characters. -->
+    <string name="contacts_group_type_sellers">Sellers</string>
+    <!-- Group type: people or businesses that buy from the user. Max 30 characters. -->
+    <string name="contacts_group_type_buyers">Buyers</string>
+    <!-- Group type: contractors hired for a job. Max 30 characters. -->
+    <string name="contacts_group_type_contractors">Contractors</string>
+    <!-- Group type: workers, employees. Max 30 characters. -->
+    <string name="contacts_group_type_workers">Workers</string>
+    <!-- Group type: managers. Max 30 characters. -->
+    <string name="contacts_group_type_managers">Managers</string>
+    <!-- Group type: people who owe the user money. Max 30 characters. -->
+    <string name="contacts_group_type_debtors">Debtors</string>
+    <!-- Group type: people the user owes money to. Max 30 characters. -->
+    <string name="contacts_group_type_creditors">Creditors</string>
+    <!-- Group type: customers (of a shop or trade). Max 30 characters. -->
+    <string name="contacts_group_type_customers">Customers</string>
+    <!-- Group type: clients (of a professional service). Max 30 characters. -->
+    <string name="contacts_group_type_clients">Clients</string>
+    <!-- Group type: service providers. Max 30 characters. -->
+    <string name="contacts_group_type_service_providers">Service providers</string>
+    <!-- Group type: vendors, suppliers. Max 30 characters. -->
+    <string name="contacts_group_type_vendors">Vendors</string>
+    <!-- Group type: any other kind of contact. Max 30 characters. -->
+    <string name="contacts_group_type_others">Others</string>
+    <!-- Line in the confirmation before a contact is deleted. %1$d = number of tasks the contact is related to (not as assignee). Max 60 characters. -->
+    <string name="contacts_delete_related_tasks">Tasks related to it: %1$d</string>
+    <!-- Button of the "Already copied" question when a contact is chosen for a task or record: the earlier copied contact is used. Max 30 characters. -->
+    <string name="contacts_already_copied_choose">Choose this contact</string>
+</resources>

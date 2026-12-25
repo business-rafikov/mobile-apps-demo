@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Kay telefono yupayqa manam allinchu. Allichay, utaq suyunta akllaspa yapasqa yupaykunata qichuy.</string>
+    <string name="form_phone_country_choose">Suyuta akllay</string>
+    <string name="form_phone_country_title">Yupaypa suyun</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Qayllapi llamk\'achisqa</string>
+    <string name="form_phone_country_all">Lliw suyukuna</string>
+    <string name="form_error_required">Necesario</string>
+    <string name="form_error_not_a_number">Huk yupayta qillqay.</string>
+    <string name="form_error_ambiguous_number">Kay yupayqa mana sut\'ichu. Decimalpaq %1$s llamk\'achiy, waranqa t\'aqanakunatataq ama churaychu.</string>
+    <string name="form_error_format">Formatoqa manam allinchu.</string>
+    <string name="form_error_below_min">Aswan pisillanpi %1$s kanan.</string>
+    <string name="form_error_above_max">Aswan achkallanpi %1$s kanan.</string>
+    <string name="form_error_phone_characters">Yupaykunata, +, ch\'usaq kitita, siq\'ikunata, paréntesis nisqakunatawan llamk\'achiy.</string>
+    <string name="form_error_email">name@example.com hina email direccionta qillqay.</string>
+    <string name="form_error_no_currency">Manam qullqi akllasqachu. Ajustespi akllay.</string>
+    <string name="form_error_scan">Kay kodigoqa mana llamk\'achikunmanchu. Watiqmanta ñawinchay.</string>
+    <string name="form_error_value">Kay chaniqa mana llamk\'achikunmanchu. Watiqmanta qillqay.</string>
+    <string name="form_error_messenger_no_phone">Kay servicioqa manam telefono yupaywan runakunata maskanchu. Usuario sutita qillqay.</string>
+    <string name="form_error_messenger_username">Kay usuario suti utaq ID-qa manam allinchu kay serviciopaq.</string>
+    <string name="form_error_messenger_link">Kay enlaceqa manam kay serviciopa perfil enlacenchu.</string>
+    <string name="form_error_messenger_workspace">Workspace sutinta direccionninmanta qillqay (suti.slack.com).</string>
+    <string name="form_error_messenger_name">Mensajeriapa sutinta qillqay (50 sananchakama).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Aswan pisillanpi %d sananchata qillqay.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Aswan achkallanpi %d sanancha.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Aswan achkallanpi %d decimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Aswan pisillanpi %d opcionta akllay.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Aswan achkallanpi %d opcionta akllay.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Mana churasqa</string>
+    <string name="form_boolean_yes">Arí</string>
+    <string name="form_boolean_no">Manam</string>
+    <string name="form_action_clear">Pichay</string>
+    <string name="form_time_title">Pachata akllay</string>
+    <string name="form_currency_title">Qullqi</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefono yupay</string>
+    <string name="form_messenger_kind_username">Usuario suti</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mensajería</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Miembro ID</string>
+    <string name="form_scan_none">Manaraq imapas ñawinchasqachu</string>
+    <string name="form_scan_read">Rikch\'aymanta ñawinchay</string>
+    <string name="form_scan_read_again">Watiqmanta ñawinchay</string>
+    <string name="form_scan_format">Formato: %1$s</string>
+    <string name="form_photos_label">Fotokuna</string>
+    <string name="form_clips_label">Audiokuna</string>
+</resources>

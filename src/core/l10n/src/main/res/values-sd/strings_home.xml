@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">شيون</string>
+    <string name="home_section_tasks">ڪم</string>
+    <string name="home_section_contacts">رابطا</string>
+    <string name="home_section_groups">گروپ</string>
+    <string name="home_section_categories">قسمون</string>
+    <string name="home_section_locations">جايون</string>
+    <string name="home_section_settings">سيٽنگون</string>
+    <string name="home_action_new_item">نئين شيءِ</string>
+</resources>

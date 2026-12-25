@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Sumaryo</string>
+    <string name="export_file_created">Ginawa</string>
+    <string name="export_count">Saray rekord: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Simplin tabla (CSV)</string>
+    <string name="export_format_txt">Nabasan teksto (TXT)</string>
+    <string name="export_include_photos">Ilaktip iray litrato</string>
+    <string name="export_include_audio">Ilaktip iray audio clip</string>
+    <string name="export_state_protected">Naprotektaan na password iray file.</string>
+    <string name="export_state_unprotected">Ag naprotektaan iray file. Siopaman ya makaala na file so makabasa ed satan, pati say serbisyo na mensahe odino email.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Ipanengneng so password</string>
+    <string name="export_password_hide">Iyamot so password</string>
+    <string name="export_password_generate">Manggawa na password</string>
+    <string name="export_password_too_short">Mangusar na ag onkulang ed %1$d karakter.</string>
+    <string name="export_password_weak">Makapuy a password</string>
+    <string name="export_password_medium">Katamtaman a password</string>
+    <string name="export_password_strong">Mabiskeg a password</string>
+    <string name="export_password_guidance">Ipawit so password ed arum a paraan nen say file. Kaukolan na mangawat so programa ya manlukas na ZIP file ya aka-encrypt ed AES, singa 7-Zip, WinRAR odino Keka.</string>
+    <string name="export_notice_title">Antis ya man-export</string>
+    <string name="export_notice_body">• Onpaway so file ed proteksyon na sayan app.\n• Sika so walaan na ebat no siopa so mangawat tan no panon mon ipawit.\n• Say personal a datos ya impawit ed messenger odino email nayarin sakop na ganggan ed proteksyon na datos.</string>
+    <string name="export_notice_hide">Agla ipanengneng lamet</string>
+    <string name="export_create">Gawaen so file</string>
+    <string name="export_phase_preparing">Manpaparaan…</string>
+    <string name="export_phase_records">Isusulat iray rekord…</string>
+    <string name="export_phase_attachments">Iyaarum iray litrato tan audio clip…</string>
+    <string name="export_phase_finishing">Sasampoten…</string>
+    <string name="export_failed">Ag agawa so file. Pasubokan lamet.</string>
+    <string name="export_storage_full">Kulang so puesto. Mangiter na ag onkulang ed %1$s tan pasubokan lamet.</string>
+    <string name="export_ready">Akaparaan la so file.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

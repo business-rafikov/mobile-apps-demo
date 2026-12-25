@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Tsari</string>
+    <string name="export_file_summary">Taƙaitawa</string>
+    <string name="export_file_created">An ƙirƙira</string>
+    <string name="export_count">Rikodi: %1$d</string>
+    <string name="export_format_xlsx">Maƙunsar lissafi (XLSX)</string>
+    <string name="export_format_csv">Tebur mai sauƙi (CSV)</string>
+    <string name="export_format_txt">Rubutu mai karantuwa (TXT)</string>
+    <string name="export_include_photos">Haɗa hotuna</string>
+    <string name="export_include_audio">Haɗa sautuka</string>
+    <string name="export_state_protected">Za a kare fayiloli da kalmar sirri.</string>
+    <string name="export_state_unprotected">Ba za a kare fayiloli ba. Duk wanda ya sami fayil ɗin zai iya karanta shi, har da kamfanin saƙo ko imel.</string>
+    <string name="export_password_label">Kalmar sirri</string>
+    <string name="export_password_show">Nuna kalmar sirri</string>
+    <string name="export_password_hide">Ɓoye kalmar sirri</string>
+    <string name="export_password_generate">Ƙirƙiri kalmar sirri</string>
+    <string name="export_password_too_short">Yi amfani da aƙalla haruffa %1$d.</string>
+    <string name="export_password_weak">Kalmar sirri mai rauni</string>
+    <string name="export_password_medium">Kalmar sirri matsakaiciya</string>
+    <string name="export_password_strong">Kalmar sirri mai ƙarfi</string>
+    <string name="export_password_guidance">Aika kalmar sirri ta wata hanya dabam da ta fayil ɗin. Mai karɓa yana buƙatar manhajar da ke buɗe fayilolin ZIP na sirrin AES, kamar 7-Zip, WinRAR ko Keka.</string>
+    <string name="export_notice_title">Kafin ka fitar</string>
+    <string name="export_notice_body">• Fayil ɗin zai bar kariyar wannan manhaja.\n• Kai ne ke da alhakin wanda zai karɓe shi da yadda ka aika shi.\n• Bayanan mutane da aka aika ta manhajar saƙo ko imel suna iya shiga ƙarƙashin dokar kare bayanai.</string>
+    <string name="export_notice_hide">Kada a sake nunawa</string>
+    <string name="export_create">Ƙirƙiri fayil</string>
+    <string name="export_phase_preparing">Ana shiryawa…</string>
+    <string name="export_phase_records">Ana rubuta rikodi…</string>
+    <string name="export_phase_attachments">Ana ƙara hotuna da sautuka…</string>
+    <string name="export_phase_finishing">Ana kammalawa…</string>
+    <string name="export_failed">Ba a iya ƙirƙirar fayil ɗin ba. Ka sake gwadawa.</string>
+    <string name="export_storage_full">Babu isasshen wuri. Ka share aƙalla %1$s sannan ka sake gwadawa.</string>
+    <string name="export_ready">Fayil ɗin ya shirya.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

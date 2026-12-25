@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Deng bage</string>
+    <string name="home_section_tasks">Deng obra</string>
+    <string name="home_section_contacts">Deng kontak</string>
+    <string name="home_section_groups">Deng grupu</string>
+    <string name="home_section_categories">Deng kategorya</string>
+    <string name="home_section_locations">Deng lugal</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Bayung bage</string>
+</resources>

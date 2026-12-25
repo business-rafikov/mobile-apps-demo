@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeelii</string>
+    <string name="sharing_target_more">Dabalata…</string>
+    <string name="sharing_target_save">Meeshaa irratti olkaa\'i</string>
+    <string name="sharing_subject">%1$s – odeeffannoo baafame, %2$s</string>
+    <string name="sharing_body">Faayilii maxxanfame: %2$s, galmeewwan: %1$d</string>
+    <string name="sharing_large_file">Faaylichi guddaa dha (%1$s). Tajaajilli imeelii hedduun kan 20 MB caalu hin fudhatan.</string>
+    <string name="sharing_app_missing">Appiin kun banamuu hin dandeenye. Kan biraa filadhaa.</string>
+    <string name="sharing_file_expired">Faaylichi siʼachi hin jiru. Irra deebi\'aa uumaa.</string>
+    <string name="sharing_saved">Faaylichi olkaa\'ameera</string>
+    <string name="sharing_save_failed">Faaylichi olkaa\'amuu hin dandeenye. Irra deebi\'aa yaalaa.</string>
+    <string name="sharing_history_title">Faayilii ergamee fi qoodame</string>
+    <string name="sharing_history_empty">Ammallee faayiliin hin jiru</string>
+    <string name="sharing_history_note">Tarreen kun faayiliin gahuu isaa hin agarsiisu.</string>
+    <string name="sharing_history_other_app">Appii biraa</string>
+    <string name="sharing_history_encrypted">Iccitii godhame</string>
+</resources>

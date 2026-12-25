@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilia ang imong pinulongan</string>
+    <string name="onboarding_continue">Padayon</string>
+    <string name="onboarding_adult_title">18 anyos ka na o labaw pa?</string>
+    <string name="onboarding_adult_body">Kini nga app para lang sa mga hamtong. Palihug kumpirmaha nga 18 anyos ka na o labaw pa.</string>
+    <string name="onboarding_adult_yes">Oo, 18 anyos na ko o labaw</string>
+    <string name="onboarding_adult_no">Dili</string>
+    <string name="onboarding_not_adult_title">Para lang sa hamtong</string>
+    <string name="onboarding_not_adult_body">Kinahanglan 18 anyos ka na o labaw pa aron magamit kini nga app.</string>
+    <string name="onboarding_close_app">Sirad-i ang app</string>
+    <string name="onboarding_terms_title">Mga termino ug privacy</string>
+    <string name="onboarding_terms_body">Palihug ablihi ug basaha ang matag dokumento sa ubos. Pinaagi sa pag-tap sa Dawaton, mouyon ka sa Mga Termino sa Paggamit ug kumpirmahon nga nabasa nimo ang Palisiya sa Privacy.</string>
+    <string name="onboarding_terms_updated_title">Gi-update nga mga termino</string>
+    <string name="onboarding_terms_updated_body">Nausab ang among legal nga mga dokumento. Palihug ablihi ug basaha ang matag dokumento sa ubos, unya i-tap ang Dawaton aron magpadayon sa paggamit sa app.</string>
+    <string name="onboarding_terms_opened">Naablihan na</string>
+    <string name="onboarding_terms_not_opened">Wala pa maablihi</string>
+    <string name="onboarding_terms_open_hint">Ablihi ang matag dokumento aron magamit ang Dawaton.</string>
+    <string name="onboarding_terms_accept">Dawaton</string>
+    <string name="onboarding_encryption_title">Imong data ug encryption</string>
+    <string name="onboarding_encryption_body">Sa default, ang imong data gitipigan nga walay encryption niining device. Kung gusto nimo og encryption, i-on kini sa dili pa nimo isulod ang sensitibo nga data: ang data nga natipigan na nga walay encryption dili na kasaligan nga mapapas gikan sa storage sa device unya.</string>
+    <string name="onboarding_encryption_turn_on">I-on ang encryption</string>
+    <string name="onboarding_encryption_not_now">Dili karon</string>
+    <string name="onboarding_region_title">Nasud ug currency</string>
+    <string name="onboarding_region_body">Ang imong nasud ang motino kon giunsa pagpakita ang mga numero, petsa, ug numero sa telepono. Ang currency gamiton sa tanang kantidad sa app.</string>
+    <string name="onboarding_region_country_label">Nasud o rehiyon</string>
+    <string name="onboarding_region_currency_choose">Pagpili og currency</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Wapas</string>
+    <string name="common_busy">Kaam chal raha hai…</string>
+    <string name="common_busy_still_working">Abhi bhi kaam chal raha hai. Ismein thoda samay lag sakta hai.</string>
+    <string name="common_action_ok">Theek hai</string>
+    <string name="common_action_cancel">Radd karein</string>
+    <string name="common_search_label">Khojein</string>
+    <string name="common_search_nothing_found">Kuchh nahin mila</string>
+    <string name="common_action_retry">Phir koshish karein</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Naya jodein</string>
+    <string name="common_action_delete">Hatayein</string>
+    <string name="common_action_done">Ho gaya</string>
+    <string name="common_action_export">Niryaat</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Radd ho raha hai…</string>
+    <string name="common_progress_cancel_title">Abhi rokein?</string>
+    <string name="common_progress_cancel_body">Ab tak kiya gaya kaam hata diya jaayega.</string>
+    <string name="common_progress_cancel_confirm">Rokein</string>
+    <string name="common_progress_cancel_keep">Jaari rakhein</string>
+</resources>

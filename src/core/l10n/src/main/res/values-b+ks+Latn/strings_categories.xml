@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Wuni chhe ne kanh zumre</string>
+    <string name="categories_empty_body">Yim zumre tohi shaamil kariv, tim yin yeti nazar. Prath akis zumras heki zimni zumre aasith.</string>
+    <string name="categories_no_match">Tuhinzi talaashi saet chhe ne kanh zumre milaan.</string>
+    <string name="categories_new_title">Nov zumre</string>
+    <string name="categories_name_label">Naav</string>
+    <string name="categories_parent_label">Bod zumre</string>
+    <string name="categories_parent_none">Kanh ne (wothmut dareje)</string>
+    <string name="categories_parent_locked">Yath zumras chhi zimni zumre, amikin chhe yi wothmis darjas peth rozaan.</string>
+    <string name="categories_unsaved_body">Yath zumras manz tuhinz tabdeeli chhe ne wuni mehfooz. Agar tohi woni nyabar neeriv, tim gatsan raavith.</string>
+    <string name="categories_save_failed">Zumre hyok ne mehfooz sapdith. Dobara koshish kariv.</string>
+    <string name="categories_missing">Yi zumre chhe ne wuni maujood.</string>
+    <string name="categories_delete_title">Yi zumre mitaavun?</string>
+    <string name="categories_delete_body">Amich zimni zumre ti mitan. Record rozan; timan gatsan siraf yim zumre raavith. Yi heki ne wapas sapdith.</string>
+    <string name="categories_delete_subcategories">Zimni zumre: %1$d</string>
+    <string name="categories_delete_items">Jodmit record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kanh zumre ne</string>
+    <string name="categories_item_choose">Zumre chaariv</string>
+</resources>

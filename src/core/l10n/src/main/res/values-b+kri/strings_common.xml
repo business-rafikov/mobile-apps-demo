@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Go bak</string>
+    <string name="common_busy">I de wok…</string>
+    <string name="common_busy_still_working">I stil de wok. Dis kin tek smɔl tɛm.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Kansul</string>
+    <string name="common_search_label">Luk fɔ</string>
+    <string name="common_search_nothing_found">Natin nɔ de</string>
+    <string name="common_action_retry">Tray bak</string>
+    <string name="common_action_home">Os</string>
+    <string name="common_action_filter">Filta</string>
+    <string name="common_action_add_new">Ad nyu</string>
+    <string name="common_action_delete">Dilit</string>
+    <string name="common_action_done">Dɔn</string>
+    <string name="common_action_export">Sɛn kɔmɔt</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">I de kansul…</string>
+    <string name="common_progress_cancel_title">Fɔ stɔp naw?</string>
+    <string name="common_progress_cancel_body">Wetin dɔn du te naw go trowe.</string>
+    <string name="common_progress_cancel_confirm">Stɔp</string>
+    <string name="common_progress_cancel_keep">Kɔntinyu</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Linga cópia</string>
+    <string name="data_backup_content">Cópia yi kuete ovisonehua viove viosi, olofoto lolondaka, pole ka yi kuete definição.</string>
+    <string name="data_operation_running">Upange ukuavo u kasi lokulingiwa. Lavoka toke eci u pua.</string>
+    <string name="data_restore">Tiukisa ku cópia</string>
+    <string name="data_restore_choose">Nola alikivu wo cópia</string>
+    <string name="data_restore_wrong_password">Password ka ya sungulukile</string>
+    <string name="data_restore_not_backup">Alikivu yaco ya nyõleha ale ha cópia ko yo app eyi.</string>
+    <string name="data_restore_newer">Cópia eyi ya lingiwa lo versão yokaliye yo app. Tete linga app okuti yokaliye.</string>
+    <string name="data_restore_merge">Vokiya kolosapi vi kasi ko</string>
+    <string name="data_restore_merge_text">Nda ocisonehua ci kasi vosi vivali, va solekia versão ya pongoloka kesulilo.</string>
+    <string name="data_restore_replace">Piñanya olosapi vi kasi ko</string>
+    <string name="data_restore_replace_text">Olosapi viosi vi kasi cilo vo app vi sukuluiwa tete.</string>
+    <string name="data_restore_done">Cópia ya tiukisiwa.</string>
+    <string name="data_restore_links">Omanu ka va litokekele vali lomunu wo kotelefone: %1$d</string>
+    <string name="data_retention_keep">Soleka ovisonehua vokuenda kua</string>
+    <string name="data_retention_forever">Hu lika</string>
+    <string name="data_retention_custom">Etendelo lioloneke o yongola</string>
+    <string name="data_retention_interval">Sukula ovisonehua via pita otembo</string>
+    <string name="data_interval_daily">Eteke leteke</string>
+    <string name="data_interval_weekly">Osemana losemana</string>
+    <string name="data_interval_biweekly">Olosemana vi 2</string>
+    <string name="data_interval_monthly">Osai losai (oloneke 30)</string>
+    <string name="data_retention_tasks">Sukula upange wa pita otembo</string>
+    <string name="data_retention_count">Ovisonehua vi sukuluiwa cilo: %1$s</string>
+    <string name="data_retention_count_tasks">Upange u sukuluiwa cilo: %1$s</string>
+    <string name="data_retention_notice">Volofeka vialua, ovihandeleko vielisimu kuenda viakontabilidade vi kisika oku soleka ovisonehua violomĩlu vokuenda kuanyamo alua. Ene vu kuete ocikele coku vi pokola.</string>
+    <string name="data_reminder">Ocivangulukiso cocópia</string>
+    <string name="data_reminder_off">Ca yikiwa</string>
+    <string name="data_reminder_text">Pa pita otembo okuti ka pa lingiwile cópia. Nda ocimãho eci ca nyelela ale ca nyõleha, olosapi viene lavio vi nyelela.</string>
+    <string name="data_delete_all">Sukula olosapi viosi</string>
+    <string name="data_delete_all_text">Olosapi viosi kuenda olodefinição vio app yi vi sukuluiwa vocimãho eci. Olofisyelu wa soleka ale wa tuma vi sialapo.</string>
+    <string name="data_storage_alert">Ocitumba ci kasi ocipepi loku yuka: %1$s ca supa. Nda ca amamako ndoto, ci pua lonjanga. Tundisa vimue, ale linga cópia kuenda sukula ovisonehua viosimbu ale tepulula “%2$s”.</string>
+    <string name="data_storage_settings">Definição yocitumba</string>
+    <string name="data_settings_open">Definição violosapi</string>
+    <string name="data_storage_close">Yika</string>
+    <string name="data_damaged">Olosapi vio app yi via nyõlẽha. Lacimue ca sukuluiwa.</string>
+</resources>

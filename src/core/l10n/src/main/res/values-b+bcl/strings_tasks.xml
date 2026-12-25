@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Mayo pang gibohon</string>
+    <string name="tasks_empty_body">Digdi maluwas an mga gibohon na idinadagdag mo.</string>
+    <string name="tasks_no_match">Mayong gibohon na katugma kan saimong filter.</string>
+    <string name="tasks_new_title">Bagong gibohon</string>
+    <string name="tasks_show_done">Ipahiling an mga tapos nang gibohon</string>
+    <string name="tasks_description_label">Deskripsyon</string>
+    <string name="tasks_details_label">Mga detalye</string>
+    <string name="tasks_severity_label">Kabigatan</string>
+    <string name="tasks_severity_standard">Ordinaryo</string>
+    <string name="tasks_severity_important">Mahalaga</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Gibohon</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Huring aldaw</string>
+    <string name="tasks_cost_label">Gastos</string>
+    <string name="tasks_done_label">Tapos na</string>
+    <string name="tasks_assignee_label">Naka-assign</string>
+    <string name="tasks_assignee_choose">Pumili nin ia-assign</string>
+    <string name="tasks_item_choose">Pumili nin mga gibohon</string>
+</resources>

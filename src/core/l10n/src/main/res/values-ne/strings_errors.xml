@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">डिभाइसको भण्डारण भरिएको छ। केही ठाउँ खाली गरेर फेरि प्रयास गर्नुहोस्।</string>
+    <string name="errors_save_failed">सेभ गर्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="errors_settings_unreadable">सेटिङ पढ्न सकिँदैन। फेरि प्रयास गर्नुहोस्।</string>
+    <string name="errors_settings_reset">सेटिङ बिग्रिएको थियो र रिसेट गरिएको छ। त्यो जाँच्नुहोस्।</string>
+</resources>

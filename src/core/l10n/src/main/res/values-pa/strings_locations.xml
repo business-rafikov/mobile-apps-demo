@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ਹਾਲੇ ਕੋਈ ਟਿਕਾਣਾ ਨਹੀਂ</string>
+    <string name="locations_no_match">ਤੁਹਾਡੇ ਫਿਲਟਰ ਨਾਲ ਕੋਈ ਟਿਕਾਣਾ ਨਹੀਂ ਮਿਲਦਾ।</string>
+    <string name="locations_new_title">ਨਵਾਂ ਟਿਕਾਣਾ</string>
+    <string name="locations_coordinates_label">ਨਿਰਦੇਸ਼ਾਂਕ</string>
+    <string name="locations_coordinates_get">ਨਿਰਦੇਸ਼ਾਂਕ ਲਵੋ</string>
+    <string name="locations_latitude">ਅਕਸ਼ਾਂਸ਼</string>
+    <string name="locations_longitude">ਦੇਸ਼ਾਂਤਰ</string>
+    <string name="locations_accuracy">ਸ਼ੁੱਧਤਾ</string>
+    <string name="locations_accuracy_meters">ਸ਼ੁੱਧਤਾ (m)</string>
+    <string name="locations_measured">ਮਾਪਣ ਦਾ ਸਮਾਂ</string>
+    <string name="locations_coordinates_explanation">ਐਪ ਇਸ ਡੀਵਾਈਸ ਦਾ ਟਿਕਾਣਾ 30 ਸਕਿੰਟਾਂ ਤੱਕ ਪੜ੍ਹਦੀ ਹੈ ਅਤੇ ਸਭ ਤੋਂ ਸਹੀ ਨਤੀਜਾ ਰੱਖਦੀ ਹੈ।</string>
+    <string name="locations_precise">ਸਹੀ</string>
+    <string name="locations_approximate">ਅੰਦਾਜ਼ਨ</string>
+    <string name="locations_failed">ਟਿਕਾਣੇ ਦਾ ਪਤਾ ਨਹੀਂ ਲੱਗ ਸਕਿਆ।</string>
+    <string name="locations_off">ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਟਿਕਾਣਾ ਬੰਦ ਹੈ।</string>
+    <string name="locations_permission_off">ਐਪ ਇਸ ਡੀਵਾਈਸ ਦਾ ਟਿਕਾਣਾ ਨਹੀਂ ਵਰਤ ਸਕਦੀ। ਤੁਸੀਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਜਾਜ਼ਤ ਦੇ ਸਕਦੇ ਹੋ।</string>
+    <string name="locations_item_choose">ਟਿਕਾਣੇ ਚੁਣੋ</string>
+</resources>

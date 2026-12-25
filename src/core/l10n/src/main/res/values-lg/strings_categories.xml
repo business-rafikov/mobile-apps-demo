@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Tewali bika</string>
+    <string name="categories_empty_body">Ebika by\'oyongeddeko bijja kulabikira wano. Buli kika kisobola okuba n\'ebika ebitono.</string>
+    <string name="categories_no_match">Tewali kika kikwatagana n\'ky\'onoonya.</string>
+    <string name="categories_new_title">Ekika ekipya</string>
+    <string name="categories_name_label">Erinnya</string>
+    <string name="categories_parent_label">Ekika ekikulu</string>
+    <string name="categories_parent_none">Tewali (waggulu)</string>
+    <string name="categories_parent_locked">Ekika kino kirina ebika ebitono, n\'olwekyo kisigala waggulu.</string>
+    <string name="categories_unsaved_body">Enkyukakyuka z\'okoze mu kika kino tezinnaterekebwa. Bw\'ova kati, zijja kubula.</string>
+    <string name="categories_save_failed">Ekika tekisobodde kuterekebwa. Ddamu ogezeeko.</string>
+    <string name="categories_missing">Ekika kino tekikyaliwo.</string>
+    <string name="categories_delete_title">Sangulawo ekika kino?</string>
+    <string name="categories_delete_body">Ebika byakyo ebitono nabyo bijja kusangulwawo. Ebiwandiiko bisigalawo; bifiirwa bika bino byokka. Kino tekisobola kuzzibwayo.</string>
+    <string name="categories_delete_subcategories">Ebika ebitono: %1$d</string>
+    <string name="categories_delete_items">Ebiwandiiko ebikwataganye: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Tewali bika</string>
+    <string name="categories_item_choose">Londa ebika</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ukufunda i-QR</string>
+    <string name="capture_qr_tips_body">I-QR ifundwa kwesi sixhobo kumfanekiso wakho. Ukuze ufumane iziphumo ezilungileyo:\n• Thatha umfanekiso we-QR enye kuphela. Ukuba umfanekiso unee-QR ezininzi ezahlukeneyo, akukho nanye iya kufundwa.\n• Faka yonke i-QR emfanekisweni, kuquka umda okhanyayo oyingqongileyo.\n• Qinisekisa ukuba i-QR icacile, ikhanya kakuhle, ayincinci kakhulu kwaye ithathwe ngaphambili.\n• Phepha ukukhanya okubuyayo, imigoqo neendawo ezigobileyo.\nEzinye ii-QR azinakufundwa: ezonakeleyo okanye ezihonjiswe kakhulu (ilogo enkulu, umahluko omncinci wemibala), iintlobo ezincinci ezifana ne-Micro QR ne-QR exande, ii-QR ezahlulwe zaba ziindawo ezininzi ezidityanisiweyo, kunye nezinye iintlobo zebhakhowudi.</string>
+    <string name="capture_barcode_tips_title">Ukufunda ibhakhowudi</string>
+    <string name="capture_barcode_tips_body">Ibhakhowudi ifundwa kwesi sixhobo kumfanekiso wakho. Ukuze ufumane iziphumo ezilungileyo:\n• Thatha umfanekiso webhakhowudi enye kuphela. Ukuba umfanekiso uneebhakhowudi ezininzi ezahlukeneyo, akukho nanye iya kufundwa.\n• Faka yonke ibhakhowudi emfanekisweni, kuquka imida ekhanyayo kumacala omabini.\n• Bamba ikhamera ithe tye kwaye isondele ngokwaneleyo ukuze imigca igcwalise inxalenye enkulu yobubanzi bomfanekiso, kwaye uqinisekise ukuba icacile.\n• Phepha ukukhanya okubuyayo neendawo ezigobileyo.\nEzinye iibhakhowudi azinakufundwa: ezonakeleyo, ezisikiweyo okanye ezincinci kakhulu, iibhakhowudi ezibekwe phezu kwezinye, kunye neekhowudi ze-2D ezifana ne-QR.</string>
+    <string name="capture_action_save">Gcina</string>
+    <string name="capture_saved">Irekhodi ligciniwe</string>
+    <string name="capture_save_failed">Irekhodi alikwazanga ukugcinwa. Zama kwakhona.</string>
+    <string name="capture_unsaved_title">Lahla okufakileyo?</string>
+    <string name="capture_unsaved_body">Le rekhodi ayikagcinwa. Ukuba uphuma ngoku, okufakileyo kuya kulahleka.</string>
+    <string name="capture_unsaved_discard">Lahla</string>
+    <string name="capture_unsaved_keep">Qhubeka uhlela</string>
+    <string name="capture_draft_resume_text">Unerekhodi elingagcinwanga ukusukela ku-%1$s.</string>
+    <string name="capture_draft_resume_changes_text">Unotshintsho olungagcinwanga ukusukela ku-%1$s.</string>
+    <string name="capture_draft_resume">Qhubeka</string>
+    <string name="capture_draft_discard">Lilahle</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Umfanekiso o-%1$d kwe-%2$d</item>
+        <item quantity="other">Imifanekiso e-%1$d kwe-%2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Yongeza ubuncinci umfanekiso o-%d.</item>
+        <item quantity="other">Yongeza ubuncinci imifanekiso e-%d.</item>
+    </plurals>
+    <string name="capture_photo_take">Thatha umfanekiso</string>
+    <string name="capture_photo_choose">Khetha imifanekiso</string>
+    <string name="capture_photo_description">Umfanekiso %1$d</string>
+    <string name="capture_attachment_earlier">Ngaphambili</string>
+    <string name="capture_attachment_later">Ngasemva</string>
+    <string name="capture_attachment_remove">Susa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Isandi esi-%1$d kwe-%2$d</item>
+        <item quantity="other">Izandi ezi-%1$d kwe-%2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Yongeza ubuncinci isandi esi-%d.</item>
+        <item quantity="other">Yongeza ubuncinci izandi ezi-%d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ukuya kuthi ga ku-%1$s isandi ngasinye</string>
+    <string name="capture_audio_clip">Isandi %1$d, %2$s</string>
+    <string name="capture_audio_play">Dlala</string>
+    <string name="capture_audio_stop_playback">Yeka</string>
+    <string name="capture_audio_record">Rekhoda</string>
+    <string name="capture_audio_choose">Khetha iifayile zesandi</string>
+    <string name="capture_audio_recording">Iyarekhoda %1$s</string>
+    <string name="capture_audio_stop_recording">Yeka</string>
+    <string name="capture_media_processing">Iyaqhubekeka…</string>
+    <string name="capture_microphone_title">Imayikrofoni</string>
+    <string name="capture_microphone_explanation">Ukuze irekhode izandi, le app idinga ukufikelela kwimayikrofoni. Irekhoda kuphela xa urekhoda isandi, kwaye igcina izandi kwesi sixhobo.</string>
+    <string name="capture_microphone_continue">Qhubeka</string>
+    <string name="capture_microphone_off">Ukufikelela kwimayikrofoni kuvaliwe kule app, ngoko ayinakurekhoda. Ungakuvula kwiisetingi ze-app, okanye wongeze iifayile zesandi endaweni yoko.</string>
+    <string name="capture_microphone_settings">Vula iisetingi</string>
+    <string name="capture_scan_take_picture">Thatha umfanekiso</string>
+    <string name="capture_scan_choose_picture">Khetha umfanekiso</string>
+    <string name="capture_scan_not_found">Akukho khowudi ifunyenweyo emfanekisweni. Jonga iingcebiso uze uzame kwakhona.</string>
+    <string name="capture_scan_several">Umfanekiso uneekhowudi ezininzi. Thatha umfanekiso wekhowudi enye kuphela.</string>
+    <string name="capture_scan_unreadable">Lo mfanekiso awunakufundwa.</string>
+    <string name="capture_photo_limit">Irekhodi sele linemifanekiso emininzi evunyelweyo.</string>
+    <string name="capture_photo_unreadable">Lo mfanekiso awunakusetyenziswa.</string>
+    <string name="capture_audio_limit">Irekhodi sele linezandi ezininzi ezivunyelweyo.</string>
+    <string name="capture_audio_too_long">Esi sandi side kakhulu.</string>
+    <string name="capture_audio_unreadable">Le fayile yesandi ayinakusetyenziswa.</string>
+    <string name="capture_audio_recording_failed">Ukurekhoda akukwazanga ukuqala. Zama kwakhona.</string>
+    <string name="capture_audio_playback_failed">Esi sandi asinakudlalwa.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ቋንቋኻ ምረጽ</string>
+    <string name="onboarding_continue">ቀጽል</string>
+    <string name="onboarding_adult_title">ዕድሜኻ 18 ወይ ልዕሊኡ ድዩ?</string>
+    <string name="onboarding_adult_body">እዚ ኣፕ ንዓበይቲ ጥራይ እዩ። በጃኻ ዕድሜኻ 18 ወይ ልዕሊኡ ምዃኑ ኣረጋግጽ።</string>
+    <string name="onboarding_adult_yes">እወ፡ 18 ወይ ልዕሊኡ እየ</string>
+    <string name="onboarding_adult_no">ኣይፋል</string>
+    <string name="onboarding_not_adult_title">ንዓበይቲ ጥራይ</string>
+    <string name="onboarding_not_adult_body">ነዚ ኣፕ ንምጥቃም ዕድሜኻ 18 ወይ ልዕሊኡ ክኸውን ኣለዎ።</string>
+    <string name="onboarding_close_app">ኣፕ ዕጾ</string>
+    <string name="onboarding_terms_title">ውዕላትን ብሕትውናን</string>
+    <string name="onboarding_terms_body">በጃኻ ነፍሲ ወከፍ ኣብ ታሕቲ ዘሎ ሰነድ ክፈትን ኣንብብን። ተቐበል ብምጥዋቕ፡ ምስ ውዕላት ኣጠቓቕማ ትሰማማዕ ከምኡውን ፖሊሲ ብሕትውና ከም ዘንበብካ ተረጋግጽ።</string>
+    <string name="onboarding_terms_updated_title">ዝተሓደሱ ውዕላት</string>
+    <string name="onboarding_terms_updated_body">ሕጋዊ ሰነዳትና ተቐይሮም ኣለዉ። በጃኻ ነፍሲ ወከፍ ኣብ ታሕቲ ዘሎ ሰነድ ክፈትን ኣንብብን፡ ድሕሪኡ ነቲ ኣፕ ምጥቃም ንምቕጻል ተቐበል ጠውቕ።</string>
+    <string name="onboarding_terms_opened">ተኸፊቱ</string>
+    <string name="onboarding_terms_not_opened">ገና ኣይተኸፈተን</string>
+    <string name="onboarding_terms_open_hint">ተቐበል ንምንቕስቓስ ነፍሲ ወከፍ ሰነድ ክፈት።</string>
+    <string name="onboarding_terms_accept">ተቐበል</string>
+    <string name="onboarding_encryption_title">ዳታኻን ምስጢራዊ ምቕያርን</string>
+    <string name="onboarding_encryption_body">ብንቡር፡ ዳታኻ ብዘይ ምስጢራዊ ምቕያር ኣብዚ መሳርሒ ይዕቀብ። ምስጢራዊ ምቕያር እንተደሊኻ፡ ስሡዕ ዳታ ቅድሚ ምእታውካ ክፈቶ: ሓንሳብ ብዘይ ምስጢራዊ ምቕያር ዝተዓቀበ ዳታ ድሒሩ ካብ ዕቑር መሳርሒ ብእሙን መንገዲ ክድምሰስ ኣይክእልን።</string>
+    <string name="onboarding_encryption_turn_on">ምስጢራዊ ምቕያር ክፈት</string>
+    <string name="onboarding_encryption_not_now">ሕጂ ኣይኮነን</string>
+    <string name="onboarding_region_title">ሃገርን ገንዘብን</string>
+    <string name="onboarding_region_body">ሃገርኩም ቁጽርታት፣ ዕለታትን ቁጽርታት ስልክን ብኸመይ ከም ዝርኣዩ ይውስን። እቲ ገንዘብ ንኹሉ መጠን ገንዘብ ኣብታ መተግበሪ የገልግል።</string>
+    <string name="onboarding_region_country_label">ሃገር ወይ ዞባ</string>
+    <string name="onboarding_region_currency_choose">ገንዘብ ምረጽ</string>
+</resources>

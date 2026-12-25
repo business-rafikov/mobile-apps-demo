@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code jẹ́ àmì-ìdánimọ̀ ọjà tí a forúkọ sílẹ̀ ti DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Àwọn Òfin Lílò</string>
+    <string name="about_legal_privacy">Ìlànà Àṣírí</string>
+    <string name="about_legal_addendum">Àwọn òfin àfikún</string>
+    <string name="about_title">Nípa áàpù</string>
+    <string name="about_contacts">Ìkànsí olùdásílẹ̀</string>
+    <string name="about_contacts_subject">Ìbéèrè nípa %1$s</string>
+    <string name="about_contacts_hint">Áàpù tí ẹ bá yàn ni a fi ń fi iṣẹ́ ránṣẹ́, ìlànà àṣírí rẹ̀ ló sì ń ṣiṣẹ́. Ẹ má ṣe fi dátà àwọn ẹlòmíràn ránṣẹ́.</string>
+    <string name="about_open_failed">Kò sí áàpù tó lè ṣí èyí.</string>
+    <string name="about_copy">Ṣe ẹ̀dà</string>
+    <string name="about_version">Ẹ̀yà áàpù</string>
+    <string name="about_copyright">© %1$s %2$s. Gbogbo ẹ̀tọ́ wà ní ìpamọ́.</string>
+    <string name="about_licences">Ìwé àṣẹ orísun ṣíṣí</string>
+    <string name="about_diagnostics_send">Fi àyẹ̀wò ránṣẹ́</string>
+    <string name="about_diagnostics_clear">Pa àkọsílẹ̀ àyẹ̀wò rẹ́</string>
+    <string name="about_diagnostics_preview">Èyí gan-an ni a óò fi ránṣẹ́.</string>
+    <string name="about_diagnostics_empty">Àkọsílẹ̀ náà ṣófo.</string>
+</resources>

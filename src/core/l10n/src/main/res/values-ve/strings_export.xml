@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fomete</string>
+    <string name="export_file_summary">Manweledzo</string>
+    <string name="export_file_created">Zwo itwa</string>
+    <string name="export_count">Rekhodo: %1$d</string>
+    <string name="export_format_xlsx">Siaṱari ḽa mbalo (XLSX)</string>
+    <string name="export_format_csv">Thebulu i leluwaho (CSV)</string>
+    <string name="export_format_txt">Maṅwalwa a vhaleaho (TXT)</string>
+    <string name="export_include_photos">Katelani zwifanyiso</string>
+    <string name="export_include_audio">Katelani zwipiḓa zwa muungo</string>
+    <string name="export_state_protected">Faela dzi ḓo tsireledzwa nga phasiwede.</string>
+    <string name="export_state_unprotected">Faela dzi nga si tsireledzwe. Muthu muṅwe na muṅwe ane a wana faela a nga i vhala, na tshumelo ya milaedza kana ya imeiḽi.</string>
+    <string name="export_password_label">Phasiwede</string>
+    <string name="export_password_show">Sumbedzani phasiwede</string>
+    <string name="export_password_hide">Dzumbani phasiwede</string>
+    <string name="export_password_generate">Itani phasiwede</string>
+    <string name="export_password_too_short">Shumisani maḽeḓere a %1$d kana u fhira.</string>
+    <string name="export_password_weak">Phasiwede i si na maanḓa</string>
+    <string name="export_password_medium">Phasiwede ya vhukati</string>
+    <string name="export_password_strong">Phasiwede yo khwaṱhaho</string>
+    <string name="export_password_guidance">Rumelani phasiwede nga iṅwe nḓila i fhambanaho na ya faela. Mutanganedzi u ṱoḓa phurogireme i vulaho faela dza ZIP dzo dzumbwaho nga AES, sa 7-Zip, WinRAR kana Keka.</string>
+    <string name="export_notice_title">Ni sa athu bvisa</string>
+    <string name="export_notice_body">• Faela i bva kha tsireledzo ya app iyi.\n• Ndi inwi ni re na vhuḓifhinduleli ha uri ndi nnyi ane a i ṱanganedza na uri ni i rumela hani.\n• Mafhungo a muthu o rumelwaho nga app ya milaedza kana imeiḽi a nga vha fhasi ha mulayo wa tsireledzo ya mafhungo.</string>
+    <string name="export_notice_hide">Ni songo tsha sumbedza</string>
+    <string name="export_create">Itani faela</string>
+    <string name="export_phase_preparing">I khou lugisela…</string>
+    <string name="export_phase_records">I khou ṅwala rekhodo…</string>
+    <string name="export_phase_attachments">I khou engedza zwifanyiso na muungo…</string>
+    <string name="export_phase_finishing">I khou fhedzisa…</string>
+    <string name="export_failed">Faela a yo ngo itea. Lingedzani hafhu.</string>
+    <string name="export_storage_full">Vhudzulo a ho ngo eḓana. Bvisani %1$s kana u fhira ni lingedze hafhu.</string>
+    <string name="export_ready">Faela yo luga.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

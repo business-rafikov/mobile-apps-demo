@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Pankagabsan</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">Tataramon kan app</string>
+    <string name="settings_system_default">Default kan sistema</string>
+    <string name="settings_region">Pormat kan rehiyon</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Maliwanag</string>
+    <string name="settings_theme_dark">Madiklom</string>
+    <string name="settings_currency_change">An mga kantidad na nakabugtak na dai mababago an numero, ipapahiling sana sa bagong kuwarta.</string>
+    <string name="settings_icon_style">Istilo kan icon</string>
+    <string name="settings_icon_multicolored">Dakul na kolor</string>
+    <string name="settings_icon_black_white">Itom asin puti</string>
+    <string name="settings_export_format">Default na pormat</string>
+    <string name="settings_export_delimiter">Pambanga nin CSV</string>
+    <string name="settings_delimiter_region">Segun sa rehiyon</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Tataramon sa pag-export</string>
+    <string name="settings_same_as_app">Pareho sa app</string>
+    <string name="settings_export_region">Pormat nin rehiyon sa pag-export</string>
+    <string name="settings_export_machine">Para sa mga computer (ISO)</string>
+    <string name="settings_export_value_keys">Ibali an mga code nin balor</string>
+    <string name="settings_export_recipient">Default na maako kan email</string>
+    <string name="settings_export_subject">Tema kan email</string>
+    <string name="settings_export_notice">Ipahiling an abiso sa privacy bago mag-export</string>
+    <string name="settings_search_accents">Dai iniintindi an mga tuldok sa paghanap</string>
+</resources>

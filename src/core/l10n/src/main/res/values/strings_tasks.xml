@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the empty Tasks list. Max 40 characters. -->
+    <string name="tasks_empty_title">No tasks yet</string>
+    <!-- Text of the empty Tasks list. Max 100 characters. -->
+    <string name="tasks_empty_body">Tasks you add appear here.</string>
+    <!-- Shown when tasks exist but the filter hides all of them; done tasks are hidden unless "Show done tasks" is on. Max 60 characters. -->
+    <string name="tasks_no_match">No tasks match your filter.</string>
+    <!-- Title of the form of a new task. Max 30 characters. -->
+    <string name="tasks_new_title">New task</string>
+    <!-- Chip above the Tasks list that also shows the tasks marked as done; they are hidden otherwise. Max 30 characters. -->
+    <string name="tasks_show_done">Show done tasks</string>
+    <!-- Label of the short, single-line description of a task. Max 30 characters. -->
+    <string name="tasks_description_label">Description</string>
+    <!-- Label of the long description of a task. Max 30 characters. -->
+    <string name="tasks_details_label">Details</string>
+    <!-- Label of the choice how important a task is (Standard, Important, Critical). Max 30 characters. -->
+    <string name="tasks_severity_label">Severity</string>
+    <!-- Severity of an ordinary task. Max 20 characters. -->
+    <string name="tasks_severity_standard">Standard</string>
+    <!-- Severity of an important task. Max 20 characters. -->
+    <string name="tasks_severity_important">Important</string>
+    <!-- The highest severity of a task. Max 20 characters. -->
+    <string name="tasks_severity_critical">Critical</string>
+    <!-- Task type: ordinary work to do. Max 20 characters. -->
+    <string name="tasks_type_task">Task</string>
+    <!-- Task type: a problem to solve. Max 20 characters. -->
+    <string name="tasks_type_issue">Issue</string>
+    <!-- Label of the date and time a task must be done by. Max 30 characters. -->
+    <string name="tasks_deadline_label">Deadline</string>
+    <!-- Label of what a task costs, an amount of money. Max 30 characters. -->
+    <string name="tasks_cost_label">Cost</string>
+    <!-- Check box of a task that is finished, and its mark in the Tasks list. Not a button. Max 20 characters. -->
+    <string name="tasks_done_label">Done</string>
+    <!-- Label of the contact who is responsible for a task. Max 30 characters. -->
+    <string name="tasks_assignee_label">Assignee</string>
+    <!-- Button that opens the list of contacts to choose who is responsible for a task. Max 40 characters. -->
+    <string name="tasks_assignee_choose">Choose assignee</string>
+    <!-- Button in a location's form that opens the list to select related tasks. Max 30 characters. -->
+    <string name="tasks_item_choose">Choose tasks</string>
+</resources>

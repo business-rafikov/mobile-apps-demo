@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Weli taamooma mali</string>
+    <string name="tasks_empty_body">Toosse taamooma tan.</string>
+    <string name="tasks_no_match">Ku baritto luk taamooma mali.</string>
+    <string name="tasks_new_title">Qusba taama</string>
+    <string name="tasks_show_done">Gabaqqeh taamooma wagsiis</string>
+    <string name="tasks_description_label">Baritto</string>
+    <string name="tasks_details_label">Addafaagitte</string>
+    <string name="tasks_severity_label">Gibdi</string>
+    <string name="tasks_severity_standard">Caddowwa</string>
+    <string name="tasks_severity_important">Faydalel</string>
+    <string name="tasks_severity_critical">Kaxxa gibdi</string>
+    <string name="tasks_type_task">Taama</string>
+    <string name="tasks_type_issue">Taqabi</string>
+    <string name="tasks_deadline_label">Ellecabo saaku</string>
+    <string name="tasks_cost_label">Limo</string>
+    <string name="tasks_done_label">Gabaqqe</string>
+    <string name="tasks_assignee_label">Taama abeyna</string>
+    <string name="tasks_assignee_choose">Taama abeyna door</string>
+    <string name="tasks_item_choose">Taamooma door</string>
+</resources>

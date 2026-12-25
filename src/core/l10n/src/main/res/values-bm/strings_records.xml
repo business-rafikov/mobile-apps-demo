@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Sɛbɛn si tɛ yen fɔlɔ</string>
+    <string name="records_empty_body_add">I ye sɛbɛn minnu fara a kan, olu bɛna bɔ yan.</string>
+    <string name="records_load_failed">Sɛbɛnw ma se ka lada.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Bolodali: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Min o min</string>
+    <string name="records_no_match">Sɛbɛn si tɛ bɛn i ka ɲinini walima i ka sɛgɛsɛgɛlanw ma.</string>
+    <string name="records_clear_search_and_filters">Ɲinini ni sɛgɛsɛgɛlanw jɔsi</string>
+    <string name="records_delete_title">Sɛbɛn nin jɔsi?</string>
+    <string name="records_delete_body">A jaw, a kumakanw, a jɛɲɔgɔnyaw ani a yɛlɛmali minnu ma mara, olu fana bɛna jɔsi. Nin tɛ se ka segin kɔ.</string>
+    <string name="records_delete_photos">Jaw: %1$d</string>
+    <string name="records_delete_clips">Kumakanw: %1$d</string>
+    <string name="records_delete_many_title">Sɛbɛn sugandilenw jɔsi?</string>
+    <string name="records_delete_many_body">U jaw, u kumakanw, u jɛɲɔgɔnyaw ani u yɛlɛmali minnu ma mara, olu fana bɛna jɔsi. Nin tɛ se ka segin kɔ.</string>
+    <string name="records_selected_count">Sugandilen: %1$d</string>
+    <string name="records_select_all">U bɛɛ sugandi</string>
+    <string name="records_delete_failed">Jɔsili ma se ka kɛ. A lajɛ tugun.</string>
+    <string name="records_missing">Sɛbɛn nin tɛ yen tugun.</string>
+    <string name="records_item_none">Sɛbɛn si tɛ</string>
+    <string name="records_item_choose">Sɛbɛnw sugandi</string>
+    <string name="records_filter_more">Ɲininikɛlan wɛrɛw</string>
+    <string name="records_filter_form_body">A bɛ sɛbɛnw jira minnu bɛ bɛn i ka sugandili kelen ma, a dɔgɔyalenba la, i ka kulu kelen-kelen bɛɛ kɔnɔ. Suguya kelen bɛ ni a suguya fitininw ye.</string>
+    <string name="records_filter_task_types">Baara suguyaw</string>
+    <string name="records_filter_apply">Sɛbɛnw jira</string>
+</resources>

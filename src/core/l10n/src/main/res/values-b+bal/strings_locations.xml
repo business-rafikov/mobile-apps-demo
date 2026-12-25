@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">انگت ہچ جاگہ نیست</string>
+    <string name="locations_no_match">شمئے فلٹر ءِ ہمراہ ہچ جاگہ در نہ بوت.</string>
+    <string name="locations_new_title">نوکیں جاگہ</string>
+    <string name="locations_coordinates_label">کوآرڈینیٹ</string>
+    <string name="locations_coordinates_get">کوآرڈینیٹ بگر</string>
+    <string name="locations_latitude">عرض البلد</string>
+    <string name="locations_longitude">طول البلد</string>
+    <string name="locations_accuracy">درستی</string>
+    <string name="locations_accuracy_meters">درستی (m)</string>
+    <string name="locations_measured">کساس ءِ وھد</string>
+    <string name="locations_coordinates_explanation">ایپ اے ڈیوائس ءِ جاگہ ءَ تاں 30 سیکنڈ ءَ وانیت ءُ چہ درستاں راستیں نتیجہ ءَ داریت.</string>
+    <string name="locations_precise">راست</string>
+    <string name="locations_approximate">کساس</string>
+    <string name="locations_failed">جاگہ زانگ نہ بوت.</string>
+    <string name="locations_off">اے ڈیوائس ءَ لوکیشن بند انت.</string>
+    <string name="locations_permission_off">ایپ اے ڈیوائس ءِ لوکیشن ءَ کارمرز کت نہ کنت. شما سیٹنگ ءَ اجازت دات کن اِت.</string>
+    <string name="locations_item_choose">جاگہ گچین بکنیت</string>
+</resources>

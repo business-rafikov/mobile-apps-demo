@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">తెలుగు</string>
+    <string name="languages_group_africa_european">ఆఫ్రికా – యూరోపియన్ భాషలు</string>
+    <string name="languages_group_europe">యూరప్</string>
+    <string name="languages_group_africa_indigenous">ఆఫ్రికా – స్థానిక భాషలు</string>
+    <string name="languages_group_central_asia">మధ్య ఆసియా</string>
+    <string name="languages_group_east_asia">తూర్పు ఆసియా</string>
+    <string name="languages_group_south_asia">భారతదేశం, పాకిస్తాన్ మరియు పొరుగు దేశాలు</string>
+    <string name="languages_group_latin_america">లాటిన్ అమెరికా</string>
+    <string name="languages_group_middle_east">మధ్యప్రాచ్యం</string>
+    <string name="languages_group_southeast_asia">ఆగ్నేయ ఆసియా</string>
+    <string name="languages_country_section">%1$s భాషలు</string>
+    <string name="languages_country_section_unknown">సూచించిన భాషలు</string>
+</resources>

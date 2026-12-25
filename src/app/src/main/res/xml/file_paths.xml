@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The only folders shared through the FileProvider: temp files for the camera (claude/features/capture.md) and
+     finished exports (claude/features/sharing.md); both are swept. -->
+<paths>
+    <cache-path
+        name="tmp"
+        path="tmp/" />
+    <cache-path
+        name="export"
+        path="export/" />
+</paths>

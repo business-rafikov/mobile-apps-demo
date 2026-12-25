@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Tlhelela</string>
+    <string name="common_busy">Ku tirha…</string>
+    <string name="common_busy_still_working">Ha ha tirha. Leswi swi nga teka nkarhinyana.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Khansela</string>
+    <string name="common_search_label">Lavisisa</string>
+    <string name="common_search_nothing_found">A ku kumekanga nchumu</string>
+    <string name="common_action_retry">Ringeta nakambe</string>
+    <string name="common_action_home">Ekaya</string>
+    <string name="common_action_filter">Hlawula</string>
+    <string name="common_action_add_new">Engetela leswintshwa</string>
+    <string name="common_action_delete">Sula</string>
+    <string name="common_action_done">Swi herile</string>
+    <string name="common_action_export">Humesa</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ya khansela…</string>
+    <string name="common_progress_cancel_title">Ku yimisiwa sweswi?</string>
+    <string name="common_progress_cancel_body">Leswi endliweke ku fikela sweswi swi ta lahliwa.</string>
+    <string name="common_progress_cancel_confirm">Yimisa</string>
+    <string name="common_progress_cancel_keep">Yisa emahlweni</string>
+</resources>

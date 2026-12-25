@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Aam</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App di bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Khettar da format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Lo</string>
+    <string name="settings_theme_dark">Nhera</string>
+    <string name="settings_currency_change">Paihle bhari di rakmen de number uai raunhde na, sirf nami mudra ch dasse jande na.</string>
+    <string name="settings_icon_style">Icon da tareeka</string>
+    <string name="settings_icon_multicolored">Mate rang</string>
+    <string name="settings_icon_black_white">Kaala te chitta</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV bakkh karne aahla</string>
+    <string name="settings_delimiter_region">Khettar mutabak</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Niryat di bhasha</string>
+    <string name="settings_same_as_app">App aangar</string>
+    <string name="settings_export_region">Niryat da khettar format</string>
+    <string name="settings_export_machine">Computeren aastai (ISO)</string>
+    <string name="settings_export_value_keys">Maan de code shaamal karo</string>
+    <string name="settings_export_recipient">Default email praaptkarta</string>
+    <string name="settings_export_subject">Email da vishe</string>
+    <string name="settings_export_notice">Niryat thamaan paihle gopniyata suchna dasso</string>
+    <string name="settings_search_accents">Tapaash ch accent neiin dikkhe jande</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Si namba sahihi ya simu. Isahihishe, au chagua nchi yake na uondoe tarakimu za ziada.</string>
+    <string name="form_phone_country_choose">Chagua nchi</string>
+    <string name="form_phone_country_title">Nchi ya namba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Zilizotumika hivi karibuni</string>
+    <string name="form_phone_country_all">Nchi na maeneo yote</string>
+    <string name="form_error_required">Inahitajika</string>
+    <string name="form_error_not_a_number">Weka namba.</string>
+    <string name="form_error_ambiguous_number">Namba hii haieleweki. Tumia %1$s kwa desimali na usitumie vitenganishi vya maelfu.</string>
+    <string name="form_error_format">Muundo si sahihi.</string>
+    <string name="form_error_below_min">Lazima iwe angalau %1$s.</string>
+    <string name="form_error_above_max">Lazima isizidi %1$s.</string>
+    <string name="form_error_phone_characters">Tumia tarakimu, +, nafasi, vistari na mabano tu.</string>
+    <string name="form_error_email">Weka barua pepe kama jina@mfano.com.</string>
+    <string name="form_error_no_currency">Hakuna sarafu iliyowekwa. Chagua moja kwenye Mipangilio.</string>
+    <string name="form_error_scan">Msimbo huu hauwezi kutumika. Usome tena.</string>
+    <string name="form_error_value">Thamani hii haiwezi kutumika. Iweke tena.</string>
+    <string name="form_error_messenger_no_phone">Huduma hii haitafuti watu kwa namba ya simu. Weka jina la mtumiaji.</string>
+    <string name="form_error_messenger_username">Jina hili la mtumiaji au kitambulisho si sahihi kwa huduma hii.</string>
+    <string name="form_error_messenger_link">Kiungo hiki si kiungo cha wasifu wa huduma hii.</string>
+    <string name="form_error_messenger_workspace">Weka jina la eneo la kazi kutoka kwenye anwani yake (jina.slack.com).</string>
+    <string name="form_error_messenger_name">Weka jina la huduma ya ujumbe (hadi herufi 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Weka angalau herufi %d.</item>
+        <item quantity="other">Weka angalau herufi %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Tumia herufi zisizozidi %d.</item>
+        <item quantity="other">Tumia herufi zisizozidi %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Tumia nafasi ya desimali isiyozidi %d.</item>
+        <item quantity="other">Tumia nafasi za desimali zisizozidi %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Chagua angalau chaguo %d.</item>
+        <item quantity="other">Chagua angalau machaguo %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Chagua chaguo lisilozidi %d.</item>
+        <item quantity="other">Chagua machaguo yasiyozidi %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Haijawekwa</string>
+    <string name="form_boolean_yes">Ndiyo</string>
+    <string name="form_boolean_no">Hapana</string>
+    <string name="form_action_clear">Futa</string>
+    <string name="form_time_title">Chagua saa</string>
+    <string name="form_currency_title">Sarafu</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Namba ya simu</string>
+    <string name="form_messenger_kind_username">Jina la mtumiaji</string>
+    <string name="form_messenger_kind_id">Kitambulisho</string>
+    <string name="form_messenger_name_label">Huduma ya ujumbe</string>
+    <string name="form_messenger_workspace_label">Eneo la kazi</string>
+    <string name="form_messenger_member_id_label">Kitambulisho cha mwanachama</string>
+    <string name="form_scan_none">Hakuna kilichosomwa bado</string>
+    <string name="form_scan_read">Soma kutoka picha</string>
+    <string name="form_scan_read_again">Soma tena</string>
+    <string name="form_scan_format">Muundo: %1$s</string>
+    <string name="form_photos_label">Picha</string>
+    <string name="form_clips_label">Klipu za sauti</string>
+</resources>

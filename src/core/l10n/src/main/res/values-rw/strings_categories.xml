@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Nta byiciro biraboneka</string>
+    <string name="categories_empty_body">Ibyiciro wongeyeho bizagaragara hano. Buri cyiciro gishobora kugira ibyiciro bito.</string>
+    <string name="categories_no_match">Nta cyiciro gihuye n\'ibyo ushakisha.</string>
+    <string name="categories_new_title">Icyiciro gishya</string>
+    <string name="categories_name_label">Izina</string>
+    <string name="categories_parent_label">Icyiciro gikuru</string>
+    <string name="categories_parent_none">Nta na kimwe (hejuru)</string>
+    <string name="categories_parent_locked">Iki cyiciro gifite ibyiciro bito, bityo kiguma hejuru.</string>
+    <string name="categories_unsaved_body">Impinduka wakoze kuri iki cyiciro ntiziraba zabitswe. Nusohoka ubu, zizatakara.</string>
+    <string name="categories_save_failed">Icyiciro ntikibashije kubikwa. Ongera ugerageze.</string>
+    <string name="categories_missing">Iki cyiciro ntikikiriho.</string>
+    <string name="categories_delete_title">Gusiba iki cyiciro?</string>
+    <string name="categories_delete_body">Ibyiciro byacyo bito na byo bizasibwa. Inyandiko zizaguma; zizatakaza gusa ibi byiciro. Ibi ntibishobora gusubizwa inyuma.</string>
+    <string name="categories_delete_subcategories">Ibyiciro bito: %1$d</string>
+    <string name="categories_delete_items">Inyandiko zifitanye isano: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Nta byiciro</string>
+    <string name="categories_item_choose">Hitamo ibyiciro</string>
+</resources>

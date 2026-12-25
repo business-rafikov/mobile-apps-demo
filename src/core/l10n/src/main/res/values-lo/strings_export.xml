@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ຮູບແບບ</string>
+    <string name="export_file_summary">ສະຫຼຸບ</string>
+    <string name="export_file_created">ສ້າງເມື່ອ</string>
+    <string name="export_count">ລາຍການ: %1$d</string>
+    <string name="export_format_xlsx">ສະເປຣດຊີດ (XLSX)</string>
+    <string name="export_format_csv">ຕາຕະລາງງ່າຍໆ (CSV)</string>
+    <string name="export_format_txt">ຂໍ້ຄວາມອ່ານງ່າຍ (TXT)</string>
+    <string name="export_include_photos">ລວມຮູບພາບ</string>
+    <string name="export_include_audio">ລວມຄລິບສຽງ</string>
+    <string name="export_state_protected">ໄຟລ໌ຈະຖືກປ້ອງກັນດ້ວຍລະຫັດຜ່ານ.</string>
+    <string name="export_state_unprotected">ໄຟລ໌ຈະບໍ່ຖືກປ້ອງກັນ. ໃຜກໍຕາມທີ່ໄດ້ໄຟລ໌ສາມາດອ່ານໄດ້, ລວມທັງບໍລິການຂໍ້ຄວາມ ຫຼື ອີເມວ.</string>
+    <string name="export_password_label">ລະຫັດຜ່ານ</string>
+    <string name="export_password_show">ສະແດງລະຫັດຜ່ານ</string>
+    <string name="export_password_hide">ເຊື່ອງລະຫັດຜ່ານ</string>
+    <string name="export_password_generate">ສ້າງລະຫັດຜ່ານ</string>
+    <string name="export_password_too_short">ໃຊ້ຢ່າງໜ້ອຍ %1$d ຕົວອັກສອນ.</string>
+    <string name="export_password_weak">ລະຫັດຜ່ານອ່ອນ</string>
+    <string name="export_password_medium">ລະຫັດຜ່ານປານກາງ</string>
+    <string name="export_password_strong">ລະຫັດຜ່ານແຂງແຮງ</string>
+    <string name="export_password_guidance">ສົ່ງລະຫັດຜ່ານຜ່ານຊ່ອງທາງອື່ນທີ່ບໍ່ແມ່ນຊ່ອງທາງດຽວກັບໄຟລ໌. ຜູ້ຮັບຕ້ອງມີໂປຣແກຣມທີ່ເປີດໄຟລ໌ ZIP ທີ່ເຂົ້າລະຫັດແບບ AES ໄດ້ ເຊັ່ນ 7-Zip, WinRAR ຫຼື Keka.</string>
+    <string name="export_notice_title">ກ່ອນສົ່ງອອກ</string>
+    <string name="export_notice_body">• ໄຟລ໌ຈະອອກຈາກການປ້ອງກັນຂອງແອັບນີ້.\n• ທ່ານຮັບຜິດຊອບວ່າໃຜຈະໄດ້ຮັບ ແລະ ທ່ານສົ່ງແບບໃດ.\n• ຂໍ້ມູນສ່ວນຕົວທີ່ສົ່ງຜ່ານແອັບສົ່ງຂໍ້ຄວາມ ຫຼື ອີເມວ ອາດຢູ່ພາຍໃຕ້ກົດໝາຍປົກປ້ອງຂໍ້ມູນ.</string>
+    <string name="export_notice_hide">ບໍ່ຕ້ອງສະແດງອີກ</string>
+    <string name="export_create">ສ້າງໄຟລ໌</string>
+    <string name="export_phase_preparing">ກຳລັງກະກຽມ…</string>
+    <string name="export_phase_records">ກຳລັງຂຽນລາຍການ…</string>
+    <string name="export_phase_attachments">ກຳລັງເພີ່ມຮູບພາບ ແລະ ຄລິບສຽງ…</string>
+    <string name="export_phase_finishing">ກຳລັງເຮັດໃຫ້ສຳເລັດ…</string>
+    <string name="export_failed">ສ້າງໄຟລ໌ບໍ່ໄດ້. ກະລຸນາລອງໃໝ່.</string>
+    <string name="export_storage_full">ບ່ອນຫວ່າງບໍ່ພໍ. ກະລຸນາເພີ່ມບ່ອນຫວ່າງຢ່າງໜ້ອຍ %1$s ແລ້ວລອງໃໝ່.</string>
+    <string name="export_ready">ໄຟລ໌ພ້ອມແລ້ວ.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

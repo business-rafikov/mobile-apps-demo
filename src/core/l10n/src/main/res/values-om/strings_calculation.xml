@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Zeeroof hiruu</string>
+    <string name="calculation_error_overflow">Lakkoofsi baay\'ee guddaadha</string>
+    <string name="calculation_error_invalid_input">Galtee sirrii hin taane</string>
+    <string name="calculation_verify_results">Itti fayyadama seeraa dura bu\'aawwan mirkaneessaa.</string>
+</resources>

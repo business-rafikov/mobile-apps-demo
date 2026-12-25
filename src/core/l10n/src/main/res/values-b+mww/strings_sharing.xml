@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Ntxiv…</string>
+    <string name="sharing_target_save">Khaws rau lub cuab yeej</string>
+    <string name="sharing_subject">%1$s – xa ntaub ntawv tawm, %2$s</string>
+    <string name="sharing_body">Daim ntawv nrog: %2$s, ntaub ntawv: %1$d</string>
+    <string name="sharing_large_file">Daim ntawv no loj (%1$s). Ntau lub chaw email tsis txais yam loj tshaj 20 MB.</string>
+    <string name="sharing_app_missing">Qhib tsis tau lub app no. Xaiv lwm lub.</string>
+    <string name="sharing_file_expired">Daim ntawv tsis muaj lawm. Tsim dua.</string>
+    <string name="sharing_saved">Khaws daim ntawv lawm</string>
+    <string name="sharing_save_failed">Khaws tsis tau daim ntawv. Sim dua.</string>
+    <string name="sharing_history_title">Cov ntaub ntawv export thiab qhia tawm</string>
+    <string name="sharing_history_empty">Tseem tsis tau muaj ntaub ntawv</string>
+    <string name="sharing_history_note">Daim ntawv teev no tsis qhia seb cov ntaub ntawv puas tuaj txog.</string>
+    <string name="sharing_history_other_app">Lwm lub app</string>
+    <string name="sharing_history_encrypted">Tau xauv</string>
+</resources>

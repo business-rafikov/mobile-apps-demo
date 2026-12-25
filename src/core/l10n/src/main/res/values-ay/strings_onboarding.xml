@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Arum ajllim</string>
+    <string name="onboarding_continue">Sarantaña</string>
+    <string name="onboarding_adult_title">18 maranïtati jan ukax jilïri?</string>
+    <string name="onboarding_adult_body">Aka aplicacionax jilïrinakatakikiwa. Ukatwa 18 maranïtam jan ukax jilïritam qhanañcham.</string>
+    <string name="onboarding_adult_yes">Jïsa, 18 maranïtwa</string>
+    <string name="onboarding_adult_no">Janiwa</string>
+    <string name="onboarding_not_adult_title">Jilïrinakatakiki</string>
+    <string name="onboarding_not_adult_body">Aka aplicacion apnaqañatakix 18 maranïñamaw wakisi.</string>
+    <string name="onboarding_close_app">App jist\'antaña</string>
+    <string name="onboarding_terms_title">Kamachinaka, imantatanakas</string>
+    <string name="onboarding_terms_body">Sapa documento jist\'aras liyim. Katuqaña limt\'asaxa, Apnaqañatak kamachinakampiw iyaw sasma, Imantat yatiyäwinak kamachi liyitamsa qhanañchasma.</string>
+    <string name="onboarding_terms_updated_title">Machaqar tukuyat kamachinaka</string>
+    <string name="onboarding_terms_updated_body">Kamachi documentonakasax mayjt\'awa. Sapa documento jist\'aras liyim, ukatsti aplicacion apnaqañ sarantañatakix Katuqaña limt\'am.</string>
+    <string name="onboarding_terms_opened">Jist\'aratawa</string>
+    <string name="onboarding_terms_not_opened">Janiw jist\'aratäkiti</string>
+    <string name="onboarding_terms_open_hint">Katuqaña ch\'iqiyañatakix sapa documento jist\'aram.</string>
+    <string name="onboarding_terms_accept">Katuqaña</string>
+    <string name="onboarding_encryption_title">Yatiyäwinakama, cifradompi</string>
+    <string name="onboarding_encryption_body">Qalltanxa yatiyäwinakamax jan cifratakiw aka aparaton imasi. Cifrado munsta ukhaxa, imantat yatiyäwinak janïr mantayasin ch\'iqiyam: mä kuti jan cifrat imat yatiyäwinakax janiw qhipatx aparaton memoriapat suma apsuskaspati.</string>
+    <string name="onboarding_encryption_turn_on">Cifrado ch\'iqiyaña</string>
+    <string name="onboarding_encryption_not_now">Janiw jichhäkiti</string>
+    <string name="onboarding_region_title">Marka ukhamarak qullqi</string>
+    <string name="onboarding_region_body">Markamax kunjams jakhunaka, urunaka ukhamarak telefon jakhunak uñachayasini uk amti. Qullqix aplicacionan taqi qullqinakapatakiwa.</string>
+    <string name="onboarding_region_country_label">Marka jan ukax suyu</string>
+    <string name="onboarding_region_currency_choose">Qullqi ajlliña</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Henüz görev yok</string>
+    <string name="tasks_empty_body">Eklediğiniz görevler burada görünür.</string>
+    <string name="tasks_no_match">Filtrenize uyan görev yok.</string>
+    <string name="tasks_new_title">Yeni görev</string>
+    <string name="tasks_show_done">Tamamlanan görevleri göster</string>
+    <string name="tasks_description_label">Açıklama</string>
+    <string name="tasks_details_label">Ayrıntılar</string>
+    <string name="tasks_severity_label">Önem derecesi</string>
+    <string name="tasks_severity_standard">Normal</string>
+    <string name="tasks_severity_important">Önemli</string>
+    <string name="tasks_severity_critical">Kritik</string>
+    <string name="tasks_type_task">Görev</string>
+    <string name="tasks_type_issue">Sorun</string>
+    <string name="tasks_deadline_label">Son tarih</string>
+    <string name="tasks_cost_label">Maliyet</string>
+    <string name="tasks_done_label">Tamamlandı</string>
+    <string name="tasks_assignee_label">Sorumlu</string>
+    <string name="tasks_assignee_choose">Sorumlu seç</string>
+    <string name="tasks_item_choose">Görevleri seç</string>
+</resources>

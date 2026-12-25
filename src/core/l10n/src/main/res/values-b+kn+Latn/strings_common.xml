@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Hinde</string>
+    <string name="common_busy">Kelasa nadeyuttide…</string>
+    <string name="common_busy_still_working">Innoo kelasa nadeyuttide. Idakke svalpa samaya bekaagabahudu.</string>
+    <string name="common_action_ok">Sari</string>
+    <string name="common_action_cancel">Raddumaadi</string>
+    <string name="common_search_label">Huduki</string>
+    <string name="common_search_nothing_found">Enoo sigalilla</string>
+    <string name="common_action_retry">Matte prayatnisi</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Hosadannu serisi</string>
+    <string name="common_action_delete">Alisi</string>
+    <string name="common_action_done">Aayitu</string>
+    <string name="common_action_export">Raphtu</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Raddaaguttide…</string>
+    <string name="common_progress_cancel_title">Eega nillisabeke?</string>
+    <string name="common_progress_cancel_body">Illiyavarege maadiddannu tegeduhaakalaaguvudu.</string>
+    <string name="common_progress_cancel_confirm">Nillisi</string>
+    <string name="common_progress_cancel_keep">Munduvarisi</string>
+</resources>

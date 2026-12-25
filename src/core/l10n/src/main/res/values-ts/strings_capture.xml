@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ku hlaya QR</string>
+    <string name="capture_qr_tips_body">QR yi hlayiwa eka xitirhisiwa lexi exifanisweni xa wena. Leswaku swi famba kahle:\n• Teka xifaniso xa QR yin\'we ntsena. Loko xifaniso xi kombisa tiQR to tala to hambana, a ku hlayiwi na yin\'we.\n• Veka QR hinkwayo exifanisweni, ni rindzilakana ro basa leri yi rhendzeleke.\n• QR yi fanele ku vonaka kahle, yi vonakala, a yi tsongi ngopfu, yi tekiwa u langutane na yona.\n• Papalata ku phatsima, mapetso ni swivandla swo gombonyoka.\nTiQR tin\'wana a ti hlayeki: leti onhakeke kumbe leti cinciweke ngopfu (timfungho letikulu, mihlovo leyi nga hambaniki), swivumbeko leswitsongo swo fana na Micro QR na QR yo leha, tiQR leti avaniweke eka swiphemu leswi hlanganeke, ni tinxaka tin\'wana ta barcode.</string>
+    <string name="capture_barcode_tips_title">Ku hlaya barcode</string>
+    <string name="capture_barcode_tips_body">Barcode yi hlayiwa eka xitirhisiwa lexi ku suka eka xifaniso xa wena. Leswaku swi famba kahle:\n• Teka xifaniso xa barcode yin\'we ntsena. Loko xifaniso xi kombisa tibarcode to tala to hambana, a ku hlayiwi na yin\'we.\n• Veka barcode hinkwayo exifanisweni, ku katsa na swivandla swo basa eka makumu hamambirhi.\n• Khoma khamera yi lulamile naswona yi tshineta lerova milayini yi tata xiphemu lexikulu xa vuanami bya xifaniso, u tiyisisa leswaku yi vonaka kahle.\n• Papalata ku phatsima ni swivandla swo gombonyoka.\nTibarcode tin\'wana a ti hlayeki: leti onhakeke, leti tsemekeke kumbe leti tsongeke ngopfu, tibarcode leti tlhandlekeke, ni tikhodi ta 2D to fana na QR.</string>
+    <string name="capture_action_save">Hlayisa</string>
+    <string name="capture_saved">Rhekhodo yi hlayisiwile</string>
+    <string name="capture_save_failed">Rhekhodo a yi hlayiseki. Ringeta nakambe.</string>
+    <string name="capture_unsaved_title">Lahla leswi u swi nghenisiweke?</string>
+    <string name="capture_unsaved_body">Rhekhodo leyi a yi si hlayisiwa. Loko u huma sweswi, leswi u swi nghenisiweke swi ta lahleka.</string>
+    <string name="capture_unsaved_discard">Lahla</string>
+    <string name="capture_unsaved_keep">Yana emahlweni</string>
+    <string name="capture_draft_resume_text">U na rhekhodo leyi nga hlayisiwangiki ya %1$s.</string>
+    <string name="capture_draft_resume_changes_text">U na ku cinca loku nga hlayisiwangiki ka %1$s.</string>
+    <string name="capture_draft_resume">Yana emahlweni</string>
+    <string name="capture_draft_discard">Yi lahle</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Xifaniso %1$d eka %2$d</item>
+        <item quantity="other">Swifaniso %1$d eka %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Engetela xifaniso %d kumbe ku tlula.</item>
+        <item quantity="other">Engetela swifaniso %d kumbe ku tlula.</item>
+    </plurals>
+    <string name="capture_photo_take">Teka xifaniso</string>
+    <string name="capture_photo_choose">Hlawula swifaniso</string>
+    <string name="capture_photo_description">Xifaniso %1$d</string>
+    <string name="capture_attachment_earlier">Emahlweni</string>
+    <string name="capture_attachment_later">Endzhaku</string>
+    <string name="capture_attachment_remove">Susa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Khilipi ya mpfumawulo %1$d eka %2$d</item>
+        <item quantity="other">Tikhilipi ta mpfumawulo %1$d eka %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Engetela khilipi ya mpfumawulo %d kumbe ku tlula.</item>
+        <item quantity="other">Engetela tikhilipi ta mpfumawulo %d kumbe ku tlula.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ku fika eka %1$s hi khilipi</string>
+    <string name="capture_audio_clip">Khilipi %1$d, %2$s</string>
+    <string name="capture_audio_play">Tlanga</string>
+    <string name="capture_audio_stop_playback">Yimisa</string>
+    <string name="capture_audio_record">Rhekhoda</string>
+    <string name="capture_audio_choose">Hlawula tifayela ta rito</string>
+    <string name="capture_audio_recording">Ku rhekhoda %1$s</string>
+    <string name="capture_audio_stop_recording">Yimisa</string>
+    <string name="capture_media_processing">Ku lulamisiwa…</string>
+    <string name="capture_microphone_title">Maykrofoni</string>
+    <string name="capture_microphone_explanation">Ku rhekhoda tikhilipi ta mpfumawulo, app leyi yi lava mfikelelo eka maykrofoni. Yi rhekhoda ntsena loko u rhekhoda khilipi, naswona yi hlayisa tikhilipi eka xitirhisiwa lexi.</string>
+    <string name="capture_microphone_continue">Yana emahlweni</string>
+    <string name="capture_microphone_off">Mfikelelo eka maykrofoni wu timiwile eka app leyi, hikwalaho a yi swi koti ku rhekhoda. U nga wu pfula eka swiyimiso swa app, kumbe u engetela tifayela ta rito.</string>
+    <string name="capture_microphone_settings">Pfula swiyimiso</string>
+    <string name="capture_scan_take_picture">Teka xifaniso</string>
+    <string name="capture_scan_choose_picture">Hlawula xifaniso</string>
+    <string name="capture_scan_not_found">A ku kumekanga khodi exifanisweni. Vona switsundzuxo u ringeta nakambe.</string>
+    <string name="capture_scan_several">Xifaniso xi kombisa tikhodi to tala. Teka xifaniso xa khodi yin\'we ntsena.</string>
+    <string name="capture_scan_unreadable">Xifaniso lexi a xi hlayeki.</string>
+    <string name="capture_photo_limit">Rhekhodo se yi na swifaniso hinkwaswo leswi pfumeleriweke.</string>
+    <string name="capture_photo_unreadable">Xifaniso lexi a xi tirhiseki.</string>
+    <string name="capture_audio_limit">Rhekhodo se yi na tikhilipi hinkwato leti pfumeleriweke.</string>
+    <string name="capture_audio_too_long">Khilipi leyi ya mpfumawulo yi lehile ngopfu.</string>
+    <string name="capture_audio_unreadable">Fayela leri ra rito a ri tirhiseki.</string>
+    <string name="capture_audio_recording_failed">Ku rhekhoda a swi sungulanga. Ringeta nakambe.</string>
+    <string name="capture_audio_playback_failed">Khilipi leyi ya mpfumawulo a yi tlangeki.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ⴷ ⵜⴰⵎⴰⵜⴰⵔⵜ ⵜⴰⵣⵏⵣⴰⵜ ⵢⵜⵜⵡⴰⵙⴽⵍⵙⵏ ⵏ DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">ⵜⵉⵡⵜⵉⵍⵉⵏ ⵏ ⵓⵙⵇⴷⵛ</string>
+    <string name="about_legal_privacy">ⵜⴰⵙⵔⵜⵉⵜ ⵏ ⵜⴱⴰⴹⵏⵉⵜ</string>
+    <string name="about_legal_addendum">ⵜⵉⵡⵜⵉⵍⵉⵏ ⵜⵉⵎⵔⵏⴰⵏⵉⵏ</string>
+    <string name="about_title">ⵅⴼ ⵜⵙⵏⵙⵉ</string>
+    <string name="about_contacts">ⵉⵎⵢⴰⵡⴰⴹⵏ ⵏ ⵓⵙⴱⵓⵖⵍⵓ</string>
+    <string name="about_contacts_subject">ⴰⵙⵇⵙⵉ ⵅⴼ %1$s</string>
+    <string name="about_contacts_hint">ⴰⵔ ⵜⵜⵢⴰⵣⴰⵏⵏⵜ ⵜⵓⵣⵉⵏⵉⵏ ⵙ ⵜⵙⵏⵙⵉ ⵏⵏⴰ ⵜⵙⵜⵉⴷ, ⴷ ⵜⵙⵔⵜⵉⵜ ⵏⵏⵙ ⵏ ⵜⴱⴰⴹⵏⵉⵜ ⴰⵢⴷ ⵉⵍⵍⴰⵏ. ⴰⴷ ⵓⵔ ⵜⴰⵣⵏⴷ ⵉⵙⴼⴽⴰ ⵉⵎⵏⴰⵏⴻⵏ ⵏ ⵎⴷⴷⵏ ⵢⴰⴹⵏ.</string>
+    <string name="about_open_failed">ⵓⵔ ⵜⵍⵍⵉ ⵜⵙⵏⵙⵉ ⵏⵏⴰ ⵉⵣⵎⵔⵏ ⴰⴷ ⵜⵔⵥⵎ ⴰⵢⴰ.</string>
+    <string name="about_copy">ⵙⵏⵖⵍ</string>
+    <string name="about_version">ⵜⵓⵏⵖⵉⵍⵜ ⵏ ⵜⵙⵏⵙⵉ</string>
+    <string name="about_copyright">© %1$s %2$s. ⴰⴽⴽⵯ ⵉⵣⵔⴼⴰⵏ ⵜⵜⵓⵃⵔⴰⵣⵏ.</string>
+    <string name="about_licences">ⵜⵓⵔⴰⴳⵉⵏ ⵏ ⵓⵖⴱⴰⵍⵓ ⵉⵔⵥⵎⵏ</string>
+    <string name="about_diagnostics_send">ⴰⵣⵏ ⴰⵙⴰⴼⵓ</string>
+    <string name="about_diagnostics_clear">ⵙⴼⴹ ⴰⵖⵎⵉⵙ ⵏ ⵓⵙⴰⴼⵓ</string>
+    <string name="about_diagnostics_preview">ⴰⵢⴰ ⵏⵉⵜ ⴰⴷ ⵔⴰ ⵉⵜⵜⵢⴰⵣⴰⵏ.</string>
+    <string name="about_diagnostics_empty">ⴰⵖⵎⵉⵙ ⵉⵅⵡⴰ.</string>
+</resources>

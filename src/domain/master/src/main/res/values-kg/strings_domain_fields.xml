@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Ntu ya mambu</string>
+    <string name="domain_fields_description_label">Ndimbu</string>
+    <string name="domain_fields_rate_label">Pursa</string>
+    <string name="domain_fields_enabled_label">Me kanguka</string>
+    <string name="domain_fields_phone_label">Telefone</string>
+    <string name="domain_fields_photos_label">Bifwanisu</string>
+    <string name="domain_fields_voice_notes_label">Bitini ya ndinga</string>
+    <string name="domain_fields_reference_qr_label">QR ya kutala</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

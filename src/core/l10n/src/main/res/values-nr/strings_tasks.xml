@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Akukabi nemisebenzi</string>
+    <string name="tasks_empty_body">Imisebenzi ozengezako izokuvela lapha.</string>
+    <string name="tasks_no_match">Akunamsebenzi okhambelana nesihlungi sakho.</string>
+    <string name="tasks_new_title">Umsebenzi omutjha</string>
+    <string name="tasks_show_done">Tjengisa imisebenzi eqediweko</string>
+    <string name="tasks_description_label">Ihlathululo</string>
+    <string name="tasks_details_label">Imininingwana</string>
+    <string name="tasks_severity_label">Ukuqakatheka</string>
+    <string name="tasks_severity_standard">Ojwayelekileko</string>
+    <string name="tasks_severity_important">Oqakathekileko</string>
+    <string name="tasks_severity_critical">Oqakatheke khulu</string>
+    <string name="tasks_type_task">Umsebenzi</string>
+    <string name="tasks_type_issue">Umraro</string>
+    <string name="tasks_deadline_label">Isikhathi sokugcina</string>
+    <string name="tasks_cost_label">Iindleko</string>
+    <string name="tasks_done_label">Uqediwe</string>
+    <string name="tasks_assignee_label">Owenzako</string>
+    <string name="tasks_assignee_choose">Khetha owenzako</string>
+    <string name="tasks_item_choose">Khetha imisebenzi</string>
+</resources>

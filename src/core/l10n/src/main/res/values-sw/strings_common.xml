@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Rudi</string>
+    <string name="common_busy">Inafanya kazi…</string>
+    <string name="common_busy_still_working">Bado inafanya kazi. Hii inaweza kuchukua muda kidogo.</string>
+    <string name="common_action_ok">Sawa</string>
+    <string name="common_action_cancel">Ghairi</string>
+    <string name="common_search_label">Tafuta</string>
+    <string name="common_search_nothing_found">Hakuna kilichopatikana</string>
+    <string name="common_action_retry">Jaribu tena</string>
+    <string name="common_action_home">Mwanzo</string>
+    <string name="common_action_filter">Chuja</string>
+    <string name="common_action_add_new">Ongeza kipya</string>
+    <string name="common_action_delete">Futa</string>
+    <string name="common_action_done">Nimemaliza</string>
+    <string name="common_action_export">Hamisha</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Inaghairi…</string>
+    <string name="common_progress_cancel_title">Usimamishe sasa?</string>
+    <string name="common_progress_cancel_body">Kilichofanyika hadi sasa kitatupwa.</string>
+    <string name="common_progress_cancel_confirm">Simamisha</string>
+    <string name="common_progress_cancel_keep">Endelea</string>
+</resources>

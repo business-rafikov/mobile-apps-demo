@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Эл. пошта</string>
+    <string name="sharing_target_more">Тағы…</string>
+    <string name="sharing_target_save">Құрылғыға сақтау</string>
+    <string name="sharing_subject">%1$s – деректерді экспорттау, %2$s</string>
+    <string name="sharing_body">Тіркелген файл: %2$s, жазбалар: %1$d</string>
+    <string name="sharing_large_file">Бұл файл үлкен (%1$s). Көптеген пошта қызметтері 20 МБ-тан үлкен тіркемелерді қабылдамайды.</string>
+    <string name="sharing_app_missing">Бұл қолданба ашылмады. Басқасын таңдаңыз.</string>
+    <string name="sharing_file_expired">Файл енді қолжетімді емес. Қайта жасаңыз.</string>
+    <string name="sharing_saved">Файл сақталды</string>
+    <string name="sharing_save_failed">Файл сақталмады. Қайталап көріңіз.</string>
+    <string name="sharing_history_title">Экспортталған және бөлісілген файлдар</string>
+    <string name="sharing_history_empty">Әлі файл жоқ</string>
+    <string name="sharing_history_note">Бұл тізім файлдың жеткен-жетпегенін көрсетпейді.</string>
+    <string name="sharing_history_other_app">Басқа қолданба</string>
+    <string name="sharing_history_encrypted">Шифрланған</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Meeshaalee</string>
+    <string name="home_section_tasks">Hojiiwwan</string>
+    <string name="home_section_contacts">Quunnamtiiwwan</string>
+    <string name="home_section_groups">Gareewwan</string>
+    <string name="home_section_categories">Ramaddiiwwan</string>
+    <string name="home_section_locations">Bakkeewwan</string>
+    <string name="home_section_settings">Qindaa\'ina</string>
+    <string name="home_action_new_item">Meeshaa haaraa</string>
+</resources>

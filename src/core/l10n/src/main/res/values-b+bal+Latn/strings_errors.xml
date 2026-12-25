@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device e storage pur int. Lahteen jaga haalig bikanit o padha jahd bikanit.</string>
+    <string name="errors_save_failed">Save na but. Padha jahd bikanit.</string>
+    <string name="errors_settings_unreadable">Settings waanag na bant. Padha jahd bikanit.</string>
+    <string name="errors_settings_reset">Settings kharaab butagatant o reset kanag butagant. Aahaan bechaarit.</string>
+</resources>

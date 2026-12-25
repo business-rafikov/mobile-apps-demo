@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_section_data">البيانات</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="settings_system_default">إعداد النظام الافتراضي</string>
+    <string name="settings_region">تنسيق المنطقة</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_currency_change">تبقى المبالغ المُدخلة سابقًا بالأرقام نفسها، وتظهر فقط بالعملة الجديدة.</string>
+    <string name="settings_icon_style">نمط الأيقونات</string>
+    <string name="settings_icon_multicolored">متعدد الألوان</string>
+    <string name="settings_icon_black_white">أبيض وأسود</string>
+    <string name="settings_export_format">التنسيق الافتراضي</string>
+    <string name="settings_export_delimiter">فاصل CSV</string>
+    <string name="settings_delimiter_region">حسب المنطقة</string>
+    <string name="settings_delimiter_comma">فاصلة (,)</string>
+    <string name="settings_delimiter_semicolon">فاصلة منقوطة (;)</string>
+    <string name="settings_delimiter_tab">علامة جدولة</string>
+    <string name="settings_export_language">لغة التصدير</string>
+    <string name="settings_same_as_app">مثل التطبيق</string>
+    <string name="settings_export_region">تنسيق المنطقة للتصدير</string>
+    <string name="settings_export_machine">لأجهزة الكمبيوتر (ISO)</string>
+    <string name="settings_export_value_keys">تضمين رموز القيم</string>
+    <string name="settings_export_recipient">مستلم البريد الافتراضي</string>
+    <string name="settings_export_subject">موضوع البريد الإلكتروني</string>
+    <string name="settings_export_notice">عرض إشعار الخصوصية قبل التصدير</string>
+    <string name="settings_search_accents">البحث يتجاهل علامات التشكيل</string>
+</resources>

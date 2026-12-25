@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">A hu athu vha na mishumo</string>
+    <string name="tasks_empty_body">Mishumo ine na i engedza i ḓo bvelela fhano.</string>
+    <string name="tasks_no_match">A hu na mushumo u elanaho na filithara yaṋu.</string>
+    <string name="tasks_new_title">Mushumo muswa</string>
+    <string name="tasks_show_done">Sumbedzani mishumo yo fhelaho</string>
+    <string name="tasks_description_label">Ṱhalutshedzo</string>
+    <string name="tasks_details_label">Zwidodombedzwa</string>
+    <string name="tasks_severity_label">Ndeme</string>
+    <string name="tasks_severity_standard">Wa ḓuvha ḽiṅwe na ḽiṅwe</string>
+    <string name="tasks_severity_important">Wa ndeme</string>
+    <string name="tasks_severity_critical">Wa ndeme vhukuma</string>
+    <string name="tasks_type_task">Mushumo</string>
+    <string name="tasks_type_issue">Thaidzo</string>
+    <string name="tasks_deadline_label">Tshifhinga tsha u fhedzisela</string>
+    <string name="tasks_cost_label">Mbadelo</string>
+    <string name="tasks_done_label">Wo fhela</string>
+    <string name="tasks_assignee_label">Mushumi</string>
+    <string name="tasks_assignee_choose">Nangani mushumi</string>
+    <string name="tasks_item_choose">Nangani mishumo</string>
+</resources>

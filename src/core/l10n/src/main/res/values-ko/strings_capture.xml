@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR 읽기</string>
+    <string name="capture_qr_tips_body">QR은 사진에서 이 기기에서 바로 읽힙니다. 잘 읽히게 하려면:\n• QR을 하나만 촬영하세요. 사진에 서로 다른 QR이 여러 개 있으면 아무것도 읽지 않습니다.\n• 주변의 밝은 여백을 포함해 QR 전체가 사진에 들어오게 하세요.\n• QR이 선명하고, 밝고, 너무 작지 않으며, 정면에서 촬영되었는지 확인하세요.\n• 반사, 접힌 자국, 휜 표면은 피하세요.\n읽을 수 없는 QR도 있습니다: 손상되었거나 장식이 많은 것(큰 로고, 낮은 대비), Micro QR 및 직사각형 QR 같은 작은 변형, 여러 연결된 코드로 나뉜 QR, 그 밖의 바코드 유형.</string>
+    <string name="capture_barcode_tips_title">바코드 읽기</string>
+    <string name="capture_barcode_tips_body">바코드는 사진에서 이 기기에서 바로 읽힙니다. 잘 읽히게 하려면:\n• 바코드를 하나만 촬영하세요. 사진에 서로 다른 바코드가 여러 개 있으면 아무것도 읽지 않습니다.\n• 양 끝의 밝은 여백을 포함해 바코드 전체가 사진에 들어오게 하세요.\n• 카메라를 똑바로 들고 막대가 사진 폭의 대부분을 채울 만큼 가까이 대고, 선명한지 확인하세요.\n• 반사와 휜 표면은 피하세요.\n읽을 수 없는 바코드도 있습니다: 손상되었거나 잘렸거나 너무 작은 것, 적층형 바코드, QR 같은 2D 코드.</string>
+    <string name="capture_action_save">저장</string>
+    <string name="capture_saved">기록이 저장되었습니다</string>
+    <string name="capture_save_failed">기록을 저장하지 못했습니다. 다시 시도하세요.</string>
+    <string name="capture_unsaved_title">입력한 내용을 버릴까요?</string>
+    <string name="capture_unsaved_body">이 기록은 아직 저장되지 않았습니다. 지금 나가면 입력한 내용이 사라집니다.</string>
+    <string name="capture_unsaved_discard">버리기</string>
+    <string name="capture_unsaved_keep">계속 편집</string>
+    <string name="capture_draft_resume_text">%1$s에 작성한 저장되지 않은 기록이 있습니다.</string>
+    <string name="capture_draft_resume_changes_text">%1$s에 저장되지 않은 변경사항이 있습니다.</string>
+    <string name="capture_draft_resume">계속</string>
+    <string name="capture_draft_discard">삭제</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">사진 %1$d/%2$d장</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">사진을 %d장 이상 추가하세요.</item>
+    </plurals>
+    <string name="capture_photo_take">사진 촬영</string>
+    <string name="capture_photo_choose">사진 선택</string>
+    <string name="capture_photo_description">사진 %1$d</string>
+    <string name="capture_attachment_earlier">앞으로</string>
+    <string name="capture_attachment_later">뒤로</string>
+    <string name="capture_attachment_remove">삭제</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">오디오 클립 %1$d/%2$d개</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">오디오 클립을 %d개 이상 추가하세요.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">클립당 최대 %1$s</string>
+    <string name="capture_audio_clip">클립 %1$d, %2$s</string>
+    <string name="capture_audio_play">재생</string>
+    <string name="capture_audio_stop_playback">정지</string>
+    <string name="capture_audio_record">녹음</string>
+    <string name="capture_audio_choose">오디오 파일 선택</string>
+    <string name="capture_audio_recording">녹음 중 %1$s</string>
+    <string name="capture_audio_stop_recording">정지</string>
+    <string name="capture_media_processing">처리 중…</string>
+    <string name="capture_microphone_title">마이크</string>
+    <string name="capture_microphone_explanation">오디오 클립을 녹음하려면 이 앱에 마이크 접근 권한이 필요합니다. 클립을 녹음하는 동안에만 녹음하며, 클립은 이 기기에 보관합니다.</string>
+    <string name="capture_microphone_continue">계속</string>
+    <string name="capture_microphone_off">이 앱의 마이크 접근 권한이 꺼져 있어 녹음할 수 없습니다. 앱 설정에서 켜거나, 대신 오디오 파일을 추가하세요.</string>
+    <string name="capture_microphone_settings">설정 열기</string>
+    <string name="capture_scan_take_picture">사진 촬영</string>
+    <string name="capture_scan_choose_picture">사진 선택</string>
+    <string name="capture_scan_not_found">사진에서 코드를 찾지 못했습니다. 도움말을 확인한 후 다시 시도하세요.</string>
+    <string name="capture_scan_several">사진에 코드가 여러 개 있습니다. 코드를 하나만 촬영하세요.</string>
+    <string name="capture_scan_unreadable">이 사진을 읽을 수 없습니다.</string>
+    <string name="capture_photo_limit">이 기록에는 이미 최대 개수의 사진이 있습니다.</string>
+    <string name="capture_photo_unreadable">이 사진은 사용할 수 없습니다.</string>
+    <string name="capture_audio_limit">이 기록에는 이미 최대 개수의 오디오 클립이 있습니다.</string>
+    <string name="capture_audio_too_long">이 오디오 클립이 너무 깁니다.</string>
+    <string name="capture_audio_unreadable">이 오디오 파일은 사용할 수 없습니다.</string>
+    <string name="capture_audio_recording_failed">녹음을 시작하지 못했습니다. 다시 시도하세요.</string>
+    <string name="capture_audio_playback_failed">이 오디오 클립을 재생할 수 없습니다.</string>
+</resources>

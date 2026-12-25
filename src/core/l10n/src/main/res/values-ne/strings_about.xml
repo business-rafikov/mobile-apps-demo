@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code DENSO WAVE INCORPORATED को दर्ता गरिएको ट्रेडमार्क हो।</string>
+    <string name="about_legal_terms">प्रयोगका सर्तहरू</string>
+    <string name="about_legal_privacy">गोपनीयता नीति</string>
+    <string name="about_legal_addendum">थप सर्तहरू</string>
+    <string name="about_title">एपबारे</string>
+    <string name="about_contacts">विकासकर्ताको सम्पर्क</string>
+    <string name="about_contacts_subject">%1$s बारे प्रश्न</string>
+    <string name="about_contacts_hint">तपाईंले छानेको एपबाट सन्देश पठाइन्छ र त्यही एपको गोपनीयता नीति लागू हुन्छ। अरू मानिसको व्यक्तिगत डेटा नपठाउनुहोस्।</string>
+    <string name="about_open_failed">कुनै एपले यो खोल्न सक्दैन।</string>
+    <string name="about_copy">प्रतिलिपि गर्नुहोस्</string>
+    <string name="about_version">एपको संस्करण</string>
+    <string name="about_copyright">© %1$s %2$s. सर्वाधिकार सुरक्षित।</string>
+    <string name="about_licences">खुला स्रोत इजाजतपत्र</string>
+    <string name="about_diagnostics_send">डायग्नोस्टिक पठाउनुहोस्</string>
+    <string name="about_diagnostics_clear">डायग्नोस्टिक लग मेटाउनुहोस्</string>
+    <string name="about_diagnostics_preview">ठ्याक्कै यही पठाइनेछ।</string>
+    <string name="about_diagnostics_empty">लग खाली छ।</string>
+</resources>

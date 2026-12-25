@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Alun ado lokasi</string>
+    <string name="locations_no_match">Indak ado lokasi nan cocok jo filter Sanak.</string>
+    <string name="locations_new_title">Lokasi baru</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Ambiak koordinat</string>
+    <string name="locations_latitude">Lintang</string>
+    <string name="locations_longitude">Bujua</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Wakatu maukua</string>
+    <string name="locations_coordinates_explanation">Aplikasi mambaco lokasi alat iko sampai 30 datiak dan manyimpan hasil nan paliang akurat.</string>
+    <string name="locations_precise">Tapek</string>
+    <string name="locations_approximate">Kiro-kiro</string>
+    <string name="locations_failed">Lokasi indak dapek ditantuan.</string>
+    <string name="locations_off">Lokasi mati di alat iko.</string>
+    <string name="locations_permission_off">Aplikasi indak buliah mamakai lokasi alat iko. Sanak dapek maizinkan di pangaturan.</string>
+    <string name="locations_item_choose">Piliah lokasi</string>
+</resources>

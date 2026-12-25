@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Menye fon xexlẽdzesi nyui o. Ɖɔe ɖo, alo tia eƒe dukɔ eye nàɖe xexlẽdzesi siwo sɔ gbɔ ɖa.</string>
+    <string name="form_phone_country_choose">Tia dukɔ</string>
+    <string name="form_phone_country_title">Xexlẽdzesia ƒe dukɔ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Esiwo wozã nyitsɔ laa</string>
+    <string name="form_phone_country_all">Dukɔwo kple nutowo katã</string>
+    <string name="form_error_required">Ehiã</string>
+    <string name="form_error_not_a_number">Ŋlɔ xexlẽdzesi.</string>
+    <string name="form_error_ambiguous_number">Xexlẽdzesi sia meɖe eme o. Zã %1$s na desimal eye mègaŋlɔ akpe ƒe mamadzesiwo o.</string>
+    <string name="form_error_format">Ɖoɖo la medze o.</string>
+    <string name="form_error_below_min">Ele be wòanye %1$s ya teti.</string>
+    <string name="form_error_above_max">Mele be wòagbɔ %1$s o.</string>
+    <string name="form_error_phone_characters">Zã xexlẽdzesiwo, +, ƒuƒoƒewo, fliwo kple lãxawo ko.</string>
+    <string name="form_error_email">Ŋlɔ email adrɛs abe ŋkɔ@example.com ene.</string>
+    <string name="form_error_no_currency">Wometia ga aɖeke o. Tia ɖeka le Ɖoɖowo me.</string>
+    <string name="form_error_scan">Womate ŋu azã code sia o. Gaxlẽe.</string>
+    <string name="form_error_value">Womate ŋu azã asixɔxɔ sia o. Gaŋlɔe.</string>
+    <string name="form_error_messenger_no_phone">Dɔwɔwɔ sia media amewo kple fon xexlẽdzesi o. Ŋlɔ zãla ƒe ŋkɔ.</string>
+    <string name="form_error_messenger_username">Zãla ƒe ŋkɔ alo ID sia medze na dɔwɔwɔ sia o.</string>
+    <string name="form_error_messenger_link">Kadodo sia menye dɔwɔwɔ sia ƒe profile kadodo o.</string>
+    <string name="form_error_messenger_workspace">Ŋlɔ workspace ƒe ŋkɔ tso eƒe adrɛs me (ŋkɔ.slack.com).</string>
+    <string name="form_error_messenger_name">Ŋlɔ gbedasi app ƒe ŋkɔ (va se ɖe nuŋlɔdzesi 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Ŋlɔ nuŋlɔdzesi %d ya teti.</item>
+        <item quantity="other">Ŋlɔ nuŋlɔdzesi %d ya teti.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Mègagbɔ nuŋlɔdzesi %d o.</item>
+        <item quantity="other">Mègagbɔ nuŋlɔdzesi %d o.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Mègagbɔ desimal %d o.</item>
+        <item quantity="other">Mègagbɔ desimal %d o.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Tia nusi woate ŋu atia %d ya teti.</item>
+        <item quantity="other">Tia nusi woate ŋu atia %d ya teti.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Mègatia wu %d o.</item>
+        <item quantity="other">Mègatia wu %d o.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Woméɖoe o</string>
+    <string name="form_boolean_yes">Ɛ̃</string>
+    <string name="form_boolean_no">Ao</string>
+    <string name="form_action_clear">Tutu</string>
+    <string name="form_time_title">Tia ɣeyiɣi</string>
+    <string name="form_currency_title">Ga</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Fon xexlẽdzesi</string>
+    <string name="form_messenger_kind_username">Zãla ƒe ŋkɔ</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Gbedasi app</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Ha me tɔ ƒe ID</string>
+    <string name="form_scan_none">Womexlẽ naneke haɖe o</string>
+    <string name="form_scan_read">Xlẽ tso foto me</string>
+    <string name="form_scan_read_again">Gaxlẽ</string>
+    <string name="form_scan_format">Ɖoɖo: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Gbe</string>
+</resources>

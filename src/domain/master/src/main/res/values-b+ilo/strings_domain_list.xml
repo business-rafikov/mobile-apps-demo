@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Kabaruan nga umuna</string>
+    <string name="domain_list_sort_oldest">Kadaanan nga umuna</string>
+    <string name="domain_list_sort_title">Titulo A–Z</string>
+</resources>

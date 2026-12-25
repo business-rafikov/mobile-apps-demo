@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Sankhani chineneso chinu</string>
+    <string name="onboarding_continue">Lutilirani</string>
+    <string name="onboarding_adult_title">Kasi muli na vyaka 18 panji kujumphapo?</string>
+    <string name="onboarding_adult_body">App iyi njya ŵanthu ŵalara pera. Tikupempha kuti mukhozgere kuti muli na vyaka 18 panji kujumphapo.</string>
+    <string name="onboarding_adult_yes">Enya, nili na vyaka 18 panji kujumphapo</string>
+    <string name="onboarding_adult_no">Yayi</string>
+    <string name="onboarding_not_adult_title">Ŵalara pera</string>
+    <string name="onboarding_not_adult_body">Mukwenera kuŵa na vyaka 18 panji kujumphapo kuti mugwiriskire ntchito app iyi.</string>
+    <string name="onboarding_close_app">Jarani app</string>
+    <string name="onboarding_terms_title">Malango na vyachisisi</string>
+    <string name="onboarding_terms_body">Tikupempha kuti mujure na kuŵazga chikalata chilichose pasi apa. Para mwakanikizga Zomerani, mukuzomera Malango gha Kugwiriskira Ntchito na kukhozgera kuti mwaŵazga Ndondomeko ya Vyachisisi.</string>
+    <string name="onboarding_terms_updated_title">Malango ghaphya</string>
+    <string name="onboarding_terms_updated_body">Vikalata vithu vya malango vyasintha. Tikupempha kuti mujure na kuŵazga chikalata chilichose pasi apa, ndipo mukanikizge Zomerani kuti mulutilire kugwiriskira ntchito app.</string>
+    <string name="onboarding_terms_opened">Chajulika</string>
+    <string name="onboarding_terms_not_opened">Chindajulike</string>
+    <string name="onboarding_terms_open_hint">Julani chikalata chilichose kuti Zomerani yigwire ntchito.</string>
+    <string name="onboarding_terms_accept">Zomerani</string>
+    <string name="onboarding_encryption_title">Vyakulembeka vinu na kubisa</string>
+    <string name="onboarding_encryption_body">Mwachizgoŵi, vyakulembeka vinu vikusungika kwambura kubisika pa chipangizo ichi. Para mukukhumba kubisa, yatsani kubisa mundasanizge vyakulembeka vyakuzirwa: vyakulembeka ivyo vikasungika kwambura kubisika vingafumiskika makora yayi ku malo gha kusungira gha chipangizo pamanyuma.</string>
+    <string name="onboarding_encryption_turn_on">Yatsani kubisa</string>
+    <string name="onboarding_encryption_not_now">Sono yayi</string>
+    <string name="onboarding_region_title">Charu na ndalama</string>
+    <string name="onboarding_region_body">Charu chinu ndicho chikulongora umo manambara, madazi na manambara gha foni ghawonekerenge. Ndalama izi zikugwira ntchito pa mitengo yose mu app.</string>
+    <string name="onboarding_region_country_label">Charu panji chigaŵa</string>
+    <string name="onboarding_region_currency_choose">Sankhani ndalama</string>
+</resources>

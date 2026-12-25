@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Panin zabaan tsaariv</string>
+    <string name="onboarding_continue">Jaari thaeviv</string>
+    <string name="onboarding_adult_title">Kya tuhinz umar chhe 18 wari ya zyada?</string>
+    <string name="onboarding_adult_body">Yi app chhe sirf baalighan khatre. Meharbaeni karith kariv tasdeeq zi tuhinz umar chhe 18 wari ya ami khoti zyada.</string>
+    <string name="onboarding_adult_yes">Aa, myaenz umar chhe 18+</string>
+    <string name="onboarding_adult_no">Ne</string>
+    <string name="onboarding_not_adult_title">Sirf baalighan khatre</string>
+    <string name="onboarding_not_adult_body">Yi app istemal karne khatre gatshi tuhinz umar 18 wari ya ami khoti zyada aasin.</string>
+    <string name="onboarding_close_app">App band kariv</string>
+    <string name="onboarding_terms_title">Shart te razdari</string>
+    <string name="onboarding_terms_body">Meharbaeni karith kholiv te pariv boni kun prath dastawez. Qubool kariv peth tap karith chhiv tohi istemaluk shartan seet muttafiq te chhiv tasdeeq karan zi tohi pariv razdari policy.</string>
+    <string name="onboarding_terms_updated_title">Taaz shart</string>
+    <string name="onboarding_terms_updated_body">Saeni qanooni dastawez chhi badlyomati. Meharbaeni karith kholiv te pariv boni kun prath dastawez, pati kariv app istemal jaari thavne khatre Qubool kariv peth tap.</string>
+    <string name="onboarding_terms_opened">Kholne aav</string>
+    <string name="onboarding_terms_not_opened">Wuni chhu ne kholne aamut</string>
+    <string name="onboarding_terms_open_hint">Qubool kariv chalu karne khatre kholiv prath dastawez.</string>
+    <string name="onboarding_terms_accept">Qubool kariv</string>
+    <string name="onboarding_encryption_title">Tuhinz data te encryption</string>
+    <string name="onboarding_encryption_body">Default taur chhe tuhinz data yithi device peth baghair encryption thavne yiwan. Agar tohi encryption yatshiv, teli kariv yi hassas data darj karne bronh chalu: yus data aki lati baghair encryption thavne aav, su heki ne pati devicechi storagi peth bharosi saan mitaavith.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chalu kariv</string>
+    <string name="onboarding_encryption_not_now">Woni ne</string>
+    <string name="onboarding_region_title">Mulk te currency</string>
+    <string name="onboarding_region_body">Tuhund mulk chhu tay karaan zi adad, taareekh te phone number kithe paeth yin haavne. Currency chhe appas manz saarni raqman khaetre.</string>
+    <string name="onboarding_region_country_label">Mulk ya ilaaqe</string>
+    <string name="onboarding_region_currency_choose">Currency tsaariv</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Dib u noqo</string>
+    <string name="common_busy">Shaqaynaya…</string>
+    <string name="common_busy_still_working">Weli wuu shaqaynayaa. Waxay qaadan kartaa wakhti yar.</string>
+    <string name="common_action_ok">Haye</string>
+    <string name="common_action_cancel">Jooji</string>
+    <string name="common_search_label">Raadi</string>
+    <string name="common_search_nothing_found">Waxba lama helin</string>
+    <string name="common_action_retry">Isku day mar kale</string>
+    <string name="common_action_home">Hoyga</string>
+    <string name="common_action_filter">Shaandhee</string>
+    <string name="common_action_add_new">Ku dar cusub</string>
+    <string name="common_action_delete">Tirtir</string>
+    <string name="common_action_done">Waa la dhammeeyey</string>
+    <string name="common_action_export">Dhoofi</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Waa la joojinayaa…</string>
+    <string name="common_progress_cancel_title">Hadda ma la joojiyaa?</string>
+    <string name="common_progress_cancel_body">Wixii ilaa hadda la qabtay waa la tuurayaa.</string>
+    <string name="common_progress_cancel_confirm">Jooji</string>
+    <string name="common_progress_cancel_keep">Sii wad</string>
+</resources>

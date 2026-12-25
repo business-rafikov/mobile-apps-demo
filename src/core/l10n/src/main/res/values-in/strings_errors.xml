@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Penyimpanan perangkat penuh. Kosongkan sebagian ruang dan coba lagi.</string>
+    <string name="errors_save_failed">Gagal menyimpan. Coba lagi.</string>
+    <string name="errors_settings_unreadable">Setelan tidak dapat dibaca. Coba lagi.</string>
+    <string name="errors_settings_reset">Setelan rusak dan telah direset. Periksa kembali.</string>
+</resources>

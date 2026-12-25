@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeile</string>
+    <string name="sharing_target_more">Tše dingwe…</string>
+    <string name="sharing_target_save">Boloka sedirišweng</string>
+    <string name="sharing_subject">%1$s – go ntšhwa ga tshedimošo, %2$s</string>
+    <string name="sharing_body">Faele ye e kgomareditšwego: %2$s, direkhoto: %1$d</string>
+    <string name="sharing_large_file">Faele ye ke ye kgolo (%1$s). Ditirelo tše ntši tša imeile di gana dikgomaretšo tša go feta 20 MB.</string>
+    <string name="sharing_app_missing">App ye ga ya kgona go bulega. Kgetha ye nngwe.</string>
+    <string name="sharing_file_expired">Faele ga e sa hwetšagala. E hlame gape.</string>
+    <string name="sharing_saved">Faele e bolokilwe</string>
+    <string name="sharing_save_failed">Faele ga ya kgona go bolokwa. Leka gape.</string>
+    <string name="sharing_history_title">Difaele tše di rometšwego le tše di abelanwego</string>
+    <string name="sharing_history_empty">Ga go na difaele</string>
+    <string name="sharing_history_note">Lenaneo le ga le bontšhe ge e ba faele e fihlile.</string>
+    <string name="sharing_history_other_app">App ye nngwe</string>
+    <string name="sharing_history_encrypted">E utilwe</string>
+</resources>

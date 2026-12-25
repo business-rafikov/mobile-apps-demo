@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">نوان پهريان</string>
+    <string name="domain_list_sort_oldest">پراڻا پهريان</string>
+    <string name="domain_list_sort_title">عنوان ا–ي</string>
+</resources>

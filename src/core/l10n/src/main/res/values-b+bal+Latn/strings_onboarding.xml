@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Wati zuban a gichin bikanit</string>
+    <string name="onboarding_continue">Tek bidaarit</string>
+    <string name="onboarding_adult_title">Shumay umr 18 saal ya gesh int?</string>
+    <string name="onboarding_adult_body">Ay app tahna mazaneenaani wasta int. Meharbani kanit tasdeeq bikanit ke shumay umr 18 saal ya cha ishi a gesh int.</string>
+    <string name="onboarding_adult_yes">Ho, mani umr 18+ int</string>
+    <string name="onboarding_adult_no">Na</string>
+    <string name="onboarding_not_adult_title">Tahna mazaneenaani wasta</string>
+    <string name="onboarding_not_adult_body">Ay app e karmarz kanag e wasta shumay umr 18 saal ya cha ishi a gesh bebit.</string>
+    <string name="onboarding_close_app">App band bikanit</string>
+    <string name="onboarding_terms_title">Shart o razdari</string>
+    <string name="onboarding_terms_body">Meharbani kanit jahl e har dastawez a pach bikanit o biwanit. \"Mannag\" e sara tap kanag a gon shuma karmarz e shartan mannit o tasdeeq kanit ke shuma razdari e policy wantag.</string>
+    <string name="onboarding_terms_updated_title">Nokeen shart</string>
+    <string name="onboarding_terms_updated_body">Mai qanooni dastawez badal butag ant. Meharbani kanit jahl e har dastawez a pach bikanit o biwanit, randa app e karmarz e tek dashtag e wasta \"Mannag\" e sara tap bikanit.</string>
+    <string name="onboarding_terms_opened">Pach but</string>
+    <string name="onboarding_terms_not_opened">Angat pach na butag</string>
+    <string name="onboarding_terms_open_hint">\"Mannag\" e chalu kanag e wasta har dastawez a pach bikanit.</string>
+    <string name="onboarding_terms_accept">Mannag</string>
+    <string name="onboarding_encryption_title">Shumay data o encryption</string>
+    <string name="onboarding_encryption_body">Default a shumay data ay device a sara be encryption a dashtag bit. Agan shuma encryption lotit, hasaseen data nibishta kanag a cha peser ishi a chalu bikanit: hama data ke yak bare be encryption a dashtag butag, randa device e storage a cha baawari paim a gaar kanag na bit.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chalu bikanit</string>
+    <string name="onboarding_encryption_not_now">Nun na</string>
+    <string name="onboarding_region_title">Mulk o zarr</string>
+    <string name="onboarding_region_body">Shumay mulk geshenit ki nambar, taareekh o phone nambar chon pesh daarag bant. Zarr app e sajjeen zarraani waasta kaarmarz beet.</string>
+    <string name="onboarding_region_country_label">Mulk ya damag</string>
+    <string name="onboarding_region_currency_choose">Zarr gichin bikanit</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Hifadhi ya kifaa imejaa. Ondoa baadhi ya vitu ili kupata nafasi kisha ujaribu tena.</string>
+    <string name="errors_save_failed">Imeshindwa kuhifadhi. Jaribu tena.</string>
+    <string name="errors_settings_unreadable">Mipangilio haiwezi kusomwa. Jaribu tena.</string>
+    <string name="errors_settings_reset">Mipangilio iliharibika na imewekwa upya. Ikague.</string>
+</resources>

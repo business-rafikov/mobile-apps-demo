@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Acïn käjuɛ̈ɛ̈r</string>
+    <string name="categories_empty_body">Käjuɛ̈ɛ̈r cï juak abï tïŋ tɛ̈n. Käjuɛ̈ɛ̈r ëbɛ̈n alëu bï käjuɛ̈ɛ̈r koor aa.</string>
+    <string name="categories_no_match">Acïn käjuɛ̈ɛ̈r rɔ̈m kek kë cï yïn wïc.</string>
+    <string name="categories_new_title">Käjuɛ̈ɛ̈r yam</string>
+    <string name="categories_name_label">Rin</string>
+    <string name="categories_parent_label">Käjuɛ̈ɛ̈r dït</string>
+    <string name="categories_parent_none">Acïn (nhial)</string>
+    <string name="categories_parent_locked">Käjuɛ̈ɛ̈r kënë anɔŋ käjuɛ̈ɛ̈r koor, yen aye rɛ̈ɛ̈r nhial.</string>
+    <string name="categories_unsaved_body">Waar cï looi në käjuɛ̈ɛ̈r kënë akën muk. Na jäl ëmɛn, abï määr.</string>
+    <string name="categories_save_failed">Käjuɛ̈ɛ̈r acïï lëu bï muk. Them ëtëmec.</string>
+    <string name="categories_missing">Käjuɛ̈ɛ̈r kënë acïn ëmën.</string>
+    <string name="categories_delete_title">Nyaai käjuɛ̈ɛ̈r kënë?</string>
+    <string name="categories_delete_body">Käjuɛ̈ɛ̈r koor ke abï nyaai ayadäŋ. Gɔ̈t abï rɛ̈ɛ̈r; ke abï käjuɛ̈ɛ̈r kä määr ëtök. Kënë acïï lëu bï dhuk.</string>
+    <string name="categories_delete_subcategories">Käjuɛ̈ɛ̈r koor: %1$d</string>
+    <string name="categories_delete_items">Gɔ̈t cï mat: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Acïn käjuɛ̈ɛ̈r</string>
+    <string name="categories_item_choose">Lɔc käjuɛ̈ɛ̈r</string>
+</resources>

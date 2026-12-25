@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Lartik</string>
+    <string name="home_section_tasks">Travay</string>
+    <string name="home_section_contacts">Kontak</string>
+    <string name="home_section_groups">Group</string>
+    <string name="home_section_categories">Kategori</string>
+    <string name="home_section_locations">Landrwa</string>
+    <string name="home_section_settings">Paramet</string>
+    <string name="home_action_new_item">Nouvo lartik</string>
+</resources>

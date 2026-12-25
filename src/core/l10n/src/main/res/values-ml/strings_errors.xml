@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ഉപകരണ സ്റ്റോറേജ് നിറഞ്ഞു. കുറച്ച് ഇടം ഒഴിവാക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="errors_save_failed">സേവ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="errors_settings_unreadable">ക്രമീകരണങ്ങൾ വായിക്കാനാകുന്നില്ല. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="errors_settings_reset">ക്രമീകരണങ്ങൾ കേടായിരുന്നു, അവ പുനഃസജ്ജമാക്കി. അവ പരിശോധിക്കുക.</string>
+</resources>

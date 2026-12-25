@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR parun</string>
+    <string name="capture_qr_tips_body">QR chhu tuhinzi photo peth yithi device peth parne yiwan. Behtar nateeje khatre:\n• Sirf akh QR hund photo heyiv. Agar photo manz wariyah alag QR aasan, kanh ti parne yiyi ne.\n• Poor QR thaeviv photo manz, tami kun halki kinari seet.\n• Yaqeen kariv zi QR aasi saaf, rati gashas manz, zyada lokut ne te bronh kani hyotmut.\n• Chamki, wanti te murmati satahi nishi bachiv.\nKenh QR hekan ne parne yith: kharab ya zyada sajavith (badi logo, kam contrast), Micro QR te mustatil QR hiv lokti qism, wariyahan jurmatyan codan manz baagrith QR, te barcodech baaki qism.</string>
+    <string name="capture_barcode_tips_title">Barcode parun</string>
+    <string name="capture_barcode_tips_body">Barcode chhu tuhinzi photo peth yithi device peth parne yiwan. Behtar nateeje khatre:\n• Sirf akh barcode hund photo heyiv. Agar photo manz wariyah alag barcode aasan, kanh ti parne yiyi ne.\n• Poor barcode thaeviv photo manz, doshvani tarfan hindi halki hisi seet.\n• Camera thaeviv syod te tyut nazdeek zi lakiri gatsan photo hinzi kholavi hund zyada hisi barun, te yaqeen kariv zi tim aasan saaf.\n• Chamki te murmati satahi nishi bachiv.\nKenh barcode hekan ne parne yith: kharab, tsatmati ya zyada lokti, akh akis peth thaevith barcode, te QR hiv 2D code.</string>
+    <string name="capture_action_save">Mehfooz kariv</string>
+    <string name="capture_saved">Record gov mehfooz</string>
+    <string name="capture_save_failed">Record hyok ne mehfooz sapdith. Dobara koshish kariv.</string>
+    <string name="capture_unsaved_title">Darj karmats maloomat hataviv?</string>
+    <string name="capture_unsaved_body">Yi record chhu ne wuni mehfooz gomut. Agar tohi woni nyabar neeriv, tuhinz darj karmats maloomat gatsi raavith.</string>
+    <string name="capture_unsaved_discard">Hataviv</string>
+    <string name="capture_unsaved_keep">Tarmeem jaari thav</string>
+    <string name="capture_draft_resume_text">Tuhindi nish chhu %1$s hund akh ghair mehfooz record.</string>
+    <string name="capture_draft_resume_changes_text">Tuhindi nish chhi %1$s hindi ghair mehfooz tabdeeli.</string>
+    <string name="capture_draft_resume">Jaari thaeviv</string>
+    <string name="capture_draft_discard">Yi hataviv</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d manz %1$d photo</item>
+        <item quantity="other">%2$d manz %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kam az kam %d photo shaamil kariv.</item>
+        <item quantity="other">Kam az kam %d photo shaamil kariv.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo heyiv</string>
+    <string name="capture_photo_choose">Photo tsaariv</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Bronh</string>
+    <string name="capture_attachment_later">Pati</string>
+    <string name="capture_attachment_remove">Hataviv</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d manz %1$d audio clip</item>
+        <item quantity="other">%2$d manz %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kam az kam %d audio clip shaamil kariv.</item>
+        <item quantity="other">Kam az kam %d audio clip shaamil kariv.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Prath clip zyada khoti zyada %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chalaviv</string>
+    <string name="capture_audio_stop_playback">Rukaviv</string>
+    <string name="capture_audio_record">Record kariv</string>
+    <string name="capture_audio_choose">Audio file tsaariv</string>
+    <string name="capture_audio_recording">Record gatshan %1$s</string>
+    <string name="capture_audio_stop_recording">Rukaviv</string>
+    <string name="capture_media_processing">Process gatshan…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karne khatre chhe yith appas microphoneuk zaroorat. Yi chhe sirf teli record karan yeli tohi clip record karan chhiv, te clip chhe yithi device peth thaavan.</string>
+    <string name="capture_microphone_continue">Jaari thaeviv</string>
+    <string name="capture_microphone_off">Yith appas khatre chhe microphonech ijazat band, ami mojoob heki ne yi record karith. Tohi hekiv yi appechi settings manz chalu karith, ya ami badli audio file shaamil karith.</string>
+    <string name="capture_microphone_settings">Settings kholiv</string>
+    <string name="capture_scan_take_picture">Photo heyiv</string>
+    <string name="capture_scan_choose_picture">Photo tsaariv</string>
+    <string name="capture_scan_not_found">Photo manz myul ne kanh code. Mashwar wuchhiv te dobara koshish kariv.</string>
+    <string name="capture_scan_several">Photo manz chhi wariyah code. Sirf akh code hund photo heyiv.</string>
+    <string name="capture_scan_unreadable">Yi photo heki ne parne yith.</string>
+    <string name="capture_photo_limit">Recordas manz chhi gode zyada khoti zyada photo.</string>
+    <string name="capture_photo_unreadable">Yi photo heki ne istemal sapdith.</string>
+    <string name="capture_audio_limit">Recordas manz chhi gode zyada khoti zyada audio clip.</string>
+    <string name="capture_audio_too_long">Yi audio clip chhe wariyah zyuth.</string>
+    <string name="capture_audio_unreadable">Yi audio file heki ne istemal sapdith.</string>
+    <string name="capture_audio_recording_failed">Recording hech ne shuru sapdith. Dobara koshish kariv.</string>
+    <string name="capture_audio_playback_failed">Yi audio clip heki ne chalne yith.</string>
+</resources>

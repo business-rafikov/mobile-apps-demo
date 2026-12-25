@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ސުމަކުން ގެއްލުން</string>
+    <string name="calculation_error_overflow">ނަންބަރު ވަރަށް ބޮޑު</string>
+    <string name="calculation_error_invalid_input">ރަނގަޅު ނޫން މައުލޫމާތު</string>
+    <string name="calculation_verify_results">ރަސްމީކޮށް ބޭނުންކުރުމުގެ ކުރިން ނަތީޖާ ޔަގީންކުރައްވާ.</string>
+</resources>

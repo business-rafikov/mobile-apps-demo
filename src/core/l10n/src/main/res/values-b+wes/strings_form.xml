@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Dis one no be correct phone number. Correct am, or choose e country and comot di extra number dem.</string>
+    <string name="form_phone_country_choose">Choose country</string>
+    <string name="form_phone_country_title">Country for di number</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Weh you use just now</string>
+    <string name="form_phone_country_all">All country and region</string>
+    <string name="form_error_required">You must put am</string>
+    <string name="form_error_not_a_number">Put number.</string>
+    <string name="form_error_ambiguous_number">Dis number no clear. Use %1$s for decimal and no put thousand mark.</string>
+    <string name="form_error_format">Di way weh you write am no correct.</string>
+    <string name="form_error_below_min">E must be at least %1$s.</string>
+    <string name="form_error_above_max">E no must pass %1$s.</string>
+    <string name="form_error_phone_characters">Use only number, +, space, dash and bracket.</string>
+    <string name="form_error_email">Put email like name@example.com.</string>
+    <string name="form_error_no_currency">No money don set. Choose one for Settings.</string>
+    <string name="form_error_scan">Dis code no fit use. Read am again.</string>
+    <string name="form_error_value">Dis value no fit use. Put am again.</string>
+    <string name="form_error_messenger_no_phone">Dis service no di find people with phone number. Put username.</string>
+    <string name="form_error_messenger_username">Dis username or ID no correct for dis service.</string>
+    <string name="form_error_messenger_link">Dis link no be profile link for dis service.</string>
+    <string name="form_error_messenger_workspace">Put workspace name from e address (name.slack.com).</string>
+    <string name="form_error_messenger_name">Put messenger name (reach 50 letter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Put at least %d letter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">No use pass %d letter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">No use pass %d number after decimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Choose at least %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">No choose pass %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Never set</string>
+    <string name="form_boolean_yes">Yes</string>
+    <string name="form_boolean_no">No</string>
+    <string name="form_action_clear">Clear</string>
+    <string name="form_time_title">Choose di time</string>
+    <string name="form_currency_title">Money</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Nothing don read yet</string>
+    <string name="form_scan_read">Read from foto</string>
+    <string name="form_scan_read_again">Read again</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Audio</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Palije malo</string>
+    <string name="locations_no_match">Palije malo agho ghakukolerana na ivyo mukupenja.</string>
+    <string name="locations_new_title">Malo ghaphya</string>
+    <string name="locations_coordinates_label">Makodineti</string>
+    <string name="locations_coordinates_get">Torani makodineti</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Unenesko</string>
+    <string name="locations_accuracy_meters">Unenesko (m)</string>
+    <string name="locations_measured">Nyengo yakupimira</string>
+    <string name="locations_coordinates_explanation">App yikuŵazga malo gha foni iyi mpaka masekondi 30 na kusunga icho chanenesa chomene.</string>
+    <string name="locations_precise">Chanadi</string>
+    <string name="locations_approximate">Pafupifupi</string>
+    <string name="locations_failed">Malo ghatondeka kumanyikwa.</string>
+    <string name="locations_off">Location yazimiskika pa foni iyi.</string>
+    <string name="locations_permission_off">App yingagwiriskira ntchito yayi location ya foni iyi. Mungayizomerezga mu masetingi.</string>
+    <string name="locations_item_choose">Sankhani malo</string>
+</resources>

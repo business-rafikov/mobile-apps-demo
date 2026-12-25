@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Xaafa mali</string>
+    <string name="records_empty_body_add">Atu osisse xaafooca akkel uubutaanah.</string>
+    <string name="records_load_failed">Xaafooca ubbuluweh.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Sirri: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Inkih</string>
+    <string name="records_no_match">Ku gurral wee filter kee yengeyya xaafa mali.</string>
+    <string name="records_clear_search_and_filters">Gurral kee filter baxxis</string>
+    <string name="records_delete_title">Ta xaafa baxxisaa?</string>
+    <string name="records_delete_body">Ama sawra, yangayu, xagana kee dirbimem mali korosiyya inkih baxxisime. Ta gacsimettam.</string>
+    <string name="records_delete_photos">Sawra: %1$d</string>
+    <string name="records_delete_clips">Yangayu: %1$d</string>
+    <string name="records_delete_many_title">Doorte xaafooca baxxisaa?</string>
+    <string name="records_delete_many_body">Usun sawra, yangayu, xagana kee dirbimem mali korosiyya inkih baxxisime. Ta gacsimettam.</string>
+    <string name="records_selected_count">Doorimte: %1$d</string>
+    <string name="records_select_all">Inkih door</string>
+    <string name="records_delete_failed">Baxxisuh duddumewa. Qaagidih gid.</string>
+    <string name="records_missing">Ta xaafa yanaay mali.</string>
+    <string name="records_item_none">Xaafooca mali</string>
+    <string name="records_item_choose">Xaafooca door</string>
+    <string name="records_filter_more">Kaadu kalaa</string>
+    <string name="records_filter_form_body">Gurrumooma ku doorittem inkih inki doorit luk gacta duddaafa taybulleh. Gurra ay addal tan gurra luk takkeh.</string>
+    <string name="records_filter_task_types">Taama gurra</string>
+    <string name="records_filter_apply">Duddaafa taybullee</string>
+</resources>

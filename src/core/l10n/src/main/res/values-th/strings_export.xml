@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">รูปแบบ</string>
+    <string name="export_file_summary">สรุป</string>
+    <string name="export_file_created">สร้างเมื่อ</string>
+    <string name="export_count">รายการ: %1$d</string>
+    <string name="export_format_xlsx">สเปรดชีต (XLSX)</string>
+    <string name="export_format_csv">ตารางอย่างง่าย (CSV)</string>
+    <string name="export_format_txt">ข้อความอ่านง่าย (TXT)</string>
+    <string name="export_include_photos">รวมรูปภาพ</string>
+    <string name="export_include_audio">รวมคลิปเสียง</string>
+    <string name="export_state_protected">ไฟล์จะมีรหัสผ่านป้องกัน</string>
+    <string name="export_state_unprotected">ไฟล์จะไม่มีการป้องกัน ใครก็ตามที่ได้ไฟล์ไปสามารถอ่านได้ รวมถึงผู้ให้บริการข้อความหรืออีเมล</string>
+    <string name="export_password_label">รหัสผ่าน</string>
+    <string name="export_password_show">แสดงรหัสผ่าน</string>
+    <string name="export_password_hide">ซ่อนรหัสผ่าน</string>
+    <string name="export_password_generate">สร้างรหัสผ่าน</string>
+    <string name="export_password_too_short">ใช้อย่างน้อย %1$d อักขระ</string>
+    <string name="export_password_weak">รหัสผ่านไม่รัดกุม</string>
+    <string name="export_password_medium">รหัสผ่านปานกลาง</string>
+    <string name="export_password_strong">รหัสผ่านรัดกุม</string>
+    <string name="export_password_guidance">ส่งรหัสผ่านผ่านช่องทางอื่นที่ไม่ใช่ช่องทางเดียวกับไฟล์ ผู้รับต้องมีโปรแกรมที่เปิดไฟล์ ZIP ที่เข้ารหัสแบบ AES ได้ เช่น 7-Zip, WinRAR หรือ Keka</string>
+    <string name="export_notice_title">ก่อนส่งออก</string>
+    <string name="export_notice_body">• ไฟล์จะออกจากการป้องกันของแอปนี้\n• คุณเป็นผู้รับผิดชอบว่าใครจะได้รับไฟล์และส่งด้วยวิธีใด\n• ข้อมูลส่วนบุคคลที่ส่งทางแอปส่งข้อความหรืออีเมลอาจอยู่ภายใต้กฎหมายคุ้มครองข้อมูล</string>
+    <string name="export_notice_hide">ไม่ต้องแสดงอีก</string>
+    <string name="export_create">สร้างไฟล์</string>
+    <string name="export_phase_preparing">กำลังเตรียม…</string>
+    <string name="export_phase_records">กำลังเขียนรายการ…</string>
+    <string name="export_phase_attachments">กำลังเพิ่มรูปภาพและคลิปเสียง…</string>
+    <string name="export_phase_finishing">กำลังทำให้เสร็จ…</string>
+    <string name="export_failed">สร้างไฟล์ไม่ได้ โปรดลองอีกครั้ง</string>
+    <string name="export_storage_full">พื้นที่ว่างไม่พอ โปรดเพิ่มพื้นที่ว่างอย่างน้อย %1$s แล้วลองอีกครั้ง</string>
+    <string name="export_ready">ไฟล์พร้อมแล้ว</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Offno bhaashaa chhaannuhos</string>
+    <string name="onboarding_continue">Jaaree raakhnuhos</string>
+    <string name="onboarding_adult_title">Tapaaeenko umer 18 vaa badhee ho?</string>
+    <string name="onboarding_adult_body">Yo app vayaskakaa laagi maatr ho. Krupayaa tapaaeenko umer 18 varsh vaa badhee bhaeko pushti garnuhos.</string>
+    <string name="onboarding_adult_yes">Ho, mero umer 18+ ho</string>
+    <string name="onboarding_adult_no">Hoin</string>
+    <string name="onboarding_not_adult_title">Vayaskakaa laagi maatr</string>
+    <string name="onboarding_not_adult_body">Yo app prayog garn tapaaeenko umer 18 varsh vaa badhee hunuparchh.</string>
+    <string name="onboarding_close_app">App band garnuhos</string>
+    <string name="onboarding_terms_title">Sart ra gopaneeyataa</string>
+    <string name="onboarding_terms_body">Krupayaa talako pratyek kaagajaat kholer padhnuhos. Sveekaar garnuhos thicher tapaaeen prayogakaa sartaharoomaa sahamat hunuhunchh ra gopaneeyataa neeti padheko pushti garnuhunchh.</string>
+    <string name="onboarding_terms_updated_title">Adyaavadhik sartaharoo</string>
+    <string name="onboarding_terms_updated_body">Haamraa kaanunee kaagajaat badaliekaa chhan. Krupayaa talako pratyek kaagajaat kholer padhnuhos, ani app prayog jaaree raakhn sveekaar garnuhos thichnuhos.</string>
+    <string name="onboarding_terms_opened">Kholiyo</string>
+    <string name="onboarding_terms_not_opened">Ajhai kholieko chhain</string>
+    <string name="onboarding_terms_open_hint">Sveekaar garnuhos sakriy garn pratyek kaagajaat kholnuhos.</string>
+    <string name="onboarding_terms_accept">Sveekaar garnuhos</string>
+    <string name="onboarding_encryption_title">Tapaaeenko data ra encryption</string>
+    <string name="onboarding_encryption_body">Poorvanirdhaarit roopamaa tapaaeenko data yo deviceamaa encryptionbinaa raakhinchh. Encryption chaahanuhunchh bhane sanvedanasheel data lekhnuaghi nai yasalaaee kholnuhos: Ek patak encryptionbinaa raakhieko data pachhi deviceako bhandaaranabaat bharapardo tarikaale metaaun sakindain.</string>
+    <string name="onboarding_encryption_turn_on">Encryption kholnuhos</string>
+    <string name="onboarding_encryption_not_now">Ahile hoin</string>
+    <string name="onboarding_region_title">Desh ra mudraa</string>
+    <string name="onboarding_region_body">Sankhyaa, miti ra phone nambar kasaree dekhaaune bhanne tapaaeenko deshle tay garchha. Mudraa appkaa sabai rakamkaa laagi prayog hunchha.</string>
+    <string name="onboarding_region_country_label">Desh vaa kshetr</string>
+    <string name="onboarding_region_currency_choose">Mudraa chhaannuhos</string>
+</resources>

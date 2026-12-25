@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup te</string>
+    <string name="data_backup_content">Ni hantumey, biyey da jindey kulu go backup ra, amma parameterey si no.</string>
+    <string name="data_operation_running">Goy fo go ga dira hala sohõ. Batu hala a ma ban.</string>
+    <string name="data_restore">Ye ka fun backup ra</string>
+    <string name="data_restore_choose">Backup fiilo suuban</string>
+    <string name="data_restore_wrong_password">Password mana boori</string>
+    <string name="data_restore_not_backup">Fiilo woo sara wala manti app woo backup no.</string>
+    <string name="data_restore_newer">Backup woo te nda app version taji. App taagandi jina.</string>
+    <string name="data_restore_merge">Tonton alhabar kaŋ go no ga</string>
+    <string name="data_restore_merge_text">Da hantum go ihinka kulu ra, i ga version kaŋ barmay kokor gaay.</string>
+    <string name="data_restore_replace">Alhabar kaŋ go no barmay</string>
+    <string name="data_restore_replace_text">Alhabarey kulu kaŋ go app ra sohõ, i g\'i tuusu jina.</string>
+    <string name="data_restore_done">Backup ye ka kaa.</string>
+    <string name="data_restore_links">Ciyaŋey kaŋ si haw koyne nda foonu ciya: %1$d</string>
+    <string name="data_retention_keep">Hantumey gaabu ka to</string>
+    <string name="data_retention_forever">Hal abada</string>
+    <string name="data_retention_custom">Jirbi lamba kaŋ ni ga ba</string>
+    <string name="data_retention_interval">Hantumey kaŋ alwaati ban tuusu</string>
+    <string name="data_interval_daily">Han kulu</string>
+    <string name="data_interval_weekly">Jirbiiyye kulu</string>
+    <string name="data_interval_biweekly">Jirbiiyye 2 kulu</string>
+    <string name="data_interval_monthly">Handu kulu (jirbi 30)</string>
+    <string name="data_retention_tasks">Goyey kaŋ alwaati ban tuusu</string>
+    <string name="data_retention_count">Hantumey kaŋ ga tuusu sohõ: %1$s</string>
+    <string name="data_retention_count_tasks">Goyey kaŋ ga tuusu sohõ: %1$s</string>
+    <string name="data_retention_notice">Laabu boobo ra, jangal nda lasaabu ddokey ga ceeci i ma day hantumey gaabu jiiri boobo. Ni no ga hima ka i gana.</string>
+    <string name="data_reminder">Backup fonguyaŋ</string>
+    <string name="data_reminder_off">Daabante</string>
+    <string name="data_reminder_text">A gay kaŋ i mana backup te. Da jinay woo daray wala a sara, ni alhabarey mo ga daray.</string>
+    <string name="data_delete_all">Alhabarey kulu tuusu</string>
+    <string name="data_delete_all_text">App woo alhabarey nda parameterey kulu ga tuusu jinay woo ra. Tukey kaŋ ni jisi wala ni samba ga goro.</string>
+    <string name="data_storage_alert">Jisidogoo ga maan ka to: %1$s cindi. Da a ga koy yaa, a ga ban ka kaa. Nangu feeri, wala backup te ka hantum zeeney tuusu wala “%2$s” dunguri.</string>
+    <string name="data_storage_settings">Jisidogoo parameterey</string>
+    <string name="data_settings_open">Alhabarey parameterey</string>
+    <string name="data_storage_close">Daabu</string>
+    <string name="data_damaged">App woo alhabarey hasara. Hay kulu mana tuusu.</string>
+</resources>

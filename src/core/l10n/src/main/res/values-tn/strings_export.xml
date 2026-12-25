@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fomate</string>
+    <string name="export_file_summary">Tshobokanyo</string>
+    <string name="export_file_created">E dirilwe</string>
+    <string name="export_count">Direkoto: %1$d</string>
+    <string name="export_format_xlsx">Letlhare la dipalo (XLSX)</string>
+    <string name="export_format_csv">Tafole e e bonolo (CSV)</string>
+    <string name="export_format_txt">Mokwalo o o buisegang (TXT)</string>
+    <string name="export_include_photos">Tsenya ditshwantsho</string>
+    <string name="export_include_audio">Tsenya dikarolwana tsa modumo</string>
+    <string name="export_state_protected">Difaele di tla sirelediwa ka phasewete.</string>
+    <string name="export_state_unprotected">Difaele ga di kitla di sirelediwa. Mongwe le mongwe yo o bonang faele a ka e buisa, go akaretsa tirelo ya melaetsa kgotsa ya imeile.</string>
+    <string name="export_password_label">Phasewete</string>
+    <string name="export_password_show">Bontsha phasewete</string>
+    <string name="export_password_hide">Fitlha phasewete</string>
+    <string name="export_password_generate">Dira phasewete</string>
+    <string name="export_password_too_short">Dirisa bonnye ditlhaka di le %1$d.</string>
+    <string name="export_password_weak">Phasewete e e bokoa</string>
+    <string name="export_password_medium">Phasewete e e mo gare</string>
+    <string name="export_password_strong">Phasewete e e nonofileng</string>
+    <string name="export_password_guidance">Romela phasewete ka tsela e e farologaneng le ya faele. Moamogedi o tlhoka lenaneo le le bulang difaele tsa ZIP tse di fitlhilweng ka AES, jaaka 7-Zip, WinRAR kgotsa Keka.</string>
+    <string name="export_notice_title">Pele o ntsha</string>
+    <string name="export_notice_body">• Faele e tswa mo tshireletsong ya app eno.\n• Ke wena o o rwalang maikarabelo a gore ke mang yo o e amogelang le gore o e romela jang.\n• Tshedimosetso ya motho e e rometsweng ka app ya melaetsa kgotsa imeile e ka wela ka fa tlase ga molao wa tshireletso ya tshedimosetso.</string>
+    <string name="export_notice_hide">O se ka wa tlhola o bontsha</string>
+    <string name="export_create">Dira faele</string>
+    <string name="export_phase_preparing">E a ipaakanya…</string>
+    <string name="export_phase_records">E kwala direkoto…</string>
+    <string name="export_phase_attachments">E tsenya ditshwantsho le modumo…</string>
+    <string name="export_phase_finishing">E a wetsa…</string>
+    <string name="export_failed">Faele ga e a kgona go dirwa. Leka gape.</string>
+    <string name="export_storage_full">Sebaka ga se a lekana. Golola bonnye %1$s mme o leke gape.</string>
+    <string name="export_ready">Faele e siame.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

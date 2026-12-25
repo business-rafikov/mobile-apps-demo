@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Dis nɔ na fon nɔmba we rayt. Kɔrɛkt am, ɔ pik in kɔntri ɛn pul ɛni ɛkstra nɔmba.</string>
+    <string name="form_phone_country_choose">Pik kɔntri</string>
+    <string name="form_phone_country_title">Di nɔmba in kɔntri</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yu jɛs yuz am</string>
+    <string name="form_phone_country_all">Ɔl kɔntri ɛn rijɔn</string>
+    <string name="form_error_required">Yu fɔ fil am</string>
+    <string name="form_error_not_a_number">Rayt nɔmba.</string>
+    <string name="form_error_ambiguous_number">Dis nɔmba nɔ klia. Yuz %1$s fɔ disimal ɛn nɔ put di sayn we de sheb tawzin.</string>
+    <string name="form_error_format">Di fɔmat nɔ rayt.</string>
+    <string name="form_error_below_min">I fɔ bi ɔlmɔst %1$s.</string>
+    <string name="form_error_above_max">I nɔ fɔ pas %1$s.</string>
+    <string name="form_error_phone_characters">Yuz jɛs nɔmba, +, spes, dash ɛn brakɛt.</string>
+    <string name="form_error_email">Rayt imel adrɛs lɛk nem@example.com.</string>
+    <string name="form_error_no_currency">Nɔ kɔrɛnsi nɔ de. Pik wan na Sɛtin dɛn.</string>
+    <string name="form_error_scan">Yu nɔ go ebul yuz dis kod. Rid am bak.</string>
+    <string name="form_error_value">Yu nɔ go ebul yuz dis valyu. Rayt am bak.</string>
+    <string name="form_error_messenger_no_phone">Dis savis nɔ de fɛn pipul wit fon nɔmba. Rayt di yuznem.</string>
+    <string name="form_error_messenger_username">Dis yuznem ɔ ID nɔ rayt fɔ dis savis.</string>
+    <string name="form_error_messenger_link">Dis link nɔ na profayl link fɔ dis savis.</string>
+    <string name="form_error_messenger_workspace">Rayt di workspace in nem frɔm in adrɛs (nem.slack.com).</string>
+    <string name="form_error_messenger_name">Rayt di mɛsenja in nem (te 50 lɛta).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Rayt ɔlmɔst %d lɛta.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Nɔ yuz pas %d lɛta.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Nɔ yuz pas %d nɔmba afta di disimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Pik ɔlmɔst %d chɔys.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Nɔ pik pas %d chɔys.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Nɔ sɛt</string>
+    <string name="form_boolean_yes">Yɛs</string>
+    <string name="form_boolean_no">Nɔ</string>
+    <string name="form_action_clear">Klia am</string>
+    <string name="form_time_title">Pik di tɛm</string>
+    <string name="form_currency_title">Kɔrɛnsi</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Fon nɔmba</string>
+    <string name="form_messenger_kind_username">Yuznem</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Mɛsenja</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Mɛmba ID</string>
+    <string name="form_scan_none">Natin nɔ rid yet</string>
+    <string name="form_scan_read">Rid frɔm pikchɔ</string>
+    <string name="form_scan_read_again">Rid am bak</string>
+    <string name="form_scan_format">Fɔmat: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Odio klip</string>
+</resources>

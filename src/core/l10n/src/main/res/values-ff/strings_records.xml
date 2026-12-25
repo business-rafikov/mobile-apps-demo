@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Alaa winndannde tawo</string>
+    <string name="records_empty_body_add">Binndanɗe ɗe ɓeydu-ɗaa ɗee ngal feeñat ɗoo.</string>
+    <string name="records_load_failed">Binndanɗe ɗee waawaa loowneede.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Fawondiral: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kala</string>
+    <string name="records_no_match">Alaa winndannde nde yiyondiri e yiylo walla caɗɗe maa.</string>
+    <string name="records_clear_search_and_filters">Momtu yiylo e caɗɗe</string>
+    <string name="records_delete_title">Momtu ndee winndannde?</string>
+    <string name="records_delete_body">Nate mayre, hitooji mayre, jokkondirɗe mayre e waylooji ɗi danndaaka maa momte kadi. Ɗum waawaa firteede.</string>
+    <string name="records_delete_photos">Nate: %1$d</string>
+    <string name="records_delete_clips">Hitooji: %1$d</string>
+    <string name="records_delete_many_title">Momtu binndanɗe suɓaaɗe ɗe?</string>
+    <string name="records_delete_many_body">Nate maɓɓe, hitooji maɓɓe, jokkondirɗe maɓɓe e waylooji ɗi danndaaka maa momte kadi. Ɗum waawaa firteede.</string>
+    <string name="records_selected_count">Suɓaaɗe: %1$d</string>
+    <string name="records_select_all">Suɓo fof</string>
+    <string name="records_delete_failed">Momtugol waawaa. Fuɗɗito.</string>
+    <string name="records_missing">Ndee winndannde woodaani kadi.</string>
+    <string name="records_item_none">Alaa binndanɗe</string>
+    <string name="records_item_choose">Suɓo binndanɗe</string>
+    <string name="records_filter_more">Ciiɓirɗe goɗɗe</string>
+    <string name="records_filter_form_body">Hollat binndanɗe nannduɗe e suɓngo gooto e nder fedde kala nde kuutorto-ɗaa. Fannu ina waɗi cate mum.</string>
+    <string name="records_filter_task_types">Noone golle</string>
+    <string name="records_filter_apply">Hollu binndanɗe</string>
+</resources>

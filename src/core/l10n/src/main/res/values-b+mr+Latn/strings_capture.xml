@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR vaachane</string>
+    <string name="capture_qr_tips_body">QR tumachyaa photomadhoon yaach devicevar vaachalaa jaato. Chaangalyaa parinaamaasaathee:\n• Phakt ekaa QR chaa photo ghyaa. Photomadhye anek vegavegale QR asalyaas ekahee vaachalaa jaat naahee.\n• Sanpoorn QR photomadhye thevaa, tabhovateechyaa phikat kadesah.\n• QR spasht, chaangalyaa prakaashaat, khoop lahaan nasalelaa aani samoroon ghetalelaa asalyaachee khaatree karaa.\n• Chamak, ghadyaa aani vakr prushthabhaag taalaa.\nKaahee QR vaachataa yet naaheet: Kharaab jhaalele kinvaa khoop sajavalele (mothe logo, kamee contrast), Micro QR aani aayataakrutee QR saarakhe lahaan prakaar, anek jodalelyaa kodamadhye vibhaagalele QR aani barcodeche itar prakaar.</string>
+    <string name="capture_barcode_tips_title">Barcode vaachane</string>
+    <string name="capture_barcode_tips_body">Barcode tumachyaa photomadhoon yaach devicevar vaachalaa jaato. Chaangalyaa parinaamaasaathee:\n• Phakt ekaa barcodechaa photo ghyaa. Photomadhye anek vegavegale barcode asalyaas ekahee vaachalaa jaat naahee.\n• Sanpoorn barcode photomadhye thevaa, donhee tokaanchyaa phikat bhaagaansah.\n• Camera saral aani itakaa javal dharaa kee reshaa photochyaa rundeechaa bahutaansh bhaag bharateel, aani tyaa spasht asalyaachee khaatree karaa.\n• Chamak aani vakr prushthabhaag taalaa.\nKaahee barcode vaachataa yet naaheet: Kharaab jhaalele, kaapalele kinvaa khoop lahaan, ekaavar ek thevalele barcode aani QR saarakhe 2D kod.</string>
+    <string name="capture_action_save">Save karaa</string>
+    <string name="capture_saved">Record save jhaale</string>
+    <string name="capture_save_failed">Record save hoo shakale naahee. Punhaa prayatn karaa.</string>
+    <string name="capture_unsaved_title">Bharalelee maahitee kaadhaayachee?</string>
+    <string name="capture_unsaved_body">He record ajoon save jhaalele naahee. Aataa baaher padalyaas tumachee bharalelee maahitee gamaavalee jaaeel.</string>
+    <string name="capture_unsaved_discard">Kaadhoon taakaa</string>
+    <string name="capture_unsaved_keep">Badal suroo thevaa</string>
+    <string name="capture_draft_resume_text">Tumachyaakade %1$s che ek save na kelele record aahe.</string>
+    <string name="capture_draft_resume_changes_text">Tumachyaakade %1$s che save na kelele badal aahet.</string>
+    <string name="capture_draft_resume">Suroo thevaa</string>
+    <string name="capture_draft_discard">Te kaadhoon taakaa</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d paikee %1$d photo</item>
+        <item quantity="other">%2$d paikee %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Kimaan %d photo jodaa.</item>
+        <item quantity="other">Kimaan %d photo jodaa.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo ghyaa</string>
+    <string name="capture_photo_choose">Photo nivadaa</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Aadhee</string>
+    <string name="capture_attachment_later">Nantar</string>
+    <string name="capture_attachment_remove">Kaadhaa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d paikee %1$d audio clip</item>
+        <item quantity="other">%2$d paikee %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Kimaan %d audio clip jodaa.</item>
+        <item quantity="other">Kimaan %d audio clip jodaa.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Pratyek clip jaasteet jaast %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Ple karaa</string>
+    <string name="capture_audio_stop_playback">Thaanbavaa</string>
+    <string name="capture_audio_record">Record karaa</string>
+    <string name="capture_audio_choose">Audio files nivadaa</string>
+    <string name="capture_audio_recording">Record hot aahe %1$s</string>
+    <string name="capture_audio_stop_recording">Thaanbavaa</string>
+    <string name="capture_media_processing">Prakriyaa suroo aahe…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karanyaasaathee yaa appalaa microphonechee garaj aahe. Tumhee clip record karataa tevhaach te record karate aani clip yaach devicevar thevate.</string>
+    <string name="capture_microphone_continue">Suroo thevaa</string>
+    <string name="capture_microphone_off">Yaa appasaathee microphonechee paravaanagee band aahe, tyaamule te record karoo shakat naahee. Tumhee tee appachyaa settingsamadhye suroo karoo shakataa kinvaa tyaaivajee audio files jodoo shakataa.</string>
+    <string name="capture_microphone_settings">Settings ughadaa</string>
+    <string name="capture_scan_take_picture">Photo ghyaa</string>
+    <string name="capture_scan_choose_picture">Photo nivadaa</string>
+    <string name="capture_scan_not_found">Photomadhye kod saapadalaa naahee. Soochanaa paahoon punhaa prayatn karaa.</string>
+    <string name="capture_scan_several">Photomadhye anek kod aahet. Phakt ekaa kodachaa photo ghyaa.</string>
+    <string name="capture_scan_unreadable">Haa photo vaachataa yet naahee.</string>
+    <string name="capture_photo_limit">Recordmadhye aadheech jaasteet jaast photo aahet.</string>
+    <string name="capture_photo_unreadable">Haa photo vaaparataa yet naahee.</string>
+    <string name="capture_audio_limit">Recordmadhye aadheech jaasteet jaast audio clip aahet.</string>
+    <string name="capture_audio_too_long">Hee audio clip khoop laanb aahe.</string>
+    <string name="capture_audio_unreadable">Hee audio file vaaparataa yet naahee.</string>
+    <string name="capture_audio_recording_failed">Recording suroo hoo shakale naahee. Punhaa prayatn karaa.</string>
+    <string name="capture_audio_playback_failed">Hee audio clip ple karataa yet naahee.</string>
+</resources>

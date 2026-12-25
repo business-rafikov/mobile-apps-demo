@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ఫార్మాట్</string>
+    <string name="export_file_summary">సారాంశం</string>
+    <string name="export_file_created">సృష్టించినది</string>
+    <string name="export_count">రికార్డ్‌లు: %1$d</string>
+    <string name="export_format_xlsx">స్ప్రెడ్‌షీట్ (XLSX)</string>
+    <string name="export_format_csv">సాధారణ పట్టిక (CSV)</string>
+    <string name="export_format_txt">చదవగల పాఠ్యం (TXT)</string>
+    <string name="export_include_photos">ఫోటోలను చేర్చండి</string>
+    <string name="export_include_audio">ఆడియో క్లిప్‌లను చేర్చండి</string>
+    <string name="export_state_protected">ఫైల్‌లు పాస్‌వర్డ్‌తో రక్షించబడతాయి.</string>
+    <string name="export_state_unprotected">ఫైల్‌లు రక్షించబడవు. ఫైల్ పొందిన ఎవరైనా దాన్ని చదవగలరు, సందేశ లేదా ఇమెయిల్ సేవ కూడా.</string>
+    <string name="export_password_label">పాస్‌వర్డ్</string>
+    <string name="export_password_show">పాస్‌వర్డ్ చూపండి</string>
+    <string name="export_password_hide">పాస్‌వర్డ్ దాచండి</string>
+    <string name="export_password_generate">పాస్‌వర్డ్ సృష్టించండి</string>
+    <string name="export_password_too_short">కనీసం %1$d అక్షరాలు వాడండి.</string>
+    <string name="export_password_weak">బలహీన పాస్‌వర్డ్</string>
+    <string name="export_password_medium">మధ్యస్థ పాస్‌వర్డ్</string>
+    <string name="export_password_strong">బలమైన పాస్‌వర్డ్</string>
+    <string name="export_password_guidance">పాస్‌వర్డ్‌ను ఫైల్ కంటే వేరే మార్గంలో పంపండి. గ్రహీతకు 7-Zip, WinRAR లేదా Keka వంటి, AESతో ఎన్‌క్రిప్ట్ చేసిన ZIP ఫైల్‌లను తెరిచే ప్రోగ్రామ్ కావాలి.</string>
+    <string name="export_notice_title">ఎగుమతికి ముందు</string>
+    <string name="export_notice_body">• ఫైల్ ఈ యాప్ రక్షణ నుండి బయటకు వెళ్తుంది.\n• దాన్ని ఎవరు పొందుతారు, మీరు ఎలా పంపుతారు అనేదానికి మీదే బాధ్యత.\n• మెసెంజర్ లేదా ఇమెయిల్ ద్వారా పంపే వ్యక్తిగత డేటాకు డేటా రక్షణ చట్టం వర్తించవచ్చు.</string>
+    <string name="export_notice_hide">మళ్లీ చూపవద్దు</string>
+    <string name="export_create">ఫైల్ సృష్టించండి</string>
+    <string name="export_phase_preparing">సిద్ధమవుతోంది…</string>
+    <string name="export_phase_records">రికార్డ్‌లు రాస్తోంది…</string>
+    <string name="export_phase_attachments">ఫోటోలు, ఆడియో క్లిప్‌లు చేరుస్తోంది…</string>
+    <string name="export_phase_finishing">పూర్తవుతోంది…</string>
+    <string name="export_failed">ఫైల్‌ను సృష్టించలేకపోయాము. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="export_storage_full">తగినంత స్థలం లేదు. కనీసం %1$s ఖాళీ చేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="export_ready">ఫైల్ సిద్ధంగా ఉంది.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

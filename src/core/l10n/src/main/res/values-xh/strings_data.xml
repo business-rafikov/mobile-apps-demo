@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Yenza ugcino</string>
+    <string name="data_backup_content">Ugcino lunazo zonke iirekhodi zakho, imifanekiso nezandi, kodwa akukho zisetingi.</string>
+    <string name="data_operation_running">Omnye umsebenzi usaqhuba. Linda de ugqitywe.</string>
+    <string name="data_restore">Buyisela kugcino</string>
+    <string name="data_restore_choose">Khetha ifayile yogcino</string>
+    <string name="data_restore_wrong_password">Iphaswedi ayichanekanga</string>
+    <string name="data_restore_not_backup">Le fayile yonakele okanye ayilogcino lwale app.</string>
+    <string name="data_restore_newer">Olu gcino lwenziwe ngenguqulelo entsha ye-app. Hlaziya i-app kuqala.</string>
+    <string name="data_restore_merge">Yongeza kwidatha ekhoyo</string>
+    <string name="data_restore_merge_text">Ukuba irekhodi ikuzo zombini, kugcinwa inguqulelo etshintshwe mva.</string>
+    <string name="data_restore_replace">Buyisela idatha ekhoyo ngentsha</string>
+    <string name="data_restore_replace_text">Yonke idatha ekhoyo ngoku kwi-app icinywa kuqala.</string>
+    <string name="data_restore_done">Ugcino lubuyiselwe.</string>
+    <string name="data_restore_links">Abaqhagamshelwano abangasadibaniswanga nomntu osefowunini: %1$d</string>
+    <string name="data_retention_keep">Gcina iirekhodi ixesha eli</string>
+    <string name="data_retention_forever">Ngonaphakade</string>
+    <string name="data_retention_custom">Inani leentsuku olikhethayo</string>
+    <string name="data_retention_interval">Cima iirekhodi eziphelelwe lixesha</string>
+    <string name="data_interval_daily">Yonke imihla</string>
+    <string name="data_interval_weekly">Rhoqo ngeveki</string>
+    <string name="data_interval_biweekly">Rhoqo emva kweeveki ezi-2</string>
+    <string name="data_interval_monthly">Ngenyanga (iintsuku ezi-30)</string>
+    <string name="data_retention_tasks">Cima imisebenzi ephelelwe lixesha</string>
+    <string name="data_retention_count">Iirekhodi eza kucinywa ngoku: %1$s</string>
+    <string name="data_retention_count_tasks">Imisebenzi eza kucinywa ngoku: %1$s</string>
+    <string name="data_retention_notice">Kumazwe amaninzi, imithetho yerhafu neyocwangciso-mali ifuna ukuba iirekhodi zeshishini zigcinwe iminyaka eliqela. Luxanduva lwakho ukuyithobela.</string>
+    <string name="data_reminder">Isikhumbuzi sogcino</string>
+    <string name="data_reminder_off">Kucinyiwe</string>
+    <string name="data_reminder_text">Kudlule ixesha kungenziwanga gcino. Ukuba esi sixhobo siyalahleka okanye siyonakala, nedatha yakho iya kulahleka.</string>
+    <string name="data_delete_all">Cima yonke idatha</string>
+    <string name="data_delete_all_text">Yonke idatha nezisetingi zale app ziza kucinywa kwesi sixhobo. Iifayile ozigcinileyo okanye ozithumeleyo ziya kuhlala.</string>
+    <string name="data_storage_alert">Indawo yogcino iza kuzala: kusele i-%1$s. Ngesi santya, isenokuphela kungekudala. Khulula indawo, okanye wenze ugcino uze ucime iirekhodi ezindala okanye unciphise “%2$s”.</string>
+    <string name="data_storage_settings">Iisetingi zendawo yogcino</string>
+    <string name="data_settings_open">Iisetingi zedatha</string>
+    <string name="data_storage_close">Vala</string>
+    <string name="data_damaged">Idatha yale app yonakele. Akukho nto icinyiweyo.</string>
+</resources>

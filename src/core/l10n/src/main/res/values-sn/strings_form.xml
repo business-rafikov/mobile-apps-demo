@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Haisi nhamba yerunhare inoshanda. Igadzirise, kana kusarudza nyika yayo wobvisa nhamba dzakawandisa.</string>
+    <string name="form_phone_country_choose">Sarudza nyika</string>
+    <string name="form_phone_country_title">Nyika yenhamba</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Dzashandiswa nguva pfupi yapfuura</string>
+    <string name="form_phone_country_all">Nyika dzose nematunhu</string>
+    <string name="form_error_required">Zvinodiwa</string>
+    <string name="form_error_not_a_number">Isa nhamba.</string>
+    <string name="form_error_ambiguous_number">Nhamba iyi haina kujeka. Shandisa %1$s pamadhesimari uye usaisa zvipatsanuro zvezviuru.</string>
+    <string name="form_error_format">Fomati haishande.</string>
+    <string name="form_error_below_min">Inofanira kuva %1$s zvishoma.</string>
+    <string name="form_error_above_max">Haifaniri kupfuura %1$s.</string>
+    <string name="form_error_phone_characters">Shandisa nhamba, +, nzvimbo, mitsetse nemabhuraketi chete.</string>
+    <string name="form_error_email">Isa kero yeemail yakaita sezita@example.com.</string>
+    <string name="form_error_no_currency">Hapana mari yakasetwa. Sarudza imwe muZvirongwa.</string>
+    <string name="form_error_scan">Kodhi iyi haigone kushandiswa. Iverenge zvakare.</string>
+    <string name="form_error_value">Kukosha uku hakugone kushandiswa. Kuise zvakare.</string>
+    <string name="form_error_messenger_no_phone">Sevhisi iyi haitsvage vanhu nenhamba yerunhare. Isa zita remushandisi.</string>
+    <string name="form_error_messenger_username">Zita remushandisi iri kana ID haishande pasevhisi iyi.</string>
+    <string name="form_error_messenger_link">Link iyi haisi link yeprofile yesevhisi iyi.</string>
+    <string name="form_error_messenger_workspace">Isa zita reworkspace kubva pakero yayo (zita.slack.com).</string>
+    <string name="form_error_messenger_name">Isa zita reapp yemameseji (kusvika mavara 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Isa vara %d zvishoma.</item>
+        <item quantity="other">Isa mavara %d zvishoma.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Usapfuure vara %d.</item>
+        <item quantity="other">Usapfuure mavara %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Usapfuure dhesimari %d.</item>
+        <item quantity="other">Usapfuure madhesimari %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Sarudza sarudzo %d zvishoma.</item>
+        <item quantity="other">Sarudza sarudzo %d zvishoma.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Usasarudze kupfuura %d.</item>
+        <item quantity="other">Usasarudze kupfuura %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Hazvina kusetwa</string>
+    <string name="form_boolean_yes">Hongu</string>
+    <string name="form_boolean_no">Kwete</string>
+    <string name="form_action_clear">Dzima</string>
+    <string name="form_time_title">Sarudza nguva</string>
+    <string name="form_currency_title">Mari</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nhamba yerunhare</string>
+    <string name="form_messenger_kind_username">Zita remushandisi</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App yemameseji</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID yenhengo</string>
+    <string name="form_scan_none">Hapana chaverengwa</string>
+    <string name="form_scan_read">Verenga kubva pamufananidzo</string>
+    <string name="form_scan_read_again">Verenga zvakare</string>
+    <string name="form_scan_format">Fomati: %1$s</string>
+    <string name="form_photos_label">Mifananidzo</string>
+    <string name="form_clips_label">Manzwi</string>
+</resources>

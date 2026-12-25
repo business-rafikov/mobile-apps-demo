@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ka kuli upange</string>
+    <string name="tasks_empty_body">Upange wa kuatisa u limbuka apa.</string>
+    <string name="tasks_no_match">Ka kuli upange wa likuata leci o sandiliya.</string>
+    <string name="tasks_new_title">Upange umupe</string>
+    <string name="tasks_show_done">Lekisa upange wa pua</string>
+    <string name="tasks_description_label">Elomboluilo</string>
+    <string name="tasks_details_label">Ovolandu vakuavo</string>
+    <string name="tasks_severity_label">Esilivilo</string>
+    <string name="tasks_severity_standard">Wa eteke leteke</string>
+    <string name="tasks_severity_important">Wa velapo</string>
+    <string name="tasks_severity_critical">Wa velapo calua</string>
+    <string name="tasks_type_task">Upange</string>
+    <string name="tasks_type_issue">Ocitangi</string>
+    <string name="tasks_deadline_label">Eteke liasulako</string>
+    <string name="tasks_cost_label">Ondando</string>
+    <string name="tasks_done_label">Wa pua</string>
+    <string name="tasks_assignee_label">Ukualinga</string>
+    <string name="tasks_assignee_choose">Nola ukualinga</string>
+    <string name="tasks_item_choose">Nola upange</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">आपरी भासा चुणो</string>
+    <string name="onboarding_continue">आगै बधो</string>
+    <string name="onboarding_adult_title">कांई थांरी उमर 18 बरस या बेसी है?</string>
+    <string name="onboarding_adult_body">ओ ऐप फगत बालिग लोगां सारू है। किरपा कर पक्को करो कै थांरी उमर 18 बरस या बेसी है।</string>
+    <string name="onboarding_adult_yes">हां, म्हारी उमर 18 या बेसी है</string>
+    <string name="onboarding_adult_no">नीं</string>
+    <string name="onboarding_not_adult_title">फगत बालिगां सारू</string>
+    <string name="onboarding_not_adult_body">इण ऐप नै बरतण सारू थांरी उमर 18 बरस या बेसी हुवणी चाईजै।</string>
+    <string name="onboarding_close_app">ऐप बंद करो</string>
+    <string name="onboarding_terms_title">सरतां अर गोपनीयता</string>
+    <string name="onboarding_terms_body">किरपा कर नीचै रो हर दस्तावेज खोलो अर पढ़ो। मंजूर दबायां थे बरताव री सरतां सूं सैमत हुवो अर पक्को करो कै थे गोपनीयता नीति पढ़ ली है।</string>
+    <string name="onboarding_terms_updated_title">बदळ्योड़ी सरतां</string>
+    <string name="onboarding_terms_updated_body">म्हांरा कानूनी दस्तावेज बदळग्या है। किरपा कर नीचै रो हर दस्तावेज खोलो अर पढ़ो, पछै ऐप बरतता रैवण सारू मंजूर दबावो।</string>
+    <string name="onboarding_terms_opened">खुल्यो</string>
+    <string name="onboarding_terms_not_opened">हाल नीं खुल्यो</string>
+    <string name="onboarding_terms_open_hint">मंजूर चालू करण सारू हर दस्तावेज खोलो।</string>
+    <string name="onboarding_terms_accept">मंजूर</string>
+    <string name="onboarding_encryption_title">थांरो डेटा अर एन्क्रिप्सन</string>
+    <string name="onboarding_encryption_body">सरूआत सूं थांरो डेटा इण डिवाइस माथै बिना एन्क्रिप्सन सहेजीजै। जे थे एन्क्रिप्सन चावो, तो संवेदनसील डेटा भरण सूं पैली इणनै चालू करो: जिको डेटा एक बार बिना एन्क्रिप्सन सहेजीज ग्यो, वो पछै डिवाइस रै स्टोरेज सूं भरोसै सूं नीं मिटाईज सकै।</string>
+    <string name="onboarding_encryption_turn_on">एन्क्रिप्सन चालू करो</string>
+    <string name="onboarding_encryption_not_now">हाल नीं</string>
+    <string name="onboarding_region_title">देस अर मुद्रा</string>
+    <string name="onboarding_region_body">थारो देस तय करै कै संख्या, तारीख अर फोन नंबर कियां दीखसी। मुद्रा ऐप री सगळी रकमां खातर है।</string>
+    <string name="onboarding_region_country_label">देस या इलाको</string>
+    <string name="onboarding_region_currency_choose">मुद्रा चुणो</string>
+</resources>

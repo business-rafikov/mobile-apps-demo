@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Can aya pancén</string>
+    <string name="tasks_empty_body">Pancén anu ditambahkeun ku anjeun bakal némbongan di dieu.</string>
+    <string name="tasks_no_match">Teu aya pancén anu cocog jeung saringan anjeun.</string>
+    <string name="tasks_new_title">Pancén anyar</string>
+    <string name="tasks_show_done">Témbongkeun pancén anu geus réngsé</string>
+    <string name="tasks_description_label">Katerangan</string>
+    <string name="tasks_details_label">Rincian</string>
+    <string name="tasks_severity_label">Tingkat penting</string>
+    <string name="tasks_severity_standard">Biasa</string>
+    <string name="tasks_severity_important">Penting</string>
+    <string name="tasks_severity_critical">Penting pisan</string>
+    <string name="tasks_type_task">Pancén</string>
+    <string name="tasks_type_issue">Masalah</string>
+    <string name="tasks_deadline_label">Wates waktu</string>
+    <string name="tasks_cost_label">Biaya</string>
+    <string name="tasks_done_label">Réngsé</string>
+    <string name="tasks_assignee_label">Nu tanggung jawab</string>
+    <string name="tasks_assignee_choose">Pilih nu tanggung jawab</string>
+    <string name="tasks_item_choose">Pilih pancén</string>
+</resources>

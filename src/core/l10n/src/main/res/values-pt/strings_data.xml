@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Criar backup</string>
+    <string name="data_backup_content">O backup contém todos os seus registros, fotos e clipes de áudio, mas não os ajustes.</string>
+    <string name="data_operation_running">Outra tarefa ainda está em andamento. Aguarde até que termine.</string>
+    <string name="data_restore">Restaurar backup</string>
+    <string name="data_restore_choose">Escolher arquivo de backup</string>
+    <string name="data_restore_wrong_password">Senha incorreta</string>
+    <string name="data_restore_not_backup">Este arquivo está danificado ou não é um backup deste app.</string>
+    <string name="data_restore_newer">Este backup foi criado com uma versão mais recente do app. Atualize o app primeiro.</string>
+    <string name="data_restore_merge">Adicionar aos dados existentes</string>
+    <string name="data_restore_merge_text">Se um registro estiver nos dois, a última versão alterada será mantida.</string>
+    <string name="data_restore_replace">Substituir os dados existentes</string>
+    <string name="data_restore_replace_text">Todos os dados que estão agora no app são excluídos primeiro.</string>
+    <string name="data_restore_done">O backup foi restaurado.</string>
+    <string name="data_restore_links">Contatos que não estão mais vinculados a um contato do telefone: %1$d</string>
+    <string name="data_retention_keep">Manter registros por</string>
+    <string name="data_retention_forever">Para sempre</string>
+    <string name="data_retention_custom">Número de dias personalizado</string>
+    <string name="data_retention_interval">Excluir registros vencidos</string>
+    <string name="data_interval_daily">Todo dia</string>
+    <string name="data_interval_weekly">Toda semana</string>
+    <string name="data_interval_biweekly">A cada 2 semanas</string>
+    <string name="data_interval_monthly">Todo mês (30 dias)</string>
+    <string name="data_retention_tasks">Excluir tarefas vencidas</string>
+    <string name="data_retention_count">Registros a excluir agora: %1$s</string>
+    <string name="data_retention_count_tasks">Tarefas a excluir agora: %1$s</string>
+    <string name="data_retention_notice">Em muitos países, as leis fiscais e contábeis exigem que os registros comerciais sejam mantidos por vários anos. Você é responsável por cumpri-las.</string>
+    <string name="data_reminder">Lembrete de backup</string>
+    <string name="data_reminder_off">Desativado</string>
+    <string name="data_reminder_text">Faz algum tempo que nenhum backup é feito. Se este dispositivo for perdido ou quebrar, seus dados também serão perdidos.</string>
+    <string name="data_delete_all">Excluir todos os dados</string>
+    <string name="data_delete_all_text">Todos os dados e ajustes deste app serão excluídos deste dispositivo. Os arquivos que você salvou ou enviou são mantidos.</string>
+    <string name="data_storage_alert">O armazenamento está quase cheio: %1$s livres. No ritmo atual, ele pode acabar em breve. Libere espaço, ou crie um backup e exclua registros antigos ou reduza “%2$s”.</string>
+    <string name="data_storage_settings">Ajustes de armazenamento</string>
+    <string name="data_settings_open">Ajustes de dados</string>
+    <string name="data_storage_close">Fechar</string>
+    <string name="data_damaged">Os dados deste app estão danificados. Nada foi excluído.</string>
+</resources>

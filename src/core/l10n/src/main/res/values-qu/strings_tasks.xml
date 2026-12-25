@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Manaraq llamk\'aykuna kanchu</string>
+    <string name="tasks_empty_body">Yapasqayki llamk\'aykuna kaypi rikhurinqa.</string>
+    <string name="tasks_no_match">Mana ima llamk\'aypas suysunaykiwan tupanchu.</string>
+    <string name="tasks_new_title">Musuq llamk\'ay</string>
+    <string name="tasks_show_done">Tukusqa llamk\'aykunata rikuchiy</string>
+    <string name="tasks_description_label">Willay</string>
+    <string name="tasks_details_label">Astawan willaykuna</string>
+    <string name="tasks_severity_label">Chaninnin</string>
+    <string name="tasks_severity_standard">Sapa p\'unchaw</string>
+    <string name="tasks_severity_important">Chaniyuq</string>
+    <string name="tasks_severity_critical">Ancha chaniyuq</string>
+    <string name="tasks_type_task">Llamk\'ay</string>
+    <string name="tasks_type_issue">Sasachakuy</string>
+    <string name="tasks_deadline_label">Tukunan p\'unchaw</string>
+    <string name="tasks_cost_label">Qullqi</string>
+    <string name="tasks_done_label">Tukusqa</string>
+    <string name="tasks_assignee_label">Ruwaq</string>
+    <string name="tasks_assignee_choose">Ruwaqta akllay</string>
+    <string name="tasks_item_choose">Llamk\'aykunata akllay</string>
+</resources>

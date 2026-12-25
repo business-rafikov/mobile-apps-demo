@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kotánga QR</string>
+    <string name="capture_qr_tips_body">QR etángamaka na esaleli oyo uta na foto na bino. Mpo na kozwa litomba malamu:\n• Bózwa foto ya QR moko kaka. Soki foto emonisi ba-QR mingi ya ndenge na ndenge, moko te ekotángama.\n• Bótika QR mobimba na kati ya foto, elongo na nsuka ya pole oyo ezingi yango.\n• Bótala ete QR emonana malamu, ezali na pole ekoki, ezali moke mingi te mpe ezwami foto na liboso.\n• Bókima ngenge, bisika oyo bigumbami mpe bisika oyo bizali kogumbama.\nBa-QR mosusu ekoki kotángama te: oyo ebebi to oyo ekembisami mingi (bilembo minene, langi oyo ekeseni mingi te), mitindo mike lokola Micro QR mpe QR ya mitɛ́lɛ́mɛ́, ba-QR oyo ekabolami na ba-code mingi oyo ekangani, mpe mitindo mosusu ya code-barres.</string>
+    <string name="capture_barcode_tips_title">Kotánga code-barres</string>
+    <string name="capture_barcode_tips_body">Code-barres etángamaka na esaleli oyo uta na foto na bino. Mpo na kozwa litomba malamu:\n• Bózwa foto ya code-barres moko kaka. Soki foto emonisi ba-code-barres mingi ya ndenge na ndenge, moko te ekotángama.\n• Bótika code-barres mobimba na kati ya foto, elongo na bisika ya pole na nsuka nyonso mibale.\n• Bósimba kamera semba mpe pene mpo ete milongo etondisa eteni monene ya bonene ya foto, mpe bótala ete emonana malamu.\n• Bókima ngenge mpe bisika oyo bizali kogumbama.\nBa-code-barres mosusu ekoki kotángama te: oyo ebebi, ekatani to ezali moke mingi, ba-code-barres oyo etondisami likolo ya mosusu, mpe ba-code 2D lokola QR.</string>
+    <string name="capture_action_save">Bomba</string>
+    <string name="capture_saved">Mokanda ebombami</string>
+    <string name="capture_save_failed">Mokanda ekoki kobombama te. Bómeka lisusu.</string>
+    <string name="capture_unsaved_title">Kobwaka makambo bokotisi?</string>
+    <string name="capture_unsaved_body">Mokanda oyo ebombami naino te. Soki bobimi sikoyo, makambo bokotisi ekobunga.</string>
+    <string name="capture_unsaved_discard">Bwaka</string>
+    <string name="capture_unsaved_keep">Kokoba kobongisa</string>
+    <string name="capture_draft_resume_text">Bozali na mokanda moko ebombami te ya %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Bozali na mbongwana oyo ebombami te ya %1$s.</string>
+    <string name="capture_draft_resume">Koba</string>
+    <string name="capture_draft_discard">Longola yango</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Foto %1$d na %2$d</item>
+        <item quantity="other">Bafoto %1$d na %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Bóbakisa ata foto %d.</item>
+        <item quantity="other">Bóbakisa ata bafoto %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Kozwa foto</string>
+    <string name="capture_photo_choose">Kopona bafoto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Liboso</string>
+    <string name="capture_attachment_later">Nsima</string>
+    <string name="capture_attachment_remove">Longola</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Mongongo %1$d na %2$d</item>
+        <item quantity="other">Mingongo %1$d na %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Bóbakisa ata mongongo %d oyo ekomami.</item>
+        <item quantity="other">Bóbakisa ata mingongo %d oyo ekomami.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kino %1$s mpo na mongongo moko</string>
+    <string name="capture_audio_clip">Mongongo %1$d, %2$s</string>
+    <string name="capture_audio_play">Koyoka</string>
+    <string name="capture_audio_stop_playback">Kotelemisa</string>
+    <string name="capture_audio_record">Kokoma mongongo</string>
+    <string name="capture_audio_choose">Kopona ba-audio</string>
+    <string name="capture_audio_recording">Ezali kokoma %1$s</string>
+    <string name="capture_audio_stop_recording">Kotelemisa</string>
+    <string name="capture_media_processing">Ezali kosala…</string>
+    <string name="capture_microphone_title">Mikro</string>
+    <string name="capture_microphone_explanation">Mpo na kokoma mingongo, application oyo esengeli kosalela mikro. Ekomaka kaka ntango bino bozali kokoma mongongo, mpe ebombaka mingongo na esaleli oyo.</string>
+    <string name="capture_microphone_continue">Koba</string>
+    <string name="capture_microphone_off">Ndingisa ya mikro ekangami mpo na application oyo, yango wana ekoki kokoma te. Bokoki kofungola yango na mibongiseli ya application, to kobakisa ba-fichier ya mongongo na esika na yango.</string>
+    <string name="capture_microphone_settings">Fungola mibongiseli</string>
+    <string name="capture_scan_take_picture">Kozwa foto</string>
+    <string name="capture_scan_choose_picture">Kopona foto</string>
+    <string name="capture_scan_not_found">Code ezwami te na foto. Bótala toli mpe bómeka lisusu.</string>
+    <string name="capture_scan_several">Foto emonisi ba-code mingi. Bózwa foto ya code moko kaka.</string>
+    <string name="capture_scan_unreadable">Foto oyo ekoki kotángama te.</string>
+    <string name="capture_photo_limit">Mokanda esili kozala na motango monene ya bafoto oyo endimami.</string>
+    <string name="capture_photo_unreadable">Foto oyo ekoki kosalelama te.</string>
+    <string name="capture_audio_limit">Mokanda esili kozala na motango monene ya mingongo oyo endimami.</string>
+    <string name="capture_audio_too_long">Mongongo oyo ezali molai mingi.</string>
+    <string name="capture_audio_unreadable">Fichier ya mongongo oyo ekoki kosalelama te.</string>
+    <string name="capture_audio_recording_failed">Kokoma ekoki kobanda te. Bómeka lisusu.</string>
+    <string name="capture_audio_playback_failed">Mongongo oyo ekoki koyokana te.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ndimanyinu dia mushinga difunda mu dina dia DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Mikenji ya mudimu</string>
+    <string name="about_legal_privacy">Mukenji wa malu a musokoko</string>
+    <string name="about_legal_addendum">Mikenji mikuabo</string>
+    <string name="about_title">Bua app</string>
+    <string name="about_contacts">Kuyukila ne muenji wa app</string>
+    <string name="about_contacts_subject">Lukonko bua %1$s</string>
+    <string name="about_contacts_hint">Mukenji udi utumibua ne app uudi musungule, ne mikenji yende ya malu masokoka ke idi yenza mudimu. Kutumi malu a bantu bakuabu to.</string>
+    <string name="about_open_failed">Kakuena app udi mua kunzulula etshi to.</string>
+    <string name="about_copy">Kopia</string>
+    <string name="about_version">Version wa app</string>
+    <string name="about_copyright">© %1$s %2$s. Manême onso malama.</string>
+    <string name="about_licences">Mianda ya open-source</string>
+    <string name="about_diagnostics_send">Tuma diagnostic</string>
+    <string name="about_diagnostics_clear">Jimija log wa diagnostic</string>
+    <string name="about_diagnostics_preview">Etshi menemene ke tshiatumibua.</string>
+    <string name="about_diagnostics_empty">Log udi munda mutupu.</string>
+</resources>

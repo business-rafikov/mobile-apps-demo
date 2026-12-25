@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">پنهنجي ٻولي چونڊيو</string>
+    <string name="onboarding_continue">جاري رکو</string>
+    <string name="onboarding_adult_title">ڇا اوهان جي عمر 18 سال يا وڌيڪ آهي؟</string>
+    <string name="onboarding_adult_body">هي ايپ رڳو بالغن لاءِ آهي. مهرباني ڪري تصديق ڪريو ته اوهان جي عمر 18 سال يا ان کان وڌيڪ آهي.</string>
+    <string name="onboarding_adult_yes">ها، منهنجي عمر 18+ آهي</string>
+    <string name="onboarding_adult_no">نه</string>
+    <string name="onboarding_not_adult_title">رڳو بالغن لاءِ</string>
+    <string name="onboarding_not_adult_body">هي ايپ استعمال ڪرڻ لاءِ اوهان جي عمر 18 سال يا ان کان وڌيڪ هجڻ گهرجي.</string>
+    <string name="onboarding_close_app">ايپ بند ڪريو</string>
+    <string name="onboarding_terms_title">شرطون ۽ رازداري</string>
+    <string name="onboarding_terms_body">مهرباني ڪري هيٺ ڏنل هر دستاويز کولي پڙهو. قبول ڪريو تي ٽيپ ڪري اوهان استعمال جي شرطن سان متفق ٿيو ٿا ۽ تصديق ڪريو ٿا ته اوهان رازداري پاليسي پڙهي آهي.</string>
+    <string name="onboarding_terms_updated_title">تازه ڪيل شرطون</string>
+    <string name="onboarding_terms_updated_body">اسان جا قانوني دستاويز بدلجي ويا آهن. مهرباني ڪري هيٺ ڏنل هر دستاويز کولي پڙهو، پوءِ ايپ استعمال جاري رکڻ لاءِ قبول ڪريو تي ٽيپ ڪريو.</string>
+    <string name="onboarding_terms_opened">کوليو ويو</string>
+    <string name="onboarding_terms_not_opened">اڃا نه کوليو ويو</string>
+    <string name="onboarding_terms_open_hint">قبول ڪريو کي چالو ڪرڻ لاءِ هر دستاويز کوليو.</string>
+    <string name="onboarding_terms_accept">قبول ڪريو</string>
+    <string name="onboarding_encryption_title">اوهان جو ڊيٽا ۽ انڪرپشن</string>
+    <string name="onboarding_encryption_body">ڊفالٽ طور اوهان جو ڊيٽا هن ڊوائيس تي انڪرپشن کان سواءِ رکيو ويندو آهي. جيڪڏهن اوهان انڪرپشن چاهيو ٿا، ته حساس ڊيٽا داخل ڪرڻ کان اڳ ان کي چالو ڪريو: هڪ ڀيرو انڪرپشن کان سواءِ رکيل ڊيٽا پوءِ ڊوائيس جي اسٽوريج مان ڀروسي سان ميٽي نٿو سگهجي.</string>
+    <string name="onboarding_encryption_turn_on">انڪرپشن چالو ڪريو</string>
+    <string name="onboarding_encryption_not_now">هاڻي نه</string>
+    <string name="onboarding_region_title">ملڪ ۽ ڪرنسي</string>
+    <string name="onboarding_region_body">انگ، تاريخون ۽ فون نمبر ڪيئن ڏيکاريا ويندا، اهو اوهان جو ملڪ طئي ڪري ٿو. ڪرنسي ايپ جي سڀني رقمن لاءِ استعمال ٿئي ٿي.</string>
+    <string name="onboarding_region_country_label">ملڪ يا علائقو</string>
+    <string name="onboarding_region_currency_choose">ڪرنسي چونڊيو</string>
+</resources>

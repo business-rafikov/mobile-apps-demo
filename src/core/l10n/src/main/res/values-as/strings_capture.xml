@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR পঢ়া</string>
+    <string name="capture_qr_tips_body">QR আপোনাৰ ফটোৰ পৰা এই ডিভাইচতে পঢ়া হয়। ভাল ফলাফলৰ বাবে:\n• কেৱল এটা QR-ৰ ফটো তোলক। ফটোত কেইবাটাও বেলেগ বেলেগ QR থাকিলে এটাও পঢ়া নহয়।\n• চাৰিওফালৰ পাতল কাষেৰে সৈতে গোটেই QR ফটোত ৰাখক।\n• QR স্পষ্ট, ভাল পোহৰত, বৰ সৰু নোহোৱা আৰু সন্মুখৰ পৰা তোলা হোৱাটো নিশ্চিত কৰক।\n• চিকমিকনি, ভাঁজ আৰু বেঁকা পৃষ্ঠ এৰাই চলক।\nকিছুমান QR পঢ়িব নোৱাৰি: বেয়া হোৱা বা বৰকৈ সজোৱা (ডাঙৰ ল\'গ\', কম কনট্ৰাষ্ট), Micro QR আৰু আয়তাকাৰ QR-ৰ দৰে সৰু প্ৰকাৰ, কেইবাটাও সংযুক্ত ক\'ডত ভগোৱা QR, আৰু অন্য প্ৰকাৰৰ বাৰক\'ড।</string>
+    <string name="capture_barcode_tips_title">বাৰক\'ড পঢ়া</string>
+    <string name="capture_barcode_tips_body">বাৰক\'ড আপোনাৰ ফটোৰ পৰা এই ডিভাইচতে পঢ়া হয়। ভাল ফলাফলৰ বাবে:\n• কেৱল এটা বাৰক\'ডৰ ফটো তোলক। ফটোত কেইবাটাও বেলেগ বেলেগ বাৰক\'ড থাকিলে এটাও পঢ়া নহয়।\n• দুয়োটা মূৰৰ পাতল অংশৰে সৈতে গোটেই বাৰক\'ড ফটোত ৰাখক।\n• কেমেৰা পোন আৰু ইমান ওচৰত ধৰক যাতে ৰেখাবোৰে ফটোৰ বহলৰ বেছিভাগ অংশ পূৰায়, আৰু সেইবোৰ স্পষ্ট হোৱাটো নিশ্চিত কৰক।\n• চিকমিকনি আৰু বেঁকা পৃষ্ঠ এৰাই চলক।\nকিছুমান বাৰক\'ড পঢ়িব নোৱাৰি: বেয়া হোৱা, কটা বা বৰ সৰু, এটাৰ ওপৰত আনটো সজোৱা বাৰক\'ড, আৰু QR-ৰ দৰে 2D ক\'ড।</string>
+    <string name="capture_action_save">ছেভ কৰক</string>
+    <string name="capture_saved">ৰেকৰ্ড ছেভ হ\'ল</string>
+    <string name="capture_save_failed">ৰেকৰ্ড ছেভ কৰিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="capture_unsaved_title">দিয়া তথ্য বাদ দিবনে?</string>
+    <string name="capture_unsaved_body">এই ৰেকৰ্ড এতিয়াও ছেভ হোৱা নাই। এতিয়া ওলাই গ\'লে আপুনি দিয়া তথ্য হেৰাই যাব।</string>
+    <string name="capture_unsaved_discard">বাদ দিয়ক</string>
+    <string name="capture_unsaved_keep">সম্পাদনা চলাওক</string>
+    <string name="capture_draft_resume_text">আপোনাৰ ওচৰত %1$s-ৰ এটা ছেভ নকৰা ৰেকৰ্ড আছে।</string>
+    <string name="capture_draft_resume_changes_text">আপোনাৰ ওচৰত %1$s-ৰ ছেভ নকৰা সালসলনি আছে।</string>
+    <string name="capture_draft_resume">অব্যাহত ৰাখক</string>
+    <string name="capture_draft_discard">এইটো আঁতৰাওক</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d টাৰ ভিতৰত %1$d টা ফটো</item>
+        <item quantity="other">%2$d টাৰ ভিতৰত %1$d টা ফটো</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">অন্ততঃ %d টা ফটো যোগ কৰক।</item>
+        <item quantity="other">অন্ততঃ %d টা ফটো যোগ কৰক।</item>
+    </plurals>
+    <string name="capture_photo_take">ফটো তোলক</string>
+    <string name="capture_photo_choose">ফটো বাছক</string>
+    <string name="capture_photo_description">ফটো %1$d</string>
+    <string name="capture_attachment_earlier">আগলৈ</string>
+    <string name="capture_attachment_later">পিছলৈ</string>
+    <string name="capture_attachment_remove">আঁতৰাওক</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d টাৰ ভিতৰত %1$d টা অডিঅ\' ক্লিপ</item>
+        <item quantity="other">%2$d টাৰ ভিতৰত %1$d টা অডিঅ\' ক্লিপ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">অন্ততঃ %d টা অডিঅ\' ক্লিপ যোগ কৰক।</item>
+        <item quantity="other">অন্ততঃ %d টা অডিঅ\' ক্লিপ যোগ কৰক।</item>
+    </plurals>
+    <string name="capture_audio_max_duration">প্ৰতিটো ক্লিপ সৰ্বাধিক %1$s</string>
+    <string name="capture_audio_clip">ক্লিপ %1$d, %2$s</string>
+    <string name="capture_audio_play">বজাওক</string>
+    <string name="capture_audio_stop_playback">ৰখাওক</string>
+    <string name="capture_audio_record">ৰেকৰ্ড কৰক</string>
+    <string name="capture_audio_choose">অডিঅ\' ফাইল বাছক</string>
+    <string name="capture_audio_recording">ৰেকৰ্ড হৈ আছে %1$s</string>
+    <string name="capture_audio_stop_recording">ৰখাওক</string>
+    <string name="capture_media_processing">প্ৰক্ৰিয়া চলি আছে…</string>
+    <string name="capture_microphone_title">মাইক্ৰ\'ফোন</string>
+    <string name="capture_microphone_explanation">অডিঅ\' ক্লিপ ৰেকৰ্ড কৰিবলৈ এই এপক মাইক্ৰ\'ফোনৰ প্ৰয়োজন। আপুনি ক্লিপ ৰেকৰ্ড কৰোঁতেহে ই ৰেকৰ্ড কৰে, আৰু ক্লিপবোৰ এই ডিভাইচতে ৰাখে।</string>
+    <string name="capture_microphone_continue">অব্যাহত ৰাখক</string>
+    <string name="capture_microphone_off">এই এপৰ বাবে মাইক্ৰ\'ফোনৰ অনুমতি বন্ধ আছে, সেয়ে ই ৰেকৰ্ড কৰিব নোৱাৰে। আপুনি এপৰ ছেটিংছত ইয়াক অন কৰিব পাৰে, বা ইয়াৰ সলনি অডিঅ\' ফাইল যোগ কৰিব পাৰে।</string>
+    <string name="capture_microphone_settings">ছেটিংছ খোলক</string>
+    <string name="capture_scan_take_picture">ফটো তোলক</string>
+    <string name="capture_scan_choose_picture">ফটো বাছক</string>
+    <string name="capture_scan_not_found">ফটোত কোনো ক\'ড পোৱা নগ\'ল। পৰামৰ্শবোৰ চাই পুনৰ চেষ্টা কৰক।</string>
+    <string name="capture_scan_several">ফটোত কেইবাটাও ক\'ড আছে। কেৱল এটা ক\'ডৰ ফটো তোলক।</string>
+    <string name="capture_scan_unreadable">এই ফটো পঢ়িব নোৱাৰি।</string>
+    <string name="capture_photo_limit">ৰেকৰ্ডত ইতিমধ্যে সৰ্বাধিক ফটো আছে।</string>
+    <string name="capture_photo_unreadable">এই ফটো ব্যৱহাৰ কৰিব নোৱাৰি।</string>
+    <string name="capture_audio_limit">ৰেকৰ্ডত ইতিমধ্যে সৰ্বাধিক অডিঅ\' ক্লিপ আছে।</string>
+    <string name="capture_audio_too_long">এই অডিঅ\' ক্লিপটো বৰ দীঘল।</string>
+    <string name="capture_audio_unreadable">এই অডিঅ\' ফাইল ব্যৱহাৰ কৰিব নোৱাৰি।</string>
+    <string name="capture_audio_recording_failed">ৰেকৰ্ডিং আৰম্ভ কৰিব পৰা নগ\'ল। পুনৰ চেষ্টা কৰক।</string>
+    <string name="capture_audio_playback_failed">এই অডিঅ\' ক্লিপটো বজাব নোৱাৰি।</string>
+</resources>

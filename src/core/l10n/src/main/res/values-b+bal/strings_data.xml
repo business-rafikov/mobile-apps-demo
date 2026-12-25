@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">بیک اپ جوڑ کنیت</string>
+    <string name="data_backup_content">بیک اپءِ تہا شمئے سجہیں ریکارڈ، پوٹو و آڈیو کلپ ہست انت، بلے سیٹنگ نیست.</string>
+    <string name="data_operation_running">دگہ کارے انگت روان انت. آئیءِ ہلاس بوگءِ ودارءَ بکنیت.</string>
+    <string name="data_restore">بیک اپءَ چہ پدا بیاریت</string>
+    <string name="data_restore_choose">بیک اپءِ فائلءَ گچین بکنیت</string>
+    <string name="data_restore_wrong_password">پاسورڈ ردی انت</string>
+    <string name="data_restore_not_backup">اے فائل خراب انت یا اے ایپءِ بیک اپ نہ انت.</string>
+    <string name="data_restore_newer">اے بیک اپ ایپءِ نوکتریں ورژنءَ جوڑ بوتگ. پیسرا ایپءَ اپڈیٹ بکنیت.</string>
+    <string name="data_restore_merge">ہستیں ڈیٹاءَ ہوار بکنیت</string>
+    <string name="data_restore_merge_text">اگاں ریکارڈ ہر دوینانی تہا ببیت، گڈی بدل بوتگیں ورژن دارگ بیت.</string>
+    <string name="data_restore_replace">ہستیں ڈیٹاءَ بدل بکنیت</string>
+    <string name="data_restore_replace_text">ایپءِ تہا انوں ہستیں سجہیں ڈیٹا پیسرا گار کنگ بیت.</string>
+    <string name="data_restore_done">بیک اپ پدا آرگ بوت.</string>
+    <string name="data_restore_links">آ رابطہ کہ نوں گوں پونءِ رابطہءَ بستگ نہ انت: %1$d</string>
+    <string name="data_retention_keep">ریکارڈءِ دارگءِ وھد</string>
+    <string name="data_retention_forever">مدام</string>
+    <string name="data_retention_custom">وتی روچانی شمار</string>
+    <string name="data_retention_interval">وھد گوستگیں ریکارڈ گار بکنیت</string>
+    <string name="data_interval_daily">ھر روچ</string>
+    <string name="data_interval_weekly">ھر ھپتگ</string>
+    <string name="data_interval_biweekly">ھر 2 ھپتگ</string>
+    <string name="data_interval_monthly">ھر ماہ (30 روچ)</string>
+    <string name="data_retention_tasks">وھد گوستگیں کار گار بکنیت</string>
+    <string name="data_retention_count">انوں گار بوگی ریکارڈ: %1$s</string>
+    <string name="data_retention_count_tasks">انوں گار بوگی کار: %1$s</string>
+    <string name="data_retention_notice">بازیں ملکاں مالیات و ھسابءِ کانود لوٹ انت کہ کاروبارءِ ریکارڈ لھتیں سال دارگ بہ بنت. آھانی منّگ شمئے ذمہ انت.</string>
+    <string name="data_reminder">بیک اپءِ یاتگیری</string>
+    <string name="data_reminder_off">بند</string>
+    <string name="data_reminder_text">لھتیں وھدا بیک اپ جوڑ نہ بوتگ. اگں اے ڈیوائس گار یا ھراب بہ بیت، شمئے ڈیٹا ھم گار بیت.</string>
+    <string name="data_delete_all">سجہیں ڈیٹا گار بکنیت</string>
+    <string name="data_delete_all_text">اے ایپءِ سجہیں ڈیٹا و سیٹنگ چہ اے ڈیوائسا گار کنگ بنت. شمئے سیو کتگیں یا دیم داتگیں فائل ماننت.</string>
+    <string name="data_storage_alert">اسٹوریج گوں پر بوگءَ اِنت: %1$s ھالیگ. ھمے رفتارءَ زوت ھلاس بوت کنت. جاگہ ھالیگ بکنیت، یا بیک اپ جوڑ کنیت و کوھنیں ریکارڈ گار بکنیت یا ”%2$s“ کم بکنیت.</string>
+    <string name="data_storage_settings">اسٹوریج سیٹنگ</string>
+    <string name="data_settings_open">ڈیٹا سیٹنگ</string>
+    <string name="data_storage_close">بند بکنیت</string>
+    <string name="data_damaged">اے ایپءِ ڈیٹا خراب بوتگ۔ ہچ چیز گار کنگ نہ بوتگ۔</string>
+</resources>

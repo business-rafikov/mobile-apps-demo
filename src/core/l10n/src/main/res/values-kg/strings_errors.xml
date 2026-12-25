@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Kisika ya kubumbisa ya kisadilu me fuluka. Katula bima yankaka mpi meka diaka.</string>
+    <string name="errors_save_failed">Kubumba me lunga ve. Meka diaka.</string>
+    <string name="errors_settings_unreadable">Ba paramètre lenda tangama ve. Meka diaka.</string>
+    <string name="errors_settings_reset">Ba paramètre bebaka mpe bavutukaka na luyantiku. Tala yo.</string>
+</resources>

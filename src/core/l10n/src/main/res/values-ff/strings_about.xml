@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ko maande njulaagu winndiinde DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Sarɗiiji Huutoraade</string>
+    <string name="about_legal_privacy">Laawol Suturo</string>
+    <string name="about_legal_addendum">Sarɗiiji ɓeydaaɗi</string>
+    <string name="about_title">Baɗte app</string>
+    <string name="about_contacts">Jokkondiral e peewnuɗo</string>
+    <string name="about_contacts_subject">Naamnal baɗte %1$s</string>
+    <string name="about_contacts_hint">Ɓatakeeji ina neldee e app mo cuɓiɗaa, politik mum sirlu ina huutoree. Hoto neldu keɓe keeriiɗe yimɓe woɗɓe.</string>
+    <string name="about_open_failed">Alaa app baawɗo udditde ɗum.</string>
+    <string name="about_copy">Natto</string>
+    <string name="about_version">Yamre app</string>
+    <string name="about_copyright">© %1$s %2$s. Jojjanɗe fof ko deenaaɗe.</string>
+    <string name="about_licences">Jamirooje open-source</string>
+    <string name="about_diagnostics_send">Neldu ñeewndo</string>
+    <string name="about_diagnostics_clear">Momtu taariindi ñeewndo</string>
+    <string name="about_diagnostics_preview">Ko ɗum tan neldetee.</string>
+    <string name="about_diagnostics_empty">Taariindi ndi ko meho.</string>
+</resources>

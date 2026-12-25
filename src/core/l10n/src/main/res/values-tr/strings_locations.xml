@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Henüz konum yok</string>
+    <string name="locations_no_match">Filtrenize uyan konum yok.</string>
+    <string name="locations_new_title">Yeni konum</string>
+    <string name="locations_coordinates_label">Koordinatlar</string>
+    <string name="locations_coordinates_get">Koordinatları al</string>
+    <string name="locations_latitude">Enlem</string>
+    <string name="locations_longitude">Boylam</string>
+    <string name="locations_accuracy">Doğruluk</string>
+    <string name="locations_accuracy_meters">Doğruluk (m)</string>
+    <string name="locations_measured">Ölçüm zamanı</string>
+    <string name="locations_coordinates_explanation">Uygulama bu cihazın konumunu en fazla 30 saniye okur ve en doğru sonucu saklar.</string>
+    <string name="locations_precise">Kesin</string>
+    <string name="locations_approximate">Yaklaşık</string>
+    <string name="locations_failed">Konum belirlenemedi.</string>
+    <string name="locations_off">Bu cihazda konum kapalı.</string>
+    <string name="locations_permission_off">Uygulama bu cihazın konumunu kullanamıyor. Ayarlardan izin verebilirsiniz.</string>
+    <string name="locations_item_choose">Konumları seç</string>
+</resources>

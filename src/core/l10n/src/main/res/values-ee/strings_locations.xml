@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Teƒe aɖeke meli haɖe o</string>
+    <string name="locations_no_match">Teƒe aɖeke mewɔ ɖeka kple wò didi o.</string>
+    <string name="locations_new_title">Teƒe yeye</string>
+    <string name="locations_coordinates_label">Koɔdinetwo</string>
+    <string name="locations_coordinates_get">Xɔ koɔdinetwo</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Nyuie si wòde</string>
+    <string name="locations_accuracy_meters">Nyuie si wòde (m)</string>
+    <string name="locations_measured">Dzidzeɣi</string>
+    <string name="locations_coordinates_explanation">App la xlẽa afi si mɔ̃ sia le va se ɖe sekend 30 eye wòdzraa esi de pɛpɛpɛ wu ɖo.</string>
+    <string name="locations_precise">Pɛpɛpɛ</string>
+    <string name="locations_approximate">Abe ale ene</string>
+    <string name="locations_failed">Womete ŋu nya afi si wòle o.</string>
+    <string name="locations_off">Wotsi teƒefiafia le mɔ̃ sia dzi.</string>
+    <string name="locations_permission_off">App la mate ŋu azã afi si mɔ̃ sia le o. Àte ŋu aɖe mɔ le ɖoɖowo me.</string>
+    <string name="locations_item_choose">Tia teƒewo</string>
+</resources>

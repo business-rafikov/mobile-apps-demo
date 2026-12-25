@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ajoon konatehee record naahee</string>
+    <string name="records_empty_body_add">Tumhi jodalele record yethe disataat.</string>
+    <string name="records_load_failed">Record load hoo shakale naaheet.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Konatehee</string>
+    <string name="records_no_match">Tumachyaa shodh kinvaa filtershee julanaare record naahee.</string>
+    <string name="records_clear_search_and_filters">Shodh aani filter kaadhaa</string>
+    <string name="records_delete_title">He record hatavaayache?</string>
+    <string name="records_delete_body">Tyaache photo, audio clip, link aani save na kelele badalahee hatavile jaatil. He poorvavat karataa yet naahee.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Nivadalele record hatavaayache?</string>
+    <string name="records_delete_many_body">Tyaanche photo, audio clip, link aani save na kelele badalahee hatavile jaatil. He poorvavat karataa yet naahee.</string>
+    <string name="records_selected_count">Nivadalele: %1$d</string>
+    <string name="records_select_all">Sarv nivadaa</string>
+    <string name="records_delete_failed">Hatavataa aale naahee. Punhaa prayatn karaa.</string>
+    <string name="records_missing">He record aataa astitvaat naahee.</string>
+    <string name="records_item_none">Konatehee record naahee</string>
+    <string name="records_item_choose">Record nivadaa</string>
+    <string name="records_filter_more">Aankhee filter</string>
+    <string name="records_filter_form_body">Tumhee vaaparalelyaa pratyek gataat kimaan ek nivadeeshee julanaare record daakhavate. Vargaat tyaache upavarg samaavisht aahet.</string>
+    <string name="records_filter_task_types">Kaamaache prakaar</string>
+    <string name="records_filter_apply">Record daakhavaa</string>
+</resources>

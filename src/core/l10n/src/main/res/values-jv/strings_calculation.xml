@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Dipara nol</string>
+    <string name="calculation_error_overflow">Angka kegedhen</string>
+    <string name="calculation_error_invalid_input">Isian ora bener</string>
+    <string name="calculation_verify_results">Priksanen asile sadurunge digunakake kanthi resmi.</string>
+</resources>

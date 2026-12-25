@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Saamaanya</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App ko bhasa</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Kshetra ko dhancha</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Ujyalo</string>
+    <string name="settings_theme_dark">Adhyaro</string>
+    <string name="settings_currency_change">Pahile nai bhareka rakam ka ank ustai rahanchhan, naya mudra ma matra dekhainchhan.</string>
+    <string name="settings_icon_style">Icon ko shaili</string>
+    <string name="settings_icon_multicolored">Bahurangi</string>
+    <string name="settings_icon_black_white">Kalo ra seto</string>
+    <string name="settings_export_format">Default dhancha</string>
+    <string name="settings_export_delimiter">CSV vibhajak</string>
+    <string name="settings_delimiter_region">Kshetra anusar</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Niryat ko bhasa</string>
+    <string name="settings_same_as_app">App jastai</string>
+    <string name="settings_export_region">Niryat ko kshetra dhancha</string>
+    <string name="settings_export_machine">Computer ka lagi (ISO)</string>
+    <string name="settings_export_value_keys">Maan ka code samabesh garnuhos</string>
+    <string name="settings_export_recipient">Default email prapakarta</string>
+    <string name="settings_export_subject">Email ko vishaya</string>
+    <string name="settings_export_notice">Niryat aghi gopaniyata suchana dekhaunuhos</string>
+    <string name="settings_search_accents">Khoj le accent lai bewasta garchha</string>
+</resources>

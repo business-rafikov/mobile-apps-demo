@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ala pang kategorya</string>
+    <string name="categories_empty_body">Lumitaw keni deng kategorya a ibili mu. Balang kategorya malyari yang maki subkategorya.</string>
+    <string name="categories_no_match">Alang kategorya a makabage king panintunan mu.</string>
+    <string name="categories_new_title">Bayung kategorya</string>
+    <string name="categories_name_label">Lagyu</string>
+    <string name="categories_parent_label">Pengari a kategorya</string>
+    <string name="categories_parent_none">Ala (pekamaldug a antas)</string>
+    <string name="categories_parent_locked">Atin yang subkategorya ing kategorya a iti, anya mamalagi ya king pekamaldug a antas.</string>
+    <string name="categories_unsaved_body">E pa me-save deng mibabagu mu king kategorya a iti. Nung lumual ka ngeni, malako la.</string>
+    <string name="categories_save_failed">E me-save ing kategorya. Subukan meng pasibayu.</string>
+    <string name="categories_missing">Ala ne ing kategorya a iti.</string>
+    <string name="categories_delete_title">Buraran ing kategorya a iti?</string>
+    <string name="categories_delete_body">Mabura mu rin deng subkategorya na. Mamalagi la deng rekord; ing malako mu kareng deng kategorya a reti. E na mabawi iti.</string>
+    <string name="categories_delete_subcategories">Deng subkategorya: %1$d</string>
+    <string name="categories_delete_items">Deng mekakabit a rekord: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Alang kategorya</string>
+    <string name="categories_item_choose">Mamili kareng kategorya</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">આ માન્ય ફોન નંબર નથી. તેને સુધારો, અથવા તેનો દેશ પસંદ કરો અને વધારાના અંક દૂર કરો.</string>
+    <string name="form_phone_country_choose">દેશ પસંદ કરો</string>
+    <string name="form_phone_country_title">નંબરનો દેશ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">તાજેતરમાં વપરાયેલા</string>
+    <string name="form_phone_country_all">બધા દેશો અને પ્રદેશો</string>
+    <string name="form_error_required">જરૂરી</string>
+    <string name="form_error_not_a_number">કોઈ સંખ્યા દાખલ કરો.</string>
+    <string name="form_error_ambiguous_number">આ સંખ્યા સ્પષ્ટ નથી. દશાંશ માટે %1$s વાપરો અને હજારના વિભાજક ન મૂકો.</string>
+    <string name="form_error_format">ફોર્મેટ માન્ય નથી.</string>
+    <string name="form_error_below_min">ઓછામાં ઓછું %1$s હોવું જોઈએ.</string>
+    <string name="form_error_above_max">વધુમાં વધુ %1$s હોવું જોઈએ.</string>
+    <string name="form_error_phone_characters">માત્ર અંક, +, જગ્યા, ડૅશ અને કૌંસ વાપરો.</string>
+    <string name="form_error_email">name@example.com જેવું ઇમેઇલ સરનામું દાખલ કરો.</string>
+    <string name="form_error_no_currency">કોઈ ચલણ સેટ નથી. સેટિંગ્સમાં એક પસંદ કરો.</string>
+    <string name="form_error_scan">આ કોડ વાપરી શકાતો નથી. તેને ફરી વાંચો.</string>
+    <string name="form_error_value">આ મૂલ્ય વાપરી શકાતું નથી. તેને ફરી દાખલ કરો.</string>
+    <string name="form_error_messenger_no_phone">આ સેવા લોકોને ફોન નંબરથી શોધતી નથી. યુઝરનેમ દાખલ કરો.</string>
+    <string name="form_error_messenger_username">આ યુઝરનેમ અથવા ID આ સેવા માટે માન્ય નથી.</string>
+    <string name="form_error_messenger_link">આ લિંક આ સેવાની પ્રોફાઇલ લિંક નથી.</string>
+    <string name="form_error_messenger_workspace">વર્કસ્પેસનું નામ તેના સરનામા પરથી દાખલ કરો (name.slack.com).</string>
+    <string name="form_error_messenger_name">મેસેન્જરનું નામ દાખલ કરો (વધુમાં વધુ 50 અક્ષર).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">ઓછામાં ઓછો %d અક્ષર દાખલ કરો.</item>
+        <item quantity="other">ઓછામાં ઓછા %d અક્ષર દાખલ કરો.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">વધુમાં વધુ %d અક્ષર વાપરો.</item>
+        <item quantity="other">વધુમાં વધુ %d અક્ષર વાપરો.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">દશાંશ પછી વધુમાં વધુ %d અંક વાપરો.</item>
+        <item quantity="other">દશાંશ પછી વધુમાં વધુ %d અંક વાપરો.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">ઓછામાં ઓછો %d વિકલ્પ પસંદ કરો.</item>
+        <item quantity="other">ઓછામાં ઓછા %d વિકલ્પ પસંદ કરો.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">વધુમાં વધુ %d વિકલ્પ પસંદ કરો.</item>
+        <item quantity="other">વધુમાં વધુ %d વિકલ્પ પસંદ કરો.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">સેટ નથી</string>
+    <string name="form_boolean_yes">હા</string>
+    <string name="form_boolean_no">ના</string>
+    <string name="form_action_clear">સાફ કરો</string>
+    <string name="form_time_title">સમય પસંદ કરો</string>
+    <string name="form_currency_title">ચલણ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ફોન નંબર</string>
+    <string name="form_messenger_kind_username">યુઝરનેમ</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">મેસેન્જર</string>
+    <string name="form_messenger_workspace_label">વર્કસ્પેસ</string>
+    <string name="form_messenger_member_id_label">મેમ્બર ID</string>
+    <string name="form_scan_none">હજી કંઈ વંચાયું નથી</string>
+    <string name="form_scan_read">ફોટામાંથી વાંચો</string>
+    <string name="form_scan_read_again">ફરી વાંચો</string>
+    <string name="form_scan_format">ફોર્મેટ: %1$s</string>
+    <string name="form_photos_label">ફોટા</string>
+    <string name="form_clips_label">ઑડિયો ક્લિપ</string>
+</resources>

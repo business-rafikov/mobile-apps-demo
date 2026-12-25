@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Elementlar</string>
+    <string name="home_section_tasks">Vazifalar</string>
+    <string name="home_section_contacts">Kontaktlar</string>
+    <string name="home_section_groups">Guruhlar</string>
+    <string name="home_section_categories">Turkumlar</string>
+    <string name="home_section_locations">Joylar</string>
+    <string name="home_section_settings">Sozlamalar</string>
+    <string name="home_action_new_item">Yangi element</string>
+</resources>

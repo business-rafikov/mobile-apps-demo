@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code হলো DENSO WAVE INCORPORATED-এর নিবন্ধিত ট্রেডমার্ক।</string>
+    <string name="about_legal_terms">ব্যবহারের শর্তাবলি</string>
+    <string name="about_legal_privacy">গোপনীয়তা নীতি</string>
+    <string name="about_legal_addendum">অতিরিক্ত শর্তাবলি</string>
+    <string name="about_title">অ্যাপ সম্পর্কে</string>
+    <string name="about_contacts">ডেভেলপারের যোগাযোগ</string>
+    <string name="about_contacts_subject">%1$s সম্পর্কে প্রশ্ন</string>
+    <string name="about_contacts_hint">আপনার বেছে নেওয়া অ্যাপের মাধ্যমে বার্তা পাঠানো হয় এবং সেই অ্যাপের গোপনীয়তা নীতি প্রযোজ্য। অন্য কারও ব্যক্তিগত ডেটা পাঠাবেন না।</string>
+    <string name="about_open_failed">কোনো অ্যাপ এটি খুলতে পারে না।</string>
+    <string name="about_copy">কপি করুন</string>
+    <string name="about_version">অ্যাপের সংস্করণ</string>
+    <string name="about_copyright">© %1$s %2$s. সর্বস্বত্ব সংরক্ষিত।</string>
+    <string name="about_licences">ওপেন সোর্স লাইসেন্স</string>
+    <string name="about_diagnostics_send">ডায়াগনস্টিক পাঠান</string>
+    <string name="about_diagnostics_clear">ডায়াগনস্টিক লগ মুছুন</string>
+    <string name="about_diagnostics_preview">ঠিক এটাই পাঠানো হবে।</string>
+    <string name="about_diagnostics_empty">লগ খালি।</string>
+</resources>

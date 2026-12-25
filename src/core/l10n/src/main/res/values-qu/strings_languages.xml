@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Runasimi</string>
+    <string name="languages_group_africa_european">África – Europa simikuna</string>
+    <string name="languages_group_europe">Europa</string>
+    <string name="languages_group_africa_indigenous">África – llaqta simikuna</string>
+    <string name="languages_group_central_asia">Chawpi Asia</string>
+    <string name="languages_group_east_asia">Inti lluqsiy Asia</string>
+    <string name="languages_group_south_asia">India, Pakistán, qayllan suyukunapas</string>
+    <string name="languages_group_latin_america">Latinoamérica</string>
+    <string name="languages_group_middle_east">Chawpi Inti lluqsiy</string>
+    <string name="languages_group_southeast_asia">Uray inti lluqsiy Asia</string>
+    <string name="languages_country_section">%1$s simikuna</string>
+    <string name="languages_country_section_unknown">Yuyaychasqa simikuna</string>
+</resources>

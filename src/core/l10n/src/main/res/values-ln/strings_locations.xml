@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Bisika ezali naino te</string>
+    <string name="locations_no_match">Esika moko te ekokani na filtre na yo.</string>
+    <string name="locations_new_title">Esika ya sika</string>
+    <string name="locations_coordinates_label">Bakoordone</string>
+    <string name="locations_coordinates_get">Zwa bakoordone</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Bosikisiki</string>
+    <string name="locations_accuracy_meters">Bosikisiki (m)</string>
+    <string name="locations_measured">Ntango ya komeka</string>
+    <string name="locations_coordinates_explanation">Aplikasio etangaka esika ya aparɛyi oyo kino segɔnde 30 mpe ebombaka mbano oyo eleki na bosikisiki.</string>
+    <string name="locations_precise">Ya sikisiki</string>
+    <string name="locations_approximate">Pene na yango</string>
+    <string name="locations_failed">Esika eyebanaki te.</string>
+    <string name="locations_off">Localisation ekangami na aparɛyi oyo.</string>
+    <string name="locations_permission_off">Aplikasio ekoki kosalela localisation ya aparɛyi oyo te. Okoki kopesa ndingisa na baparametre.</string>
+    <string name="locations_item_choose">Pona bisika</string>
+</resources>

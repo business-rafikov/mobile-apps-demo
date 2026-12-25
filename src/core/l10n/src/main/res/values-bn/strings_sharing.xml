@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ইমেইল</string>
+    <string name="sharing_target_more">আরও…</string>
+    <string name="sharing_target_save">ডিভাইসে সংরক্ষণ</string>
+    <string name="sharing_subject">%1$s – ডেটা রপ্তানি, %2$s</string>
+    <string name="sharing_body">সংযুক্ত ফাইল: %2$s, রেকর্ড: %1$d</string>
+    <string name="sharing_large_file">ফাইলটি বড় (%1$s)। অনেক ইমেইল পরিষেবা ২০ MB-র বেশি সংযুক্তি নেয় না।</string>
+    <string name="sharing_app_missing">এই অ্যাপটি খোলা যায়নি। অন্য একটি বেছে নিন।</string>
+    <string name="sharing_file_expired">ফাইলটি আর নেই। আবার তৈরি করুন।</string>
+    <string name="sharing_saved">ফাইল সংরক্ষিত হয়েছে</string>
+    <string name="sharing_save_failed">ফাইল সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="sharing_history_title">এক্সপোর্ট ও শেয়ার করা ফাইল</string>
+    <string name="sharing_history_empty">এখনো কোনো ফাইল নেই</string>
+    <string name="sharing_history_note">ফাইল পৌঁছেছে কি না, তা এই তালিকায় দেখানো হয় না।</string>
+    <string name="sharing_history_other_app">অন্য অ্যাপ</string>
+    <string name="sharing_history_encrypted">এনক্রিপ্ট করা</string>
+</resources>

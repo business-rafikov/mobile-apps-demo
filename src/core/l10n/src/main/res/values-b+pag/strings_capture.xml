@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Panagbasa na QR</string>
+    <string name="capture_qr_tips_body">Say QR et basaen na sayan device manlapud litrato mo. Pian maong so resulta:\n• Sakey a QR labat so litratoen. No say litrato et mangipapanengneng na dakel a nanduruman QR, anggapo so nabasa.\n• Iyakar so interon QR ed litrato, kaibay maliwawan a pegley ed paliber to.\n• Siguraduen ya malinew so QR, onggapo so liwawa, aliwan baleg ya melag tan nilitratoan manlapud arap.\n• Liisan so silaw, saray kupin tan saray kurbadon tapew.\nWalay saray QR ya agnabasa: saray naderal odino sobra so dekorasyon (baleg a logo, abeba a kontrast), melag a klase singa say Micro QR tan rektanggulon QR, saray QR a nabingay ed dakel a konektadon code, tan arum ni a klase na barcode.</string>
+    <string name="capture_barcode_tips_title">Panagbasa na barcode</string>
+    <string name="capture_barcode_tips_body">Say barcode et basaen na sayan device manlapud litrato mo. Pian maong so resulta:\n• Sakey a barcode labat so litratoen. No say litrato et mangipapanengneng na dakel a nanduruman barcode, anggapo so nabasa.\n• Iyakar so interon barcode ed litrato, kaibay maliwawan a pegley ed duaran sagur.\n• Tegelen ya maptek so camera tan asingger pian saray linya et napnoan da so baleg a parte na kalapad na litrato, tan siguraduen ya malinew ira.\n• Liisan so silaw tan saray kurbadon tapew.\nWalay saray barcode ya agnabasa: saray naderal, napugotan odino sobra a melag, saray barcode a nansasalansan, tan saray 2D code singa say QR.</string>
+    <string name="capture_action_save">I-save</string>
+    <string name="capture_saved">Na-save so rekord</string>
+    <string name="capture_save_failed">Ag-na-save so rekord. Pasubokan lamet.</string>
+    <string name="capture_unsaved_title">Ibakal so inyakar?</string>
+    <string name="capture_unsaved_body">Agni na-save iyan rekord. No onalis ka natan, naandi so inyakar mo.</string>
+    <string name="capture_unsaved_discard">Ibakal</string>
+    <string name="capture_unsaved_keep">Ituloy so pan-edit</string>
+    <string name="capture_draft_resume_text">Walay rekord mo ya agni na-save manlapud %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Walay saray balbaliw mo ya agni na-save manlapud %1$s.</string>
+    <string name="capture_draft_resume">Ituloy</string>
+    <string name="capture_draft_discard">Ibakal iya</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d ed %2$d a litrato</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Mangiyakar na ag-ankulang ed %d a litrato.</item>
+    </plurals>
+    <string name="capture_photo_take">Manlitrato</string>
+    <string name="capture_photo_choose">Manpili na litrato</string>
+    <string name="capture_photo_description">Litrato %1$d</string>
+    <string name="capture_attachment_earlier">Unona</string>
+    <string name="capture_attachment_later">Kaunor</string>
+    <string name="capture_attachment_remove">Ekalen</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d ed %2$d a audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Mangiyakar na ag-ankulang ed %d a audio clip.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Angga ed %1$s ed kada clip</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Patanoken</string>
+    <string name="capture_audio_stop_playback">Patunda</string>
+    <string name="capture_audio_record">Man-rekord</string>
+    <string name="capture_audio_choose">Manpili na audio file</string>
+    <string name="capture_audio_recording">Manrerekord %1$s</string>
+    <string name="capture_audio_stop_recording">Patunda</string>
+    <string name="capture_media_processing">Piproproseso…</string>
+    <string name="capture_microphone_title">Mikropono</string>
+    <string name="capture_microphone_explanation">Pian makarekord na audio clip, kaukolan na sayan app so access ed mikropono. Manrekord labat no manrerekord ka na clip, tan iyamot to ray clip ed sayan device.</string>
+    <string name="capture_microphone_continue">Ituloy</string>
+    <string name="capture_microphone_off">Inpatey so access ed mikropono parad sayan app, kanian ag-makarekord. Nayarian mon ilukas ed settings na app, odino mangiyakar ka labat na audio file.</string>
+    <string name="capture_microphone_settings">Lukasan so settings</string>
+    <string name="capture_scan_take_picture">Manlitrato</string>
+    <string name="capture_scan_choose_picture">Manpili na litrato</string>
+    <string name="capture_scan_not_found">Anggapoy code ya naanap ed litrato. Nengnengen so saray tip tan pasubokan lamet.</string>
+    <string name="capture_scan_several">Dakel a code so wala ed litrato. Sakey a code labat so litratoen.</string>
+    <string name="capture_scan_unreadable">Ag-nabasa iyan litrato.</string>
+    <string name="capture_photo_limit">Say rekord et walay la so sankadakelan a litrato ya inabuloy.</string>
+    <string name="capture_photo_unreadable">Ag-nausar iyan litrato.</string>
+    <string name="capture_audio_limit">Say rekord et walay la so sankadakelan a audio clip ya inabuloy.</string>
+    <string name="capture_audio_too_long">Sobra a andukey iyan audio clip.</string>
+    <string name="capture_audio_unreadable">Ag-nausar iyan audio file.</string>
+    <string name="capture_audio_recording_failed">Ag-ningigapo so panagrekord. Pasubokan lamet.</string>
+    <string name="capture_audio_playback_failed">Ag-napatanok iyan audio clip.</string>
+</resources>

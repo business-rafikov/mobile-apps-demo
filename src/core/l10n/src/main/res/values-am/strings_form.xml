@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ትክክለኛ ስልክ ቁጥር አይደለም። ያስተካክሉት፣ ወይም አገሩን መርጠው ተጨማሪ አሃዞችን ያስወግዱ።</string>
+    <string name="form_phone_country_choose">አገር ምረጥ</string>
+    <string name="form_phone_country_title">የቁጥሩ አገር</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">በቅርቡ ጥቅም ላይ የዋሉ</string>
+    <string name="form_phone_country_all">ሁሉም አገሮችና ክልሎች</string>
+    <string name="form_error_required">ያስፈልጋል</string>
+    <string name="form_error_not_a_number">ቁጥር ያስገቡ።</string>
+    <string name="form_error_ambiguous_number">ይህ ቁጥር ግልጽ አይደለም። ለአስርዮሽ %1$s ይጠቀሙ፣ የሺዎች መለያ አይጠቀሙ።</string>
+    <string name="form_error_format">ቅርጸቱ ትክክል አይደለም።</string>
+    <string name="form_error_below_min">ቢያንስ %1$s መሆን አለበት።</string>
+    <string name="form_error_above_max">ቢበዛ %1$s መሆን አለበት።</string>
+    <string name="form_error_phone_characters">አሃዞችን፣ +፣ ክፍተቶችን፣ ሰረዞችን እና ቅንፎችን ብቻ ይጠቀሙ።</string>
+    <string name="form_error_email">እንደ name@example.com ያለ የኢሜይል አድራሻ ያስገቡ።</string>
+    <string name="form_error_no_currency">ምንም ገንዘብ አልተመረጠም። በቅንብሮች ውስጥ አንዱን ይምረጡ።</string>
+    <string name="form_error_scan">ይህን ኮድ መጠቀም አይቻልም። እንደገና ያንብቡት።</string>
+    <string name="form_error_value">ይህን እሴት መጠቀም አይቻልም። እንደገና ያስገቡት።</string>
+    <string name="form_error_messenger_no_phone">ይህ አገልግሎት ሰዎችን በስልክ ቁጥር አያገኝም። የተጠቃሚ ስሙን ያስገቡ።</string>
+    <string name="form_error_messenger_username">ይህ የተጠቃሚ ስም ወይም መታወቂያ ለዚህ አገልግሎት ትክክል አይደለም።</string>
+    <string name="form_error_messenger_link">ይህ ሊንክ የዚህ አገልግሎት የመገለጫ ሊንክ አይደለም።</string>
+    <string name="form_error_messenger_workspace">የሥራ ቦታውን ስም ከአድራሻው ያስገቡ (name.slack.com)።</string>
+    <string name="form_error_messenger_name">የመልዕክት አገልግሎቱን ስም ያስገቡ (እስከ 50 ቁምፊዎች)።</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">ቢያንስ %d ቁምፊ ያስገቡ።</item>
+        <item quantity="other">ቢያንስ %d ቁምፊዎች ያስገቡ።</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">ቢበዛ %d ቁምፊ ይጠቀሙ።</item>
+        <item quantity="other">ቢበዛ %d ቁምፊዎች ይጠቀሙ።</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">ቢበዛ %d የአስርዮሽ ቦታ ይጠቀሙ።</item>
+        <item quantity="other">ቢበዛ %d የአስርዮሽ ቦታዎች ይጠቀሙ።</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">ቢያንስ %d አማራጭ ይምረጡ።</item>
+        <item quantity="other">ቢያንስ %d አማራጮች ይምረጡ።</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">ቢበዛ %d አማራጭ ይምረጡ።</item>
+        <item quantity="other">ቢበዛ %d አማራጮች ይምረጡ።</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">አልተቀናበረም</string>
+    <string name="form_boolean_yes">አዎ</string>
+    <string name="form_boolean_no">አይ</string>
+    <string name="form_action_clear">አጽዳ</string>
+    <string name="form_time_title">ሰዓቱን ይምረጡ</string>
+    <string name="form_currency_title">ገንዘብ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ስልክ ቁጥር</string>
+    <string name="form_messenger_kind_username">የተጠቃሚ ስም</string>
+    <string name="form_messenger_kind_id">መታወቂያ</string>
+    <string name="form_messenger_name_label">የመልዕክት አገልግሎት</string>
+    <string name="form_messenger_workspace_label">የሥራ ቦታ</string>
+    <string name="form_messenger_member_id_label">የአባል መታወቂያ</string>
+    <string name="form_scan_none">እስካሁን ምንም አልተነበበም</string>
+    <string name="form_scan_read">ከፎቶ አንብብ</string>
+    <string name="form_scan_read_again">እንደገና አንብብ</string>
+    <string name="form_scan_format">ቅርጸት፦ %1$s</string>
+    <string name="form_photos_label">ፎቶዎች</string>
+    <string name="form_clips_label">የድምፅ ቅንጥቦች</string>
+</resources>

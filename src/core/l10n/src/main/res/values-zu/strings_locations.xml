@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Azikho izindawo okwamanje</string>
+    <string name="locations_no_match">Ayikho indawo ehambisana nesihlungi sakho.</string>
+    <string name="locations_new_title">Indawo entsha</string>
+    <string name="locations_coordinates_label">Izixhumanisi</string>
+    <string name="locations_coordinates_get">Thola izixhumanisi</string>
+    <string name="locations_latitude">I-latitude</string>
+    <string name="locations_longitude">I-longitude</string>
+    <string name="locations_accuracy">Ukunemba</string>
+    <string name="locations_accuracy_meters">Ukunemba (m)</string>
+    <string name="locations_measured">Isikhathi sokukala</string>
+    <string name="locations_coordinates_explanation">Uhlelo lokusebenza lufunda indawo yale divayisi imizuzwana efika kwengu-30 bese lugcina umphumela onembe kakhulu.</string>
+    <string name="locations_precise">Enembile</string>
+    <string name="locations_approximate">Elinganiselwe</string>
+    <string name="locations_failed">Indawo ayitholakalanga.</string>
+    <string name="locations_off">Indawo icishiwe kule divayisi.</string>
+    <string name="locations_permission_off">Uhlelo lokusebenza alukwazi ukusebenzisa indawo yale divayisi. Ungaluvumela kuzilungiselelo.</string>
+    <string name="locations_item_choose">Khetha izindawo</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ajan ko qism naahe</string>
+    <string name="categories_empty_body">Jeke qism awhan wadhaaeendaa, se hite nazar eendaa. Har qism ja zeli qism thee saghan tha.</string>
+    <string name="categories_no_match">Awhaan ji gola saan ko qism mel na thho khaaye.</string>
+    <string name="categories_new_title">Nayo qism</string>
+    <string name="categories_name_label">Naalo</string>
+    <string name="categories_parent_label">Asul qism</string>
+    <string name="categories_parent_none">Ko na (sabh khaan mathe)</string>
+    <string name="categories_parent_locked">Hin qism ja zeli qism aahin, hin kare hee sabh khaan mathe rahe tho.</string>
+    <string name="categories_unsaved_body">Hin qism mein awhaan jyoon tabdeeliyoon ajan mehfooz na thiyoon aahin. Jekadahin hane hilya, ta hee vinyaa veendiyoon.</string>
+    <string name="categories_save_failed">Qism mehfooz na thi sagiyo. Biyhar koshish karyo.</string>
+    <string name="categories_missing">Hee qism hane maujood naahe.</string>
+    <string name="categories_delete_title">Hee qism dahyo?</string>
+    <string name="categories_delete_body">Hin jaa zeli qism bi dahi veenda. Record rahanda; unhan khaan rugo hee qism hati veenda. Aho wapas natho thi saghe.</string>
+    <string name="categories_delete_subcategories">Zeli qism: %1$d</string>
+    <string name="categories_delete_items">Jodiyal record: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ko qism naahe</string>
+    <string name="categories_item_choose">Qism chundyo</string>
+</resources>

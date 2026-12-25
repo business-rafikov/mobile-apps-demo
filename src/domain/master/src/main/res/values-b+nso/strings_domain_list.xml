@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Tše mpsha pele</string>
+    <string name="domain_list_sort_oldest">Tša kgale pele</string>
+    <string name="domain_list_sort_title">Hlogo A–Z</string>
+</resources>

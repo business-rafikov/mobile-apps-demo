@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code en ranyisi mar ohala mondik mar DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Chike mag Tiyo</string>
+    <string name="about_legal_privacy">Chik mar Siri</string>
+    <string name="about_legal_addendum">Chike momedore</string>
+    <string name="about_title">Kuom app</string>
+    <string name="about_contacts">Tudruok gi jalos app</string>
+    <string name="about_contacts_subject">Penjo kuom %1$s</string>
+    <string name="about_contacts_hint">Ote ioro gi app ma iyiero, kendo chik mar maling\' mar app no ema tiyo. Kik ior weche mag ngima mag jomoko.</string>
+    <string name="about_open_failed">Onge app manyalo yawo ma.</string>
+    <string name="about_copy">Kop</string>
+    <string name="about_version">Version mar app</string>
+    <string name="about_copyright">© %1$s %2$s. Ratiro duto orit.</string>
+    <string name="about_licences">Ratiro mag open-source</string>
+    <string name="about_diagnostics_send">Or diagnostics</string>
+    <string name="about_diagnostics_clear">Ruch log mar diagnostics</string>
+    <string name="about_diagnostics_preview">Ma e gima ibiro oro kare.</string>
+    <string name="about_diagnostics_empty">Log en nono.</string>
+</resources>

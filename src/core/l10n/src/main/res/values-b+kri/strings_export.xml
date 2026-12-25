@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Fɔmat</string>
+    <string name="export_file_summary">Di men tin dɛn</string>
+    <string name="export_file_created">Di tɛm we dɛn mek am</string>
+    <string name="export_count">Rɛkɔd dɛn: %1$d</string>
+    <string name="export_format_xlsx">Spredshit (XLSX)</string>
+    <string name="export_format_csv">Simpul tebul (CSV)</string>
+    <string name="export_format_txt">Tɛks we yu go ebul rid (TXT)</string>
+    <string name="export_include_photos">Put foto dɛn insay</string>
+    <string name="export_include_audio">Put ɔdio klip dɛn insay</string>
+    <string name="export_state_protected">Paswɔd go protɛkt di fayl dɛn.</string>
+    <string name="export_state_unprotected">Natin nɔ go protɛkt di fayl dɛn. Ɛnibɔdi we gɛt di fayl go ebul rid am, ivin di mɛsej ɔ imel savis.</string>
+    <string name="export_password_label">Paswɔd</string>
+    <string name="export_password_show">Sho paswɔd</string>
+    <string name="export_password_hide">Ayd paswɔd</string>
+    <string name="export_password_generate">Mek paswɔd</string>
+    <string name="export_password_too_short">Yuz at list %1$d lɛta.</string>
+    <string name="export_password_weak">Paswɔd we wik</string>
+    <string name="export_password_medium">Paswɔd we de midul</string>
+    <string name="export_password_strong">Paswɔd we strɔng</string>
+    <string name="export_password_guidance">Sɛn di paswɔd na difrɛn rod frɔm di fayl. Di pɔsin we go gɛt am nid program we de opin ZIP fayl dɛn we AES lɔk, lɛk 7-Zip, WinRAR ɔ Keka.</string>
+    <string name="export_notice_title">Bifo yu sɛn kɔmɔt</string>
+    <string name="export_notice_body">• Di fayl de lɛf di protɛkshɔn na dis ap.\n• Na yu gɛt di wok fɔ no udat go gɛt am ɛn aw yu sɛn am.\n• Pɔsin in data we yu sɛn wit mɛsej ap ɔ imel kin de ɔnda data protɛkshɔn lɔ.</string>
+    <string name="export_notice_hide">Nɔ sho am igen</string>
+    <string name="export_create">Mek fayl</string>
+    <string name="export_phase_preparing">I de rɛdi…</string>
+    <string name="export_phase_records">I de rayt di rɛkɔd dɛn…</string>
+    <string name="export_phase_attachments">I de ad foto ɛn ɔdio klip dɛn…</string>
+    <string name="export_phase_finishing">I de dɔn…</string>
+    <string name="export_failed">Di fayl nɔ ebul mek. Tray bak.</string>
+    <string name="export_storage_full">Spes nɔ du. Mek at list %1$s fri ɛn tray bak.</string>
+    <string name="export_ready">Di fayl dɔn rɛdi.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

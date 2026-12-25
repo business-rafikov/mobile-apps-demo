@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code is \'n geregistreerde handelsmerk van DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Gebruiksvoorwaardes</string>
+    <string name="about_legal_privacy">Privaatheidsbeleid</string>
+    <string name="about_legal_addendum">Bykomende voorwaardes</string>
+    <string name="about_title">Meer oor</string>
+    <string name="about_contacts">Ontwikkelaarkontakte</string>
+    <string name="about_contacts_subject">Vraag oor %1$s</string>
+    <string name="about_contacts_hint">Boodskappe word gestuur met die app wat u kies, en dié app se privaatheidsbeleid geld. Moenie persoonlike data van ander mense stuur nie.</string>
+    <string name="about_open_failed">Geen app kan dit oopmaak nie.</string>
+    <string name="about_copy">Kopieer</string>
+    <string name="about_version">Programweergawe</string>
+    <string name="about_copyright">© %1$s %2$s. Alle regte voorbehou.</string>
+    <string name="about_licences">Oopbronlisensies</string>
+    <string name="about_diagnostics_send">Stuur diagnostiek</string>
+    <string name="about_diagnostics_clear">Vee diagnostieklog uit</string>
+    <string name="about_diagnostics_preview">Dit is presies wat gestuur sal word.</string>
+    <string name="about_diagnostics_empty">Die log is leeg.</string>
+</resources>

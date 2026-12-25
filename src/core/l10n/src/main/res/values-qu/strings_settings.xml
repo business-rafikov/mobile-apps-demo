@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Llapanpaq</string>
+    <string name="settings_section_data">Willakuykuna</string>
+    <string name="settings_language">App simi</string>
+    <string name="settings_system_default">Sistemapa kasqan</string>
+    <string name="settings_region">Suyu rikch\'ay</string>
+    <string name="settings_theme">Rikch\'ay</string>
+    <string name="settings_theme_light">K\'anchay</string>
+    <string name="settings_theme_dark">Tutayaq</string>
+    <string name="settings_currency_change">Ña qillqasqa qullqikunaqa kikin yupayllapim qhipan, musuq qullqipi rikuchisqallam.</string>
+    <string name="settings_icon_style">Icono rikch\'ay</string>
+    <string name="settings_icon_multicolored">Achka llimp\'i</string>
+    <string name="settings_icon_black_white">Yana yuraq</string>
+    <string name="settings_export_format">Ñawpaq formato</string>
+    <string name="settings_export_delimiter">CSV rakiq</string>
+    <string name="settings_delimiter_region">Suyuman hina</string>
+    <string name="settings_delimiter_comma">Coma (,)</string>
+    <string name="settings_delimiter_semicolon">Punto y coma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Hurquna simi</string>
+    <string name="settings_same_as_app">App hina</string>
+    <string name="settings_export_region">Hurqunapaq suyu rikch\'ay</string>
+    <string name="settings_export_machine">Computadorakunapaq (ISO)</string>
+    <string name="settings_export_value_keys">Chani codigokunata churay</string>
+    <string name="settings_export_recipient">Ñawpaq email chaskiq</string>
+    <string name="settings_export_subject">Email hawa sutin</string>
+    <string name="settings_export_notice">Manaraq hurquspa pakasqa willakuyta rikuchiy</string>
+    <string name="settings_search_accents">Maskayqa acentokunata mana qhawanchu</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">รายการ</string>
+    <string name="home_section_tasks">งาน</string>
+    <string name="home_section_contacts">รายชื่อติดต่อ</string>
+    <string name="home_section_groups">กลุ่ม</string>
+    <string name="home_section_categories">หมวดหมู่</string>
+    <string name="home_section_locations">สถานที่</string>
+    <string name="home_section_settings">การตั้งค่า</string>
+    <string name="home_action_new_item">รายการใหม่</string>
+</resources>

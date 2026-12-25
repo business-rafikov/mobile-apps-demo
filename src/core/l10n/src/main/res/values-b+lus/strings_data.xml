@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup siam rawh</string>
+    <string name="data_backup_content">Backup-ah hian i record, thlalak leh audio clip zawng zawng a awm a, mahse settings a tel lo.</string>
+    <string name="data_operation_running">Hnathawh dang a la kal mek. A zawh thlengin lo nghak rawh.</string>
+    <string name="data_restore">Backup atanga lak let-ah</string>
+    <string name="data_restore_choose">Backup file thlang rawh</string>
+    <string name="data_restore_wrong_password">Password a dik lo</string>
+    <string name="data_restore_not_backup">He file hi a chhia emaw he app backup hi a ni lo.</string>
+    <string name="data_restore_newer">He backup hi app version thar zawka siam a ni. App update hmasa rawh.</string>
+    <string name="data_restore_merge">Data awm sa-ah belh rawh</string>
+    <string name="data_restore_merge_text">Record a awm ve ve chuan, a hnuhnung bera thlak version chu dah a ni ang.</string>
+    <string name="data_restore_replace">Data awm sa thlak rawh</string>
+    <string name="data_restore_replace_text">Tuna app-a data awm zawng zawng paih hmasak a ni ang.</string>
+    <string name="data_restore_done">Backup chu lak let a ni ta.</string>
+    <string name="data_restore_links">Phone inbiakpawhna nena inzawm tawh lo inbiakpawhnate: %1$d</string>
+    <string name="data_retention_keep">Record dahthat hun chhung</string>
+    <string name="data_retention_forever">Kumkhua</string>
+    <string name="data_retention_custom">Mahni duh zat ni</string>
+    <string name="data_retention_interval">Record hun ral tawhte paih rawh</string>
+    <string name="data_interval_daily">Ni tin</string>
+    <string name="data_interval_weekly">Kar tin</string>
+    <string name="data_interval_biweekly">Kar 2 danah</string>
+    <string name="data_interval_monthly">Thla tin (ni 30)</string>
+    <string name="data_retention_tasks">Hna hun ral tawhte paih rawh</string>
+    <string name="data_retention_count">Record tuna paih turte: %1$s</string>
+    <string name="data_retention_count_tasks">Hna tuna paih turte: %1$s</string>
+    <string name="data_retention_notice">Ram tam takah chuan chhiah leh accounting danin sumdawnna record chu kum engemaw zat vawnthat a phut. Zawm chu i mawhphurhna a ni.</string>
+    <string name="data_reminder">Backup hriattirna</string>
+    <string name="data_reminder_off">Off</string>
+    <string name="data_reminder_text">Backup siam loh a rei tawh. He device hi a bo emaw a chhiat chuan i data pawh a bo ang.</string>
+    <string name="data_delete_all">Data zawng zawng paih rawh</string>
+    <string name="data_delete_all_text">He app-a data leh settings zawng zawng he device atang hian paih a ni ang. File i save emaw i thawn tawhte chu a awm zel ang.</string>
+    <string name="data_storage_alert">Storage a khat dawn: %1$s a ruak. Hetianga a kal zel chuan a khat thuai thei. Hmun siam rawh, a nih loh leh backup siamin record hluite paih la, “%2$s” titawi rawh.</string>
+    <string name="data_storage_settings">Storage settings</string>
+    <string name="data_settings_open">Data settings</string>
+    <string name="data_storage_close">Khar rawh</string>
+    <string name="data_damaged">He app-a data hi a chhia. Engmah paih a ni lo.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Yankaka…</string>
+    <string name="sharing_target_save">Bumbisa na kisadilu</string>
+    <string name="sharing_subject">%1$s – kubasisa bansangu, %2$s</string>
+    <string name="sharing_body">Fishie ya kuyika: %2$s, bansangu: %1$d</string>
+    <string name="sharing_large_file">Fishie yai kele nene (%1$s). Bisalu mingi ya email ke ndimaka ve bafishie ya kuluta 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasio yai me zibuka ve. Pona yankaka.</string>
+    <string name="sharing_file_expired">Fishie kele diaka ve. Sala yo diaka.</string>
+    <string name="sharing_saved">Fishie me bumbama</string>
+    <string name="sharing_save_failed">Fishie me bumbama ve. Meka diaka.</string>
+    <string name="sharing_history_title">Ba fichier ya kubasisa ti ya kukabula</string>
+    <string name="sharing_history_empty">Fichier ve ntete</string>
+    <string name="sharing_history_note">Liste yai ke monisa ve kana fichier me kuma.</string>
+    <string name="sharing_history_other_app">Aplikasio yankaka</string>
+    <string name="sharing_history_encrypted">Ya kukanga na nsweki</string>
+</resources>

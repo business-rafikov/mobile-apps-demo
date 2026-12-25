@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Nǔ elɔ sín fí e è nɔ hɛn nǔ dó é gɔ́. Ɖe nǔ ɖé lɛ síin bo lɛ́ vɔ́ tetɛ́n.</string>
+    <string name="errors_save_failed">È sixu hɛn ǎ. Lɛ́ vɔ́ tetɛ́n.</string>
+    <string name="errors_settings_unreadable">È sixu xa paramɛtri lɛ ǎ. Lɛ́ vɔ́ tetɛ́n.</string>
+    <string name="errors_settings_reset">Paramɛtri lɛ gblé bɔ è lɛ́ vɔ́ ye sɔ́. Kpɔ́n ye.</string>
+</resources>

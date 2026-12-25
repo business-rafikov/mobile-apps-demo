@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">اي ميل</string>
+    <string name="sharing_target_more">وڌيڪ…</string>
+    <string name="sharing_target_save">ڊوائيس تي محفوظ ڪريو</string>
+    <string name="sharing_subject">%1$s – ڊيٽا برآمد، %2$s</string>
+    <string name="sharing_body">شامل فائل: %2$s، رڪارڊ: %1$d</string>
+    <string name="sharing_large_file">هي فائل وڏي آهي (%1$s). ڪيتريون اي ميل سروسون 20 MB کان وڏيون اٽيچمينٽون نٿيون وٺن.</string>
+    <string name="sharing_app_missing">هي ايپ نه کلي سگهي. ٻي چونڊيو.</string>
+    <string name="sharing_file_expired">فائل هاڻي موجود ناهي. ٻيهر ٺاهيو.</string>
+    <string name="sharing_saved">فائل محفوظ ٿي وئي</string>
+    <string name="sharing_save_failed">فائل محفوظ نه ٿي سگهي. ٻيهر ڪوشش ڪريو.</string>
+    <string name="sharing_history_title">ايڪسپورٽ ۽ شيئر ڪيل فائلون</string>
+    <string name="sharing_history_empty">اڃا ڪا فائل ناهي</string>
+    <string name="sharing_history_note">هيءَ فهرست نٿي ڏيکاري ته فائل پهتي يا نه.</string>
+    <string name="sharing_history_other_app">ٻي ايپ</string>
+    <string name="sharing_history_encrypted">انڪرپٽ ٿيل</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Mbaydi</string>
+    <string name="export_file_summary">Tonngol</string>
+    <string name="export_file_created">Sosaama</string>
+    <string name="export_count">Binndanɗe: %1$d</string>
+    <string name="export_format_xlsx">Ɗerewol limooje (XLSX)</string>
+    <string name="export_format_csv">Alluwal newiingal (CSV)</string>
+    <string name="export_format_txt">Binndol jangeteengol (TXT)</string>
+    <string name="export_include_photos">Naatnu nate</string>
+    <string name="export_include_audio">Naatnu kitooji</string>
+    <string name="export_state_protected">Fiilde maa reene e finnde.</string>
+    <string name="export_state_unprotected">Fiilde reenataake. Neɗɗo kala keɓɗo fiilde ndee waawi jangude nde, hay sarwiis ɓatakuuje walla imeel.</string>
+    <string name="export_password_label">Finnde</string>
+    <string name="export_password_show">Hollu finnde</string>
+    <string name="export_password_hide">Suuɗ finnde</string>
+    <string name="export_password_generate">Sos finnde</string>
+    <string name="export_password_too_short">Huutoro ko famɗi fof alkule %1$d.</string>
+    <string name="export_password_weak">Finnde lohunde</string>
+    <string name="export_password_medium">Finnde hakkundeere</string>
+    <string name="export_password_strong">Finnde tiiɗnde</string>
+    <string name="export_password_guidance">Neldu finnde ndee laawol gongol, wonaa ngol fiilde ndee. Jaɓoowo oo ina soklaa porogaraam udditoowo fiilde ZIP uddiraaɗe AES, hono 7-Zip, WinRAR walla Keka.</string>
+    <string name="export_notice_title">Hade yaltinde</string>
+    <string name="export_notice_body">• Fiilde ndee ina yalta e reenol ndee jaaɓnirgal.\n• Aan woni jaagorɗo ko faati e jaɓoowo nde e no neldirtaa nde.\n• Humpitooji keeriiɗi neldaaɗi e ɓatakuuje walla imeel ina mbaawi wonde les sariya deenol humpitooji.</string>
+    <string name="export_notice_hide">Hoto hollu kadi</string>
+    <string name="export_create">Sos fiilde</string>
+    <string name="export_phase_preparing">Ina heblo…</string>
+    <string name="export_phase_records">Ina winnda binndanɗe…</string>
+    <string name="export_phase_attachments">Ina ɓeyda nate e kitooji…</string>
+    <string name="export_phase_finishing">Ina gasna…</string>
+    <string name="export_failed">Fiilde ndee waawaa sosneede. Fuɗɗito.</string>
+    <string name="export_storage_full">Nokku heewaani. Woɗɗin ko famɗi fof %1$s, fuɗɗito.</string>
+    <string name="export_ready">Fiilde ndee heblaama.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

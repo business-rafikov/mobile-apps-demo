@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Tokay</string>
+    <string name="home_section_tasks">Danday</string>
+    <string name="home_section_contacts">Ariki</string>
+    <string name="home_section_groups">Dalay</string>
+    <string name="home_section_categories">Kategorai</string>
+    <string name="home_section_locations">Zayuna</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Naway tokay</string>
+</resources>

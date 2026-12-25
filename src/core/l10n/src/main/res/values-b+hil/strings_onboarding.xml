@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Pilia ang imo lenguahe</string>
+    <string name="onboarding_continue">Padayon</string>
+    <string name="onboarding_adult_title">18 anyos ka na ukon labaw pa?</string>
+    <string name="onboarding_adult_body">Ini nga app para lang sa mga hamtong. Palihog kumpirmaha nga 18 anyos ka na ukon labaw pa.</string>
+    <string name="onboarding_adult_yes">Huo, 18 anyos na ako ukon labaw pa</string>
+    <string name="onboarding_adult_no">Indi</string>
+    <string name="onboarding_not_adult_title">Para lang sa hamtong</string>
+    <string name="onboarding_not_adult_body">Dapat 18 anyos ka ukon labaw pa agod magamit ini nga app.</string>
+    <string name="onboarding_close_app">Isira ang app</string>
+    <string name="onboarding_terms_title">Termino kag privacy</string>
+    <string name="onboarding_terms_body">Palihog buksi kag basaha ang kada dokumento sa idalom. Kon pinduton mo ang Batunon, nagauyon ka sa Mga Termino sang Paggamit kag nagakumpirma nga nabasa mo ang Palisiya sa Privacy.</string>
+    <string name="onboarding_terms_updated_title">Ginbag-o nga termino</string>
+    <string name="onboarding_terms_updated_body">Nagbag-o ang amon legal nga mga dokumento. Palihog buksi kag basaha ang kada dokumento sa idalom, dayon pinduta ang Batunon agod padayon nga magamit ang app.</string>
+    <string name="onboarding_terms_opened">Nabuksan</string>
+    <string name="onboarding_terms_not_opened">Wala pa nabuksan</string>
+    <string name="onboarding_terms_open_hint">Buksi ang kada dokumento agod magamit ang Batunon.</string>
+    <string name="onboarding_terms_accept">Batunon</string>
+    <string name="onboarding_encryption_title">Ang imo data kag encryption</string>
+    <string name="onboarding_encryption_body">Sa default, ang imo data ginatago nga wala naka-encrypt sa sini nga device. Kon gusto mo sang encryption, buksi ini antes ka magsulod sang sensitibo nga data: ang data nga natago sang una nga wala naka-encrypt indi na masigurado nga mapanas sa storage sang device sa ulihi.</string>
+    <string name="onboarding_encryption_turn_on">Buksan ang encryption</string>
+    <string name="onboarding_encryption_not_now">Indi pa subong</string>
+    <string name="onboarding_region_title">Pungsod kag kwarta</string>
+    <string name="onboarding_region_body">Ang imo pungsod ang nagatalana kon paano ipakita ang mga numero, petsa kag numero sang telepono. Ang kwarta ginagamit sa tanan nga kantidad sa app.</string>
+    <string name="onboarding_region_country_label">Pungsod ukon rehiyon</string>
+    <string name="onboarding_region_currency_choose">Magpili sang kwarta</string>
+</resources>

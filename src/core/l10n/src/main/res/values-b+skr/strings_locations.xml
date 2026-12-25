@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">اڄݨ کوئی جاہ کائنی</string>
+    <string name="locations_no_match">تہاݙے فلٹر نال کوئی جاہ کائنی ملی۔</string>
+    <string name="locations_new_title">نویں جاہ</string>
+    <string name="locations_coordinates_label">کوآرڈینیٹس</string>
+    <string name="locations_coordinates_get">کوآرڈینیٹس گھنو</string>
+    <string name="locations_latitude">عرض بلد</string>
+    <string name="locations_longitude">طول بلد</string>
+    <string name="locations_accuracy">درستگی</string>
+    <string name="locations_accuracy_meters">درستگی (m)</string>
+    <string name="locations_measured">ناپݨ دا ویلا</string>
+    <string name="locations_coordinates_explanation">ایپ ایں ڈیوائس دی جاہ 30 سیکنڈ تئیں پڑھدی ہے تے سبھ توں درست نتیجہ رکھدی ہے۔</string>
+    <string name="locations_precise">درست</string>
+    <string name="locations_approximate">اندازاً</string>
+    <string name="locations_failed">جاہ دا پتہ کائنی لڳ سڳا۔</string>
+    <string name="locations_off">ایں ڈیوائس تے لوکیشن بند ہے۔</string>
+    <string name="locations_permission_off">ایپ ایں ڈیوائس دی لوکیشن کائنی ورت سڳدی۔ تساں سیٹنگاں وچ اجازت ݙے سڳدے ہو۔</string>
+    <string name="locations_item_choose">جاہیں چݨو</string>
+</resources>

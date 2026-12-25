@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">لا توجد مهام بعد</string>
+    <string name="tasks_empty_body">تظهر هنا المهام التي تضيفها.</string>
+    <string name="tasks_no_match">لا توجد مهام تطابق عامل التصفية.</string>
+    <string name="tasks_new_title">مهمة جديدة</string>
+    <string name="tasks_show_done">إظهار المهام المنجزة</string>
+    <string name="tasks_description_label">الوصف</string>
+    <string name="tasks_details_label">التفاصيل</string>
+    <string name="tasks_severity_label">درجة الأهمية</string>
+    <string name="tasks_severity_standard">عادية</string>
+    <string name="tasks_severity_important">هامة</string>
+    <string name="tasks_severity_critical">حرجة</string>
+    <string name="tasks_type_task">مهمة</string>
+    <string name="tasks_type_issue">مشكلة</string>
+    <string name="tasks_deadline_label">الموعد النهائي</string>
+    <string name="tasks_cost_label">التكلفة</string>
+    <string name="tasks_done_label">منجزة</string>
+    <string name="tasks_assignee_label">المسؤول</string>
+    <string name="tasks_assignee_choose">اختيار المسؤول</string>
+    <string name="tasks_item_choose">اختيار المهام</string>
+</resources>

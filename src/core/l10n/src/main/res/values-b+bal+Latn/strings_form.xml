@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Ay dursteen telephone number na int. Ishi a raast bikanit, ya ishi e mulk gichin bikanit o gesheen numberan dar kanit.</string>
+    <string name="form_phone_country_choose">Mulk gichin bikanit</string>
+    <string name="form_phone_country_title">Number e mulk</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Noki karmarz kutageen</string>
+    <string name="form_phone_country_all">Sajjeen mulk o damag</string>
+    <string name="form_error_required">Zaluri</string>
+    <string name="form_error_not_a_number">Yak numbere binwisit.</string>
+    <string name="form_error_ambiguous_number">Ay number saap na int. Ashariya e wasta %1$s karmarz bikanit o hazaraani juda kanok ma kanit.</string>
+    <string name="form_error_format">Format durst na int.</string>
+    <string name="form_error_below_min">Kam cha kam %1$s bebit.</string>
+    <string name="form_error_above_max">Gesh cha gesh %1$s bebit.</string>
+    <string name="form_error_phone_characters">Tahna number, +, haaligeen jaga, dash o bracket karmarz bikanit.</string>
+    <string name="form_error_email">name@example.com paimeen email address binwisit.</string>
+    <string name="form_error_no_currency">Hich zarr set na int. Settings a yake gichin bikanit.</string>
+    <string name="form_error_scan">Ay code karmarz kanag na bit. Padha biwanit.</string>
+    <string name="form_error_value">Ay arzisht karmarz kanag na bit. Padha binwisit.</string>
+    <string name="form_error_messenger_no_phone">Ay service mardoman telephone number a gon shohaaz na kant. Username binwisit.</string>
+    <string name="form_error_messenger_username">Ay username ya ID ay service e wasta durst na int.</string>
+    <string name="form_error_messenger_link">Ay link ay service e profile e link na int.</string>
+    <string name="form_error_messenger_workspace">Workspace e naam aayi e address a cha binwisit (name.slack.com).</string>
+    <string name="form_error_messenger_name">Messenger e naam binwisit (gesh cha gesh 50 harf).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Kam cha kam %d harf binwisit.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Gesh cha gesh %d harf karmarz bikanit.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Ashariya e randa gesh cha gesh %d number karmarz bikanit.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Kam cha kam %d gichin bikanit.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Gesh cha gesh %d gichin bikanit.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Set na int</string>
+    <string name="form_boolean_yes">Ho</string>
+    <string name="form_boolean_no">Na</string>
+    <string name="form_action_clear">Saap bikanit</string>
+    <string name="form_time_title">Wahd gichin bikanit</string>
+    <string name="form_currency_title">Zarr</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telephone number</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Angat hich wanag na butag</string>
+    <string name="form_scan_read">Photo a cha biwanit</string>
+    <string name="form_scan_read_again">Padha biwanit</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Photo</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

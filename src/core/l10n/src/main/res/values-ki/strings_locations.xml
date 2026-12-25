@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Gũtirĩ kũndũ</string>
+    <string name="locations_no_match">Gũtirĩ handũ haringaine na kĩrĩa ũracaria.</string>
+    <string name="locations_new_title">Handũ herũ</string>
+    <string name="locations_coordinates_label">Koodineti</string>
+    <string name="locations_coordinates_get">Oya koodineti</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Ũma</string>
+    <string name="locations_accuracy_meters">Ũma (m)</string>
+    <string name="locations_measured">Ihinda rĩa gũthima</string>
+    <string name="locations_coordinates_explanation">App ĩthomaga harĩa thimũ ĩno ĩrĩ nginya thekondi 30 na ĩkaiga maumĩrĩra marĩa ma ma mũno.</string>
+    <string name="locations_precise">Kĩna</string>
+    <string name="locations_approximate">Hakuhĩ</string>
+    <string name="locations_failed">Handũ hatinamenyeka.</string>
+    <string name="locations_off">Location nĩhoretio thimũ-inĩ ĩno.</string>
+    <string name="locations_permission_off">App ndĩngĩhũthĩra location ya thimũ ĩno. No ũmĩtĩkĩrie settings-inĩ.</string>
+    <string name="locations_item_choose">Thuura kũndũ</string>
+</resources>

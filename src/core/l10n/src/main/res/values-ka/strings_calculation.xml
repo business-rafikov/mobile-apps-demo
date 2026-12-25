@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">ნულზე გაყოფა</string>
+    <string name="calculation_error_overflow">რიცხვი ძალიან დიდია</string>
+    <string name="calculation_error_invalid_input">არასწორი მონაცემი</string>
+    <string name="calculation_verify_results">ოფიციალურ გამოყენებამდე გადაამოწმეთ შედეგები.</string>
+</resources>

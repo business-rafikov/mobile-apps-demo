@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">아직 기록이 없습니다</string>
+    <string name="records_empty_body_add">추가한 기록이 여기에 표시됩니다.</string>
+    <string name="records_load_failed">기록을 불러오지 못했습니다.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">정렬: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">전체</string>
+    <string name="records_no_match">검색어나 필터와 일치하는 기록이 없습니다.</string>
+    <string name="records_clear_search_and_filters">검색 및 필터 지우기</string>
+    <string name="records_delete_title">이 기록을 삭제하시겠습니까?</string>
+    <string name="records_delete_body">사진, 오디오 클립, 연결 및 저장되지 않은 변경사항도 함께 삭제됩니다. 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="records_delete_photos">사진: %1$d</string>
+    <string name="records_delete_clips">오디오 클립: %1$d</string>
+    <string name="records_delete_many_title">선택한 기록을 삭제하시겠습니까?</string>
+    <string name="records_delete_many_body">해당 기록의 사진, 오디오 클립, 연결 및 저장되지 않은 변경사항도 함께 삭제됩니다. 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="records_selected_count">선택됨: %1$d</string>
+    <string name="records_select_all">모두 선택</string>
+    <string name="records_delete_failed">삭제하지 못했습니다. 다시 시도하세요.</string>
+    <string name="records_missing">이 기록은 더 이상 존재하지 않습니다.</string>
+    <string name="records_item_none">기록 없음</string>
+    <string name="records_item_choose">기록 선택</string>
+    <string name="records_filter_more">추가 필터</string>
+    <string name="records_filter_form_body">사용하는 각 그룹에서 선택 항목 중 하나 이상과 일치하는 기록을 표시합니다. 카테고리에는 하위 카테고리도 포함됩니다.</string>
+    <string name="records_filter_task_types">작업 유형</string>
+    <string name="records_filter_apply">기록 표시</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ангилал алга байна</string>
+    <string name="categories_empty_body">Таны нэмсэн ангиллууд энд харагдана. Ангилал бүр дэд ангилалтай байж болно.</string>
+    <string name="categories_no_match">Таны хайлттай таарах ангилал алга.</string>
+    <string name="categories_new_title">Шинэ ангилал</string>
+    <string name="categories_name_label">Нэр</string>
+    <string name="categories_parent_label">Эх ангилал</string>
+    <string name="categories_parent_none">Байхгүй (дээд түвшин)</string>
+    <string name="categories_parent_locked">Энэ ангилал дэд ангилалтай тул дээд түвшиндээ үлдэнэ.</string>
+    <string name="categories_unsaved_body">Энэ ангилалд хийсэн өөрчлөлт тань хадгалагдаагүй байна. Одоо гарвал алга болно.</string>
+    <string name="categories_save_failed">Ангиллыг хадгалж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="categories_missing">Энэ ангилал байхгүй болсон.</string>
+    <string name="categories_delete_title">Энэ ангиллыг устгах уу?</string>
+    <string name="categories_delete_body">Түүний дэд ангиллууд мөн устна. Бичлэгүүд хэвээр үлдэнэ; зөвхөн эдгээр ангиллаа алдана. Үүнийг буцаах боломжгүй.</string>
+    <string name="categories_delete_subcategories">Дэд ангилал: %1$d</string>
+    <string name="categories_delete_items">Холбоотой бичлэг: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Ангилал алга</string>
+    <string name="categories_item_choose">Ангилал сонгох</string>
+</resources>

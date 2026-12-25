@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Sihloko</string>
+    <string name="domain_fields_description_label">Inchazelo</string>
+    <string name="domain_fields_rate_label">Liphesenti</string>
+    <string name="domain_fields_enabled_label">Kuvuliwe</string>
+    <string name="domain_fields_phone_label">Lucingo</string>
+    <string name="domain_fields_photos_label">Titfombe</string>
+    <string name="domain_fields_voice_notes_label">Emanothi ekukhuluma</string>
+    <string name="domain_fields_reference_qr_label">I-QR yerefaransi</string>
+    <string name="domain_fields_barcode_label">Ibhakhodi</string>
+</resources>

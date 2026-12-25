@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imeel</string>
+    <string name="sharing_target_more">Yeneen…</string>
+    <string name="sharing_target_save">Denc ci masin bi</string>
+    <string name="sharing_subject">%1$s – génnem xibaar, %2$s</string>
+    <string name="sharing_body">Fisiye bi ci topp: %2$s, bind yi: %1$d</string>
+    <string name="sharing_large_file">Fisiye bii dafa rëy (%1$s). Liggéeykati imeel yu bare duñu nangu lu ëpp 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasioŋ bii ubbiwul. Tànnal beneen.</string>
+    <string name="sharing_file_expired">Fisiye bi amatul. Sosaat ko.</string>
+    <string name="sharing_saved">Denc nañu fisiye bi</string>
+    <string name="sharing_save_failed">Manuñu woon denc fisiye bi. Jéemaat.</string>
+    <string name="sharing_history_title">Fisiye yi ñu génne ak yi ñu séddale</string>
+    <string name="sharing_history_empty">Amagul benn fisiye</string>
+    <string name="sharing_history_note">Lim bii du wone ndax fisiye bi agsi na.</string>
+    <string name="sharing_history_other_app">Beneen aplikasioŋ</string>
+    <string name="sharing_history_encrypted">Kiiraay nañu ko</string>
+</resources>

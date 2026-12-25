@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">Say QR Code et sakey a rehistradon trademark na DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Saray Termino na Panangusar</string>
+    <string name="about_legal_privacy">Polisiya ed Privacy</string>
+    <string name="about_legal_addendum">Arum a saray termino</string>
+    <string name="about_title">Nipaakar ed app</string>
+    <string name="about_contacts">Saray kontak na developer</string>
+    <string name="about_contacts_subject">Tepet nipaakar ed %1$s</string>
+    <string name="about_contacts_hint">Naibabaki iray mensahe diad panamegley na app ya pilien mo, tan say privacy policy to so onaplika. Ag mangibabaki na personal a data na arum a totoo.</string>
+    <string name="about_open_failed">Anggapoy app ya makalukas ed saya.</string>
+    <string name="about_copy">Kopyaen</string>
+    <string name="about_version">Bersyon na app</string>
+    <string name="about_copyright">© %1$s %2$s. Reserbado so amin a karapatan.</string>
+    <string name="about_licences">Saray lisensya na open-source</string>
+    <string name="about_diagnostics_send">Ibaki so diagnostics</string>
+    <string name="about_diagnostics_clear">Pukasen so diagnostics log</string>
+    <string name="about_diagnostics_preview">Saya mismo so naibaki.</string>
+    <string name="about_diagnostics_empty">Anggapoy karga na log.</string>
+</resources>

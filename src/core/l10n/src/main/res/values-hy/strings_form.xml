@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Հեռախոսահամարն անվավեր է։ Ուղղեք այն կամ ընտրեք դրա երկիրը և հեռացրեք ավելորդ թվանշանները։</string>
+    <string name="form_phone_country_choose">Ընտրել երկիրը</string>
+    <string name="form_phone_country_title">Համարի երկիրը</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Վերջերս օգտագործված</string>
+    <string name="form_phone_country_all">Բոլոր երկրներն ու տարածաշրջանները</string>
+    <string name="form_error_required">Պարտադիր է</string>
+    <string name="form_error_not_a_number">Մուտքագրեք թիվ։</string>
+    <string name="form_error_ambiguous_number">Այս թիվն անհասկանալի է։ Տասնորդականների համար օգտագործեք %1$s, իսկ հազարների բաժանիչներ մի գրեք։</string>
+    <string name="form_error_format">Ձևաչափն անվավեր է։</string>
+    <string name="form_error_below_min">Պետք է լինի առնվազն %1$s։</string>
+    <string name="form_error_above_max">Պետք է լինի առավելագույնը %1$s։</string>
+    <string name="form_error_phone_characters">Օգտագործեք միայն թվանշաններ, +, բացատներ, գծիկներ և փակագծեր։</string>
+    <string name="form_error_email">Մուտքագրեք էլ. հասցե, օրինակ՝ name@example.com։</string>
+    <string name="form_error_no_currency">Արժույթ սահմանված չէ։ Ընտրեք այն «Կարգավորում» բաժնում։</string>
+    <string name="form_error_scan">Այս կոդը հնարավոր չէ օգտագործել։ Կրկին կարդացեք այն։</string>
+    <string name="form_error_value">Այս արժեքը հնարավոր չէ օգտագործել։ Կրկին մուտքագրեք այն։</string>
+    <string name="form_error_messenger_no_phone">Այս ծառայությունը մարդկանց չի գտնում հեռախոսահամարով։ Մուտքագրեք օգտանունը։</string>
+    <string name="form_error_messenger_username">Այս օգտանունը կամ ID-ն անվավեր է այս ծառայության համար։</string>
+    <string name="form_error_messenger_link">Այս հղումն այս ծառայության պրոֆիլի հղում չէ։</string>
+    <string name="form_error_messenger_workspace">Մուտքագրեք աշխատատարածքի անունը դրա հասցեից (name.slack.com)։</string>
+    <string name="form_error_messenger_name">Մուտքագրեք մեսենջերի անունը (մինչև 50 նիշ)։</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Մուտքագրեք առնվազն %d նիշ։</item>
+        <item quantity="other">Մուտքագրեք առնվազն %d նիշ։</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Օգտագործեք առավելագույնը %d նիշ։</item>
+        <item quantity="other">Օգտագործեք առավելագույնը %d նիշ։</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Օգտագործեք առավելագույնը %d տասնորդական նիշ։</item>
+        <item quantity="other">Օգտագործեք առավելագույնը %d տասնորդական նիշ։</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Ընտրեք առնվազն %d տարբերակ։</item>
+        <item quantity="other">Ընտրեք առնվազն %d տարբերակ։</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Ընտրեք առավելագույնը %d տարբերակ։</item>
+        <item quantity="other">Ընտրեք առավելագույնը %d տարբերակ։</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Նշված չէ</string>
+    <string name="form_boolean_yes">Այո</string>
+    <string name="form_boolean_no">Ոչ</string>
+    <string name="form_action_clear">Մաքրել</string>
+    <string name="form_time_title">Ընտրեք ժամը</string>
+    <string name="form_currency_title">Արժույթ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Հեռախոսահամար</string>
+    <string name="form_messenger_kind_username">Օգտանուն</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Մեսենջեր</string>
+    <string name="form_messenger_workspace_label">Աշխատատարածք</string>
+    <string name="form_messenger_member_id_label">Անդամի ID</string>
+    <string name="form_scan_none">Դեռ ոչինչ կարդացված չէ</string>
+    <string name="form_scan_read">Կարդալ նկարից</string>
+    <string name="form_scan_read_again">Կրկին կարդալ</string>
+    <string name="form_scan_format">Ձևաչափ՝ %1$s</string>
+    <string name="form_photos_label">Լուսանկարներ</string>
+    <string name="form_clips_label">Ձայնագրություններ</string>
+</resources>

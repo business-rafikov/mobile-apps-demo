@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">سنڌي</string>
+    <string name="languages_group_africa_european">آفريڪا – يورپي ٻوليون</string>
+    <string name="languages_group_europe">يورپ</string>
+    <string name="languages_group_africa_indigenous">آفريڪا – مقامي ٻوليون</string>
+    <string name="languages_group_central_asia">وچ ايشيا</string>
+    <string name="languages_group_east_asia">اوڀر ايشيا</string>
+    <string name="languages_group_south_asia">ڀارت، پاڪستان ۽ پاڙيسري ملڪ</string>
+    <string name="languages_group_latin_america">لاطيني آمريڪا</string>
+    <string name="languages_group_middle_east">وچ اوڀر</string>
+    <string name="languages_group_southeast_asia">ڏکڻ اوڀر ايشيا</string>
+    <string name="languages_country_section">%1$s جون ٻوليون</string>
+    <string name="languages_country_section_unknown">تجويز ڪيل ٻوليون</string>
+</resources>

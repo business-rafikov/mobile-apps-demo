@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Nungu kulu sinda jina</string>
+    <string name="locations_no_match">Nungu kulu mana saba nda ni ceeciyaŋo.</string>
+    <string name="locations_new_title">Nungu taaga</string>
+    <string name="locations_coordinates_label">Koordoneyaŋ</string>
+    <string name="locations_coordinates_get">Koordoneyaŋ sambu</string>
+    <string name="locations_latitude">Latitidu</string>
+    <string name="locations_longitude">Lonzitidu</string>
+    <string name="locations_accuracy">Tabbatiyaŋ</string>
+    <string name="locations_accuracy_meters">Tabbatiyaŋ (m)</string>
+    <string name="locations_measured">Neeshiyaŋ alwaato</string>
+    <string name="locations_coordinates_explanation">Porogaramo ga jinayo wo nango caw hala segonde 30 nd\'a ga hari kaŋ bisa tabbatiyaŋ jisi.</string>
+    <string name="locations_precise">Tabbatante</string>
+    <string name="locations_approximate">Takaante</string>
+    <string name="locations_failed">Mana hin ka nango bay.</string>
+    <string name="locations_off">Nango bayyaŋ ga wi jinayo wo bon.</string>
+    <string name="locations_permission_off">Porogaramo si hin ka goy nda jinayo wo nango. Ni ga hin k\'a yadda hanseyaney ra.</string>
+    <string name="locations_item_choose">Nungey suuban</string>
+</resources>

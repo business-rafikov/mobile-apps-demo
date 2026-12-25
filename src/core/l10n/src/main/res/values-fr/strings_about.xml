@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code est une marque déposée de DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Conditions d\'utilisation</string>
+    <string name="about_legal_privacy">Politique de confidentialité</string>
+    <string name="about_legal_addendum">Conditions supplémentaires</string>
+    <string name="about_title">À propos</string>
+    <string name="about_contacts">Contacter le développeur</string>
+    <string name="about_contacts_subject">Question sur %1$s</string>
+    <string name="about_contacts_hint">Les messages sont envoyés avec l\'application de votre choix, dont la politique de confidentialité s\'applique. N\'envoyez pas de données personnelles d\'autres personnes.</string>
+    <string name="about_open_failed">Aucune application ne peut ouvrir ceci.</string>
+    <string name="about_copy">Copier</string>
+    <string name="about_version">Version de l\'application</string>
+    <string name="about_copyright">© %1$s %2$s. Tous droits réservés.</string>
+    <string name="about_licences">Licences open source</string>
+    <string name="about_diagnostics_send">Envoyer le diagnostic</string>
+    <string name="about_diagnostics_clear">Effacer le journal de diagnostic</string>
+    <string name="about_diagnostics_preview">Voici exactement ce qui sera envoyé.</string>
+    <string name="about_diagnostics_empty">Le journal est vide.</string>
+</resources>

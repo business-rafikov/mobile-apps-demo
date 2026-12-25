@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Enza sauvegarde</string>
+    <string name="data_backup_content">Mu sauvegarde mudi mikanda yebe yonso, ma-foto ne mêyi, kadi kamuena ma-paramètre to.</string>
+    <string name="data_operation_running">Mudimu mukuabu utshidi wenda. Indila too ne pawujika.</string>
+    <string name="data_restore">Pingaja sauvegarde</string>
+    <string name="data_restore_choose">Sungula fishie wa sauvegarde</string>
+    <string name="data_restore_wrong_password">Mot de passe mmubi</string>
+    <string name="data_restore_not_backup">Fishie eu mmunyanguke anyi ki mmua sauvegarde wa app eu to.</string>
+    <string name="data_restore_newer">Bakenza sauvegarde eu ne version mupiamupia wa app. Diambedi lengeja app.</string>
+    <string name="data_restore_merge">Sakidila ku malu adiku</string>
+    <string name="data_restore_merge_text">Bikala mukanda mu yonso ibidi, badi balama version udibu bashintulule ndekelu.</string>
+    <string name="data_restore_replace">Pingana malu adiku</string>
+    <string name="data_restore_replace_text">Badi babanga kujimija malu onso adi mu app mpindieu.</string>
+    <string name="data_restore_done">Sauvegarde mmupingane.</string>
+    <string name="data_restore_links">Bantu badi kabayi kabidi basuikila ku muntu wa mu telefone: %1$d</string>
+    <string name="data_retention_keep">Lama mikanda bua</string>
+    <string name="data_retention_forever">Tshiendelele</string>
+    <string name="data_retention_custom">Bungi bua matuku budi musue</string>
+    <string name="data_retention_interval">Jimija mikanda mipite tshikondo</string>
+    <string name="data_interval_daily">Dituku dionso</string>
+    <string name="data_interval_weekly">Lumingu luonso</string>
+    <string name="data_interval_biweekly">Mbingu 2 yonso</string>
+    <string name="data_interval_monthly">Ngondo yonso (matuku 30)</string>
+    <string name="data_retention_tasks">Jimija midimu mipite tshikondo</string>
+    <string name="data_retention_count">Mikanda ya kujimija mpindieu: %1$s</string>
+    <string name="data_retention_count_tasks">Midimu ya kujimija mpindieu: %1$s</string>
+    <string name="data_retention_notice">Mu matunga a bungi, mikenji ya bitadi ne ya makumi idi ilomba bua kulama mikanda ya mushinga bua bidimu bia bungi. Wewe ke udi ne bujitu bua kuyitumikila.</string>
+    <string name="data_reminder">Tshivuluiji tsha sauvegarde</string>
+    <string name="data_reminder_off">Mujima</string>
+    <string name="data_reminder_text">Kudi matuku a bungi kakuyi sauvegarde muenza. Tshiamu etshi tshiajimina peshi tshianyanguka, malu ebe pawu neajimine.</string>
+    <string name="data_delete_all">Jimija malu onso</string>
+    <string name="data_delete_all_text">Malu onso ne ma-paramètre a app eu nebiajimijibue mu tshiamu etshi. Ma-fichier audi mulame peshi mutume neashale.</string>
+    <string name="data_storage_alert">Muaba wa kulamina udi pa kuwula: %1$s mushale. Mu mushindu eu, udi mua kujika mu matuku makese. Umbusha bimue, anyi enza sauvegarde ne ujimije mikanda ya kale anyi kepesha “%2$s”.</string>
+    <string name="data_storage_settings">Ma-paramètre a muaba</string>
+    <string name="data_settings_open">Ma-paramètre a malu</string>
+    <string name="data_storage_close">Kanga</string>
+    <string name="data_damaged">Malu a app eu mmanyanguke. Kakuena tshintu tshidibu bajimije to.</string>
+</resources>

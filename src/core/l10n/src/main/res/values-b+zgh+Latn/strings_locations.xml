@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ulac idɣarn yakan</string>
+    <string name="locations_no_match">Ulac adɣar imsasan d usstti nnek.</string>
+    <string name="locations_new_title">Adɣar amaynu</string>
+    <string name="locations_coordinates_label">Timsidag</string>
+    <string name="locations_coordinates_get">Amẓ timsidag</string>
+    <string name="locations_latitude">Tarutt</string>
+    <string name="locations_longitude">Tiɣzi</string>
+    <string name="locations_accuracy">Tasddi</string>
+    <string name="locations_accuracy_meters">Tasddi (m)</string>
+    <string name="locations_measured">Akud n usɣal</string>
+    <string name="locations_coordinates_explanation">Ar tqqra tsnsi adɣar n umass ad ar 30 n tsint, tḥḍu tayafut isddin.</string>
+    <string name="locations_precise">S tsddi</string>
+    <string name="locations_approximate">S umata</string>
+    <string name="locations_failed">Ur ittussn udɣar.</string>
+    <string name="locations_off">Iqqn udɣar g umass ad.</string>
+    <string name="locations_permission_off">Ur tzmr tsnsi ad tssmrs adɣar n umass ad. Tzmrd ad tssurgd g tsɣal.</string>
+    <string name="locations_item_choose">Sti idɣarn</string>
+</resources>

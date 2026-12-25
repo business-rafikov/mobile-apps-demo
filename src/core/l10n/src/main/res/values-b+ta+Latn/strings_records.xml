@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Innum padhivugal illai</string>
+    <string name="records_empty_body_add">Neengal serkkum padhivugal inge thondrum.</string>
+    <string name="records_load_failed">Padhivugalai etra mudiyavillai.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Varisai: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Edhuvum</string>
+    <string name="records_no_match">Ungal thedal alladhu vadippaangalukkup porundhum padhivu illai.</string>
+    <string name="records_clear_search_and_filters">Thedalaiyum vadippaangalaiyum azhi</string>
+    <string name="records_delete_title">Indhap padhivai neekkavaa?</string>
+    <string name="records_delete_body">Idhan padangal, audio clipkal, inaippugal matrum semikkappadaadha maatrangalum neekkappadum. Idhais seyaldhavirkka mudiyaadhu.</string>
+    <string name="records_delete_photos">Padangal: %1$d</string>
+    <string name="records_delete_clips">Audio clipkal: %1$d</string>
+    <string name="records_delete_many_title">Therndhedutha padhivugalai neekkavaa?</string>
+    <string name="records_delete_many_body">Avatrin padangal, audio clipkal, inaippugal matrum semikkappadaadha maatrangalum neekkappadum. Idhais seyaldhavirkka mudiyaadhu.</string>
+    <string name="records_selected_count">Therndhedukkappattavai: %1$d</string>
+    <string name="records_select_all">Anaiththaiyum thervusei</string>
+    <string name="records_delete_failed">Neekka mudiyavillai. Meendum muyalungal.</string>
+    <string name="records_missing">Indhap padhivu ini illai.</string>
+    <string name="records_item_none">Padhivugal illai</string>
+    <string name="records_item_choose">Padhivugalai thervusei</string>
+    <string name="records_filter_more">Melum vadigattigal</string>
+    <string name="records_filter_form_body">Neengal payanpaduthum ovvoru kuzhuvilum kuraindhadhu oru thervudan porundhum padhivugalaik kaattum. Vagai adhan thunai vagaigalaiyum ulladakkum.</string>
+    <string name="records_filter_task_types">Pani vagaigal</string>
+    <string name="records_filter_apply">Padhivugalaik kaattu</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Poko gen anrejistreman</string>
+    <string name="records_empty_body_add">Anrejistreman ou ajoute yo parèt isit la.</string>
+    <string name="records_load_failed">Nou pa t ka chaje anrejistreman yo.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Lòd: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nenpòt</string>
+    <string name="records_no_match">Pa gen anrejistreman ki koresponn ak rechèch oswa filtè ou yo.</string>
+    <string name="records_clear_search_and_filters">Efase rechèch ak filtè</string>
+    <string name="records_delete_title">Efase anrejistreman sa a?</string>
+    <string name="records_delete_body">Foto li yo, klip odyo li yo, lyen li yo ak chanjman ki pa sove yo ap efase tou. Ou pa ka defèt sa.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip odyo: %1$d</string>
+    <string name="records_delete_many_title">Efase anrejistreman ou chwazi yo?</string>
+    <string name="records_delete_many_body">Foto yo, klip odyo yo, lyen yo ak chanjman ki pa sove yo ap efase tou. Ou pa ka defèt sa.</string>
+    <string name="records_selected_count">Chwazi: %1$d</string>
+    <string name="records_select_all">Chwazi tout</string>
+    <string name="records_delete_failed">Efasman an echwe. Eseye ankò.</string>
+    <string name="records_missing">Anrejistreman sa a pa egziste ankò.</string>
+    <string name="records_item_none">Okenn anrejistreman</string>
+    <string name="records_item_choose">Chwazi anrejistreman</string>
+    <string name="records_filter_more">Plis filt</string>
+    <string name="records_filter_form_body">Montre anrejistreman ki koresponn ak omwen yon chwa nan chak gwoup ou itilize. Yon kategori gen ladan l sou-kategori li yo.</string>
+    <string name="records_filter_task_types">Kalite travay</string>
+    <string name="records_filter_apply">Montre anrejistreman yo</string>
+</resources>

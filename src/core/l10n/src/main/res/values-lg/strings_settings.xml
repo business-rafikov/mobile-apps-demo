@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Ebya bulijjo</string>
+    <string name="settings_section_data">Ebikwata ku bintu</string>
+    <string name="settings_language">Olulimi lwa app</string>
+    <string name="settings_system_default">Nga sisitiimu bw\'eri</string>
+    <string name="settings_region">Entegeka y\'ekitundu</string>
+    <string name="settings_theme">Endabika</string>
+    <string name="settings_theme_light">Ekitangaala</string>
+    <string name="settings_theme_dark">Ekizikiza</string>
+    <string name="settings_currency_change">Omuwendo gwa ssente ezaayingizibwa tegukyuka, ziragibwa bulagibwa mu ssente empya.</string>
+    <string name="settings_icon_style">Endabika y\'obubonero</string>
+    <string name="settings_icon_multicolored">Langi nnyingi</string>
+    <string name="settings_icon_black_white">Kiddugavu n\'enjeru</string>
+    <string name="settings_export_format">Entegeka eya bulijjo</string>
+    <string name="settings_export_delimiter">Akaawula CSV</string>
+    <string name="settings_delimiter_region">Okusinziira ku kitundu</string>
+    <string name="settings_delimiter_comma">Akasirikirizi (,)</string>
+    <string name="settings_delimiter_semicolon">Akasirikirizi n\'akatonnyeze (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Olulimi lw\'okufulumya</string>
+    <string name="settings_same_as_app">Nga app bw\'eri</string>
+    <string name="settings_export_region">Entegeka y\'ekitundu ey\'okufulumya</string>
+    <string name="settings_export_machine">Eza kompyuta (ISO)</string>
+    <string name="settings_export_value_keys">Gattako koodi z\'emiwendo</string>
+    <string name="settings_export_recipient">Afuna email bulijjo</string>
+    <string name="settings_export_subject">Omutwe gwa email</string>
+    <string name="settings_export_notice">Laga okulabula kw\'ebyama nga tonnafulumya</string>
+    <string name="settings_search_accents">Okunoonya tekufaayo ku bubonero bw\'amaloboozi</string>
+</resources>

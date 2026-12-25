@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Mambaca QR</string>
+    <string name="capture_qr_tips_body">QR dibaca di parangkat ini matan gambar pian. Supaya hasilnya bagus:\n• Foto asa QR haja. Amun gambar manampaiakan babarapa QR nang balainan, kada ada nang dibaca.\n• Masukakan sabarataan QR ka dalam gambar, tamasuk pinggir tarang di sakulilingnya.\n• Pastiakan QR tajam, cukup tarang, kada talalu halus wan difoto matan hadapan.\n• Hindari pantulan cahaya, lipatan wan pamukaan nang bungkuk.\nAda QR nang kada kawa dibaca: nang rusak atau banyak hiasannya (logo ganal, kontras randah), jinis halus kaya Micro QR wan QR pasagi panjang, QR nang dibagi ka babarapa code nang basambung, wan jinis barcode lainnya.</string>
+    <string name="capture_barcode_tips_title">Mambaca barcode</string>
+    <string name="capture_barcode_tips_body">Barcode dibaca di parangkat ini matan gambar pian. Supaya hasilnya bagus:\n• Foto asa barcode haja. Amun gambar manampaiakan babarapa barcode nang balainan, kada ada nang dibaca.\n• Masukakan sabarataan barcode ka dalam gambar, tamasuk pinggir tarang di kadua hujungnya.\n• Pacul kamera lurus wan cukup parak supaya garis-garisnya mamanuhi sabagian ganal libar gambar, wan pastiakan garis-garis itu tajam.\n• Hindari pantulan cahaya wan pamukaan nang bungkuk.\nAda barcode nang kada kawa dibaca: nang rusak, tapotong atau halus banar, barcode batumpuk, wan code 2D kaya QR.</string>
+    <string name="capture_action_save">Simpan</string>
+    <string name="capture_saved">Catatan sudah disimpan</string>
+    <string name="capture_save_failed">Catatan kada kawa disimpan. Cuba pulang.</string>
+    <string name="capture_unsaved_title">Buang isian?</string>
+    <string name="capture_unsaved_body">Catatan ini balum disimpan. Amun pian kaluar wayahini, isian pian hilang.</string>
+    <string name="capture_unsaved_discard">Buang</string>
+    <string name="capture_unsaved_keep">Tarusakan maedit</string>
+    <string name="capture_draft_resume_text">Pian baisi catatan nang balum disimpan matan %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Pian baisi parubahan nang balum disimpan matan %1$s.</string>
+    <string name="capture_draft_resume">Tarusakan</string>
+    <string name="capture_draft_discard">Buang haja</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d matan %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Tambahi paling sadikit %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Ambil foto</string>
+    <string name="capture_photo_choose">Pilih foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Labih dahulu</string>
+    <string name="capture_attachment_later">Labih kaina</string>
+    <string name="capture_attachment_remove">Hapus</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d matan %2$d klip audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Tambahi paling sadikit %d klip audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Sampai %1$s par klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Putar</string>
+    <string name="capture_audio_stop_playback">Baampih</string>
+    <string name="capture_audio_record">Rekam</string>
+    <string name="capture_audio_choose">Pilih file audio</string>
+    <string name="capture_audio_recording">Marekam %1$s</string>
+    <string name="capture_audio_stop_recording">Baampih</string>
+    <string name="capture_media_processing">Lagi diproses…</string>
+    <string name="capture_microphone_title">Mikrofon</string>
+    <string name="capture_microphone_explanation">Gasan marekam klip audio, aplikasi ini parlu akses ka mikrofon. Aplikasi ini marekam wayah pian marekam klip haja, wan manyimpan klip di parangkat ini.</string>
+    <string name="capture_microphone_continue">Tarusakan</string>
+    <string name="capture_microphone_off">Akses mikrofon dimatiakan gasan aplikasi ini, jadi kada kawa marekam. Pian kawa mahidupakannya di pangaturan aplikasi, atau manambahi file audio haja.</string>
+    <string name="capture_microphone_settings">Bukak pangaturan</string>
+    <string name="capture_scan_take_picture">Ambil gambar</string>
+    <string name="capture_scan_choose_picture">Pilih gambar</string>
+    <string name="capture_scan_not_found">Kada ada code nang tadapat di gambar. Liat tips wan cuba pulang.</string>
+    <string name="capture_scan_several">Gambar manampaiakan babarapa code. Foto asa code haja.</string>
+    <string name="capture_scan_unreadable">Gambar ini kada kawa dibaca.</string>
+    <string name="capture_photo_limit">Catatan ini sudah baisi foto paling banyak nang dibulihakan.</string>
+    <string name="capture_photo_unreadable">Foto ini kada kawa dipakai.</string>
+    <string name="capture_audio_limit">Catatan ini sudah baisi klip audio paling banyak nang dibulihakan.</string>
+    <string name="capture_audio_too_long">Klip audio ini talalu panjang.</string>
+    <string name="capture_audio_unreadable">File audio ini kada kawa dipakai.</string>
+    <string name="capture_audio_recording_failed">Parekaman kada kawa dimulai. Cuba pulang.</string>
+    <string name="capture_audio_playback_failed">Klip audio ini kada kawa diputar.</string>
+</resources>

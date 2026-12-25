@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Кыргызча</string>
+    <string name="languages_group_africa_european">Африка – европа тилдери</string>
+    <string name="languages_group_europe">Европа</string>
+    <string name="languages_group_africa_indigenous">Африка – жергиликтүү тилдер</string>
+    <string name="languages_group_central_asia">Борбордук Азия</string>
+    <string name="languages_group_east_asia">Чыгыш Азия</string>
+    <string name="languages_group_south_asia">Индия, Пакистан жана коңшу өлкөлөр</string>
+    <string name="languages_group_latin_america">Латын Америкасы</string>
+    <string name="languages_group_middle_east">Жакынкы Чыгыш</string>
+    <string name="languages_group_southeast_asia">Түштүк-Чыгыш Азия</string>
+    <string name="languages_country_section">%1$s тилдери</string>
+    <string name="languages_country_section_unknown">Сунушталган тилдер</string>
+</resources>

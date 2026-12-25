@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Nta bikorwa birahari</string>
+    <string name="tasks_empty_body">Ibikorwa wongeyeko bizoboneka ng\'aha.</string>
+    <string name="tasks_no_match">Nta gikorwa gihuye n\'akayunguruzo kawe.</string>
+    <string name="tasks_new_title">Igikorwa gishasha</string>
+    <string name="tasks_show_done">Erekana ibikorwa vyarangiye</string>
+    <string name="tasks_description_label">Insiguro</string>
+    <string name="tasks_details_label">Ido n\'ido</string>
+    <string name="tasks_severity_label">Uburemere</string>
+    <string name="tasks_severity_standard">Gisanzwe</string>
+    <string name="tasks_severity_important">Gihambaye</string>
+    <string name="tasks_severity_critical">Gihambaye cane</string>
+    <string name="tasks_type_task">Igikorwa</string>
+    <string name="tasks_type_issue">Ingorane</string>
+    <string name="tasks_deadline_label">Igihe ntarengwa</string>
+    <string name="tasks_cost_label">Igiciro</string>
+    <string name="tasks_done_label">Carangiye</string>
+    <string name="tasks_assignee_label">Uwubikora</string>
+    <string name="tasks_assignee_choose">Hitamwo uwubikora</string>
+    <string name="tasks_item_choose">Hitamwo ibikorwa</string>
+</resources>

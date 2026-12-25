@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Nuwo</string>
+    <string name="home_section_tasks">Dɔwo</string>
+    <string name="home_section_contacts">Kadodowo</string>
+    <string name="home_section_groups">Hamewo</string>
+    <string name="home_section_categories">Hatsotsowo</string>
+    <string name="home_section_locations">Teƒewo</string>
+    <string name="home_section_settings">Ɖoɖowo</string>
+    <string name="home_action_new_item">Nu yeye</string>
+</resources>

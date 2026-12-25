@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code යනු DENSO WAVE INCORPORATED හි ලියාපදිංචි වෙළඳ ලකුණකි.</string>
+    <string name="about_legal_terms">භාවිත නියමයන්</string>
+    <string name="about_legal_privacy">රහස්‍යතා ප්‍රතිපත්තිය</string>
+    <string name="about_legal_addendum">අමතර නියමයන්</string>
+    <string name="about_title">යෙදුම ගැන</string>
+    <string name="about_contacts">සංවර්ධක සම්බන්ධතා</string>
+    <string name="about_contacts_subject">%1$s ගැන ප්‍රශ්නයක්</string>
+    <string name="about_contacts_hint">ඔබ තෝරන යෙදුම හරහා පණිවිඩ යවනු ලබන අතර එහි පෞද්ගලිකත්ව ප්‍රතිපත්තිය අදාළ වේ. වෙනත් අයගේ පුද්ගලික දත්ත යවන්න එපා.</string>
+    <string name="about_open_failed">මෙය විවෘත කළ හැකි යෙදුමක් නැත.</string>
+    <string name="about_copy">පිටපත් කරන්න</string>
+    <string name="about_version">යෙදුමේ අනුවාදය</string>
+    <string name="about_copyright">© %1$s %2$s. සියලු හිමිකම් ඇවිරිණි.</string>
+    <string name="about_licences">විවෘත මූලාශ්‍ර බලපත්‍ර</string>
+    <string name="about_diagnostics_send">රෝග විනිශ්චය යවන්න</string>
+    <string name="about_diagnostics_clear">රෝග විනිශ්චය ලොගය මකන්න</string>
+    <string name="about_diagnostics_preview">යවන්නේ හරියටම මෙයයි.</string>
+    <string name="about_diagnostics_empty">ලොගය හිස්ය.</string>
+</resources>

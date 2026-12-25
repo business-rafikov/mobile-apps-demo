@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">بیک اپ بݨاؤ</string>
+    <string name="data_backup_content">بیک اپ وچ تہاݙے سارے ریکارڈ، فوٹو تے آڈیو کلپ ہوندن، پر سیٹنگ کائناں۔</string>
+    <string name="data_operation_running">ٻیا کم اڄݨ چلدا پیا ہے۔ اوندے پورا تھیوݨ تئیں انتظار کرو۔</string>
+    <string name="data_restore">بیک اپ کنوں واپس گھنو</string>
+    <string name="data_restore_choose">بیک اپ فائل چݨو</string>
+    <string name="data_restore_wrong_password">پاسورڈ غلط ہے</string>
+    <string name="data_restore_not_backup">ایہ فائل خراب ہے یا ایں ایپ دا بیک اپ کائنی۔</string>
+    <string name="data_restore_newer">ایہ بیک اپ ایپ دے نویں ورژن نال بݨیا ہے۔ پہلے ایپ اپ ڈیٹ کرو۔</string>
+    <string name="data_restore_merge">موجودہ ڈیٹے وچ شامل کرو</string>
+    <string name="data_restore_merge_text">جے ریکارڈ ݙوہاں وچ ہووے تاں چھیکڑی بدلیا ہویا ورژن رکھیا ویندے۔</string>
+    <string name="data_restore_replace">موجودہ ڈیٹا بدلو</string>
+    <string name="data_restore_replace_text">ایپ وچ ہݨ موجود سارا ڈیٹا پہلے مٹایا ویندے۔</string>
+    <string name="data_restore_done">بیک اپ واپس آ ڳیا۔</string>
+    <string name="data_restore_links">فون دے رابطے نال ہݨ نہ جڑے رابطے: %1$d</string>
+    <string name="data_retention_keep">ریکارڈ رکھݨ دا وقت</string>
+    <string name="data_retention_forever">ہمیشہ</string>
+    <string name="data_retention_custom">اپݨے ݙینہاں دا انگ</string>
+    <string name="data_retention_interval">مدت پُڳے ریکارڈ مٹاؤ</string>
+    <string name="data_interval_daily">روزانہ</string>
+    <string name="data_interval_weekly">ہر ہفتے</string>
+    <string name="data_interval_biweekly">ہر 2 ہفتے</string>
+    <string name="data_interval_monthly">ہر مہینے (30 ݙینہ)</string>
+    <string name="data_retention_tasks">مدت پُڳے کم مٹاؤ</string>
+    <string name="data_retention_count">ہݨ مٹݨ آلے ریکارڈ: %1$s</string>
+    <string name="data_retention_count_tasks">ہݨ مٹݨ آلے کم: %1$s</string>
+    <string name="data_retention_notice">ٻہوں سارے ملکاں وچ ٹیکس تے حساب کتاب دے قنون کاروباری ریکارڈ کئی سال رکھݨ دا آہدن۔ انہاں تے عمل کرݨ تہاݙی ذمہ واری ہے۔</string>
+    <string name="data_reminder">بیک اپ دی یاد ݙیہانی</string>
+    <string name="data_reminder_off">بند</string>
+    <string name="data_reminder_text">کجھ عرصے توں بیک اپ نہیں بݨیا۔ جے ایہ ڈیوائس گم یا خراب تھی ونڄے تاں تہاݙا ڈیٹا وی گم تھی ویسی۔</string>
+    <string name="data_delete_all">سارا ڈیٹا مٹاؤ</string>
+    <string name="data_delete_all_text">ایں ایپ دا سارا ڈیٹا تے سیٹنگ ایں ڈیوائس توں مٹا ݙتی ویسی۔ تہاݙیاں محفوظ کیتیاں یا بھیڄیاں فائلاں راہسن۔</string>
+    <string name="data_storage_alert">سٹوریج تقریباً بھر ڳئی ہے: %1$s خالی۔ ایں رفتار نال جلدی مُک سڳدی ہے۔ جاہ خالی کرو، یا بیک اپ بݨا تے پراݨے ریکارڈ مٹاؤ یا ”%2$s“ گھٹاؤ۔</string>
+    <string name="data_storage_settings">سٹوریج سیٹنگ</string>
+    <string name="data_settings_open">ڈیٹا سیٹنگ</string>
+    <string name="data_storage_close">بند کرو</string>
+    <string name="data_damaged">ایں ایپ دا ڈیٹا خراب تھی ڳیا ہے۔ کجھ وی مٹایا نئیں ڳیا۔</string>
+</resources>

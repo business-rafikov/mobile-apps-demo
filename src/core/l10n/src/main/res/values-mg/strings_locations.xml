@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Mbola tsy misy toerana</string>
+    <string name="locations_no_match">Tsy misy toerana mifanaraka amin\'ny sivanao.</string>
+    <string name="locations_new_title">Toerana vaovao</string>
+    <string name="locations_coordinates_label">Kaoordine</string>
+    <string name="locations_coordinates_get">Haka kaoordine</string>
+    <string name="locations_latitude">Laharam-pehintany</string>
+    <string name="locations_longitude">Laharan-jarahasina</string>
+    <string name="locations_accuracy">Fahamarinana</string>
+    <string name="locations_accuracy_meters">Fahamarinana (m)</string>
+    <string name="locations_measured">Fotoana nandrefesana</string>
+    <string name="locations_coordinates_explanation">Mamaky ny toeran\'ity fitaovana ity mandritra ny 30 segondra farafahabetsany ny fampiharana ary mitahiry ny valiny marina indrindra.</string>
+    <string name="locations_precise">Marina tsara</string>
+    <string name="locations_approximate">Tombanana</string>
+    <string name="locations_failed">Tsy hita ny toerana.</string>
+    <string name="locations_off">Maty ny toerana amin\'ity fitaovana ity.</string>
+    <string name="locations_permission_off">Tsy afaka mampiasa ny toeran\'ity fitaovana ity ny fampiharana. Azonao avela ao amin\'ny fikirana izany.</string>
+    <string name="locations_item_choose">Hifidy toerana</string>
+</resources>

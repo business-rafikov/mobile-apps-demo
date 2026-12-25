@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Jɛnɛral</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Di ap in langwej</string>
+    <string name="settings_system_default">Di sistɛm in yon</string>
+    <string name="settings_region">Di eria in fɔmat</string>
+    <string name="settings_theme">Tim</string>
+    <string name="settings_theme_light">Layt</string>
+    <string name="settings_theme_dark">Dak</string>
+    <string name="settings_currency_change">Di mɔni we yu dɔn rayt go kip di sem nɔmba, i go jɔs sho insay di nyu mɔni.</string>
+    <string name="settings_icon_style">Aykɔn stayl</string>
+    <string name="settings_icon_multicolored">Bɔku kɔlɔ</string>
+    <string name="settings_icon_black_white">Blak ɛn wayt</string>
+    <string name="settings_export_format">Di fɔmat we dɔn dɛ</string>
+    <string name="settings_export_delimiter">Wetin de sheb CSV</string>
+    <string name="settings_delimiter_region">Lɛk aw di eria de</string>
+    <string name="settings_delimiter_comma">Kɔma (,)</string>
+    <string name="settings_delimiter_semicolon">Sɛmikolɔn (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Langwej fɔ sɛn kɔmɔt</string>
+    <string name="settings_same_as_app">Sem lɛk di ap</string>
+    <string name="settings_export_region">Eria fɔmat fɔ sɛn kɔmɔt</string>
+    <string name="settings_export_machine">Fɔ kɔmpyuta (ISO)</string>
+    <string name="settings_export_value_keys">Put di valyu kod dɛn</string>
+    <string name="settings_export_recipient">Udat de gɛt di imɛl ɔltɛm</string>
+    <string name="settings_export_subject">Imɛl in tɔpik</string>
+    <string name="settings_export_notice">Sho prayvesi notis bifo yu sɛn kɔmɔt</string>
+    <string name="settings_search_accents">We yu de luk fɔ sɔntin aksɛnt nɔ mata</string>
+</resources>

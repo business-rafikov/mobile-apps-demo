@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Vastugalu</string>
+    <string name="home_section_tasks">Kelasagalu</string>
+    <string name="home_section_contacts">Samparkagalu</string>
+    <string name="home_section_groups">Gumpugalu</string>
+    <string name="home_section_categories">Vargagalu</string>
+    <string name="home_section_locations">Sthalagalu</string>
+    <string name="home_section_settings">Settingsgalu</string>
+    <string name="home_action_new_item">Hosa vastu</string>
+</resources>

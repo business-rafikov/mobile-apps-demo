@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR படித்தல்</string>
+    <string name="capture_qr_tips_body">QR உங்கள் படத்திலிருந்து இந்தச் சாதனத்திலேயே படிக்கப்படுகிறது. சிறந்த முடிவுக்கு:\n• ஒரே ஒரு QR-ஐ மட்டும் படம் எடுங்கள். படத்தில் பல வெவ்வேறு QR-கள் இருந்தால், எதுவும் படிக்கப்படாது.\n• சுற்றியுள்ள வெளிர் ஓரம் உட்பட முழு QR-ஐயும் படத்தில் வையுங்கள்.\n• QR தெளிவாக, நல்ல வெளிச்சத்தில், மிகச் சிறியதாக இல்லாமல், நேராக எடுக்கப்பட்டதாக இருப்பதை உறுதிசெய்யுங்கள்.\n• பளபளப்பு, மடிப்புகள், வளைந்த பரப்புகளைத் தவிருங்கள்.\nசில QR-களைப் படிக்க முடியாது: சேதமடைந்தவை அல்லது அதிகம் அலங்கரிக்கப்பட்டவை (பெரிய லோகோக்கள், குறைந்த கான்ட்ராஸ்ட்), Micro QR, செவ்வக QR போன்ற சிறிய வகைகள், பல இணைக்கப்பட்ட கோடுகளாகப் பிரிக்கப்பட்ட QR-கள், பிற வகை பார்கோடுகள்.</string>
+    <string name="capture_barcode_tips_title">பார்கோடு படித்தல்</string>
+    <string name="capture_barcode_tips_body">பார்கோடு உங்கள் படத்திலிருந்து இந்தச் சாதனத்திலேயே படிக்கப்படுகிறது. சிறந்த முடிவுக்கு:\n• ஒரே ஒரு பார்கோடை மட்டும் படம் எடுங்கள். படத்தில் பல வெவ்வேறு பார்கோடுகள் இருந்தால், எதுவும் படிக்கப்படாது.\n• இரு முனைகளிலும் உள்ள வெளிர் இடைவெளிகள் உட்பட முழு பார்கோடையும் படத்தில் வையுங்கள்.\n• கேமராவை நேராகவும், கோடுகள் படத்தின் அகலத்தில் பெரும்பகுதியை நிரப்பும் அளவு அருகிலும் பிடியுங்கள்; அவை தெளிவாக இருப்பதை உறுதிசெய்யுங்கள்.\n• பளபளப்பு, வளைந்த பரப்புகளைத் தவிருங்கள்.\nசில பார்கோடுகளைப் படிக்க முடியாது: சேதமடைந்தவை, வெட்டப்பட்டவை அல்லது மிகச் சிறியவை, ஒன்றன்மேல் ஒன்றாக அடுக்கப்பட்ட பார்கோடுகள், QR போன்ற 2D கோடுகள்.</string>
+    <string name="capture_action_save">சேமி</string>
+    <string name="capture_saved">பதிவு சேமிக்கப்பட்டது</string>
+    <string name="capture_save_failed">பதிவைச் சேமிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="capture_unsaved_title">உள்ளிட்டவற்றை நீக்கவா?</string>
+    <string name="capture_unsaved_body">இந்தப் பதிவு இன்னும் சேமிக்கப்படவில்லை. இப்போது வெளியேறினால், நீங்கள் உள்ளிட்டவை இழக்கப்படும்.</string>
+    <string name="capture_unsaved_discard">நீக்கு</string>
+    <string name="capture_unsaved_keep">திருத்துவதைத் தொடர்</string>
+    <string name="capture_draft_resume_text">%1$s அன்று சேமிக்கப்படாத ஒரு பதிவு உங்களிடம் உள்ளது.</string>
+    <string name="capture_draft_resume_changes_text">%1$s அன்று சேமிக்கப்படாத மாற்றங்கள் உங்களிடம் உள்ளன.</string>
+    <string name="capture_draft_resume">தொடர்</string>
+    <string name="capture_draft_discard">அதை நீக்கு</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d இல் %1$d படம்</item>
+        <item quantity="other">%2$d இல் %1$d படங்கள்</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">குறைந்தது %d படத்தைச் சேருங்கள்.</item>
+        <item quantity="other">குறைந்தது %d படங்களைச் சேருங்கள்.</item>
+    </plurals>
+    <string name="capture_photo_take">படம் எடு</string>
+    <string name="capture_photo_choose">படங்களைத் தேர்வுசெய்</string>
+    <string name="capture_photo_description">படம் %1$d</string>
+    <string name="capture_attachment_earlier">முன்னே</string>
+    <string name="capture_attachment_later">பின்னே</string>
+    <string name="capture_attachment_remove">அகற்று</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d இல் %1$d ஆடியோ கிளிப்</item>
+        <item quantity="other">%2$d இல் %1$d ஆடியோ கிளிப்கள்</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">குறைந்தது %d ஆடியோ கிளிப்பைச் சேருங்கள்.</item>
+        <item quantity="other">குறைந்தது %d ஆடியோ கிளிப்களைச் சேருங்கள்.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ஒவ்வொரு கிளிப்பும் அதிகபட்சம் %1$s</string>
+    <string name="capture_audio_clip">கிளிப் %1$d, %2$s</string>
+    <string name="capture_audio_play">இயக்கு</string>
+    <string name="capture_audio_stop_playback">நிறுத்து</string>
+    <string name="capture_audio_record">ரெக்கார்ட் செய்</string>
+    <string name="capture_audio_choose">ஆடியோவைத் தேர்வுசெய்</string>
+    <string name="capture_audio_recording">ரெக்கார்ட் ஆகிறது %1$s</string>
+    <string name="capture_audio_stop_recording">நிறுத்து</string>
+    <string name="capture_media_processing">செயலாக்கப்படுகிறது…</string>
+    <string name="capture_microphone_title">மைக்ரோஃபோன்</string>
+    <string name="capture_microphone_explanation">ஆடியோ கிளிப்களை ரெக்கார்ட் செய்ய இந்த ஆப்பிற்கு மைக்ரோஃபோன் தேவை. நீங்கள் கிளிப் ரெக்கார்ட் செய்யும்போது மட்டுமே இது ரெக்கார்ட் செய்யும், கிளிப்களை இந்தச் சாதனத்திலேயே வைத்திருக்கும்.</string>
+    <string name="capture_microphone_continue">தொடர்</string>
+    <string name="capture_microphone_off">இந்த ஆப்பிற்கு மைக்ரோஃபோன் அனுமதி முடக்கப்பட்டுள்ளது, எனவே இதனால் ரெக்கார்ட் செய்ய முடியாது. ஆப் அமைப்புகளில் அதை இயக்கலாம், அல்லது அதற்குப் பதிலாக ஆடியோ கோப்புகளைச் சேர்க்கலாம்.</string>
+    <string name="capture_microphone_settings">அமைப்புகளைத் திற</string>
+    <string name="capture_scan_take_picture">படம் எடு</string>
+    <string name="capture_scan_choose_picture">படத்தைத் தேர்வுசெய்</string>
+    <string name="capture_scan_not_found">படத்தில் கோடு கிடைக்கவில்லை. குறிப்புகளைப் பார்த்து மீண்டும் முயலுங்கள்.</string>
+    <string name="capture_scan_several">படத்தில் பல கோடுகள் உள்ளன. ஒரே ஒரு கோடை மட்டும் படம் எடுங்கள்.</string>
+    <string name="capture_scan_unreadable">இந்தப் படத்தைப் படிக்க முடியாது.</string>
+    <string name="capture_photo_limit">பதிவில் ஏற்கனவே அதிகபட்ச படங்கள் உள்ளன.</string>
+    <string name="capture_photo_unreadable">இந்தப் படத்தைப் பயன்படுத்த முடியாது.</string>
+    <string name="capture_audio_limit">பதிவில் ஏற்கனவே அதிகபட்ச ஆடியோ கிளிப்கள் உள்ளன.</string>
+    <string name="capture_audio_too_long">இந்த ஆடியோ கிளிப் மிக நீளமானது.</string>
+    <string name="capture_audio_unreadable">இந்த ஆடியோ கோப்பைப் பயன்படுத்த முடியாது.</string>
+    <string name="capture_audio_recording_failed">ரெக்கார்டிங்கைத் தொடங்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="capture_audio_playback_failed">இந்த ஆடியோ கிளிப்பை இயக்க முடியாது.</string>
+</resources>

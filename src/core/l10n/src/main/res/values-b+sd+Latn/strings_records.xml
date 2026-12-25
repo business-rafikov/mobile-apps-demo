@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ajan ko record nahe</string>
+    <string name="records_empty_body_add">Hiya record jeke tavhan shamil kaya hite nazar inda.</string>
+    <string name="records_load_failed">Record load na thi saghiya.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tarteeb: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kobo</string>
+    <string name="records_no_match">Awhan ji ghola ya filteran saan kobo record natho miley.</string>
+    <string name="records_clear_search_and_filters">Ghola ain filter hatayo</string>
+    <string name="records_delete_title">Hee record dahyo?</string>
+    <string name="records_delete_body">Hin jaa photo, audio clip, link ain ghair mehfooz tabdeeliyoon bi dahi veendiyoon. Aho wapas natho thi saghe.</string>
+    <string name="records_delete_photos">Photo: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Chundiyal record dahyo?</string>
+    <string name="records_delete_many_body">Unhan jaa photo, audio clip, link ain ghair mehfooz tabdeeliyoon bi dahi veendiyoon. Aho wapas natho thi saghe.</string>
+    <string name="records_selected_count">Chundiyal: %1$d</string>
+    <string name="records_select_all">Sabh chundyo</string>
+    <string name="records_delete_failed">Dahi na saghyo. Biyhar koshish karyo.</string>
+    <string name="records_missing">Hee record hane maujood naahe.</string>
+    <string name="records_item_none">Ko record naahe</string>
+    <string name="records_item_choose">Record chundyo</string>
+    <string name="records_filter_more">Wadheek filter</string>
+    <string name="records_filter_form_body">Awhaan je istemaal kayal har group mein ghat mein ghat hik chund saan milandar record dekhaare tho. Darje mein un jaa zeli darja ba shaamil aahin.</string>
+    <string name="records_filter_task_types">Kam jaa qism</string>
+    <string name="records_filter_apply">Record dekhaaryo</string>
+</resources>

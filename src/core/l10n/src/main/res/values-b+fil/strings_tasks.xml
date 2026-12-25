@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Wala pang gawain</string>
+    <string name="tasks_empty_body">Lalabas dito ang mga gawaing idaragdag mo.</string>
+    <string name="tasks_no_match">Walang gawaing tumutugma sa filter mo.</string>
+    <string name="tasks_new_title">Bagong gawain</string>
+    <string name="tasks_show_done">Ipakita ang mga tapos na gawain</string>
+    <string name="tasks_description_label">Paglalarawan</string>
+    <string name="tasks_details_label">Mga detalye</string>
+    <string name="tasks_severity_label">Kahalagahan</string>
+    <string name="tasks_severity_standard">Karaniwan</string>
+    <string name="tasks_severity_important">Mahalaga</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Gawain</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Takdang oras</string>
+    <string name="tasks_cost_label">Gastos</string>
+    <string name="tasks_done_label">Tapos na</string>
+    <string name="tasks_assignee_label">Nakatalaga</string>
+    <string name="tasks_assignee_choose">Pumili ng itatalaga</string>
+    <string name="tasks_item_choose">Pumili ng mga gawain</string>
+</resources>

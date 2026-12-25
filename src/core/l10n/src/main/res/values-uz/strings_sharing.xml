@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Yana…</string>
+    <string name="sharing_target_save">Qurilmaga saqlash</string>
+    <string name="sharing_subject">%1$s – maʼlumotlar eksporti, %2$s</string>
+    <string name="sharing_body">Biriktirilgan fayl: %2$s, yozuvlar: %1$d</string>
+    <string name="sharing_large_file">Bu fayl katta (%1$s). Koʻp email xizmatlari 20 MB dan katta ilovalarni qabul qilmaydi.</string>
+    <string name="sharing_app_missing">Bu ilova ochilmadi. Boshqasini tanlang.</string>
+    <string name="sharing_file_expired">Fayl endi mavjud emas. Uni qayta yarating.</string>
+    <string name="sharing_saved">Fayl saqlandi</string>
+    <string name="sharing_save_failed">Fayl saqlanmadi. Qayta urinib koʻring.</string>
+    <string name="sharing_history_title">Eksport qilingan va ulashilgan fayllar</string>
+    <string name="sharing_history_empty">Hali fayl yoʻq</string>
+    <string name="sharing_history_note">Bu roʻyxat fayl yetib borganini koʻrsatmaydi.</string>
+    <string name="sharing_history_other_app">Boshqa ilova</string>
+    <string name="sharing_history_encrypted">Shifrlangan</string>
+</resources>

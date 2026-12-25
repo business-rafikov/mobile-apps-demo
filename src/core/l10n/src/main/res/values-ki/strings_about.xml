@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code nĩ kĩmenyithia kĩa wonjoria kĩandĩkithĩtio kĩa DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Mawatho ma Ũhũthĩri</string>
+    <string name="about_legal_privacy">Ũrĩa wa Hitho</string>
+    <string name="about_legal_addendum">Mawatho ma kwongerera</string>
+    <string name="about_title">Ũhoro wa app</string>
+    <string name="about_contacts">Kwaranĩria na mũthondeki</string>
+    <string name="about_contacts_subject">Kĩũria igũrũ rĩa %1$s</string>
+    <string name="about_contacts_hint">Ndũmĩrĩri itũmagwo na app ĩrĩa wathuura, na watho wayo wa hitho nĩguo ũrutaga wĩra. Ndũgatũme data ya andũ arĩa angĩ.</string>
+    <string name="about_open_failed">Gũtirĩ app ĩngĩhingũra ũndũ ũyũ.</string>
+    <string name="about_copy">Koba</string>
+    <string name="about_version">Version ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Kĩhooto gĩothe nĩkĩgitĩre.</string>
+    <string name="about_licences">Rũtha rwa open-source</string>
+    <string name="about_diagnostics_send">Tũma diagnostics</string>
+    <string name="about_diagnostics_clear">Heria log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Ũũ nĩguo kĩrĩa gĩgũtũmwo kĩna.</string>
+    <string name="about_diagnostics_empty">Log ndĩrĩ na kĩndũ.</string>
+</resources>

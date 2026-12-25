@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">E-mail</string>
+    <string name="sharing_target_more">Mais…</string>
+    <string name="sharing_target_save">Salvar no dispositivo</string>
+    <string name="sharing_subject">%1$s – exportação de dados, %2$s</string>
+    <string name="sharing_body">Arquivo anexado: %2$s, registros: %1$d</string>
+    <string name="sharing_large_file">Este arquivo é grande (%1$s). Muitos serviços de e-mail recusam anexos acima de 20 MB.</string>
+    <string name="sharing_app_missing">Não foi possível abrir este aplicativo. Escolha outro.</string>
+    <string name="sharing_file_expired">O arquivo não está mais disponível. Crie-o novamente.</string>
+    <string name="sharing_saved">Arquivo salvo</string>
+    <string name="sharing_save_failed">Não foi possível salvar o arquivo. Tente novamente.</string>
+    <string name="sharing_history_title">Arquivos exportados e compartilhados</string>
+    <string name="sharing_history_empty">Nenhum arquivo ainda</string>
+    <string name="sharing_history_note">Esta lista não mostra se um arquivo chegou.</string>
+    <string name="sharing_history_other_app">Outro aplicativo</string>
+    <string name="sharing_history_encrypted">Criptografado</string>
+</resources>

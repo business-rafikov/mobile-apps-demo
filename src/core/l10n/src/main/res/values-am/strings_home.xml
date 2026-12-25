@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">ንጥሎች</string>
+    <string name="home_section_tasks">ተግባራት</string>
+    <string name="home_section_contacts">እውቂያዎች</string>
+    <string name="home_section_groups">ቡድኖች</string>
+    <string name="home_section_categories">ምድቦች</string>
+    <string name="home_section_locations">ቦታዎች</string>
+    <string name="home_section_settings">ቅንብሮች</string>
+    <string name="home_action_new_item">አዲስ ንጥል</string>
+</resources>

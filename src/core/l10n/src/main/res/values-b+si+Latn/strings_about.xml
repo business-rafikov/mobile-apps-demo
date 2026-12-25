@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code yanu DENSO WAVE INCORPORATED hi liyaapadinchi welanda lakunaki.</string>
+    <string name="about_legal_terms">Bhaawitha niyamayan</string>
+    <string name="about_legal_privacy">Rahasyathaa prathipatthiya</string>
+    <string name="about_legal_addendum">Amathara niyamayan</string>
+    <string name="about_title">App eka gaena</string>
+    <string name="about_contacts">Developer sambandhathaa</string>
+    <string name="about_contacts_subject">%1$s gaena prashnayak</string>
+    <string name="about_contacts_hint">Oba thoragath app eka harahaa paniwuda yawanu labana athara ehi rahasyathaa prathipaththiya adaala we. Wenath ayage pudgalika dattha yawanna epaa.</string>
+    <string name="about_open_failed">Meya wiwertha kala haeki app ekak naetha.</string>
+    <string name="about_copy">Copy karanna</string>
+    <string name="about_version">App eke sanskaranaya</string>
+    <string name="about_copyright">© %1$s %2$s. Siyalu himikam aewirini.</string>
+    <string name="about_licences">Open-source balapathra</string>
+    <string name="about_diagnostics_send">Diagnostics yawanna</string>
+    <string name="about_diagnostics_clear">Diagnostics log eka makanna</string>
+    <string name="about_diagnostics_preview">Yawanne hariyatama meyayi.</string>
+    <string name="about_diagnostics_empty">Log eka hisya.</string>
+</resources>

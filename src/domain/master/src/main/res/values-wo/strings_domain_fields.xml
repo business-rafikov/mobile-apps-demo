@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Tur</string>
+    <string name="domain_fields_description_label">Melokaan</string>
+    <string name="domain_fields_rate_label">Téeméer</string>
+    <string name="domain_fields_enabled_label">Ubbi nañu ko</string>
+    <string name="domain_fields_phone_label">Telefon</string>
+    <string name="domain_fields_photos_label">Nataal yi</string>
+    <string name="domain_fields_voice_notes_label">Bind baat</string>
+    <string name="domain_fields_reference_qr_label">QR bu misaal</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

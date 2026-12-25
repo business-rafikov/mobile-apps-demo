@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">डिव्हाइसचे स्टोरेज भरले आहे. थोडी जागा मोकळी करा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="errors_save_failed">जतन करता आले नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="errors_settings_unreadable">सेटिंग्ज वाचता येत नाहीत. पुन्हा प्रयत्न करा.</string>
+    <string name="errors_settings_reset">सेटिंग्ज खराब झाल्या होत्या आणि रीसेट केल्या आहेत. त्या तपासा.</string>
+</resources>

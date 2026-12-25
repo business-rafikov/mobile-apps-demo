@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Էլ․ փոստ</string>
+    <string name="sharing_target_more">Ավելին…</string>
+    <string name="sharing_target_save">Պահել սարքում</string>
+    <string name="sharing_subject">%1$s – տվյալների արտահանում, %2$s</string>
+    <string name="sharing_body">Կցված ֆայլ՝ %2$s, գրառումներ՝ %1$d</string>
+    <string name="sharing_large_file">Այս ֆայլը մեծ է (%1$s)։ Էլ․ փոստի շատ ծառայություններ մերժում են 20 ՄԲ-ից մեծ կցորդները։</string>
+    <string name="sharing_app_missing">Այս հավելվածը չբացվեց։ Ընտրեք մեկ ուրիշը։</string>
+    <string name="sharing_file_expired">Ֆայլն այլևս հասանելի չէ։ Կրկին ստեղծեք այն։</string>
+    <string name="sharing_saved">Ֆայլը պահվեց</string>
+    <string name="sharing_save_failed">Ֆայլը հնարավոր չեղավ պահել։ Կրկին փորձեք։</string>
+    <string name="sharing_history_title">Արտահանված և ուղարկված ֆայլեր</string>
+    <string name="sharing_history_empty">Դեռ ֆայլեր չկան</string>
+    <string name="sharing_history_note">Այս ցանկը ցույց չի տալիս՝ արդյոք ֆայլը տեղ է հասել։</string>
+    <string name="sharing_history_other_app">Այլ հավելված</string>
+    <string name="sharing_history_encrypted">Գաղտնագրված</string>
+</resources>

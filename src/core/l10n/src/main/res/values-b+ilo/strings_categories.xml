@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Awan pay ti kategoria</string>
+    <string name="categories_empty_body">Agparang ditoy dagiti kategoria nga inkabilmo. Tunggal kategoria ket mabalin nga addaan kadagiti subkategoria.</string>
+    <string name="categories_no_match">Awan ti kategoria a maitunos iti birbirokem.</string>
+    <string name="categories_new_title">Baro a kategoria</string>
+    <string name="categories_name_label">Nagan</string>
+    <string name="categories_parent_label">Nagannak a kategoria</string>
+    <string name="categories_parent_none">Awan (kangatoan a tukad)</string>
+    <string name="categories_parent_locked">Addaan daytoy a kategoria kadagiti subkategoria, isu nga agtalinaed iti kangatoan a tukad.</string>
+    <string name="categories_unsaved_body">Saan pay a naidulin dagiti panagbaliwmo iti daytoy a kategoria. No pumanawka ita, mapukawda.</string>
+    <string name="categories_save_failed">Saan a naidulin ti kategoria. Padasem manen.</string>
+    <string name="categories_missing">Awanen daytoy a kategoria.</string>
+    <string name="categories_delete_title">Ikkaten daytoy a kategoria?</string>
+    <string name="categories_delete_body">Maikkat met dagiti subkategoriana. Agtalinaed dagiti rekord; mapukawda laeng dagitoy a kategoria. Saanen a maisubli daytoy.</string>
+    <string name="categories_delete_subcategories">Dagiti subkategoria: %1$d</string>
+    <string name="categories_delete_items">Dagiti naikonekta a rekord: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Awan ti kategoria</string>
+    <string name="categories_item_choose">Pumili kadagiti kategoria</string>
+</resources>

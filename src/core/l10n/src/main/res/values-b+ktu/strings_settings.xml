@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Ya bantu yonso</string>
+    <string name="settings_section_data">Bansangu</string>
+    <string name="settings_language">Ndinga ya app</string>
+    <string name="settings_system_default">Ya sisteme</string>
+    <string name="settings_region">Mutindu ya kisika</string>
+    <string name="settings_theme">Mutindu</string>
+    <string name="settings_theme_light">Nsemo</string>
+    <string name="settings_theme_dark">Mudidi</string>
+    <string name="settings_currency_change">Mbongo ya nge me sonika dezia ta bikala na bantalu mosi, yo ta monana kaka na mbongo ya mpa.</string>
+    <string name="settings_icon_style">Mutindu ya bidimbu</string>
+    <string name="settings_icon_multicolored">Bakulere mingi</string>
+    <string name="settings_icon_black_white">Ndombe na mpembe</string>
+    <string name="settings_export_format">Format ya ntete</string>
+    <string name="settings_export_delimiter">Kikabisi ya CSV</string>
+    <string name="settings_delimiter_region">Na kulanda kisika</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Ndinga ya kubasisa</string>
+    <string name="settings_same_as_app">Mutindu mosi na app</string>
+    <string name="settings_export_region">Format ya kisika ya kubasisa</string>
+    <string name="settings_export_machine">Sambu na baordinatere (ISO)</string>
+    <string name="settings_export_value_keys">Kotisa bacode ya bavaleur</string>
+    <string name="settings_export_recipient">Muntu ya kubaka email ntete</string>
+    <string name="settings_export_subject">Ntu-diambu ya email</string>
+    <string name="settings_export_notice">Monisa lubokolo ya kinsweki na ntwala ya kubasisa</string>
+    <string name="settings_search_accents">Kusosa ta tala ve bidimbu ya ndinga</string>
+</resources>

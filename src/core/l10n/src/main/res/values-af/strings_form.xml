@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nie \'n geldige foonnommer nie. Korrigeer dit, of kies sy land en verwyder ekstra syfers.</string>
+    <string name="form_phone_country_choose">Kies land</string>
+    <string name="form_phone_country_title">Land van die nommer</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Onlangs gebruik</string>
+    <string name="form_phone_country_all">Alle lande en streke</string>
+    <string name="form_error_required">Vereis</string>
+    <string name="form_error_not_a_number">Voer \'n getal in.</string>
+    <string name="form_error_ambiguous_number">Hierdie getal is onduidelik. Gebruik %1$s vir desimale en laat duisendskeiers weg.</string>
+    <string name="form_error_format">Die formaat is nie geldig nie.</string>
+    <string name="form_error_below_min">Moet minstens %1$s wees.</string>
+    <string name="form_error_above_max">Moet hoogstens %1$s wees.</string>
+    <string name="form_error_phone_characters">Gebruik net syfers, +, spasies, koppeltekens en hakies.</string>
+    <string name="form_error_email">Voer \'n e-posadres in soos naam@example.com.</string>
+    <string name="form_error_no_currency">Geen geldeenheid is gestel nie. Kies een in Instellings.</string>
+    <string name="form_error_scan">Hierdie kode kan nie gebruik word nie. Lees dit weer.</string>
+    <string name="form_error_value">Hierdie waarde kan nie gebruik word nie. Voer dit weer in.</string>
+    <string name="form_error_messenger_no_phone">Hierdie diens vind nie mense volgens foonnommer nie. Voer die gebruikersnaam in.</string>
+    <string name="form_error_messenger_username">Hierdie gebruikersnaam of ID is nie geldig vir hierdie diens nie.</string>
+    <string name="form_error_messenger_link">Hierdie skakel is nie \'n profielskakel van hierdie diens nie.</string>
+    <string name="form_error_messenger_workspace">Voer die werkruimte se naam uit sy adres in (naam.slack.com).</string>
+    <string name="form_error_messenger_name">Voer die naam van die boodskapper in (tot 50 karakters).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Voer minstens %d karakter in.</item>
+        <item quantity="other">Voer minstens %d karakters in.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Gebruik hoogstens %d karakter.</item>
+        <item quantity="other">Gebruik hoogstens %d karakters.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Gebruik hoogstens %d desimale plek.</item>
+        <item quantity="other">Gebruik hoogstens %d desimale plekke.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kies minstens %d opsie.</item>
+        <item quantity="other">Kies minstens %d opsies.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Kies hoogstens %d opsie.</item>
+        <item quantity="other">Kies hoogstens %d opsies.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Nie gestel nie</string>
+    <string name="form_boolean_yes">Ja</string>
+    <string name="form_boolean_no">Nee</string>
+    <string name="form_action_clear">Vee uit</string>
+    <string name="form_time_title">Kies die tyd</string>
+    <string name="form_currency_title">Geldeenheid</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Foonnommer</string>
+    <string name="form_messenger_kind_username">Gebruikersnaam</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Boodskapper</string>
+    <string name="form_messenger_workspace_label">Werkruimte</string>
+    <string name="form_messenger_member_id_label">Lid-ID</string>
+    <string name="form_scan_none">Nog niks gelees nie</string>
+    <string name="form_scan_read">Lees uit foto</string>
+    <string name="form_scan_read_again">Lees weer</string>
+    <string name="form_scan_format">Formaat: %1$s</string>
+    <string name="form_photos_label">Foto\'s</string>
+    <string name="form_clips_label">Klankgrepe</string>
+</resources>

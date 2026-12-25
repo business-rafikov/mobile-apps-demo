@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">فارمیٹ</string>
+    <string name="export_file_summary">خۄلاصہٕ</string>
+    <string name="export_file_created">بنوومُت</string>
+    <string name="export_count">ریکارڈ: %1$d</string>
+    <string name="export_format_xlsx">سپریڈشیٹ (XLSX)</string>
+    <string name="export_format_csv">سادٕ جدول (CSV)</string>
+    <string name="export_format_txt">پرنس لایق متن (TXT)</string>
+    <string name="export_include_photos">فوٹوٗ شٲمِل کٔرِو</string>
+    <string name="export_include_audio">آڈیو کلِپ شٲمِل کٔرِو</string>
+    <string name="export_state_protected">فائل آسن پاسورڈ سٟتؠ محفوٗظ۔</string>
+    <string name="export_state_unprotected">فائل آسن نہٕ محفوٗظ۔ یَمِس تہِ فائل میلہِ سُہ ہیٚکہِ پٔرِتھ، پیغام یا ای میل سٔروس تہِ۔</string>
+    <string name="export_password_label">پاسورڈ</string>
+    <string name="export_password_show">پاسورڈ ہٲوِو</string>
+    <string name="export_password_hide">پاسورڈ کھٔٹِو</string>
+    <string name="export_password_generate">پاسورڈ بنٲوِو</string>
+    <string name="export_password_too_short">کم از کم %1$d حَرٕف اِستِمال کٔرِو۔</string>
+    <string name="export_password_weak">کمزور پاسورڈ</string>
+    <string name="export_password_medium">درمیان پاسورڈ</string>
+    <string name="export_password_strong">مضبوٗط پاسورڈ</string>
+    <string name="export_password_guidance">پاسورڈ سوٗزِو فائل نِشہِ الگ ذٔریٖعہٕ۔ حٲصِل کرن وٲلِس پَزِ پروگرام یُس AES سٟتؠ اِنکرِپٹ کٔرمٕژ ZIP فائل کھولہِ، یِتھہٕ 7-Zip، WinRAR یا Keka۔</string>
+    <string name="export_notice_title">برآمد کرنہٕ برٛونٛہہ</string>
+    <string name="export_notice_body">• فائل چھےٚ یَتھ ایپہٕ چہِ حِفاظت نِشہِ نیٚبَر گژھان۔\n• یہِ کَمِس میلہِ تہٕ تۄہۍ کِتھہٕ پٲٹھۍ سوٗزِو، تَمِچ ذِمہٕ وٲری چھےٚ تُہٕنٛز۔\n• میسنجر یا ای میل ذٔریٖعہٕ سوٗزمُت ذٲتی ڈیٹا ہیٚکہِ ڈیٹا حِفاظت قونوٗنس تَحت ٲسِتھ۔</string>
+    <string name="export_notice_hide">دوبارٕ مَہ ہٲوِو</string>
+    <string name="export_create">فائل بنٲوِو</string>
+    <string name="export_phase_preparing">تَیٲری گژھان…</string>
+    <string name="export_phase_records">ریکارڈ لؠکھان…</string>
+    <string name="export_phase_attachments">فوٹوٗ تہٕ آڈیو کلِپ رَلاوان…</string>
+    <string name="export_phase_finishing">مُکَمَل گژھان…</string>
+    <string name="export_failed">فائل ہیٚژ نہٕ بٔنِتھ۔ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="export_storage_full">جاے چھےٚ نہٕ کٲفی۔ کم از کم %1$s خٲلی کٔرِو تہٕ دوبارٕ کوشش کٔرِو۔</string>
+    <string name="export_ready">فائل چھےٚ تَیار۔</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

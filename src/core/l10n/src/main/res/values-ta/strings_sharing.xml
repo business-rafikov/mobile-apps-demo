@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">மின்னஞ்சல்</string>
+    <string name="sharing_target_more">மேலும்…</string>
+    <string name="sharing_target_save">சாதனத்தில் சேமி</string>
+    <string name="sharing_subject">%1$s – தரவு ஏற்றுமதி, %2$s</string>
+    <string name="sharing_body">இணைத்த கோப்பு: %2$s, பதிவுகள்: %1$d</string>
+    <string name="sharing_large_file">இந்தக் கோப்பு பெரியது (%1$s). பல மின்னஞ்சல் சேவைகள் 20 MB-க்கு மேற்பட்ட இணைப்புகளை ஏற்காது.</string>
+    <string name="sharing_app_missing">இந்தச் செயலியைத் திறக்க முடியவில்லை. வேறொன்றைத் தேர்ந்தெடுங்கள்.</string>
+    <string name="sharing_file_expired">கோப்பு இப்போது இல்லை. மீண்டும் உருவாக்குங்கள்.</string>
+    <string name="sharing_saved">கோப்பு சேமிக்கப்பட்டது</string>
+    <string name="sharing_save_failed">கோப்பைச் சேமிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="sharing_history_title">ஏற்றுமதி செய்த, பகிர்ந்த கோப்புகள்</string>
+    <string name="sharing_history_empty">இன்னும் கோப்புகள் இல்லை</string>
+    <string name="sharing_history_note">கோப்பு சென்றடைந்ததா என்பதை இந்தப் பட்டியல் காட்டாது.</string>
+    <string name="sharing_history_other_app">வேறொரு செயலி</string>
+    <string name="sharing_history_encrypted">என்க்ரிப்ட் செய்யப்பட்டது</string>
+</resources>

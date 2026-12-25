@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">বাংলা</string>
+    <string name="languages_group_africa_european">আফ্রিকা – ইউরোপীয় ভাষা</string>
+    <string name="languages_group_europe">ইউরোপ</string>
+    <string name="languages_group_africa_indigenous">আফ্রিকা – স্থানীয় ভাষা</string>
+    <string name="languages_group_central_asia">মধ্য এশিয়া</string>
+    <string name="languages_group_east_asia">পূর্ব এশিয়া</string>
+    <string name="languages_group_south_asia">ভারত, পাকিস্তান ও প্রতিবেশী দেশ</string>
+    <string name="languages_group_latin_america">লাতিন আমেরিকা</string>
+    <string name="languages_group_middle_east">মধ্যপ্রাচ্য</string>
+    <string name="languages_group_southeast_asia">দক্ষিণ-পূর্ব এশিয়া</string>
+    <string name="languages_country_section">%1$s-এর ভাষা</string>
+    <string name="languages_country_section_unknown">প্রস্তাবিত ভাষা</string>
+</resources>

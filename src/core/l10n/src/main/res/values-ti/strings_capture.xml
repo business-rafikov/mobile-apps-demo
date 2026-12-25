@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ምንባብ</string>
+    <string name="capture_qr_tips_body">QR ኣብዚ መሳርሒ ካብ ስእልኻ ይንበብ። ንዝበለጸ ውጽኢት:\n• ሓደ QR ጥራይ ስኣል። እቲ ስእሊ ብዙሓት ዝተፈላለዩ QR እንተሃልይዎ፡ ሓደ እኳ ኣይንበብን።\n• ብምሉኡ QR ኣብቲ ስእሊ ይሃሉ፡ ምስቲ ዝኸቦ ብሩህ ወሰን።\n• QR ንጹር፡ ጽቡቕ ብርሃን ዘለዎ፡ ኣዝዩ ንኡሽቶ ዘይኮነ ከምኡውን ካብ ቅድሚት ዝተሳእለ ምዃኑ ኣረጋግጽ።\n• ምንጽብራቕ፡ ዕጽፊ ከምኡውን ዝተጠውየ ገጽ ተኸላኸል።\nገለ QR ክንበቡ ኣይክእሉን: ዝተበላሸዉ ወይ ብዙሕ ዝተሰለሙ (ዓቢ ሎጎ፡ ትሑት ፍልልይ ሕብሪ)፡ ከም Micro QR ከምኡውን ርብዒ ኩርናዕ ዘለዎ QR ዝኣመሰሉ ንኣሽቱ ዓይነታት፡ ናብ ብዙሓት ዝተኣሳሰሩ ክፋላት ዝተመቕሉ QR፡ ከምኡውን ካልኦት ዓይነታት ባርኮድ።</string>
+    <string name="capture_barcode_tips_title">ባርኮድ ምንባብ</string>
+    <string name="capture_barcode_tips_body">ባርኮድ ኣብዚ መሳርሒ ካብ ስእልኻ ይንበብ። ንዝበለጸ ውጽኢት:\n• ሓደ ባርኮድ ጥራይ ስኣል። እቲ ስእሊ ብዙሓት ዝተፈላለዩ ባርኮድ እንተሃልይዎ፡ ሓደ እኳ ኣይንበብን።\n• ብምሉኡ ባርኮድ ኣብቲ ስእሊ ይሃሉ፡ ምስቲ ኣብ ክልቲኡ ጫፍ ዘሎ ብሩህ ወሰን።\n• ካሜራ ቅኑዕ ሒዝካ እኹል ቀረባ ኣምጽኣዮ፡ እቶም መስመራት ዝበዝሐ ስፍሓት ስእሊ ክመልኡ፡ ንጹራት ድማ ክኾኑ።\n• ምንጽብራቕ ከምኡውን ዝተጠውየ ገጽ ተኸላኸል።\nገለ ባርኮድ ክንበቡ ኣይክእሉን: ዝተበላሸዉ፡ ዝተቖርጹ ወይ ኣዝዮም ንኣሽቱ፡ ዝተደራረቡ ባርኮድ፡ ከምኡውን ከም QR ዝኣመሰሉ 2D ኮድታት።</string>
+    <string name="capture_action_save">ዓቅብ</string>
+    <string name="capture_saved">መዝገብ ተዓቂቡ</string>
+    <string name="capture_save_failed">መዝገብ ክዕቀብ ኣይከኣለን። እንደገና ፈትን።</string>
+    <string name="capture_unsaved_title">ዝኣተወ ይደምሰስ?</string>
+    <string name="capture_unsaved_body">እዚ መዝገብ ገና ኣይተዓቀበን። ሕጂ እንተወጺእካ፡ ዘእተኻዮ ክጠፍእ እዩ።</string>
+    <string name="capture_unsaved_discard">ደምስስ</string>
+    <string name="capture_unsaved_keep">ምእራም ቀጽል</string>
+    <string name="capture_draft_resume_text">ካብ %1$s ዘይተዓቀበ መዝገብ ኣሎካ።</string>
+    <string name="capture_draft_resume_changes_text">ካብ %1$s ዘይተዓቀቡ ለውጥታት ኣለዉኻ።</string>
+    <string name="capture_draft_resume">ቀጽል</string>
+    <string name="capture_draft_discard">ደምስሶ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d ካብ %2$d ስእሊ</item>
+        <item quantity="other">%1$d ካብ %2$d ስእልታት</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">እንተወሓደ %d ስእሊ ወስኽ።</item>
+        <item quantity="other">እንተወሓደ %d ስእልታት ወስኽ።</item>
+    </plurals>
+    <string name="capture_photo_take">ስእሊ ስኣል</string>
+    <string name="capture_photo_choose">ስእልታት ምረጽ</string>
+    <string name="capture_photo_description">ስእሊ %1$d</string>
+    <string name="capture_attachment_earlier">ቅድሚት</string>
+    <string name="capture_attachment_later">ድሕሪት</string>
+    <string name="capture_attachment_remove">ኣልግስ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d ካብ %2$d ድምጺ</item>
+        <item quantity="other">%1$d ካብ %2$d ድምጽታት</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">እንተወሓደ %d ድምጺ ወስኽ።</item>
+        <item quantity="other">እንተወሓደ %d ድምጽታት ወስኽ።</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ንነፍሲ ወከፍ ድምጺ ክሳብ %1$s</string>
+    <string name="capture_audio_clip">ድምጺ %1$d፡ %2$s</string>
+    <string name="capture_audio_play">ተጻወት</string>
+    <string name="capture_audio_stop_playback">ደው ኣብል</string>
+    <string name="capture_audio_record">ቅዳሕ</string>
+    <string name="capture_audio_choose">ፋይላት ድምጺ ምረጽ</string>
+    <string name="capture_audio_recording">ይቕዳሕ ኣሎ %1$s</string>
+    <string name="capture_audio_stop_recording">ደው ኣብል</string>
+    <string name="capture_media_processing">ይሰርሕ ኣሎ…</string>
+    <string name="capture_microphone_title">ማይክሮፎን</string>
+    <string name="capture_microphone_explanation">ድምጺ ንምቕዳሕ፡ እዚ ኣፕ ናብ ማይክሮፎን ምእታው የድልዮ። ድምጺ ክትቀድሕ ከለኻ ጥራይ ይቕድሕ፡ ነቶም ድምጽታት ድማ ኣብዚ መሳርሒ ይዕቅቦም።</string>
+    <string name="capture_microphone_continue">ቀጽል</string>
+    <string name="capture_microphone_off">ናብ ማይክሮፎን ምእታው ነዚ ኣፕ ተዓጽዩ ስለዘሎ ክቕድሕ ኣይክእልን። ኣብ ምድላዋት ኣፕ ክትከፍቶ ትኽእል ኢኻ፡ ወይ ኣብ ክንድኡ ፋይላት ድምጺ ወስኽ።</string>
+    <string name="capture_microphone_settings">ምድላዋት ክፈት</string>
+    <string name="capture_scan_take_picture">ስእሊ ስኣል</string>
+    <string name="capture_scan_choose_picture">ስእሊ ምረጽ</string>
+    <string name="capture_scan_not_found">ኣብቲ ስእሊ ኮድ ኣይተረኽበን። ምኽርታት ርአ፡ እንደገና ፈትን።</string>
+    <string name="capture_scan_several">እቲ ስእሊ ብዙሓት ኮድታት ኣለዉዎ። ሓደ ኮድ ጥራይ ስኣል።</string>
+    <string name="capture_scan_unreadable">እዚ ስእሊ ክንበብ ኣይክእልን።</string>
+    <string name="capture_photo_limit">እቲ መዝገብ ዝተፈቕደ ዝለዓለ ቁጽሪ ስእልታት ኣለዎ።</string>
+    <string name="capture_photo_unreadable">እዚ ስእሊ ክጥቀመሉ ኣይክእልን።</string>
+    <string name="capture_audio_limit">እቲ መዝገብ ዝተፈቕደ ዝለዓለ ቁጽሪ ድምጽታት ኣለዎ።</string>
+    <string name="capture_audio_too_long">እዚ ድምጺ ኣዝዩ ነዊሕ እዩ።</string>
+    <string name="capture_audio_unreadable">እዚ ፋይል ድምጺ ክጥቀመሉ ኣይክእልን።</string>
+    <string name="capture_audio_recording_failed">ምቕዳሕ ክጅመር ኣይከኣለን። እንደገና ፈትን።</string>
+    <string name="capture_audio_playback_failed">እዚ ድምጺ ክጻወት ኣይክእልን።</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Geçerli bir telefon numarası değil. Düzeltin veya ülkesini seçip fazla rakamları silin.</string>
+    <string name="form_phone_country_choose">Ülke seç</string>
+    <string name="form_phone_country_title">Numaranın ülkesi</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Son kullanılanlar</string>
+    <string name="form_phone_country_all">Tüm ülkeler ve bölgeler</string>
+    <string name="form_error_required">Zorunlu</string>
+    <string name="form_error_not_a_number">Bir sayı girin.</string>
+    <string name="form_error_ambiguous_number">Bu sayı belirsiz. Ondalık için %1$s kullanın, binlik ayırıcı kullanmayın.</string>
+    <string name="form_error_format">Biçim geçerli değil.</string>
+    <string name="form_error_below_min">En az %1$s olmalı.</string>
+    <string name="form_error_above_max">En fazla %1$s olmalı.</string>
+    <string name="form_error_phone_characters">Yalnızca rakam, +, boşluk, tire ve parantez kullanın.</string>
+    <string name="form_error_email">ad@ornek.com gibi bir e-posta adresi girin.</string>
+    <string name="form_error_no_currency">Para birimi ayarlanmadı. Ayarlar\'dan bir para birimi seçin.</string>
+    <string name="form_error_scan">Bu kod kullanılamıyor. Tekrar okutun.</string>
+    <string name="form_error_value">Bu değer kullanılamıyor. Tekrar girin.</string>
+    <string name="form_error_messenger_no_phone">Bu hizmet kişileri telefon numarasıyla bulmaz. Kullanıcı adını girin.</string>
+    <string name="form_error_messenger_username">Bu kullanıcı adı veya kimlik bu hizmet için geçerli değil.</string>
+    <string name="form_error_messenger_link">Bu bağlantı, bu hizmetin bir profil bağlantısı değil.</string>
+    <string name="form_error_messenger_workspace">Çalışma alanının adını adresinden girin (ad.slack.com).</string>
+    <string name="form_error_messenger_name">Mesajlaşma uygulamasının adını girin (en fazla 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">En az %d karakter girin.</item>
+        <item quantity="other">En az %d karakter girin.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">En fazla %d karakter kullanın.</item>
+        <item quantity="other">En fazla %d karakter kullanın.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">En fazla %d ondalık basamak kullanın.</item>
+        <item quantity="other">En fazla %d ondalık basamak kullanın.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">En az %d seçenek seçin.</item>
+        <item quantity="other">En az %d seçenek seçin.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">En fazla %d seçenek seçin.</item>
+        <item quantity="other">En fazla %d seçenek seçin.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Belirtilmedi</string>
+    <string name="form_boolean_yes">Evet</string>
+    <string name="form_boolean_no">Hayır</string>
+    <string name="form_action_clear">Temizle</string>
+    <string name="form_time_title">Saati seçin</string>
+    <string name="form_currency_title">Para birimi</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telefon numarası</string>
+    <string name="form_messenger_kind_username">Kullanıcı adı</string>
+    <string name="form_messenger_kind_id">Kimlik</string>
+    <string name="form_messenger_name_label">Mesajlaşma uygulaması</string>
+    <string name="form_messenger_workspace_label">Çalışma alanı</string>
+    <string name="form_messenger_member_id_label">Üye kimliği</string>
+    <string name="form_scan_none">Henüz bir şey okunmadı</string>
+    <string name="form_scan_read">Fotoğraftan oku</string>
+    <string name="form_scan_read_again">Tekrar oku</string>
+    <string name="form_scan_format">Biçim: %1$s</string>
+    <string name="form_photos_label">Fotoğraflar</string>
+    <string name="form_clips_label">Ses kayıtları</string>
+</resources>

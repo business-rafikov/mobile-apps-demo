@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Tumachee bhaashaa nivadaa</string>
+    <string name="onboarding_continue">Suroo thevaa</string>
+    <string name="onboarding_adult_title">Tumache vay 18 kinvaa jaast aahe kaa?</string>
+    <string name="onboarding_adult_body">He app phakt praudhaansaathee aahe. Krupayaa tumache vay 18 varshe kinvaa tyaahoon jaast asalyaachee pushtee karaa.</string>
+    <string name="onboarding_adult_yes">Ho, maajhe vay 18+ aahe</string>
+    <string name="onboarding_adult_no">Naahee</string>
+    <string name="onboarding_not_adult_title">Phakt praudhaansaathee</string>
+    <string name="onboarding_not_adult_body">He app vaaparanyaasaathee tumache vay 18 varshe kinvaa tyaahoon jaast asane aavashyak aahe.</string>
+    <string name="onboarding_close_app">App band karaa</string>
+    <string name="onboarding_terms_title">Atee aani gopaneeyataa</string>
+    <string name="onboarding_terms_body">Krupayaa khaaleel pratyek dastaaivaj ughadoon vaachaa. Sveekaaraa var tep karoon tumhee vaaparaachyaa ateennaa sahamatee data aani gopaneeyataa dhoran vaachalyaachee pushtee karataa.</string>
+    <string name="onboarding_terms_updated_title">Update kelelyaa atee</string>
+    <string name="onboarding_terms_updated_body">Aamache kaayadesheer dastaaivaj badalale aahet. Krupayaa khaaleel pratyek dastaaivaj ughadoon vaachaa, nantar app vaaparane suroo thevanyaasaathee sveekaaraa var tep karaa.</string>
+    <string name="onboarding_terms_opened">Ughadale</string>
+    <string name="onboarding_terms_not_opened">Ajoon ughadale naahee</string>
+    <string name="onboarding_terms_open_hint">Sveekaaraa suroo karanyaasaathee pratyek dastaaivaj ughadaa.</string>
+    <string name="onboarding_terms_accept">Sveekaaraa</string>
+    <string name="onboarding_encryption_title">Tumachaa data aani encryption</string>
+    <string name="onboarding_encryption_body">Defaulttanusaar tumachaa data yaa devicevar encryptionshivaay thevalaa jaato. Tumhaalaa encryption have asalyaas sanvedanasheel data taakanyaapoorvee te suroo karaa: Ekadaa encryptionshivaay thevalelaa data nantar devicechyaa storagemadhoon vishvaasaarhapane pusataa yet naahee.</string>
+    <string name="onboarding_encryption_turn_on">Encryption suroo karaa</string>
+    <string name="onboarding_encryption_not_now">Aataa nako</string>
+    <string name="onboarding_region_title">Desh aani chalan</string>
+    <string name="onboarding_region_body">Sankhyaa, taarkhaa aani phone nambar kase dise he tumachaa desh tharavto. Ayapmadheel sarv rakamaansaathee he chalan vaaparale jaate.</string>
+    <string name="onboarding_region_country_label">Desh kinvaa pradesh</string>
+    <string name="onboarding_region_currency_choose">Chalan nivadaa</string>
+</resources>

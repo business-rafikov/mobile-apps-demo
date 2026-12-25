@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Dencukaayu masin bi fees na. Wàcceel bérab te jéemaat.</string>
+    <string name="errors_save_failed">Denc gi antuwul. Jéemaatal.</string>
+    <string name="errors_settings_unreadable">Mënuñu jàng tànneef yi. Jéemaatal.</string>
+    <string name="errors_settings_reset">Tànneef yi dañoo yàqu te delloosi nañu leen. Xoolleen leen.</string>
+</resources>

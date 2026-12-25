@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Poojjiyathaal vaguthal</string>
+    <string name="calculation_error_overflow">En miga peridhu</string>
+    <string name="calculation_error_invalid_input">Thavaraana ulleedu</string>
+    <string name="calculation_verify_results">Adhigaarapoorva payanpaattirku mun mudivugalai sariparkkavum.</string>
+</resources>

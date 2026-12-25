@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Dooro luuqaddaada</string>
+    <string name="onboarding_continue">Sii wad</string>
+    <string name="onboarding_adult_title">Ma jirtaa 18 sano ama ka badan?</string>
+    <string name="onboarding_adult_body">Barnaamijkan waxaa loogu talagalay dadka waaweyn oo keliya. Fadlan xaqiiji inaad jirtay 18 sano ama ka badan.</string>
+    <string name="onboarding_adult_yes">Haa, waxaan ahay 18+</string>
+    <string name="onboarding_adult_no">Maya</string>
+    <string name="onboarding_not_adult_title">Dadka waaweyn oo keliya</string>
+    <string name="onboarding_not_adult_body">Si aad u isticmaasho barnaamijkan waa inaad jirtaa 18 sano ama ka badan.</string>
+    <string name="onboarding_close_app">Xir barnaamijka</string>
+    <string name="onboarding_terms_title">Shuruudaha iyo arrimaha gaarka</string>
+    <string name="onboarding_terms_body">Fadlan fur oo akhri dukumenti kasta oo hoos ku yaal. Markaad taabato Aqbal, waxaad aqbashay Shuruudaha Isticmaalka waxaadna xaqiijisay inaad akhriday Siyaasadda Arrimaha Gaarka.</string>
+    <string name="onboarding_terms_updated_title">Shuruudo la cusboonaysiiyey</string>
+    <string name="onboarding_terms_updated_body">Dukumentiyadayada sharciga ahi way isbeddeleen. Fadlan fur oo akhri dukumenti kasta oo hoos ku yaal, kadibna taabo Aqbal si aad u sii isticmaasho barnaamijka.</string>
+    <string name="onboarding_terms_opened">Waa la furay</string>
+    <string name="onboarding_terms_not_opened">Weli lama furin</string>
+    <string name="onboarding_terms_open_hint">Fur dukumenti kasta si aad u furto Aqbal.</string>
+    <string name="onboarding_terms_accept">Aqbal</string>
+    <string name="onboarding_encryption_title">Xogtaada iyo sir-qarinta</string>
+    <string name="onboarding_encryption_body">Sida caadiga ah, xogtaada waxaa lagu kaydiyaa qalabkan iyadoo aan sir-qarin lahayn. Haddii aad rabto sir-qarin, shid ka hor intaadan gelin xog xasaasi ah: xogta mar la kaydiyey iyadoo aan sir-qarin lahayn si la isku halleyn karo lagama tirtiri karo kaydka qalabka hadhow.</string>
+    <string name="onboarding_encryption_turn_on">Shid sir-qarinta</string>
+    <string name="onboarding_encryption_not_now">Hadda maaha</string>
+    <string name="onboarding_region_title">Waddanka iyo lacagta</string>
+    <string name="onboarding_region_body">Waddankaagu wuxuu go\'aamiyaa sida loo muujiyo tirooyinka, taariikhaha iyo lambarrada telefoonka. Lacagta waxaa loo isticmaalaa dhammaan qaddarrada app-ka.</string>
+    <string name="onboarding_region_country_label">Waddan ama gobol</string>
+    <string name="onboarding_region_currency_choose">Dooro lacagta</string>
+</resources>

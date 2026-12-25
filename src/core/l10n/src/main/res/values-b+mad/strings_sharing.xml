@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Laènna…</string>
+    <string name="sharing_target_save">Simpen è parangkat</string>
+    <string name="sharing_subject">%1$s – ekspor data, %2$s</string>
+    <string name="sharing_body">Berkas lampiran: %2$s, catetan: %1$d</string>
+    <string name="sharing_large_file">Berkas rèya rajâ (%1$s). Bannya\' layanan email nola\' lampiran lebbi dâri 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi rèya ta\' bisa èbukka\'. Pèlè sè laèn.</string>
+    <string name="sharing_file_expired">Berkas ella tadha\'. Ghabay polè.</string>
+    <string name="sharing_saved">Berkas ella èsimpen</string>
+    <string name="sharing_save_failed">Berkas ta\' bisa èsimpen. Cobana pole.</string>
+    <string name="sharing_history_title">File se eekspor ban ebagi</string>
+    <string name="sharing_history_empty">Gi\' ta\' badha file</string>
+    <string name="sharing_history_note">Daftar arèya ta\' nodhuwâghi apa file la dâpa\'.</string>
+    <string name="sharing_history_other_app">Aplikasi laèn</string>
+    <string name="sharing_history_encrypted">Èenkripsi</string>
+</resources>

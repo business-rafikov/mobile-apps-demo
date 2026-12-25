@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Kar kano mar gimani opong. Wit gik moko kendo item kendo.</string>
+    <string name="errors_save_failed">Kano ok otimore. Tem kendo.</string>
+    <string name="errors_settings_unreadable">Settings ok nyal som. Tem kendo.</string>
+    <string name="errors_settings_reset">Settings ne okethore kendo osechaki manyien. Rangie gi.</string>
+</resources>

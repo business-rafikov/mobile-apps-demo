@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">일반</string>
+    <string name="settings_section_data">데이터</string>
+    <string name="settings_language">앱 언어</string>
+    <string name="settings_system_default">시스템 기본값</string>
+    <string name="settings_region">지역 형식</string>
+    <string name="settings_theme">테마</string>
+    <string name="settings_theme_light">밝게</string>
+    <string name="settings_theme_dark">어둡게</string>
+    <string name="settings_currency_change">이미 입력한 금액의 숫자는 그대로이며 새 통화로 표시만 됩니다.</string>
+    <string name="settings_icon_style">아이콘 스타일</string>
+    <string name="settings_icon_multicolored">컬러</string>
+    <string name="settings_icon_black_white">흑백</string>
+    <string name="settings_export_format">기본 형식</string>
+    <string name="settings_export_delimiter">CSV 구분 기호</string>
+    <string name="settings_delimiter_region">지역에 따름</string>
+    <string name="settings_delimiter_comma">쉼표 (,)</string>
+    <string name="settings_delimiter_semicolon">세미콜론 (;)</string>
+    <string name="settings_delimiter_tab">탭</string>
+    <string name="settings_export_language">내보내기 언어</string>
+    <string name="settings_same_as_app">앱과 동일</string>
+    <string name="settings_export_region">내보내기 지역 형식</string>
+    <string name="settings_export_machine">컴퓨터용 (ISO)</string>
+    <string name="settings_export_value_keys">값 코드 포함</string>
+    <string name="settings_export_recipient">기본 이메일 수신자</string>
+    <string name="settings_export_subject">이메일 제목</string>
+    <string name="settings_export_notice">내보내기 전에 개인정보 알림 표시</string>
+    <string name="settings_search_accents">검색 시 악센트 무시</string>
+</resources>

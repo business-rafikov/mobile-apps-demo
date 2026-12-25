@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kutanga QR</string>
+    <string name="capture_qr_tips_body">QR ke tangamaka na kisadilu yai na kifwanisu na nge. Sambu na kubaka mbuma ya mbote:\n• Baka kifwanisu ya QR mosi kaka. Kana kifwanisu ke monisa ba QR mingi ya kuswaswana, ata mosi ve ke tangama.\n• Kotisa QR ya mvimba na kifwanisu, ti nsongi ya kiezila yina me zinga yo.\n• Tala nde QR ke monana mbote, kele na kiezila ya kufwana, ke ve fioti mingi mpi bo me baka yo na ntwala.\n• Buya kungenga ya kiezila, ba bisalu ya kufunda mpi bisika ya kukonzama.\nBa QR yankaka ke tangamaka ve: yina me bebaka to yina kele na bilembo mingi (ba logo ya nene, ba langi ya kuswaswana fioti), ba mutindu ya fioti bonso Micro QR mpi QR ya ntalu-zole, ba QR yina bo me kabula na ba code mingi ya kuvukana, mpi ba mutindu yankaka ya barcode.</string>
+    <string name="capture_barcode_tips_title">Kutanga barcode</string>
+    <string name="capture_barcode_tips_body">Barcode ke tangamaka na kisadilu yai na kifwanisu na nge. Sambu na kubaka mbuma ya mbote:\n• Baka kifwanisu ya barcode mosi kaka. Kana kifwanisu ke monisa ba barcode mingi ya kuswaswana, ata mosi ve ke tangama.\n• Kotisa barcode ya mvimba na kifwanisu, ti ba nsongi ya kiezila na nsuka zole.\n• Simba kamera ya kusungama mpi kuma pene-pene sambu ba nzila kufulusa kitini ya nene ya kiluta ya kifwanisu, mpi tala nde yo ke monana mbote.\n• Buya kungenga ya kiezila mpi bisika ya kukonzama.\nBa barcode yankaka ke tangamaka ve: yina me bebaka, me zenga to kele fioti mingi, ba barcode ya kutulama na zulu ya yankaka, mpi ba code ya 2D bonso QR.</string>
+    <string name="capture_action_save">Bumbisa</string>
+    <string name="capture_saved">Nsangu me bumbana</string>
+    <string name="capture_save_failed">Nsangu ke bumbana ve. Meka diaka.</string>
+    <string name="capture_unsaved_title">Losa yina nge kotisaka?</string>
+    <string name="capture_unsaved_body">Nsangu yai bo me bumbisa yo ntete ve. Kana nge me basika ntangu yai, yina nge kotisaka ta vila.</string>
+    <string name="capture_unsaved_discard">Losa</string>
+    <string name="capture_unsaved_keep">Landa kusoba</string>
+    <string name="capture_draft_resume_text">Nge kele ti nsangu yina bo me bumbisa ve banda %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Nge kele ti bansoba yina bo me bumbisa ve banda %1$s.</string>
+    <string name="capture_draft_resume">Landa</string>
+    <string name="capture_draft_discard">Losa yo</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d na %2$d bifwanisu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Yika bifwanisu %d ata fioti.</item>
+    </plurals>
+    <string name="capture_photo_take">Baka kifwanisu</string>
+    <string name="capture_photo_choose">Pona bifwanisu</string>
+    <string name="capture_photo_description">Kifwanisu %1$d</string>
+    <string name="capture_attachment_earlier">Na ntwala</string>
+    <string name="capture_attachment_later">Na nima</string>
+    <string name="capture_attachment_remove">Katula</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d na %2$d bitini ya ndinga</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Yika bitini ya ndinga %d ata fioti.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Tii %1$s na kitini mosi</string>
+    <string name="capture_audio_clip">Kitini %1$d, %2$s</string>
+    <string name="capture_audio_play">Bula</string>
+    <string name="capture_audio_stop_playback">Kanga</string>
+    <string name="capture_audio_record">Bumbisa ndinga</string>
+    <string name="capture_audio_choose">Pona ba fisie ya ndinga</string>
+    <string name="capture_audio_recording">Ke bumbisa %1$s</string>
+    <string name="capture_audio_stop_recording">Kanga</string>
+    <string name="capture_media_processing">Ke sala…</string>
+    <string name="capture_microphone_title">Mikrofone</string>
+    <string name="capture_microphone_explanation">Sambu na kubumbisa bitini ya ndinga, application yai ke vingila nzila ya mikrofone. Yo ke bumbisaka kaka ntangu nge ke bumbisa kitini, mpi yo ke bumbisa bitini na kisadilu yai.</string>
+    <string name="capture_microphone_continue">Landa</string>
+    <string name="capture_microphone_off">Nzila ya mikrofone me kangama sambu na application yai, yo yina yo lenda bumbisa ve. Nge lenda kangula yo na ba paramètre ya application, to yika ba fisie ya ndinga.</string>
+    <string name="capture_microphone_settings">Kangula ba paramètre</string>
+    <string name="capture_scan_take_picture">Baka kifwanisu</string>
+    <string name="capture_scan_choose_picture">Pona kifwanisu</string>
+    <string name="capture_scan_not_found">Code mosi ve me monana na kifwanisu. Tala ba ndongisila mpi meka diaka.</string>
+    <string name="capture_scan_several">Kifwanisu ke monisa ba code mingi. Baka kifwanisu ya code mosi kaka.</string>
+    <string name="capture_scan_unreadable">Kifwanisu yai ke tangama ve.</string>
+    <string name="capture_photo_limit">Nsangu kele dezia ti bifwanisu mingi ya kuluta yina bo me pesa nswa.</string>
+    <string name="capture_photo_unreadable">Kifwanisu yai ke sadila ve.</string>
+    <string name="capture_audio_limit">Nsangu kele dezia ti bitini ya ndinga mingi ya kuluta yina bo me pesa nswa.</string>
+    <string name="capture_audio_too_long">Kitini yai ya ndinga kele nda mingi.</string>
+    <string name="capture_audio_unreadable">Fisie yai ya ndinga ke sadila ve.</string>
+    <string name="capture_audio_recording_failed">Kubumbisa me yantika ve. Meka diaka.</string>
+    <string name="capture_audio_playback_failed">Kitini yai ya ndinga ke bula ve.</string>
+</resources>

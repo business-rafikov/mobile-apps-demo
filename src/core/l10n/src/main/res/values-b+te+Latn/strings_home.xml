@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Vastuvulu</string>
+    <string name="home_section_tasks">Panulu</string>
+    <string name="home_section_contacts">Contactlu</string>
+    <string name="home_section_groups">Groupulu</string>
+    <string name="home_section_categories">Vargaalu</string>
+    <string name="home_section_locations">Pradeshaalu</string>
+    <string name="home_section_settings">Settinglu</string>
+    <string name="home_action_new_item">Kotta vastuvu</string>
+</resources>

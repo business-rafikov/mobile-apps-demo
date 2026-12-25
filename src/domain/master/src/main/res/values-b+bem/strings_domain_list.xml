@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Ifipya pa ntanshi</string>
+    <string name="domain_list_sort_oldest">Ifya kale pa ntanshi</string>
+    <string name="domain_list_sort_title">Umutwe A–Z</string>
+</resources>

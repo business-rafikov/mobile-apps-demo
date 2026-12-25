@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Piliin ang iyong wika</string>
+    <string name="onboarding_continue">Magpatuloy</string>
+    <string name="onboarding_adult_title">Ikaw ba ay 18 o higit pa?</string>
+    <string name="onboarding_adult_body">Para sa mga nasa hustong gulang lang ang app na ito. Pakikumpirma na ikaw ay 18 taong gulang o higit pa.</string>
+    <string name="onboarding_adult_yes">Oo, 18 o higit pa ako</string>
+    <string name="onboarding_adult_no">Hindi</string>
+    <string name="onboarding_not_adult_title">Para sa adult lang</string>
+    <string name="onboarding_not_adult_body">Kailangang 18 o higit pa ang edad mo para magamit ang app na ito.</string>
+    <string name="onboarding_close_app">Isara ang app</string>
+    <string name="onboarding_terms_title">Mga tuntunin at privacy</string>
+    <string name="onboarding_terms_body">Pakibuksan at basahin ang bawat dokumento sa ibaba. Sa pag-tap ng Tanggapin, sumasang-ayon ka sa Mga Tuntunin ng Paggamit at kinukumpirma mong nabasa mo ang Patakaran sa Privacy.</string>
+    <string name="onboarding_terms_updated_title">Na-update na tuntunin</string>
+    <string name="onboarding_terms_updated_body">Nagbago ang aming mga legal na dokumento. Pakibuksan at basahin ang bawat dokumento sa ibaba, pagkatapos ay i-tap ang Tanggapin para patuloy na magamit ang app.</string>
+    <string name="onboarding_terms_opened">Nabuksan na</string>
+    <string name="onboarding_terms_not_opened">Hindi pa nabubuksan</string>
+    <string name="onboarding_terms_open_hint">Buksan ang bawat dokumento para ma-enable ang Tanggapin.</string>
+    <string name="onboarding_terms_accept">Tanggapin</string>
+    <string name="onboarding_encryption_title">Ang iyong data at encryption</string>
+    <string name="onboarding_encryption_body">Bilang default, naka-store nang walang encryption ang iyong data sa device na ito. Kung gusto mo ng encryption, i-on ito bago ka maglagay ng sensitibong data: ang data na minsang na-store nang walang encryption ay hindi na maaasahang mabubura sa storage ng device sa ibang pagkakataon.</string>
+    <string name="onboarding_encryption_turn_on">I-on ang encryption</string>
+    <string name="onboarding_encryption_not_now">Hindi muna</string>
+    <string name="onboarding_region_title">Bansa at currency</string>
+    <string name="onboarding_region_body">Tinutukoy ng bansa mo kung paano ipinapakita ang mga numero, petsa, at numero ng telepono. Ginagamit ang currency sa lahat ng halaga sa app.</string>
+    <string name="onboarding_region_country_label">Bansa o rehiyon</string>
+    <string name="onboarding_region_currency_choose">Pumili ng currency</string>
+</resources>

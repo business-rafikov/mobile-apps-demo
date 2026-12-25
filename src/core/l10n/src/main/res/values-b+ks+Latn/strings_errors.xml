@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Devicech storage chhe barith. Kenh jaay khaali kariv te dobara koshish kariv.</string>
+    <string name="errors_save_failed">Save heuk ne kareth. Dobara koshish kariv.</string>
+    <string name="errors_settings_unreadable">Settings hekan ne parne yith. Dobara koshish kariv.</string>
+    <string name="errors_settings_reset">Settings aase kharaab gamats te reset aayi karne. Tim vuchhiv.</string>
+</resources>

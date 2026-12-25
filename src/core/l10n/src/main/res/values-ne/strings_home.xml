@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">वस्तुहरू</string>
+    <string name="home_section_tasks">कार्यहरू</string>
+    <string name="home_section_contacts">सम्पर्कहरू</string>
+    <string name="home_section_groups">समूहहरू</string>
+    <string name="home_section_categories">वर्गहरू</string>
+    <string name="home_section_locations">स्थानहरू</string>
+    <string name="home_section_settings">सेटिङ</string>
+    <string name="home_action_new_item">नयाँ वस्तु</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Sapasap</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">Pagsasao ti app</string>
+    <string name="settings_system_default">Default ti sistema</string>
+    <string name="settings_region">Pormat ti rehion</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Nalawag</string>
+    <string name="settings_theme_dark">Nasipnget</string>
+    <string name="settings_currency_change">Agtalinaed nga isu met laeng ti numero dagiti gatad a naikabilen, maipakita laeng iti baro a kuarta.</string>
+    <string name="settings_icon_style">Estilo ti icon</string>
+    <string name="settings_icon_multicolored">Adu a maris</string>
+    <string name="settings_icon_black_white">Nangisit ken puraw</string>
+    <string name="settings_export_format">Default a pormat</string>
+    <string name="settings_export_delimiter">Pangsina ti CSV</string>
+    <string name="settings_delimiter_region">Segun iti rehion</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Pagsasao ti panag-export</string>
+    <string name="settings_same_as_app">Kapada ti app</string>
+    <string name="settings_export_region">Pormat ti rehion iti panag-export</string>
+    <string name="settings_export_machine">Para kadagiti kompiuter (ISO)</string>
+    <string name="settings_export_value_keys">Iraman dagiti code ti pateg</string>
+    <string name="settings_export_recipient">Default nga umawat ti email</string>
+    <string name="settings_export_subject">Suheto ti email</string>
+    <string name="settings_export_notice">Ipakita ti pakaammo iti privacy sakbay nga ag-export</string>
+    <string name="settings_search_accents">Saan nga ibilang ti panagbiruk dagiti tuldik</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ithuvare jolikalilla</string>
+    <string name="tasks_empty_body">Ningal cherkkunna jolikal ivite kaanaam.</string>
+    <string name="tasks_no_match">Ningalude filterinu yojicha jolikalilla.</string>
+    <string name="tasks_new_title">Puthiya joli</string>
+    <string name="tasks_show_done">Poorthiyaaya jolikal kaanikkuka</string>
+    <string name="tasks_description_label">Vivaranam</string>
+    <string name="tasks_details_label">Vishadaamshangal</string>
+    <string name="tasks_severity_label">Gauravam</string>
+    <string name="tasks_severity_standard">Saadhaaranam</string>
+    <string name="tasks_severity_important">Pradhaanam</string>
+    <string name="tasks_severity_critical">Atheeva gurutharam</string>
+    <string name="tasks_type_task">Joli</string>
+    <string name="tasks_type_issue">Prashnam</string>
+    <string name="tasks_deadline_label">Avasaana samayam</string>
+    <string name="tasks_cost_label">Chelavu</string>
+    <string name="tasks_done_label">Poorthiyaayi</string>
+    <string name="tasks_assignee_label">Chumathalakkaaran</string>
+    <string name="tasks_assignee_choose">Chumathalakkaarane thiranjedukkuka</string>
+    <string name="tasks_item_choose">Jolikal thiranjedukkuka</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ҳанӯз ҷой нест</string>
+    <string name="locations_no_match">Ягон ҷой ба филтри шумо мувофиқ нест.</string>
+    <string name="locations_new_title">Ҷойи нав</string>
+    <string name="locations_coordinates_label">Координатаҳо</string>
+    <string name="locations_coordinates_get">Гирифтани координатаҳо</string>
+    <string name="locations_latitude">Арз</string>
+    <string name="locations_longitude">Тӯл</string>
+    <string name="locations_accuracy">Дақиқӣ</string>
+    <string name="locations_accuracy_meters">Дақиқӣ (м)</string>
+    <string name="locations_measured">Вақти ченкунӣ</string>
+    <string name="locations_coordinates_explanation">Барнома мавқеи ин дастгоҳро то 30 сония мехонад ва натиҷаи дақиқтаринро нигоҳ медорад.</string>
+    <string name="locations_precise">Дақиқ</string>
+    <string name="locations_approximate">Тахминӣ</string>
+    <string name="locations_failed">Мавқеъ муайян карда нашуд.</string>
+    <string name="locations_off">Маконёбӣ дар ин дастгоҳ хомӯш аст.</string>
+    <string name="locations_permission_off">Барнома мавқеи ин дастгоҳро истифода бурда наметавонад. Шумо метавонед дар танзимот иҷозат диҳед.</string>
+    <string name="locations_item_choose">Интихоби ҷойҳо</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Lɛ́ kɔ</string>
+    <string name="common_busy">É ɖò azɔ̌ wà wɛ…</string>
+    <string name="common_busy_still_working">É kpó ɖò azɔ̌ wà wɛ. É sixu ɖó hwenu kpɛ́ɖé.</string>
+    <string name="common_action_ok">É ɖó</string>
+    <string name="common_action_cancel">Jó</string>
+    <string name="common_search_label">Ba</string>
+    <string name="common_search_nothing_found">È mɔ nǔ ɖě ǎ</string>
+    <string name="common_action_retry">Lɛ́ vɔ́ tetɛ́n</string>
+    <string name="common_action_home">Xwé</string>
+    <string name="common_action_filter">Sɔ́</string>
+    <string name="common_action_add_new">Sɔ́ yɔ̌yɔ̌ dó</string>
+    <string name="common_action_delete">Sú</string>
+    <string name="common_action_done">É fó</string>
+    <string name="common_action_export">Ɖè tɔ́n</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Ɖò ɖiɖó wɛ…</string>
+    <string name="common_progress_cancel_title">Nɔte dìn à?</string>
+    <string name="common_progress_cancel_body">È na kɔ́n nǔ e è ko wà lɛ é nyì gbé.</string>
+    <string name="common_progress_cancel_confirm">Nɔte</string>
+    <string name="common_progress_cancel_keep">Yì nukɔn</string>
+</resources>

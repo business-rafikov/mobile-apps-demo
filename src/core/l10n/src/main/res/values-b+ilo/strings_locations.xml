@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Awan pay ti lokasion</string>
+    <string name="locations_no_match">Awan ti lokasion a maitunos iti filtermo.</string>
+    <string name="locations_new_title">Baro a lokasion</string>
+    <string name="locations_coordinates_label">Dagiti koordinado</string>
+    <string name="locations_coordinates_get">Alaen dagiti koordinado</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Kinaumiso</string>
+    <string name="locations_accuracy_meters">Kinaumiso (m)</string>
+    <string name="locations_measured">Oras ti panagrukod</string>
+    <string name="locations_coordinates_explanation">Basaen ti app ti lokasion daytoy nga aparato agingga iti 30 a segundo ket idulinna ti kaumisuan a resulta.</string>
+    <string name="locations_precise">Eksakto</string>
+    <string name="locations_approximate">Agarup</string>
+    <string name="locations_failed">Saan a naammuan ti lokasion.</string>
+    <string name="locations_off">Naiddep ti lokasion iti daytoy nga aparato.</string>
+    <string name="locations_permission_off">Saan a mabalin nga usaren ti app ti lokasion daytoy nga aparato. Mabalinmo nga ipalubos iti settings.</string>
+    <string name="locations_item_choose">Pumili kadagiti lokasion</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Lé QR</string>
+    <string name="capture_qr_tips_body">Kel aparelhu li ta lé QR di bu fotu. Pa bu ten bon rezultadu:\n• Tra fotu di un QR só. Si fotu ta mostra txeu QR diferenti, ka ta ledu nenhun.\n• Pô QR interu na fotu, ku bórda klaru ki sta na se vólta.\n• Djobe ma QR sta nítidu, ku lus sufisienti, ka pikinoti dimás y tiradu di frenti.\n• Evita refleksu, dobra y superfísi kurvu.\nTen QR ki ka ta podu ledu: kes ki sta stragadu o ku txeu dekorason (logo grandi, kontrasti baxu), tipu pikinoti sima Micro QR y QR retangular, QR dividi na txeu code ligadu, y otus tipu di barcode.</string>
+    <string name="capture_barcode_tips_title">Lé barcode</string>
+    <string name="capture_barcode_tips_body">Kel aparelhu li ta lé barcode di bu fotu. Pa bu ten bon rezultadu:\n• Tra fotu di un barcode só. Si fotu ta mostra txeu barcode diferenti, ka ta ledu nenhun.\n• Pô barcode interu na fotu, ku márjen klaru na kes dôs ponta.\n• Pega kámara diretu y pertu sufisienti pa barra inxi grandi parti di largura di fotu, y djobe ma es sta nítidu.\n• Evita refleksu y superfísi kurvu.\nTen barcode ki ka ta podu ledu: kes ki sta stragadu, kortadu o pikinoti dimás, barcode ponhadu un riba di otu, y code 2D sima QR.</string>
+    <string name="capture_action_save">Guarda</string>
+    <string name="capture_saved">Rejistu guardadu</string>
+    <string name="capture_save_failed">Ka foi posível guarda rejistu. Tenta otu bes.</string>
+    <string name="capture_unsaved_title">Diskarta kuza ki bu pô?</string>
+    <string name="capture_unsaved_body">Es rejistu inda ka sta guardadu. Si bu sai gosi, kuza ki bu pô ta perdedu.</string>
+    <string name="capture_unsaved_discard">Diskarta</string>
+    <string name="capture_unsaved_keep">Kontinua ta edita</string>
+    <string name="capture_draft_resume_text">Bu ten un rejistu ki inda ka guardadu di %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Bu ten mudansas ki inda ka guardadu di %1$s.</string>
+    <string name="capture_draft_resume">Kontinua</string>
+    <string name="capture_draft_discard">Diskarta-l</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d di %2$d fotu</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Djunta pelu ménus %d fotu.</item>
+    </plurals>
+    <string name="capture_photo_take">Tra fotu</string>
+    <string name="capture_photo_choose">Kodje fotu</string>
+    <string name="capture_photo_description">Fotu %1$d</string>
+    <string name="capture_attachment_earlier">Más sedu</string>
+    <string name="capture_attachment_later">Más tardi</string>
+    <string name="capture_attachment_remove">Tra</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d di %2$d klip di áudiu</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Djunta pelu ménus %d klip di áudiu.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ti %1$s pa kada klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Toka</string>
+    <string name="capture_audio_stop_playback">Para</string>
+    <string name="capture_audio_record">Grava</string>
+    <string name="capture_audio_choose">Kodje fixeru di áudiu</string>
+    <string name="capture_audio_recording">Ta grava %1$s</string>
+    <string name="capture_audio_stop_recording">Para</string>
+    <string name="capture_media_processing">Ta prosesa…</string>
+    <string name="capture_microphone_title">Mikrofóni</string>
+    <string name="capture_microphone_explanation">Pa grava klip di áudiu, kel aplikason li meste aseso a mikrofóni. El ta grava só óra ki bu sta ta grava un klip, y e ta guarda klip na kel aparelhu li.</string>
+    <string name="capture_microphone_continue">Kontinua</string>
+    <string name="capture_microphone_off">Aseso a mikrofóni sta dizligadu pa kel aplikason li, entón e ka ta podi grava. Bu podi liga-l na konfigurason di aplikason, o djunta fixeru di áudiu.</string>
+    <string name="capture_microphone_settings">Abri konfigurason</string>
+    <string name="capture_scan_take_picture">Tra fotu</string>
+    <string name="capture_scan_choose_picture">Kodje fotu</string>
+    <string name="capture_scan_not_found">Ka atxadu nenhun code na fotu. Odja kes dika y tenta otu bes.</string>
+    <string name="capture_scan_several">Fotu ta mostra txeu code. Tra fotu di un code só.</string>
+    <string name="capture_scan_unreadable">Es fotu ka ta podu ledu.</string>
+    <string name="capture_photo_limit">Rejistu dja ten númeru máximu di fotu permitidu.</string>
+    <string name="capture_photo_unreadable">Es fotu ka ta podu uzadu.</string>
+    <string name="capture_audio_limit">Rejistu dja ten númeru máximu di klip di áudiu permitidu.</string>
+    <string name="capture_audio_too_long">Es klip di áudiu é kumpridu dimás.</string>
+    <string name="capture_audio_unreadable">Es fixeru di áudiu ka ta podu uzadu.</string>
+    <string name="capture_audio_recording_failed">Gravason ka konsigi kumesa. Tenta otu bes.</string>
+    <string name="capture_audio_playback_failed">Es klip di áudiu ka ta podu tokadu.</string>
+</resources>

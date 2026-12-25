@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Akan</string>
+    <string name="languages_group_africa_european">Abibirem – Aborɔfo kasa</string>
+    <string name="languages_group_europe">Yuropu</string>
+    <string name="languages_group_africa_indigenous">Abibirem – kurom kasa</string>
+    <string name="languages_group_central_asia">Asia Mfimfini</string>
+    <string name="languages_group_east_asia">Asia Apueeɛ</string>
+    <string name="languages_group_south_asia">India, Pakistan ne aman a ɛbɛn hɔ</string>
+    <string name="languages_group_latin_america">Latin Amerika</string>
+    <string name="languages_group_middle_east">Apueeɛ Mfimfini</string>
+    <string name="languages_group_southeast_asia">Asia Anaafoɔ Apueeɛ</string>
+    <string name="languages_country_section">%1$s kasa</string>
+    <string name="languages_country_section_unknown">Kasa a yɛkamfo</string>
+</resources>

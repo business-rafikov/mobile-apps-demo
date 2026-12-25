@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ए सही फोन नंबर नो हे। एला सुधारव, या एकर देस चुनव अउ फालतू अंक हटावव।</string>
+    <string name="form_phone_country_choose">देस चुनव</string>
+    <string name="form_phone_country_title">नंबर के देस</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">हाल म बउरे गे</string>
+    <string name="form_phone_country_all">सबो देस अउ इलाका</string>
+    <string name="form_error_required">जरूरी</string>
+    <string name="form_error_not_a_number">नंबर डारव।</string>
+    <string name="form_error_ambiguous_number">ए नंबर साफ नइ हे। दसमलव बर %1$s लगावव अउ हजार के बिभाजक झन लगावव।</string>
+    <string name="form_error_format">फॉर्मेट सही नइ हे।</string>
+    <string name="form_error_below_min">कम से कम %1$s होना चाही।</string>
+    <string name="form_error_above_max">जादा से जादा %1$s होना चाही।</string>
+    <string name="form_error_phone_characters">सिरिफ अंक, +, खाली जगा, डैस अउ ब्रैकेट लगावव।</string>
+    <string name="form_error_email">name@example.com जइसन ईमेल पता डारव।</string>
+    <string name="form_error_no_currency">कोनो मुद्रा तय नइ हे। सेटिंग म एक ठन चुनव।</string>
+    <string name="form_error_scan">ए code काम म नइ आ सकय। फेर पढ़व।</string>
+    <string name="form_error_value">ए मान काम म नइ आ सकय। फेर डारव।</string>
+    <string name="form_error_messenger_no_phone">ए सेवा फोन नंबर ले मनखे मन ल नइ खोजय। यूजरनेम डारव।</string>
+    <string name="form_error_messenger_username">ए यूजरनेम या ID ए सेवा बर सही नइ हे।</string>
+    <string name="form_error_messenger_link">ए लिंक ए सेवा के प्रोफाइल लिंक नो हे।</string>
+    <string name="form_error_messenger_workspace">workspace के नाँव ओकर पता ले डारव (name.slack.com)।</string>
+    <string name="form_error_messenger_name">मैसेंजर के नाँव डारव (50 अक्छर तक)।</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">कम से कम %d अक्छर डारव।</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">जादा से जादा %d अक्छर लगावव।</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">जादा से जादा %d दसमलव अंक लगावव।</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">कम से कम %d बिकल्प चुनव।</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">जादा से जादा %d बिकल्प चुनव।</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">तय नइ</string>
+    <string name="form_boolean_yes">हव</string>
+    <string name="form_boolean_no">नहीं</string>
+    <string name="form_action_clear">मेटावव</string>
+    <string name="form_time_title">बेरा चुनव</string>
+    <string name="form_currency_title">मुद्रा</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">फोन नंबर</string>
+    <string name="form_messenger_kind_username">यूजरनेम</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">मैसेंजर</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">सदस्य ID</string>
+    <string name="form_scan_none">अभी कुछु नइ पढ़े गे</string>
+    <string name="form_scan_read">फोटो ले पढ़व</string>
+    <string name="form_scan_read_again">फेर पढ़व</string>
+    <string name="form_scan_format">फॉर्मेट: %1$s</string>
+    <string name="form_photos_label">फोटो</string>
+    <string name="form_clips_label">ऑडियो क्लिप</string>
+</resources>

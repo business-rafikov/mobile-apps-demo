@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Sinhala (Latin)</string>
+    <string name="languages_group_africa_european">Apprikaawa – yuroopeeya bhaashaa</string>
+    <string name="languages_group_europe">Yuroopaya</string>
+    <string name="languages_group_africa_indigenous">Apprikaawa – deesheeya bhaashaa</string>
+    <string name="languages_group_central_asia">Madhyama aasiyaawa</string>
+    <string name="languages_group_east_asia">Naegenahira aasiyaawa</string>
+    <string name="languages_group_south_asia">Indiyaawa, paakisthaanaya saha asalwaesi ratawal</string>
+    <string name="languages_group_latin_america">Lathin aemarikaawa</string>
+    <string name="languages_group_middle_east">Mada peradiga</string>
+    <string name="languages_group_southeast_asia">Agnidiga aasiyaawa</string>
+    <string name="languages_country_section">%1$s hi bhaashaa</string>
+    <string name="languages_country_section_unknown">Yojitha bhaashaa</string>
+</resources>

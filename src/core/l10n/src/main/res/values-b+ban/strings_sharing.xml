@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Lianan…</string>
+    <string name="sharing_target_save">Simpen ring piranti</string>
+    <string name="sharing_subject">%1$s – ékspor data, %2$s</string>
+    <string name="sharing_body">Berkas lampiran: %2$s, cathetan: %1$d</string>
+    <string name="sharing_large_file">Berkas puniki ageng (%1$s). Akéh layanan email nulak lampiran langkungan ring 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi puniki nénten prasida kaungkab. Pilih sané lianan.</string>
+    <string name="sharing_file_expired">Berkas sampun nénten wénten. Karyanin malih.</string>
+    <string name="sharing_saved">Berkas sampun kasimpen</string>
+    <string name="sharing_save_failed">Berkas nénten prasida kasimpen. Cobin malih.</string>
+    <string name="sharing_history_title">File sane kaekspor miwah kabagi</string>
+    <string name="sharing_history_empty">Durung wenten file</string>
+    <string name="sharing_history_note">Daftar puniki nénten nyinahang napiké file sampun rauh.</string>
+    <string name="sharing_history_other_app">Aplikasi lianan</string>
+    <string name="sharing_history_encrypted">Kaenkripsi</string>
+</resources>

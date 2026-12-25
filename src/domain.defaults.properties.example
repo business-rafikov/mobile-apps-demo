@@ -1,0 +1,32 @@
+# domain.defaults.properties.example (master-owned template for the local domain.defaults.properties)
+# Documentation: claude/dev/local-environment.md and claude/main/branches.md → "Domain properties files", "Key reference".
+
+# --- Identity ----------------------------------------------------------------------
+domainId=master
+applicationId=com.acme.businessdatamanager.master
+appShortName=BusinessDataManager-Master
+
+# --- Domain ------------------------------------------------------------------------
+domainModule=:domain:master
+
+# --- Versioning --------------------------------------------------------------------
+domainRevision=0
+
+# --- Localization ------------------------------------------------------------------
+supportedLanguages=en,fr,es,pt,ar,am,om,so,mg,sw,ln,tr,pa,ur,hi,mr,te,ta,bn,gu,kn,or,ml,si,zh-Hans,ja,ko,id,vi,lo,km,th,fil,mn,kk,ky,uz,tg,fa-AF,ps,sd,ha,yo,ig,zu,ff,ak,bm,wo,ti,lg,ktu,xh,sn,ny,umb,din,ee,fon,ki,aa,st,tn,bem,dje,ts,mai,ne,as,ks,bal,ht,qu,gn,ay,nah,zgh,rw,rn,af,nso,lua,sg,kri,ms,jv,su,ceb,hy,ka,nd,ss,mad,ilo,hil,min,tet,ace,ban,pag,bjn,war,bcl,pam,mww,nr,ve,luo,kab,kg,gaa,tum,kea,crs,wes,awa,mwr,doi,gom,hne,mag,skr,dv,lus,bo,yue,pa-Latn,ur-Latn,hi-Latn,mr-Latn,te-Latn,ta-Latn,bn-Latn,gu-Latn,kn-Latn,or-Latn,ml-Latn,si-Latn,ps-Latn,sd-Latn,mai-Latn,ne-Latn,as-Latn,ks-Latn,bal-Latn,zgh-Latn,awa-Latn,mwr-Latn,doi-Latn
+
+# --- Support & legal ---------------------------------------------------------------
+supportEmail=support@acme.example
+legalCompanyName=ACME Ltd.
+legalCompanyAddress=Street 1, City, Country
+legalEffectiveDate=2026-09-30
+legalGoverningLaw=Country
+legalCourts=City, Country
+legalLiabilityCap=1 USD
+
+# --- Developer contacts ------------------------------------------------------------
+developerWhatsapp=
+developerTelegram=acme_support
+
+# --- Release guard -----------------------------------------------------------------
+requiredForRelease=domainId,applicationId,appShortName,domainModule

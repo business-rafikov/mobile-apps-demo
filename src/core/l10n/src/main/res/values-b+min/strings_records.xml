@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Alun ado catatan</string>
+    <string name="records_empty_body_add">Catatan nan Sanak tambahan ka tampak di siko.</string>
+    <string name="records_load_failed">Catatan indak dapek dimuek.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Apo sajo</string>
+    <string name="records_no_match">Indak ado catatan nan cocok jo pancarian atau filter Sanak.</string>
+    <string name="records_clear_search_and_filters">Hapuih pancarian jo filter</string>
+    <string name="records_delete_title">Hapuih catatan iko?</string>
+    <string name="records_delete_body">Foto, klip audio, tautan jo parubahan nan alun disimpan juo ka dihapuih. Iko indak dapek dibatalan.</string>
+    <string name="records_delete_photos">Foto: %1$d</string>
+    <string name="records_delete_clips">Klip audio: %1$d</string>
+    <string name="records_delete_many_title">Hapuih catatan nan dipiliah?</string>
+    <string name="records_delete_many_body">Foto, klip audio, tautan jo parubahan nan alun disimpan juo ka dihapuih. Iko indak dapek dibatalan.</string>
+    <string name="records_selected_count">Dipiliah: %1$d</string>
+    <string name="records_select_all">Piliah sadonyo</string>
+    <string name="records_delete_failed">Indak dapek mahapuih. Cubo baliak.</string>
+    <string name="records_missing">Catatan iko alah indak ado lai.</string>
+    <string name="records_item_none">Indak ado catatan</string>
+    <string name="records_item_choose">Piliah catatan</string>
+    <string name="records_filter_more">Filter lain</string>
+    <string name="records_filter_form_body">Manampakkan catatan nan cocok jo paliang saketek satu piliahan di satiok kalompok nan Sanak pakai. Kategori tamasuak subkategorinyo.</string>
+    <string name="records_filter_task_types">Jinih karajo</string>
+    <string name="records_filter_apply">Tampakkan catatan</string>
+</resources>

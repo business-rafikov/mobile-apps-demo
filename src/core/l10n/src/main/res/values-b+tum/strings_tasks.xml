@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Palije milimo</string>
+    <string name="tasks_empty_body">Milimo iyo mwasazgamo yiwonekenge apa.</string>
+    <string name="tasks_no_match">Palije mulimo uwo ukukolerana na ivyo mukupenja.</string>
+    <string name="tasks_new_title">Mulimo uphya</string>
+    <string name="tasks_show_done">Longorani milimo iyo yamara</string>
+    <string name="tasks_description_label">Kulongosora</string>
+    <string name="tasks_details_label">Vyakulongosoka</string>
+    <string name="tasks_severity_label">Uzito</string>
+    <string name="tasks_severity_standard">Wa nyengo zose</string>
+    <string name="tasks_severity_important">Wakukhumbikwa</string>
+    <string name="tasks_severity_critical">Wakukhumbikwa chomene</string>
+    <string name="tasks_type_task">Mulimo</string>
+    <string name="tasks_type_issue">Suzgo</string>
+    <string name="tasks_deadline_label">Zuŵa laumaliro</string>
+    <string name="tasks_cost_label">Mtengo</string>
+    <string name="tasks_done_label">Wamara</string>
+    <string name="tasks_assignee_label">Wakugwira</string>
+    <string name="tasks_assignee_choose">Sankhani wakugwira</string>
+    <string name="tasks_item_choose">Sankhani milimo</string>
+</resources>

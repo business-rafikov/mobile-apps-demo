@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Wala pang tala</string>
+    <string name="records_empty_body_add">Lalabas dito ang mga talang idinagdag mo.</string>
+    <string name="records_load_failed">Hindi ma-load ang mga tala.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Ayos: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Kahit ano</string>
+    <string name="records_no_match">Walang talang tumutugma sa iyong paghahanap o mga filter.</string>
+    <string name="records_clear_search_and_filters">I-clear ang paghahanap at filter</string>
+    <string name="records_delete_title">Burahin ang talang ito?</string>
+    <string name="records_delete_body">Mabubura rin ang mga larawan, audio clip, link at hindi pa naka-save na pagbabago nito. Hindi na ito maaaring bawiin.</string>
+    <string name="records_delete_photos">Larawan: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Burahin ang mga napiling tala?</string>
+    <string name="records_delete_many_body">Mabubura rin ang kanilang mga larawan, audio clip, link at hindi pa naka-save na pagbabago. Hindi na ito maaaring bawiin.</string>
+    <string name="records_selected_count">Napili: %1$d</string>
+    <string name="records_select_all">Piliin lahat</string>
+    <string name="records_delete_failed">Hindi nabura. Subukan ulit.</string>
+    <string name="records_missing">Wala na ang talang ito.</string>
+    <string name="records_item_none">Walang tala</string>
+    <string name="records_item_choose">Pumili ng mga tala</string>
+    <string name="records_filter_more">Higit pang filter</string>
+    <string name="records_filter_form_body">Ipinapakita ang mga talang tumutugma sa kahit isang pinili sa bawat grupong ginagamit mo. Kasama sa kategorya ang mga subkategorya nito.</string>
+    <string name="records_filter_task_types">Mga uri ng gawain</string>
+    <string name="records_filter_apply">Ipakita ang mga tala</string>
+</resources>

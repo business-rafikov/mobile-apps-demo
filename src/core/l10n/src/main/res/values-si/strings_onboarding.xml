@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ඔබගේ භාෂාව තෝරන්න</string>
+    <string name="onboarding_continue">ඉදිරියට යන්න</string>
+    <string name="onboarding_adult_title">ඔබගේ වයස අවුරුදු 18 හෝ ඊට වැඩිද?</string>
+    <string name="onboarding_adult_body">මෙම ඇප් එක වැඩිහිටියන් සඳහා පමණි. කරුණාකර ඔබගේ වයස අවුරුදු 18 හෝ ඊට වැඩි බව තහවුරු කරන්න.</string>
+    <string name="onboarding_adult_yes">ඔව්, මට වයස 18+</string>
+    <string name="onboarding_adult_no">නැත</string>
+    <string name="onboarding_not_adult_title">වැඩිහිටියන් සඳහා පමණි</string>
+    <string name="onboarding_not_adult_body">මෙම ඇප් එක භාවිත කිරීමට ඔබගේ වයස අවුරුදු 18 හෝ ඊට වැඩි විය යුතුය.</string>
+    <string name="onboarding_close_app">ඇප් එක වසන්න</string>
+    <string name="onboarding_terms_title">නියමයන් සහ රහස්‍යතාව</string>
+    <string name="onboarding_terms_body">කරුණාකර පහත ඇති සෑම ලේඛනයක්ම විවෘත කර කියවන්න. පිළිගන්න තට්ටු කිරීමෙන් ඔබ භාවිත නියමයන්ට එකඟ වන අතර රහස්‍යතා ප්‍රතිපත්තිය කියවූ බව තහවුරු කරයි.</string>
+    <string name="onboarding_terms_updated_title">යාවත්කාලීන කළ නියමයන්</string>
+    <string name="onboarding_terms_updated_body">අපගේ නීතිමය ලේඛන වෙනස් වී ඇත. කරුණාකර පහත ඇති සෑම ලේඛනයක්ම විවෘත කර කියවා, ඇප් එක දිගටම භාවිත කිරීමට පිළිගන්න තට්ටු කරන්න.</string>
+    <string name="onboarding_terms_opened">විවෘත කළා</string>
+    <string name="onboarding_terms_not_opened">තවම විවෘත කර නැත</string>
+    <string name="onboarding_terms_open_hint">පිළිගන්න සක්‍රිය කිරීමට සෑම ලේඛනයක්ම විවෘත කරන්න.</string>
+    <string name="onboarding_terms_accept">පිළිගන්න</string>
+    <string name="onboarding_encryption_title">ඔබගේ දත්ත සහ සංකේතනය</string>
+    <string name="onboarding_encryption_body">පෙරනිමියෙන් ඔබගේ දත්ත මෙම උපාංගයේ සංකේතනයකින් තොරව ගබඩා වේ. ඔබට සංකේතනය අවශ්‍ය නම්, සංවේදී දත්ත ඇතුළත් කිරීමට පෙර එය සක්‍රිය කරන්න: වරක් සංකේතනයකින් තොරව ගබඩා කළ දත්ත පසුව උපාංගයේ ගබඩාවෙන් විශ්වාසදායක ලෙස මකා දැමිය නොහැක.</string>
+    <string name="onboarding_encryption_turn_on">සංකේතනය සක්‍රිය කරන්න</string>
+    <string name="onboarding_encryption_not_now">දැන් නොවේ</string>
+    <string name="onboarding_region_title">රට සහ මුදල් ඒකකය</string>
+    <string name="onboarding_region_body">සංඛ්‍යා, දින සහ දුරකථන අංක පෙන්වන ආකාරය තීරණය කරන්නේ ඔබේ රටයි. යෙදුමේ සියලු මුදල් සඳහා මෙම මුදල් ඒකකය භාවිත වේ.</string>
+    <string name="onboarding_region_country_label">රට හෝ කලාපය</string>
+    <string name="onboarding_region_currency_choose">මුදල් ඒකකය තෝරන්න</string>
+</resources>

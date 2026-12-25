@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">शून्य सूं भाग</string>
+    <string name="calculation_error_overflow">संख्या घणी बड़ी है</string>
+    <string name="calculation_error_invalid_input">गलत जाणकारी</string>
+    <string name="calculation_verify_results">सरकारी काम में लेवण सूं पैली नतीजा जांच लो।</string>
+</resources>

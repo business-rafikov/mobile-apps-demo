@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Abhi koi zumra nahin</string>
+    <string name="categories_empty_body">Aap ke shaamil kiye zumray yahan nazar aayenge. Har zumray ke zeli zumray ho sakte hain.</string>
+    <string name="categories_no_match">Aap ki talaash se koi zumra mail nahin khata.</string>
+    <string name="categories_new_title">Naya zumra</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Bunyaadi zumra</string>
+    <string name="categories_parent_none">Koi nahin (sab se ooper)</string>
+    <string name="categories_parent_locked">Is zumray ke zeli zumray hain, is liye yeh sab se ooper rehta hai.</string>
+    <string name="categories_unsaved_body">Is zumray mein aap ki tabdeeliyan abhi mehfooz nahin hui. Abhi bahar jaane par yeh zaya ho jaayengi.</string>
+    <string name="categories_save_failed">Zumra mehfooz nahin ho saka. Phir se koshish karein.</string>
+    <string name="categories_missing">Yeh zumra ab maujood nahin.</string>
+    <string name="categories_delete_title">Kya yeh zumra hata dein?</string>
+    <string name="categories_delete_body">Is ke zeli zumray bhi hat jaayenge. Records baqi rahenge; un se sirf yeh zumray hat jaayenge. Ise wapas nahin kiya ja sakta.</string>
+    <string name="categories_delete_subcategories">Zeli zumray: %1$d</string>
+    <string name="categories_delete_items">Munsalik records: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Koi zumra nahin</string>
+    <string name="categories_item_choose">Zumray muntakhab karein</string>
+</resources>

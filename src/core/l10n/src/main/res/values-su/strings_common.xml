@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Balik</string>
+    <string name="common_busy">Keur diolah…</string>
+    <string name="common_busy_still_working">Masih diolah. Ieu bisa butuh waktu sakedap.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Bolay</string>
+    <string name="common_search_label">Paluruh</string>
+    <string name="common_search_nothing_found">Teu aya anu kapanggih</string>
+    <string name="common_action_retry">Cobian deui</string>
+    <string name="common_action_home">Tepas</string>
+    <string name="common_action_filter">Saring</string>
+    <string name="common_action_add_new">Tambihan anyar</string>
+    <string name="common_action_delete">Hapus</string>
+    <string name="common_action_done">Réngsé</string>
+    <string name="common_action_export">Ékspor</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Keur dibolaykeun…</string>
+    <string name="common_progress_cancel_title">Eureunkeun ayeuna?</string>
+    <string name="common_progress_cancel_body">Nu geus digawé bakal dipiceun.</string>
+    <string name="common_progress_cancel_confirm">Eureunkeun</string>
+    <string name="common_progress_cancel_keep">Teruskeun</string>
+</resources>

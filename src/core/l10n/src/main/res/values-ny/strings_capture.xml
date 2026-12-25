@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kuwerenga QR</string>
+    <string name="capture_qr_tips_body">QR imawerengedwa pa chipangizochi kuchokera pa chithunzi chanu. Kuti mupeze zotsatira zabwino:\n• Jambulani QR imodzi yokha. Ngati chithunzi chili ndi ma QR ambiri osiyana, palibe imene idzawerengedwe.\n• Ikani QR yonse m\'chithunzi, ndi malire owala ozungulira.\n• Onetsetsani kuti QR ikuwoneka bwino, ili ndi kuwala kokwanira, si yaing\'ono kwambiri ndipo yajambulidwa kuchokera kutsogolo.\n• Pewani kuwala kobwerera, mapindo ndi malo opindika.\nMa QR ena sangawerengedwe: owonongeka kapena okongoletsedwa kwambiri (logo yaikulu, kusiyana kochepa kwa mitundu), mitundu yaing\'ono monga Micro QR ndi QR ya makona anayi yaitali, ma QR ogawidwa m\'zigawo zambiri zolumikizana, ndi mitundu ina ya bakodi.</string>
+    <string name="capture_barcode_tips_title">Kuwerenga bakodi</string>
+    <string name="capture_barcode_tips_body">Bakodi imawerengedwa pa chipangizochi kuchokera pa chithunzi chanu. Kuti mupeze zotsatira zabwino:\n• Jambulani bakodi imodzi yokha. Ngati chithunzi chili ndi mabakodi ambiri osiyana, palibe imene idzawerengedwe.\n• Ikani bakodi yonse m\'chithunzi, kuphatikiza malire owala mbali zonse ziwiri.\n• Gwirani kamera molunjika komanso pafupi mokwanira kuti mizere idzaze gawo lalikulu la m\'lifupi mwa chithunzi, ndipo onetsetsani kuti ikuwoneka bwino.\n• Pewani kuwala kobwerera ndi malo opindika.\nMabakodi ena sangawerengedwe: owonongeka, odulidwa kapena aang\'ono kwambiri, mabakodi osanjikizana, ndi makodi a 2D monga QR.</string>
+    <string name="capture_action_save">Sungani</string>
+    <string name="capture_saved">Mbiri yasungidwa</string>
+    <string name="capture_save_failed">Mbiri sinathe kusungidwa. Yesaninso.</string>
+    <string name="capture_unsaved_title">Taya zomwe mwalowetsa?</string>
+    <string name="capture_unsaved_body">Mbiri iyi sinasungidwebe. Mukatuluka tsopano, zomwe mwalowetsa zidzatayika.</string>
+    <string name="capture_unsaved_discard">Taya</string>
+    <string name="capture_unsaved_keep">Pitirizani kusintha</string>
+    <string name="capture_draft_resume_text">Muli ndi mbiri yosasungidwa kuyambira %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Muli ndi zosintha zosasungidwa kuyambira %1$s.</string>
+    <string name="capture_draft_resume">Pitirizani</string>
+    <string name="capture_draft_discard">Itayeni</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Chithunzi %1$d mwa %2$d</item>
+        <item quantity="other">Zithunzi %1$d mwa %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Onjezani chithunzi chosachepera %d.</item>
+        <item quantity="other">Onjezani zithunzi zosachepera %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Jambulani chithunzi</string>
+    <string name="capture_photo_choose">Sankhani zithunzi</string>
+    <string name="capture_photo_description">Chithunzi %1$d</string>
+    <string name="capture_attachment_earlier">Kutsogolo</string>
+    <string name="capture_attachment_later">Kumbuyo</string>
+    <string name="capture_attachment_remove">Chotsani</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Mawu %1$d mwa %2$d</item>
+        <item quantity="other">Mawu %1$d mwa %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Onjezani mawu osachepera %d.</item>
+        <item quantity="other">Onjezani mawu osachepera %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Mpaka %1$s pa mawu aliwonse</string>
+    <string name="capture_audio_clip">Mawu %1$d, %2$s</string>
+    <string name="capture_audio_play">Sewerani</string>
+    <string name="capture_audio_stop_playback">Imitsani</string>
+    <string name="capture_audio_record">Jambulani mawu</string>
+    <string name="capture_audio_choose">Sankhani mafayilo a mawu</string>
+    <string name="capture_audio_recording">Kujambula %1$s</string>
+    <string name="capture_audio_stop_recording">Imitsani</string>
+    <string name="capture_media_processing">Ikukonza…</string>
+    <string name="capture_microphone_title">Maikolofoni</string>
+    <string name="capture_microphone_explanation">Kuti ijambule mawu, pulogalamuyi ikufunika maikolofoni. Imajambula pokhapokha mukujambula mawu, ndipo imasunga mawuwo pa chipangizochi.</string>
+    <string name="capture_microphone_continue">Pitirizani</string>
+    <string name="capture_microphone_off">Maikolofoni yatsekedwa pa pulogalamuyi, choncho siyingathe kujambula. Mutha kuyitsegula m\'makonzedwe a pulogalamu, kapena kuwonjezera mafayilo a mawu m\'malo mwake.</string>
+    <string name="capture_microphone_settings">Tsegulani makonzedwe</string>
+    <string name="capture_scan_take_picture">Jambulani chithunzi</string>
+    <string name="capture_scan_choose_picture">Sankhani chithunzi</string>
+    <string name="capture_scan_not_found">Palibe kodi yopezeka m\'chithunzi. Onani malangizo ndipo yesaninso.</string>
+    <string name="capture_scan_several">Chithunzi chili ndi makodi ambiri. Jambulani kodi imodzi yokha.</string>
+    <string name="capture_scan_unreadable">Chithunzichi sichingawerengedwe.</string>
+    <string name="capture_photo_limit">Mbiri ili kale ndi zithunzi zochuluka zololedwa.</string>
+    <string name="capture_photo_unreadable">Chithunzichi sichingagwiritsidwe ntchito.</string>
+    <string name="capture_audio_limit">Mbiri ili kale ndi mawu ochuluka ololedwa.</string>
+    <string name="capture_audio_too_long">Mawu awa ndi aatali kwambiri.</string>
+    <string name="capture_audio_unreadable">Fayilo ya mawu iyi singagwiritsidwe ntchito.</string>
+    <string name="capture_audio_recording_failed">Kujambula sikunathe kuyamba. Yesaninso.</string>
+    <string name="capture_audio_playback_failed">Mawu awa sangasewedwe.</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR پڑھݨ</string>
+    <string name="capture_qr_tips_body">QR ایں ڈیوائس تے تہاݙی فوٹو کنوں پڑھیا ویندا ہے۔ چنگے نتیجے کیتے:\n• صرف ہک QR دی فوٹو چھکو۔ جے فوٹو وچ کئی وکھرے وکھرے QR ݙسدے ہوون، تاں کوئی وی نہ پڑھیا ویسی۔\n• پورا QR فوٹو وچ رکھو، اوندے چودھار دے چٹے کنارے سمیت۔\n• ݙیکھ گھنو جو QR صاف ہووے، روشنی پوری ہووے، ٻہوں نکا نہ ہووے تے سامݨے کنوں چھکیا ڳیا ہووے۔\n• چمک، وٹ تے ٹیڈھی سطح کنوں بچو۔\nکجھ QR نہیں پڑھے ونڄ سڳدے: ترٹے ہوئے یا ٻہوں سجائے ہوئے (وݙے لوگو، گھٹ کنٹراسٹ)، نکیاں قسماں جیویں Micro QR تے لمبا QR، کئی جڑے ہوئے code وچ ونڈے ہوئے QR، تے ٻئی قسم دے barcode۔</string>
+    <string name="capture_barcode_tips_title">barcode پڑھݨ</string>
+    <string name="capture_barcode_tips_body">barcode ایں ڈیوائس تے تہاݙی فوٹو کنوں پڑھیا ویندا ہے۔ چنگے نتیجے کیتے:\n• صرف ہک barcode دی فوٹو چھکو۔ جے فوٹو وچ کئی وکھرے وکھرے barcode ݙسدے ہوون، تاں کوئی وی نہ پڑھیا ویسی۔\n• پورا barcode فوٹو وچ رکھو، ݙوہاں سریاں دے چٹے کنارے سمیت۔\n• کیمرہ سدھا پکڑو تے اتنا نیڑے رکھو جو لکیراں فوٹو دی چوڑائی دا وݙا حصہ بھر ݙیون، تے ݙیکھ گھنو جو او صاف ہوون۔\n• چمک تے ٹیڈھی سطح کنوں بچو۔\nکجھ barcode نہیں پڑھے ونڄ سڳدے: ترٹے ہوئے، کٹے ہوئے یا ٻہوں نکے، ہک ٻئے اتے رکھے ہوئے barcode، تے 2D code جیویں QR۔</string>
+    <string name="capture_action_save">محفوظ کرو</string>
+    <string name="capture_saved">ریکارڈ محفوظ تھی ڳیا</string>
+    <string name="capture_save_failed">ریکارڈ محفوظ نہیں تھی سڳیا۔ ولا کوشش کرو۔</string>
+    <string name="capture_unsaved_title">بھریاں چیزاں ہٹاؤں؟</string>
+    <string name="capture_unsaved_body">ایہ ریکارڈ اڄݨ محفوظ کائنی تھیا۔ جے تساں ہݨ ونڄو، تاں تہاݙیاں بھریاں چیزاں گم تھی ویسن۔</string>
+    <string name="capture_unsaved_discard">ہٹاؤ</string>
+    <string name="capture_unsaved_keep">تبدیلی جاری رکھو</string>
+    <string name="capture_draft_resume_text">تہاݙے کول %1$s دا ہک غیر محفوظ ریکارڈ ہے۔</string>
+    <string name="capture_draft_resume_changes_text">تہاݙے کول %1$s دیاں غیر محفوظ تبدیلیاں ہن۔</string>
+    <string name="capture_draft_resume">جاری رکھو</string>
+    <string name="capture_draft_discard">ایکوں ہٹاؤ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%2$d وچوں %1$d فوٹو</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">گھٹ توں گھٹ %d فوٹو شامل کرو۔</item>
+    </plurals>
+    <string name="capture_photo_take">فوٹو چھکو</string>
+    <string name="capture_photo_choose">فوٹو چݨو</string>
+    <string name="capture_photo_description">فوٹو %1$d</string>
+    <string name="capture_attachment_earlier">پہلے</string>
+    <string name="capture_attachment_later">بعد وچ</string>
+    <string name="capture_attachment_remove">ہٹاؤ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%2$d وچوں %1$d آڈیو کلپ</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">گھٹ توں گھٹ %d آڈیو کلپ شامل کرو۔</item>
+    </plurals>
+    <string name="capture_audio_max_duration">ہر کلپ %1$s تئیں</string>
+    <string name="capture_audio_clip">کلپ %1$d، %2$s</string>
+    <string name="capture_audio_play">چلاؤ</string>
+    <string name="capture_audio_stop_playback">روکو</string>
+    <string name="capture_audio_record">ریکارڈ کرو</string>
+    <string name="capture_audio_choose">آڈیو فائلاں چݨو</string>
+    <string name="capture_audio_recording">ریکارڈنگ %1$s</string>
+    <string name="capture_audio_stop_recording">روکو</string>
+    <string name="capture_media_processing">پروسیس تھیندا پئے…</string>
+    <string name="capture_microphone_title">مائیکروفون</string>
+    <string name="capture_microphone_explanation">آڈیو کلپ ریکارڈ کرݨ کیتے ایں ایپ کوں مائیکروفون تئیں رسائی چاہیدی ہے۔ ایہ صرف تݙاں ریکارڈ کریندی ہے جݙاں تساں کلپ ریکارڈ کریندے ہو، تے کلپ ایں ڈیوائس تے رکھیندی ہے۔</string>
+    <string name="capture_microphone_continue">اڳوں ودھو</string>
+    <string name="capture_microphone_off">ایں ایپ کیتے مائیکروفون تئیں رسائی بند ہے، ایں کیتے ایہ ریکارڈ نہیں کر سڳدی۔ تساں ایپ سیٹنگ وچ ایکوں چالو کر سڳدے ہو، یا آڈیو فائلاں شامل کر سڳدے ہو۔</string>
+    <string name="capture_microphone_settings">سیٹنگ کھولو</string>
+    <string name="capture_scan_take_picture">فوٹو چھکو</string>
+    <string name="capture_scan_choose_picture">فوٹو چݨو</string>
+    <string name="capture_scan_not_found">فوٹو وچ کوئی code نہیں لبھیا۔ مشورے ݙیکھو تے ولا کوشش کرو۔</string>
+    <string name="capture_scan_several">فوٹو وچ کئی code ہن۔ صرف ہک code دی فوٹو چھکو۔</string>
+    <string name="capture_scan_unreadable">ایہ فوٹو نہیں پڑھی ونڄ سڳدی۔</string>
+    <string name="capture_photo_limit">ریکارڈ وچ پہلے ای سبھ توں ودھ منظور فوٹو ہن۔</string>
+    <string name="capture_photo_unreadable">ایہ فوٹو ورتی نہیں ونڄ سڳدی۔</string>
+    <string name="capture_audio_limit">ریکارڈ وچ پہلے ای سبھ توں ودھ منظور آڈیو کلپ ہن۔</string>
+    <string name="capture_audio_too_long">ایہ آڈیو کلپ ٻہوں لمبی ہے۔</string>
+    <string name="capture_audio_unreadable">ایہ آڈیو فائل ورتی نہیں ونڄ سڳدی۔</string>
+    <string name="capture_audio_recording_failed">ریکارڈنگ شروع نہیں تھی سڳی۔ ولا کوشش کرو۔</string>
+    <string name="capture_audio_playback_failed">ایہ آڈیو کلپ نہیں چل سڳدی۔</string>
+</resources>

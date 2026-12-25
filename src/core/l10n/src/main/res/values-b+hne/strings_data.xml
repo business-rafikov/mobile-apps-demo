@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बैकअप बनावव</string>
+    <string name="data_backup_content">बैकअप म तुंहर जम्मो रिकॉर्ड, फोटो अउ ऑडियो क्लिप रथे, फेर सेटिंग नइ रहय।</string>
+    <string name="data_operation_running">दूसर काम अभी चलत हे। ओकर पूरा होवत ले अगोरव।</string>
+    <string name="data_restore">बैकअप ले वापिस लानव</string>
+    <string name="data_restore_choose">बैकअप फाइल चुनव</string>
+    <string name="data_restore_wrong_password">पासवर्ड गलत हे</string>
+    <string name="data_restore_not_backup">ये फाइल खराब हे या ये ऐप के बैकअप नोहय।</string>
+    <string name="data_restore_newer">ये बैकअप ऐप के नवा संस्करण ले बने हे। पहिली ऐप ल अपडेट करव।</string>
+    <string name="data_restore_merge">मौजूदा डेटा म जोड़व</string>
+    <string name="data_restore_merge_text">कहूँ रिकॉर्ड दूनों म हे, त आखिरी बार बदले संस्करण ल रखे जाथे।</string>
+    <string name="data_restore_replace">मौजूदा डेटा ल बदलव</string>
+    <string name="data_restore_replace_text">ऐप म अभी मौजूद जम्मो डेटा ल पहिली मेटाय जाथे।</string>
+    <string name="data_restore_done">बैकअप वापिस आ गे।</string>
+    <string name="data_restore_links">फोन के संपर्क ले अब नइ जुड़े संपर्क: %1$d</string>
+    <string name="data_retention_keep">रिकॉर्ड रखे के समय</string>
+    <string name="data_retention_forever">हमेसा</string>
+    <string name="data_retention_custom">अपन दिन के गिनती</string>
+    <string name="data_retention_interval">समय बीते रिकॉर्ड मेटावव</string>
+    <string name="data_interval_daily">रोज</string>
+    <string name="data_interval_weekly">हर हफ्ता</string>
+    <string name="data_interval_biweekly">हर 2 हफ्ता</string>
+    <string name="data_interval_monthly">हर महीना (30 दिन)</string>
+    <string name="data_retention_tasks">समय बीते काम मेटावव</string>
+    <string name="data_retention_count">अभी मेटाय जाने वाला रिकॉर्ड: %1$s</string>
+    <string name="data_retention_count_tasks">अभी मेटाय जाने वाला काम: %1$s</string>
+    <string name="data_retention_notice">कतको देस म टैक्स अउ लेखा के कानून बेपार के रिकॉर्ड कई साल रखे बर कहिथे। एला माने के जिम्मेदारी तुंहर हे।</string>
+    <string name="data_reminder">बैकअप के सुरता</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">कुछ समय ले बैकअप नइ बने हे। कहूं ये डिवाइस गंवा जाही या बिगड़ जाही, त तुंहर डेटा घलो गंवा जाही।</string>
+    <string name="data_delete_all">जम्मो डेटा मेटावव</string>
+    <string name="data_delete_all_text">ये ऐप के जम्मो डेटा अउ सेटिंग ये डिवाइस ले मेटाय जाही। तुंहर सेव करे या भेजे फाइल बने रइही।</string>
+    <string name="data_storage_alert">स्टोरेज लगभग भर गे हे: %1$s खाली। ए रफ्तार ले जल्दी खतम हो सकत हे। जगा खाली करव, या बैकअप बना के जुन्ना रिकॉर्ड मेटावव या “%2$s” कम करव।</string>
+    <string name="data_storage_settings">स्टोरेज सेटिंग</string>
+    <string name="data_settings_open">डेटा सेटिंग</string>
+    <string name="data_storage_close">बंद करव</string>
+    <string name="data_damaged">ये ऐप के डेटा खराब हो गे हे। कुछु नइ मेटाय गे हे।</string>
+</resources>

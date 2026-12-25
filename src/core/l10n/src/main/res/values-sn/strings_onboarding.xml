@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Sarudza mutauro wako</string>
+    <string name="onboarding_continue">Enderera</string>
+    <string name="onboarding_adult_title">Une makore 18 kana kupfuura?</string>
+    <string name="onboarding_adult_body">App iyi ndeyevakuru chete. Ndapota simbisa kuti une makore 18 kana kupfuura.</string>
+    <string name="onboarding_adult_yes">Hongu, ndine makore 18+</string>
+    <string name="onboarding_adult_no">Kwete</string>
+    <string name="onboarding_not_adult_title">Vakuru chete</string>
+    <string name="onboarding_not_adult_body">Unofanira kuva nemakore 18 kana kupfuura kuti ushandise app iyi.</string>
+    <string name="onboarding_close_app">Vhara app</string>
+    <string name="onboarding_terms_title">Mitemo nezvakavanzika</string>
+    <string name="onboarding_terms_body">Ndapota vhura uverenge gwaro rimwe nerimwe riri pazasi. Nekudzvanya Bvuma, unobvumirana neMitemo Yekushandisa uye unosimbisa kuti waverenga Mutemo Wezvakavanzika.</string>
+    <string name="onboarding_terms_updated_title">Mitemo yakagadziridzwa</string>
+    <string name="onboarding_terms_updated_body">Magwaro edu emutemo achinja. Ndapota vhura uverenge gwaro rimwe nerimwe riri pazasi, wozodzvanya Bvuma kuti urambe uchishandisa app.</string>
+    <string name="onboarding_terms_opened">Rakavhurwa</string>
+    <string name="onboarding_terms_not_opened">Harisati ravhurwa</string>
+    <string name="onboarding_terms_open_hint">Vhura gwaro rimwe nerimwe kuti Bvuma ishande.</string>
+    <string name="onboarding_terms_accept">Bvuma</string>
+    <string name="onboarding_encryption_title">Data yako nekuvharidzira</string>
+    <string name="onboarding_encryption_body">Sezvakajairwa, data yako inochengetwa isina kuvharidzirwa pachishandiso ichi. Kana uchida kuvharidzira, kubatidza usati waisa data inokosha: data yakambochengetwa isina kuvharidzirwa haigone kudzimwa zvakavimbika munzvimbo yekuchengetera yechishandiso gare gare.</string>
+    <string name="onboarding_encryption_turn_on">Batidza kuvharidzira</string>
+    <string name="onboarding_encryption_not_now">Kwete izvozvi</string>
+    <string name="onboarding_region_title">Nyika nemari</string>
+    <string name="onboarding_region_body">Nyika yako ndiyo inotaridza maratidzirwo enhamba, mazuva nenhamba dzefoni. Mari iyi inoshandiswa pamari dzose dziri muapp.</string>
+    <string name="onboarding_region_country_label">Nyika kana dunhu</string>
+    <string name="onboarding_region_currency_choose">Sarudza mari</string>
+</resources>

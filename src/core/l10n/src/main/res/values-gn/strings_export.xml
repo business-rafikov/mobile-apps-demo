@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formato</string>
+    <string name="export_file_summary">Ñemombyky</string>
+    <string name="export_file_created">Ojejapo</string>
+    <string name="export_count">Jehaikuéra: %1$d</string>
+    <string name="export_format_xlsx">Kuatia papapy (XLSX)</string>
+    <string name="export_format_csv">Tabla ndahasýiva (CSV)</string>
+    <string name="export_format_txt">Jehai ojeleekuaáva (TXT)</string>
+    <string name="export_include_photos">Emoinge ta\'ãnga</string>
+    <string name="export_include_audio">Emoinge audio</string>
+    <string name="export_state_protected">Umi marandurenda oñeñangarekóta ñe\'ẽñemíme.</string>
+    <string name="export_state_unprotected">Umi marandurenda noñeñangarekomo\'ãi. Oimeraẽ ohupytýva ikatu omoñe\'ẽ, avei marandu térã ñanduti veve ñemomba\'apo.</string>
+    <string name="export_password_label">Ñe\'ẽñemi</string>
+    <string name="export_password_show">Ehechauka ñe\'ẽñemi</string>
+    <string name="export_password_hide">Emokañy ñe\'ẽñemi</string>
+    <string name="export_password_generate">Ejapo ñe\'ẽñemi</string>
+    <string name="export_password_too_short">Eipuru %1$d tai térã hetave.</string>
+    <string name="export_password_weak">Ñe\'ẽñemi ikangýva</string>
+    <string name="export_password_medium">Ñe\'ẽñemi mbytegua</string>
+    <string name="export_password_strong">Ñe\'ẽñemi imbaretéva</string>
+    <string name="export_password_guidance">Emondo ñe\'ẽñemi ambue tape rupi, ani marandurenda rape rupi. Ohupytýva oikotevẽ peteĩ programa oipe\'áva marandurenda ZIP oñemboty va\'ekue AES rupi, 7-Zip, WinRAR térã Keka-icha.</string>
+    <string name="export_notice_title">Reguenohẽ mboyve</string>
+    <string name="export_notice_body">• Marandurenda osẽ ko tembipuru\'i ñangarekogui.\n• Nde reime hesegua máva ohupytýta ha mba\'éichapa remondo.\n• Tapicha marandu oñemondóva marandu térã ñanduti veve rupi ikatu oike marandu ñangareko léipe.</string>
+    <string name="export_notice_hide">Ani ehechauka jey</string>
+    <string name="export_create">Ejapo marandurenda</string>
+    <string name="export_phase_preparing">Oñembosako\'ihína…</string>
+    <string name="export_phase_records">Ohaihína jehaikuéra…</string>
+    <string name="export_phase_attachments">Ombojoapyhína ta\'ãnga ha audio…</string>
+    <string name="export_phase_finishing">Oñemohu\'ãhína…</string>
+    <string name="export_failed">Ndaikatúi ojejapo marandurenda. Eha\'ã jey.</string>
+    <string name="export_storage_full">Ndaipóri tenda oĩporãva. Emopotĩ %1$s térã hetave ha eha\'ã jey.</string>
+    <string name="export_ready">Marandurenda oĩma.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

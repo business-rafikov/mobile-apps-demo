@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Error under a phone number field when the number is not valid. The country button appears below it. Max 120 characters. -->
+    <string name="form_phone_error_invalid">Not a valid phone number. Correct it, or choose its country and remove any extra digits.</string>
+    <!-- Button under a phone number field that opens the country list, when no country can be shown yet. Max 30 characters. -->
+    <string name="form_phone_country_choose">Choose country</string>
+    <!-- Title of the dialog listing all countries for a phone number. Max 40 characters. -->
+    <string name="form_phone_country_title">Country of the number</string>
+    <!-- One country in the phone country list, e.g. "Russia +7". %1$s = country name, %2$s = calling code with "+". Keep the order natural for your language. -->
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <!-- Heading above the up to five countries used most recently in phone numbers. Max 40 characters. -->
+    <string name="form_phone_country_recent">Recently used</string>
+    <!-- Heading above the full list of countries and regions for phone numbers. Max 40 characters. -->
+    <string name="form_phone_country_all">All countries and regions</string>
+    <!-- Error under a field that must be filled in. Max 40 characters. -->
+    <string name="form_error_required">Required</string>
+    <!-- Error under a number field when the text is not a number. Max 60 characters. -->
+    <string name="form_error_not_a_number">Enter a number.</string>
+    <!-- Error under a number field when the number could be read in two ways, e.g. "1.234" (one point two three four, or one thousand two hundred thirty-four). %1$s = the decimal separator of the user's language, e.g. ",". Max 120 characters. -->
+    <string name="form_error_ambiguous_number">This number is unclear. Use %1$s for decimals and leave out thousands separators.</string>
+    <!-- Error under a text field that has a required format (e.g., a postal code). Max 60 characters. -->
+    <string name="form_error_format">The format is not valid.</string>
+    <!-- Error under a number or date field below its minimum. %1$s = the minimum, already formatted (number or date). Max 60 characters. -->
+    <string name="form_error_below_min">Must be at least %1$s.</string>
+    <!-- Error under a number or date field above its maximum. %1$s = the maximum, already formatted (number or date). Max 60 characters. -->
+    <string name="form_error_above_max">Must be at most %1$s.</string>
+    <!-- Error under a phone field that keeps the number as typed: only digits, +, spaces, dashes and brackets are allowed. Max 100 characters. -->
+    <string name="form_error_phone_characters">Use only digits, +, spaces, dashes and brackets.</string>
+    <!-- Error under an email field. Max 60 characters. -->
+    <string name="form_error_email">Enter an email address like name@example.com.</string>
+    <!-- Error under a money field when no currency is set in the settings. Max 100 characters. -->
+    <string name="form_error_no_currency">No currency is set. Choose one in Settings.</string>
+    <!-- Error under a field holding a code read from a picture, when the stored code is damaged. Max 80 characters. -->
+    <string name="form_error_scan">This code cannot be used. Read it again.</string>
+    <!-- Error under a field whose stored value is damaged (rare). Max 80 characters. -->
+    <string name="form_error_value">This value cannot be used. Enter it again.</string>
+    <!-- Error under a messenger contact field for a service that cannot find people by phone number. Max 100 characters. -->
+    <string name="form_error_messenger_no_phone">This service does not find people by phone number. Enter the username.</string>
+    <!-- Error under a messenger contact field when the username or ID breaks the service's rules. Max 100 characters. -->
+    <string name="form_error_messenger_username">This username or ID is not valid for this service.</string>
+    <!-- Error under a messenger contact field when a pasted link is not a profile link of this service. Max 100 characters. -->
+    <string name="form_error_messenger_link">This link is not a profile link of this service.</string>
+    <!-- Error under the workspace field of a Slack contact. Max 100 characters. -->
+    <string name="form_error_messenger_workspace">Enter the workspace name from its address (name.slack.com).</string>
+    <!-- Error under the messenger name of a contact on another messenger. Max 80 characters. -->
+    <string name="form_error_messenger_name">Enter the name of the messenger (up to 50 characters).</string>
+    <!-- Error under a text field that is too short. %d = minimum number of characters. -->
+    <plurals name="form_error_too_short">
+        <item quantity="one">Enter at least %d character.</item>
+        <item quantity="other">Enter at least %d characters.</item>
+    </plurals>
+    <!-- Error under a text field that is too long. %d = maximum number of characters. -->
+    <plurals name="form_error_too_long">
+        <item quantity="one">Use at most %d character.</item>
+        <item quantity="other">Use at most %d characters.</item>
+    </plurals>
+    <!-- Error under a number field with too many digits after the decimal separator. %d = the allowed number of decimal places (may be 0). -->
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Use at most %d decimal place.</item>
+        <item quantity="other">Use at most %d decimal places.</item>
+    </plurals>
+    <!-- Error under a multiple-choice field with too few options selected. %d = minimum. -->
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Select at least %d option.</item>
+        <item quantity="other">Select at least %d options.</item>
+    </plurals>
+    <!-- Error under a multiple-choice field with too many options selected. %d = maximum. -->
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Select at most %d option.</item>
+        <item quantity="other">Select at most %d options.</item>
+    </plurals>
+    <!-- Label of a field that must be filled in. %1$s = the field's label. The asterisk marks it as required; keep a marker that is usual in your language. -->
+    <string name="form_label_required">%1$s *</string>
+    <!-- Shown in a field without a value, and the third choice of a Yes / No field. Max 20 characters. -->
+    <string name="form_value_not_set">Not set</string>
+    <!-- Choice of a Yes / No field. Max 15 characters. -->
+    <string name="form_boolean_yes">Yes</string>
+    <!-- Choice of a Yes / No field. Max 15 characters. -->
+    <string name="form_boolean_no">No</string>
+    <!-- Button under a date, choice or code field that removes its value. Max 20 characters. -->
+    <string name="form_action_clear">Clear</string>
+    <!-- Title of the dialog for choosing the time of a date-and-time field. Max 40 characters. -->
+    <string name="form_time_title">Choose the time</string>
+    <!-- Title of the list of all currencies in a currency field. Max 40 characters. -->
+    <string name="form_currency_title">Currency</string>
+    <!-- One currency in the currency list. %1$s = currency name, %2$s = its three-letter code, e.g. "Euro (EUR)". -->
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <!-- Choice of a messenger contact field: the contact is given by phone number. Max 20 characters. -->
+    <string name="form_messenger_kind_phone">Phone number</string>
+    <!-- Choice of a messenger contact field: the contact is given by username. Max 20 characters. -->
+    <string name="form_messenger_kind_username">Username</string>
+    <!-- Choice of a messenger contact field, for services that call the username an ID (e.g., WeChat ID, LINE ID). Max 20 characters. -->
+    <string name="form_messenger_kind_id">ID</string>
+    <!-- Field for the name of the messaging service, for a contact on a service the app does not list. Max 30 characters. -->
+    <string name="form_messenger_name_label">Messenger</string>
+    <!-- Field for the Slack workspace (the name in name.slack.com). Max 30 characters. -->
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <!-- Field for the Slack member ID (e.g., U012AB345CD). Max 30 characters. -->
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <!-- Shown in a field for a code read from a picture (QR or barcode) when no code was read yet. Never write "QR code"; use "QR" only. Max 40 characters. -->
+    <string name="form_scan_none">Nothing read yet</string>
+    <!-- Button of a field for a code read from a picture (QR or barcode): take or pick a picture to read it. Never write "QR code"; use "QR" only. Max 30 characters. -->
+    <string name="form_scan_read">Read from picture</string>
+    <!-- Button of a field for a code read from a picture, when a code was already read. Max 30 characters. -->
+    <string name="form_scan_read_again">Read again</string>
+    <!-- Under a barcode read from a picture: its symbology. %1$s = a technical name such as EAN_13 (not translated). Max 40 characters. -->
+    <string name="form_scan_format">Format: %1$s</string>
+    <!-- Heading of the photo section of a task or location form. Max 30 characters. -->
+    <string name="form_photos_label">Photos</string>
+    <!-- Heading of the audio section of a task form. Max 30 characters. -->
+    <string name="form_clips_label">Audio clips</string>
+</resources>

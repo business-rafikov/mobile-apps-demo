@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Dhaanchaa</string>
+    <string name="export_file_summary">Saaraansh</string>
+    <string name="export_file_created">Banaaieko</string>
+    <string name="export_count">Recordharoo: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadhaaran taalikaa (CSV)</string>
+    <string name="export_format_txt">Padhna sakine paath (TXT)</string>
+    <string name="export_include_photos">Photo samaabesh garnuhos</string>
+    <string name="export_include_audio">Audio clip samaabesh garnuhos</string>
+    <string name="export_state_protected">Fileharoo passwordle surakshit hunechhan.</string>
+    <string name="export_state_unprotected">Fileharoo surakshit hune chhainan. File paaune jasukaile padhna sakchha, sandesh waa email sewaale pani.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password dekhaaunuhos</string>
+    <string name="export_password_hide">Password lukaaunuhos</string>
+    <string name="export_password_generate">Password banaaunuhos</string>
+    <string name="export_password_too_short">Kamteemaa %1$d akshar prayog garnuhos.</string>
+    <string name="export_password_weak">Kamajor password</string>
+    <string name="export_password_medium">Madhyam password</string>
+    <string name="export_password_strong">Baliyo password</string>
+    <string name="export_password_guidance">Password filebhandaa pharak maadhyambaata pathaaunuhos. Paaunelaai AES encrypt gariekaa ZIP file kholne program chaahinchha, jastai 7-Zip, WinRAR waa Keka.</string>
+    <string name="export_notice_title">Niryaat garnu aghi</string>
+    <string name="export_notice_body">• File yo appko surakshaabaata baahira jaanchha.\n• Kasle paaunchha ra tapaain kasaree pathaaunuhunchha bhanne jimmewaaree tapaainko ho.\n• Messenger waa emailbaata pathaaieko byaktigat datamaa data surakshaa kaanoon laagoo huna sakchha.</string>
+    <string name="export_notice_hide">Pheri nadekhaaunuhos</string>
+    <string name="export_create">File banaaunuhos</string>
+    <string name="export_phase_preparing">Tayaaree hundaichha…</string>
+    <string name="export_phase_records">Recordharoo lekhindaichhan…</string>
+    <string name="export_phase_attachments">Photo ra audio clip thapindaichhan…</string>
+    <string name="export_phase_finishing">Pooraa hundaichha…</string>
+    <string name="export_failed">File banaauna sakiena. Pheri prayaas garnuhos.</string>
+    <string name="export_storage_full">Paryaapta thaaun chhaina. Kamteemaa %1$s khaalee garer pheri prayaas garnuhos.</string>
+    <string name="export_ready">File tayaar chha.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

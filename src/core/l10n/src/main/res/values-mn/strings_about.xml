@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code нь DENSO WAVE INCORPORATED-ийн бүртгэлтэй барааны тэмдэг юм.</string>
+    <string name="about_legal_terms">Ашиглалтын нөхцөл</string>
+    <string name="about_legal_privacy">Нууцлалын бодлого</string>
+    <string name="about_legal_addendum">Нэмэлт нөхцөл</string>
+    <string name="about_title">Аппын тухай</string>
+    <string name="about_contacts">Хөгжүүлэгчтэй холбогдох</string>
+    <string name="about_contacts_subject">%1$s-ийн тухай асуулт</string>
+    <string name="about_contacts_hint">Мессежийг таны сонгосон аппаар илгээх бөгөөд тухайн аппын нууцлалын бодлого үйлчилнэ. Бусад хүний хувийн мэдээллийг бүү илгээгээрэй.</string>
+    <string name="about_open_failed">Үүнийг нээх апп алга.</string>
+    <string name="about_copy">Хуулах</string>
+    <string name="about_version">Аппын хувилбар</string>
+    <string name="about_copyright">© %1$s %2$s. Бүх эрх хуулиар хамгаалагдсан.</string>
+    <string name="about_licences">Нээлттэй эхийн лиценз</string>
+    <string name="about_diagnostics_send">Оношилгоо илгээх</string>
+    <string name="about_diagnostics_clear">Оношилгооны бүртгэл арилгах</string>
+    <string name="about_diagnostics_preview">Яг үүнийг илгээнэ.</string>
+    <string name="about_diagnostics_empty">Бүртгэл хоосон байна.</string>
+</resources>

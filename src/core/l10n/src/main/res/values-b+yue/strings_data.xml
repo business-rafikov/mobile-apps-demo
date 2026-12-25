@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">建立備份</string>
+    <string name="data_backup_content">備份包括你所有記錄、相同錄音，但唔包括設定。</string>
+    <string name="data_operation_running">另一個工作仲進行緊。請等佢完成。</string>
+    <string name="data_restore">由備份還原</string>
+    <string name="data_restore_choose">揀備份檔案</string>
+    <string name="data_restore_wrong_password">密碼錯誤</string>
+    <string name="data_restore_not_backup">呢個檔案已損壞，或者唔係呢個應用程式嘅備份。</string>
+    <string name="data_restore_newer">呢個備份係用較新版本嘅應用程式建立。請先更新應用程式。</string>
+    <string name="data_restore_merge">加入現有資料</string>
+    <string name="data_restore_merge_text">如果兩邊都有同一個記錄，會保留最後更改嘅版本。</string>
+    <string name="data_restore_replace">取代現有資料</string>
+    <string name="data_restore_replace_text">應用程式入面而家嘅所有資料會先被刪除。</string>
+    <string name="data_restore_done">備份已還原。</string>
+    <string name="data_restore_links">唔再連結手機聯絡人嘅聯絡人：%1$d</string>
+    <string name="data_retention_keep">記錄保留時間</string>
+    <string name="data_retention_forever">永久</string>
+    <string name="data_retention_custom">自訂日數</string>
+    <string name="data_retention_interval">刪除過期記錄</string>
+    <string name="data_interval_daily">每日</string>
+    <string name="data_interval_weekly">每星期</string>
+    <string name="data_interval_biweekly">每2個星期</string>
+    <string name="data_interval_monthly">每月（30日）</string>
+    <string name="data_retention_tasks">刪除過期任務</string>
+    <string name="data_retention_count">而家會刪除嘅記錄：%1$s</string>
+    <string name="data_retention_count_tasks">而家會刪除嘅任務：%1$s</string>
+    <string name="data_retention_notice">喺好多國家，稅務同會計法例都要求保留業務記錄好幾年。你有責任遵守呢啲法例。</string>
+    <string name="data_reminder">備份提醒</string>
+    <string name="data_reminder_off">關</string>
+    <string name="data_reminder_text">已經有一段時間冇備份。如果呢部裝置唔見咗或者壞咗，你嘅資料都會冇埋。</string>
+    <string name="data_delete_all">刪除所有資料</string>
+    <string name="data_delete_all_text">呢個應用程式嘅所有資料同設定都會喺呢部裝置刪除。你已經儲存或者傳送咗嘅檔案會保留。</string>
+    <string name="data_storage_alert">儲存空間差唔多滿：淨返 %1$s。照而家嘅速度，好快就會用晒。請騰出空間，或者整備份之後刪除舊記錄，或者縮短「%2$s」。</string>
+    <string name="data_storage_settings">儲存空間設定</string>
+    <string name="data_settings_open">資料設定</string>
+    <string name="data_storage_close">關閉</string>
+    <string name="data_damaged">呢個應用程式嘅資料已損壞。冇刪除任何嘢。</string>
+</resources>

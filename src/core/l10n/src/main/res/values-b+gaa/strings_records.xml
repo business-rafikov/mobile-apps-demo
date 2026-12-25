@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Saji ko bɛ kɛbɛ</string>
+    <string name="records_empty_body_add">Saji ni ofata he lɛ baajie kpo yɛ biɛ.</string>
+    <string name="records_load_failed">Anyɛɛɛ ajie saji lɛ.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Toomɔ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Nɔ fɛɛ nɔ</string>
+    <string name="records_no_match">Saji ko ekɛɛɛ o taomɔ loo filter lɛ.</string>
+    <string name="records_clear_search_and_filters">Jie taomɔ kɛ filter</string>
+    <string name="records_delete_title">Ojie saji nɛɛ?</string>
+    <string name="records_delete_body">Abaajie emfoniri, egbee, enaa kɛ tsakemɔi ni ato lɛ hu. Anyɛŋ akɛ enɛ asɛɛ aba.</string>
+    <string name="records_delete_photos">Mfoniri: %1$d</string>
+    <string name="records_delete_clips">Gbee: %1$d</string>
+    <string name="records_delete_many_title">Ojie saji ni ohala lɛ?</string>
+    <string name="records_delete_many_body">Abaajie amɛmfoniri, amɛgbee, amɛnaa kɛ tsakemɔi ni ato lɛ hu. Anyɛŋ akɛ enɛ asɛɛ aba.</string>
+    <string name="records_selected_count">Ohala: %1$d</string>
+    <string name="records_select_all">Hala fɛɛ</string>
+    <string name="records_delete_failed">Ajie lɛ nyɛɛɛ. Ka ekoŋŋ.</string>
+    <string name="records_missing">Saji nɛɛ bɛ dɔŋŋ.</string>
+    <string name="records_item_none">Saji ko bɛ</string>
+    <string name="records_item_choose">Hala saji</string>
+    <string name="records_filter_more">Filtai krokomɛi</string>
+    <string name="records_filter_form_body">Etsɔɔ saji ni kɛ nibii ni ohala lɛ ekome kpãa gbee yɛ kuu fɛɛ kuu ni okɛtsuɔ nii lɛ mli. Kuu ko kɛ ekuu bibii lɛ fata he.</string>
+    <string name="records_filter_task_types">Nitsumɔ henɔi</string>
+    <string name="records_filter_apply">Tsɔɔ saji</string>
+</resources>

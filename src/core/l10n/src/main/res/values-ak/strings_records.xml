@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nkyerɛwee biara nni hɔ</string>
+    <string name="records_empty_body_add">Nkyerɛwee a wode ka ho no bɛda adi wɔ ha.</string>
+    <string name="records_load_failed">Wɔantumi amfa nkyerɛwee no amma.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Nhyehyɛe: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Biara</string>
+    <string name="records_no_match">Nkyerɛwee biara nhyia wo hwehwɛ anaa filter.</string>
+    <string name="records_clear_search_and_filters">Popa hwehwɛ ne filter</string>
+    <string name="records_delete_title">Popa nkyerɛwee yi?</string>
+    <string name="records_delete_body">Wɔbɛpopa ne mfonini, ne nne, ne nkitahodi ne nsakrae a wɔnkoraa so nso. Wɔntumi nsan nsesa yei.</string>
+    <string name="records_delete_photos">Mfonini: %1$d</string>
+    <string name="records_delete_clips">Nne: %1$d</string>
+    <string name="records_delete_many_title">Popa nkyerɛwee a woayi no?</string>
+    <string name="records_delete_many_body">Wɔbɛpopa wɔn mfonini, wɔn nne, wɔn nkitahodi ne nsakrae a wɔnkoraa so nso. Wɔntumi nsan nsesa yei.</string>
+    <string name="records_selected_count">Woayi: %1$d</string>
+    <string name="records_select_all">Yi ne nyinaa</string>
+    <string name="records_delete_failed">Popa no anyɛ yie. San sɔ hwɛ.</string>
+    <string name="records_missing">Saa nkyerɛwee yi nni hɔ bio.</string>
+    <string name="records_item_none">Nkyerɛwee biara nni hɔ</string>
+    <string name="records_item_choose">Yi nkyerɛwee</string>
+    <string name="records_filter_more">Nhwehwɛmu pii</string>
+    <string name="records_filter_form_body">Ɛkyerɛ nkyerɛwee a ɛne nneɛma a woayi mu baako hyia wɔ kuo biara a wode di dwuma mu. Nkyekyɛmu bi ka ne nkyekyɛmu nketewa ho.</string>
+    <string name="records_filter_task_types">Adwuma ahodoɔ</string>
+    <string name="records_filter_apply">Kyerɛ nkyerɛwee</string>
+</resources>

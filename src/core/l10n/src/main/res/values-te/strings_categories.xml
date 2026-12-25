@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ఇంకా వర్గాలు లేవు</string>
+    <string name="categories_empty_body">మీరు జోడించిన వర్గాలు ఇక్కడ కనిపిస్తాయి. ప్రతి వర్గానికి ఉపవర్గాలు ఉండవచ్చు.</string>
+    <string name="categories_no_match">మీ శోధనకు సరిపోయే వర్గాలు లేవు.</string>
+    <string name="categories_new_title">కొత్త వర్గం</string>
+    <string name="categories_name_label">పేరు</string>
+    <string name="categories_parent_label">మాతృ వర్గం</string>
+    <string name="categories_parent_none">ఏదీ లేదు (పై స్థాయి)</string>
+    <string name="categories_parent_locked">ఈ వర్గానికి ఉపవర్గాలు ఉన్నాయి, కాబట్టి ఇది పై స్థాయిలోనే ఉంటుంది.</string>
+    <string name="categories_unsaved_body">ఈ వర్గంలో మీ మార్పులు ఇంకా సేవ్ కాలేదు. ఇప్పుడు బయటకు వెళ్తే అవి పోతాయి.</string>
+    <string name="categories_save_failed">వర్గాన్ని సేవ్ చేయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="categories_missing">ఈ వర్గం ఇక లేదు.</string>
+    <string name="categories_delete_title">ఈ వర్గాన్ని తొలగించాలా?</string>
+    <string name="categories_delete_body">దీని ఉపవర్గాలు కూడా తొలగించబడతాయి. రికార్డ్‌లు ఉంటాయి; వాటికి ఈ వర్గాలు మాత్రమే పోతాయి. దీన్ని రద్దు చేయలేము.</string>
+    <string name="categories_delete_subcategories">ఉపవర్గాలు: %1$d</string>
+    <string name="categories_delete_items">లింక్ చేసిన రికార్డ్‌లు: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">వర్గాలు లేవు</string>
+    <string name="categories_item_choose">వర్గాలను ఎంచుకోండి</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR-ի ընթերցում</string>
+    <string name="capture_qr_tips_body">QR-ը կարդացվում է այս սարքում՝ Ձեր նկարից։ Լավագույն արդյունքի համար՝\n• Նկարեք միայն մեկ QR։ Եթե նկարում մի քանի տարբեր QR կա, ոչ մեկը չի կարդացվի։\n• Ամբողջ QR-ը պահեք նկարում՝ ներառյալ դրա շուրջը եղած բաց եզրը։\n• Համոզվեք, որ QR-ը հստակ է, լավ լուսավորված, ոչ շատ փոքր և նկարված է դիմացից։\n• Խուսափեք փայլից, ծալքերից և կոր մակերեսներից։\nՈրոշ QR-ներ հնարավոր չէ կարդալ՝ վնասվածները կամ խիստ ձևավորվածները (մեծ լոգոներ, թույլ հակադրություն), փոքր տարբերակները, ինչպես Micro QR-ը և ուղղանկյուն QR-ը, մի քանի կապված կոդերի բաժանված QR-ները և շտրիխ կոդերի այլ տեսակներ։</string>
+    <string name="capture_barcode_tips_title">Շտրիխ կոդի ընթերցում</string>
+    <string name="capture_barcode_tips_body">Շտրիխ կոդը կարդացվում է այս սարքում՝ Ձեր նկարից։ Լավագույն արդյունքի համար՝\n• Նկարեք միայն մեկ շտրիխ կոդ։ Եթե նկարում մի քանի տարբեր շտրիխ կոդ կա, ոչ մեկը չի կարդացվի։\n• Ամբողջ շտրիխ կոդը պահեք նկարում՝ ներառյալ երկու ծայրերի բաց եզրերը։\n• Տեսախցիկը պահեք ուղիղ և բավական մոտ, որ գծերը զբաղեցնեն նկարի լայնության մեծ մասը, և համոզվեք, որ դրանք հստակ են։\n• Խուսափեք փայլից և կոր մակերեսներից։\nՈրոշ շտրիխ կոդեր հնարավոր չէ կարդալ՝ վնասվածները, կտրվածները կամ շատ փոքրերը, միմյանց վրա դրված շտրիխ կոդերը և 2D կոդերը, ինչպես QR-ը։</string>
+    <string name="capture_action_save">Պահել</string>
+    <string name="capture_saved">Գրառումը պահվեց</string>
+    <string name="capture_save_failed">Գրառումը հնարավոր չեղավ պահել։ Կրկին փորձեք։</string>
+    <string name="capture_unsaved_title">Չեղարկե՞լ մուտքագրածը</string>
+    <string name="capture_unsaved_body">Այս գրառումը դեռ պահված չէ։ Եթե հիմա դուրս գաք, մուտքագրածը կկորչի։</string>
+    <string name="capture_unsaved_discard">Չեղարկել</string>
+    <string name="capture_unsaved_keep">Շարունակել</string>
+    <string name="capture_draft_resume_text">Դուք ունեք չպահված գրառում՝ %1$s-ից։</string>
+    <string name="capture_draft_resume_changes_text">Դուք ունեք չպահված փոփոխություններ՝ %1$s-ից։</string>
+    <string name="capture_draft_resume">Շարունակել</string>
+    <string name="capture_draft_discard">Ջնջել այն</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d՝ %2$d լուսանկարից</item>
+        <item quantity="other">%1$d՝ %2$d լուսանկարից</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ավելացրեք առնվազն %d լուսանկար։</item>
+        <item quantity="other">Ավելացրեք առնվազն %d լուսանկար։</item>
+    </plurals>
+    <string name="capture_photo_take">Լուսանկարել</string>
+    <string name="capture_photo_choose">Ընտրել լուսանկարներ</string>
+    <string name="capture_photo_description">Լուսանկար %1$d</string>
+    <string name="capture_attachment_earlier">Առաջ</string>
+    <string name="capture_attachment_later">Հետո</string>
+    <string name="capture_attachment_remove">Հեռացնել</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d՝ %2$d ձայնագրությունից</item>
+        <item quantity="other">%1$d՝ %2$d ձայնագրությունից</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ավելացրեք առնվազն %d ձայնագրություն։</item>
+        <item quantity="other">Ավելացրեք առնվազն %d ձայնագրություն։</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Մինչև %1$s յուրաքանչյուրը</string>
+    <string name="capture_audio_clip">Ձայնագրություն %1$d, %2$s</string>
+    <string name="capture_audio_play">Նվագել</string>
+    <string name="capture_audio_stop_playback">Կանգնեցնել</string>
+    <string name="capture_audio_record">Ձայնագրել</string>
+    <string name="capture_audio_choose">Ընտրել աուդիոֆայլեր</string>
+    <string name="capture_audio_recording">Ձայնագրում %1$s</string>
+    <string name="capture_audio_stop_recording">Կանգնեցնել</string>
+    <string name="capture_media_processing">Մշակվում է…</string>
+    <string name="capture_microphone_title">Խոսափող</string>
+    <string name="capture_microphone_explanation">Ձայնագրություններ անելու համար այս հավելվածին անհրաժեշտ է խոսափողի թույլտվություն։ Այն ձայնագրում է միայն, երբ Դուք ձայնագրում եք, և ձայնագրությունները պահում է այս սարքում։</string>
+    <string name="capture_microphone_continue">Շարունակել</string>
+    <string name="capture_microphone_off">Խոսափողի թույլտվությունն անջատված է այս հավելվածի համար, ուստի այն չի կարող ձայնագրել։ Կարող եք այն միացնել հավելվածի կարգավորումներում կամ ավելացնել աուդիոֆայլեր։</string>
+    <string name="capture_microphone_settings">Բացել կարգավորումները</string>
+    <string name="capture_scan_take_picture">Նկարել</string>
+    <string name="capture_scan_choose_picture">Ընտրել նկար</string>
+    <string name="capture_scan_not_found">Նկարում կոդ չի գտնվել։ Կարդացեք խորհուրդները և կրկին փորձեք։</string>
+    <string name="capture_scan_several">Նկարում մի քանի կոդ կա։ Նկարեք միայն մեկ կոդ։</string>
+    <string name="capture_scan_unreadable">Այս նկարը հնարավոր չէ կարդալ։</string>
+    <string name="capture_photo_limit">Գրառումն արդեն ունի թույլատրելի առավելագույն լուսանկարները։</string>
+    <string name="capture_photo_unreadable">Այս լուսանկարը հնարավոր չէ օգտագործել։</string>
+    <string name="capture_audio_limit">Գրառումն արդեն ունի թույլատրելի առավելագույն ձայնագրությունները։</string>
+    <string name="capture_audio_too_long">Այս ձայնագրությունը չափազանց երկար է։</string>
+    <string name="capture_audio_unreadable">Այս աուդիոֆայլը հնարավոր չէ օգտագործել։</string>
+    <string name="capture_audio_recording_failed">Ձայնագրումը հնարավոր չեղավ սկսել։ Կրկին փորձեք։</string>
+    <string name="capture_audio_playback_failed">Այս ձայնագրությունը հնարավոր չէ նվագել։</string>
+</resources>

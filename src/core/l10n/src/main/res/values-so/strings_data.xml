@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Samee kayd nuqul ah</string>
+    <string name="data_backup_content">Kaydka nuqulka ah waxaa ku jira dhammaan diiwaannadaada, sawirradaada iyo codadkaaga, laakiin kuma jiro dejinta.</string>
+    <string name="data_operation_running">Hawl kale ayaa weli socota. Sug ilaa ay ka dhammaato.</string>
+    <string name="data_restore">Ka soo celi kayd nuqul ah</string>
+    <string name="data_restore_choose">Dooro faylka kaydka nuqulka ah</string>
+    <string name="data_restore_wrong_password">Furaha sirta ah waa khalad</string>
+    <string name="data_restore_not_backup">Faylkani waa kharaabay ama ma aha kaydka nuqulka ah ee abkan.</string>
+    <string name="data_restore_newer">Kaydkan nuqulka ah waxaa lagu sameeyay nooc ka cusub oo abka ah. Marka hore cusboonaysii abka.</string>
+    <string name="data_restore_merge">Ku dar xogta jirta</string>
+    <string name="data_restore_merge_text">Haddii diiwaan ku jiro labadaba, nooca ugu dambeeyay ee la beddelay ayaa la hayaa.</string>
+    <string name="data_restore_replace">Beddel xogta jirta</string>
+    <string name="data_restore_replace_text">Dhammaan xogta hadda abka ku jirta ayaa marka hore la tirtiraa.</string>
+    <string name="data_restore_done">Kaydka nuqulka ah waa la soo celiyay.</string>
+    <string name="data_restore_links">Xiriirro aan hadda ku xirnayn xiriir taleefan: %1$d</string>
+    <string name="data_retention_keep">Hay diiwaannada muddo</string>
+    <string name="data_retention_forever">Weligeed</string>
+    <string name="data_retention_custom">Tirada maalmaha aad rabto</string>
+    <string name="data_retention_interval">Tirtir diiwaannada dhacay</string>
+    <string name="data_interval_daily">Maalin kasta</string>
+    <string name="data_interval_weekly">Toddobaad kasta</string>
+    <string name="data_interval_biweekly">2dii toddobaadba mar</string>
+    <string name="data_interval_monthly">Bil kasta (30 maalmood)</string>
+    <string name="data_retention_tasks">Tirtir hawlaha dhacay</string>
+    <string name="data_retention_count">Diiwaannada hadda la tirtirayo: %1$s</string>
+    <string name="data_retention_count_tasks">Hawlaha hadda la tirtirayo: %1$s</string>
+    <string name="data_retention_notice">Waddamo badan, sharciyada canshuurta iyo xisaabaadku waxay rabaan in diiwaannada ganacsiga la hayo dhowr sano. Adiga ayaa ka mas\'uul ah raacitaankooda.</string>
+    <string name="data_reminder">Xusuusinta kaydka</string>
+    <string name="data_reminder_off">Dansan</string>
+    <string name="data_reminder_text">In muddo ah lama samayn kayd. Haddii qalabkani lumo ama jabo, xogtaaduna way lumaysaa.</string>
+    <string name="data_delete_all">Tirtir dhammaan xogta</string>
+    <string name="data_delete_all_text">Dhammaan xogta iyo dejinta app-kan waa laga tirtirayaa qalabkan. Faylasha aad kaydisay ama dirtay way hadhayaan.</string>
+    <string name="data_storage_alert">Kaydku wuu sii buuxsamayaa: %1$s ayaa bannaan. Xawaarahan, wuu dhammaan karaa dhowaan. Meel bannee, ama samee kayd nuqul ah oo tirtir diiwaannadii hore ama soo gaabi “%2$s”.</string>
+    <string name="data_storage_settings">Dejinta kaydka</string>
+    <string name="data_settings_open">Dejinta xogta</string>
+    <string name="data_storage_close">Xir</string>
+    <string name="data_damaged">Xogta app-kan way xumaatay. Waxba lama tirtirin.</string>
+</resources>

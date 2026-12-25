@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Da sama da telephone shmera na da. Sama ye krai, ya ye hewad ghwara krai aw izafi adadona lire krai.</string>
+    <string name="form_phone_country_choose">Hewad ghwara kawal</string>
+    <string name="form_phone_country_title">Da shmere hewad</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Wrusti karawal shawi</string>
+    <string name="form_phone_country_all">Tol hewadona aw simey</string>
+    <string name="form_error_required">Arin</string>
+    <string name="form_error_not_a_number">Yawa shmera wlikai.</string>
+    <string name="form_error_ambiguous_number">Da shmera rokhana na da. Da ashariye lpara %1$s wakarawai aw da zargono belawunki ma karawai.</string>
+    <string name="form_error_format">Banra sama na da.</string>
+    <string name="form_error_below_min">Bayad lag tar laga %1$s wi.</string>
+    <string name="form_error_above_max">Bayad tar %1$s ziyat na wi.</string>
+    <string name="form_error_phone_characters">Yawazi adadona, +, tashe, dashona aw qawsuna wakarawai.</string>
+    <string name="form_error_email">Da name@example.com pa shan email pata wlikai.</string>
+    <string name="form_error_no_currency">Hits currency na di takal shawi. Pa settings ke yaw ghwara krai.</string>
+    <string name="form_error_scan">Da code na shi karawal kedai. Bya ye wlwalai.</string>
+    <string name="form_error_value">Da arzakht na shi karawal kedai. Bya ye wlikai.</string>
+    <string name="form_error_messenger_no_phone">Da khidmat khalk da telephone shmere la lare na paida kawi. Username wlikai.</string>
+    <string name="form_error_messenger_username">Da username ya ID da de khidmat lpara sam na dey.</string>
+    <string name="form_error_messenger_link">Da link da de khidmat da profile link na dey.</string>
+    <string name="form_error_messenger_workspace">Da workspace num da hagha la pate wlikai (name.slack.com).</string>
+    <string name="form_error_messenger_name">Da messenger num wlikai (tar 50 toro pore).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Lag tar laga %d torey wlikai.</item>
+        <item quantity="other">Lag tar laga %d tori wlikai.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Tar %d toro ziyat ma karawai.</item>
+        <item quantity="other">Tar %d toro ziyat ma karawai.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Tar %d ashari adad ziyat ma karawai.</item>
+        <item quantity="other">Tar %d ashari adadono ziyat ma karawai.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Lag tar laga %d intikhab wakrai.</item>
+        <item quantity="other">Lag tar laga %d intikhabona wakrai.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Tar %d intikhab ziyat ma kawai.</item>
+        <item quantity="other">Tar %d intikhabono ziyat ma kawai.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Na dey takal shawey</string>
+    <string name="form_boolean_yes">Ho</string>
+    <string name="form_boolean_no">Na</string>
+    <string name="form_action_clear">Pakawal</string>
+    <string name="form_time_title">Wakht ghwara krai</string>
+    <string name="form_currency_title">Currency</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Telephone shmera</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">La hits na di lwastal shawi</string>
+    <string name="form_scan_read">La anzor lwastal</string>
+    <string name="form_scan_read_again">Bya lwastal</string>
+    <string name="form_scan_format">Banra: %1$s</string>
+    <string name="form_photos_label">Anzorona</string>
+    <string name="form_clips_label">Audio clipuna</string>
+</resources>

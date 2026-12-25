@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Escolha seu idioma</string>
+    <string name="onboarding_continue">Continuar</string>
+    <string name="onboarding_adult_title">Você tem 18 anos ou mais?</string>
+    <string name="onboarding_adult_body">Este app é apenas para adultos. Confirme que você tem 18 anos ou mais.</string>
+    <string name="onboarding_adult_yes">Sim, tenho 18 anos ou mais</string>
+    <string name="onboarding_adult_no">Não</string>
+    <string name="onboarding_not_adult_title">Apenas para adultos</string>
+    <string name="onboarding_not_adult_body">É preciso ter 18 anos ou mais para usar este app.</string>
+    <string name="onboarding_close_app">Fechar o app</string>
+    <string name="onboarding_terms_title">Termos e privacidade</string>
+    <string name="onboarding_terms_body">Abra e leia cada documento abaixo. Ao tocar em Aceitar, você concorda com os Termos de uso e confirma que leu a Política de privacidade.</string>
+    <string name="onboarding_terms_updated_title">Termos atualizados</string>
+    <string name="onboarding_terms_updated_body">Nossos documentos legais mudaram. Abra e leia cada documento abaixo e depois toque em Aceitar para continuar usando o app.</string>
+    <string name="onboarding_terms_opened">Aberto</string>
+    <string name="onboarding_terms_not_opened">Ainda não aberto</string>
+    <string name="onboarding_terms_open_hint">Abra cada documento para ativar Aceitar.</string>
+    <string name="onboarding_terms_accept">Aceitar</string>
+    <string name="onboarding_encryption_title">Seus dados e a criptografia</string>
+    <string name="onboarding_encryption_body">Por padrão, seus dados são armazenados sem criptografia neste dispositivo. Se quiser criptografia, ative-a antes de inserir dados sensíveis: dados que já foram armazenados sem criptografia não podem ser apagados de forma confiável do armazenamento do dispositivo depois.</string>
+    <string name="onboarding_encryption_turn_on">Ativar criptografia</string>
+    <string name="onboarding_encryption_not_now">Agora não</string>
+    <string name="onboarding_region_title">País e moeda</string>
+    <string name="onboarding_region_body">Seu país define como números, datas e telefones são exibidos. A moeda é usada em todos os valores do app.</string>
+    <string name="onboarding_region_country_label">País ou região</string>
+    <string name="onboarding_region_currency_choose">Escolher moeda</string>
+</resources>

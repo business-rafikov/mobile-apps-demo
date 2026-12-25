@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imel</string>
+    <string name="sharing_target_more">Fooyaŋ…</string>
+    <string name="sharing_target_save">Gaabu jinay ra</string>
+    <string name="sharing_subject">%1$s – alhabar kaayaŋ taray, %2$s</string>
+    <string name="sharing_body">Fiilo kaŋ go a banda: %2$s, hantumey: %1$d</string>
+    <string name="sharing_large_file">Fiilo wo ga beeri (%1$s). Imel goy-teeri boobo si fiilo kaŋ ga bisa 20 MB ta.</string>
+    <string name="sharing_app_missing">Porogaramo wo mana hin ka feeri. Fo suuban.</string>
+    <string name="sharing_file_expired">Fiilo si no koyne. Ye k\'a te.</string>
+    <string name="sharing_saved">Fiilo gaabu</string>
+    <string name="sharing_save_failed">Fiilo mana hin ka gaabu. Ceeci koyne.</string>
+    <string name="sharing_history_title">Fiile kaataantey da zamnantey</string>
+    <string name="sharing_history_empty">Hantum kulu fiile si no</string>
+    <string name="sharing_history_note">Lisitoo wo si cebe wala fiiloo to.</string>
+    <string name="sharing_history_other_app">Porogaram fo</string>
+    <string name="sharing_history_encrypted">Tugante</string>
+</resources>

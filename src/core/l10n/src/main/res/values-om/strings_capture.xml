@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR dubbisuu</string>
+    <string name="capture_qr_tips_body">QR suuraa keessan irraa meeshaa kana irratti dubbifama. Bu\'aa gaarii argachuuf:\n• Suuraa QR tokko qofaa kaasaa. Suuraan QR adda addaa hedduu yoo agarsiise, tokkollee hin dubbifamu.\n• QR guutuu, qarqara ifaa naannoo isaa jiru dabalatee, suuraa keessatti qabadhaa.\n• QR\'n ifa, ifa gahaa kan qabu, baay\'ee xiqqaa kan hin taane fi fuuldura irraa kan kaafame ta\'uu isaa mirkaneeffadhaa.\n• Calaqqee, dachaa\'uu fi bakka goobamaa irraa fagaadhaa.\nQR tokko tokko dubbifamuu hin danda\'an: kan miidhaman ykn baay\'ee faayaman (mallattoo gurguddaa, garaagarummaa halluu xiqqaa), gosoota xixiqqaa kan akka Micro QR fi QR rog-afurii, QR koodota walitti hidhaman hedduutti qoodaman, fi gosoota baarkoodii biroo.</string>
+    <string name="capture_barcode_tips_title">Baarkoodii dubbisuu</string>
+    <string name="capture_barcode_tips_body">Baarkoodiin suuraa keessan irraa meeshaa kana irratti dubbifama. Bu\'aa gaarii argachuuf:\n• Suuraa baarkoodii tokko qofaa kaasaa. Suuraan baarkoodii adda addaa hedduu yoo agarsiise, tokkollee hin dubbifamu.\n• Baarkoodii guutuu, qarqara ifaa gama lamaanii dabalatee, suuraa keessatti qabadhaa.\n• Kaameraa sirritti qabadhaa, sararoonni bal\'ina suuraa irra caalaa akka guutan dhihoo qabadhaa, akkasumas ifa ta\'uu isaanii mirkaneeffadhaa.\n• Calaqqee fi bakka goobamaa irraa fagaadhaa.\nBaarkoodiiwwan tokko tokko dubbifamuu hin danda\'an: kan miidhaman, kan citan ykn baay\'ee xixiqqaa, baarkoodiiwwan walirra tuulaman, fi koodota 2D kan akka QR.</string>
+    <string name="capture_action_save">Olkaa\'i</string>
+    <string name="capture_saved">Galmeen olkaa\'ameera</string>
+    <string name="capture_save_failed">Galmeen olkaa\'amuu hin dandeenye. Irra deebi\'aa yaalaa.</string>
+    <string name="capture_unsaved_title">Waan galchitan haquu?</string>
+    <string name="capture_unsaved_body">Galmeen kun ammallee hin olkaa\'amne. Amma yoo baatan, waan galchitan ni bada.</string>
+    <string name="capture_unsaved_discard">Haqi</string>
+    <string name="capture_unsaved_keep">Gulaaluu itti fufi</string>
+    <string name="capture_draft_resume_text">Galmee hin olkaa\'amne kan %1$s qabdu.</string>
+    <string name="capture_draft_resume_changes_text">Jijjiirama hin olkaa\'amne kan %1$s qabdu.</string>
+    <string name="capture_draft_resume">Itti fufi</string>
+    <string name="capture_draft_discard">Haqi</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Suuraa %1$d kan %2$d keessaa</item>
+        <item quantity="other">Suuraa %1$d kan %2$d keessaa</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Yoo xiqqaate suuraa %d dabalaa.</item>
+        <item quantity="other">Yoo xiqqaate suuraa %d dabalaa.</item>
+    </plurals>
+    <string name="capture_photo_take">Suuraa kaasi</string>
+    <string name="capture_photo_choose">Suuraa filadhu</string>
+    <string name="capture_photo_description">Suuraa %1$d</string>
+    <string name="capture_attachment_earlier">Dura</string>
+    <string name="capture_attachment_later">Booda</string>
+    <string name="capture_attachment_remove">Balleessi</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Kutaa sagalee %1$d kan %2$d keessaa</item>
+        <item quantity="other">Kutaa sagalee %1$d kan %2$d keessaa</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Yoo xiqqaate kutaa sagalee %d dabalaa.</item>
+        <item quantity="other">Yoo xiqqaate kutaa sagalee %d dabalaa.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kutaa tokkoof hanga %1$s</string>
+    <string name="capture_audio_clip">Kutaa %1$d, %2$s</string>
+    <string name="capture_audio_play">Taphachiisi</string>
+    <string name="capture_audio_stop_playback">Dhaabi</string>
+    <string name="capture_audio_record">Waraabi</string>
+    <string name="capture_audio_choose">Faayilii sagalee filadhu</string>
+    <string name="capture_audio_recording">Waraabaa jira %1$s</string>
+    <string name="capture_audio_stop_recording">Dhaabi</string>
+    <string name="capture_media_processing">Hojjechaa jira…</string>
+    <string name="capture_microphone_title">Maaykiroofoonii</string>
+    <string name="capture_microphone_explanation">Kutaa sagalee waraabuuf, appiin kun maaykiroofoonii fayyadamuu barbaada. Yeroo isin kutaa waraabdan qofa waraaba, kutaawwan sanas meeshaa kana irratti kuusa.</string>
+    <string name="capture_microphone_continue">Itti fufi</string>
+    <string name="capture_microphone_off">Hayyamni maaykiroofoonii appii kanaaf cufameera, kanaaf waraabuu hin danda\'u. Qindaa\'ina appii keessatti banuu ykn bakka isaa faayilii sagalee dabaluu dandeessu.</string>
+    <string name="capture_microphone_settings">Qindaa\'ina bani</string>
+    <string name="capture_scan_take_picture">Suuraa kaasi</string>
+    <string name="capture_scan_choose_picture">Suuraa filadhu</string>
+    <string name="capture_scan_not_found">Suuraa keessatti koodiin hin argamne. Gorsa ilaalaatii irra deebi\'aa yaalaa.</string>
+    <string name="capture_scan_several">Suuraan koodota hedduu agarsiisa. Suuraa koodii tokko qofaa kaasaa.</string>
+    <string name="capture_scan_unreadable">Suuraan kun dubbifamuu hin danda\'u.</string>
+    <string name="capture_photo_limit">Galmeen kun baay\'ina suuraa hayyamame guutuu qaba.</string>
+    <string name="capture_photo_unreadable">Suuraa kana fayyadamuun hin danda\'amu.</string>
+    <string name="capture_audio_limit">Galmeen kun baay\'ina kutaa sagalee hayyamame guutuu qaba.</string>
+    <string name="capture_audio_too_long">Kutaan sagalee kun baay\'ee dheeraadha.</string>
+    <string name="capture_audio_unreadable">Faayilii sagalee kana fayyadamuun hin danda\'amu.</string>
+    <string name="capture_audio_recording_failed">Waraabuun jalqabuu hin dandeenye. Irra deebi\'aa yaalaa.</string>
+    <string name="capture_audio_playback_failed">Kutaa sagalee kana taphachiisuun hin danda\'amu.</string>
+</resources>

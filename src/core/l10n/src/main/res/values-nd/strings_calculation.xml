@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Ukwehlukanisa ngeziro</string>
+    <string name="calculation_error_overflow">Inombolo inkulu kakhulu</string>
+    <string name="calculation_error_invalid_input">Okufakiweyo akuqondanga</string>
+    <string name="calculation_verify_results">Hlola impumela ungakayisebenzisi ngokusemthethweni.</string>
+</resources>

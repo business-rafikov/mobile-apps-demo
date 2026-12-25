@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ເລືອກພາສາຂອງທ່ານ</string>
+    <string name="onboarding_continue">ສືບຕໍ່</string>
+    <string name="onboarding_adult_title">ທ່ານອາຍຸ 18 ປີຂຶ້ນໄປບໍ?</string>
+    <string name="onboarding_adult_body">ແອັບນີ້ສຳລັບຜູ້ໃຫຍ່ເທົ່ານັ້ນ. ກະລຸນາຢືນຢັນວ່າທ່ານມີອາຍຸ 18 ປີຂຶ້ນໄປ.</string>
+    <string name="onboarding_adult_yes">ແມ່ນ, ຂ້ອຍອາຍຸ 18 ປີຂຶ້ນໄປ</string>
+    <string name="onboarding_adult_no">ບໍ່</string>
+    <string name="onboarding_not_adult_title">ສຳລັບຜູ້ໃຫຍ່ເທົ່ານັ້ນ</string>
+    <string name="onboarding_not_adult_body">ທ່ານຕ້ອງມີອາຍຸ 18 ປີຂຶ້ນໄປຈຶ່ງຈະໃຊ້ແອັບນີ້ໄດ້.</string>
+    <string name="onboarding_close_app">ປິດແອັບ</string>
+    <string name="onboarding_terms_title">ເງື່ອນໄຂ ແລະ ຄວາມເປັນສ່ວນຕົວ</string>
+    <string name="onboarding_terms_body">ກະລຸນາເປີດ ແລະ ອ່ານເອກະສານແຕ່ລະສະບັບຂ້າງລຸ່ມ. ເມື່ອແຕະຍອມຮັບ, ທ່ານຕົກລົງຕາມເງື່ອນໄຂການນຳໃຊ້ ແລະ ຢືນຢັນວ່າໄດ້ອ່ານນະໂຍບາຍຄວາມເປັນສ່ວນຕົວແລ້ວ.</string>
+    <string name="onboarding_terms_updated_title">ເງື່ອນໄຂໄດ້ອັບເດດ</string>
+    <string name="onboarding_terms_updated_body">ເອກະສານທາງກົດໝາຍຂອງພວກເຮົາມີການປ່ຽນແປງ. ກະລຸນາເປີດ ແລະ ອ່ານເອກະສານແຕ່ລະສະບັບຂ້າງລຸ່ມ, ແລ້ວແຕະຍອມຮັບເພື່ອໃຊ້ແອັບຕໍ່.</string>
+    <string name="onboarding_terms_opened">ເປີດແລ້ວ</string>
+    <string name="onboarding_terms_not_opened">ຍັງບໍ່ໄດ້ເປີດ</string>
+    <string name="onboarding_terms_open_hint">ເປີດເອກະສານແຕ່ລະສະບັບເພື່ອເປີດໃຊ້ປຸ່ມຍອມຮັບ.</string>
+    <string name="onboarding_terms_accept">ຍອມຮັບ</string>
+    <string name="onboarding_encryption_title">ຂໍ້ມູນຂອງທ່ານ ແລະ ການເຂົ້າລະຫັດ</string>
+    <string name="onboarding_encryption_body">ໂດຍຄ່າເລີ່ມຕົ້ນ, ຂໍ້ມູນຂອງທ່ານຖືກເກັບໄວ້ໃນອຸປະກອນນີ້ໂດຍບໍ່ເຂົ້າລະຫັດ. ຖ້າຕ້ອງການເຂົ້າລະຫັດ, ໃຫ້ເປີດກ່ອນປ້ອນຂໍ້ມູນທີ່ລະອຽດອ່ອນ: ຂໍ້ມູນທີ່ເຄີຍເກັບໄວ້ແບບບໍ່ເຂົ້າລະຫັດ ບໍ່ສາມາດລຶບອອກຈາກບ່ອນເກັບຂໍ້ມູນຂອງອຸປະກອນໄດ້ຢ່າງແນ່ນອນໃນພາຍຫຼັງ.</string>
+    <string name="onboarding_encryption_turn_on">ເປີດການເຂົ້າລະຫັດ</string>
+    <string name="onboarding_encryption_not_now">ໄວ້ພາຍຫຼັງ</string>
+    <string name="onboarding_region_title">ປະເທດ ແລະ ສະກຸນເງິນ</string>
+    <string name="onboarding_region_body">ປະເທດຂອງທ່ານກຳນົດວິທີສະແດງຕົວເລກ, ວັນທີ ແລະ ເບີໂທລະສັບ. ສະກຸນເງິນໃຊ້ກັບຈຳນວນເງິນທັງໝົດໃນແອັບ.</string>
+    <string name="onboarding_region_country_label">ປະເທດ ຫຼື ພາກພື້ນ</string>
+    <string name="onboarding_region_currency_choose">ເລືອກສະກຸນເງິນ</string>
+</resources>

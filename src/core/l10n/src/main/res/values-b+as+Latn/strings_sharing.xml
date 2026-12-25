@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Adhik…</string>
+    <string name="sharing_target_save">Devicet xanrakshan karak</string>
+    <string name="sharing_subject">%1$s – tathya raptaani, %2$s</string>
+    <string name="sharing_body">Xanlagna file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Ei fileto daangar (%1$s). Bahuto email xewaai 20 MBtkoi daangar attachment grahan nakare.</string>
+    <string name="sharing_app_missing">Ei appto khulib paraa nagol. Aan etaa baasak.</string>
+    <string name="sharing_file_expired">Fileto etiyaa naai. Punar srishti karak.</string>
+    <string name="sharing_saved">File xanrakshit hol</string>
+    <string name="sharing_save_failed">File xanrakshan karib paraa nagol. Punar sextaa karak.</string>
+    <string name="sharing_history_title">Export aaru share karaa file</string>
+    <string name="sharing_history_empty">Etiyaalaike kono file naai</string>
+    <string name="sharing_history_note">File powaa gol ne naai, ei taalikaai nedekhuaay.</string>
+    <string name="sharing_history_other_app">Aan etaa app</string>
+    <string name="sharing_history_encrypted">Encrypt karaa</string>
+</resources>

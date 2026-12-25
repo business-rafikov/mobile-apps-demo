@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Wagi mačči d uṭṭun n tiliɣri iṣeḥḥan. Seɣti-t, neɣ sti tamurt nnes syin kkes uṭṭunen imernanen.</string>
+    <string name="form_phone_country_choose">Sti tamurt</string>
+    <string name="form_phone_country_title">Tamurt n uṭṭun</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Yettwaseqdacen melmi kan</string>
+    <string name="form_phone_country_all">Timura d tmnaḍin merra</string>
+    <string name="form_error_required">Yettwasra</string>
+    <string name="form_error_not_a_number">Sekcem amḍan.</string>
+    <string name="form_error_ambiguous_number">Amḍan-a ur yebrin ara. Seqdec %1$s i yimrawen, ur sseqdac ara imsebḍayen n yigiman.</string>
+    <string name="form_error_format">Tamsilt ur tṣeḥḥa ara.</string>
+    <string name="form_error_below_min">Ilaq ad yili ma drus %1$s.</string>
+    <string name="form_error_above_max">Ilaq ad yili ma aṭas %1$s.</string>
+    <string name="form_error_phone_characters">Seqdec kan uṭṭunen, +, tallunin, ijerriḍen d tacciwin.</string>
+    <string name="form_error_email">Sekcem tansa n email am isem@example.com.</string>
+    <string name="form_error_no_currency">Ulac tadrimt yettwasbedden. Sti yat deg Iɣewwaren.</string>
+    <string name="form_error_scan">Tangalt-a ur tettwaseqdac ara. Ɣer-tt tikkelt nniḍen.</string>
+    <string name="form_error_value">Azal-a ur yettwaseqdac ara. Sekcem-it tikkelt nniḍen.</string>
+    <string name="form_error_messenger_no_phone">Ameẓlu-a ur yettaf ara imdanen s wuṭṭun n tiliɣri. Sekcem isem n useqdac.</string>
+    <string name="form_error_messenger_username">Isem-a n useqdac neɣ ID ur iṣeḥḥa ara i umeẓlu-a.</string>
+    <string name="form_error_messenger_link">Aseɣwen-a mačči d aseɣwen n umaɣnu n umeẓlu-a.</string>
+    <string name="form_error_messenger_workspace">Sekcem isem n workspace seg tansa nnes (isem.slack.com).</string>
+    <string name="form_error_messenger_name">Sekcem isem n usnas n yiznan (ar 50 n yisekkilen).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Sekcem ma drus %d n yisekkilen.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Seqdec ma aṭas %d n yisekkilen.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Seqdec ma aṭas %d n yimrawen.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Sti ma drus %d n textiṛiyin.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Sti ma aṭas %d n textiṛiyin.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ur yettwasbadu ara</string>
+    <string name="form_boolean_yes">Ih</string>
+    <string name="form_boolean_no">Uhu</string>
+    <string name="form_action_clear">Sfeḍ</string>
+    <string name="form_time_title">Sti asrag</string>
+    <string name="form_currency_title">Tadrimt</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Uṭṭun n tiliɣri</string>
+    <string name="form_messenger_kind_username">Isem n useqdac</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Asnas n yiznan</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID n uɛeggal</string>
+    <string name="form_scan_none">Ulac ayen yettwaɣran</string>
+    <string name="form_scan_read">Ɣer seg twlaft</string>
+    <string name="form_scan_read_again">Ɣer tikkelt nniḍen</string>
+    <string name="form_scan_format">Tamsilt: %1$s</string>
+    <string name="form_photos_label">Tiwlafin</string>
+    <string name="form_clips_label">Igzumen n imesli</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Nchekwa ngwaọrụ ejupụtala. Mee ka ohere tọgbọ ma nwaa ọzọ.</string>
+    <string name="errors_save_failed">Nchekwa adaghị. Nwaa ọzọ.</string>
+    <string name="errors_settings_unreadable">Enweghị ike ịgụ ntọala. Nwaa ọzọ.</string>
+    <string name="errors_settings_reset">Ntọala mebiri ma e megharịala ya. Lelee ya.</string>
+</resources>

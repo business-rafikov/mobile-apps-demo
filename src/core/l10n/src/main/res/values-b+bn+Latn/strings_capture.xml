@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR paraa</string>
+    <string name="capture_qr_tips_body">QR aapanaar chhabi theke ei deviceei paraa hay. Bhaalo phalaaphaler jany:\n• Shudhu ekati QR-er chhabi tulun. Chhabite ekaadhik bhinn QR thaakale konotii paraa hay naa.\n• Chaarapaasher haalakaa kinaaraasah puro QR chhabite raakhun.\n• Nishchit karun ye QR spasht, bhaalo aalote, khub chhot nay eban saamane theke tolaa.\n• Chakachake pratiphalan, bhaanj o baankaa prushth eriye chalun.\nKichhu QR paraa yaay naa: Nasht baa khub saajaano (bar logo, kam contrast), Micro QR o aayataakaar QR-er mato chhot dharan, ekaadhik yukt kode bhaag karaa QR eban anyaany dharaner barcode.</string>
+    <string name="capture_barcode_tips_title">Barcode paraa</string>
+    <string name="capture_barcode_tips_body">Barcode aapanaar chhabi theke ei deviceei paraa hay. Bhaalo phalaaphaler jany:\n• Shudhu ekati barcodeer chhabi tulun. Chhabite ekaadhik bhinn barcode thaakale konotii paraa hay naa.\n• Dui praanter haalakaa phaankaasah puro barcode chhabite raakhun.\n• Camera sojaa eban et kaachhe dharun yaate rekhaagulo chhabir prasther beshirabhaag jure thaake, aar segulo spasht kinaa nishchit karun.\n• Chakachake pratiphalan o baankaa prushth eriye chalun.\nKichhu barcode paraa yaay naa: Nasht, kaataa baa khub chhot, ekatir opar aarekati saajaano barcode eban QR-er mato 2D kod.</string>
+    <string name="capture_action_save">Sanrakshan karun</string>
+    <string name="capture_saved">Record sanrakshit hayechhe</string>
+    <string name="capture_save_failed">Record sanrakshan karaa yaayani. Aabaar cheshtaa karun.</string>
+    <string name="capture_unsaved_title">Deoyaa tathy baad deben?</string>
+    <string name="capture_unsaved_body">Ei record ekhano sanrakshit hayani. Ekhan beriye gele aapanaar deoyaa tathy haariye yaabe.</string>
+    <string name="capture_unsaved_discard">Baad din</string>
+    <string name="capture_unsaved_keep">Sampaadanaa chaaliye</string>
+    <string name="capture_draft_resume_text">%1$s taarikher ekati asanrakshit record aapanaar aachhe.</string>
+    <string name="capture_draft_resume_changes_text">%1$s taarikher asanrakshit paribartan aapanaar aachhe.</string>
+    <string name="capture_draft_resume">Chaaliye yaan</string>
+    <string name="capture_draft_discard">Eti muchhun</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d tir madhye %1$d ti chhabi</item>
+        <item quantity="other">%2$d tir madhye %1$d ti chhabi</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Antat %d ti chhabi yog karun.</item>
+        <item quantity="other">Antat %d ti chhabi yog karun.</item>
+    </plurals>
+    <string name="capture_photo_take">Chhabi tulun</string>
+    <string name="capture_photo_choose">Chhabi bechhe nin</string>
+    <string name="capture_photo_description">Chhabi %1$d</string>
+    <string name="capture_attachment_earlier">Aage</string>
+    <string name="capture_attachment_later">Pare</string>
+    <string name="capture_attachment_remove">Saraan</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d tir madhye %1$d ti audio clip</item>
+        <item quantity="other">%2$d tir madhye %1$d ti audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Antat %d ti audio clip yog karun.</item>
+        <item quantity="other">Antat %d ti audio clip yog karun.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Prati clip sarbochch %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Chaalaan</string>
+    <string name="capture_audio_stop_playback">Thaamaan</string>
+    <string name="capture_audio_record">Record karun</string>
+    <string name="capture_audio_choose">Audio file bechhe nin</string>
+    <string name="capture_audio_recording">Record hachchhe %1$s</string>
+    <string name="capture_audio_stop_recording">Thaamaan</string>
+    <string name="capture_media_processing">Prakriyaa chalachhe…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karate ei apper microphone darakaar. Aapani clip record karaar samayai eti record kare, aar clipgulo ei deviceei raakhe.</string>
+    <string name="capture_microphone_continue">Chaaliye yaan</string>
+    <string name="capture_microphone_off">Ei apper jany microphoneer anumati bandh, taai eti record karate paare naa. Aapani apper settingse eti chaalu karate paaren, athabaa er badale audio file yog karate paaren.</string>
+    <string name="capture_microphone_settings">Settings khulun</string>
+    <string name="capture_scan_take_picture">Chhabi tulun</string>
+    <string name="capture_scan_choose_picture">Chhabi bechhe nin</string>
+    <string name="capture_scan_not_found">Chhabite kono kod paaoyaa yaayani. Paraamarshagulo dekhe aabaar cheshtaa karun.</string>
+    <string name="capture_scan_several">Chhabite ekaadhik kod aachhe. Shudhu ekati koder chhabi tulun.</string>
+    <string name="capture_scan_unreadable">Ei chhabiti paraa yaay naa.</string>
+    <string name="capture_photo_limit">Recorde itimadhye sarbochch sankhyak chhabi aachhe.</string>
+    <string name="capture_photo_unreadable">Ei chhabiti byabahaar karaa yaay naa.</string>
+    <string name="capture_audio_limit">Recorde itimadhye sarbochch sankhyak audio clip aachhe.</string>
+    <string name="capture_audio_too_long">Ei audio clipti khub lambaa.</string>
+    <string name="capture_audio_unreadable">Ei audio fileti byabahaar karaa yaay naa.</string>
+    <string name="capture_audio_recording_failed">Recordin shuru karaa yaayani. Aabaar cheshtaa karun.</string>
+    <string name="capture_audio_playback_failed">Ei audio clipti chaalaano yaay naa.</string>
+</resources>

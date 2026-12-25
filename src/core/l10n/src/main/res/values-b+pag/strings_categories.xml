@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Anggapo ni so kategorya</string>
+    <string name="categories_empty_body">Ompatnag diya so saray kategorya ya iniletneg mo. Balang kategorya et nayarin walaay subkategorya to.</string>
+    <string name="categories_no_match">Anggapoy kategorya ya mibagay ed anapen mo.</string>
+    <string name="categories_new_title">Balolon kategorya</string>
+    <string name="categories_name_label">Ngaran</string>
+    <string name="categories_parent_label">Kategoryan ateng</string>
+    <string name="categories_parent_none">Anggapo (sankatageyan ya antas)</string>
+    <string name="categories_parent_locked">Walaay subkategorya na kategorya ya ia, kanian ompatnag ed sankatageyan ya antas.</string>
+    <string name="categories_unsaved_body">Ag-ni na-save so saray balbaliw mo ed kategorya ya ia. No onalis ka natan, naandi iratan.</string>
+    <string name="categories_save_failed">Ag-na-save so kategorya. Pasubokan lamet.</string>
+    <string name="categories_missing">Anggapo la so kategorya ya ia.</string>
+    <string name="categories_delete_title">Pukasen so kategorya ya ia?</string>
+    <string name="categories_delete_body">Napukas met so saray subkategorya to. Ompatnag so saray rekord; naandian ira labat na saraya ya kategorya. Ag-la nabawi iya.</string>
+    <string name="categories_delete_subcategories">Saray subkategorya: %1$d</string>
+    <string name="categories_delete_items">Saray akasinumpal ya rekord: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Anggapoy kategorya</string>
+    <string name="categories_item_choose">Pilien so saray kategorya</string>
+</resources>

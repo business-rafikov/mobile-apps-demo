@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">हो योग्य फोन क्रमांक न्हय. तो सुदारात, वा ताचो देश वेंचात आनी चड आंकडे काडात.</string>
+    <string name="form_phone_country_choose">देश वेंच</string>
+    <string name="form_phone_country_title">क्रमांकाचो देश</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">हालींच वापरिल्ले</string>
+    <string name="form_phone_country_all">सगळे देश आनी प्रदेश</string>
+    <string name="form_error_required">गरजेचें</string>
+    <string name="form_error_not_a_number">क्रमांक घालात.</string>
+    <string name="form_error_ambiguous_number">हो क्रमांक स्पश्ट ना. दशांशा खातीर %1$s वापरात आनी हजारांचे विभाजक घालूं नाकात.</string>
+    <string name="form_error_format">फॉरमॅट योग्य ना.</string>
+    <string name="form_error_below_min">उणेंत उणें %1$s जाय.</string>
+    <string name="form_error_above_max">चडांत चड %1$s जाय.</string>
+    <string name="form_error_phone_characters">फकत आंकडे, +, सुवाती, डॅश आनी कंस वापरात.</string>
+    <string name="form_error_email">name@example.com सारको ईमेल पत्तो घालात.</string>
+    <string name="form_error_no_currency">खंयचेंच चलन थारायलें ना. सेटिंगांनी एक वेंचात.</string>
+    <string name="form_error_scan">हो code वापरूंक मेळना. परत वाचात.</string>
+    <string name="form_error_value">हें मोल वापरूंक मेळना. परत घालात.</string>
+    <string name="form_error_messenger_no_phone">ही सेवा फोन क्रमांकान लोकांक सोदिना. वापरप्याचें नांव घालात.</string>
+    <string name="form_error_messenger_username">हें वापरप्याचें नांव वा ID ह्या सेवे खातीर योग्य ना.</string>
+    <string name="form_error_messenger_link">ही लिंक ह्या सेवेची प्रोफायल लिंक न्हय.</string>
+    <string name="form_error_messenger_workspace">workspace चें नांव ताच्या पत्त्यांतल्यान घालात (name.slack.com).</string>
+    <string name="form_error_messenger_name">मॅसेंजराचें नांव घालात (50 अक्षरां मेरेन).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">उणेंत उणीं %d अक्षरां घालात.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">चडांत चड %d अक्षरां वापरात.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">चडांत चड %d दशांश आंकडे वापरात.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">उणेंत उणे %d पर्याय वेंचात.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">चडांत चड %d पर्याय वेंचात.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">थारायलें ना</string>
+    <string name="form_boolean_yes">हय</string>
+    <string name="form_boolean_no">ना</string>
+    <string name="form_action_clear">पुसून उडय</string>
+    <string name="form_time_title">वेळ वेंच</string>
+    <string name="form_currency_title">चलन</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">फोन क्रमांक</string>
+    <string name="form_messenger_kind_username">वापरप्याचें नांव</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">मॅसेंजर</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">वांगड्याचो ID</string>
+    <string name="form_scan_none">अजून कांयच वाचूंक ना</string>
+    <string name="form_scan_read">फोटोंतल्यान वाच</string>
+    <string name="form_scan_read_again">परत वाच</string>
+    <string name="form_scan_format">फॉरमॅट: %1$s</string>
+    <string name="form_photos_label">फोटो</string>
+    <string name="form_clips_label">ऑडियो क्लिप</string>
+</resources>

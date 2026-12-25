@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">උපස්ථයක් සාදන්න</string>
+    <string name="data_backup_content">උපස්ථයේ ඔබගේ සියලු වාර්තා, ඡායාරූප සහ ඕඩියෝ ක්ලිප් ඇත, නමුත් සැකසීම් නැත.</string>
+    <string name="data_operation_running">තවත් කාර්යයක් තවමත් සිදු වේ. එය අවසන් වන තෙක් රැඳී සිටින්න.</string>
+    <string name="data_restore">උපස්ථයෙන් ප්‍රතිසාධනය</string>
+    <string name="data_restore_choose">උපස්ථ ගොනුව තෝරන්න</string>
+    <string name="data_restore_wrong_password">මුරපදය වැරදියි</string>
+    <string name="data_restore_not_backup">මෙම ගොනුව හානි වී ඇත, නැතහොත් මෙම යෙදුමේ උපස්ථයක් නොවේ.</string>
+    <string name="data_restore_newer">මෙම උපස්ථය යෙදුමේ නව අනුවාදයකින් සාදා ඇත. පළමුව යෙදුම යාවත්කාලීන කරන්න.</string>
+    <string name="data_restore_merge">පවතින දත්තවලට එක් කරන්න</string>
+    <string name="data_restore_merge_text">වාර්තාවක් දෙකෙහිම තිබේ නම්, අවසන් වරට වෙනස් කළ අනුවාදය තබා ගැනේ.</string>
+    <string name="data_restore_replace">පවතින දත්ත ප්‍රතිස්ථාපනය කරන්න</string>
+    <string name="data_restore_replace_text">දැනට යෙදුමේ ඇති සියලු දත්ත පළමුව මකනු ලැබේ.</string>
+    <string name="data_restore_done">උපස්ථය ප්‍රතිසාධනය කරන ලදී.</string>
+    <string name="data_restore_links">දුරකථන සම්බන්ධතාවකට තවදුරටත් සබැඳි නැති සම්බන්ධතා: %1$d</string>
+    <string name="data_retention_keep">වාර්තා තබාගන්නා කාලය</string>
+    <string name="data_retention_forever">සදහටම</string>
+    <string name="data_retention_custom">තමන්ගේ දින ගණන</string>
+    <string name="data_retention_interval">කල් ඉකුත් වූ වාර්තා මකන්න</string>
+    <string name="data_interval_daily">දිනපතා</string>
+    <string name="data_interval_weekly">සතිපතා</string>
+    <string name="data_interval_biweekly">සති 2කට වරක්</string>
+    <string name="data_interval_monthly">මාසිකව (දින 30)</string>
+    <string name="data_retention_tasks">කල් ඉකුත් වූ කාර්ය මකන්න</string>
+    <string name="data_retention_count">දැන් මකන වාර්තා: %1$s</string>
+    <string name="data_retention_count_tasks">දැන් මකන කාර්ය: %1$s</string>
+    <string name="data_retention_notice">බොහෝ රටවල බදු සහ ගිණුම්කරණ නීති අනුව ව්‍යාපාරික වාර්තා වසර කිහිපයක් තබාගත යුතුය. ඒවා පිළිපැදීම ඔබගේ වගකීමයි.</string>
+    <string name="data_reminder">උපස්ථ සිහිකැඳවීම</string>
+    <string name="data_reminder_off">අක්‍රියයි</string>
+    <string name="data_reminder_text">ටික කාලයක සිට උපස්ථයක් සාදා නැත. මෙම උපාංගය නැති වුවහොත් හෝ කැඩුණහොත් ඔබගේ දත්තද නැති වේ.</string>
+    <string name="data_delete_all">සියලු දත්ත මකන්න</string>
+    <string name="data_delete_all_text">මෙම යෙදුමේ සියලු දත්ත සහ සැකසීම් මෙම උපාංගයෙන් මකනු ලැබේ. ඔබ සුරැකි හෝ යැවූ ගොනු ඉතිරි වේ.</string>
+    <string name="data_storage_alert">ගබඩාව පාහේ පිරී ඇත: %1$sක් නිදහස්. මෙම වේගයෙන් එය ඉක්මනින් අවසන් විය හැක. ඉඩ නිදහස් කරන්න, නැතහොත් උපස්ථයක් සාදා පැරණි වාර්තා මකන්න හෝ “%2$s” අඩු කරන්න.</string>
+    <string name="data_storage_settings">ගබඩා සැකසීම්</string>
+    <string name="data_settings_open">දත්ත සැකසීම්</string>
+    <string name="data_storage_close">වසන්න</string>
+    <string name="data_damaged">මෙම යෙදුමේ දත්ත හානි වී ඇත. කිසිවක් මකා නැත.</string>
+</resources>

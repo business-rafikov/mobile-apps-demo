@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ezali elembo ya mombongo ekomami ya DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Mibeko ya kosalela</string>
+    <string name="about_legal_privacy">Mibeko ya bomoi ya moto moko</string>
+    <string name="about_legal_addendum">Mibeko ya kobakisa</string>
+    <string name="about_title">Mpo na app</string>
+    <string name="about_contacts">Kosolola na mosali ya app</string>
+    <string name="about_contacts_subject">Motuna mpo na %1$s</string>
+    <string name="about_contacts_hint">Bansango etindamaka na app oyo oponi, mpe mibeko na yango ya sekele nde esalaka. Kotinda te bansango ya bato mosusu.</string>
+    <string name="about_open_failed">App moko te ekoki kofungola oyo.</string>
+    <string name="about_copy">Kopia</string>
+    <string name="about_version">Version ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Makoki nyonso ebatelami.</string>
+    <string name="about_licences">Ndingisa ya open-source</string>
+    <string name="about_diagnostics_send">Tinda diagnostic</string>
+    <string name="about_diagnostics_clear">Longola log ya diagnostic</string>
+    <string name="about_diagnostics_preview">Oyo mpenza nde ekotindama.</string>
+    <string name="about_diagnostics_empty">Log ezali mpamba.</string>
+</resources>

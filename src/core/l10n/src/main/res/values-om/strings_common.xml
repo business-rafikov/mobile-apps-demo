@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Duubatti</string>
+    <string name="common_busy">Hojjechaa jira…</string>
+    <string name="common_busy_still_working">Ammallee hojjechaa jira. Kun yeroo muraasa fudhachuu danda\'a.</string>
+    <string name="common_action_ok">Tole</string>
+    <string name="common_action_cancel">Dhiisi</string>
+    <string name="common_search_label">Barbaadi</string>
+    <string name="common_search_nothing_found">Homtuu hin argamne</string>
+    <string name="common_action_retry">Irra deebi\'i yaali</string>
+    <string name="common_action_home">Mana</string>
+    <string name="common_action_filter">Calaluu</string>
+    <string name="common_action_add_new">Haaraa dabaluu</string>
+    <string name="common_action_delete">Haqi</string>
+    <string name="common_action_done">Xumurameera</string>
+    <string name="common_action_export">Baasi</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Dhiisaa jira…</string>
+    <string name="common_progress_cancel_title">Amma dhaabuu?</string>
+    <string name="common_progress_cancel_body">Wanti hanga ammaatti hojjetame ni gatama.</string>
+    <string name="common_progress_cancel_confirm">Dhaabi</string>
+    <string name="common_progress_cancel_keep">Itti fufi</string>
+</resources>

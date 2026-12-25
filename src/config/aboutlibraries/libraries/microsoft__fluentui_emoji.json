@@ -1,0 +1,12 @@
+{
+  "uniqueId": "microsoft:fluentui-emoji",
+  "name": "Fluent UI Emoji",
+  "description": "Icons (Flat and High Contrast styles), copied as vector drawables",
+  "website": "https://github.com/microsoft/fluentui-emoji",
+  "organization": {
+    "name": "Microsoft Corporation"
+  },
+  "licenses": [
+    "fluentui-emoji-mit"
+  ]
+}

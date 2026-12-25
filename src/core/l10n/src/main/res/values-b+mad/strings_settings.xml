@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umum</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Bhâsa aplikasi</string>
+    <string name="settings_system_default">Bhâbhâ\'ân sistem</string>
+    <string name="settings_region">Format wilayah</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Terrang</string>
+    <string name="settings_theme_dark">Peteng</string>
+    <string name="settings_currency_change">Bânnya\'na pesse sè ampon èpamaso\' angkana pagghun, coma èpatongngol è matta uang anyar.</string>
+    <string name="settings_icon_style">Gaya ikon</string>
+    <string name="settings_icon_multicolored">Bânnya\' bârna</string>
+    <string name="settings_icon_black_white">Celleng bân potè</string>
+    <string name="settings_export_format">Format bhâbhâ\'ân</string>
+    <string name="settings_export_delimiter">Pamèsa CSV</string>
+    <string name="settings_delimiter_region">Noro\' wilayah</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Titik koma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Bhâsa ekspor</string>
+    <string name="settings_same_as_app">Padhâ bân aplikasi</string>
+    <string name="settings_export_region">Format wilayah ekspor</string>
+    <string name="settings_export_machine">Ka\'angghuy komputer (ISO)</string>
+    <string name="settings_export_value_keys">Pamaso\' kode nilai</string>
+    <string name="settings_export_recipient">Sè narèma email bhâbhâ\'ân</string>
+    <string name="settings_export_subject">Subjek email</string>
+    <string name="settings_export_notice">Patongngol bâbârâ privasi sabellunna ekspor</string>
+    <string name="settings_search_accents">Panyarèan ta\' ngètong aksen</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umumi</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Da app zhaba</string>
+    <string name="settings_system_default">Da system default</string>
+    <string name="settings_region">Da seeme format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Roshana</string>
+    <string name="settings_theme_dark">Tiyara</string>
+    <string name="settings_currency_change">Makhke likal shawi mablaghuna hamagha shmerey pati kegi, yawazi pa nawi currency ki shodal kegi.</string>
+    <string name="settings_icon_style">Da icon dawl</string>
+    <string name="settings_icon_multicolored">Gan rangi</string>
+    <string name="settings_icon_black_white">Tor aw spin</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">Da CSV beluwunkay</string>
+    <string name="settings_delimiter_region">Da seeme pa asas</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Da export zhaba</string>
+    <string name="settings_same_as_app">Laka app</string>
+    <string name="settings_export_region">Da export da seeme format</string>
+    <string name="settings_export_machine">Da computer lapara (ISO)</string>
+    <string name="settings_export_value_keys">Da arzakht codes shamil kra</string>
+    <string name="settings_export_recipient">Default email tarlasa kawunkay</string>
+    <string name="settings_export_subject">Da email mawzu</string>
+    <string name="settings_export_notice">Tar export makhke da mahramiyat khabartia wukhaya</string>
+    <string name="settings_search_accents">Latun da ghag nakhe pam ke na nisi</string>
+</resources>

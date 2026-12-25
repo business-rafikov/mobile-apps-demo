@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kuverenga QR</string>
+    <string name="capture_qr_tips_body">QR inoverengwa pachishandiso ichi kubva pamufananidzo wako. Kuti uwane mhedzisiro yakanaka:\n• Tora mufananidzo weQR imwe chete. Kana mufananidzo uine maQR akawanda akasiyana, hapana ichaverengwa.\n• Isa QR yose mumufananidzo, pamwe nemuganhu wakajeka wakaikomberedza.\n• Ita shuwa kuti QR iri pachena, ine chiedza chakakwana, haisi diki zvakanyanya uye yatorwa kubva kumberi.\n• Dzivisa chiedza chinodzokera, mapetso nenzvimbo dzakakombama.\nMamwe maQR haagone kuverengwa: akakuvara kana akashongedzwa zvakanyanya (logo hombe, misiyano miduku yemavara), marudzi maduku akaita seMicro QR neQR ine makona mana yakareba, maQR akakamurwa kuita zvikamu zvakawanda zvakabatana, nemamwe marudzi ebhakodhi.</string>
+    <string name="capture_barcode_tips_title">Kuverenga bhakodhi</string>
+    <string name="capture_barcode_tips_body">Bhakodhi inoverengwa pachishandiso ichi kubva pamufananidzo wako. Kuti uwane mhedzisiro yakanaka:\n• Tora mufananidzo webhakodhi imwe chete. Kana mufananidzo uine mabhakodhi akawanda akasiyana, hapana ichaverengwa.\n• Isa bhakodhi yose mumufananidzo, pamwe nemiganhu yakajeka kumativi ese maviri.\n• Bata kamera yakatwasuka uye iri pedyo zvakakwana kuti mitsetse izadze chikamu chikuru chehupamhi hwemufananidzo, uye ita shuwa kuti yakajeka.\n• Dzivisa chiedza chinodzokera nenzvimbo dzakakombama.\nMamwe mabhakodhi haagone kuverengwa: akakuvara, akachekwa kana maduku zvakanyanya, mabhakodhi akaturikidzana, nemakodhi e2D akaita seQR.</string>
+    <string name="capture_action_save">Chengetedza</string>
+    <string name="capture_saved">Rekodhi yachengetedzwa</string>
+    <string name="capture_save_failed">Rekodhi haina kugona kuchengetedzwa. Edza zvakare.</string>
+    <string name="capture_unsaved_title">Rasa zvawaisa?</string>
+    <string name="capture_unsaved_body">Rekodhi iyi haisati yachengetedzwa. Ukabuda izvozvi, zvawaisa zvicharasika.</string>
+    <string name="capture_unsaved_discard">Rasa</string>
+    <string name="capture_unsaved_keep">Ramba uchigadzirisa</string>
+    <string name="capture_draft_resume_text">Une rekodhi isina kuchengetedzwa kubva %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Une shanduko dzisina kuchengetedzwa kubva %1$s.</string>
+    <string name="capture_draft_resume">Enderera</string>
+    <string name="capture_draft_discard">Irase</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Mufananidzo %1$d pa%2$d</item>
+        <item quantity="other">Mifananidzo %1$d pa%2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Wedzera mufananidzo %d zvishoma.</item>
+        <item quantity="other">Wedzera mifananidzo %d zvishoma.</item>
+    </plurals>
+    <string name="capture_photo_take">Tora mufananidzo</string>
+    <string name="capture_photo_choose">Sarudza mifananidzo</string>
+    <string name="capture_photo_description">Mufananidzo %1$d</string>
+    <string name="capture_attachment_earlier">Kumberi</string>
+    <string name="capture_attachment_later">Kumashure</string>
+    <string name="capture_attachment_remove">Bvisa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Inzwi %1$d pa%2$d</item>
+        <item quantity="other">Manzwi %1$d pa%2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Wedzera inzwi %d zvishoma.</item>
+        <item quantity="other">Wedzera manzwi %d zvishoma.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kusvika %1$s pane rimwe nerimwe</string>
+    <string name="capture_audio_clip">Inzwi %1$d, %2$s</string>
+    <string name="capture_audio_play">Ridza</string>
+    <string name="capture_audio_stop_playback">Mira</string>
+    <string name="capture_audio_record">Rekodha</string>
+    <string name="capture_audio_choose">Sarudza mafaira enzwi</string>
+    <string name="capture_audio_recording">Kurekodha %1$s</string>
+    <string name="capture_audio_stop_recording">Mira</string>
+    <string name="capture_media_processing">Kugadzirisa…</string>
+    <string name="capture_microphone_title">Maikorofoni</string>
+    <string name="capture_microphone_explanation">Kuti urekodhe manzwi, app iyi inoda kushandisa maikorofoni. Inorekodha chete paunenge uchirekodha inzwi, uye inochengeta manzwi pachishandiso ichi.</string>
+    <string name="capture_microphone_continue">Enderera</string>
+    <string name="capture_microphone_off">Kushandisa maikorofoni kwakadzimwa paapp iyi, saka haigone kurekodha. Unogona kukubatidza muzvirongwa zveapp, kana kuwedzera mafaira enzwi panzvimbo pacho.</string>
+    <string name="capture_microphone_settings">Vhura zvirongwa</string>
+    <string name="capture_scan_take_picture">Tora mufananidzo</string>
+    <string name="capture_scan_choose_picture">Sarudza mufananidzo</string>
+    <string name="capture_scan_not_found">Hapana kodhi yawanikwa mumufananidzo. Ona mazano wozoedza zvakare.</string>
+    <string name="capture_scan_several">Mufananidzo une makodhi akawanda. Tora mufananidzo wekodhi imwe chete.</string>
+    <string name="capture_scan_unreadable">Mufananidzo uyu haugone kuverengwa.</string>
+    <string name="capture_photo_limit">Rekodhi yatova nemifananidzo yakawanda inobvumirwa.</string>
+    <string name="capture_photo_unreadable">Mufananidzo uyu haugone kushandiswa.</string>
+    <string name="capture_audio_limit">Rekodhi yatova nemanzwi akawanda anobvumirwa.</string>
+    <string name="capture_audio_too_long">Inzwi iri rakareba zvakanyanya.</string>
+    <string name="capture_audio_unreadable">Faira renzwi iri harigone kushandiswa.</string>
+    <string name="capture_audio_recording_failed">Kurekodha hakuna kugona kutanga. Edza zvakare.</string>
+    <string name="capture_audio_playback_failed">Inzwi iri harigone kuridzwa.</string>
+</resources>

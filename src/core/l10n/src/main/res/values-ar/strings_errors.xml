@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">مساحة تخزين الجهاز ممتلئة. أفرغ بعض المساحة وحاول مرة أخرى.</string>
+    <string name="errors_save_failed">تعذر الحفظ. حاول مرة أخرى.</string>
+    <string name="errors_settings_unreadable">لا يمكن قراءة الإعدادات. حاول مرة أخرى.</string>
+    <string name="errors_settings_reset">كانت الإعدادات تالفة وأُعيد ضبطها. تحقق منها.</string>
+</resources>

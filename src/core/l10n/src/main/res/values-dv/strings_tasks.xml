@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">އަދި އެއްވެސް މަސައްކަތެއް ނެތް</string>
+    <string name="tasks_empty_body">ތިޔަބޭފުޅާ އިތުރުކުރައްވާ މަސައްކަތްތައް މިތާނގައި ފެންނާނެއެވެ.</string>
+    <string name="tasks_no_match">ތިޔަބޭފުޅާގެ ފިލްޓަރާ ގުޅޭ މަސައްކަތެއް ނެތެވެ.</string>
+    <string name="tasks_new_title">އާ މަސައްކަތެއް</string>
+    <string name="tasks_show_done">ނިމިފައިވާ މަސައްކަތްތައް ދައްކާ</string>
+    <string name="tasks_description_label">ތަޢާރަފު</string>
+    <string name="tasks_details_label">ތަފްޞީލު</string>
+    <string name="tasks_severity_label">މުހިންމުކަން</string>
+    <string name="tasks_severity_standard">އާދައިގެ</string>
+    <string name="tasks_severity_important">މުހިންމު</string>
+    <string name="tasks_severity_critical">ވަރަށް މުހިންމު</string>
+    <string name="tasks_type_task">މަސައްކަތް</string>
+    <string name="tasks_type_issue">މައްސަލަ</string>
+    <string name="tasks_deadline_label">ސުންގަޑި</string>
+    <string name="tasks_cost_label">ޚަރަދު</string>
+    <string name="tasks_done_label">ނިމިފައި</string>
+    <string name="tasks_assignee_label">ޒިންމާވާ މީހާ</string>
+    <string name="tasks_assignee_choose">ޒިންމާވާ މީހާ ޚިޔާރުކުރޭ</string>
+    <string name="tasks_item_choose">މަސައްކަތްތައް ޚިޔާރުކުރޭ</string>
+</resources>

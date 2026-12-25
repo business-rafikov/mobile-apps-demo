@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Basa Jawa</string>
+    <string name="languages_group_africa_european">Afrika – basa Eropah</string>
+    <string name="languages_group_europe">Eropah</string>
+    <string name="languages_group_africa_indigenous">Afrika – basa pribumi</string>
+    <string name="languages_group_central_asia">Asia Tengah</string>
+    <string name="languages_group_east_asia">Asia Wétan</string>
+    <string name="languages_group_south_asia">India, Pakistan lan negara tangga</string>
+    <string name="languages_group_latin_america">Amérika Latin</string>
+    <string name="languages_group_middle_east">Wétan Tengah</string>
+    <string name="languages_group_southeast_asia">Asia Kidul-Wétan</string>
+    <string name="languages_country_section">Basa ing %1$s</string>
+    <string name="languages_country_section_unknown">Basa sing disaranake</string>
+</resources>

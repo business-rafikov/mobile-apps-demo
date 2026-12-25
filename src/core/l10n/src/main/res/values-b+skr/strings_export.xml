@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">فارمیٹ</string>
+    <string name="export_file_summary">خلاصہ</string>
+    <string name="export_file_created">بݨائی ڳئی</string>
+    <string name="export_count">ریکارڈ: %1$d</string>
+    <string name="export_format_xlsx">سپریڈشیٹ (XLSX)</string>
+    <string name="export_format_csv">سادہ جدول (CSV)</string>
+    <string name="export_format_txt">پڑھݨ جوڳا متن (TXT)</string>
+    <string name="export_include_photos">فوٹو شامل کرو</string>
+    <string name="export_include_audio">آڈیو کلپ شامل کرو</string>
+    <string name="export_state_protected">فائلاں پاسورڈ نال محفوظ ہوسن۔</string>
+    <string name="export_state_unprotected">فائلاں محفوظ کائناں ہوسن۔ جین٘کوں وی فائل ملے او اُین٘کوں پڑھ سڳدے، سنیہا یا ای میل سروس وی۔</string>
+    <string name="export_password_label">پاسورڈ</string>
+    <string name="export_password_show">پاسورڈ ݙکھاؤ</string>
+    <string name="export_password_hide">پاسورڈ لُکاؤ</string>
+    <string name="export_password_generate">پاسورڈ بݨاؤ</string>
+    <string name="export_password_too_short">گھٹ توں گھٹ %1$d حرف ورتو۔</string>
+    <string name="export_password_weak">کمزور پاسورڈ</string>
+    <string name="export_password_medium">درمیانہ پاسورڈ</string>
+    <string name="export_password_strong">مضبوط پاسورڈ</string>
+    <string name="export_password_guidance">پاسورڈ فائل توں وکھرے رستے بھیجو۔ گھنݨ آلے کوں اینجھا پروگرام چاہیدے جیہڑا AES نال انکرپٹ تھیاں ZIP فائلاں کھولے، جیویں 7-Zip، WinRAR یا Keka۔</string>
+    <string name="export_notice_title">برآمد توں پہلے</string>
+    <string name="export_notice_body">• فائل ایں ایپ دی حفاظت توں ٻاہر چلی ویندی ہے۔\n• اے کین٘کوں ملدی ہے تے تساں کیویں بھیجدے او، ایندی ذمہ واری تہاݙی ہے۔\n• میسنجر یا ای میل نال بھیجے ذاتی ڈیٹا تے ڈیٹا حفاظت دا قنون لاڳو تھی سڳدے۔</string>
+    <string name="export_notice_hide">ولا نہ ݙکھاؤ</string>
+    <string name="export_create">فائل بݨاؤ</string>
+    <string name="export_phase_preparing">تیاری تھیندی پئی ہے…</string>
+    <string name="export_phase_records">ریکارڈ لکھیندے پئے ہن…</string>
+    <string name="export_phase_attachments">فوٹو تے آڈیو کلپ شامل تھیندے پئے ہن…</string>
+    <string name="export_phase_finishing">پورا تھیندا پئے…</string>
+    <string name="export_failed">فائل نہیں بݨ سڳی۔ ولا کوشش کرو۔</string>
+    <string name="export_storage_full">جاہ پوری کائنی۔ گھٹ توں گھٹ %1$s خالی کرو تے ولا کوشش کرو۔</string>
+    <string name="export_ready">فائل تیار ہے۔</string>
+    <string name="export_ready_details">%1$s، %2$s</string>
+</resources>

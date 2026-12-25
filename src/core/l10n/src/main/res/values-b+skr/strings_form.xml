@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ایہ درست فون نمبر کائنی۔ ایکوں ٹھیک کرو، یا ایندا ملک چݨو تے فالتو ہندسے ہٹاؤ۔</string>
+    <string name="form_phone_country_choose">ملک چݨو</string>
+    <string name="form_phone_country_title">نمبر دا ملک</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">حال وچ ورتے ڳئے</string>
+    <string name="form_phone_country_all">سارے ملک تے علاقے</string>
+    <string name="form_error_required">ضروری</string>
+    <string name="form_error_not_a_number">نمبر لکھو۔</string>
+    <string name="form_error_ambiguous_number">ایہ نمبر صاف کائنی۔ اعشاریہ کیتے %1$s ورتو تے ہزار دے وکھرے نشان نہ ورتو۔</string>
+    <string name="form_error_format">فارمیٹ درست کائنی۔</string>
+    <string name="form_error_below_min">گھٹ توں گھٹ %1$s ہووݨ چاہیدا ہے۔</string>
+    <string name="form_error_above_max">ودھ توں ودھ %1$s ہووݨ چاہیدا ہے۔</string>
+    <string name="form_error_phone_characters">صرف ہندسے، +، خالی جاہ، ڈیش تے بریکٹ ورتو۔</string>
+    <string name="form_error_email">name@example.com ورگا ای میل پتہ لکھو۔</string>
+    <string name="form_error_no_currency">کوئی کرنسی طے کائنی۔ سیٹنگ وچ ہک چݨو۔</string>
+    <string name="form_error_scan">ایہ code ورتیا نہیں ونڄ سڳدا۔ ولا پڑھو۔</string>
+    <string name="form_error_value">ایہ قدر ورتی نہیں ونڄ سڳدی۔ ولا لکھو۔</string>
+    <string name="form_error_messenger_no_phone">ایہ سروس فون نمبر نال لوکاں کوں نہیں ڳولیندی۔ یوزر نیم لکھو۔</string>
+    <string name="form_error_messenger_username">ایہ یوزر نیم یا ID ایں سروس کیتے درست کائنی۔</string>
+    <string name="form_error_messenger_link">ایہ لنک ایں سروس دا پروفائل لنک کائنی۔</string>
+    <string name="form_error_messenger_workspace">workspace دا ناں اوندے پتے کنوں لکھو (name.slack.com)۔</string>
+    <string name="form_error_messenger_name">میسنجر دا ناں لکھو (50 حرفاں تئیں)۔</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">گھٹ توں گھٹ %d حرف لکھو۔</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">ودھ توں ودھ %d حرف ورتو۔</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">ودھ توں ودھ %d اعشاری ہندسے ورتو۔</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">گھٹ توں گھٹ %d آپشن چݨو۔</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">ودھ توں ودھ %d آپشن چݨو۔</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">طے کائنی</string>
+    <string name="form_boolean_yes">ہا</string>
+    <string name="form_boolean_no">نہ</string>
+    <string name="form_action_clear">مٹاؤ</string>
+    <string name="form_time_title">ویلا چݨو</string>
+    <string name="form_currency_title">کرنسی</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">فون نمبر</string>
+    <string name="form_messenger_kind_username">یوزر نیم</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">میسنجر</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ممبر ID</string>
+    <string name="form_scan_none">اڄݨ کجھ نہیں پڑھیا ڳیا</string>
+    <string name="form_scan_read">فوٹو کنوں پڑھو</string>
+    <string name="form_scan_read_again">ولا پڑھو</string>
+    <string name="form_scan_format">فارمیٹ: %1$s</string>
+    <string name="form_photos_label">فوٹو</string>
+    <string name="form_clips_label">آڈیو کلپ</string>
+</resources>

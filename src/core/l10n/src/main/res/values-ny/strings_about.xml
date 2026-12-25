@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ndi chizindikiro cha malonda cholembetsedwa cha DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Malamulo Ogwiritsira Ntchito</string>
+    <string name="about_legal_privacy">Mfundo Zachinsinsi</string>
+    <string name="about_legal_addendum">Malamulo owonjezera</string>
+    <string name="about_title">Za pulogalamu</string>
+    <string name="about_contacts">Kulumikizana ndi wopanga</string>
+    <string name="about_contacts_subject">Funso lokhudza %1$s</string>
+    <string name="about_contacts_hint">Mauthenga amatumizidwa ndi app imene mwasankha, ndipo ndondomeko yake yachinsinsi imagwira ntchito. Musatumize zambiri za anthu ena.</string>
+    <string name="about_open_failed">Palibe app imene ingatsegule izi.</string>
+    <string name="about_copy">Koperani</string>
+    <string name="about_version">Mtundu wa app</string>
+    <string name="about_copyright">© %1$s %2$s. Maufulu onse ndi otetezedwa.</string>
+    <string name="about_licences">Ziphaso za open-source</string>
+    <string name="about_diagnostics_send">Tumizani diagnostics</string>
+    <string name="about_diagnostics_clear">Fufutani log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Izi ndi zimene zidzatumizidwe ndendende.</string>
+    <string name="about_diagnostics_empty">Log ilibe kanthu.</string>
+</resources>

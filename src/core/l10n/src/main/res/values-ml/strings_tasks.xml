@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ഇതുവരെ ജോലികളില്ല</string>
+    <string name="tasks_empty_body">നിങ്ങൾ ചേർക്കുന്ന ജോലികൾ ഇവിടെ കാണാം.</string>
+    <string name="tasks_no_match">നിങ്ങളുടെ ഫിൽട്ടറിന് യോജിച്ച ജോലികളില്ല.</string>
+    <string name="tasks_new_title">പുതിയ ജോലി</string>
+    <string name="tasks_show_done">പൂർത്തിയായ ജോലികൾ കാണിക്കുക</string>
+    <string name="tasks_description_label">വിവരണം</string>
+    <string name="tasks_details_label">വിശദാംശങ്ങൾ</string>
+    <string name="tasks_severity_label">ഗൗരവം</string>
+    <string name="tasks_severity_standard">സാധാരണം</string>
+    <string name="tasks_severity_important">പ്രധാനം</string>
+    <string name="tasks_severity_critical">അതീവ ഗുരുതരം</string>
+    <string name="tasks_type_task">ജോലി</string>
+    <string name="tasks_type_issue">പ്രശ്നം</string>
+    <string name="tasks_deadline_label">അവസാന സമയം</string>
+    <string name="tasks_cost_label">ചെലവ്</string>
+    <string name="tasks_done_label">പൂർത്തിയായി</string>
+    <string name="tasks_assignee_label">ചുമതലക്കാരൻ</string>
+    <string name="tasks_assignee_choose">ചുമതലക്കാരനെ തിരഞ്ഞെടുക്കുക</string>
+    <string name="tasks_item_choose">ജോലികൾ തിരഞ്ഞെടുക്കുക</string>
+</resources>

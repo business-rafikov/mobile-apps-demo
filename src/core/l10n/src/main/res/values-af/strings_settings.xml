@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Algemeen</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Programtaal</string>
+    <string name="settings_system_default">Stelselverstek</string>
+    <string name="settings_region">Streekformaat</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Lig</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_currency_change">Bedrae wat reeds ingevoer is, bly dieselfde getalle en word net in die nuwe geldeenheid gewys.</string>
+    <string name="settings_icon_style">Ikoonstyl</string>
+    <string name="settings_icon_multicolored">Veelkleurig</string>
+    <string name="settings_icon_black_white">Swart en wit</string>
+    <string name="settings_export_format">Verstekformaat</string>
+    <string name="settings_export_delimiter">CSV-skeidingsteken</string>
+    <string name="settings_delimiter_region">Volgens streek</string>
+    <string name="settings_delimiter_comma">Komma (,)</string>
+    <string name="settings_delimiter_semicolon">Kommapunt (;)</string>
+    <string name="settings_delimiter_tab">Tabelteken</string>
+    <string name="settings_export_language">Uitvoertaal</string>
+    <string name="settings_same_as_app">Dieselfde as program</string>
+    <string name="settings_export_region">Streekformaat vir uitvoer</string>
+    <string name="settings_export_machine">Vir rekenaars (ISO)</string>
+    <string name="settings_export_value_keys">Sluit waardekodes in</string>
+    <string name="settings_export_recipient">Verstek-e-posontvanger</string>
+    <string name="settings_export_subject">E-posonderwerp</string>
+    <string name="settings_export_notice">Wys privaatheidskennisgewing voor uitvoer</string>
+    <string name="settings_search_accents">Soektog ignoreer aksente</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Henüz kategori yok</string>
+    <string name="categories_empty_body">Eklediğiniz kategoriler burada görünür. Her kategorinin alt kategorileri olabilir.</string>
+    <string name="categories_no_match">Aramanızla eşleşen kategori yok.</string>
+    <string name="categories_new_title">Yeni kategori</string>
+    <string name="categories_name_label">Ad</string>
+    <string name="categories_parent_label">Üst kategori</string>
+    <string name="categories_parent_none">Yok (en üst düzey)</string>
+    <string name="categories_parent_locked">Bu kategorinin alt kategorileri olduğundan en üst düzeyde kalır.</string>
+    <string name="categories_unsaved_body">Bu kategorideki değişiklikleriniz henüz kaydedilmedi. Şimdi çıkarsanız kaybolur.</string>
+    <string name="categories_save_failed">Kategori kaydedilemedi. Tekrar deneyin.</string>
+    <string name="categories_missing">Bu kategori artık mevcut değil.</string>
+    <string name="categories_delete_title">Bu kategori silinsin mi?</string>
+    <string name="categories_delete_body">Alt kategorileri de silinir. Kayıtlar kalır; yalnızca bu kategorilerden çıkarılır. Bu işlem geri alınamaz.</string>
+    <string name="categories_delete_subcategories">Alt kategoriler: %1$d</string>
+    <string name="categories_delete_items">Bağlı kayıtlar: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kategori yok</string>
+    <string name="categories_item_choose">Kategori seç</string>
+</resources>

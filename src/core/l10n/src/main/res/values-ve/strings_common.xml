@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Murahu</string>
+    <string name="common_busy">Zwi khou shumiwa…</string>
+    <string name="common_busy_still_working">Zwi kha ḓi shumiwa. Izwi zwi nga dzhia tshifhinga.</string>
+    <string name="common_action_ok">Ndi zwone</string>
+    <string name="common_action_cancel">Khansela</string>
+    <string name="common_search_label">Ṱoḓani</string>
+    <string name="common_search_nothing_found">A hu na zwo wanalaho</string>
+    <string name="common_action_retry">Lingedzani hafhu</string>
+    <string name="common_action_home">Hayani</string>
+    <string name="common_action_filter">Khetha</string>
+    <string name="common_action_add_new">Engedza tshiswa</string>
+    <string name="common_action_delete">Bvisani</string>
+    <string name="common_action_done">Zwo fhela</string>
+    <string name="common_action_export">Bvisani</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">I khou khansela…</string>
+    <string name="common_progress_cancel_title">I imiswe zwino?</string>
+    <string name="common_progress_cancel_body">Zwe zwa itwa u swika zwino zwi ḓo laṱwa.</string>
+    <string name="common_progress_cancel_confirm">Imisani</string>
+    <string name="common_progress_cancel_keep">Bveledzani</string>
+</resources>

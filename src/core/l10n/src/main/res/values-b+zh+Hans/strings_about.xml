@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code 是 DENSO WAVE INCORPORATED 的注册商标。</string>
+    <string name="about_legal_terms">使用条款</string>
+    <string name="about_legal_privacy">隐私政策</string>
+    <string name="about_legal_addendum">附加条款</string>
+    <string name="about_title">关于</string>
+    <string name="about_contacts">开发者联系方式</string>
+    <string name="about_contacts_subject">关于 %1$s 的问题</string>
+    <string name="about_contacts_hint">消息通过您选择的应用发送，并适用该应用的隐私政策。请勿发送他人的个人数据。</string>
+    <string name="about_open_failed">没有可打开此内容的应用。</string>
+    <string name="about_copy">复制</string>
+    <string name="about_version">应用版本</string>
+    <string name="about_copyright">© %1$s %2$s. 保留所有权利。</string>
+    <string name="about_licences">开放源代码许可</string>
+    <string name="about_diagnostics_send">发送诊断信息</string>
+    <string name="about_diagnostics_clear">清除诊断日志</string>
+    <string name="about_diagnostics_preview">以下就是将要发送的全部内容。</string>
+    <string name="about_diagnostics_empty">日志为空。</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Nomor telepon indak sah. Paelokan, atau piliah nagarinyo jo hapuih angko nan labiah.</string>
+    <string name="form_phone_country_choose">Piliah nagari</string>
+    <string name="form_phone_country_title">Nagari nomor</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Baru dipakai</string>
+    <string name="form_phone_country_all">Sadonyo nagari jo wilayah</string>
+    <string name="form_error_required">Wajib</string>
+    <string name="form_error_not_a_number">Masuakan angko.</string>
+    <string name="form_error_ambiguous_number">Angko ko indak jaleh. Pakai %1$s untuak desimal jo jan pakai pamisah ribuan.</string>
+    <string name="form_error_format">Formatnyo indak sah.</string>
+    <string name="form_error_below_min">Sakuranganyo %1$s.</string>
+    <string name="form_error_above_max">Paliang banyak %1$s.</string>
+    <string name="form_error_phone_characters">Pakai angko, +, spasi, tando hubuang jo kuruang sajo.</string>
+    <string name="form_error_email">Masuakan alamaik email sarupo name@example.com.</string>
+    <string name="form_error_no_currency">Alun ado mato uang nan diatur. Piliah di Pangaturan.</string>
+    <string name="form_error_scan">Code ko indak dapek dipakai. Baco baliak.</string>
+    <string name="form_error_value">Nilai ko indak dapek dipakai. Masuakan baliak.</string>
+    <string name="form_error_messenger_no_phone">Layanan ko indak mancari urang jo nomor telepon. Masuakan namo pangguno.</string>
+    <string name="form_error_messenger_username">Namo pangguno atau ID ko indak sah untuak layanan ko.</string>
+    <string name="form_error_messenger_link">Tautan ko bukan tautan profil layanan ko.</string>
+    <string name="form_error_messenger_workspace">Masuakan namo workspace dari alamaiknyo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Masuakan namo messenger (paliang banyak 50 karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Masuakan sakuranganyo %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Pakai paliang banyak %d karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Pakai paliang banyak %d angko desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Piliah sakuranganyo %d piliahan.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Piliah paliang banyak %d piliahan.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Alun diatur</string>
+    <string name="form_boolean_yes">Yo</string>
+    <string name="form_boolean_no">Indak</string>
+    <string name="form_action_clear">Hapuih</string>
+    <string name="form_time_title">Piliah wakatu</string>
+    <string name="form_currency_title">Mato uang</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomor telepon</string>
+    <string name="form_messenger_kind_username">Namo pangguno</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID anggota</string>
+    <string name="form_scan_none">Alun ado nan dibaco</string>
+    <string name="form_scan_read">Baco dari gambar</string>
+    <string name="form_scan_read_again">Baco baliak</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Foto</string>
+    <string name="form_clips_label">Klip audio</string>
+</resources>

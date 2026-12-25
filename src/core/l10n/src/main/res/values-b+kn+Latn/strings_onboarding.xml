@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Nimma bhaasheyannu aaykemaadi</string>
+    <string name="onboarding_continue">Munduvarisi</string>
+    <string name="onboarding_adult_title">Nimma vayassu 18 athavaa hechche?</string>
+    <string name="onboarding_adult_body">Ee app vayaskarige maatra. Dayavittu nimma vayassu 18 varsha athavaa hechchu endu khachitapadisi.</string>
+    <string name="onboarding_adult_yes">Haudu, nanage 18+ varsha</string>
+    <string name="onboarding_adult_no">Illa</string>
+    <string name="onboarding_not_adult_title">Vayaskarige maatra</string>
+    <string name="onboarding_not_adult_body">Ee app balasalu nimma vayassu 18 athavaa hechchu irabeku.</string>
+    <string name="onboarding_close_app">App muchchi</string>
+    <string name="onboarding_terms_title">Niyamagalu mattu gaupyate</string>
+    <string name="onboarding_terms_body">Dayavittu kelagina pratiyondu daakhalepatravannu teredu odi. Sveekarisi tyaap maaduva moolaka neevu balakeya niyamagalige sammatisutteeri mattu gaupyataa neetiyannu odiddeeri endu khachitapadisutteeri.</string>
+    <string name="onboarding_terms_updated_title">Naveekarisida niyamagalu</string>
+    <string name="onboarding_terms_updated_body">Namma kaanoonu daakhalepatragalu badalaagive. Dayavittu kelagina pratiyondu daakhalepatravannu teredu odi, nantara app balake munduvarisalu sveekarisi tyaap maadi.</string>
+    <string name="onboarding_terms_opened">Tereyalaagide</string>
+    <string name="onboarding_terms_not_opened">Innoo teredilla</string>
+    <string name="onboarding_terms_open_hint">Sveekarisi sakriyagolisalu pratiyondu daakhalepatravannu tereyiri.</string>
+    <string name="onboarding_terms_accept">Sveekarisi</string>
+    <string name="onboarding_encryption_title">Nimma data mattu encryption</string>
+    <string name="onboarding_encryption_body">Default aagi nimma datavannu ee saadhanadalli encryption illade irisalaaguttade. Nimage encryption bekaadare, sookshma data namoodisuva modale adannu on maadi: Omme encryption illade irisida datavannu nantara saadhanada sangrahadinda vishvaasaarhavaagi alisalaaguvudilla.</string>
+    <string name="onboarding_encryption_turn_on">Encryption on maadi</string>
+    <string name="onboarding_encryption_not_now">Eega beda</string>
+    <string name="onboarding_region_title">Desha mattu karensi</string>
+    <string name="onboarding_region_body">Sankhyegalu, dinaankagalu mattu phone sankhyegalannu hege torisabekendu nimma desha nirdharisuttade. Aepnalliruva ella mottagalige ee karensi balasalaaguttade.</string>
+    <string name="onboarding_region_country_label">Desha athavaa pradesha</string>
+    <string name="onboarding_region_currency_choose">Karensi aaykemaadi</string>
+</resources>

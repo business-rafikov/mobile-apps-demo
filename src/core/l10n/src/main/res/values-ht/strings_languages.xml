@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Kreyòl ayisyen</string>
+    <string name="languages_group_africa_european">Afrik – lang ewopeyen</string>
+    <string name="languages_group_europe">Ewòp</string>
+    <string name="languages_group_africa_indigenous">Afrik – lang endijèn</string>
+    <string name="languages_group_central_asia">Azi Santral</string>
+    <string name="languages_group_east_asia">Azi de Lès</string>
+    <string name="languages_group_south_asia">End, Pakistan ak peyi vwazen</string>
+    <string name="languages_group_latin_america">Amerik Latin</string>
+    <string name="languages_group_middle_east">Mwayen Oryan</string>
+    <string name="languages_group_southeast_asia">Azi di Sidès</string>
+    <string name="languages_country_section">Lang %1$s</string>
+    <string name="languages_country_section_unknown">Lang yo sijere</string>
+</resources>

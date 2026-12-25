@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">បង្កើតការបម្រុងទុក</string>
+    <string name="data_backup_content">ការបម្រុងទុកមានកំណត់ត្រា រូបថត និងឃ្លីបសំឡេងទាំងអស់របស់អ្នក ប៉ុន្តែមិនមានការកំណត់ទេ។</string>
+    <string name="data_operation_running">កិច្ចការមួយទៀតកំពុងដំណើរការ។ សូមរង់ចាំរហូតដល់វាចប់។</string>
+    <string name="data_restore">ស្តារពីការបម្រុងទុក</string>
+    <string name="data_restore_choose">ជ្រើសរើសឯកសារបម្រុងទុក</string>
+    <string name="data_restore_wrong_password">ពាក្យសម្ងាត់មិនត្រឹមត្រូវ</string>
+    <string name="data_restore_not_backup">ឯកសារនេះខូច ឬមិនមែនជាការបម្រុងទុករបស់កម្មវិធីនេះទេ។</string>
+    <string name="data_restore_newer">ការបម្រុងទុកនេះបានបង្កើតដោយកំណែថ្មីជាងនៃកម្មវិធី។ សូមធ្វើបច្ចុប្បន្នភាពកម្មវិធីជាមុនសិន។</string>
+    <string name="data_restore_merge">បន្ថែមទៅទិន្នន័យដែលមាន</string>
+    <string name="data_restore_merge_text">បើកំណត់ត្រាមាននៅទាំងពីរ កំណែដែលបានកែចុងក្រោយត្រូវបានរក្សាទុក។</string>
+    <string name="data_restore_replace">ជំនួសទិន្នន័យដែលមាន</string>
+    <string name="data_restore_replace_text">ទិន្នន័យទាំងអស់ដែលមានក្នុងកម្មវិធីឥឡូវនេះនឹងត្រូវលុបជាមុន។</string>
+    <string name="data_restore_done">បានស្តារការបម្រុងទុកហើយ។</string>
+    <string name="data_restore_links">ទំនាក់ទំនងដែលលែងភ្ជាប់ជាមួយទំនាក់ទំនងក្នុងទូរសព្ទ៖ %1$d</string>
+    <string name="data_retention_keep">រយៈពេលរក្សាទុកកំណត់ត្រា</string>
+    <string name="data_retention_forever">ជារៀងរហូត</string>
+    <string name="data_retention_custom">ចំនួនថ្ងៃផ្ទាល់ខ្លួន</string>
+    <string name="data_retention_interval">លុបកំណត់ត្រាផុតកំណត់</string>
+    <string name="data_interval_daily">រាល់ថ្ងៃ</string>
+    <string name="data_interval_weekly">រាល់សប្ដាហ៍</string>
+    <string name="data_interval_biweekly">រៀងរាល់ 2 សប្ដាហ៍</string>
+    <string name="data_interval_monthly">រាល់ខែ (30 ថ្ងៃ)</string>
+    <string name="data_retention_tasks">លុបកិច្ចការផុតកំណត់</string>
+    <string name="data_retention_count">កំណត់ត្រាដែលនឹងលុបឥឡូវ៖ %1$s</string>
+    <string name="data_retention_count_tasks">កិច្ចការដែលនឹងលុបឥឡូវ៖ %1$s</string>
+    <string name="data_retention_notice">នៅប្រទេសជាច្រើន ច្បាប់ពន្ធ និងគណនេយ្យតម្រូវឱ្យរក្សាទុកកំណត់ត្រាអាជីវកម្មច្រើនឆ្នាំ។ អ្នកទទួលខុសត្រូវក្នុងការអនុវត្តតាម។</string>
+    <string name="data_reminder">ការរំលឹកបម្រុងទុក</string>
+    <string name="data_reminder_off">បិទ</string>
+    <string name="data_reminder_text">មិនមានការបម្រុងទុកមួយរយៈហើយ។ ប្រសិនបើឧបករណ៍នេះបាត់ ឬខូច ទិន្នន័យរបស់អ្នកក៏នឹងបាត់ដែរ។</string>
+    <string name="data_delete_all">លុបទិន្នន័យទាំងអស់</string>
+    <string name="data_delete_all_text">ទិន្នន័យ និងការកំណត់ទាំងអស់របស់កម្មវិធីនេះនឹងត្រូវលុបចេញពីឧបករណ៍នេះ។ ឯកសារដែលអ្នកបានរក្សាទុក ឬផ្ញើនៅរក្សាដដែល។</string>
+    <string name="data_storage_alert">ទំហំផ្ទុកជិតពេញហើយ៖ នៅសល់ %1$s។ តាមល្បឿននេះ វាអាចអស់ក្នុងពេលឆាប់ៗ។ សូមសម្អាតទំហំ ឬបង្កើតការបម្រុងទុក ហើយលុបកំណត់ត្រាចាស់ ឬបន្ថយ “%2$s”។</string>
+    <string name="data_storage_settings">ការកំណត់ទំហំផ្ទុក</string>
+    <string name="data_settings_open">ការកំណត់ទិន្នន័យ</string>
+    <string name="data_storage_close">បិទ</string>
+    <string name="data_damaged">ទិន្នន័យរបស់កម្មវិធីនេះបានខូច។ គ្មានអ្វីត្រូវបានលុបទេ។</string>
+</resources>

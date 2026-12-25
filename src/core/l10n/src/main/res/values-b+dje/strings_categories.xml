@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Kanandi kulu sinda jina</string>
+    <string name="categories_empty_body">Kanandey kaŋ ni ga tonton ga bangay neewo. Kanandi kulu ga hin ka kanandi kayna yaŋ sinji.</string>
+    <string name="categories_no_match">Kanandi kulu mana kubay nda ni ceeciyaŋo.</string>
+    <string name="categories_new_title">Kanandi taaga</string>
+    <string name="categories_name_label">Maa</string>
+    <string name="categories_parent_label">Kanandi beero</string>
+    <string name="categories_parent_none">Hay kulu (beene-beene)</string>
+    <string name="categories_parent_locked">Kanandi woo gonda kanandi kayna yaŋ, woodin se a ga goro beene-beene.</string>
+    <string name="categories_unsaved_body">Barmay kaŋ ni te kanandi woo ra mana gaabu jina. Nda ni fatta sohõ, i ga daray.</string>
+    <string name="categories_save_failed">Kanandiyo mana hin ka gaabu. Ceeci koyne.</string>
+    <string name="categories_missing">Kanandi woo si no koyne.</string>
+    <string name="categories_delete_title">Kanandi woo ma tuusu?</string>
+    <string name="categories_delete_body">A kanandi kayna yaŋ mo ga tuusu. Hantumey ga goro; i ga kanandi woo yaŋ hinne daray. Woo si hin ka ye banda.</string>
+    <string name="categories_delete_subcategories">Kanandi kayna yaŋ: %1$d</string>
+    <string name="categories_delete_items">Hantum ciyante yaŋ: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Kanandi kulu si no</string>
+    <string name="categories_item_choose">Kanandiyey suuban</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Hase nomoro ya mohala e nepahetseng. E lokise, kapa o kgethe naha ya yona mme o tlose dinomoro tse eketsehileng.</string>
+    <string name="form_phone_country_choose">Kgetha naha</string>
+    <string name="form_phone_country_title">Naha ya nomoro</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Tse sebedisitsweng haufinyane</string>
+    <string name="form_phone_country_all">Dinaha le dibaka tsohle</string>
+    <string name="form_error_required">E a hlokahala</string>
+    <string name="form_error_not_a_number">Kenya nomoro.</string>
+    <string name="form_error_ambiguous_number">Nomoro ena ha e hlake. Sebedisa %1$s bakeng sa desimale mme o se ke wa kenya diarohanyi tsa diketekete.</string>
+    <string name="form_error_format">Fomate ha e nepahale.</string>
+    <string name="form_error_below_min">E tlameha ho ba bonyane %1$s.</string>
+    <string name="form_error_above_max">Ha e a lokela ho feta %1$s.</string>
+    <string name="form_error_phone_characters">Sebedisa dinomoro, +, dikgeo, mela le masakaneng feela.</string>
+    <string name="form_error_email">Kenya aterese ya imeile jwalo ka lebitso@example.com.</string>
+    <string name="form_error_no_currency">Ha ho tjhelete e behilweng. Kgetha e nngwe Ditlhophisong.</string>
+    <string name="form_error_scan">Khoutu ena e ke ke ya sebediswa. E bale hape.</string>
+    <string name="form_error_value">Boleng bona bo ke ke ba sebediswa. Bo kenye hape.</string>
+    <string name="form_error_messenger_no_phone">Tshebeletso ena ha e batle batho ka nomoro ya mohala. Kenya lebitso la mosebedisi.</string>
+    <string name="form_error_messenger_username">Lebitso lena la mosebedisi kapa ID ha di nepahale bakeng sa tshebeletso ena.</string>
+    <string name="form_error_messenger_link">Lehokela lena hase lehokela la profaele ya tshebeletso ena.</string>
+    <string name="form_error_messenger_workspace">Kenya lebitso la workspace ho tswa atereseng ya yona (lebitso.slack.com).</string>
+    <string name="form_error_messenger_name">Kenya lebitso la app ya melaetsa (ho fihlela ditlhaku tse 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Kenya bonyane tlhaku e le %d.</item>
+        <item quantity="other">Kenya bonyane ditlhaku tse %d.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">O se fete tlhaku e le %d.</item>
+        <item quantity="other">O se fete ditlhaku tse %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">O se fete desimale e le %d.</item>
+        <item quantity="other">O se fete didesimale tse %d.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Kgetha bonyane kgetho e le %d.</item>
+        <item quantity="other">Kgetha bonyane dikgetho tse %d.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">O se kgethe ho feta %d.</item>
+        <item quantity="other">O se kgethe ho feta %d.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Ha e a behwa</string>
+    <string name="form_boolean_yes">E</string>
+    <string name="form_boolean_no">Tjhe</string>
+    <string name="form_action_clear">Hlakola</string>
+    <string name="form_time_title">Kgetha nako</string>
+    <string name="form_currency_title">Tjhelete</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomoro ya mohala</string>
+    <string name="form_messenger_kind_username">Lebitso la akhaonto</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">App ya melaetsa</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya setho</string>
+    <string name="form_scan_none">Ha ho letho le badilweng</string>
+    <string name="form_scan_read">Bala ho tswa setshwantshong</string>
+    <string name="form_scan_read_again">Bala hape</string>
+    <string name="form_scan_format">Fomate: %1$s</string>
+    <string name="form_photos_label">Ditshwantsho</string>
+    <string name="form_clips_label">Medumo</string>
+</resources>

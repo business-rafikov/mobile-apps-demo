@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Aún no hay registros</string>
+    <string name="records_empty_body_add">Los registros que añada aparecen aquí.</string>
+    <string name="records_load_failed">No se pudieron cargar los registros.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Orden: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Cualquiera</string>
+    <string name="records_no_match">Ningún registro coincide con su búsqueda o filtros.</string>
+    <string name="records_clear_search_and_filters">Borrar búsqueda y filtros</string>
+    <string name="records_delete_title">¿Eliminar este registro?</string>
+    <string name="records_delete_body">También se eliminarán sus fotos, clips de audio, vínculos y cambios sin guardar. Esta acción no se puede deshacer.</string>
+    <string name="records_delete_photos">Fotos: %1$d</string>
+    <string name="records_delete_clips">Clips de audio: %1$d</string>
+    <string name="records_delete_many_title">¿Eliminar los registros seleccionados?</string>
+    <string name="records_delete_many_body">También se eliminarán sus fotos, clips de audio, vínculos y cambios sin guardar. Esta acción no se puede deshacer.</string>
+    <string name="records_selected_count">Seleccionados: %1$d</string>
+    <string name="records_select_all">Seleccionar todo</string>
+    <string name="records_delete_failed">No se pudo eliminar. Inténtelo de nuevo.</string>
+    <string name="records_missing">Este registro ya no existe.</string>
+    <string name="records_item_none">Sin registros</string>
+    <string name="records_item_choose">Elegir registros</string>
+    <string name="records_filter_more">Más filtros</string>
+    <string name="records_filter_form_body">Muestra los registros que coinciden con al menos una opción en cada grupo que use. Una categoría incluye sus subcategorías.</string>
+    <string name="records_filter_task_types">Tipos de tarea</string>
+    <string name="records_filter_apply">Mostrar registros</string>
+</resources>

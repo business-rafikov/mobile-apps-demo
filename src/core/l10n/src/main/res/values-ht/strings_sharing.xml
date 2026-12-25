@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Imèl</string>
+    <string name="sharing_target_more">Plis…</string>
+    <string name="sharing_target_save">Anrejistre sou aparèy la</string>
+    <string name="sharing_subject">%1$s – ekspòtasyon done, %2$s</string>
+    <string name="sharing_body">Fichye ki tache: %2$s, anrejistreman: %1$d</string>
+    <string name="sharing_large_file">Fichye sa a gwo (%1$s). Anpil sèvis imèl refize fichye ki depase 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasyon sa a pa t ka louvri. Chwazi yon lòt.</string>
+    <string name="sharing_file_expired">Fichye a pa disponib ankò. Kreye l ankò.</string>
+    <string name="sharing_saved">Fichye a anrejistre</string>
+    <string name="sharing_save_failed">Nou pa t ka anrejistre fichye a. Eseye ankò.</string>
+    <string name="sharing_history_title">Fichye ekspòte ak pataje</string>
+    <string name="sharing_history_empty">Poko gen fichye</string>
+    <string name="sharing_history_note">Lis sa a pa montre si yon fichye rive.</string>
+    <string name="sharing_history_other_app">Yon lòt aplikasyon</string>
+    <string name="sharing_history_encrypted">Chifre</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Goh lom na tugaih</string>
+    <string name="tasks_empty_body">Tugaih nyang droeneuh tamah muncul disinoe.</string>
+    <string name="tasks_no_match">Hana tugaih nyang paih ngon filter droeneuh.</string>
+    <string name="tasks_new_title">Tugaih barô</string>
+    <string name="tasks_show_done">Peuleumah tugaih nyang ka seuleusoe</string>
+    <string name="tasks_description_label">Keuterangan</string>
+    <string name="tasks_details_label">Rincian</string>
+    <string name="tasks_severity_label">Tingkat peunteng</string>
+    <string name="tasks_severity_standard">Biasa</string>
+    <string name="tasks_severity_important">Peunteng</string>
+    <string name="tasks_severity_critical">Peunteng that</string>
+    <string name="tasks_type_task">Tugaih</string>
+    <string name="tasks_type_issue">Masalah</string>
+    <string name="tasks_deadline_label">Bataih watèe</string>
+    <string name="tasks_cost_label">Biaya</string>
+    <string name="tasks_done_label">Ka seuleusoe</string>
+    <string name="tasks_assignee_label">Penanggông jaweueb</string>
+    <string name="tasks_assignee_choose">Pilèh penanggông jaweueb</string>
+    <string name="tasks_item_choose">Pilèh tugaih</string>
+</resources>

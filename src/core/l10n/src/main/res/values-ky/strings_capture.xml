@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR окуу</string>
+    <string name="capture_qr_tips_body">QR ушул түзмөктө сүрөтүңүздөн окулат. Эң жакшы натыйжа үчүн:\n• Бир гана QR сүрөткө тартыңыз. Сүрөттө бир нече ар башка QR болсо, бири да окулбайт.\n• QR сүрөттө толук болсун, айланасындагы ачык четин кошо.\n• QR так, жакшы жарыктандырылган, өтө кичине эмес жана алдынан тартылганын текшериңиз.\n• Чагылышты, бүктөлгөн жерлерди жана ийри беттерди болтурбаңыз.\nАйрым QR окулбайт: бузулган же өтө кооздолгон (чоң логотип, төмөн контраст), Micro QR жана тик бурчтуу QR сыяктуу кичине түрлөрү, бир нече байланышкан бөлүккө бөлүнгөн QR жана штрих-коддун башка түрлөрү.</string>
+    <string name="capture_barcode_tips_title">Штрих-кодду окуу</string>
+    <string name="capture_barcode_tips_body">Штрих-код ушул түзмөктө сүрөтүңүздөн окулат. Эң жакшы натыйжа үчүн:\n• Бир гана штрих-кодду сүрөткө тартыңыз. Сүрөттө бир нече ар башка штрих-код болсо, бири да окулбайт.\n• Штрих-код сүрөттө толук болсун, эки четиндеги ачык боштуктарды кошо.\n• Камераны түз жана жакын кармаңыз, сызыктар сүрөттүн туурасынын көбүн ээлесин жана так болсун.\n• Чагылышты жана ийри беттерди болтурбаңыз.\nАйрым штрих-коддор окулбайт: бузулган, кесилген же өтө кичине, катмарлуу штрих-коддор жана QR сыяктуу 2D коддор.</string>
+    <string name="capture_action_save">Сактоо</string>
+    <string name="capture_saved">Жазуу сакталды</string>
+    <string name="capture_save_failed">Жазууну сактоо мүмкүн болгон жок. Кайра аракет кылыңыз.</string>
+    <string name="capture_unsaved_title">Киргизилгенди өчүрөсүзбү?</string>
+    <string name="capture_unsaved_body">Бул жазуу азырынча сактала элек. Азыр чыксаңыз, киргизгениңиз жоголот.</string>
+    <string name="capture_unsaved_discard">Өчүрүү</string>
+    <string name="capture_unsaved_keep">Оңдоону улантуу</string>
+    <string name="capture_draft_resume_text">Сизде %1$s убактагы сакталбаган жазуу бар.</string>
+    <string name="capture_draft_resume_changes_text">Сизде %1$s убактагы сакталбаган өзгөртүүлөр бар.</string>
+    <string name="capture_draft_resume">Улантуу</string>
+    <string name="capture_draft_discard">Аны өчүрүү</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d / %2$d сүрөт</item>
+        <item quantity="other">%1$d / %2$d сүрөт</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Жок дегенде %d сүрөт кошуңуз.</item>
+        <item quantity="other">Жок дегенде %d сүрөт кошуңуз.</item>
+    </plurals>
+    <string name="capture_photo_take">Сүрөткө тартуу</string>
+    <string name="capture_photo_choose">Сүрөт тандоо</string>
+    <string name="capture_photo_description">Сүрөт %1$d</string>
+    <string name="capture_attachment_earlier">Өйдө</string>
+    <string name="capture_attachment_later">Төмөн</string>
+    <string name="capture_attachment_remove">Алып салуу</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d / %2$d аудиоклип</item>
+        <item quantity="other">%1$d / %2$d аудиоклип</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Жок дегенде %d аудиоклип кошуңуз.</item>
+        <item quantity="other">Жок дегенде %d аудиоклип кошуңуз.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ар бир клип %1$s чейин</string>
+    <string name="capture_audio_clip">Клип %1$d, %2$s</string>
+    <string name="capture_audio_play">Ойнотуу</string>
+    <string name="capture_audio_stop_playback">Токтотуу</string>
+    <string name="capture_audio_record">Жаздыруу</string>
+    <string name="capture_audio_choose">Аудиофайл тандоо</string>
+    <string name="capture_audio_recording">Жазылууда %1$s</string>
+    <string name="capture_audio_stop_recording">Токтотуу</string>
+    <string name="capture_media_processing">Иштетилүүдө…</string>
+    <string name="capture_microphone_title">Микрофон</string>
+    <string name="capture_microphone_explanation">Аудиоклип жаздыруу үчүн бул колдонмого микрофонго уруксат керек. Ал сиз клип жаздырып жатканда гана жаздырат жана клиптерди ушул түзмөктө сактайт.</string>
+    <string name="capture_microphone_continue">Улантуу</string>
+    <string name="capture_microphone_off">Бул колдонмо үчүн микрофонго уруксат өчүрүлгөн, ошондуктан ал жаздыра албайт. Аны колдонмонун жөндөөлөрүнөн күйгүзсөңүз же анын ордуна аудиофайл кошсоңуз болот.</string>
+    <string name="capture_microphone_settings">Жөндөөлөрдү ачуу</string>
+    <string name="capture_scan_take_picture">Сүрөткө тартуу</string>
+    <string name="capture_scan_choose_picture">Сүрөт тандоо</string>
+    <string name="capture_scan_not_found">Сүрөттөн код табылган жок. Кеңештерди карап, кайра аракет кылыңыз.</string>
+    <string name="capture_scan_several">Сүрөттө бир нече код бар. Бир гана кодду сүрөткө тартыңыз.</string>
+    <string name="capture_scan_unreadable">Бул сүрөттү окуу мүмкүн эмес.</string>
+    <string name="capture_photo_limit">Жазууда уруксат берилген эң көп сүрөт бар.</string>
+    <string name="capture_photo_unreadable">Бул сүрөттү колдонуу мүмкүн эмес.</string>
+    <string name="capture_audio_limit">Жазууда уруксат берилген эң көп аудиоклип бар.</string>
+    <string name="capture_audio_too_long">Бул аудиоклип өтө узун.</string>
+    <string name="capture_audio_unreadable">Бул аудиофайлды колдонуу мүмкүн эмес.</string>
+    <string name="capture_audio_recording_failed">Жаздырууну баштоо мүмкүн болгон жок. Кайра аракет кылыңыз.</string>
+    <string name="capture_audio_playback_failed">Бул аудиоклипти ойнотуу мүмкүн эмес.</string>
+</resources>

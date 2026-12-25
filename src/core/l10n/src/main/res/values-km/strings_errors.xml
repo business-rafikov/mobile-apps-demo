@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">ទំហំផ្ទុកឧបករណ៍ពេញហើយ។ សូមសម្អាតទំហំខ្លះ ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="errors_save_failed">មិនអាចរក្សាទុកបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="errors_settings_unreadable">មិនអាចអានការកំណត់បានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="errors_settings_reset">ការកំណត់បានខូច ហើយត្រូវបានកំណត់ឡើងវិញ។ សូមពិនិត្យមើលវា។</string>
+</resources>

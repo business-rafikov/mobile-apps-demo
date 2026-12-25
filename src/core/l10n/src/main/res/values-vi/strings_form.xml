@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Số điện thoại không hợp lệ. Hãy sửa lại, hoặc chọn quốc gia và xóa các chữ số thừa.</string>
+    <string name="form_phone_country_choose">Chọn quốc gia</string>
+    <string name="form_phone_country_title">Quốc gia của số</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Dùng gần đây</string>
+    <string name="form_phone_country_all">Tất cả quốc gia và vùng</string>
+    <string name="form_error_required">Bắt buộc</string>
+    <string name="form_error_not_a_number">Hãy nhập một số.</string>
+    <string name="form_error_ambiguous_number">Số này không rõ ràng. Dùng %1$s cho phần thập phân và bỏ dấu phân cách hàng nghìn.</string>
+    <string name="form_error_format">Định dạng không hợp lệ.</string>
+    <string name="form_error_below_min">Phải từ %1$s trở lên.</string>
+    <string name="form_error_above_max">Phải từ %1$s trở xuống.</string>
+    <string name="form_error_phone_characters">Chỉ dùng chữ số, +, dấu cách, gạch ngang và dấu ngoặc.</string>
+    <string name="form_error_email">Nhập địa chỉ email như ten@example.com.</string>
+    <string name="form_error_no_currency">Chưa đặt đơn vị tiền tệ. Hãy chọn trong Cài đặt.</string>
+    <string name="form_error_scan">Không thể dùng mã này. Hãy đọc lại.</string>
+    <string name="form_error_value">Không thể dùng giá trị này. Hãy nhập lại.</string>
+    <string name="form_error_messenger_no_phone">Dịch vụ này không tìm người qua số điện thoại. Hãy nhập tên người dùng.</string>
+    <string name="form_error_messenger_username">Tên người dùng hoặc ID này không hợp lệ với dịch vụ này.</string>
+    <string name="form_error_messenger_link">Liên kết này không phải liên kết hồ sơ của dịch vụ này.</string>
+    <string name="form_error_messenger_workspace">Nhập tên workspace từ địa chỉ của nó (ten.slack.com).</string>
+    <string name="form_error_messenger_name">Nhập tên ứng dụng nhắn tin (tối đa 50 ký tự).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Nhập ít nhất %d ký tự.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Dùng tối đa %d ký tự.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Dùng tối đa %d chữ số thập phân.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Chọn ít nhất %d lựa chọn.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Chọn tối đa %d lựa chọn.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Chưa đặt</string>
+    <string name="form_boolean_yes">Có</string>
+    <string name="form_boolean_no">Không</string>
+    <string name="form_action_clear">Xóa</string>
+    <string name="form_time_title">Chọn giờ</string>
+    <string name="form_currency_title">Tiền tệ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Số điện thoại</string>
+    <string name="form_messenger_kind_username">Tên người dùng</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Ứng dụng nhắn tin</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID thành viên</string>
+    <string name="form_scan_none">Chưa đọc gì</string>
+    <string name="form_scan_read">Đọc từ ảnh</string>
+    <string name="form_scan_read_again">Đọc lại</string>
+    <string name="form_scan_format">Định dạng: %1$s</string>
+    <string name="form_photos_label">Ảnh</string>
+    <string name="form_clips_label">Đoạn âm thanh</string>
+</resources>

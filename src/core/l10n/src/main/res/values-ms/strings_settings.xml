@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umum</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Bahasa aplikasi</string>
+    <string name="settings_system_default">Lalai sistem</string>
+    <string name="settings_region">Format wilayah</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Cerah</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_currency_change">Jumlah yang telah dimasukkan kekal angkanya dan hanya dipaparkan dalam mata wang baharu.</string>
+    <string name="settings_icon_style">Gaya ikon</string>
+    <string name="settings_icon_multicolored">Pelbagai warna</string>
+    <string name="settings_icon_black_white">Hitam putih</string>
+    <string name="settings_export_format">Format lalai</string>
+    <string name="settings_export_delimiter">Pemisah CSV</string>
+    <string name="settings_delimiter_region">Mengikut wilayah</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Koma bertitik (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Bahasa eksport</string>
+    <string name="settings_same_as_app">Sama seperti aplikasi</string>
+    <string name="settings_export_region">Format wilayah eksport</string>
+    <string name="settings_export_machine">Untuk komputer (ISO)</string>
+    <string name="settings_export_value_keys">Sertakan kod nilai</string>
+    <string name="settings_export_recipient">Penerima e-mel lalai</string>
+    <string name="settings_export_subject">Subjek e-mel</string>
+    <string name="settings_export_notice">Tunjukkan notis privasi sebelum eksport</string>
+    <string name="settings_search_accents">Carian mengabaikan aksen</string>
+</resources>

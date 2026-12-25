@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Biloko</string>
+    <string name="home_section_tasks">Misala</string>
+    <string name="home_section_contacts">Bato ya kosolola na bango</string>
+    <string name="home_section_groups">Masanga</string>
+    <string name="home_section_categories">Mitindo</string>
+    <string name="home_section_locations">Bisika</string>
+    <string name="home_section_settings">Mibongiseli</string>
+    <string name="home_action_new_item">Eloko ya sika</string>
+</resources>

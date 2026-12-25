@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Unda nakala rudufu</string>
+    <string name="data_backup_content">Nakala rudufu ina rekodi, picha na klipu zako zote za sauti, lakini haina mipangilio.</string>
+    <string name="data_operation_running">Kazi nyingine bado inaendelea. Subiri hadi ikamilike.</string>
+    <string name="data_restore">Rejesha kutoka nakala rudufu</string>
+    <string name="data_restore_choose">Chagua faili ya nakala rudufu</string>
+    <string name="data_restore_wrong_password">Nenosiri si sahihi</string>
+    <string name="data_restore_not_backup">Faili hii imeharibika au si nakala rudufu ya programu hii.</string>
+    <string name="data_restore_newer">Nakala rudufu hii iliundwa kwa toleo jipya zaidi la programu. Sasisha programu kwanza.</string>
+    <string name="data_restore_merge">Ongeza kwenye data iliyopo</string>
+    <string name="data_restore_merge_text">Rekodi ikiwa katika zote mbili, toleo lililobadilishwa mwisho huhifadhiwa.</string>
+    <string name="data_restore_replace">Badilisha data iliyopo</string>
+    <string name="data_restore_replace_text">Data yote iliyo katika programu sasa hufutwa kwanza.</string>
+    <string name="data_restore_done">Nakala rudufu imerejeshwa.</string>
+    <string name="data_restore_links">Anwani ambazo hazijaunganishwa tena na anwani ya simu: %1$d</string>
+    <string name="data_retention_keep">Hifadhi rekodi kwa</string>
+    <string name="data_retention_forever">Milele</string>
+    <string name="data_retention_custom">Idadi ya siku unayotaka</string>
+    <string name="data_retention_interval">Futa rekodi zilizopitwa na wakati</string>
+    <string name="data_interval_daily">Kila siku</string>
+    <string name="data_interval_weekly">Kila wiki</string>
+    <string name="data_interval_biweekly">Kila wiki 2</string>
+    <string name="data_interval_monthly">Kila mwezi (siku 30)</string>
+    <string name="data_retention_tasks">Futa kazi zilizopitwa na wakati</string>
+    <string name="data_retention_count">Rekodi za kufutwa sasa: %1$s</string>
+    <string name="data_retention_count_tasks">Kazi za kufutwa sasa: %1$s</string>
+    <string name="data_retention_notice">Katika nchi nyingi, sheria za kodi na uhasibu zinahitaji rekodi za biashara zihifadhiwe kwa miaka kadhaa. Ni jukumu lako kuzifuata.</string>
+    <string name="data_reminder">Kikumbusho cha nakala rudufu</string>
+    <string name="data_reminder_off">Imezimwa</string>
+    <string name="data_reminder_text">Hakuna nakala rudufu iliyoundwa kwa muda. Kifaa hiki kikipotea au kuharibika, data yako pia itapotea.</string>
+    <string name="data_delete_all">Futa data yote</string>
+    <string name="data_delete_all_text">Data yote na mipangilio ya programu hii itafutwa kwenye kifaa hiki. Faili ulizohifadhi au kutuma zitabaki.</string>
+    <string name="data_storage_alert">Hifadhi inakaribia kujaa: %1$s imebaki. Kwa kasi hii, inaweza kuisha hivi karibuni. Ondoa vitu, au unda nakala rudufu kisha ufute rekodi za zamani au upunguze “%2$s”.</string>
+    <string name="data_storage_settings">Mipangilio ya hifadhi</string>
+    <string name="data_settings_open">Mipangilio ya data</string>
+    <string name="data_storage_close">Funga</string>
+    <string name="data_damaged">Data ya programu hii imeharibika. Hakuna kilichofutwa.</string>
+</resources>

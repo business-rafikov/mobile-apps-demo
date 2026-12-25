@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">I ka kan sugandi</string>
+    <string name="onboarding_continue">Taa a fɛ</string>
+    <string name="onboarding_adult_title">I sera san 18 wa walima ka tɛmɛ?</string>
+    <string name="onboarding_adult_body">Nin appli ye mɔgɔkɔrɔbaw dɔrɔn ta ye. I ka a jira ko i sera san 18 ma walima ka tɛmɛ.</string>
+    <string name="onboarding_adult_yes">Ɔwɔ, ne sera san 18 ma</string>
+    <string name="onboarding_adult_no">Ayi</string>
+    <string name="onboarding_not_adult_title">Mɔgɔkɔrɔbaw dɔrɔn</string>
+    <string name="onboarding_not_adult_body">I ka kan ka se san 18 ma walima ka tɛmɛ walasa ka nin appli baara.</string>
+    <string name="onboarding_close_app">Appli datugu</string>
+    <string name="onboarding_terms_title">Sariyaw ani gundo</string>
+    <string name="onboarding_terms_body">I ka sɛbɛn kelen kelen bɛɛ dayɛlɛ ka u kalan duguma. Ni i ye Sɔn digi, i sɔnna Baarakɛcogo sariyaw ma ani i b\'a jira ko i ye Gundo politiki kalan.</string>
+    <string name="onboarding_terms_updated_title">Sariya kuraw</string>
+    <string name="onboarding_terms_updated_body">An ka sariya sɛbɛnw yɛlɛmana. I ka sɛbɛn kelen kelen bɛɛ dayɛlɛ ka u kalan duguma, o kɔ Sɔn digi walasa ka appli baara ka taa a fɛ.</string>
+    <string name="onboarding_terms_opened">A dayɛlɛla</string>
+    <string name="onboarding_terms_not_opened">A ma dayɛlɛ fɔlɔ</string>
+    <string name="onboarding_terms_open_hint">Sɛbɛn kelen kelen bɛɛ dayɛlɛ walasa Sɔn ka baara.</string>
+    <string name="onboarding_terms_accept">Sɔn</string>
+    <string name="onboarding_encryption_title">I ka kunnafoniw ani dogoli</string>
+    <string name="onboarding_encryption_body">A daminɛ na, i ka kunnafoniw bɛ mara dogoli tɛ minnu na nin minɛn kan. Ni i bɛ dogoli fɛ, a dayɛlɛ sani i ka kunnafoni gundolenw don: kunnafoni minnu marara dogoli tɛ minnu na siɲɛ kelen, olu tɛ se ka jɔsi pewu minɛn marayɔrɔ la kɔfɛ.</string>
+    <string name="onboarding_encryption_turn_on">Dogoli dayɛlɛ</string>
+    <string name="onboarding_encryption_not_now">Sisan tɛ</string>
+    <string name="onboarding_region_title">Jamana ni wari</string>
+    <string name="onboarding_region_body">I ka jamana de b\'a jira nimɔrɔw, donw ani telefɔni nimɔrɔw bɛ jira cogo min na. Wari in bɛ baara kɛ app kɔnɔ hakɛw bɛɛ la.</string>
+    <string name="onboarding_region_country_label">Jamana walima mara</string>
+    <string name="onboarding_region_currency_choose">Wari sugandi</string>
+</resources>

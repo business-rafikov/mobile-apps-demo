@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name shown on the launcher and in system settings. A brand name: translate only if the brand is localized. -->
+    <string name="branding_app_name" translatable="false">Business Data Manager</string>
+</resources>

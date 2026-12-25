@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ናይ DENSO WAVE INCORPORATED ዝተመዝገበ ንግዳዊ ምልክት እዩ።</string>
+    <string name="about_legal_terms">ውዕላት ኣጠቓቕማ</string>
+    <string name="about_legal_privacy">ፖሊሲ ብሕትውና</string>
+    <string name="about_legal_addendum">ተወሳኺ ውዕላት</string>
+    <string name="about_title">ብዛዕባ እቲ ኣፕ</string>
+    <string name="about_contacts">ርክብ ምስ ሰራሒ</string>
+    <string name="about_contacts_subject">ሕቶ ብዛዕባ %1$s</string>
+    <string name="about_contacts_hint">መልእኽትታት በቲ ዝመረጽኩምዎ ኣፕ ይልኣኹ፡ ናቱ ፖሊሲ ብሕትውና ድማ ይሰርሕ። ናይ ካልኦት ሰባት ውልቃዊ ዳታ ኣይትስደዱ።</string>
+    <string name="about_open_failed">ነዚ ክኸፍት ዝኽእል ኣፕ የለን።</string>
+    <string name="about_copy">ቅዳሕ</string>
+    <string name="about_version">ስሪት ኣፕ</string>
+    <string name="about_copyright">© %1$s %2$s. ኩሉ መሰላት ዝተሓለወ እዩ።</string>
+    <string name="about_licences">ፍቓዳት ክፉት ምንጪ</string>
+    <string name="about_diagnostics_send">መርመራ ስደድ</string>
+    <string name="about_diagnostics_clear">መዝገብ መርመራ ደምስስ</string>
+    <string name="about_diagnostics_preview">ልክዕ እዚ እዩ ክልኣኽ።</string>
+    <string name="about_diagnostics_empty">እቲ መዝገብ ባዶ እዩ።</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Thawama kaarya naetha</string>
+    <string name="tasks_empty_body">Oba ekathu karana kaarya mehi pennum karayi.</string>
+    <string name="tasks_no_match">Obage perahanata gaelapena kaarya naetha.</string>
+    <string name="tasks_new_title">Nava kaaryaya</string>
+    <string name="tasks_show_done">Awasan kala kaarya pennanna</string>
+    <string name="tasks_description_label">Wistharaya</string>
+    <string name="tasks_details_label">Thorathuru</string>
+    <string name="tasks_severity_label">Baerakama</string>
+    <string name="tasks_severity_standard">Saamaanya</string>
+    <string name="tasks_severity_important">Waedagath</string>
+    <string name="tasks_severity_critical">Ithaa waedagath</string>
+    <string name="tasks_type_task">Kaaryaya</string>
+    <string name="tasks_type_issue">Gaetaluwa</string>
+    <string name="tasks_deadline_label">Awasan dinaya</string>
+    <string name="tasks_cost_label">Wiyadama</string>
+    <string name="tasks_done_label">Awasan</string>
+    <string name="tasks_assignee_label">Wagakiwa yuththaa</string>
+    <string name="tasks_assignee_choose">Wagakiwa yuththaa thoranna</string>
+    <string name="tasks_item_choose">Kaarya thoranna</string>
+</resources>

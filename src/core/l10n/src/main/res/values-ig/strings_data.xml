@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Mepụta ndabere</string>
+    <string name="data_backup_content">Ndabere nwere ndekọ, foto na ụda gị niile, mana o nweghị ntọala.</string>
+    <string name="data_operation_running">Ọrụ ọzọ ka na-aga. Chere ruo mgbe ọ ga-agwụ.</string>
+    <string name="data_restore">Weghachi site na ndabere</string>
+    <string name="data_restore_choose">Họrọ faịlụ ndabere</string>
+    <string name="data_restore_wrong_password">Paswọọdụ ezighi ezi</string>
+    <string name="data_restore_not_backup">Faịlụ a mebiri emebi ma ọ bụ na ọ bụghị ndabere nke ngwa a.</string>
+    <string name="data_restore_newer">E ji ụdị ngwa ka ọhụrụ mee ndabere a. Buru ụzọ melite ngwa ahụ.</string>
+    <string name="data_restore_merge">Tinye na data dị adị</string>
+    <string name="data_restore_merge_text">Ọ bụrụ na ndekọ dị na ha abụọ, a na-edebe ụdị nke agbanwere ikpeazụ.</string>
+    <string name="data_restore_replace">Dochie data dị adị</string>
+    <string name="data_restore_replace_text">A na-ebu ụzọ ehichapụ data niile dị na ngwa ahụ ugbu a.</string>
+    <string name="data_restore_done">Eweghachila ndabere ahụ.</string>
+    <string name="data_restore_links">Kọntaktị na-ejikọghịzi na kọntaktị ekwentị: %1$d</string>
+    <string name="data_retention_keep">Debe ndekọ ruo</string>
+    <string name="data_retention_forever">Ruo mgbe ebighị ebi</string>
+    <string name="data_retention_custom">Ọnụọgụ ụbọchị nke gị</string>
+    <string name="data_retention_interval">Hichapụ ndekọ oge ha gafere</string>
+    <string name="data_interval_daily">Kwa ụbọchị</string>
+    <string name="data_interval_weekly">Kwa izu</string>
+    <string name="data_interval_biweekly">Kwa izu 2</string>
+    <string name="data_interval_monthly">Kwa ọnwa (ụbọchị 30)</string>
+    <string name="data_retention_tasks">Hichapụ ọrụ oge ha gafere</string>
+    <string name="data_retention_count">Ndekọ a ga-ehichapụ ugbu a: %1$s</string>
+    <string name="data_retention_count_tasks">Ọrụ a ga-ehichapụ ugbu a: %1$s</string>
+    <string name="data_retention_notice">N\'ọtụtụ mba, iwu ụtụ isi na nke ndekọ ego chọrọ ka e debe ndekọ azụmahịa ruo ọtụtụ afọ. Ọ bụ ọrụ gị irube ha isi.</string>
+    <string name="data_reminder">Ncheta ndabere</string>
+    <string name="data_reminder_off">Gbanyụọ</string>
+    <string name="data_reminder_text">O teela aka e mere ndabere. Ọ bụrụ na ngwaọrụ a furu efu ma ọ bụ mebie, data gị ga-efukwa.</string>
+    <string name="data_delete_all">Hichapụ data niile</string>
+    <string name="data_delete_all_text">A ga-ehichapụ data na ntọala niile nke ngwa a na ngwaọrụ a. Faịlụ ndị ị chekwara ma ọ bụ zipụ ga-adịgide.</string>
+    <string name="data_storage_alert">Ebe nchekwa eruola nso iju: %1$s fọdụrụ. N\'ọsọ a, ọ nwere ike ịgwụ n\'oge na-adịghị anya. Mee ka ohere dị, maọbụ mee ndabere ma hichapụ ndekọ ochie maọbụ belata “%2$s”.</string>
+    <string name="data_storage_settings">Ntọala nchekwa</string>
+    <string name="data_settings_open">Ntọala data</string>
+    <string name="data_storage_close">Mechie</string>
+    <string name="data_damaged">Data nke ngwa a emebiela. E hichapụghị ihe ọ bụla.</string>
+</resources>

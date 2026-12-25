@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ईमेल</string>
+    <string name="sharing_target_more">अउ…</string>
+    <string name="sharing_target_save">डिवाइस मा सहेजव</string>
+    <string name="sharing_subject">%1$s – डेटा निर्यात, %2$s</string>
+    <string name="sharing_body">जुड़े फाइल: %2$s, रिकॉर्ड: %1$d</string>
+    <string name="sharing_large_file">ए फाइल बड़े हे (%1$s)। कतको ईमेल सेवा 20 MB ले बड़े अटैचमेंट नइ लेवय।</string>
+    <string name="sharing_app_missing">ए ऐप नइ खुल सकिस। दूसर चुनव।</string>
+    <string name="sharing_file_expired">फाइल अब नइ हे। फेर बनावव।</string>
+    <string name="sharing_saved">फाइल सहेज गे</string>
+    <string name="sharing_save_failed">फाइल नइ सहेज सकिस। फेर कोसिस करव।</string>
+    <string name="sharing_history_title">एक्सपोर्ट अउ शेयर फाइल</string>
+    <string name="sharing_history_empty">अभी कोनो फाइल नइ हे</string>
+    <string name="sharing_history_note">फाइल पहुँचिस कि नइ, ए सूची नइ देखावय।</string>
+    <string name="sharing_history_other_app">दूसर ऐप</string>
+    <string name="sharing_history_encrypted">एन्क्रिप्टेड</string>
+</resources>

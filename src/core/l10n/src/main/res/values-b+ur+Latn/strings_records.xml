@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Abhi koi record nahin</string>
+    <string name="records_empty_body_add">Aap ke shamil kiye gaye records yahan dikhte hain.</string>
+    <string name="records_load_failed">Records load nahin ho sake.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Tarteeb: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Koi bhi</string>
+    <string name="records_no_match">Aapki talash ya filter se koi record mel nahin khata.</string>
+    <string name="records_clear_search_and_filters">Talash aur filter hata dein</string>
+    <string name="records_delete_title">Kya yeh record hata dein?</string>
+    <string name="records_delete_body">Is ki photos, audio clips, links aur ghair mehfooz tabdeeliyan bhi hat jaayengi. Ise wapas nahin kiya ja sakta.</string>
+    <string name="records_delete_photos">Photos: %1$d</string>
+    <string name="records_delete_clips">Audio clips: %1$d</string>
+    <string name="records_delete_many_title">Kya muntakhab records hata dein?</string>
+    <string name="records_delete_many_body">Un ki photos, audio clips, links aur ghair mehfooz tabdeeliyan bhi hat jaayengi. Ise wapas nahin kiya ja sakta.</string>
+    <string name="records_selected_count">Muntakhab: %1$d</string>
+    <string name="records_select_all">Sab muntakhab karein</string>
+    <string name="records_delete_failed">Hataya nahin ja saka. Phir se koshish karein.</string>
+    <string name="records_missing">Yeh record ab maujood nahin.</string>
+    <string name="records_item_none">Koi record nahin</string>
+    <string name="records_item_choose">Records muntakhab karein</string>
+    <string name="records_filter_more">Mazeed filter</string>
+    <string name="records_filter_form_body">Aap ke istemaal kiye har group mein kam az kam ek intikhaab se mutaabiq record dikhaata hai. Zumre mein us ke zeli zumre bhi shaamil hain.</string>
+    <string name="records_filter_task_types">Kaam ki aqsaam</string>
+    <string name="records_filter_apply">Records dikhaayein</string>
+</resources>

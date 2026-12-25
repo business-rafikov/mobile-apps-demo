@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Pangani backup</string>
+    <string name="data_backup_content">Mu backup muli marekodi, vithuzi na mazgu ghinu ghose, kweni masetingi mulije.</string>
+    <string name="data_operation_running">Ntchito yinyake yichali kugwira. Lindilirani mpaka yimale.</string>
+    <string name="data_restore">Wezgani kufuma ku backup</string>
+    <string name="data_restore_choose">Sankhani fayilo ya backup</string>
+    <string name="data_restore_wrong_password">Password njakubudika</string>
+    <string name="data_restore_not_backup">Fayilo iyi yananangika panji si backup ya app iyi.</string>
+    <string name="data_restore_newer">Backup iyi yikapangika na version yiphya ya app. Dankhani mwapanga update app.</string>
+    <string name="data_restore_merge">Sazgirani ku data iyo yilipo</string>
+    <string name="data_restore_merge_text">Usange rekodi yili mu vyose viŵiri, version yakusinthika paumaliro yikusungika.</string>
+    <string name="data_restore_replace">Sinthani data iyo yilipo</string>
+    <string name="data_restore_replace_text">Data yose iyo yili mu app sono yikudanka kufumiskika.</string>
+    <string name="data_restore_done">Backup yawezgeka.</string>
+    <string name="data_restore_links">Ŵanthu awo ŵandalumikizgikeso na wa pa foni: %1$d</string>
+    <string name="data_retention_keep">Sungani marekodi kwa</string>
+    <string name="data_retention_forever">Muyirayira</string>
+    <string name="data_retention_custom">Unandi wa mazuŵa wakukhumba</string>
+    <string name="data_retention_interval">Fumiskani marekodi ghakumala nyengo</string>
+    <string name="data_interval_daily">Dazi lililose</string>
+    <string name="data_interval_weekly">Sabata yiliyose</string>
+    <string name="data_interval_biweekly">Masabata 2 ghaliwose</string>
+    <string name="data_interval_monthly">Mwezi uliwose (mazuŵa 30)</string>
+    <string name="data_retention_tasks">Fumiskani milimo yakumala nyengo</string>
+    <string name="data_retention_count">Marekodi ghakufumiska sono: %1$s</string>
+    <string name="data_retention_count_tasks">Milimo yakufumiska sono: %1$s</string>
+    <string name="data_retention_notice">Mu vyaru vinandi, malango gha msonkho na akaunti ghakukhumba kuti marekodi gha bizinesi ghasungike vyaka vinandi. Ni udindo winu kughalondezga.</string>
+    <string name="data_reminder">Chikumbusko cha backup</string>
+    <string name="data_reminder_off">Chajalika</string>
+    <string name="data_reminder_text">Pajumpha nyengo kwambura kupanga backup. Usange chipangizo ichi chazgeŵa panji chanangika, data yinu nayo yizgeŵenge.</string>
+    <string name="data_delete_all">Fumiskani data yose</string>
+    <string name="data_delete_all_text">Data yose na masetingi gha app iyi vifumiskikenge pa chipangizo ichi. Mafayilo agho mwasunga panji mwatuma ghakhalenge.</string>
+    <string name="data_storage_alert">Malo ghakusungira ghali pafupi kuzura: %1$s zakhala. Pa liŵiro ili, ghangamara sonosono. Wuskaniko vinyake, panji pangani backup na kufumiskako marekodi ghakale panji chepeskani “%2$s”.</string>
+    <string name="data_storage_settings">Masetingi gha malo</string>
+    <string name="data_settings_open">Masetingi gha data</string>
+    <string name="data_storage_close">Jarani</string>
+    <string name="data_damaged">Data ya app iyi yanangika. Palije icho chafumiskikapo.</string>
+</resources>

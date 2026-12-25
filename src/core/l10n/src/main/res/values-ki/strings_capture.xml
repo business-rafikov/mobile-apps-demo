@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Gũthoma QR</string>
+    <string name="capture_qr_tips_body">QR ĩthomagwo kũrĩ kĩĩndũ gĩkĩ kuuma mbica-inĩ yaku. Nĩguo ũkorwo na moimĩrĩro mega:\n• Oya mbica ya QR ĩmwe tu. Mbica ĩngĩkorwo na QR nyingĩ itiganĩte, gũtirĩ ĩmwe ĩgũthomwo.\n• Ĩkĩra QR yothe mbica-inĩ, hamwe na mũhaka ũrĩa ũtheri ũmĩthiũrũrũkĩirie.\n• Menya atĩ QR nĩ ĩrĩ na ũtheri, nĩ yonekaga wega, ti nini mũno, na ĩoetwo ĩrĩ mbere.\n• Ewerere ũtheri ũrĩa ũcookaga, kũhuunjwo na kũndũ kũgonyoku.\nQR imwe itingĩthomwo: iria ithũkĩte kana ithondekeirwo mũno (logo nene, rangi itarĩ ngũĩkanĩru mũno), mĩthemba mĩnini ta Micro QR na QR ya mĩena ĩna ndaaya, QR iria igayĩtwo icunjĩ nyingĩ cinyitanĩte, na mĩthemba ĩngĩ ya barcode.</string>
+    <string name="capture_barcode_tips_title">Gũthoma barcode</string>
+    <string name="capture_barcode_tips_body">Barcode ĩthomagwo kũrĩ kĩĩndũ gĩkĩ kuuma mbica-inĩ yaku. Nĩguo ũkorwo na moimĩrĩro mega:\n• Oya mbica ya barcode ĩmwe tu. Mbica ĩngĩkorwo na barcode nyingĩ itiganĩte, gũtirĩ ĩmwe ĩgũthomwo.\n• Ĩkĩra barcode yothe mbica-inĩ, hamwe na kũndũ kũrĩ na ũtheri mĩthia-inĩ yeerĩ.\n• Nyita kamera ĩrũngarĩte na ũmĩhakuhĩrie wega nĩguo mĩtararĩ ĩiyũre kĩrĩa kĩnene kĩa wariĩ wa mbica, na menya nĩ ĩronekaga wega.\n• Ewerere ũtheri ũrĩa ũcookaga na kũndũ kũgonyoku.\nBarcode imwe itingĩthomwo: iria ithũkĩte, itinĩtwo kana nini mũno, barcode iria ĩigĩtwo igũrũ rĩa ingĩ, na code cia 2D ta QR.</string>
+    <string name="capture_action_save">Iga</string>
+    <string name="capture_saved">Rekodi nĩ yaigwo</string>
+    <string name="capture_save_failed">Rekodi ndĩngĩaigirwo. Geria rĩngĩ.</string>
+    <string name="capture_unsaved_title">Ĩkia ũrĩa wekĩrĩte?</string>
+    <string name="capture_unsaved_body">Rekodi ĩno ndĩraigwo. Ũngiuma rĩu, ũrĩa wekĩrĩte nĩ ũkũũra.</string>
+    <string name="capture_unsaved_discard">Ĩkia</string>
+    <string name="capture_unsaved_keep">Rũmĩrĩra gũcenjia</string>
+    <string name="capture_draft_resume_text">Ũrĩ na rekodi ĩtaraigwo kuuma %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ũrĩ na mũgarũrũko ũtaraigwo kuuma %1$s.</string>
+    <string name="capture_draft_resume">Thiĩ na mbere</string>
+    <string name="capture_draft_discard">Ĩĩkie</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">Mbica %1$d harĩ %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Ongerera mbica %d o na nini.</item>
+    </plurals>
+    <string name="capture_photo_take">Oya mbica</string>
+    <string name="capture_photo_choose">Thuura mbica</string>
+    <string name="capture_photo_description">Mbica %1$d</string>
+    <string name="capture_attachment_earlier">Mbere</string>
+    <string name="capture_attachment_later">Thutha</string>
+    <string name="capture_attachment_remove">Ruta</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">Mũgambo %1$d harĩ %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Ongerera mĩgambo %d o na nini.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Nginya %1$s o mũgambo</string>
+    <string name="capture_audio_clip">Mũgambo %1$d, %2$s</string>
+    <string name="capture_audio_play">Hũra</string>
+    <string name="capture_audio_stop_playback">Tiga</string>
+    <string name="capture_audio_record">Rekodi mũgambo</string>
+    <string name="capture_audio_choose">Thuura faili cia mũgambo</string>
+    <string name="capture_audio_recording">Nĩ ĩrarekodi %1$s</string>
+    <string name="capture_audio_stop_recording">Tiga</string>
+    <string name="capture_media_processing">Nĩ ĩrarũta wĩra…</string>
+    <string name="capture_microphone_title">Maikrofoni</string>
+    <string name="capture_microphone_explanation">Nĩguo ĩrekodi mĩgambo, app ĩno nĩ ĩbatairio maikrofoni. Ĩrekodaga rĩrĩa ũrarekodi mũgambo tu, na ĩigaga mĩgambo kũrĩ kĩĩndũ gĩkĩ.</string>
+    <string name="capture_microphone_continue">Thiĩ na mbere</string>
+    <string name="capture_microphone_off">Maikrofoni nĩ ĩhingĩtwo harĩ app ĩno, kwoguo ndĩngĩrekodi. Nĩ ũngĩmĩhingũra mabataro-inĩ ma app, kana wongerere faili cia mũgambo handũ ha ũguo.</string>
+    <string name="capture_microphone_settings">Hingũra mabataro</string>
+    <string name="capture_scan_take_picture">Oya mbica</string>
+    <string name="capture_scan_choose_picture">Thuura mbica</string>
+    <string name="capture_scan_not_found">Gũtirĩ code yonekire mbica-inĩ. Rora mataaro na ũgerie rĩngĩ.</string>
+    <string name="capture_scan_several">Mbica ĩrĩ na code nyingĩ. Oya mbica ya code ĩmwe tu.</string>
+    <string name="capture_scan_unreadable">Mbica ĩno ndĩngĩthomeka.</string>
+    <string name="capture_photo_limit">Rekodi ĩrĩ na mbica nyingĩ iria ciitĩkĩrĩtio.</string>
+    <string name="capture_photo_unreadable">Mbica ĩno ndĩngĩhũthĩrwo.</string>
+    <string name="capture_audio_limit">Rekodi ĩrĩ na mĩgambo mĩingĩ ĩrĩa yetĩkĩrĩtio.</string>
+    <string name="capture_audio_too_long">Mũgambo ũyũ nĩ mũraihu mũno.</string>
+    <string name="capture_audio_unreadable">Faili ĩno ya mũgambo ndĩngĩhũthĩrwo.</string>
+    <string name="capture_audio_recording_failed">Kũrekodi gũtingĩambĩrĩria. Geria rĩngĩ.</string>
+    <string name="capture_audio_playback_failed">Mũgambo ũyũ ndũngĩhũrwo.</string>
+</resources>

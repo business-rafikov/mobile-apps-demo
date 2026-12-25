@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">មិនទាន់មានប្រភេទទេ</string>
+    <string name="categories_empty_body">ប្រភេទដែលអ្នកបន្ថែមនឹងបង្ហាញនៅទីនេះ។ ប្រភេទនីមួយៗអាចមានប្រភេទរង។</string>
+    <string name="categories_no_match">គ្មានប្រភេទណាត្រូវនឹងការស្វែងរករបស់អ្នកទេ។</string>
+    <string name="categories_new_title">ប្រភេទថ្មី</string>
+    <string name="categories_name_label">ឈ្មោះ</string>
+    <string name="categories_parent_label">ប្រភេទមេ</string>
+    <string name="categories_parent_none">គ្មាន (កម្រិតខាងលើ)</string>
+    <string name="categories_parent_locked">ប្រភេទនេះមានប្រភេទរង ដូច្នេះវានៅកម្រិតខាងលើ។</string>
+    <string name="categories_unsaved_body">ការផ្លាស់ប្តូររបស់អ្នកលើប្រភេទនេះមិនទាន់រក្សាទុកទេ។ ប្រសិនបើអ្នកចាកចេញឥឡូវ វានឹងបាត់។</string>
+    <string name="categories_save_failed">មិនអាចរក្សាទុកប្រភេទបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
+    <string name="categories_missing">ប្រភេទនេះលែងមានទៀតហើយ។</string>
+    <string name="categories_delete_title">លុបប្រភេទនេះ?</string>
+    <string name="categories_delete_body">ប្រភេទរងរបស់វាក៏នឹងត្រូវលុបដែរ។ កំណត់ត្រានៅដដែល ដោយគ្រាន់តែបាត់ប្រភេទទាំងនេះ។ សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។</string>
+    <string name="categories_delete_subcategories">ប្រភេទរង៖ %1$d</string>
+    <string name="categories_delete_items">កំណត់ត្រាដែលភ្ជាប់៖ %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">គ្មានប្រភេទ</string>
+    <string name="categories_item_choose">ជ្រើសរើសប្រភេទ</string>
+</resources>

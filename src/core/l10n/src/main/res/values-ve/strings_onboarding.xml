@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Khethani luambo lwaṋu</string>
+    <string name="onboarding_continue">Bvelani phanḓa</string>
+    <string name="onboarding_adult_title">Ni na miṅwaha ya 18 kana u fhira?</string>
+    <string name="onboarding_adult_body">App iyi ndi ya vhaaluwa fhedzi. Ri humbela ni khwaṱhisedze uri ni na miṅwaha ya 18 kana u fhira.</string>
+    <string name="onboarding_adult_yes">Ee, ndi na miṅwaha ya 18 kana u fhira</string>
+    <string name="onboarding_adult_no">Hai</string>
+    <string name="onboarding_not_adult_title">Ndi ya vhaaluwa fhedzi</string>
+    <string name="onboarding_not_adult_body">Ni fanela u vha na miṅwaha ya 18 kana u fhira u itela u shumisa app iyi.</string>
+    <string name="onboarding_close_app">Valani app</string>
+    <string name="onboarding_terms_title">Milayo na tshidzumbe</string>
+    <string name="onboarding_terms_body">Ri humbela ni vule ni vhale ḽiṅwalo ḽiṅwe na ḽiṅwe fhasi. Nga u kwama Ṱanganedzani, ni a tenda Milayo ya u Shumisa nahone ni khwaṱhisedza uri no vhala Mulayo wa Tshidzumbe.</string>
+    <string name="onboarding_terms_updated_title">Milayo yo vusuluswaho</string>
+    <string name="onboarding_terms_updated_body">Maṅwalo ashu a zwa mulayo o shanduka. Ri humbela ni vule ni vhale ḽiṅwalo ḽiṅwe na ḽiṅwe fhasi, ni kwame Ṱanganedzani u itela u bvela phanḓa ni tshi shumisa app.</string>
+    <string name="onboarding_terms_opened">Ḽo vulwa</string>
+    <string name="onboarding_terms_not_opened">A ḽi athu vulwa</string>
+    <string name="onboarding_terms_open_hint">Vulani ḽiṅwalo ḽiṅwe na ḽiṅwe uri Ṱanganedzani i shume.</string>
+    <string name="onboarding_terms_accept">Ṱanganedzani</string>
+    <string name="onboarding_encryption_title">Data yaṋu na u kodelwa</string>
+    <string name="onboarding_encryption_body">Nga u ḓiitela, data yaṋu i vhulungwa i sa kodelwi kha tshishumiswa itshi. Arali ni tshi ṱoḓa u kodelwa, ku vuleni ni sa athu dzhenisa data i ṱoḓaho tsireledzo: data yo vhulungwaho i sa kodelwi a i nga bviswi zwavhuḓi kha vhuvhulungelo ha tshishumiswa nga murahu.</string>
+    <string name="onboarding_encryption_turn_on">Vulani u kodelwa</string>
+    <string name="onboarding_encryption_not_now">Hu si zwino</string>
+    <string name="onboarding_region_title">Shango na tshelede</string>
+    <string name="onboarding_region_body">Shango ḽaṋu ḽi sumbedza nḓila ine nomboro, maḓuvha na nomboro dza luṱingo zwa sumbedzwa ngayo. Tshelede i shumiselwa mitengo yoṱhe ya masheleni kha app.</string>
+    <string name="onboarding_region_country_label">Shango kana tshipiḓa</string>
+    <string name="onboarding_region_currency_choose">Khethani tshelede</string>
+</resources>

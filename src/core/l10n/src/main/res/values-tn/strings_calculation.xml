@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Karoganyo ka lefela</string>
+    <string name="calculation_error_overflow">Nomoro e kgolo thata</string>
+    <string name="calculation_error_invalid_input">Tse di tsentsweng ga di a siama</string>
+    <string name="calculation_verify_results">Netefatsa dipholo pele o di dirisa semmuso.</string>
+</resources>

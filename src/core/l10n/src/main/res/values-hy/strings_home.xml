@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Տարրեր</string>
+    <string name="home_section_tasks">Առաջադրանքներ</string>
+    <string name="home_section_contacts">Կոնտակտներ</string>
+    <string name="home_section_groups">Խմբեր</string>
+    <string name="home_section_categories">Կատեգորիաներ</string>
+    <string name="home_section_locations">Վայրեր</string>
+    <string name="home_section_settings">Կարգավորում</string>
+    <string name="home_action_new_item">Նոր տարր</string>
+</resources>

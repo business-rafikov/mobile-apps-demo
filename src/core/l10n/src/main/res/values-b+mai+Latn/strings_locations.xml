@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ekhan dhari kono sthaan nahi</string>
+    <string name="locations_no_match">Ahaank filter san kono sthaan nahi milal.</string>
+    <string name="locations_new_title">Nav sthaan</string>
+    <string name="locations_coordinates_label">Nirdeshaank</string>
+    <string name="locations_coordinates_get">Nirdeshaank lia</string>
+    <string name="locations_latitude">Akshaansh</string>
+    <string name="locations_longitude">Deshaantar</string>
+    <string name="locations_accuracy">Sateekta</string>
+    <string name="locations_accuracy_meters">Sateekta (m)</string>
+    <string name="locations_measured">Naapbaak samay</string>
+    <string name="locations_coordinates_explanation">App ehi devicek sthaan 30 second dhari padhait achhi aa sabhsan sateek parinaam rakhait achhi.</string>
+    <string name="locations_precise">Sateek</string>
+    <string name="locations_approximate">Anumaanit</string>
+    <string name="locations_failed">Sthaanak pata nahi chali sakal.</string>
+    <string name="locations_off">Ehi device par location band achhi.</string>
+    <string name="locations_permission_off">App ehi devicek location prayog nahi ka sakait achhi. Ahaan settingme anumati da sakait chhi.</string>
+    <string name="locations_item_choose">Sthaan chunoo</string>
+</resources>

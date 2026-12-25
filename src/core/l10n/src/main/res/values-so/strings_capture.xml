@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Akhrinta QR</string>
+    <string name="capture_qr_tips_body">QR-ka waxaa lagu akhriyaa qalabkan iyadoo laga soo qaado sawirkaaga. Natiijo fiican si aad u hesho:\n• Sawir hal QR oo keliya. Haddii sawirku muujiyo dhowr QR oo kala duwan, midna lama akhrinayo.\n• Ku hay QR-ka oo dhan sawirka dhexdiisa, oo ay ku jirto xuduudda iftiinka leh ee ku wareegsan.\n• Hubi in QR-ku cad yahay, iftiin fiican leeyahay, aanu aad u yarayn, laguna sawiray xagga hore.\n• Ka fogow iftiin-celinta, laalaabka iyo meelaha qalloocan.\nQR-yada qaar lama akhriyi karo: kuwa dhaawacmay ama aad loo qurxiyey (astaamo waaweyn, kala-duwanaansho midab oo yar), noocyada yaryar sida Micro QR iyo QR leydi ah, QR-yada loo kala qaybiyey dhowr koodh oo isku xiran, iyo noocyada kale ee baarkoodka.</string>
+    <string name="capture_barcode_tips_title">Akhrinta baarkood</string>
+    <string name="capture_barcode_tips_body">Baarkoodka waxaa lagu akhriyaa qalabkan iyadoo laga soo qaado sawirkaaga. Natiijo fiican si aad u hesho:\n• Sawir hal baarkood oo keliya. Haddii sawirku muujiyo dhowr baarkood oo kala duwan, midna lama akhrinayo.\n• Ku hay baarkoodka oo dhan sawirka dhexdiisa, oo ay ku jiraan meelaha cad ee labada dhinac.\n• Kamaradda si toos ah u qabo oo u dhowee si xariiqyadu u buuxiyaan inta badan ballaca sawirka, hubina inay cad yihiin.\n• Ka fogow iftiin-celinta iyo meelaha qalloocan.\nBaarkoodyada qaar lama akhriyi karo: kuwa dhaawacmay, la jaray ama aad u yaryar, baarkoodyada isku dul saaran, iyo koodhadhka 2D sida QR.</string>
+    <string name="capture_action_save">Kaydi</string>
+    <string name="capture_saved">Diiwaanka waa la kaydiyey</string>
+    <string name="capture_save_failed">Diiwaanka lama kaydin karin. Mar kale isku day.</string>
+    <string name="capture_unsaved_title">Ma tirtiraysaa xogta aad gelisay?</string>
+    <string name="capture_unsaved_body">Diiwaankan weli lama kaydin. Haddii aad hadda baxdo, xogta aad gelisay way lumaysaa.</string>
+    <string name="capture_unsaved_discard">Tirtir</string>
+    <string name="capture_unsaved_keep">Sii wad beddelka</string>
+    <string name="capture_draft_resume_text">Waxaad haysaa diiwaan aan la kaydin oo ka yimid %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Waxaad haysaa isbeddello aan la kaydin oo ka yimid %1$s.</string>
+    <string name="capture_draft_resume">Sii wad</string>
+    <string name="capture_draft_discard">Tirtir</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d ka mid ah %2$d sawir</item>
+        <item quantity="other">%1$d ka mid ah %2$d sawir</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ku dar ugu yaraan %d sawir.</item>
+        <item quantity="other">Ku dar ugu yaraan %d sawir.</item>
+    </plurals>
+    <string name="capture_photo_take">Qaad sawir</string>
+    <string name="capture_photo_choose">Dooro sawirro</string>
+    <string name="capture_photo_description">Sawirka %1$d</string>
+    <string name="capture_attachment_earlier">Hore</string>
+    <string name="capture_attachment_later">Dambe</string>
+    <string name="capture_attachment_remove">Ka saar</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d ka mid ah %2$d cod duuban</item>
+        <item quantity="other">%1$d ka mid ah %2$d cod duuban</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ku dar ugu yaraan %d cod duuban.</item>
+        <item quantity="other">Ku dar ugu yaraan %d cod duuban.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ilaa %1$s cod kasta</string>
+    <string name="capture_audio_clip">Codka %1$d, %2$s</string>
+    <string name="capture_audio_play">Daar</string>
+    <string name="capture_audio_stop_playback">Jooji</string>
+    <string name="capture_audio_record">Duub</string>
+    <string name="capture_audio_choose">Dooro faylal cod ah</string>
+    <string name="capture_audio_recording">Duubaya %1$s</string>
+    <string name="capture_audio_stop_recording">Jooji</string>
+    <string name="capture_media_processing">Habaynaya…</string>
+    <string name="capture_microphone_title">Makarafoon</string>
+    <string name="capture_microphone_explanation">Si loo duubo cod, barnaamijkan wuxuu u baahan yahay makarafoonka. Wuxuu duubaa oo keliya marka aad cod duubayso, codadkana wuxuu ku kaydiyaa qalabkan.</string>
+    <string name="capture_microphone_continue">Sii wad</string>
+    <string name="capture_microphone_off">Ogolaanshaha makarafoonka waa u xiran yahay barnaamijkan, sidaa darteed ma duubi karo. Waxaad ka shidi kartaa dejinta barnaamijka, ama ku dar faylal cod ah.</string>
+    <string name="capture_microphone_settings">Fur dejinta</string>
+    <string name="capture_scan_take_picture">Qaad sawir</string>
+    <string name="capture_scan_choose_picture">Dooro sawir</string>
+    <string name="capture_scan_not_found">Koodh laguma helin sawirka. Eeg talooyinka oo mar kale isku day.</string>
+    <string name="capture_scan_several">Sawirku wuxuu muujinayaa dhowr koodh. Sawir hal koodh oo keliya.</string>
+    <string name="capture_scan_unreadable">Sawirkan lama akhriyi karo.</string>
+    <string name="capture_photo_limit">Diiwaanku wuxuu horey u leeyahay tirada ugu badan ee sawirrada la oggol yahay.</string>
+    <string name="capture_photo_unreadable">Sawirkan lama isticmaali karo.</string>
+    <string name="capture_audio_limit">Diiwaanku wuxuu horey u leeyahay tirada ugu badan ee codadka la oggol yahay.</string>
+    <string name="capture_audio_too_long">Codkan duuban aad buu u dheer yahay.</string>
+    <string name="capture_audio_unreadable">Faylkan codka ah lama isticmaali karo.</string>
+    <string name="capture_audio_recording_failed">Duubistu ma bilaabmi karin. Mar kale isku day.</string>
+    <string name="capture_audio_playback_failed">Codkan duuban lama daari karo.</string>
+</resources>

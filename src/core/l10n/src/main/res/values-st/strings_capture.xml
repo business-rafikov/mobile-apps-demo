@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Ho bala QR</string>
+    <string name="capture_qr_tips_body">QR e balwa sesebedisweng sena setshwantshong sa hao. Bakeng sa sephetho se setle:\n• Nka setshwantsho sa QR e le nngwe feela. Ha setshwantsho se na le di-QR tse ngata tse fapaneng, ha ho e balwang.\n• Kenya QR yohle setshwantshong, le moedi o kganyang o e potolohileng.\n• Netefatsa hore QR e hlakile, e na le lesedi le lekaneng, ha e nyenyane haholo mme e nkilwe ka pele.\n• Qoba lesedi le kgutlang, mesifa le dibaka tse kobehileng.\nDi-QR tse ding di ke ke tsa balwa: tse senyehileng kapa tse kgabisitsweng haholo (logo e kgolo, mebala e sa fapaneng haholo), mefuta e menyenyane e kang Micro QR le QR e kgutlonne e telele, di-QR tse arotsweng dikarolo tse ngata, le mefuta e meng ya barekhoutu.</string>
+    <string name="capture_barcode_tips_title">Ho bala barekhoutu</string>
+    <string name="capture_barcode_tips_body">Barekhoutu e balwa sesebedisweng sena ho tswa setshwantshong sa hao. Bakeng sa sephetho se setle:\n• Nka setshwantsho sa barekhoutu e le nngwe feela. Haeba setshwantsho se na le dibarekhoutu tse ngata tse fapaneng, ha ho e tla balwa.\n• Kenya barekhoutu yohle setshwantshong, le meedi e kganyang mahlakoreng ka bobedi.\n• Tshwara khamera e otlolohile mme e le haufi ka ho lekaneng hore mela e tlatse karolo e kgolo ya bophara ba setshwantsho, mme e hlake.\n• Qoba lesedi le kgutlang le dibaka tse kobehileng.\nDibarekhoutu tse ding di ke ke tsa balwa: tse senyehileng, tse kgaotsweng kapa tse nyenyane haholo, dibarekhoutu tse behilweng hodima tse ding, le dikhoutu tsa 2D jwalo ka QR.</string>
+    <string name="capture_action_save">Boloka</string>
+    <string name="capture_saved">Rekoto e bolokilwe</string>
+    <string name="capture_save_failed">Rekoto ha e a ka ya bolokwa. Leka hape.</string>
+    <string name="capture_unsaved_title">Lahla seo o se kentseng?</string>
+    <string name="capture_unsaved_body">Rekoto ena ha e eso bolokwe. Ha o ka tswa jwale, seo o se kentseng se tla lahleha.</string>
+    <string name="capture_unsaved_discard">Lahla</string>
+    <string name="capture_unsaved_keep">Tswela pele o fetola</string>
+    <string name="capture_draft_resume_text">O na le rekoto e sa bolokwang ho tloha %1$s.</string>
+    <string name="capture_draft_resume_changes_text">O na le diphetoho tse sa bolokwang ho tloha %1$s.</string>
+    <string name="capture_draft_resume">Tswela pele</string>
+    <string name="capture_draft_discard">E lahle</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Setshwantsho sa %1$d ho tse %2$d</item>
+        <item quantity="other">Ditshwantsho tse %1$d ho tse %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Eketsa bonyane setshwantsho se le %d.</item>
+        <item quantity="other">Eketsa bonyane ditshwantsho tse %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Nka setshwantsho</string>
+    <string name="capture_photo_choose">Kgetha ditshwantsho</string>
+    <string name="capture_photo_description">Setshwantsho %1$d</string>
+    <string name="capture_attachment_earlier">Pele</string>
+    <string name="capture_attachment_later">Morao</string>
+    <string name="capture_attachment_remove">Tlosa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Molumo wa %1$d ho e %2$d</item>
+        <item quantity="other">Medumo e %1$d ho e %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Eketsa bonyane molumo o le %d.</item>
+        <item quantity="other">Eketsa bonyane medumo e %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Ho fihlela %1$s molumo ka mong</string>
+    <string name="capture_audio_clip">Molumo %1$d, %2$s</string>
+    <string name="capture_audio_play">Bapala</string>
+    <string name="capture_audio_stop_playback">Emisa</string>
+    <string name="capture_audio_record">Rekota</string>
+    <string name="capture_audio_choose">Kgetha difaele tsa molumo</string>
+    <string name="capture_audio_recording">E a rekota %1$s</string>
+    <string name="capture_audio_stop_recording">Emisa</string>
+    <string name="capture_media_processing">E a sebetsa…</string>
+    <string name="capture_microphone_title">Maekrofono</string>
+    <string name="capture_microphone_explanation">Ho rekota medumo, app ena e hloka ho sebedisa maekrofono. E rekota feela ha o ntse o rekota molumo, mme e boloka medumo sesebedisweng sena.</string>
+    <string name="capture_microphone_continue">Tswela pele</string>
+    <string name="capture_microphone_off">Tumello ya maekrofono e kwetswe bakeng sa app ena, kahoo e ke ke ya rekota. O ka e bula ditlhophisong tsa app, kapa wa eketsa difaele tsa molumo.</string>
+    <string name="capture_microphone_settings">Bula ditlhophiso</string>
+    <string name="capture_scan_take_picture">Nka setshwantsho</string>
+    <string name="capture_scan_choose_picture">Kgetha setshwantsho</string>
+    <string name="capture_scan_not_found">Ha ho khoutu e fumanweng setshwantshong. Sheba malebela mme o leke hape.</string>
+    <string name="capture_scan_several">Setshwantsho se na le dikhoutu tse ngata. Nka khoutu e le nngwe feela.</string>
+    <string name="capture_scan_unreadable">Setshwantsho sena se ke ke sa balwa.</string>
+    <string name="capture_photo_limit">Rekoto e se e na le ditshwantsho tse ngata tse dumelletsweng.</string>
+    <string name="capture_photo_unreadable">Setshwantsho sena se ke ke sa sebediswa.</string>
+    <string name="capture_audio_limit">Rekoto e se e na le medumo e mengata e dumelletsweng.</string>
+    <string name="capture_audio_too_long">Molumo ona o molelele haholo.</string>
+    <string name="capture_audio_unreadable">Faele ena ya molumo e ke ke ya sebediswa.</string>
+    <string name="capture_audio_recording_failed">Ho rekota ha ho a ka ha qala. Leka hape.</string>
+    <string name="capture_audio_playback_failed">Molumo ona o ke ke wa bapalwa.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Gik moko duto</string>
+    <string name="settings_section_data">Weche</string>
+    <string name="settings_language">Dho app</string>
+    <string name="settings_system_default">Kaka sistem ni</string>
+    <string name="settings_region">Chenro mar gwenge</string>
+    <string name="settings_theme">Kido</string>
+    <string name="settings_theme_light">Ler</string>
+    <string name="settings_theme_dark">Mudho</string>
+    <string name="settings_currency_change">Kwan pesa ma osendiki ok lokre, inyisogi mana e pesa manyien.</string>
+    <string name="settings_icon_style">Kit icon</string>
+    <string name="settings_icon_multicolored">Rangi mang\'eny</string>
+    <string name="settings_icon_black_white">Rateng\' gi rachar</string>
+    <string name="settings_export_format">Format mapile</string>
+    <string name="settings_export_delimiter">Gima pogo CSV</string>
+    <string name="settings_delimiter_region">Kaluwore gi gwenge</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semikolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Dhok mar golo oko</string>
+    <string name="settings_same_as_app">Chal gi app</string>
+    <string name="settings_export_region">Format mar gwenge mar golo oko</string>
+    <string name="settings_export_machine">Ne kompyuta (ISO)</string>
+    <string name="settings_export_value_keys">Med kode mag nengo</string>
+    <string name="settings_export_recipient">Jayudo email mapile</string>
+    <string name="settings_export_subject">Wi email</string>
+    <string name="settings_export_notice">Nyis wach mar siri kapok igolo oko</string>
+    <string name="settings_search_accents">Manyo ok dew ranyisi mag dwol</string>
+</resources>

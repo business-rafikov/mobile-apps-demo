@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Aapan bhaasa chunau</string>
+    <string name="onboarding_continue">Aage badhau</string>
+    <string name="onboarding_adult_title">Ka tohaar umar 18 saal ya ose jaada hai?</string>
+    <string name="onboarding_adult_body">I app bas baalig logan ke liye hai. Kirpa kaike pakka karau ki tohaar umar 18 saal ya ose jaada hai.</string>
+    <string name="onboarding_adult_yes">Haan, hamaar umar 18 ya jaada hai</string>
+    <string name="onboarding_adult_no">Naahin</string>
+    <string name="onboarding_not_adult_title">Bas baalig logan ke liye</string>
+    <string name="onboarding_not_adult_body">I app istemaal karai ke liye tohaar umar 18 saal ya ose jaada hoy ka chaahi.</string>
+    <string name="onboarding_close_app">App band karau</string>
+    <string name="onboarding_terms_title">Sartain aur gopniyata</string>
+    <string name="onboarding_terms_body">Kirpa kaike neeche kai har dastaavej kholau aur padhau. Manjoor dabaae se tu istemaal kai sartan se sahmat hot hau aur pakka karat hau ki tu gopniyata niti padhi lihe hau.</string>
+    <string name="onboarding_terms_updated_title">Badli sartain</string>
+    <string name="onboarding_terms_updated_body">Hamaar kaanooni dastaavej badali ge hain. Kirpa kaike neeche kai har dastaavej kholau aur padhau, phir app istemaal karat rahai ke liye Manjoor dabaavau.</string>
+    <string name="onboarding_terms_opened">Khola ga</string>
+    <string name="onboarding_terms_not_opened">Abahin naahin khola ga</string>
+    <string name="onboarding_terms_open_hint">Manjoor chaalu karai ke liye har dastaavej kholau.</string>
+    <string name="onboarding_terms_accept">Manjoor</string>
+    <string name="onboarding_encryption_title">Tohaar data aur encryption</string>
+    <string name="onboarding_encryption_body">Shuru se tohaar data ihai device pai bina encryption ke saheja jaat hai. Agar tu encryption chaahat hau, tau samvedansheel data daarai se pahile eka chaalu karau: jaun data ek baar bina encryption ke saheja ga, u baad ma device kai storage se bharose se naahin mitaawa jaai sakat.</string>
+    <string name="onboarding_encryption_turn_on">Encryption chaalu karau</string>
+    <string name="onboarding_encryption_not_now">Abahin naahin</string>
+    <string name="onboarding_region_title">Des aur mudra</string>
+    <string name="onboarding_region_body">Tohaar des tay karat hai ki sankhya, taareekh aur phone number kaise dekhaai deihain. Mudra app ke sab rakam khaatir hai.</string>
+    <string name="onboarding_region_country_label">Des ya ilaaka</string>
+    <string name="onboarding_region_currency_choose">Mudra chunau</string>
+</resources>

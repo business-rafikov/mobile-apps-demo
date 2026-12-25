@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Saan nga umiso a numero ti telepono. Ipaayam, wenno pilien ti pagilianna ken ikkaten dagiti sobra a numero.</string>
+    <string name="form_phone_country_choose">Agpili iti pagilian</string>
+    <string name="form_phone_country_title">Pagilian ti numero</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Kaudian a nausar</string>
+    <string name="form_phone_country_all">Amin a pagilian ken rehion</string>
+    <string name="form_error_required">Masapul</string>
+    <string name="form_error_not_a_number">Mangikabil iti numero.</string>
+    <string name="form_error_ambiguous_number">Saan a nalawag daytoy a numero. Usaren ti %1$s para iti desimal ken saanen nga iraman dagiti pangsina iti rinibu.</string>
+    <string name="form_error_format">Saan nga umiso ti format.</string>
+    <string name="form_error_below_min">Masapul a di kumurang iti %1$s.</string>
+    <string name="form_error_above_max">Masapul a di lumabes iti %1$s.</string>
+    <string name="form_error_phone_characters">Numero, +, espasio, gitling ken bracket laeng ti usaren.</string>
+    <string name="form_error_email">Mangikabil iti email address a kas iti name@example.com.</string>
+    <string name="form_error_no_currency">Awan ti naikeddeng a kuarta. Agpili iti Settings.</string>
+    <string name="form_error_scan">Saan a mausar daytoy a code. Basaem manen.</string>
+    <string name="form_error_value">Saan a mausar daytoy a value. Ikabilmo manen.</string>
+    <string name="form_error_messenger_no_phone">Saan nga agsapul daytoy a serbisio kadagiti tao babaen ti numero ti telepono. Ikabil ti username.</string>
+    <string name="form_error_messenger_username">Saan nga umiso daytoy a username wenno ID para iti daytoy a serbisio.</string>
+    <string name="form_error_messenger_link">Saan a link ti profile ti daytoy a serbisio daytoy a link.</string>
+    <string name="form_error_messenger_workspace">Ikabil ti nagan ti workspace manipud iti address-na (name.slack.com).</string>
+    <string name="form_error_messenger_name">Ikabil ti nagan ti messenger (agingga iti 50 a karakter).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Mangikabil iti di kumurang a %d a karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Agusar iti di lumabes a %d a karakter.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Agusar iti di lumabes a %d a desimal.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Agpili iti di kumurang a %d a pagpilian.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Agpili iti di lumabes a %d a pagpilian.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Saan a naikeddeng</string>
+    <string name="form_boolean_yes">Wen</string>
+    <string name="form_boolean_no">Saan</string>
+    <string name="form_action_clear">Punasen</string>
+    <string name="form_time_title">Pilien ti oras</string>
+    <string name="form_currency_title">Kuarta</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Numero ti telepono</string>
+    <string name="form_messenger_kind_username">Username</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Awan pay ti nabasa</string>
+    <string name="form_scan_read">Basaen manipud iti ladawan</string>
+    <string name="form_scan_read_again">Basaen manen</string>
+    <string name="form_scan_format">Format: %1$s</string>
+    <string name="form_photos_label">Ladawan</string>
+    <string name="form_clips_label">Audio clip</string>
+</resources>

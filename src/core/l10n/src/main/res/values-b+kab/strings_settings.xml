@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Amatu</string>
+    <string name="settings_section_data">Isefka</string>
+    <string name="settings_language">Tutlayt n usnas</string>
+    <string name="settings_system_default">Amezwer n unagraw</string>
+    <string name="settings_region">Amasal n temnaḍt</string>
+    <string name="settings_theme">Asentel</string>
+    <string name="settings_theme_light">Aceɛlal</string>
+    <string name="settings_theme_dark">Aberkan</string>
+    <string name="settings_currency_change">Idrimen yettwaskecmen yakan qqimen d yiwen n wuḍan, ttwaskanen kan s tedrimt tamaynut.</string>
+    <string name="settings_icon_style">Aɣanib n tignitin</string>
+    <string name="settings_icon_multicolored">S waṭas n yiniten</string>
+    <string name="settings_icon_black_white">Aberkan d umellal</string>
+    <string name="settings_export_format">Amasal amezwer</string>
+    <string name="settings_export_delimiter">Anabraz CSV</string>
+    <string name="settings_delimiter_region">S temnaḍt</string>
+    <string name="settings_delimiter_comma">Tafrayt (,)</string>
+    <string name="settings_delimiter_semicolon">Tafrayt d waggaz (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Tutlayt n usifeḍ</string>
+    <string name="settings_same_as_app">Am usnas</string>
+    <string name="settings_export_region">Amasal n temnaḍt i usifeḍ</string>
+    <string name="settings_export_machine">I yiselkimen (ISO)</string>
+    <string name="settings_export_value_keys">Seddu tingalin n wazalen</string>
+    <string name="settings_export_recipient">Anermas amezwer n yimayl</string>
+    <string name="settings_export_subject">Asentel n yimayl</string>
+    <string name="settings_export_notice">Sken alɣu n tbaḍnit send asifeḍ</string>
+    <string name="settings_search_accents">Anadi ur iḥeṣṣeb ara tiɣri</string>
+</resources>

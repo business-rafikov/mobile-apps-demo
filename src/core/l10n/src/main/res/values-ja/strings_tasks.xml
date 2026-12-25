@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">タスクはまだありません</string>
+    <string name="tasks_empty_body">追加したタスクはここに表示されます。</string>
+    <string name="tasks_no_match">フィルターに一致するタスクはありません。</string>
+    <string name="tasks_new_title">新しいタスク</string>
+    <string name="tasks_show_done">完了したタスクを表示</string>
+    <string name="tasks_description_label">概要</string>
+    <string name="tasks_details_label">詳細</string>
+    <string name="tasks_severity_label">重要度</string>
+    <string name="tasks_severity_standard">標準</string>
+    <string name="tasks_severity_important">重要</string>
+    <string name="tasks_severity_critical">緊急</string>
+    <string name="tasks_type_task">タスク</string>
+    <string name="tasks_type_issue">問題</string>
+    <string name="tasks_deadline_label">期限</string>
+    <string name="tasks_cost_label">費用</string>
+    <string name="tasks_done_label">完了</string>
+    <string name="tasks_assignee_label">担当者</string>
+    <string name="tasks_assignee_choose">担当者を選択</string>
+    <string name="tasks_item_choose">タスクを選択</string>
+</resources>

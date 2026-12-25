@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">હજી કોઈ કાર્ય નથી</string>
+    <string name="tasks_empty_body">તમે ઉમેરેલાં કાર્યો અહીં દેખાશે.</string>
+    <string name="tasks_no_match">તમારા ફિલ્ટર સાથે કોઈ કાર્ય મેળ ખાતું નથી.</string>
+    <string name="tasks_new_title">નવું કાર્ય</string>
+    <string name="tasks_show_done">પૂર્ણ થયેલાં કાર્યો બતાવો</string>
+    <string name="tasks_description_label">વર્ણન</string>
+    <string name="tasks_details_label">વિગતો</string>
+    <string name="tasks_severity_label">ગંભીરતા</string>
+    <string name="tasks_severity_standard">સામાન્ય</string>
+    <string name="tasks_severity_important">મહત્ત્વનું</string>
+    <string name="tasks_severity_critical">અતિ ગંભીર</string>
+    <string name="tasks_type_task">કાર્ય</string>
+    <string name="tasks_type_issue">સમસ્યા</string>
+    <string name="tasks_deadline_label">અંતિમ સમય</string>
+    <string name="tasks_cost_label">ખર્ચ</string>
+    <string name="tasks_done_label">પૂર્ણ</string>
+    <string name="tasks_assignee_label">જવાબદાર</string>
+    <string name="tasks_assignee_choose">જવાબદાર પસંદ કરો</string>
+    <string name="tasks_item_choose">કાર્યો પસંદ કરો</string>
+</resources>

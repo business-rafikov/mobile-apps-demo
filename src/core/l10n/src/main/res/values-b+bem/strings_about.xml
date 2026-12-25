@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ca cishibilo ca makwebo icalembeshiwa ica DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Amafunde ya Kubomfya</string>
+    <string name="about_legal_privacy">Ifunde lya Nkama</string>
+    <string name="about_legal_addendum">Amafunde yalundwapo</string>
+    <string name="about_title">Ilyashi lya app</string>
+    <string name="about_contacts">Ukulanda na bapanga app</string>
+    <string name="about_contacts_subject">Icipusho pa %1$s</string>
+    <string name="about_contacts_hint">Amebo yatumwa ukupitila mu app musalile, kabili amafunde ya nkama aya iyo app e yabomba. Mwituma ilyashi lya bantu bambi.</string>
+    <string name="about_open_failed">Takuli app iingesula ici.</string>
+    <string name="about_copy">Kopeni</string>
+    <string name="about_version">Version ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Insambu shonse nashisungwa.</string>
+    <string name="about_licences">Insambu sha open-source</string>
+    <string name="about_diagnostics_send">Tumeni diagnostics</string>
+    <string name="about_diagnostics_clear">Fumyapo log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Ici ceka e catulatumwa.</string>
+    <string name="about_diagnostics_empty">Log tamuli nangu cimo.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Can aya catetan</string>
+    <string name="records_empty_body_add">Catetan anu ditambihkeun bakal muncul di dieu.</string>
+    <string name="records_load_failed">Catetan teu bisa dimuat.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urutan: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Naon waé</string>
+    <string name="records_no_match">Teu aya catetan anu cocog jeung pamaluruhan atawa saringan anjeun.</string>
+    <string name="records_clear_search_and_filters">Kosongkeun pamaluruhan jeung saringan</string>
+    <string name="records_delete_title">Pupus catetan ieu?</string>
+    <string name="records_delete_body">Poto, klip sora, tautan jeung parobahan anu can disimpen ogé bakal dipupus. Ieu teu bisa dibolaykeun.</string>
+    <string name="records_delete_photos">Poto: %1$d</string>
+    <string name="records_delete_clips">Klip sora: %1$d</string>
+    <string name="records_delete_many_title">Pupus catetan anu dipilih?</string>
+    <string name="records_delete_many_body">Poto, klip sora, tautan jeung parobahan anu can disimpen ogé bakal dipupus. Ieu teu bisa dibolaykeun.</string>
+    <string name="records_selected_count">Dipilih: %1$d</string>
+    <string name="records_select_all">Pilih sadayana</string>
+    <string name="records_delete_failed">Gagal mupus. Cobian deui.</string>
+    <string name="records_missing">Catetan ieu tos teu aya.</string>
+    <string name="records_item_none">Teu aya catetan</string>
+    <string name="records_item_choose">Pilih catetan</string>
+    <string name="records_filter_more">Saringan séjén</string>
+    <string name="records_filter_form_body">Némbongkeun catetan anu cocog jeung sahenteuna hiji pilihan dina unggal kelompok anu dipaké. Kategori ngawengku subkatégorina.</string>
+    <string name="records_filter_task_types">Jenis pancén</string>
+    <string name="records_filter_apply">Témbongkeun catetan</string>
+</resources>

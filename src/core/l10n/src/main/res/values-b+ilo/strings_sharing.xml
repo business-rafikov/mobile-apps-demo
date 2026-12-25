@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Dadduma pay…</string>
+    <string name="sharing_target_save">Idulin iti device</string>
+    <string name="sharing_subject">%1$s – export ti datos, %2$s</string>
+    <string name="sharing_body">Naikapet a file: %2$s, dagiti rekord: %1$d</string>
+    <string name="sharing_large_file">Dakkel daytoy a file (%1$s). Adu a serbisio ti email ti saan nga umawat iti attachment a nasurok a 20 MB.</string>
+    <string name="sharing_app_missing">Saan a nalukatan daytoy nga app. Mangpili iti sabali.</string>
+    <string name="sharing_file_expired">Awanen ti file. Aramiden manen.</string>
+    <string name="sharing_saved">Naidulin ti file</string>
+    <string name="sharing_save_failed">Saan a naidulin ti file. Padasem manen.</string>
+    <string name="sharing_history_title">Dagiti nai-export ken naibinglay a file</string>
+    <string name="sharing_history_empty">Awan pay ti file</string>
+    <string name="sharing_history_note">Saan nga ipakita daytoy a listaan no nakadanon ti file.</string>
+    <string name="sharing_history_other_app">Sabali nga app</string>
+    <string name="sharing_history_encrypted">Naka-encrypt</string>
+</resources>

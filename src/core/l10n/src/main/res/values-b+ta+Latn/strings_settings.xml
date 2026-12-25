@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Podhu</string>
+    <string name="settings_section_data">Tharavu</string>
+    <string name="settings_language">App mozhi</string>
+    <string name="settings_system_default">System iyalbunilai</string>
+    <string name="settings_region">Vattara vadivam</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Velicham</string>
+    <string name="settings_theme_dark">Irul</string>
+    <string name="settings_currency_change">Munbe ulliitta thogaigalin engal maaraadhu, pudhiya naanayathil mattum kaattappadum.</string>
+    <string name="settings_icon_style">Icon paani</string>
+    <string name="settings_icon_multicolored">Pala niram</string>
+    <string name="settings_icon_black_white">Karuppu vellai</string>
+    <string name="settings_export_format">Iyalbu vadivam</string>
+    <string name="settings_export_delimiter">CSV pirippaan</string>
+    <string name="settings_delimiter_region">Vattarathin padi</string>
+    <string name="settings_delimiter_comma">Kaarpulli (,)</string>
+    <string name="settings_delimiter_semicolon">Araipulli (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Yetrumathi mozhi</string>
+    <string name="settings_same_as_app">App pola</string>
+    <string name="settings_export_region">Yetrumathi vattara vadivam</string>
+    <string name="settings_export_machine">Kaninigalukku (ISO)</string>
+    <string name="settings_export_value_keys">Madhippu kuriyeedugalai serkkavum</string>
+    <string name="settings_export_recipient">Iyalbu email perunar</string>
+    <string name="settings_export_subject">Email porul</string>
+    <string name="settings_export_notice">Yetrumathikku mun thaniyurimai arivippai kaattu</string>
+    <string name="settings_search_accents">Thedal accent kurigalai purakkanikkum</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Hali yozuv yoʻq</string>
+    <string name="records_empty_body_add">Qoʻshgan yozuvlaringiz shu yerda koʻrinadi.</string>
+    <string name="records_load_failed">Yozuvlarni yuklab boʻlmadi.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Saralash: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Hammasi</string>
+    <string name="records_no_match">Qidiruv yoki filtrlarga mos yozuv yoʻq.</string>
+    <string name="records_clear_search_and_filters">Qidiruv va filtrlarni tozalash</string>
+    <string name="records_delete_title">Bu yozuv oʻchirilsinmi?</string>
+    <string name="records_delete_body">Uning rasmlari, audiokliplari, bogʻlanishlari va saqlanmagan oʻzgarishlari ham oʻchiriladi. Bu amalni bekor qilib boʻlmaydi.</string>
+    <string name="records_delete_photos">Rasmlar: %1$d</string>
+    <string name="records_delete_clips">Audiokliplar: %1$d</string>
+    <string name="records_delete_many_title">Tanlangan yozuvlar oʻchirilsinmi?</string>
+    <string name="records_delete_many_body">Ularning rasmlari, audiokliplari, bogʻlanishlari va saqlanmagan oʻzgarishlari ham oʻchiriladi. Bu amalni bekor qilib boʻlmaydi.</string>
+    <string name="records_selected_count">Tanlangan: %1$d</string>
+    <string name="records_select_all">Hammasini tanlash</string>
+    <string name="records_delete_failed">Oʻchirib boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="records_missing">Bu yozuv endi mavjud emas.</string>
+    <string name="records_item_none">Yozuv yoʻq</string>
+    <string name="records_item_choose">Yozuvlarni tanlash</string>
+    <string name="records_filter_more">Boshqa filtrlar</string>
+    <string name="records_filter_form_body">Siz ishlatgan har bir guruhda kamida bitta tanlovga mos yozuvlarni koʻrsatadi. Turkum oʻzining ichki turkumlarini ham qamrab oladi.</string>
+    <string name="records_filter_task_types">Vazifa turlari</string>
+    <string name="records_filter_apply">Yozuvlarni koʻrsatish</string>
+</resources>

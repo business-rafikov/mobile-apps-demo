@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Bópona monoko na bino</string>
+    <string name="onboarding_continue">Koba</string>
+    <string name="onboarding_adult_title">Bozali na mibu 18 to koleka?</string>
+    <string name="onboarding_adult_body">Application oyo ezali kaka mpo na bato ya mikolo. Bóndimisa ete bozali na mibu 18 to koleka.</string>
+    <string name="onboarding_adult_yes">Iyo, nazali na mibu 18+</string>
+    <string name="onboarding_adult_no">Te</string>
+    <string name="onboarding_not_adult_title">Kaka bato ya mikolo</string>
+    <string name="onboarding_not_adult_body">Esengeli kozala na mibu 18 to koleka mpo na kosalela application oyo.</string>
+    <string name="onboarding_close_app">Kanga application</string>
+    <string name="onboarding_terms_title">Mibeko mpe bomoi ya moto moko</string>
+    <string name="onboarding_terms_body">Bófungola mpe bótánga mokanda moko na moko oyo ezali awa na nse. Na kofina Kondima, bondimi Mibeko ya kosalela mpe bondimisi ete botángi Mibeko ya bomoi ya moto moko.</string>
+    <string name="onboarding_terms_updated_title">Mibeko ya sika</string>
+    <string name="onboarding_terms_updated_body">Mikanda na biso ya mibeko ebongwani. Bófungola mpe bótánga mokanda moko na moko oyo ezali awa na nse, sima bófina Kondima mpo na kokoba kosalela application.</string>
+    <string name="onboarding_terms_opened">Efungwami</string>
+    <string name="onboarding_terms_not_opened">Efungwami naino te</string>
+    <string name="onboarding_terms_open_hint">Bófungola mokanda moko na moko mpo Kondima esala.</string>
+    <string name="onboarding_terms_accept">Kondima</string>
+    <string name="onboarding_encryption_title">Ba-donnée na bino mpe kobomba</string>
+    <string name="onboarding_encryption_body">Na ndenge ya ebandeli, ba-donnée na bino ebombamaka na esaleli oyo kozanga kobomba na sekele. Soki bolingi kobomba na sekele, bófungola yango liboso ya kokotisa ba-donnée ya motuya: ba-donnée oyo ebombamaki mbala moko kozanga kobomba na sekele ekoki kolongolama malamu te na esika ya kobomba ya esaleli na nsima.</string>
+    <string name="onboarding_encryption_turn_on">Fungola kobomba na sekele</string>
+    <string name="onboarding_encryption_not_now">Sikoyo te</string>
+    <string name="onboarding_region_title">Mboka mpe mbongo</string>
+    <string name="onboarding_region_body">Mboka na yo nde elakisaka ndenge mituya, mikolo mpe banimero ya telefone ekomonana. Mbongo yango esalelamaka mpo na motuya nyonso ya mbongo na aplikasio.</string>
+    <string name="onboarding_region_country_label">Mboka to etúká</string>
+    <string name="onboarding_region_currency_choose">Kopona mbongo</string>
+</resources>

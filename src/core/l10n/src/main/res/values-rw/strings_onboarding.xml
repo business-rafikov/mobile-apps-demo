@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Hitamo ururimi rwawe</string>
+    <string name="onboarding_continue">Komeza</string>
+    <string name="onboarding_adult_title">Ufite imyaka 18 cyangwa irenga?</string>
+    <string name="onboarding_adult_body">Iyi porogaramu ni iy\'abantu bakuru gusa. Emeza ko ufite imyaka 18 cyangwa irenga.</string>
+    <string name="onboarding_adult_yes">Yego, mfite 18 cyangwa irenga</string>
+    <string name="onboarding_adult_no">Oya</string>
+    <string name="onboarding_not_adult_title">Abantu bakuru gusa</string>
+    <string name="onboarding_not_adult_body">Ugomba kuba ufite imyaka 18 cyangwa irenga kugira ngo ukoreshe iyi porogaramu.</string>
+    <string name="onboarding_close_app">Funga porogaramu</string>
+    <string name="onboarding_terms_title">Amabwiriza n\'ibanga</string>
+    <string name="onboarding_terms_body">Fungura kandi usome buri nyandiko iri hasi. Ukanze Emera, wemera Amabwiriza y\'ikoreshwa kandi wemeza ko wasomye Politiki y\'ibanga.</string>
+    <string name="onboarding_terms_updated_title">Amabwiriza mashya</string>
+    <string name="onboarding_terms_updated_body">Inyandiko zacu z\'amategeko zarahindutse. Fungura kandi usome buri nyandiko iri hasi, hanyuma ukande Emera kugira ngo ukomeze gukoresha porogaramu.</string>
+    <string name="onboarding_terms_opened">Yafunguwe</string>
+    <string name="onboarding_terms_not_opened">Ntirafungurwa</string>
+    <string name="onboarding_terms_open_hint">Fungura buri nyandiko kugira ngo Emera ikore.</string>
+    <string name="onboarding_terms_accept">Emera</string>
+    <string name="onboarding_encryption_title">Amakuru yawe no kuyahisha</string>
+    <string name="onboarding_encryption_body">Mu buryo busanzwe, amakuru yawe abikwa kuri iki gikoresho adahishwe. Niba ushaka ihishwa, rifungure mbere yo kwandika amakuru y\'ibanga: amakuru yigeze kubikwa adahishwe ntashobora gusibwa burundu mu bubiko bw\'igikoresho nyuma.</string>
+    <string name="onboarding_encryption_turn_on">Fungura ihishwa</string>
+    <string name="onboarding_encryption_not_now">Si ubu</string>
+    <string name="onboarding_region_title">Igihugu n\'ifaranga</string>
+    <string name="onboarding_region_body">Igihugu cyawe ni cyo kigena uko imibare, amatariki na nimero za telefoni bigaragara. Ifaranga rikoreshwa ku mafaranga yose ari muri porogaramu.</string>
+    <string name="onboarding_region_country_label">Igihugu cyangwa akarere</string>
+    <string name="onboarding_region_currency_choose">Hitamo ifaranga</string>
+</resources>

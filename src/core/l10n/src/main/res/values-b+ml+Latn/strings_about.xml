@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code, DENSO WAVE INCORPORATED-nte rajisttar cheytha vyaapaaramudrayaanu.</string>
+    <string name="about_legal_terms">Upayoga nibandhanakal</string>
+    <string name="about_legal_privacy">Svakaaryathaa nayam</string>
+    <string name="about_legal_addendum">Adhika nibandhanakal</string>
+    <string name="about_title">Appine kurichu</string>
+    <string name="about_contacts">Developerude contactukal</string>
+    <string name="about_contacts_subject">%1$s-ne kurichulla chodyam</string>
+    <string name="about_contacts_hint">Ningal thiranjedukkunna app vazhi sandeshangal ayakkunnu, aa appinte swakaaryathaa nayam baadhakamaanu. Mattullavarude vyakthigatha data ayakkaruthu.</string>
+    <string name="about_open_failed">Oru appinum ithu thurakkaan kazhiyilla.</string>
+    <string name="about_copy">Copy cheyyuka</string>
+    <string name="about_version">App pathippu</string>
+    <string name="about_copyright">© %1$s %2$s. Ella avakaashangalum nikshipthamaanu.</string>
+    <string name="about_licences">Open-source licensukal</string>
+    <string name="about_diagnostics_send">Diagnostics ayakkuka</string>
+    <string name="about_diagnostics_clear">Diagnostics log maaykkuka</string>
+    <string name="about_diagnostics_preview">Krithyamaayi ithaanu ayakkuka.</string>
+    <string name="about_diagnostics_empty">Log shoonyamaanu.</string>
+</resources>

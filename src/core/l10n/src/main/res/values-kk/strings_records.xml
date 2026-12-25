@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Әлі жазба жоқ</string>
+    <string name="records_empty_body_add">Қосқан жазбаларыңыз осында көрінеді.</string>
+    <string name="records_load_failed">Жазбаларды жүктеу мүмкін болмады.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Сұрыптау: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Кез келген</string>
+    <string name="records_no_match">Іздеуге немесе сүзгілерге сәйкес жазба жоқ.</string>
+    <string name="records_clear_search_and_filters">Іздеу мен сүзгілерді тазалау</string>
+    <string name="records_delete_title">Бұл жазбаны жою керек пе?</string>
+    <string name="records_delete_body">Оның фотолары, аудиоклиптері, байланыстары және сақталмаған өзгерістері де жойылады. Бұл әрекетті болдырмау мүмкін емес.</string>
+    <string name="records_delete_photos">Фото: %1$d</string>
+    <string name="records_delete_clips">Аудиоклип: %1$d</string>
+    <string name="records_delete_many_title">Таңдалған жазбаларды жою керек пе?</string>
+    <string name="records_delete_many_body">Олардың фотолары, аудиоклиптері, байланыстары және сақталмаған өзгерістері де жойылады. Бұл әрекетті болдырмау мүмкін емес.</string>
+    <string name="records_selected_count">Таңдалды: %1$d</string>
+    <string name="records_select_all">Барлығын таңдау</string>
+    <string name="records_delete_failed">Жою мүмкін болмады. Қайталап көріңіз.</string>
+    <string name="records_missing">Бұл жазба енді жоқ.</string>
+    <string name="records_item_none">Жазба жоқ</string>
+    <string name="records_item_choose">Жазбаларды таңдау</string>
+    <string name="records_filter_more">Басқа сүзгілер</string>
+    <string name="records_filter_form_body">Сіз қолданған әр топта кемінде бір таңдауға сәйкес келетін жазбаларды көрсетеді. Санат өзінің ішкі санаттарын қамтиды.</string>
+    <string name="records_filter_task_types">Тапсырма түрлері</string>
+    <string name="records_filter_apply">Жазбаларды көрсету</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR унших</string>
+    <string name="capture_qr_tips_body">QR-ыг таны зурагнаас энэ төхөөрөмж дээр уншина. Сайн үр дүнд хүрэхийн тулд:\n• Зөвхөн нэг QR-ын зураг ав. Зурагт хэд хэдэн өөр QR байвал аль нь ч уншигдахгүй.\n• QR-ыг эргэн тойрны цайвар хүрээтэй нь бүтнээр нь зурагт багтаа.\n• QR тод, сайн гэрэлтэй, хэт жижиг биш, урдаас нь авсан эсэхийг шалга.\n• Гэрлийн ойлт, атираа, муруй гадаргаас зайлсхий.\nЗарим QR уншигдахгүй: гэмтсэн эсвэл хэт чимэглэсэн (том лого, бага ялгарал), Micro QR болон тэгш өнцөгт QR зэрэг жижиг төрлүүд, хэд хэдэн холбоотой кодонд хуваагдсан QR, бусад төрлийн зураасан код.</string>
+    <string name="capture_barcode_tips_title">Зураасан код унших</string>
+    <string name="capture_barcode_tips_body">Зураасан кодыг таны зурагнаас энэ төхөөрөмж дээр уншина. Сайн үр дүнд хүрэхийн тулд:\n• Зөвхөн нэг зураасан кодын зураг ав. Зурагт хэд хэдэн өөр зураасан код байвал аль нь ч уншигдахгүй.\n• Зураасан кодыг хоёр захын цайвар зайтай нь бүтнээр нь зурагт багтаа.\n• Камераа шулуун барьж, зураасууд зургийн өргөний ихэнхийг эзлэх хэмжээнд ойртуулж, тод эсэхийг шалга.\n• Гэрлийн ойлт, муруй гадаргаас зайлсхий.\nЗарим зураасан код уншигдахгүй: гэмтсэн, тасарсан эсвэл хэт жижиг, давхарласан зураасан код, QR зэрэг 2D код.</string>
+    <string name="capture_action_save">Хадгалах</string>
+    <string name="capture_saved">Бичлэг хадгалагдлаа</string>
+    <string name="capture_save_failed">Бичлэгийг хадгалж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="capture_unsaved_title">Оруулсан мэдээллийг устгах уу?</string>
+    <string name="capture_unsaved_body">Энэ бичлэг хараахан хадгалагдаагүй байна. Одоо гарвал оруулсан мэдээлэл тань алга болно.</string>
+    <string name="capture_unsaved_discard">Устгах</string>
+    <string name="capture_unsaved_keep">Үргэлжлүүлэн засах</string>
+    <string name="capture_draft_resume_text">Танд %1$s-ний хадгалаагүй бичлэг байна.</string>
+    <string name="capture_draft_resume_changes_text">Танд %1$s-ний хадгалаагүй өөрчлөлт байна.</string>
+    <string name="capture_draft_resume">Үргэлжлүүлэх</string>
+    <string name="capture_draft_discard">Устгах</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d-аас %1$d зураг</item>
+        <item quantity="other">%2$d-аас %1$d зураг</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Дор хаяж %d зураг нэмнэ үү.</item>
+        <item quantity="other">Дор хаяж %d зураг нэмнэ үү.</item>
+    </plurals>
+    <string name="capture_photo_take">Зураг авах</string>
+    <string name="capture_photo_choose">Зураг сонгох</string>
+    <string name="capture_photo_description">Зураг %1$d</string>
+    <string name="capture_attachment_earlier">Өмнө</string>
+    <string name="capture_attachment_later">Дараа</string>
+    <string name="capture_attachment_remove">Хасах</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d-аас %1$d аудио клип</item>
+        <item quantity="other">%2$d-аас %1$d аудио клип</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Дор хаяж %d аудио клип нэмнэ үү.</item>
+        <item quantity="other">Дор хаяж %d аудио клип нэмнэ үү.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Нэг клип дээд тал нь %1$s</string>
+    <string name="capture_audio_clip">Клип %1$d, %2$s</string>
+    <string name="capture_audio_play">Тоглуулах</string>
+    <string name="capture_audio_stop_playback">Зогсоох</string>
+    <string name="capture_audio_record">Бичих</string>
+    <string name="capture_audio_choose">Аудио файл сонгох</string>
+    <string name="capture_audio_recording">Бичиж байна %1$s</string>
+    <string name="capture_audio_stop_recording">Зогсоох</string>
+    <string name="capture_media_processing">Боловсруулж байна…</string>
+    <string name="capture_microphone_title">Микрофон</string>
+    <string name="capture_microphone_explanation">Аудио клип бичихийн тулд энэ апп микрофон ашиглах шаардлагатай. Таныг клип бичих үед л бичдэг бөгөөд клипүүдийг энэ төхөөрөмжид хадгална.</string>
+    <string name="capture_microphone_continue">Үргэлжлүүлэх</string>
+    <string name="capture_microphone_off">Энэ аппын микрофоны зөвшөөрөл унтраастай тул бичиж чадахгүй. Та аппын тохиргоонд асааж болно, эсвэл оронд нь аудио файл нэмж болно.</string>
+    <string name="capture_microphone_settings">Тохиргоо нээх</string>
+    <string name="capture_scan_take_picture">Зураг авах</string>
+    <string name="capture_scan_choose_picture">Зураг сонгох</string>
+    <string name="capture_scan_not_found">Зурагт код олдсонгүй. Зөвлөмжийг үзээд дахин оролдоно уу.</string>
+    <string name="capture_scan_several">Зурагт хэд хэдэн код байна. Зөвхөн нэг кодын зураг ав.</string>
+    <string name="capture_scan_unreadable">Энэ зургийг уншиж чадахгүй.</string>
+    <string name="capture_photo_limit">Бичлэгт зургийн дээд хязгаар хүрсэн байна.</string>
+    <string name="capture_photo_unreadable">Энэ зургийг ашиглах боломжгүй.</string>
+    <string name="capture_audio_limit">Бичлэгт аудио клипийн дээд хязгаар хүрсэн байна.</string>
+    <string name="capture_audio_too_long">Энэ аудио клип хэт урт байна.</string>
+    <string name="capture_audio_unreadable">Энэ аудио файлыг ашиглах боломжгүй.</string>
+    <string name="capture_audio_recording_failed">Бичлэг эхэлж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="capture_audio_playback_failed">Энэ аудио клипийг тоглуулах боломжгүй.</string>
+</resources>

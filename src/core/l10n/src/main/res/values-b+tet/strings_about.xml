@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code mak marka komersiál rejistadu husi DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Termu Uzu nian</string>
+    <string name="about_legal_privacy">Polítika Privasidade</string>
+    <string name="about_legal_addendum">Termu adisionál</string>
+    <string name="about_title">Kona-ba aplikasaun</string>
+    <string name="about_contacts">Kontaktu dezenvolvedór</string>
+    <string name="about_contacts_subject">Pergunta kona-ba %1$s</string>
+    <string name="about_contacts_hint">Mensajen haruka liuhosi aplikasaun ne\'ebé Ita hili, no ninia polítika privasidade mak vale. Keta haruka dadus pesoál ema seluk nian.</string>
+    <string name="about_open_failed">La iha aplikasaun ne\'ebé bele loke ida-ne\'e.</string>
+    <string name="about_copy">Kopia</string>
+    <string name="about_version">Versaun aplikasaun</string>
+    <string name="about_copyright">© %1$s %2$s. Direitu hotu rezervadu.</string>
+    <string name="about_licences">Lisensa kódigu nakloke</string>
+    <string name="about_diagnostics_send">Haruka diagnóstiku</string>
+    <string name="about_diagnostics_clear">Hamoos rejistu diagnóstiku</string>
+    <string name="about_diagnostics_preview">Loloos ida-ne\'e mak sei haruka.</string>
+    <string name="about_diagnostics_empty">Rejistu mamuk.</string>
+</resources>

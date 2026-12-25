@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">除数为零</string>
+    <string name="calculation_error_overflow">数字过大</string>
+    <string name="calculation_error_invalid_input">输入无效</string>
+    <string name="calculation_verify_results">正式使用前请核对结果。</string>
+</resources>

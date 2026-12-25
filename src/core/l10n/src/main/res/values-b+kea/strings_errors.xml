@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Memória di aparelhu sta xeiu. Libra un bokadu di spasu y tenta otu bes.</string>
+    <string name="errors_save_failed">Ka foi posível guarda. Tenta otu bes.</string>
+    <string name="errors_settings_unreadable">Ka ta da pa le konfigurason. Tenta otu bes.</string>
+    <string name="errors_settings_reset">Konfigurason staba stragadu i foi reposto. Verifika-l.</string>
+</resources>

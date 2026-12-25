@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Shayun</string>
+    <string name="home_section_tasks">Kam</string>
+    <string name="home_section_contacts">Rabta</string>
+    <string name="home_section_groups">Groop</string>
+    <string name="home_section_categories">Qismun</string>
+    <string name="home_section_locations">Jaghaun</string>
+    <string name="home_section_settings">Settings</string>
+    <string name="home_action_new_item">Nayin shai</string>
+</resources>

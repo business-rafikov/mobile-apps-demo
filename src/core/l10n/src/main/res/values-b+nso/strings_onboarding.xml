@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Kgetha leleme la gago</string>
+    <string name="onboarding_continue">Tšwela pele</string>
+    <string name="onboarding_adult_title">Na o na le mengwaga ye 18 goba go feta?</string>
+    <string name="onboarding_adult_body">App ye ke ya batho ba bagolo feela. Hle kgonthiša gore o na le mengwaga ye 18 goba go feta.</string>
+    <string name="onboarding_adult_yes">Ee, ke na le 18 goba go feta</string>
+    <string name="onboarding_adult_no">Aowa</string>
+    <string name="onboarding_not_adult_title">Batho ba bagolo feela</string>
+    <string name="onboarding_not_adult_body">O swanetše go ba le mengwaga ye 18 goba go feta go šomiša app ye.</string>
+    <string name="onboarding_close_app">Tswalela app</string>
+    <string name="onboarding_terms_title">Melawana le sephiri</string>
+    <string name="onboarding_terms_body">Hle bula o bale tokumente ye nngwe le ye nngwe ka fase. Ka go kgotla Amogela, o dumela Melawana ya Tšhomišo gomme o kgonthiša gore o badile Pholisi ya Sephiri.</string>
+    <string name="onboarding_terms_updated_title">Melawana ye e mpshafaditšwego</string>
+    <string name="onboarding_terms_updated_body">Ditokumente tša rena tša molao di fetogile. Hle bula o bale tokumente ye nngwe le ye nngwe ka fase, ke moka o kgotle Amogela go tšwela pele o šomiša app.</string>
+    <string name="onboarding_terms_opened">E butšwe</string>
+    <string name="onboarding_terms_not_opened">Ga se ya bulwa</string>
+    <string name="onboarding_terms_open_hint">Bula tokumente ye nngwe le ye nngwe gore Amogela e šome.</string>
+    <string name="onboarding_terms_accept">Amogela</string>
+    <string name="onboarding_encryption_title">Datha ya gago le go e uta</string>
+    <string name="onboarding_encryption_body">Ka tlwaelo, datha ya gago e bolokwa sedirišweng se e sa utwa. Ge o nyaka go uta, go bule pele o tsenya datha ya bohlokwa: datha ye e kilego ya bolokwa e sa utwa ga e kgone go phumolwa ka botlalo polokelong ya sedirišwa morago.</string>
+    <string name="onboarding_encryption_turn_on">Bula go uta</string>
+    <string name="onboarding_encryption_not_now">E sego bjale</string>
+    <string name="onboarding_region_title">Naga le tšhelete</string>
+    <string name="onboarding_region_body">Naga ya gago e laola ka fao dinomoro, matšatšikgwedi le dinomoro tša mogala di bontšhwago ka gona. Tšhelete e šomišetšwa ditšhelete ka moka ka app.</string>
+    <string name="onboarding_region_country_label">Naga goba selete</string>
+    <string name="onboarding_region_currency_choose">Kgetha tšhelete</string>
+</resources>

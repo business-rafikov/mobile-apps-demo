@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">형식</string>
+    <string name="export_file_summary">요약</string>
+    <string name="export_file_created">생성 일시</string>
+    <string name="export_count">기록: %1$d</string>
+    <string name="export_format_xlsx">스프레드시트(XLSX)</string>
+    <string name="export_format_csv">간단한 표(CSV)</string>
+    <string name="export_format_txt">읽기 쉬운 텍스트(TXT)</string>
+    <string name="export_include_photos">사진 포함</string>
+    <string name="export_include_audio">오디오 클립 포함</string>
+    <string name="export_state_protected">파일이 비밀번호로 보호됩니다.</string>
+    <string name="export_state_unprotected">파일이 보호되지 않습니다. 메시지 또는 이메일 서비스를 포함하여 파일을 받은 누구나 내용을 읽을 수 있습니다.</string>
+    <string name="export_password_label">비밀번호</string>
+    <string name="export_password_show">비밀번호 표시</string>
+    <string name="export_password_hide">비밀번호 숨기기</string>
+    <string name="export_password_generate">비밀번호 생성</string>
+    <string name="export_password_too_short">%1$d자 이상 입력하세요.</string>
+    <string name="export_password_weak">약한 비밀번호</string>
+    <string name="export_password_medium">보통 비밀번호</string>
+    <string name="export_password_strong">강한 비밀번호</string>
+    <string name="export_password_guidance">비밀번호는 파일과 다른 경로로 보내세요. 받는 사람에게는 7-Zip, WinRAR, Keka처럼 AES로 암호화된 ZIP 파일을 여는 프로그램이 필요합니다.</string>
+    <string name="export_notice_title">내보내기 전에</string>
+    <string name="export_notice_body">• 파일은 이 앱의 보호를 벗어납니다.\n• 누가 받는지, 어떻게 보내는지는 사용자의 책임입니다.\n• 메신저나 이메일로 보내는 개인 데이터에는 데이터 보호법이 적용될 수 있습니다.</string>
+    <string name="export_notice_hide">다시 표시 안 함</string>
+    <string name="export_create">파일 만들기</string>
+    <string name="export_phase_preparing">준비 중…</string>
+    <string name="export_phase_records">기록 쓰는 중…</string>
+    <string name="export_phase_attachments">사진과 오디오 클립 추가 중…</string>
+    <string name="export_phase_finishing">마무리 중…</string>
+    <string name="export_failed">파일을 만들지 못했습니다. 다시 시도하세요.</string>
+    <string name="export_storage_full">공간이 부족합니다. %1$s 이상 확보한 후 다시 시도하세요.</string>
+    <string name="export_ready">파일이 준비되었습니다.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

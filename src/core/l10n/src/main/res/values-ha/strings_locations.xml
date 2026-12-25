@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Babu wuri tukuna</string>
+    <string name="locations_no_match">Babu wurin da ya dace da tacewarka.</string>
+    <string name="locations_new_title">Sabon wuri</string>
+    <string name="locations_coordinates_label">Ma\'aunan wuri</string>
+    <string name="locations_coordinates_get">Samo ma\'aunan wuri</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Longitud</string>
+    <string name="locations_accuracy">Daidaito</string>
+    <string name="locations_accuracy_meters">Daidaito (m)</string>
+    <string name="locations_measured">Lokacin aunawa</string>
+    <string name="locations_coordinates_explanation">Manhajar tana karanta wurin wannan na\'ura har daƙiƙa 30 sannan ta ajiye sakamako mafi daidai.</string>
+    <string name="locations_precise">Daidai</string>
+    <string name="locations_approximate">Kusan</string>
+    <string name="locations_failed">Ba a iya gano wurin ba.</string>
+    <string name="locations_off">An kashe wuri a wannan na\'ura.</string>
+    <string name="locations_permission_off">Manhajar ba za ta iya amfani da wurin wannan na\'ura ba. Za ka iya ba da izini a saituna.</string>
+    <string name="locations_item_choose">Zaɓi wurare</string>
+</resources>

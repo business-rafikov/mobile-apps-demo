@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Jerál</string>
+    <string name="settings_section_data">Dadus</string>
+    <string name="settings_language">Lian aplikasaun</string>
+    <string name="settings_system_default">Padraun sistema</string>
+    <string name="settings_region">Formatu rejiaun</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Naroman</string>
+    <string name="settings_theme_dark">Nakukun</string>
+    <string name="settings_currency_change">Montante ne\'ebé hatama ona sei nafatin ho númeru hanesan, hatudu de\'it iha moeda foun.</string>
+    <string name="settings_icon_style">Estilu íkone</string>
+    <string name="settings_icon_multicolored">Kór barak</string>
+    <string name="settings_icon_black_white">Metan no mutin</string>
+    <string name="settings_export_format">Formatu padraun</string>
+    <string name="settings_export_delimiter">Ketak CSV</string>
+    <string name="settings_delimiter_region">Tuir rejiaun</string>
+    <string name="settings_delimiter_comma">Vírgula (,)</string>
+    <string name="settings_delimiter_semicolon">Pontu-vírgula (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Lian ba esportasaun</string>
+    <string name="settings_same_as_app">Hanesan aplikasaun</string>
+    <string name="settings_export_region">Formatu rejiaun ba esportasaun</string>
+    <string name="settings_export_machine">Ba komputadór (ISO)</string>
+    <string name="settings_export_value_keys">Inklui kódigu valór</string>
+    <string name="settings_export_recipient">Simu-na\'in email padraun</string>
+    <string name="settings_export_subject">Asuntu email</string>
+    <string name="settings_export_notice">Hatudu avizu privasidade molok esporta</string>
+    <string name="settings_search_accents">Buka la haree asentu</string>
+</resources>

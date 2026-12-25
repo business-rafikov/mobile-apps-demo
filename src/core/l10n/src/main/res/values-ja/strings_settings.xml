@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">全般</string>
+    <string name="settings_section_data">データ</string>
+    <string name="settings_language">アプリの言語</string>
+    <string name="settings_system_default">システムのデフォルト</string>
+    <string name="settings_region">地域の形式</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_theme_light">ライト</string>
+    <string name="settings_theme_dark">ダーク</string>
+    <string name="settings_currency_change">入力済みの金額の数字は変わらず、新しい通貨で表示されるだけです。</string>
+    <string name="settings_icon_style">アイコンのスタイル</string>
+    <string name="settings_icon_multicolored">カラー</string>
+    <string name="settings_icon_black_white">白黒</string>
+    <string name="settings_export_format">デフォルトの形式</string>
+    <string name="settings_export_delimiter">CSV の区切り文字</string>
+    <string name="settings_delimiter_region">地域に合わせる</string>
+    <string name="settings_delimiter_comma">カンマ (,)</string>
+    <string name="settings_delimiter_semicolon">セミコロン (;)</string>
+    <string name="settings_delimiter_tab">タブ</string>
+    <string name="settings_export_language">エクスポートの言語</string>
+    <string name="settings_same_as_app">アプリと同じ</string>
+    <string name="settings_export_region">エクスポートの地域形式</string>
+    <string name="settings_export_machine">コンピューター向け (ISO)</string>
+    <string name="settings_export_value_keys">値のコードを含める</string>
+    <string name="settings_export_recipient">デフォルトのメール宛先</string>
+    <string name="settings_export_subject">メールの件名</string>
+    <string name="settings_export_notice">エクスポート前にプライバシー通知を表示</string>
+    <string name="settings_search_accents">検索でアクセント記号を無視</string>
+</resources>

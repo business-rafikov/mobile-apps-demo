@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ఇంకా రికార్డ్‌లు లేవు</string>
+    <string name="records_empty_body_add">మీరు జోడించిన రికార్డ్‌లు ఇక్కడ కనిపిస్తాయి.</string>
+    <string name="records_load_failed">రికార్డ్‌లను లోడ్ చేయలేకపోయాము.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">క్రమం: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ఏదైనా</string>
+    <string name="records_no_match">మీ శోధన లేదా ఫిల్టర్‌లకు సరిపోయే రికార్డ్ లేదు.</string>
+    <string name="records_clear_search_and_filters">శోధన, ఫిల్టర్‌లు తీసివేయండి</string>
+    <string name="records_delete_title">ఈ రికార్డ్‌ను తొలగించాలా?</string>
+    <string name="records_delete_body">దీని ఫోటోలు, ఆడియో క్లిప్‌లు, లింక్‌లు మరియు సేవ్ చేయని మార్పులు కూడా తొలగించబడతాయి. దీన్ని రద్దు చేయలేము.</string>
+    <string name="records_delete_photos">ఫోటోలు: %1$d</string>
+    <string name="records_delete_clips">ఆడియో క్లిప్‌లు: %1$d</string>
+    <string name="records_delete_many_title">ఎంచుకున్న రికార్డ్‌లను తొలగించాలా?</string>
+    <string name="records_delete_many_body">వాటి ఫోటోలు, ఆడియో క్లిప్‌లు, లింక్‌లు మరియు సేవ్ చేయని మార్పులు కూడా తొలగించబడతాయి. దీన్ని రద్దు చేయలేము.</string>
+    <string name="records_selected_count">ఎంచుకున్నవి: %1$d</string>
+    <string name="records_select_all">అన్నీ ఎంచుకోండి</string>
+    <string name="records_delete_failed">తొలగించడం విఫలమైంది. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="records_missing">ఈ రికార్డ్ ఇక లేదు.</string>
+    <string name="records_item_none">రికార్డ్‌లు లేవు</string>
+    <string name="records_item_choose">రికార్డ్‌లు ఎంచుకోండి</string>
+    <string name="records_filter_more">మరిన్ని ఫిల్టర్‌లు</string>
+    <string name="records_filter_form_body">మీరు వాడే ప్రతి సమూహంలో కనీసం ఒక ఎంపికకు సరిపోయే రికార్డ్‌లను చూపిస్తుంది. వర్గంలో దాని ఉపవర్గాలు కూడా ఉంటాయి.</string>
+    <string name="records_filter_task_types">పని రకాలు</string>
+    <string name="records_filter_apply">రికార్డ్‌లు చూపించు</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">ቅርጸት</string>
+    <string name="export_file_summary">ማጠቃለያ</string>
+    <string name="export_file_created">የተፈጠረበት</string>
+    <string name="export_count">መዝገቦች፦ %1$d</string>
+    <string name="export_format_xlsx">የተመን ሉህ (XLSX)</string>
+    <string name="export_format_csv">ቀላል ሠንጠረዥ (CSV)</string>
+    <string name="export_format_txt">የሚነበብ ጽሑፍ (TXT)</string>
+    <string name="export_include_photos">ፎቶዎችን አካትት</string>
+    <string name="export_include_audio">የድምፅ ቅንጥቦችን አካትት</string>
+    <string name="export_state_protected">ፋይሎች በይለፍ ቃል ይጠበቃሉ።</string>
+    <string name="export_state_unprotected">ፋይሎች አይጠበቁም። ፋይሉን ያገኘ ማንኛውም ሰው፣ የመልእክት ወይም የኢሜይል አገልግሎቱን ጨምሮ፣ ሊያነበው ይችላል።</string>
+    <string name="export_password_label">የይለፍ ቃል</string>
+    <string name="export_password_show">የይለፍ ቃል አሳይ</string>
+    <string name="export_password_hide">የይለፍ ቃል ደብቅ</string>
+    <string name="export_password_generate">የይለፍ ቃል ፍጠር</string>
+    <string name="export_password_too_short">ቢያንስ %1$d ቁምፊዎችን ይጠቀሙ።</string>
+    <string name="export_password_weak">ደካማ የይለፍ ቃል</string>
+    <string name="export_password_medium">መካከለኛ የይለፍ ቃል</string>
+    <string name="export_password_strong">ጠንካራ የይለፍ ቃል</string>
+    <string name="export_password_guidance">የይለፍ ቃሉን ከፋይሉ በተለየ መንገድ ይላኩ። ተቀባዩ በAES የተመሰጠሩ ZIP ፋይሎችን የሚከፍት እንደ 7-Zip፣ WinRAR ወይም Keka ያለ ፕሮግራም ያስፈልገዋል።</string>
+    <string name="export_notice_title">ወደ ውጭ ከመላክዎ በፊት</string>
+    <string name="export_notice_body">• ፋይሉ ከዚህ መተግበሪያ ጥበቃ ይወጣል።\n• ማን እንደሚቀበለውና እንዴት እንደሚልኩት ኃላፊነቱ የእርስዎ ነው።\n• በመልእክት መተግበሪያ ወይም በኢሜይል የሚላክ የግል መረጃ በውሂብ ጥበቃ ሕግ ሊገዛ ይችላል።</string>
+    <string name="export_notice_hide">እንደገና አታሳይ</string>
+    <string name="export_create">ፋይል ፍጠር</string>
+    <string name="export_phase_preparing">በማዘጋጀት ላይ…</string>
+    <string name="export_phase_records">መዝገቦችን በመጻፍ ላይ…</string>
+    <string name="export_phase_attachments">ፎቶዎችንና የድምፅ ቅንጥቦችን በማከል ላይ…</string>
+    <string name="export_phase_finishing">በማጠናቀቅ ላይ…</string>
+    <string name="export_failed">ፋይሉ ሊፈጠር አልቻለም። እንደገና ይሞክሩ።</string>
+    <string name="export_storage_full">በቂ ነፃ ቦታ የለም። ቢያንስ %1$s ያስለቅቁና እንደገና ይሞክሩ።</string>
+    <string name="export_ready">ፋይሉ ዝግጁ ነው።</string>
+    <string name="export_ready_details">%1$s፣ %2$s</string>
+</resources>

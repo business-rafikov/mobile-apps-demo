@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ຍັງບໍ່ມີໜ້າວຽກ</string>
+    <string name="tasks_empty_body">ໜ້າວຽກທີ່ທ່ານເພີ່ມຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="tasks_no_match">ບໍ່ມີໜ້າວຽກທີ່ກົງກັບຕົວກອງຂອງທ່ານ.</string>
+    <string name="tasks_new_title">ໜ້າວຽກໃໝ່</string>
+    <string name="tasks_show_done">ສະແດງໜ້າວຽກທີ່ສຳເລັດແລ້ວ</string>
+    <string name="tasks_description_label">ຄຳອະທິບາຍ</string>
+    <string name="tasks_details_label">ລາຍລະອຽດ</string>
+    <string name="tasks_severity_label">ລະດັບຄວາມສຳຄັນ</string>
+    <string name="tasks_severity_standard">ທົ່ວໄປ</string>
+    <string name="tasks_severity_important">ສຳຄັນ</string>
+    <string name="tasks_severity_critical">ສຳຄັນຫຼາຍ</string>
+    <string name="tasks_type_task">ໜ້າວຽກ</string>
+    <string name="tasks_type_issue">ບັນຫາ</string>
+    <string name="tasks_deadline_label">ກຳນົດເວລາ</string>
+    <string name="tasks_cost_label">ຄ່າໃຊ້ຈ່າຍ</string>
+    <string name="tasks_done_label">ສຳເລັດແລ້ວ</string>
+    <string name="tasks_assignee_label">ຜູ້ຮັບຜິດຊອບ</string>
+    <string name="tasks_assignee_choose">ເລືອກຜູ້ຮັບຜິດຊອບ</string>
+    <string name="tasks_item_choose">ເລືອກໜ້າວຽກ</string>
+</resources>

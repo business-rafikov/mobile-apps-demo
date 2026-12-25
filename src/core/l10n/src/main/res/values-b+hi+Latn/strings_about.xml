@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code, DENSO WAVE INCORPORATED ka registered trademark hai.</string>
+    <string name="about_legal_terms">Upyog ki shartein</string>
+    <string name="about_legal_privacy">Privacy niti</string>
+    <string name="about_legal_addendum">Atirikt shartein</string>
+    <string name="about_title">App ke baare mein</string>
+    <string name="about_contacts">Developer se sampark</string>
+    <string name="about_contacts_subject">%1$s ke baare mein sawaal</string>
+    <string name="about_contacts_hint">Sandesh aapke chune hue app se bheje jaate hain aur usi app ki privacy policy laagu hoti hai. Doosre logon ka niji data na bhejein.</string>
+    <string name="about_open_failed">Koi app ise nahin khol sakta.</string>
+    <string name="about_copy">Copy karein</string>
+    <string name="about_version">App ka version</string>
+    <string name="about_copyright">© %1$s %2$s. Sabhi adhikaar surakshit.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics bhejein</string>
+    <string name="about_diagnostics_clear">Diagnostics log saaf karein</string>
+    <string name="about_diagnostics_preview">Bilkul yahi bheja jayega.</string>
+    <string name="about_diagnostics_empty">Log khaali hai.</string>
+</resources>

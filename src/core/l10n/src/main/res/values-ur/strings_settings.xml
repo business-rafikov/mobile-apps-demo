@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_section_data">ڈیٹا</string>
+    <string name="settings_language">ایپ کی زبان</string>
+    <string name="settings_system_default">سسٹم ڈیفالٹ</string>
+    <string name="settings_region">علاقے کا فارمیٹ</string>
+    <string name="settings_theme">تھیم</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">گہرا</string>
+    <string name="settings_currency_change">پہلے سے درج رقموں کے اعداد وہی رہتے ہیں، صرف نئی کرنسی میں دکھائے جاتے ہیں۔</string>
+    <string name="settings_icon_style">آئیکن کا انداز</string>
+    <string name="settings_icon_multicolored">کثیر رنگی</string>
+    <string name="settings_icon_black_white">سیاہ و سفید</string>
+    <string name="settings_export_format">ڈیفالٹ فارمیٹ</string>
+    <string name="settings_export_delimiter">CSV علیحدہ کنندہ</string>
+    <string name="settings_delimiter_region">علاقے کے مطابق</string>
+    <string name="settings_delimiter_comma">کوما (,)</string>
+    <string name="settings_delimiter_semicolon">سیمی کولن (;)</string>
+    <string name="settings_delimiter_tab">ٹیب</string>
+    <string name="settings_export_language">ایکسپورٹ کی زبان</string>
+    <string name="settings_same_as_app">ایپ جیسا</string>
+    <string name="settings_export_region">ایکسپورٹ کا علاقائی فارمیٹ</string>
+    <string name="settings_export_machine">کمپیوٹرز کے لیے (ISO)</string>
+    <string name="settings_export_value_keys">قدروں کے کوڈ شامل کریں</string>
+    <string name="settings_export_recipient">ڈیفالٹ ای میل وصول کنندہ</string>
+    <string name="settings_export_subject">ای میل کا موضوع</string>
+    <string name="settings_export_notice">ایکسپورٹ سے پہلے رازداری نوٹس دکھائیں</string>
+    <string name="settings_search_accents">تلاش میں اعراب نظر انداز</string>
+</resources>

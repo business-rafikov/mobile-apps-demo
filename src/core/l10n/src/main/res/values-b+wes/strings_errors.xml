@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Device storage don full. Comot some tins and try again.</string>
+    <string name="errors_save_failed">E no fit save. Try again.</string>
+    <string name="errors_settings_unreadable">The settings no fit open. Try again.</string>
+    <string name="errors_settings_reset">The settings spoil and we don reset am. Check am.</string>
+</resources>

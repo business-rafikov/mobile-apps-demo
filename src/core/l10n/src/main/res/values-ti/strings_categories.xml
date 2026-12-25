@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">ገና ምድባት የለዉን</string>
+    <string name="categories_empty_body">እትውስኹዎም ምድባት ኣብዚ ክርኣዩ እዮም። ነፍሲ ወከፍ ምድብ ንኡሳን ምድባት ክህልዎ ይኽእል።</string>
+    <string name="categories_no_match">ምስ ድሌትካ ዝሰማማዕ ምድብ የለን።</string>
+    <string name="categories_new_title">ሓድሽ ምድብ</string>
+    <string name="categories_name_label">ስም</string>
+    <string name="categories_parent_label">ወላዲ ምድብ</string>
+    <string name="categories_parent_none">የለን (ላዕለዋይ ደረጃ)</string>
+    <string name="categories_parent_locked">እዚ ምድብ ንኡሳን ምድባት ስለ ዘለዎ ኣብ ላዕለዋይ ደረጃ ይጸንሕ።</string>
+    <string name="categories_unsaved_body">ኣብዚ ምድብ ዝገበርካዮ ለውጥታት ገና ኣይተዓቀበን። ሕጂ እንተ ወጺእካ ክጠፍእ እዩ።</string>
+    <string name="categories_save_failed">ምድብ ክዕቀብ ኣይከኣለን። እንደገና ፈትን።</string>
+    <string name="categories_missing">እዚ ምድብ ደጊም የለን።</string>
+    <string name="categories_delete_title">እዚ ምድብ ይደምሰስ?</string>
+    <string name="categories_delete_body">ንኡሳን ምድባቱ እውን ክድምሰሱ እዮም። መዝገባት ይጸንሑ፤ እዞም ምድባት ጥራይ እዮም ዝጠፍእዎም። እዚ ክምለስ ኣይክእልን።</string>
+    <string name="categories_delete_subcategories">ንኡሳን ምድባት፦ %1$d</string>
+    <string name="categories_delete_items">ዝተኣሳሰሩ መዝገባት፦ %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">ምድባት የለዉን</string>
+    <string name="categories_item_choose">ምድባት ምረጽ</string>
+</resources>

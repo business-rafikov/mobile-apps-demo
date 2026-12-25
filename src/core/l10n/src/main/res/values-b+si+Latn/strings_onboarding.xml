@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Obagee bhaashaawa thooranna</string>
+    <string name="onboarding_continue">Idiriyata yanna</string>
+    <string name="onboarding_adult_title">Obagee wayasa 18 hoo eeta waedida?</string>
+    <string name="onboarding_adult_body">Mema app eka waedihitiyan sandahaa pamani. Karunaakara obagee wayasa awurudu 18 hoo eeta waedi bawa thahawuru karanna.</string>
+    <string name="onboarding_adult_yes">Ow, mata wayasa 18+</string>
+    <string name="onboarding_adult_no">Naetha</string>
+    <string name="onboarding_not_adult_title">Waedihitiyan sandahaa pamani</string>
+    <string name="onboarding_not_adult_body">Mema app eka bhaawitha kireemata obagee wayasa awurudu 18 hoo eeta waedi wiya yuthuya.</string>
+    <string name="onboarding_close_app">App eka wasanna</string>
+    <string name="onboarding_terms_title">Niyamayan saha rahasyathaawa</string>
+    <string name="onboarding_terms_body">Karunaakara pahatha aethi saaema leekhanayakma wiwrutha kara kiyawanna. Piliganna thattu kireemen oba bhaawitha niyamayanta ekanga wana athara rahasyathaa prathipatthiya kiyawoo bawa thahawuru karayi.</string>
+    <string name="onboarding_terms_updated_title">Yaawathkaaleena kala niyamayan</string>
+    <string name="onboarding_terms_updated_body">Appagee neethimaya leekhana wenas wee aetha. Karunaakara pahatha aethi saaema leekhanayakma wiwrutha kara kiyawaa, app eka digatama bhaawitha kireemata piliganna thattu karanna.</string>
+    <string name="onboarding_terms_opened">Wiwrutha kalaa</string>
+    <string name="onboarding_terms_not_opened">Thawama wiwrutha kara naetha</string>
+    <string name="onboarding_terms_open_hint">Piliganna sakriya kireemata saaema leekhanayakma wiwrutha karanna.</string>
+    <string name="onboarding_terms_accept">Piliganna</string>
+    <string name="onboarding_encryption_title">Obagee dattha saha sankeethanaya</string>
+    <string name="onboarding_encryption_body">Peranimiyen obagee dattha mema upaangayee sankeethanayakin thorawa gabadaa wee. Obata sankeethanaya awashya nam, sanweedee dattha aethulath kireemata pera eya sakriya karanna: Warak sankeethanayakin thorawa gabadaa kala dattha pasuwa upaangayee gabadaawen wishwaasadaayaka lesa makaa daemiya nohaeka.</string>
+    <string name="onboarding_encryption_turn_on">Sankeethanaya sakriya karanna</string>
+    <string name="onboarding_encryption_not_now">Daen nowee</string>
+    <string name="onboarding_region_title">Rata saha mudal eekakaya</string>
+    <string name="onboarding_region_body">Sankhyaa, dina saha durakathana anka pennana aakaaraya thiranaya karannee obe ratayi. Aep eke siyalu mudal sandahaa mema mudal eekakaya bhaavitha wee.</string>
+    <string name="onboarding_region_country_label">Rata hoo kalaapaya</string>
+    <string name="onboarding_region_currency_choose">Mudal eekakaya thooranna</string>
+</resources>

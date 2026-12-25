@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Innoo vargagalilla</string>
+    <string name="categories_empty_body">Neevu serisuva vargagalu illi kaanisuttave. Pratiyondu vargakkoo upavargagalu irabahudu.</string>
+    <string name="categories_no_match">Nimma hudukaatakke yaavude varga honduttilla.</string>
+    <string name="categories_new_title">Hosa varga</string>
+    <string name="categories_name_label">Hesaru</string>
+    <string name="categories_parent_label">Mukhya varga</string>
+    <string name="categories_parent_none">Yaavudoo illa (mel hantha)</string>
+    <string name="categories_parent_locked">Ee vargakke upavargagalive, aaddarinda idu mel hanthadalle uliyuttade.</string>
+    <string name="categories_unsaved_body">Ee vargadalli nimma badalaavanegalu innoo ulisilla. Eega horage hodare, avu kaleduhoguttave.</string>
+    <string name="categories_save_failed">Vargavannu ulisalaagalilla. Matte prayatnisi.</string>
+    <string name="categories_missing">Ee varga ini illa.</string>
+    <string name="categories_delete_title">Ee vargavannu alisuvire?</string>
+    <string name="categories_delete_body">Idara upavargagaloo alisalpaduttave. Daakhalegalu uliyuttave; avu ee vargagalannu maatra kaledukolluttave. Idannu raddugolisalaagadu.</string>
+    <string name="categories_delete_subcategories">Upavargagalu: %1$d</string>
+    <string name="categories_delete_items">Samparkita daakhalegalu: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Yaavude vargagalilla</string>
+    <string name="categories_item_choose">Vargagalannu aayke maadi</string>
+</resources>

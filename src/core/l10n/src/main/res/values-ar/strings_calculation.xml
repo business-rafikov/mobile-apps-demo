@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">القسمة على صفر</string>
+    <string name="calculation_error_overflow">الرقم كبير جدًا</string>
+    <string name="calculation_error_invalid_input">إدخال غير صالح</string>
+    <string name="calculation_verify_results">تحقق من النتائج قبل الاستخدام الرسمي.</string>
+</resources>

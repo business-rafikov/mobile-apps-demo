@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">واپس</string>
+    <string name="common_busy">کٲم چھےٚ جاری…</string>
+    <string name="common_busy_still_working">کٲم چھےٚ وُنہِ تہِ جاری۔ امہِ منٛز ہیٚکہِ کینٛہہ وَق لگِتھ۔</string>
+    <string name="common_action_ok">ٹھیک</string>
+    <string name="common_action_cancel">منسوٗخ کٔرِو</string>
+    <string name="common_search_label">ژھانڈِو</string>
+    <string name="common_search_nothing_found">کینٛہہ میوٗل نہٕ</string>
+    <string name="common_action_retry">دوبارٕ کوشش کٔرِو</string>
+    <string name="common_action_home">ہوم</string>
+    <string name="common_action_filter">فِلٹر</string>
+    <string name="common_action_add_new">نوٚو شامِل کٔرِو</string>
+    <string name="common_action_delete">مِٹٲوِو</string>
+    <string name="common_action_done">گو</string>
+    <string name="common_action_export">برآمد</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">منسوٗخ گژھان…</string>
+    <string name="common_progress_cancel_title">وُنۍ رُکٲوُن؟</string>
+    <string name="common_progress_cancel_body">وُنیُک تام کورمُت کٲم یِیہِ ہٹاونہٕ۔</string>
+    <string name="common_progress_cancel_confirm">رُکٲوِو</string>
+    <string name="common_progress_cancel_keep">جٲری تھٲوِو</string>
+</resources>

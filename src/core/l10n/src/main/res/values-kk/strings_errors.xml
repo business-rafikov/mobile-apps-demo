@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Құрылғы жады толы. Орын босатып, қайталап көріңіз.</string>
+    <string name="errors_save_failed">Сақтау мүмкін болмады. Қайталап көріңіз.</string>
+    <string name="errors_settings_unreadable">Параметрлерді оқу мүмкін емес. Қайталап көріңіз.</string>
+    <string name="errors_settings_reset">Параметрлер бүлінген еді және бастапқы күйге қайтарылды. Оларды тексеріңіз.</string>
+</resources>

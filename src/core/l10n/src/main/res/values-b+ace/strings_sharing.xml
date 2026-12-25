@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">La\'én…</string>
+    <string name="sharing_target_save">Simpan bak peurangkat</string>
+    <string name="sharing_subject">%1$s – peuteubiet data, %2$s</string>
+    <string name="sharing_body">File nyang geupeusapat: %2$s, catatan: %1$d</string>
+    <string name="sharing_large_file">File nyoe rayek (%1$s). Le layanan email h\'an geuteurimong lampiran leubèh nibak 20 MB.</string>
+    <string name="sharing_app_missing">Aplikasi nyoe h\'an jeuet geupeuhah. Piléh nyang la\'én.</string>
+    <string name="sharing_file_expired">File ka hana lé. Peugöt lom.</string>
+    <string name="sharing_saved">File ka geusimpan</string>
+    <string name="sharing_save_failed">File h\'an jeuet geusimpan. Cuba lom.</string>
+    <string name="sharing_history_title">File nyang geuekspor dan geubagi</string>
+    <string name="sharing_history_empty">Goh lom na file</string>
+    <string name="sharing_history_note">Dafta nyoe hana peuleumah peue file ka trôk.</string>
+    <string name="sharing_history_other_app">Aplikasi la\'én</string>
+    <string name="sharing_history_encrypted">Teuenkripsi</string>
+</resources>

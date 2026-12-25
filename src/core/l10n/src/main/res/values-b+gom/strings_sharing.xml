@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ईमेल</string>
+    <string name="sharing_target_more">आनीक…</string>
+    <string name="sharing_target_save">डिवायसाचेर सांबाळ</string>
+    <string name="sharing_subject">%1$s – डेटा निर्यात, %2$s</string>
+    <string name="sharing_body">जोडिल्ली फायल: %2$s, नोंदी: %1$d</string>
+    <string name="sharing_large_file">ही फायल व्हड आसा (%1$s). जायत्यो ईमेल सेवा 20 MB परस व्हड जोडणी घेनात.</string>
+    <string name="sharing_app_missing">हें ॲप उगडूंक ना. दुसरें वेंचात.</string>
+    <string name="sharing_file_expired">फायल आतां मेळना. परत तयार करात.</string>
+    <string name="sharing_saved">फायल सांबाळ्ळी</string>
+    <string name="sharing_save_failed">फायल सांबाळूंक जावंक ना. परत यत्न करात.</string>
+    <string name="sharing_history_title">एक्सपोर्ट आनी शेअर फायली</string>
+    <string name="sharing_history_empty">अजून फायली नात</string>
+    <string name="sharing_history_note">फायल पावल्या काय ना तें ही वळेरी दाखयना.</string>
+    <string name="sharing_history_other_app">दुसरें ॲप</string>
+    <string name="sharing_history_encrypted">एन्क्रिप्टेड</string>
+</resources>

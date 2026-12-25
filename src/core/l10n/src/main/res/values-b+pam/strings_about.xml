@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">Ing QR Code metung yang rehistradung trademark ning DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Deng Termino ning Pamangamit</string>
+    <string name="about_legal_privacy">Patakaran king Privacy</string>
+    <string name="about_legal_addendum">Karagdagang termino</string>
+    <string name="about_title">Tungkul king app</string>
+    <string name="about_contacts">Reng kontak ning developer</string>
+    <string name="about_contacts_subject">Kutang tungkul king %1$s</string>
+    <string name="about_contacts_hint">Mipapadala la reng mensahi kapamilatan ning app a pilinan mu, at ing kayang privacy policy ing masusunud. E ka magpadala personal a data da reng aliwang tau.</string>
+    <string name="about_open_failed">Alang app a makabuklat kaniti.</string>
+    <string name="about_copy">Kopian</string>
+    <string name="about_version">Bersyun ning app</string>
+    <string name="about_copyright">© %1$s %2$s. Makareserba la reng eganaganang karapatan.</string>
+    <string name="about_licences">Reng lisensyang open-source</string>
+    <string name="about_diagnostics_send">Ipadala ing diagnostics</string>
+    <string name="about_diagnostics_clear">Buran ing diagnostics log</string>
+    <string name="about_diagnostics_preview">Iti mismu ing mipadala.</string>
+    <string name="about_diagnostics_empty">Alang laman ing log.</string>
+</resources>

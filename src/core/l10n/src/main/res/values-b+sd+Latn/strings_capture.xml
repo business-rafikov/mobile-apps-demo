@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR parhan</string>
+    <string name="capture_qr_tips_body">QR awhan ji photo maan hin i device te parhiyo windo aahe. Sutthe natije lai:\n• Rugo hik QR jo photo kadho. Jekadahin photo mein ketrai mukhtalif QR hujan, ta kobo na parhiyo windo.\n• Sajjo QR photo mein rakho, un ji chaudhari halke kinare samet.\n• Pakk karyo ta QR saaf, sutthi roshni mein, ghano nandho na ain saamhoon khaan kadhiyal huje.\n• Chamak, wuran ain mariyal satahan khaan bacho.\nKujh QR parhi natha saghjan: kharab ya ghana singariyal (wada logo, ghatt contrast), Micro QR ain mustatil QR jahra nandha qism, ketiran gandhiyal codon mein warhayal QR, ain barcode ja biya qism.</string>
+    <string name="capture_barcode_tips_title">Barcode parhan</string>
+    <string name="capture_barcode_tips_body">Barcode awhan ji photo maan hin i device te parhiyo windo aahe. Sutthe natije lai:\n• Rugo hik barcode jo photo kadho. Jekadahin photo mein ketrai mukhtalif barcode hujan, ta kobo na parhiyo windo.\n• Sajjo barcode photo mein rakho, binhi pasan ja halkan hisan samet.\n• Camera sidho ain etro wejho rakho jo likoon photo ji wikar jo ghano hiso bhari chhadin, ain pakk karyo ta uhe saaf hujan.\n• Chamak ain mariyal satahan khaan bacho.\nKujh barcode parhi natha saghjan: kharab, katiyal ya ghana nandha, hik biye mathan rakhiyal barcode, ain QR jahra 2D code.</string>
+    <string name="capture_action_save">Mehfooz karyo</string>
+    <string name="capture_saved">Record mehfooz thi wiyo</string>
+    <string name="capture_save_failed">Record mehfooz na thi sagiyo. Biyhar koshish karyo.</string>
+    <string name="capture_unsaved_title">Dakhil kayal maloomat hatayo?</string>
+    <string name="capture_unsaved_body">Hee record ajan mehfooz na thiyo aahe. Jekadahin hane bahar nikrinda ta awhan ji dakhil kayal maloomat wanjayi weendi.</string>
+    <string name="capture_unsaved_discard">Hatayo</string>
+    <string name="capture_unsaved_keep">Tarmeem jari rakho</string>
+    <string name="capture_draft_resume_text">Awhan wat %1$s jo hik ghair mehfooz record aahe.</string>
+    <string name="capture_draft_resume_changes_text">Awhan wat %1$s jyoon ghair mehfooz tabdeeliyoon aahin.</string>
+    <string name="capture_draft_resume">Jari rakho</string>
+    <string name="capture_draft_discard">Un khe hatayo</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%2$d maan %1$d photo</item>
+        <item quantity="other">%2$d maan %1$d photo</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Ghatt mein ghatt %d photo shamil karyo.</item>
+        <item quantity="other">Ghatt mein ghatt %d photo shamil karyo.</item>
+    </plurals>
+    <string name="capture_photo_take">Photo kadho</string>
+    <string name="capture_photo_choose">Photo chundyo</string>
+    <string name="capture_photo_description">Photo %1$d</string>
+    <string name="capture_attachment_earlier">Agg mein</string>
+    <string name="capture_attachment_later">Poi</string>
+    <string name="capture_attachment_remove">Hatayo</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%2$d maan %1$d audio clip</item>
+        <item quantity="other">%2$d maan %1$d audio clip</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Ghatt mein ghatt %d audio clip shamil karyo.</item>
+        <item quantity="other">Ghatt mein ghatt %d audio clip shamil karyo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Har clip wadh mein wadh %1$s</string>
+    <string name="capture_audio_clip">Clip %1$d, %2$s</string>
+    <string name="capture_audio_play">Halayo</string>
+    <string name="capture_audio_stop_playback">Rokyo</string>
+    <string name="capture_audio_record">Record karyo</string>
+    <string name="capture_audio_choose">Audio filoon chundyo</string>
+    <string name="capture_audio_recording">Record thi rahyo aahe %1$s</string>
+    <string name="capture_audio_stop_recording">Rokyo</string>
+    <string name="capture_media_processing">Process thi rahyo aahe…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">Audio clip record karan lai hin app khe microphone ji zaroorat aahe. Ahaa rugo tadahin record kandi aahe jadahin awhan clip record kanda aahyo, ain clip hin i device te rakhandi aahe.</string>
+    <string name="capture_microphone_continue">Jari rakho</string>
+    <string name="capture_microphone_off">Hin app lai microphone ji ijazat band aahe, tahin kari ahaa record nathi kare saghe. Awhan un khe app ji settings mein chalu kare sagho tha, ya un ji badran audio filoon shamil kare sagho tha.</string>
+    <string name="capture_microphone_settings">Settings kholyo</string>
+    <string name="capture_scan_take_picture">Photo kadho</string>
+    <string name="capture_scan_choose_picture">Photo chundyo</string>
+    <string name="capture_scan_not_found">Photo mein kobo code na milyo. Salahoon disso ain biyhar koshish karyo.</string>
+    <string name="capture_scan_several">Photo mein ketrai code aahin. Rugo hik code jo photo kadho.</string>
+    <string name="capture_scan_unreadable">Hee photo parhi nathi saghjey.</string>
+    <string name="capture_photo_limit">Record mein agg mein i wadh mein wadh photo aahin.</string>
+    <string name="capture_photo_unreadable">Hee photo istemal nathi thi saghe.</string>
+    <string name="capture_audio_limit">Record mein agg mein i wadh mein wadh audio clip aahin.</string>
+    <string name="capture_audio_too_long">Hee audio clip tamam dighi aahe.</string>
+    <string name="capture_audio_unreadable">Hee audio file istemal nathi thi saghe.</string>
+    <string name="capture_audio_recording_failed">Recording shuru na thi saghi. Biyhar koshish karyo.</string>
+    <string name="capture_audio_playback_failed">Hee audio clip halai nathi saghjey.</string>
+</resources>

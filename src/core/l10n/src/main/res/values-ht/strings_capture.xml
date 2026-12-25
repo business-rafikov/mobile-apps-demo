@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Li yon QR</string>
+    <string name="capture_qr_tips_body">Aparèy sa a li QR la nan foto ou. Pou pi bon rezilta:\n• Pran foto yon sèl QR. Si foto a gen plizyè QR diferan, li p ap li okenn.\n• Mete tout QR la nan foto a, ansanm ak bòdi klè ki antoure l.\n• Asire w QR la klè, byen eklere, pa twò piti, epi foto a pran devan l.\n• Evite refleksyon, pli ak sifas ki koube.\nGen QR ki pa ka li: sa ki domaje oswa ki twò dekore (gwo logo, kontras fèb), ti modèl tankou Micro QR ak QR rektangilè, QR ki separe an plizyè pati ki lye, ak lòt kalite kòd ba.</string>
+    <string name="capture_barcode_tips_title">Li yon kòd ba</string>
+    <string name="capture_barcode_tips_body">Aparèy sa a li kòd ba a nan foto ou. Pou pi bon rezilta:\n• Pran foto yon sèl kòd ba. Si foto a gen plizyè kòd ba diferan, li p ap li okenn.\n• Mete tout kòd ba a nan foto a, ansanm ak maj klè yo nan de bout yo.\n• Kenbe kamera a dwat epi pre ase pou ba yo pran pi fò lajè foto a, epi asire w yo klè.\n• Evite refleksyon ak sifas ki koube.\nGen kòd ba ki pa ka li: sa ki domaje, koupe oswa twò piti, kòd ba anpile, ak kòd 2D tankou QR.</string>
+    <string name="capture_action_save">Anrejistre</string>
+    <string name="capture_saved">Anrejistreman sove</string>
+    <string name="capture_save_failed">Nou pa t ka sove anrejistreman an. Eseye ankò.</string>
+    <string name="capture_unsaved_title">Abandone sa ou antre?</string>
+    <string name="capture_unsaved_body">Anrejistreman sa a poko sove. Si ou kite kounye a, sa ou te antre yo ap pèdi.</string>
+    <string name="capture_unsaved_discard">Abandone</string>
+    <string name="capture_unsaved_keep">Kontinye modifye</string>
+    <string name="capture_draft_resume_text">Ou gen yon anrejistreman ki pa sove depi %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Ou gen chanjman ki pa sove depi %1$s.</string>
+    <string name="capture_draft_resume">Kontinye</string>
+    <string name="capture_draft_discard">Efase l</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d sou %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Ajoute omwen %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Pran foto</string>
+    <string name="capture_photo_choose">Chwazi foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Pi bonè</string>
+    <string name="capture_attachment_later">Pi ta</string>
+    <string name="capture_attachment_remove">Retire</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d sou %2$d klip odyo</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Ajoute omwen %d klip odyo.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Jiska %1$s pou chak klip</string>
+    <string name="capture_audio_clip">Klip %1$d, %2$s</string>
+    <string name="capture_audio_play">Jwe</string>
+    <string name="capture_audio_stop_playback">Kanpe</string>
+    <string name="capture_audio_record">Anrejistre</string>
+    <string name="capture_audio_choose">Chwazi fichye odyo</string>
+    <string name="capture_audio_recording">Ap anrejistre %1$s</string>
+    <string name="capture_audio_stop_recording">Kanpe</string>
+    <string name="capture_media_processing">Ap trete…</string>
+    <string name="capture_microphone_title">Mikwofòn</string>
+    <string name="capture_microphone_explanation">Pou anrejistre klip odyo, aplikasyon sa a bezwen aksè nan mikwofòn nan. Li anrejistre sèlman lè w ap anrejistre yon klip, epi li kenbe klip yo sou aparèy sa a.</string>
+    <string name="capture_microphone_continue">Kontinye</string>
+    <string name="capture_microphone_off">Aksè nan mikwofòn fèmen pou aplikasyon sa a, kidonk li pa ka anrejistre. Ou ka louvri l nan paramèt aplikasyon an, oswa ajoute fichye odyo pito.</string>
+    <string name="capture_microphone_settings">Louvri paramèt</string>
+    <string name="capture_scan_take_picture">Pran foto</string>
+    <string name="capture_scan_choose_picture">Chwazi foto</string>
+    <string name="capture_scan_not_found">Pa gen okenn kòd nan foto a. Gade konsèy yo epi eseye ankò.</string>
+    <string name="capture_scan_several">Foto a gen plizyè kòd. Pran foto yon sèl kòd.</string>
+    <string name="capture_scan_unreadable">Nou pa ka li foto sa a.</string>
+    <string name="capture_photo_limit">Anrejistreman an deja gen kantite foto maksimòm.</string>
+    <string name="capture_photo_unreadable">Nou pa ka itilize foto sa a.</string>
+    <string name="capture_audio_limit">Anrejistreman an deja gen kantite klip odyo maksimòm.</string>
+    <string name="capture_audio_too_long">Klip odyo sa a twò long.</string>
+    <string name="capture_audio_unreadable">Nou pa ka itilize fichye odyo sa a.</string>
+    <string name="capture_audio_recording_failed">Anrejistreman an pa t ka kòmanse. Eseye ankò.</string>
+    <string name="capture_audio_playback_failed">Nou pa ka jwe klip odyo sa a.</string>
+</resources>

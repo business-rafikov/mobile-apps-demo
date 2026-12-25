@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR ማንበብ</string>
+    <string name="capture_qr_tips_body">QR ከፎቶዎ በዚህ መሣሪያ ላይ ይነበባል። ለተሻለ ውጤት፦\n• የአንድ QR ብቻ ፎቶ ያንሱ። ፎቶው የተለያዩ በርካታ QRዎችን ካሳየ አንዱም አይነበብም።\n• በዙሪያው ያለውን ፈዛዛ ጠርዝ ጨምሮ QRን በሙሉ በፎቶው ውስጥ ያድርጉ።\n• QR ግልጽ፣ በደንብ የበራ፣ በጣም ትንሽ ያልሆነ እና ከፊት የተነሳ መሆኑን ያረጋግጡ።\n• ነጸብራቅ፣ መታጠፍ እና የተጠማዘዙ ገጽታዎችን ያስወግዱ።\nአንዳንድ QRዎች ሊነበቡ አይችሉም፦ የተበላሹ ወይም በጣም ያጌጡ (ትልቅ አርማ፣ ዝቅተኛ ንፅፅር)፣ እንደ Micro QR እና አራት ማዕዘን QR ያሉ ትናንሽ ዓይነቶች፣ በበርካታ የተገናኙ ኮዶች የተከፋፈሉ QRዎች እና ሌሎች የባርኮድ ዓይነቶች።</string>
+    <string name="capture_barcode_tips_title">ባርኮድ ማንበብ</string>
+    <string name="capture_barcode_tips_body">ባርኮዱ ከፎቶዎ በዚህ መሣሪያ ላይ ይነበባል። ለተሻለ ውጤት፦\n• የአንድ ባርኮድ ብቻ ፎቶ ያንሱ። ፎቶው የተለያዩ በርካታ ባርኮዶችን ካሳየ አንዱም አይነበብም።\n• በሁለቱም ጫፎች ያሉትን ፈዛዛ ህዳጎች ጨምሮ ባርኮዱን በሙሉ በፎቶው ውስጥ ያድርጉ።\n• ካሜራውን ቀጥ አድርገው ይያዙ፣ መስመሮቹ የፎቶውን ስፋት በብዛት እንዲሞሉ በበቂ ሁኔታ ያቅርቡ፣ እና ግልጽ መሆናቸውን ያረጋግጡ።\n• ነጸብራቅ እና የተጠማዘዙ ገጽታዎችን ያስወግዱ።\nአንዳንድ ባርኮዶች ሊነበቡ አይችሉም፦ የተበላሹ፣ የተቆረጡ ወይም በጣም ትንሽ የሆኑ፣ የተደራረቡ ባርኮዶች እና እንደ QR ያሉ 2D ኮዶች።</string>
+    <string name="capture_action_save">አስቀምጥ</string>
+    <string name="capture_saved">መዝገቡ ተቀምጧል</string>
+    <string name="capture_save_failed">መዝገቡ ሊቀመጥ አልቻለም። እንደገና ይሞክሩ።</string>
+    <string name="capture_unsaved_title">ያስገቡትን ይጣሉ?</string>
+    <string name="capture_unsaved_body">ይህ መዝገብ ገና አልተቀመጠም። አሁን ከወጡ ያስገቡት ይጠፋል።</string>
+    <string name="capture_unsaved_discard">ጣል</string>
+    <string name="capture_unsaved_keep">ማስተካከል ቀጥል</string>
+    <string name="capture_draft_resume_text">ከ%1$s ጀምሮ ያልተቀመጠ መዝገብ አለዎት።</string>
+    <string name="capture_draft_resume_changes_text">ከ%1$s ጀምሮ ያልተቀመጡ ለውጦች አለዎት።</string>
+    <string name="capture_draft_resume">ቀጥል</string>
+    <string name="capture_draft_discard">ሰርዘው</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d ከ%2$d ፎቶ</item>
+        <item quantity="other">%1$d ከ%2$d ፎቶዎች</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">ቢያንስ %d ፎቶ ያክሉ።</item>
+        <item quantity="other">ቢያንስ %d ፎቶዎች ያክሉ።</item>
+    </plurals>
+    <string name="capture_photo_take">ፎቶ አንሳ</string>
+    <string name="capture_photo_choose">ፎቶዎችን ምረጥ</string>
+    <string name="capture_photo_description">ፎቶ %1$d</string>
+    <string name="capture_attachment_earlier">ወደ ፊት</string>
+    <string name="capture_attachment_later">ወደ ኋላ</string>
+    <string name="capture_attachment_remove">አስወግድ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d ከ%2$d የድምፅ ቅንጥብ</item>
+        <item quantity="other">%1$d ከ%2$d የድምፅ ቅንጥቦች</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">ቢያንስ %d የድምፅ ቅንጥብ ያክሉ።</item>
+        <item quantity="other">ቢያንስ %d የድምፅ ቅንጥቦች ያክሉ።</item>
+    </plurals>
+    <string name="capture_audio_max_duration">በአንድ ቅንጥብ እስከ %1$s</string>
+    <string name="capture_audio_clip">ቅንጥብ %1$d፣ %2$s</string>
+    <string name="capture_audio_play">አጫውት</string>
+    <string name="capture_audio_stop_playback">አቁም</string>
+    <string name="capture_audio_record">ቅዳ</string>
+    <string name="capture_audio_choose">የድምፅ ፋይሎችን ምረጥ</string>
+    <string name="capture_audio_recording">በመቅዳት ላይ %1$s</string>
+    <string name="capture_audio_stop_recording">አቁም</string>
+    <string name="capture_media_processing">በማስኬድ ላይ…</string>
+    <string name="capture_microphone_title">ማይክሮፎን</string>
+    <string name="capture_microphone_explanation">የድምፅ ቅንጥቦችን ለመቅዳት ይህ መተግበሪያ ማይክሮፎኑን መጠቀም ያስፈልገዋል። የሚቀዳው እርስዎ ቅንጥብ ሲቀዱ ብቻ ነው፣ ቅንጥቦቹንም በዚህ መሣሪያ ላይ ያስቀምጣል።</string>
+    <string name="capture_microphone_continue">ቀጥል</string>
+    <string name="capture_microphone_off">ለዚህ መተግበሪያ የማይክሮፎን ፈቃድ ጠፍቷል፣ ስለዚህ መቅዳት አይችልም። በመተግበሪያው ቅንብሮች ውስጥ ማብራት ወይም በምትኩ የድምፅ ፋይሎችን ማከል ይችላሉ።</string>
+    <string name="capture_microphone_settings">ቅንብሮችን ክፈት</string>
+    <string name="capture_scan_take_picture">ፎቶ አንሳ</string>
+    <string name="capture_scan_choose_picture">ፎቶ ምረጥ</string>
+    <string name="capture_scan_not_found">በፎቶው ውስጥ ምንም ኮድ አልተገኘም። ምክሮቹን ይመልከቱና እንደገና ይሞክሩ።</string>
+    <string name="capture_scan_several">ፎቶው በርካታ ኮዶችን ያሳያል። የአንድ ኮድ ብቻ ፎቶ ያንሱ።</string>
+    <string name="capture_scan_unreadable">ይህ ፎቶ ሊነበብ አይችልም።</string>
+    <string name="capture_photo_limit">መዝገቡ የሚፈቀደውን ከፍተኛ የፎቶ ብዛት አስቀድሞ ይዟል።</string>
+    <string name="capture_photo_unreadable">ይህን ፎቶ መጠቀም አይቻልም።</string>
+    <string name="capture_audio_limit">መዝገቡ የሚፈቀደውን ከፍተኛ የድምፅ ቅንጥብ ብዛት አስቀድሞ ይዟል።</string>
+    <string name="capture_audio_too_long">ይህ የድምፅ ቅንጥብ በጣም ረጅም ነው።</string>
+    <string name="capture_audio_unreadable">ይህን የድምፅ ፋይል መጠቀም አይቻልም።</string>
+    <string name="capture_audio_recording_failed">መቅዳት ሊጀምር አልቻለም። እንደገና ይሞክሩ።</string>
+    <string name="capture_audio_playback_failed">ይህን የድምፅ ቅንጥብ ማጫወት አይቻልም።</string>
+</resources>

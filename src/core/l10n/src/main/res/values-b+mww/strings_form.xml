@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Tsis yog tus lej xov tooj raug. Kho nws, lossis xaiv nws lub teb chaws thiab tshem cov lej ntxiv.</string>
+    <string name="form_phone_country_choose">Xaiv teb chaws</string>
+    <string name="form_phone_country_title">Lub teb chaws ntawm tus lej</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Nyuam qhuav siv</string>
+    <string name="form_phone_country_all">Txhua lub teb chaws thiab cheeb tsam</string>
+    <string name="form_error_required">Yuav tsum muaj</string>
+    <string name="form_error_not_a_number">Sau ib tus lej.</string>
+    <string name="form_error_ambiguous_number">Tus lej no tsis meej. Siv %1$s rau feem kaum thiab tsis txhob siv cov cim cais txhiab.</string>
+    <string name="form_error_format">Hom ntawv tsis raug.</string>
+    <string name="form_error_below_min">Yuav tsum tsawg kawg %1$s.</string>
+    <string name="form_error_above_max">Yuav tsum tsis pub tshaj %1$s.</string>
+    <string name="form_error_phone_characters">Siv tsuas yog lej, +, qhov chaw khoob, kab nruab nrab thiab cov kab ncig.</string>
+    <string name="form_error_email">Sau email zoo li name@example.com.</string>
+    <string name="form_error_no_currency">Tsis tau teeb nyiaj. Xaiv ib hom hauv Chaw teeb tsa.</string>
+    <string name="form_error_scan">Lub code no siv tsis tau. Nyeem dua.</string>
+    <string name="form_error_value">Tus nqi no siv tsis tau. Sau dua.</string>
+    <string name="form_error_messenger_no_phone">Qhov kev pab no tsis nrhiav neeg los ntawm tus lej xov tooj. Sau lub npe siv.</string>
+    <string name="form_error_messenger_username">Lub npe siv lossis ID no tsis raug rau qhov kev pab no.</string>
+    <string name="form_error_messenger_link">Qhov txuas no tsis yog qhov txuas profile ntawm qhov kev pab no.</string>
+    <string name="form_error_messenger_workspace">Sau lub npe workspace ntawm nws qhov chaw nyob (name.slack.com).</string>
+    <string name="form_error_messenger_name">Sau lub npe messenger (txog 50 tus ntawv).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">Sau tsawg kawg %d tus ntawv.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">Siv tsis pub tshaj %d tus ntawv.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">Siv tsis pub tshaj %d tus lej tom qab cim.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">Xaiv tsawg kawg %d yam.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">Xaiv tsis pub tshaj %d yam.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Tsis tau teeb</string>
+    <string name="form_boolean_yes">Yog</string>
+    <string name="form_boolean_no">Tsis yog</string>
+    <string name="form_action_clear">Tshem</string>
+    <string name="form_time_title">Xaiv lub sij hawm</string>
+    <string name="form_currency_title">Nyiaj</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Tus lej xov tooj</string>
+    <string name="form_messenger_kind_username">Lub npe siv</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">Member ID</string>
+    <string name="form_scan_none">Tseem tsis tau nyeem dab tsi</string>
+    <string name="form_scan_read">Nyeem ntawm daim duab</string>
+    <string name="form_scan_read_again">Nyeem dua</string>
+    <string name="form_scan_format">Hom: %1$s</string>
+    <string name="form_photos_label">Duab</string>
+    <string name="form_clips_label">Suab</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Sifras seet taqseem</string>
+    <string name="calculation_error_overflow">Adad chhu wariyah bod</string>
+    <string name="calculation_error_invalid_input">Galat maloomaat</string>
+    <string name="calculation_verify_results">Sarkari istimaal bronth kariv nateeja jaanch.</string>
+</resources>

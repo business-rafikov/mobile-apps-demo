@@ -1,0 +1,29 @@
+# Build output & caches
+build/
+.gradle/
+.kotlin/
+.externalNativeBuild
+.cxx
+/captures
+
+# Machine-specific
+local.properties
+*.iml
+.DS_Store
+
+# Android Studio: ignore everything except shared settings
+/.idea/*
+!/.idea/codeStyles/
+!/.idea/runConfigurations/
+
+# Signing secrets: never commit
+keystore.properties
+*.jks
+*.keystore
+
+# Personal Claude Code settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Local domain defaults with the publisher's real details: never commit (claude/dev/local-environment.md)
+/domain.defaults.properties

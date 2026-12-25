@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">இன்னும் வகைகள் இல்லை</string>
+    <string name="categories_empty_body">நீங்கள் சேர்க்கும் வகைகள் இங்கே தோன்றும். ஒவ்வொரு வகைக்கும் துணை வகைகள் இருக்கலாம்.</string>
+    <string name="categories_no_match">உங்கள் தேடலுக்குப் பொருந்தும் வகை எதுவும் இல்லை.</string>
+    <string name="categories_new_title">புதிய வகை</string>
+    <string name="categories_name_label">பெயர்</string>
+    <string name="categories_parent_label">தாய் வகை</string>
+    <string name="categories_parent_none">எதுவும் இல்லை (மேல் நிலை)</string>
+    <string name="categories_parent_locked">இந்த வகைக்குத் துணை வகைகள் உள்ளதால், இது மேல் நிலையிலேயே இருக்கும்.</string>
+    <string name="categories_unsaved_body">இந்த வகையில் உங்கள் மாற்றங்கள் இன்னும் சேமிக்கப்படவில்லை. இப்போது வெளியேறினால் அவை இழக்கப்படும்.</string>
+    <string name="categories_save_failed">வகையைச் சேமிக்க முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="categories_missing">இந்த வகை இனி இல்லை.</string>
+    <string name="categories_delete_title">இந்த வகையை நீக்கவா?</string>
+    <string name="categories_delete_body">இதன் துணை வகைகளும் நீக்கப்படும். பதிவுகள் இருக்கும்; அவை இந்த வகைகளை மட்டும் இழக்கும். இதைச் செயல்தவிர்க்க முடியாது.</string>
+    <string name="categories_delete_subcategories">துணை வகைகள்: %1$d</string>
+    <string name="categories_delete_items">இணைக்கப்பட்ட பதிவுகள்: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">வகைகள் இல்லை</string>
+    <string name="categories_item_choose">வகைகளைத் தேர்வுசெய்</string>
+</resources>

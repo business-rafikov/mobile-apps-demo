@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code mallattoo daldalaa galmaa\'e kan DENSO WAVE INCORPORATED ti.</string>
+    <string name="about_legal_terms">Haala Itti Fayyadamaa</string>
+    <string name="about_legal_privacy">Imaammata Dhuunfaa</string>
+    <string name="about_legal_addendum">Haalota dabalataa</string>
+    <string name="about_title">Waa\'ee appii</string>
+    <string name="about_contacts">Quunnamtii misoomsaa</string>
+    <string name="about_contacts_subject">Gaaffii waa\'ee %1$s</string>
+    <string name="about_contacts_hint">Ergaawwan appii isin filattaniin ergamu, imaammanni dhuunfaa isaas ni hojjeta. Daataa dhuunfaa namoota biroo hin erginaa.</string>
+    <string name="about_open_failed">Appiin kana banuu danda\'u hin jiru.</string>
+    <string name="about_copy">Garagalchi</string>
+    <string name="about_version">Fooyya\'ii appii</string>
+    <string name="about_copyright">© %1$s %2$s. Mirgi hundi eegamaa dha.</string>
+    <string name="about_licences">Hayyamoota madda banaa</string>
+    <string name="about_diagnostics_send">Qorannoo ergi</string>
+    <string name="about_diagnostics_clear">Galmee qorannoo haqi</string>
+    <string name="about_diagnostics_preview">Kan ergamu kanuma.</string>
+    <string name="about_diagnostics_empty">Galmeen duwwaa dha.</string>
+</resources>

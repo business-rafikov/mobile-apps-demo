@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">چیز</string>
+    <string name="home_section_tasks">کٲم</string>
+    <string name="home_section_contacts">رابطہٕ</string>
+    <string name="home_section_groups">گروپ</string>
+    <string name="home_section_categories">زمرہٕ</string>
+    <string name="home_section_locations">جاے</string>
+    <string name="home_section_settings">سیٹِنگ</string>
+    <string name="home_action_new_item">نوٚو چیز</string>
+</resources>

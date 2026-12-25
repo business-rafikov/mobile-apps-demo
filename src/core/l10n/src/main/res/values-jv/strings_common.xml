@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Bali</string>
+    <string name="common_busy">Lagi digarap…</string>
+    <string name="common_busy_still_working">Isih digarap. Iki bisa mbutuhake wektu sedhela.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Batal</string>
+    <string name="common_search_label">Golek</string>
+    <string name="common_search_nothing_found">Ora ana sing ketemu</string>
+    <string name="common_action_retry">Jajal maneh</string>
+    <string name="common_action_home">Omah</string>
+    <string name="common_action_filter">Saring</string>
+    <string name="common_action_add_new">Tambah anyar</string>
+    <string name="common_action_delete">Busak</string>
+    <string name="common_action_done">Rampung</string>
+    <string name="common_action_export">Ekspor</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Lagi mbatalake…</string>
+    <string name="common_progress_cancel_title">Mandhegake saiki?</string>
+    <string name="common_progress_cancel_body">Sing wis digarap bakal dibuwang.</string>
+    <string name="common_progress_cancel_confirm">Mandheg</string>
+    <string name="common_progress_cancel_keep">Terusna</string>
+</resources>

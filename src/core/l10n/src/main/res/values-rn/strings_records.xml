@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Nta nyandiko irabikwa</string>
+    <string name="records_empty_body_add">Inyandiko wongeyemwo ziboneka ngaha.</string>
+    <string name="records_load_failed">Inyandiko ntizashoboye kwugururwa.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Gutondeka: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Vyose</string>
+    <string name="records_no_match">Nta nyandiko ihuye n\'ivyo warondeye canke n\'iyungurura.</string>
+    <string name="records_clear_search_and_filters">Futa irondera n\'iyungurura</string>
+    <string name="records_delete_title">Gufuta iyi nyandiko?</string>
+    <string name="records_delete_body">Amafoto yayo, amajwi, amahuza n\'amahinduka ataribikwa na yo azofutwa. Ivyo ntibishobora gusubizwa inyuma.</string>
+    <string name="records_delete_photos">Amafoto: %1$d</string>
+    <string name="records_delete_clips">Amajwi: %1$d</string>
+    <string name="records_delete_many_title">Gufuta inyandiko zatowe?</string>
+    <string name="records_delete_many_body">Amafoto yazo, amajwi, amahuza n\'amahinduka ataribikwa na yo azofutwa. Ivyo ntibishobora gusubizwa inyuma.</string>
+    <string name="records_selected_count">Zatowe: %1$d</string>
+    <string name="records_select_all">Hitamwo zose</string>
+    <string name="records_delete_failed">Gufuta ntivyashobotse. Subira ugerageze.</string>
+    <string name="records_missing">Iyi nyandiko ntikiriho.</string>
+    <string name="records_item_none">Nta nyandiko</string>
+    <string name="records_item_choose">Hitamwo inyandiko</string>
+    <string name="records_filter_more">Utundi tuyunguruzo</string>
+    <string name="records_filter_form_body">Yerekana inyandiko zihuye n\'ihitamwo rimwe canke arenga mu mugwi wose ukoresha. Umurwi ugizwe kandi n\'udusigwa twawo.</string>
+    <string name="records_filter_task_types">Ubwoko bw\'ibikorwa</string>
+    <string name="records_filter_apply">Erekana inyandiko</string>
+</resources>

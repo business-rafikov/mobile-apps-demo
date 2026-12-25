@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Opavavégua</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">App ñe\'ẽ</string>
+    <string name="settings_system_default">Sistema rembiporu</string>
+    <string name="settings_region">Tenda reko</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Hesakã</string>
+    <string name="settings_theme_dark">Iñypytũ</string>
+    <string name="settings_currency_change">Umi viru oñemoĩva\'ekue opyta peteĩcha ipapapy, ojehechauka añoite viru pyahúpe.</string>
+    <string name="settings_icon_style">Icono reko</string>
+    <string name="settings_icon_multicolored">Heta sa\'y</string>
+    <string name="settings_icon_black_white">Hũ ha morotĩ</string>
+    <string name="settings_export_format">Formato ijypykue</string>
+    <string name="settings_export_delimiter">CSV mboja\'oha</string>
+    <string name="settings_delimiter_region">Tenda rupive</string>
+    <string name="settings_delimiter_comma">Coma (,)</string>
+    <string name="settings_delimiter_semicolon">Punto y coma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Ñe\'ẽ oñeguenohẽ hag̃ua</string>
+    <string name="settings_same_as_app">App-icha</string>
+    <string name="settings_export_region">Tenda reko oñeguenohẽ hag̃ua</string>
+    <string name="settings_export_machine">Computadora-pe g̃uarã (ISO)</string>
+    <string name="settings_export_value_keys">Emoinge mba\'e repy código</string>
+    <string name="settings_export_recipient">Email ohupytýva ijypykue</string>
+    <string name="settings_export_subject">Email rehegua</string>
+    <string name="settings_export_notice">Ehechauka marandu ñemigua eguenohẽ mboyve</string>
+    <string name="settings_search_accents">Jeheka ndohechái muanduhe</string>
+</resources>

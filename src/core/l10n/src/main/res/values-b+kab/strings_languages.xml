@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Taqbaylit</string>
+    <string name="languages_group_africa_european">Tafriqt – tutlayin n Urupa</string>
+    <string name="languages_group_europe">Urupa</string>
+    <string name="languages_group_africa_indigenous">Tafriqt – tutlayin tiẓuranin</string>
+    <string name="languages_group_central_asia">Asya talemmast</string>
+    <string name="languages_group_east_asia">Asya n usammar</string>
+    <string name="languages_group_south_asia">India, Pakistan d timura i tent-id-yezzin</string>
+    <string name="languages_group_latin_america">Temrikt tamaṭinit</string>
+    <string name="languages_group_middle_east">Asammar alemmas</string>
+    <string name="languages_group_southeast_asia">Asya n unẓul-asammar</string>
+    <string name="languages_country_section">Tutlayin n %1$s</string>
+    <string name="languages_country_section_unknown">Tutlayin yettwasumren</string>
+</resources>

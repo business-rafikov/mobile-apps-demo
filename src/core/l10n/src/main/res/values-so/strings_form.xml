@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">Lambar taleefan oo sax ah maaha. Sax, ama dooro waddankiisa oo ka saar lambarrada dheeraadka ah.</string>
+    <string name="form_phone_country_choose">Dooro waddan</string>
+    <string name="form_phone_country_title">Waddanka lambarka</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Dhawaan la isticmaalay</string>
+    <string name="form_phone_country_all">Dhammaan waddamada iyo gobollada</string>
+    <string name="form_error_required">Waa loo baahan yahay</string>
+    <string name="form_error_not_a_number">Geli lambar.</string>
+    <string name="form_error_ambiguous_number">Lambarkani ma cadda. U isticmaal %1$s jajabka, hana isticmaalin kala-saarayaasha kumanaanka.</string>
+    <string name="form_error_format">Qaabku sax maaha.</string>
+    <string name="form_error_below_min">Waa inuu ahaadaa ugu yaraan %1$s.</string>
+    <string name="form_error_above_max">Waa inuu ahaadaa ugu badnaan %1$s.</string>
+    <string name="form_error_phone_characters">Isticmaal oo keliya lambarro, +, meelo bannaan, xariijimo iyo qaansooyin.</string>
+    <string name="form_error_email">Geli ciwaan iimayl sida magac@tusaale.com.</string>
+    <string name="form_error_no_currency">Lacag lama dejin. Mid ka dooro Dejinta.</string>
+    <string name="form_error_scan">Koodhkan lama isticmaali karo. Mar kale akhri.</string>
+    <string name="form_error_value">Qiimahan lama isticmaali karo. Mar kale geli.</string>
+    <string name="form_error_messenger_no_phone">Adeeggani dadka kuma raadiyo lambarka taleefanka. Geli magaca isticmaalaha.</string>
+    <string name="form_error_messenger_username">Magacan isticmaalaha ama aqoonsigan sax uma aha adeeggan.</string>
+    <string name="form_error_messenger_link">Xiriirkani maaha xiriirka astaanta adeeggan.</string>
+    <string name="form_error_messenger_workspace">Geli magaca goobta shaqada oo ka soo qaad ciwaankeeda (magac.slack.com).</string>
+    <string name="form_error_messenger_name">Geli magaca adeegga fariimaha (ilaa 50 xaraf).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Geli ugu yaraan %d xaraf.</item>
+        <item quantity="other">Geli ugu yaraan %d xaraf.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Isticmaal ugu badnaan %d xaraf.</item>
+        <item quantity="other">Isticmaal ugu badnaan %d xaraf.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Isticmaal ugu badnaan %d meel jajab.</item>
+        <item quantity="other">Isticmaal ugu badnaan %d meelood jajab.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Dooro ugu yaraan %d doorasho.</item>
+        <item quantity="other">Dooro ugu yaraan %d doorasho.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Dooro ugu badnaan %d doorasho.</item>
+        <item quantity="other">Dooro ugu badnaan %d doorasho.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">Lama dejin</string>
+    <string name="form_boolean_yes">Haa</string>
+    <string name="form_boolean_no">Maya</string>
+    <string name="form_action_clear">Nadiifi</string>
+    <string name="form_time_title">Dooro wakhtiga</string>
+    <string name="form_currency_title">Lacagta</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Lambarka taleefanka</string>
+    <string name="form_messenger_kind_username">Magaca isticmaalaha</string>
+    <string name="form_messenger_kind_id">Aqoonsi</string>
+    <string name="form_messenger_name_label">Adeegga fariimaha</string>
+    <string name="form_messenger_workspace_label">Goobta shaqada</string>
+    <string name="form_messenger_member_id_label">Aqoonsiga xubinta</string>
+    <string name="form_scan_none">Weli waxba lama akhrin</string>
+    <string name="form_scan_read">Ka akhri sawir</string>
+    <string name="form_scan_read_again">Mar kale akhri</string>
+    <string name="form_scan_format">Qaabka: %1$s</string>
+    <string name="form_photos_label">Sawirro</string>
+    <string name="form_clips_label">Codad duuban</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">A vaia hman</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App tawng</string>
+    <string name="settings_system_default">System duhthlan</string>
+    <string name="settings_region">Bial format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Eng</string>
+    <string name="settings_theme_dark">Thim</string>
+    <string name="settings_currency_change">Pawisa ziah lut tawh te chu number ngai a ni reng a, pawisa tharin a lang chauh ang.</string>
+    <string name="settings_icon_style">Icon hmel</string>
+    <string name="settings_icon_multicolored">Rawng tam</string>
+    <string name="settings_icon_black_white">A dum leh a var</string>
+    <string name="settings_export_format">Format duhthlan</string>
+    <string name="settings_export_delimiter">CSV thliarna</string>
+    <string name="settings_delimiter_region">Bial a zirin</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Export tawng</string>
+    <string name="settings_same_as_app">App ang bawk</string>
+    <string name="settings_export_region">Export bial format</string>
+    <string name="settings_export_machine">Computer tan (ISO)</string>
+    <string name="settings_export_value_keys">Value code te telh rawh</string>
+    <string name="settings_export_recipient">Email dawngtu duhthlan</string>
+    <string name="settings_export_subject">Email thupui</string>
+    <string name="settings_export_notice">Export hmain privacy hriattirna lantir rawh</string>
+    <string name="settings_search_accents">Zawnna in accent a ngaihsak lo</string>
+</resources>

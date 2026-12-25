@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Vadhu…</string>
+    <string name="sharing_target_save">Device par save karo</string>
+    <string name="sharing_subject">%1$s – data nikaas, %2$s</string>
+    <string name="sharing_body">Jodelee file: %2$s, record: %1$d</string>
+    <string name="sharing_large_file">Aa file motee chhe (%1$s). Ghanee email sevaao 20 MB thee motaa attachment sveekaaratee nathee.</string>
+    <string name="sharing_app_missing">Aa app khoolee shakee naheen. Beejee pasand karo.</string>
+    <string name="sharing_file_expired">File have upalabdh nathee. Pharee banaavo.</string>
+    <string name="sharing_saved">File save thaee</string>
+    <string name="sharing_save_failed">File save thaee shakee naheen. Pharee prayaas karo.</string>
+    <string name="sharing_history_title">Export ane share karelee filo</string>
+    <string name="sharing_history_empty">Hajee koee file nathee</string>
+    <string name="sharing_history_note">File pahonchee ke nahee te aa yaadee batavatee nathee.</string>
+    <string name="sharing_history_other_app">Beejee app</string>
+    <string name="sharing_history_encrypted">Encrypt karelee</string>
+</resources>

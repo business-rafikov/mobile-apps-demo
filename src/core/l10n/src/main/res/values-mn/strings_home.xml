@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Зүйлс</string>
+    <string name="home_section_tasks">Даалгаврууд</string>
+    <string name="home_section_contacts">Харилцагчид</string>
+    <string name="home_section_groups">Бүлгүүд</string>
+    <string name="home_section_categories">Ангиллууд</string>
+    <string name="home_section_locations">Байршлууд</string>
+    <string name="home_section_settings">Тохиргоо</string>
+    <string name="home_action_new_item">Шинэ зүйл</string>
+</resources>

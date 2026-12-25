@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Yëf yi</string>
+    <string name="home_section_tasks">Liggéey yi</string>
+    <string name="home_section_contacts">Ñi ngay jokkoo</string>
+    <string name="home_section_groups">Mbooloo yi</string>
+    <string name="home_section_categories">Xeet yi</string>
+    <string name="home_section_locations">Bérab yi</string>
+    <string name="home_section_settings">Tànneef yi</string>
+    <string name="home_action_new_item">Yëf bu bees</string>
+</resources>

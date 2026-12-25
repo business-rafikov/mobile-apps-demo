@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Fee backup</string>
+    <string name="data_backup_content">O saji, mfonirii kɛ gbee lɛ fɛɛ yɛ backup lɛ mli, shi settings lɛ bɛ mli.</string>
+    <string name="data_operation_running">Nitsumɔ kroko miiya nɔ lolo. Mɛ kɛyashi eeegbe naa.</string>
+    <string name="data_restore">Kɛjɛ backup mli aba</string>
+    <string name="data_restore_choose">Hala backup failo lɛ</string>
+    <string name="data_restore_wrong_password">Password lɛ ejaaa</string>
+    <string name="data_restore_not_backup">Failo nɛɛ efite loo jeee app nɛɛ backup ni.</string>
+    <string name="data_restore_newer">Akɛ app lɛ version hee fee backup nɛɛ. Tsɔɔ hiɛ okɛ app lɛ afee hee.</string>
+    <string name="data_restore_merge">Kɛfata saji ni yɔɔ lɛ he</string>
+    <string name="data_restore_merge_text">Kɛ saji ko yɛ enyɔ lɛ fɛɛ mli lɛ, atoɔ nɔ ni atsake naagbee lɛ.</string>
+    <string name="data_restore_replace">Kɛye saji ni yɔɔ lɛ najiaŋ</string>
+    <string name="data_restore_replace_text">Atsɔɔ hiɛ ajieɔ saji ni yɔɔ app lɛ mli amrɔ nɛɛ fɛɛ.</string>
+    <string name="data_restore_done">Akɛ backup lɛ eba ekoŋŋ.</string>
+    <string name="data_restore_links">Mɛi ni bɛ tsakpaa kɛ fon nɔ mɔ dɔŋŋ: %1$d</string>
+    <string name="data_retention_keep">Kɛ saji ato aashi</string>
+    <string name="data_retention_forever">Daa</string>
+    <string name="data_retention_custom">Gbii abɔ ni otaoɔ</string>
+    <string name="data_retention_interval">Jie saji ni amɛbe eho lɛ</string>
+    <string name="data_interval_daily">Daa gbi</string>
+    <string name="data_interval_weekly">Daa otsi</string>
+    <string name="data_interval_biweekly">Otsii 2 fɛɛ 2</string>
+    <string name="data_interval_monthly">Daa nyɔɔŋ (gbii 30)</string>
+    <string name="data_retention_tasks">Jie nitsumɔi ni amɛbe eho lɛ</string>
+    <string name="data_retention_count">Saji ni aaajie amrɔ: %1$s</string>
+    <string name="data_retention_count_tasks">Nitsumɔi ni aaajie amrɔ: %1$s</string>
+    <string name="data_retention_notice">Yɛ maji pii amli lɛ, too kɛ akɔntaabuu mlai biɔ ni akɛ nitsumɔ saji ato afii babaoo. Bo ji mɔ ni sa akɛ okɛ amɛ atsu nii.</string>
+    <string name="data_reminder">Backup kaimɔ</string>
+    <string name="data_reminder_off">Egbo</string>
+    <string name="data_reminder_text">Etsɛ ni afeko backup. Kɛji tsɔne nɛɛ laaje aloo efite lɛ, osaji lɛ hu baalaaje.</string>
+    <string name="data_delete_all">Jie saji fɛɛ</string>
+    <string name="data_delete_all_text">Aaajie app nɛɛ saji fɛɛ kɛ settings lɛ kɛje tsɔne nɛɛ nɔ. Faili ni oto aloo omaje lɛ baahi shi.</string>
+    <string name="data_storage_alert">Nitoohe lɛ miiyi obɔ: %1$s pɛ eshwɛ. Kɛ ehi nɛkɛ lɛ, ebaagbe naa etsɛŋ. Jie gbɛhe, loo fee backup ni ojie saji momoi loo ofo “%2$s” shi.</string>
+    <string name="data_storage_settings">Nitoohe settings</string>
+    <string name="data_settings_open">Saji settings</string>
+    <string name="data_storage_close">Ŋa naa</string>
+    <string name="data_damaged">App nɛɛ saji lɛ efite. Ajieko nɔ ko.</string>
+</resources>

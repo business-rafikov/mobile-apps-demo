@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code ke leswao la kgwebo le le ngwadišitšwego la DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Melawana ya Tšhomišo</string>
+    <string name="about_legal_privacy">Pholisi ya Sephiri</string>
+    <string name="about_legal_addendum">Melawana ya tlaleletšo</string>
+    <string name="about_title">Ka ga app</string>
+    <string name="about_contacts">Dikgokagano tša moakaofi</string>
+    <string name="about_contacts_subject">Potšišo ka ga %1$s</string>
+    <string name="about_contacts_hint">Melaetša e romelwa ka app yeo o e kgethago, gomme pholisi ya sephiri ya yona e a šoma. O se romele datha ya batho ba bangwe.</string>
+    <string name="about_open_failed">Ga go na app yeo e ka bulago se.</string>
+    <string name="about_copy">Kopiša</string>
+    <string name="about_version">Bešene ya app</string>
+    <string name="about_copyright">© %1$s %2$s. Ditokelo ka moka di sireleditšwe.</string>
+    <string name="about_licences">Dilaesense tša open-source</string>
+    <string name="about_diagnostics_send">Romela diagnostics</string>
+    <string name="about_diagnostics_clear">Phumola log ya diagnostics</string>
+    <string name="about_diagnostics_preview">Se ke sona se tlago romelwa.</string>
+    <string name="about_diagnostics_empty">Log ga e na selo.</string>
+</resources>

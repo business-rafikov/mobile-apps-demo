@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Түзмөктүн эс тутуму толуп калды. Орун бошотуп, кайра аракет кылыңыз.</string>
+    <string name="errors_save_failed">Сактоо мүмкүн болгон жок. Кайра аракет кылыңыз.</string>
+    <string name="errors_settings_unreadable">Жөндөөлөрдү окуу мүмкүн эмес. Кайра аракет кылыңыз.</string>
+    <string name="errors_settings_reset">Жөндөөлөр бузулган экен жана баштапкы абалга келтирилди. Аларды текшериңиз.</string>
+</resources>

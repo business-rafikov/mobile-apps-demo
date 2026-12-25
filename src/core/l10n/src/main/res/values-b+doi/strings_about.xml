@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code DENSO WAVE INCORPORATED दा रजिस्टर्ड ट्रेडमार्क ऐ।</string>
+    <string name="about_legal_terms">बरतने दियां शर्तां</string>
+    <string name="about_legal_privacy">गोपनीयता नीति</string>
+    <string name="about_legal_addendum">होर शर्तां</string>
+    <string name="about_title">ऐप दे बारे च</string>
+    <string name="about_contacts">डिवेलपर कन्ने संपर्क</string>
+    <string name="about_contacts_subject">%1$s दे बारे च सुआल</string>
+    <string name="about_contacts_hint">सनेहे तुंदे चुने दे ऐप राहें भेजे जंदे न ते उस्सै ऐप दी निजता नीति लागू होंदी ऐ। दुए लोकें दा निजी डेटा नेईं भेजो।</string>
+    <string name="about_open_failed">कोई ऐप इसगी नेईं खोह्‌ल्ली सकदा।</string>
+    <string name="about_copy">कॉपी करो</string>
+    <string name="about_version">ऐप दा संस्करण</string>
+    <string name="about_copyright">© %1$s %2$s. सारे हक्क सुरक्षत।</string>
+    <string name="about_licences">ओपन-सोर्स लाइसेंस</string>
+    <string name="about_diagnostics_send">डायग्नोस्टिक भेजो</string>
+    <string name="about_diagnostics_clear">डायग्नोस्टिक लॉग मटाओ</string>
+    <string name="about_diagnostics_preview">ठीक इय्यै भेजेआ जाह्‌ग।</string>
+    <string name="about_diagnostics_empty">लॉग खाल्ली ऐ।</string>
+</resources>

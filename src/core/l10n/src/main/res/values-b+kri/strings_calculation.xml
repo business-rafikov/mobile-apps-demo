@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Sheb bay ziro</string>
+    <string name="calculation_error_overflow">Di nɔmba tu big</string>
+    <string name="calculation_error_invalid_input">Wetin yu put nɔ rayt</string>
+    <string name="calculation_verify_results">Chɛk di rizɔlt dɛn bifo yu yuz am fɔ ɔfishal tin.</string>
+</resources>

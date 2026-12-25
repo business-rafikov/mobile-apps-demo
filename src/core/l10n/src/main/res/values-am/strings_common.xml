@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">ተመለስ</string>
+    <string name="common_busy">በመሥራት ላይ…</string>
+    <string name="common_busy_still_working">አሁንም በመሥራት ላይ። ትንሽ ጊዜ ሊወስድ ይችላል።</string>
+    <string name="common_action_ok">እሺ</string>
+    <string name="common_action_cancel">ይቅር</string>
+    <string name="common_search_label">ፈልግ</string>
+    <string name="common_search_nothing_found">ምንም አልተገኘም</string>
+    <string name="common_action_retry">እንደገና ሞክር</string>
+    <string name="common_action_home">መነሻ</string>
+    <string name="common_action_filter">አጣራ</string>
+    <string name="common_action_add_new">አዲስ ጨምር</string>
+    <string name="common_action_delete">ሰርዝ</string>
+    <string name="common_action_done">ተከናውኗል</string>
+    <string name="common_action_export">ወደ ውጭ ላክ</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">በመሰረዝ ላይ…</string>
+    <string name="common_progress_cancel_title">አሁን ይቁም?</string>
+    <string name="common_progress_cancel_body">እስካሁን የተሠራው ይጣላል።</string>
+    <string name="common_progress_cancel_confirm">አቁም</string>
+    <string name="common_progress_cancel_keep">ቀጥል</string>
+</resources>

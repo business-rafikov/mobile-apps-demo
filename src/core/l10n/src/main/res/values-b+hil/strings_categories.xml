@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Wala pa sang kategorya</string>
+    <string name="categories_empty_body">Diri makita ang mga kategorya nga imo ginadugang. Ang kada kategorya mahimo may mga subkategorya.</string>
+    <string name="categories_no_match">Wala sang kategorya nga nagakaangay sa imo ginapangita.</string>
+    <string name="categories_new_title">Bag-o nga kategorya</string>
+    <string name="categories_name_label">Ngalan</string>
+    <string name="categories_parent_label">Ginikanan nga kategorya</string>
+    <string name="categories_parent_none">Wala (pinakaibabaw nga lebel)</string>
+    <string name="categories_parent_locked">May mga subkategorya ini nga kategorya, gani nagapabilin ini sa pinakaibabaw nga lebel.</string>
+    <string name="categories_unsaved_body">Wala pa na-save ang imo mga pagbag-o sa sini nga kategorya. Kon maghalin ka subong, madula ini.</string>
+    <string name="categories_save_failed">Indi ma-save ang kategorya. Tilawi liwat.</string>
+    <string name="categories_missing">Wala na ini nga kategorya.</string>
+    <string name="categories_delete_title">Panasan ini nga kategorya?</string>
+    <string name="categories_delete_body">Mapanas man ang iya mga subkategorya. Magapabilin ang mga rekord; madula lang sa ila ini nga mga kategorya. Indi na ini mabawi.</string>
+    <string name="categories_delete_subcategories">Mga subkategorya: %1$d</string>
+    <string name="categories_delete_items">Mga nakonektar nga rekord: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Wala sang kategorya</string>
+    <string name="categories_item_choose">Magpili sang mga kategorya</string>
+</resources>

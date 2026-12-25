@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">ቅኑዕ ቁጽሪ ተሌፎን ኣይኮነን። ኣዕሪኻዮ፡ ወይ ሃገሩ ምረጽ፡ ተወሰኽቲ ኣሃዛት ድማ ኣልግስ።</string>
+    <string name="form_phone_country_choose">ሃገር ምረጽ</string>
+    <string name="form_phone_country_title">ሃገር ናይቲ ቁጽሪ</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ቀረባ እዋን ዝተጠቐምካሎም</string>
+    <string name="form_phone_country_all">ኩሎም ሃገራትን ዞባታትን</string>
+    <string name="form_error_required">ኣድላዪ</string>
+    <string name="form_error_not_a_number">ቁጽሪ ኣእቱ።</string>
+    <string name="form_error_ambiguous_number">እዚ ቁጽሪ ንጹር ኣይኮነን። ንዓሰርተኛታት %1$s ተጠቐም፡ መፍለዪ ኣሽሓት ድማ ኣይተእቱ።</string>
+    <string name="form_error_format">እቲ ቅርጺ ቅኑዕ ኣይኮነን።</string>
+    <string name="form_error_below_min">እንተወሓደ %1$s ክኸውን ኣለዎ።</string>
+    <string name="form_error_above_max">ካብ %1$s ክበዝሕ የብሉን።</string>
+    <string name="form_error_phone_characters">ኣሃዛት፡ +፡ ባዶ ቦታ፡ ሰረዝን ቅንፍታትን ጥራይ ተጠቐም።</string>
+    <string name="form_error_email">ከም name@example.com ዝበለ ኢመይል ኣድራሻ ኣእቱ።</string>
+    <string name="form_error_no_currency">ዝተመርጸ ገንዘብ የለን። ኣብ ምድላዋት ሓደ ምረጽ።</string>
+    <string name="form_error_scan">እዚ ኮድ ክጥቀመሉ ኣይክእልን። እንደገና ኣንብቦ።</string>
+    <string name="form_error_value">እዚ ዋጋ ክጥቀመሉ ኣይክእልን። እንደገና ኣእትዎ።</string>
+    <string name="form_error_messenger_no_phone">እዚ ኣገልግሎት ብቑጽሪ ተሌፎን ሰባት ኣይደልን። ስም ተጠቃሚ ኣእቱ።</string>
+    <string name="form_error_messenger_username">እዚ ስም ተጠቃሚ ወይ ID ነዚ ኣገልግሎት ቅኑዕ ኣይኮነን።</string>
+    <string name="form_error_messenger_link">እዚ መላግቦ መላግቦ ፕሮፋይል ናይዚ ኣገልግሎት ኣይኮነን።</string>
+    <string name="form_error_messenger_workspace">ስም workspace ካብ ኣድራሻኡ ኣእቱ (name.slack.com)።</string>
+    <string name="form_error_messenger_name">ስም ኣፕ መልእኽቲ ኣእቱ (ክሳብ 50 ፊደላት)።</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">እንተወሓደ %d ፊደል ኣእቱ።</item>
+        <item quantity="other">እንተወሓደ %d ፊደላት ኣእቱ።</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">ካብ %d ፊደል ኣይትብዝሕ።</item>
+        <item quantity="other">ካብ %d ፊደላት ኣይትብዝሕ።</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">ካብ %d ዓሰርተኛ ኣይትብዝሕ።</item>
+        <item quantity="other">ካብ %d ዓሰርተኛታት ኣይትብዝሕ።</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">እንተወሓደ %d ምርጫ ምረጽ።</item>
+        <item quantity="other">እንተወሓደ %d ምርጫታት ምረጽ።</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">ካብ %d ምርጫ ኣይትብዝሕ።</item>
+        <item quantity="other">ካብ %d ምርጫታት ኣይትብዝሕ።</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">ኣይተወሰነን</string>
+    <string name="form_boolean_yes">እወ</string>
+    <string name="form_boolean_no">ኣይፋል</string>
+    <string name="form_action_clear">ኣጽሪ</string>
+    <string name="form_time_title">ሰዓት ምረጽ</string>
+    <string name="form_currency_title">ገንዘብ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ቁጽሪ ተሌፎን</string>
+    <string name="form_messenger_kind_username">ስም ተጠቃሚ</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">ኣፕ መልእኽቲ</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ኣባል</string>
+    <string name="form_scan_none">ገና ዝተንበበ የለን</string>
+    <string name="form_scan_read">ካብ ስእሊ ኣንብብ</string>
+    <string name="form_scan_read_again">እንደገና ኣንብብ</string>
+    <string name="form_scan_format">ቅርጺ: %1$s</string>
+    <string name="form_photos_label">ስእልታት</string>
+    <string name="form_clips_label">ድምጽታት</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Alaa fedde tawo</string>
+    <string name="categories_empty_body">Fedde ɗe ɓeydataa ɗee maa feeñ ɗoo. Fedde kala ina waawi jogaade fedde tokooso.</string>
+    <string name="categories_no_match">Alaa fedde nde hawri e ko njiylotoɗaa.</string>
+    <string name="categories_new_title">Fedde hesere</string>
+    <string name="categories_name_label">Innde</string>
+    <string name="categories_parent_label">Fedde mawnde</string>
+    <string name="categories_parent_none">Alaa (dow)</string>
+    <string name="categories_parent_locked">Ndee fedde ina jogii fedde tokooso, ɗum noon ina heddoo dow.</string>
+    <string name="categories_unsaved_body">Waylooji maa e ndee fedde danndaaka tawo. So a yaltii jooni, maa majjin.</string>
+    <string name="categories_save_failed">Fedde ndee danndaaki. Fuɗɗito.</string>
+    <string name="categories_missing">Ndee fedde woodaani kadi.</string>
+    <string name="categories_delete_title">Momtu ndee fedde?</string>
+    <string name="categories_delete_body">Fedde mayre tokooso maa momte kadi. Binndanɗe ɗee maa heddo; ɗe majjinta tan ndee fedde. Ɗum waawaa firteede.</string>
+    <string name="categories_delete_subcategories">Fedde tokooso: %1$d</string>
+    <string name="categories_delete_items">Binndanɗe jokkondirɗe: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Alaa fedde</string>
+    <string name="categories_item_choose">Suɓo fedde</string>
+</resources>

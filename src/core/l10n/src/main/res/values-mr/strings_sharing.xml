@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">ईमेल</string>
+    <string name="sharing_target_more">आणखी…</string>
+    <string name="sharing_target_save">डिव्हाइसवर जतन करा</string>
+    <string name="sharing_subject">%1$s – डेटा निर्यात, %2$s</string>
+    <string name="sharing_body">जोडलेली फाइल: %2$s, रेकॉर्ड: %1$d</string>
+    <string name="sharing_large_file">ही फाइल मोठी आहे (%1$s). अनेक ईमेल सेवा 20 MB पेक्षा मोठे अटॅचमेंट स्वीकारत नाहीत.</string>
+    <string name="sharing_app_missing">हे ॲप उघडता आले नाही. दुसरे निवडा.</string>
+    <string name="sharing_file_expired">फाइल आता उपलब्ध नाही. पुन्हा तयार करा.</string>
+    <string name="sharing_saved">फाइल जतन केली</string>
+    <string name="sharing_save_failed">फाइल जतन करता आली नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="sharing_history_title">एक्सपोर्ट आणि शेअर केलेल्या फाइल</string>
+    <string name="sharing_history_empty">अजून कोणतीही फाइल नाही</string>
+    <string name="sharing_history_note">फाइल पोहोचली की नाही हे ही यादी दाखवत नाही.</string>
+    <string name="sharing_history_other_app">दुसरे ॲप</string>
+    <string name="sharing_history_encrypted">एन्क्रिप्ट केलेले</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Belum ada lokasi</string>
+    <string name="locations_no_match">Tidak ada lokasi yang cocok dengan filter Anda.</string>
+    <string name="locations_new_title">Lokasi baru</string>
+    <string name="locations_coordinates_label">Koordinat</string>
+    <string name="locations_coordinates_get">Ambil koordinat</string>
+    <string name="locations_latitude">Lintang</string>
+    <string name="locations_longitude">Bujur</string>
+    <string name="locations_accuracy">Akurasi</string>
+    <string name="locations_accuracy_meters">Akurasi (m)</string>
+    <string name="locations_measured">Waktu pengukuran</string>
+    <string name="locations_coordinates_explanation">Aplikasi membaca posisi perangkat ini hingga 30 detik dan menyimpan hasil yang paling akurat.</string>
+    <string name="locations_precise">Akurat</string>
+    <string name="locations_approximate">Perkiraan</string>
+    <string name="locations_failed">Posisi tidak dapat ditentukan.</string>
+    <string name="locations_off">Lokasi dinonaktifkan di perangkat ini.</string>
+    <string name="locations_permission_off">Aplikasi tidak boleh menggunakan lokasi perangkat ini. Anda dapat mengizinkannya di setelan.</string>
+    <string name="locations_item_choose">Pilih lokasi</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Nochi</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">App itlahtol</string>
+    <string name="settings_system_default">Sistema iyeliz</string>
+    <string name="settings_region">Altepetl itlachializ</string>
+    <string name="settings_theme">Tlachializtli</string>
+    <string name="settings_theme_light">Tlanextli</string>
+    <string name="settings_theme_dark">Tlayohualli</string>
+    <string name="settings_currency_change">Tomin tlen ye motlahcuilohqueh zan no ihqui tlapohualli mocahuah, zan ica yancuic tomin monextiah.</string>
+    <string name="settings_icon_style">Icono itlachializ</string>
+    <string name="settings_icon_multicolored">Miac tlapalli</string>
+    <string name="settings_icon_black_white">Tliltic ihuan iztac</string>
+    <string name="settings_export_format">Achto formato</string>
+    <string name="settings_export_delimiter">CSV tlaxeloni</string>
+    <string name="settings_delimiter_region">Ica altepetl</string>
+    <string name="settings_delimiter_comma">Coma (,)</string>
+    <string name="settings_delimiter_semicolon">Punto y coma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Tlaquixtiliz tlahtol</string>
+    <string name="settings_same_as_app">Queh app</string>
+    <string name="settings_export_region">Tlaquixtiliz altepetl itlachializ</string>
+    <string name="settings_export_machine">Computadora impampa (ISO)</string>
+    <string name="settings_export_value_keys">Xictlali patiuhtli icodigos</string>
+    <string name="settings_export_recipient">Achto email quicelia</string>
+    <string name="settings_export_subject">Email itocayo</string>
+    <string name="settings_export_notice">Xicnexti ichtaca tlanahuatilli achto tlaquixtiliz</string>
+    <string name="settings_search_accents">Tlatemoliztli ahmo quitta acentos</string>
+</resources>

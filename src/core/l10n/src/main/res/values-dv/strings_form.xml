@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">މިއީ ރަނގަޅު ފޯނު ނަންބަރެއް ނޫނެވެ. އެ ރަނގަޅުކުރައްވާ، ނުވަތަ އޭގެ ޤައުމު ހޮއްވަވައި އިތުރު އަދަދުތައް ފުހެލައްވާ.</string>
+    <string name="form_phone_country_choose">ޤައުމު ހޮވާ</string>
+    <string name="form_phone_country_title">ނަންބަރުގެ ޤައުމު</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ފަހުން ބޭނުންކުރެވުނު</string>
+    <string name="form_phone_country_all">ހުރިހާ ޤައުމުތަކާއި ސަރަޙައްދުތައް</string>
+    <string name="form_error_required">ބޭނުންވޭ</string>
+    <string name="form_error_not_a_number">ނަންބަރެއް ލިޔުއްވާ.</string>
+    <string name="form_error_ambiguous_number">މި ނަންބަރު ސާފެއް ނޫނެވެ. ޑެސިމަލަށް %1$s ބޭނުންކުރައްވައި، ހާސްތައް ވަކިކުރާ ނިޝާން ނުޖައްސަވާ.</string>
+    <string name="form_error_format">ފޯމެޓް ރަނގަޅެއް ނޫނެވެ.</string>
+    <string name="form_error_below_min">މަދުވެގެން %1$s ވާން ޖެހޭ.</string>
+    <string name="form_error_above_max">ގިނަވެގެން %1$s ވާން ޖެހޭ.</string>
+    <string name="form_error_phone_characters">ހަމައެކަނި އަދަދު، +، ހުސްޖާގަ، ޑޭޝް އަދި ބްރެކެޓް ބޭނުންކުރައްވާ.</string>
+    <string name="form_error_email">name@example.com ފަދަ އީމެއިލް އެޑްރެހެއް ލިޔުއްވާ.</string>
+    <string name="form_error_no_currency">އެއްވެސް ފައިސާއެއް ކަނޑައަޅާފައެއް ނުވެއެވެ. ސެޓިންގްސްއިން އެކެއް ހޮއްވަވާ.</string>
+    <string name="form_error_scan">މި code ބޭނުންނުކުރެވޭނެ. އަލުން ކިޔާ.</string>
+    <string name="form_error_value">މި އަގު ބޭނުންނުކުރެވޭނެ. އަލުން ލިޔުއްވާ.</string>
+    <string name="form_error_messenger_no_phone">މި ޚިދުމަތުން ފޯނު ނަންބަރުން މީހުން ނުހޯދޭނެއެވެ. ޔޫޒަރނޭމް ލިޔުއްވާ.</string>
+    <string name="form_error_messenger_username">މި ޔޫޒަރނޭމް ނުވަތަ ID މި ޚިދުމަތަށް ރަނގަޅެއް ނޫނެވެ.</string>
+    <string name="form_error_messenger_link">މި ލިންކަކީ މި ޚިދުމަތުގެ ޕްރޮފައިލް ލިންކެއް ނޫނެވެ.</string>
+    <string name="form_error_messenger_workspace">workspace ގެ ނަން އޭގެ އެޑްރެހުން ލިޔުއްވާ (name.slack.com).</string>
+    <string name="form_error_messenger_name">މެސެންޖަރުގެ ނަން ލިޔުއްވާ (50 އަކުރާ ހަމައަށް).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">މަދުވެގެން %d އަކުރު ލިޔުއްވާ.</item>
+        <item quantity="other">މަދުވެގެން %d އަކުރު ލިޔުއްވާ.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">ގިނަވެގެން %d އަކުރު ބޭނުންކުރައްވާ.</item>
+        <item quantity="other">ގިނަވެގެން %d އަކުރު ބޭނުންކުރައްވާ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">ގިނަވެގެން %d ޑެސިމަލް އަދަދު ބޭނުންކުރައްވާ.</item>
+        <item quantity="other">ގިނަވެގެން %d ޑެސިމަލް އަދަދު ބޭނުންކުރައްވާ.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">މަދުވެގެން %d އިޚްތިޔާރު ހޮއްވަވާ.</item>
+        <item quantity="other">މަދުވެގެން %d އިޚްތިޔާރު ހޮއްވަވާ.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">ގިނަވެގެން %d އިޚްތިޔާރު ހޮއްވަވާ.</item>
+        <item quantity="other">ގިނަވެގެން %d އިޚްތިޔާރު ހޮއްވަވާ.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">ކަނޑައަޅާފައެއް ނުވޭ</string>
+    <string name="form_boolean_yes">އާނ</string>
+    <string name="form_boolean_no">ނޫން</string>
+    <string name="form_action_clear">ފުހެލާ</string>
+    <string name="form_time_title">ވަގުތު ހޮވާ</string>
+    <string name="form_currency_title">ފައިސާ</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ފޯނު ނަންބަރު</string>
+    <string name="form_messenger_kind_username">ޔޫޒަރނޭމް</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">މެސެންޖަރ</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">މެމްބަރ ID</string>
+    <string name="form_scan_none">އަދި އެއްވެސް އެއްޗެއް ނުކިޔެވޭ</string>
+    <string name="form_scan_read">ފޮޓޯއިން ކިޔާ</string>
+    <string name="form_scan_read_again">އަލުން ކިޔާ</string>
+    <string name="form_scan_format">ފޯމެޓް: %1$s</string>
+    <string name="form_photos_label">ފޮޓޯ</string>
+    <string name="form_clips_label">އޯޑިއޯ ކްލިޕް</string>
+</resources>

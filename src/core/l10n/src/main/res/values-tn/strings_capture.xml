@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Go bala QR</string>
+    <string name="capture_qr_tips_body">QR e balwa mo sedirisiweng se go tswa mo setshwantshong. Go bona dipoelo tse di molemo:\n• Tsaya setshwantsho sa QR e le nngwe fela. Fa se na le di-QR di le dintsi tse di farologaneng, ga go e e balwang.\n• Tsenya QR yotlhe mo setshwantshong, le molelwane o o phatsimang.\n• QR e bonale sentle, e na le lesedi le le lekaneng, e seng potlana thata, e tserwe go tswa kwa pele.\n• Tila lesedi le le boelang, dimenagano le mafelo a a kobegileng.\nDi-QR dingwe ga di balwe: tse di senyegileng kgotsa tse di kgabisitsweng thata (logo e kgolo, mebala e e sa farologaneng), mefuta e mennye jaaka Micro QR le QR e telele, di-QR tse di kgaogantsweng ka dikarolo, le mefuta e mengwe ya barekhoute.</string>
+    <string name="capture_barcode_tips_title">Go bala barekhoute</string>
+    <string name="capture_barcode_tips_body">Barekhoute e balwa mo sedirisiweng se mo setshwantshong sa gago. Go bona dipoelo tse di molemo:\n• Tsaya setshwantsho sa barekhoute e le nngwe fela. Fa se na le dibarekhoute di le dintsi tse di farologaneng, ga go e e balwang.\n• Tsenya barekhoute yotlhe mo setshwantshong, le melelwane e e phatsimang mo matlhakoreng oobabedi.\n• Tshwara khamera e tlhamaletse e bile e le gaufi gore mela e tlatse bontsi jwa bophara jwa setshwantsho, e bile e bonale sentle.\n• Tila lesedi le le boelang le mafelo a a kobegileng.\nDibarekhoute dingwe ga di balwe: tse di senyegileng, tse di kgaotsweng kgotsa tse dinnye thata, dibarekhoute tse di beilweng godimo ga tse dingwe, le dikhoute tsa 2D jaaka QR.</string>
+    <string name="capture_action_save">Boloka</string>
+    <string name="capture_saved">Rekoto e bolokilwe</string>
+    <string name="capture_save_failed">Rekoto ga e a kgona go bolokwa. Leka gape.</string>
+    <string name="capture_unsaved_title">Latlha se o se tsentseng?</string>
+    <string name="capture_unsaved_body">Rekoto e ga e ise e bolokwe. Fa o ka tswa jaanong, se o se tsentseng se tla latlhega.</string>
+    <string name="capture_unsaved_discard">Latlha</string>
+    <string name="capture_unsaved_keep">Tswelela o fetola</string>
+    <string name="capture_draft_resume_text">O na le rekoto e e sa bolokwang go simolola %1$s.</string>
+    <string name="capture_draft_resume_changes_text">O na le diphetogo tse di sa bolokwang go simolola %1$s.</string>
+    <string name="capture_draft_resume">Tswelela</string>
+    <string name="capture_draft_discard">E latlhe</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Setshwantsho sa %1$d mo go %2$d</item>
+        <item quantity="other">Ditshwantsho di le %1$d mo go %2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Oketsa bonnye setshwantsho se le %d.</item>
+        <item quantity="other">Oketsa bonnye ditshwantsho di le %d.</item>
+    </plurals>
+    <string name="capture_photo_take">Tsaya setshwantsho</string>
+    <string name="capture_photo_choose">Tlhopha ditshwantsho</string>
+    <string name="capture_photo_description">Setshwantsho %1$d</string>
+    <string name="capture_attachment_earlier">Pele</string>
+    <string name="capture_attachment_later">Morago</string>
+    <string name="capture_attachment_remove">Tlosa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Modumo wa %1$d mo go %2$d</item>
+        <item quantity="other">Medumo e le %1$d mo go %2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Oketsa bonnye modumo o le %d.</item>
+        <item quantity="other">Oketsa bonnye medumo e le %d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Go fitlha %1$s modumo mongwe le mongwe</string>
+    <string name="capture_audio_clip">Modumo %1$d, %2$s</string>
+    <string name="capture_audio_play">Tshameka</string>
+    <string name="capture_audio_stop_playback">Emisa</string>
+    <string name="capture_audio_record">Gatisa</string>
+    <string name="capture_audio_choose">Tlhopha medumo</string>
+    <string name="capture_audio_recording">E a gatisa %1$s</string>
+    <string name="capture_audio_stop_recording">Emisa</string>
+    <string name="capture_media_processing">E a dira…</string>
+    <string name="capture_microphone_title">Maekerofono</string>
+    <string name="capture_microphone_explanation">Go gatisa medumo, app e e tlhoka go dirisa maekerofono. E gatisa fela fa o gatisa modumo, mme e boloka medumo mo sedirisiweng se.</string>
+    <string name="capture_microphone_continue">Tswelela</string>
+    <string name="capture_microphone_off">Tetla ya maekerofono e tswetswe mo app e, ka jalo ga e kgone go gatisa. O ka e bula mo dithulaganyong tsa app, kgotsa wa oketsa difaele tsa modumo.</string>
+    <string name="capture_microphone_settings">Bula dithulaganyo</string>
+    <string name="capture_scan_take_picture">Tsaya setshwantsho</string>
+    <string name="capture_scan_choose_picture">Tlhopha setshwantsho</string>
+    <string name="capture_scan_not_found">Ga go khoute e e bonweng mo setshwantshong. Leba dikgakololo mme o leke gape.</string>
+    <string name="capture_scan_several">Setshwantsho se na le dikhoute di le dintsi. Tsaya khoute e le nngwe fela.</string>
+    <string name="capture_scan_unreadable">Setshwantsho se ga se kgone go balwa.</string>
+    <string name="capture_photo_limit">Rekoto e setse e na le ditshwantsho tse dintsi tse di letleletsweng.</string>
+    <string name="capture_photo_unreadable">Setshwantsho se ga se kgone go dirisiwa.</string>
+    <string name="capture_audio_limit">Rekoto e setse e na le medumo e mentsi e e letleletsweng.</string>
+    <string name="capture_audio_too_long">Modumo o o leele thata.</string>
+    <string name="capture_audio_unreadable">Faele e ya modumo ga e kgone go dirisiwa.</string>
+    <string name="capture_audio_recording_failed">Go gatisa ga go a kgona go simolola. Leka gape.</string>
+    <string name="capture_audio_playback_failed">Modumo o ga o kgone go tshamekwa.</string>
+</resources>

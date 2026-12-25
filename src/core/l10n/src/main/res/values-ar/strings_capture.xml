@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">قراءة QR</string>
+    <string name="capture_qr_tips_body">تتم قراءة QR على هذا الجهاز من صورتك. للحصول على أفضل نتيجة:\n• صوّر QR واحدًا فقط. إذا ظهرت في الصورة عدة QR مختلفة، فلن يُقرأ أي منها.\n• اجعل QR كاملًا داخل الصورة، بما في ذلك الحافة الفاتحة حوله.\n• تأكد أن QR واضح وجيد الإضاءة وليس صغيرًا جدًا ومصوَّر من الأمام.\n• تجنب الانعكاسات والطيات والأسطح المنحنية.\nبعض QR لا يمكن قراءتها: التالفة أو المزخرفة بشدة (شعارات كبيرة، تباين ضعيف)، والأنواع الصغيرة مثل Micro QR وQR المستطيل، وQR الموزعة على عدة رموز مرتبطة، وأنواع الرموز الشريطية الأخرى.</string>
+    <string name="capture_barcode_tips_title">قراءة رمز شريطي</string>
+    <string name="capture_barcode_tips_body">تتم قراءة الرمز الشريطي على هذا الجهاز من صورتك. للحصول على أفضل نتيجة:\n• صوّر رمزًا شريطيًا واحدًا فقط. إذا ظهرت في الصورة عدة رموز شريطية مختلفة، فلن يُقرأ أي منها.\n• اجعل الرمز الشريطي كاملًا داخل الصورة، بما في ذلك الهوامش الفاتحة على الطرفين.\n• أمسك الكاميرا بشكل مستقيم وقريبًا بما يكفي لتملأ الخطوط جزءًا كبيرًا من عرض الصورة، وتأكد من وضوحها.\n• تجنب الانعكاسات والأسطح المنحنية.\nبعض الرموز الشريطية لا يمكن قراءتها: التالفة أو المقطوعة أو الصغيرة جدًا، والرموز الشريطية المكدسة، والرموز ثنائية الأبعاد مثل QR.</string>
+    <string name="capture_action_save">حفظ</string>
+    <string name="capture_saved">تم حفظ السجل</string>
+    <string name="capture_save_failed">تعذر حفظ السجل. حاول مرة أخرى.</string>
+    <string name="capture_unsaved_title">تجاهل البيانات المدخلة؟</string>
+    <string name="capture_unsaved_body">هذا السجل غير محفوظ بعد. إذا غادرت الآن، فستضيع بياناتك المدخلة.</string>
+    <string name="capture_unsaved_discard">تجاهل</string>
+    <string name="capture_unsaved_keep">متابعة التعديل</string>
+    <string name="capture_draft_resume_text">لديك سجل غير محفوظ من %1$s.</string>
+    <string name="capture_draft_resume_changes_text">لديك تغييرات غير محفوظة من %1$s.</string>
+    <string name="capture_draft_resume">متابعة</string>
+    <string name="capture_draft_discard">حذفه</string>
+    <plurals name="capture_photos_count">
+        <item quantity="zero">%1$d من أصل %2$d صورة</item>
+        <item quantity="one">%1$d من أصل %2$d صورة</item>
+        <item quantity="two">%1$d من أصل %2$d صورة</item>
+        <item quantity="few">%1$d من أصل %2$d صور</item>
+        <item quantity="many">%1$d من أصل %2$d صورة</item>
+        <item quantity="other">%1$d من أصل %2$d صورة</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="zero">أضف %d صورة على الأقل.</item>
+        <item quantity="one">أضف %d صورة على الأقل.</item>
+        <item quantity="two">أضف %d صورة على الأقل.</item>
+        <item quantity="few">أضف %d صور على الأقل.</item>
+        <item quantity="many">أضف %d صورة على الأقل.</item>
+        <item quantity="other">أضف %d صورة على الأقل.</item>
+    </plurals>
+    <string name="capture_photo_take">التقاط صورة</string>
+    <string name="capture_photo_choose">اختيار صور</string>
+    <string name="capture_photo_description">الصورة %1$d</string>
+    <string name="capture_attachment_earlier">قبل</string>
+    <string name="capture_attachment_later">بعد</string>
+    <string name="capture_attachment_remove">إزالة</string>
+    <plurals name="capture_audio_count">
+        <item quantity="zero">%1$d من أصل %2$d مقطع صوتي</item>
+        <item quantity="one">%1$d من أصل %2$d مقطع صوتي</item>
+        <item quantity="two">%1$d من أصل %2$d مقطع صوتي</item>
+        <item quantity="few">%1$d من أصل %2$d مقاطع صوتية</item>
+        <item quantity="many">%1$d من أصل %2$d مقطعًا صوتيًا</item>
+        <item quantity="other">%1$d من أصل %2$d مقطع صوتي</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="zero">أضف %d مقطعًا صوتيًا على الأقل.</item>
+        <item quantity="one">أضف %d مقطعًا صوتيًا على الأقل.</item>
+        <item quantity="two">أضف %d مقطعًا صوتيًا على الأقل.</item>
+        <item quantity="few">أضف %d مقاطع صوتية على الأقل.</item>
+        <item quantity="many">أضف %d مقطعًا صوتيًا على الأقل.</item>
+        <item quantity="other">أضف %d مقطع صوتي على الأقل.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">حتى %1$s لكل مقطع</string>
+    <string name="capture_audio_clip">المقطع %1$d، %2$s</string>
+    <string name="capture_audio_play">تشغيل</string>
+    <string name="capture_audio_stop_playback">إيقاف</string>
+    <string name="capture_audio_record">تسجيل</string>
+    <string name="capture_audio_choose">اختيار ملفات صوتية</string>
+    <string name="capture_audio_recording">جارٍ التسجيل %1$s</string>
+    <string name="capture_audio_stop_recording">إيقاف</string>
+    <string name="capture_media_processing">جارٍ المعالجة…</string>
+    <string name="capture_microphone_title">الميكروفون</string>
+    <string name="capture_microphone_explanation">لتسجيل مقاطع صوتية، يحتاج هذا التطبيق إلى الوصول إلى الميكروفون. لا يسجل إلا أثناء تسجيلك لمقطع، ويحفظ المقاطع على هذا الجهاز.</string>
+    <string name="capture_microphone_continue">متابعة</string>
+    <string name="capture_microphone_off">الوصول إلى الميكروفون متوقف لهذا التطبيق، لذا لا يمكنه التسجيل. يمكنك تفعيله في إعدادات التطبيق، أو إضافة ملفات صوتية بدلًا من ذلك.</string>
+    <string name="capture_microphone_settings">فتح الإعدادات</string>
+    <string name="capture_scan_take_picture">التقاط صورة</string>
+    <string name="capture_scan_choose_picture">اختيار صورة</string>
+    <string name="capture_scan_not_found">لم يُعثر على أي رمز في الصورة. راجع النصائح وحاول مرة أخرى.</string>
+    <string name="capture_scan_several">تظهر في الصورة عدة رموز. صوّر رمزًا واحدًا فقط.</string>
+    <string name="capture_scan_unreadable">لا يمكن قراءة هذه الصورة.</string>
+    <string name="capture_photo_limit">يحتوي السجل بالفعل على الحد الأقصى من الصور.</string>
+    <string name="capture_photo_unreadable">لا يمكن استخدام هذه الصورة.</string>
+    <string name="capture_audio_limit">يحتوي السجل بالفعل على الحد الأقصى من المقاطع الصوتية.</string>
+    <string name="capture_audio_too_long">هذا المقطع الصوتي طويل جدًا.</string>
+    <string name="capture_audio_unreadable">لا يمكن استخدام هذا الملف الصوتي.</string>
+    <string name="capture_audio_recording_failed">تعذر بدء التسجيل. حاول مرة أخرى.</string>
+    <string name="capture_audio_playback_failed">لا يمكن تشغيل هذا المقطع الصوتي.</string>
+</resources>

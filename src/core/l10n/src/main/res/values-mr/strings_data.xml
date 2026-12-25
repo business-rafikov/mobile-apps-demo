@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बॅकअप तयार करा</string>
+    <string name="data_backup_content">बॅकअपमध्ये तुमचे सर्व रेकॉर्ड, फोटो आणि ऑडिओ क्लिप असतात, पण सेटिंग्ज नसतात.</string>
+    <string name="data_operation_running">दुसरे काम अजून सुरू आहे. ते पूर्ण होईपर्यंत थांबा.</string>
+    <string name="data_restore">बॅकअपमधून रिस्टोअर करा</string>
+    <string name="data_restore_choose">बॅकअप फाइल निवडा</string>
+    <string name="data_restore_wrong_password">पासवर्ड चुकीचा आहे</string>
+    <string name="data_restore_not_backup">ही फाइल खराब आहे किंवा या अ‍ॅपचा बॅकअप नाही.</string>
+    <string name="data_restore_newer">हा बॅकअप अ‍ॅपच्या नवीन आवृत्तीने तयार केला आहे. आधी अ‍ॅप अपडेट करा.</string>
+    <string name="data_restore_merge">सध्याच्या डेटामध्ये जोडा</string>
+    <string name="data_restore_merge_text">रेकॉर्ड दोन्हीकडे असल्यास शेवटी बदललेली आवृत्ती ठेवली जाते.</string>
+    <string name="data_restore_replace">सध्याचा डेटा बदला</string>
+    <string name="data_restore_replace_text">अ‍ॅपमध्ये आता असलेला सर्व डेटा आधी हटवला जातो.</string>
+    <string name="data_restore_done">बॅकअप रिस्टोअर केला.</string>
+    <string name="data_restore_links">फोनमधील संपर्काशी आता न जोडलेले संपर्क: %1$d</string>
+    <string name="data_retention_keep">रेकॉर्ड ठेवण्याचा कालावधी</string>
+    <string name="data_retention_forever">कायम</string>
+    <string name="data_retention_custom">स्वतःची दिवसांची संख्या</string>
+    <string name="data_retention_interval">मुदत संपलेले रेकॉर्ड हटवा</string>
+    <string name="data_interval_daily">दररोज</string>
+    <string name="data_interval_weekly">दर आठवड्याला</string>
+    <string name="data_interval_biweekly">दर 2 आठवड्यांनी</string>
+    <string name="data_interval_monthly">दर महिन्याला (30 दिवस)</string>
+    <string name="data_retention_tasks">मुदत संपलेली कार्ये हटवा</string>
+    <string name="data_retention_count">आता हटवले जाणारे रेकॉर्ड: %1$s</string>
+    <string name="data_retention_count_tasks">आता हटवली जाणारी कार्ये: %1$s</string>
+    <string name="data_retention_notice">अनेक देशांमध्ये कर आणि लेखा कायद्यांनुसार व्यवसायाचे रेकॉर्ड अनेक वर्षे ठेवावे लागतात. त्यांचे पालन करण्याची जबाबदारी तुमची आहे.</string>
+    <string name="data_reminder">बॅकअप स्मरणपत्र</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">काही काळापासून बॅकअप घेतलेला नाही. हे डिव्हाइस हरवले किंवा बिघडले, तर तुमचा डेटाही जाईल.</string>
+    <string name="data_delete_all">सर्व डेटा हटवा</string>
+    <string name="data_delete_all_text">या अ‍ॅपचा सर्व डेटा आणि सेटिंग्ज या डिव्हाइसवरून हटवल्या जातील. तुम्ही सेव्ह केलेल्या किंवा पाठवलेल्या फाइल राहतील.</string>
+    <string name="data_storage_alert">स्टोरेज जवळजवळ भरले आहे: %1$s मोकळे. या वेगाने ते लवकरच संपू शकते. जागा मोकळी करा, किंवा बॅकअप घेऊन जुने रेकॉर्ड हटवा किंवा “%2$s” कमी करा.</string>
+    <string name="data_storage_settings">स्टोरेज सेटिंग्ज</string>
+    <string name="data_settings_open">डेटा सेटिंग्ज</string>
+    <string name="data_storage_close">बंद करा</string>
+    <string name="data_damaged">या अ‍ॅपचा डेटा खराब झाला आहे. काहीही हटवलेले नाही.</string>
+</resources>

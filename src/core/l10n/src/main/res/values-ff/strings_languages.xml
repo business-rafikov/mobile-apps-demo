@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Pulaar</string>
+    <string name="languages_group_africa_european">Afrik – ɗemɗe Orop</string>
+    <string name="languages_group_europe">Orop</string>
+    <string name="languages_group_africa_indigenous">Afrik – ɗemɗe ɗakkol</string>
+    <string name="languages_group_central_asia">Asii Hakkundeere</string>
+    <string name="languages_group_east_asia">Asii Fuɗnaange</string>
+    <string name="languages_group_south_asia">Enndo, Pakistaan e leyɗe ɓadiiɗe</string>
+    <string name="languages_group_latin_america">Amerik Latinaare</string>
+    <string name="languages_group_middle_east">Fuɗnaange Hakkundeere</string>
+    <string name="languages_group_southeast_asia">Asii Worgo-Fuɗnaange</string>
+    <string name="languages_country_section">Ɗemɗe %1$s</string>
+    <string name="languages_country_section_unknown">Ɗemɗe basiyaaɗe</string>
+</resources>

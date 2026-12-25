@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code i en mark komersyal anrezistre DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Kondisyon Itilizasyon</string>
+    <string name="about_legal_privacy">Polisi Konfidansyalite</string>
+    <string name="about_legal_addendum">Kondisyon adisyonnel</string>
+    <string name="about_title">Konsernan</string>
+    <string name="about_contacts">Kontakte developer</string>
+    <string name="about_contacts_subject">Kestyon lo %1$s</string>
+    <string name="about_contacts_hint">Mesaz i ganny anvoye avek aplikasyon ki ou swazir, e son polisi konfidansyalite i aplike. Pa anvoy done personnel lezot dimoun.</string>
+    <string name="about_open_failed">Napa aplikasyon ki kapab ouver sa.</string>
+    <string name="about_copy">Kopye</string>
+    <string name="about_version">Versyon aplikasyon</string>
+    <string name="about_copyright">© %1$s %2$s. Tou drwa rezerve.</string>
+    <string name="about_licences">Lisans open-source</string>
+    <string name="about_diagnostics_send">Anvoy dyagnostik</string>
+    <string name="about_diagnostics_clear">Efase log dyagnostik</string>
+    <string name="about_diagnostics_preview">Sa menm egzakteman ki pou ganny anvoye.</string>
+    <string name="about_diagnostics_empty">Log i vid.</string>
+</resources>

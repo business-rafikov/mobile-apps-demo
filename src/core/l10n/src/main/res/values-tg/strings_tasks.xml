@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Ҳанӯз вазифа нест</string>
+    <string name="tasks_empty_body">Вазифаҳое, ки шумо илова мекунед, дар ин ҷо намоиш дода мешаванд.</string>
+    <string name="tasks_no_match">Ягон вазифа ба филтри шумо мувофиқ нест.</string>
+    <string name="tasks_new_title">Вазифаи нав</string>
+    <string name="tasks_show_done">Нишон додани вазифаҳои иҷрошуда</string>
+    <string name="tasks_description_label">Тавсиф</string>
+    <string name="tasks_details_label">Тафсилот</string>
+    <string name="tasks_severity_label">Аҳамият</string>
+    <string name="tasks_severity_standard">Одӣ</string>
+    <string name="tasks_severity_important">Муҳим</string>
+    <string name="tasks_severity_critical">Хеле муҳим</string>
+    <string name="tasks_type_task">Вазифа</string>
+    <string name="tasks_type_issue">Мушкилот</string>
+    <string name="tasks_deadline_label">Мӯҳлат</string>
+    <string name="tasks_cost_label">Хароҷот</string>
+    <string name="tasks_done_label">Иҷро шуд</string>
+    <string name="tasks_assignee_label">Масъул</string>
+    <string name="tasks_assignee_choose">Интихоби масъул</string>
+    <string name="tasks_item_choose">Интихоби вазифаҳо</string>
+</resources>

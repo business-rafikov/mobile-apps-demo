@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Fayyaŋ nda zero</string>
+    <string name="calculation_error_overflow">Limoyaŋ beeri gumo</string>
+    <string name="calculation_error_invalid_input">Haya kaŋ ni daŋ mana boori</string>
+    <string name="calculation_verify_results">Guna hawayaŋ za mana goy nda ey hukuma se.</string>
+</resources>

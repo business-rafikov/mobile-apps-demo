@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">I-QR Code wuphawu lokuhweba olubhalisiwe lwe-DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Imigomo Yokusebenzisa</string>
+    <string name="about_legal_privacy">Inqubomgomo Yobumfihlo</string>
+    <string name="about_legal_addendum">Imigomo eyengeziwe</string>
+    <string name="about_title">Mayelana</string>
+    <string name="about_contacts">Oxhumana nabo bomthuthukisi</string>
+    <string name="about_contacts_subject">Umbuzo nge-%1$s</string>
+    <string name="about_contacts_hint">Imilayezo ithunyelwa ngohlelo olukhethayo, futhi kusebenza inqubomgomo yalo yobumfihlo. Ungathumeli idatha yomuntu siqu yabanye abantu.</string>
+    <string name="about_open_failed">Alukho uhlelo olungavula lokhu.</string>
+    <string name="about_copy">Kopisha</string>
+    <string name="about_version">Inguqulo yohlelo</string>
+    <string name="about_copyright">© %1$s %2$s. Wonke amalungelo agodliwe.</string>
+    <string name="about_licences">Amalayisense omthombo ovulekile</string>
+    <string name="about_diagnostics_send">Thumela ukuhlonzwa kwezinkinga</string>
+    <string name="about_diagnostics_clear">Sula ilogi yokuhlonzwa</string>
+    <string name="about_diagnostics_preview">Yilokhu kanye okuzothunyelwa.</string>
+    <string name="about_diagnostics_empty">Ilogi ayinalutho.</string>
+</resources>

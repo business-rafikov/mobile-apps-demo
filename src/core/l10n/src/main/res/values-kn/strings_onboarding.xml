@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onboarding_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="onboarding_adult_title">ನಿಮ್ಮ ವಯಸ್ಸು 18 ಅಥವಾ ಹೆಚ್ಚೇ?</string>
+    <string name="onboarding_adult_body">ಈ ಆ್ಯಪ್ ವಯಸ್ಕರಿಗೆ ಮಾತ್ರ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ವಯಸ್ಸು 18 ವರ್ಷ ಅಥವಾ ಹೆಚ್ಚು ಎಂದು ಖಚಿತಪಡಿಸಿ.</string>
+    <string name="onboarding_adult_yes">ಹೌದು, ನನಗೆ 18+ ವರ್ಷ</string>
+    <string name="onboarding_adult_no">ಇಲ್ಲ</string>
+    <string name="onboarding_not_adult_title">ವಯಸ್ಕರಿಗೆ ಮಾತ್ರ</string>
+    <string name="onboarding_not_adult_body">ಈ ಆ್ಯಪ್ ಬಳಸಲು ನಿಮ್ಮ ವಯಸ್ಸು 18 ಅಥವಾ ಹೆಚ್ಚು ಇರಬೇಕು.</string>
+    <string name="onboarding_close_app">ಆ್ಯಪ್ ಮುಚ್ಚಿ</string>
+    <string name="onboarding_terms_title">ನಿಯಮಗಳು ಮತ್ತು ಗೌಪ್ಯತೆ</string>
+    <string name="onboarding_terms_body">ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಪ್ರತಿಯೊಂದು ದಾಖಲೆಪತ್ರವನ್ನು ತೆರೆದು ಓದಿ. ಸ್ವೀಕರಿಸಿ ಟ್ಯಾಪ್ ಮಾಡುವ ಮೂಲಕ ನೀವು ಬಳಕೆಯ ನಿಯಮಗಳಿಗೆ ಸಮ್ಮತಿಸುತ್ತೀರಿ ಮತ್ತು ಗೌಪ್ಯತಾ ನೀತಿಯನ್ನು ಓದಿದ್ದೀರಿ ಎಂದು ಖಚಿತಪಡಿಸುತ್ತೀರಿ.</string>
+    <string name="onboarding_terms_updated_title">ನವೀಕರಿಸಿದ ನಿಯಮಗಳು</string>
+    <string name="onboarding_terms_updated_body">ನಮ್ಮ ಕಾನೂನು ದಾಖಲೆಪತ್ರಗಳು ಬದಲಾಗಿವೆ. ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಪ್ರತಿಯೊಂದು ದಾಖಲೆಪತ್ರವನ್ನು ತೆರೆದು ಓದಿ, ನಂತರ ಆ್ಯಪ್ ಬಳಕೆ ಮುಂದುವರಿಸಲು ಸ್ವೀಕರಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="onboarding_terms_opened">ತೆರೆಯಲಾಗಿದೆ</string>
+    <string name="onboarding_terms_not_opened">ಇನ್ನೂ ತೆರೆದಿಲ್ಲ</string>
+    <string name="onboarding_terms_open_hint">ಸ್ವೀಕರಿಸಿ ಸಕ್ರಿಯಗೊಳಿಸಲು ಪ್ರತಿಯೊಂದು ದಾಖಲೆಪತ್ರವನ್ನು ತೆರೆಯಿರಿ.</string>
+    <string name="onboarding_terms_accept">ಸ್ವೀಕರಿಸಿ</string>
+    <string name="onboarding_encryption_title">ನಿಮ್ಮ ಡೇಟಾ ಮತ್ತು ಎನ್‌ಕ್ರಿಪ್ಶನ್</string>
+    <string name="onboarding_encryption_body">ಡೀಫಾಲ್ಟ್ ಆಗಿ ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಇಲ್ಲದೆ ಇರಿಸಲಾಗುತ್ತದೆ. ನಿಮಗೆ ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಬೇಕಾದರೆ, ಸೂಕ್ಷ್ಮ ಡೇಟಾ ನಮೂದಿಸುವ ಮೊದಲೇ ಅದನ್ನು ಆನ್ ಮಾಡಿ: ಒಮ್ಮೆ ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಇಲ್ಲದೆ ಇರಿಸಿದ ಡೇಟಾವನ್ನು ನಂತರ ಸಾಧನದ ಸಂಗ್ರಹದಿಂದ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಅಳಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="onboarding_encryption_turn_on">ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಆನ್ ಮಾಡಿ</string>
+    <string name="onboarding_encryption_not_now">ಈಗ ಬೇಡ</string>
+    <string name="onboarding_region_title">ದೇಶ ಮತ್ತು ಕರೆನ್ಸಿ</string>
+    <string name="onboarding_region_body">ಸಂಖ್ಯೆಗಳು, ದಿನಾಂಕಗಳು ಮತ್ತು ಫೋನ್ ಸಂಖ್ಯೆಗಳು ಹೇಗೆ ಕಾಣಿಸುತ್ತವೆ ಎಂಬುದನ್ನು ನಿಮ್ಮ ದೇಶ ನಿರ್ಧರಿಸುತ್ತದೆ. ಆ್ಯಪ್‌ನ ಎಲ್ಲ ಮೊತ್ತಗಳಿಗೆ ಈ ಕರೆನ್ಸಿ ಬಳಕೆಯಾಗುತ್ತದೆ.</string>
+    <string name="onboarding_region_country_label">ದೇಶ ಅಥವಾ ಪ್ರದೇಶ</string>
+    <string name="onboarding_region_currency_choose">ಕರೆನ್ಸಿ ಆಯ್ಕೆಮಾಡಿ</string>
+</resources>

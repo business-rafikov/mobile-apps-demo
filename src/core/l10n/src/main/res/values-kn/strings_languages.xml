@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">ಕನ್ನಡ</string>
+    <string name="languages_group_africa_european">ಆಫ್ರಿಕಾ – ಯುರೋಪಿಯನ್ ಭಾಷೆಗಳು</string>
+    <string name="languages_group_europe">ಯುರೋಪ್</string>
+    <string name="languages_group_africa_indigenous">ಆಫ್ರಿಕಾ – ಸ್ಥಳೀಯ ಭಾಷೆಗಳು</string>
+    <string name="languages_group_central_asia">ಮಧ್ಯ ಏಷ್ಯಾ</string>
+    <string name="languages_group_east_asia">ಪೂರ್ವ ಏಷ್ಯಾ</string>
+    <string name="languages_group_south_asia">ಭಾರತ, ಪಾಕಿಸ್ತಾನ ಮತ್ತು ನೆರೆಯ ದೇಶಗಳು</string>
+    <string name="languages_group_latin_america">ಲ್ಯಾಟಿನ್ ಅಮೆರಿಕ</string>
+    <string name="languages_group_middle_east">ಮಧ್ಯಪ್ರಾಚ್ಯ</string>
+    <string name="languages_group_southeast_asia">ಆಗ್ನೇಯ ಏಷ್ಯಾ</string>
+    <string name="languages_country_section">%1$s ನ ಭಾಷೆಗಳು</string>
+    <string name="languages_country_section_unknown">ಸೂಚಿಸಿದ ಭಾಷೆಗಳು</string>
+</resources>

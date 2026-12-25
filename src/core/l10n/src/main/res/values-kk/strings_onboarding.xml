@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Тілді таңдаңыз</string>
+    <string name="onboarding_continue">Жалғастыру</string>
+    <string name="onboarding_adult_title">Сізге 18 жас толды ма?</string>
+    <string name="onboarding_adult_body">Бұл қолданба тек ересектерге арналған. 18 жасқа толғаныңызды растаңыз.</string>
+    <string name="onboarding_adult_yes">Иә, маған 18 жас толды</string>
+    <string name="onboarding_adult_no">Жоқ</string>
+    <string name="onboarding_not_adult_title">Тек ересектерге</string>
+    <string name="onboarding_not_adult_body">Бұл қолданбаны пайдалану үшін 18 жасқа толуыңыз керек.</string>
+    <string name="onboarding_close_app">Қолданбаны жабу</string>
+    <string name="onboarding_terms_title">Шарттар және құпиялық</string>
+    <string name="onboarding_terms_body">Төмендегі әр құжатты ашып, оқыңыз. Қабылдау түймесін түрту арқылы сіз Пайдалану шарттарымен келісесіз және Құпиялық саясатын оқығаныңызды растайсыз.</string>
+    <string name="onboarding_terms_updated_title">Жаңартылған шарттар</string>
+    <string name="onboarding_terms_updated_body">Біздің заңдық құжаттарымыз өзгерді. Төмендегі әр құжатты ашып, оқыңыз, содан кейін қолданбаны пайдалануды жалғастыру үшін Қабылдау түймесін түртіңіз.</string>
+    <string name="onboarding_terms_opened">Ашылды</string>
+    <string name="onboarding_terms_not_opened">Әлі ашылмаған</string>
+    <string name="onboarding_terms_open_hint">Қабылдау түймесін қосу үшін әр құжатты ашыңыз.</string>
+    <string name="onboarding_terms_accept">Қабылдау</string>
+    <string name="onboarding_encryption_title">Деректеріңіз және шифрлау</string>
+    <string name="onboarding_encryption_body">Әдепкі бойынша деректеріңіз осы құрылғыда шифрланбай сақталады. Шифрлау керек болса, құпия деректерді енгізбес бұрын оны қосыңыз: бір рет шифрланбай сақталған деректерді кейін құрылғы жадынан сенімді түрде өшіру мүмкін емес.</string>
+    <string name="onboarding_encryption_turn_on">Шифрлауды қосу</string>
+    <string name="onboarding_encryption_not_now">Қазір емес</string>
+    <string name="onboarding_region_title">Ел және валюта</string>
+    <string name="onboarding_region_body">Сандардың, күндердің және телефон нөмірлерінің қалай көрсетілетінін еліңіз анықтайды. Валюта қолданбадағы барлық сомаға қолданылады.</string>
+    <string name="onboarding_region_country_label">Ел немесе аймақ</string>
+    <string name="onboarding_region_currency_choose">Валютаны таңдау</string>
+</resources>

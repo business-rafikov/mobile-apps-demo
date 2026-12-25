@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">電郵</string>
+    <string name="sharing_target_more">更多…</string>
+    <string name="sharing_target_save">儲存到裝置</string>
+    <string name="sharing_subject">%1$s – 資料匯出，%2$s</string>
+    <string name="sharing_body">附件：%2$s，記錄：%1$d</string>
+    <string name="sharing_large_file">呢個檔案好大（%1$s）。好多電郵服務唔接受超過 20 MB 嘅附件。</string>
+    <string name="sharing_app_missing">開唔到呢個應用程式。請揀第二個。</string>
+    <string name="sharing_file_expired">檔案已經冇咗。請再建立一次。</string>
+    <string name="sharing_saved">檔案已儲存</string>
+    <string name="sharing_save_failed">儲存唔到檔案。請再試一次。</string>
+    <string name="sharing_history_title">匯出同分享嘅檔案</string>
+    <string name="sharing_history_empty">仲未有檔案</string>
+    <string name="sharing_history_note">呢個清單唔會顯示檔案有冇送達。</string>
+    <string name="sharing_history_other_app">其他應用程式</string>
+    <string name="sharing_history_encrypted">已加密</string>
+</resources>

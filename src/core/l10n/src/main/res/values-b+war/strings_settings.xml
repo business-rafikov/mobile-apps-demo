@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Kabug-osan</string>
+    <string name="settings_section_data">Datos</string>
+    <string name="settings_language">Yinaknan han app</string>
+    <string name="settings_system_default">Default han sistema</string>
+    <string name="settings_region">Pormat han rehiyon</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Malamrag</string>
+    <string name="settings_theme_dark">Masisidom</string>
+    <string name="settings_currency_change">An mga kantidad nga nakabutang na magpapabilin nga amo gihap nga numero, ipapakita la ha bag-o nga kwarta.</string>
+    <string name="settings_icon_style">Estilo han icon</string>
+    <string name="settings_icon_multicolored">Damo nga kolor</string>
+    <string name="settings_icon_black_white">Itom ngan busag</string>
+    <string name="settings_export_format">Default nga pormat</string>
+    <string name="settings_export_delimiter">Pambulag han CSV</string>
+    <string name="settings_delimiter_region">Segun ha rehiyon</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Yinaknan han pag-export</string>
+    <string name="settings_same_as_app">Pareho han app</string>
+    <string name="settings_export_region">Pormat han rehiyon han pag-export</string>
+    <string name="settings_export_machine">Para han mga kompyuter (ISO)</string>
+    <string name="settings_export_value_keys">Iupod an mga code han balor</string>
+    <string name="settings_export_recipient">Default nga makarawat han email</string>
+    <string name="settings_export_subject">Tema han email</string>
+    <string name="settings_export_notice">Igpakita an pahibaro han privacy san-o mag-export</string>
+    <string name="settings_search_accents">Diri gintatagad han pamiling an mga tuldik</string>
+</resources>

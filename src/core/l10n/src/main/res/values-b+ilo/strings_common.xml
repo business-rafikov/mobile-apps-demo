@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Agsubli</string>
+    <string name="common_busy">Agtrabtrabaho…</string>
+    <string name="common_busy_still_working">Agtrabtrabaho pay laeng. Mabalin a mabayag bassit.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Ukasen</string>
+    <string name="common_search_label">Agsapul</string>
+    <string name="common_search_nothing_found">Awan ti nasarakan</string>
+    <string name="common_action_retry">Padasen manen</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Salaen</string>
+    <string name="common_action_add_new">Agnayon iti baro</string>
+    <string name="common_action_delete">Ikkaten</string>
+    <string name="common_action_done">Nalpasen</string>
+    <string name="common_action_export">I-export</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Uk-ukasen…</string>
+    <string name="common_progress_cancel_title">Isardeng itan?</string>
+    <string name="common_progress_cancel_body">Maibellengto ti naaramiden.</string>
+    <string name="common_progress_cancel_confirm">Isardeng</string>
+    <string name="common_progress_cancel_keep">Ituloy</string>
+</resources>

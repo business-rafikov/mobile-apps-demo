@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Ajan ka jagha naahe</string>
+    <string name="locations_no_match">Awhaan je filter saan ka jagha naahe mili.</string>
+    <string name="locations_new_title">Naeen jagha</string>
+    <string name="locations_coordinates_label">Coordinates</string>
+    <string name="locations_coordinates_get">Coordinates wathho</string>
+    <string name="locations_latitude">Weeraayi daakh</string>
+    <string name="locations_longitude">Dighaayi daakh</string>
+    <string name="locations_accuracy">Durusti</string>
+    <string name="locations_accuracy_meters">Durusti (m)</string>
+    <string name="locations_measured">Maapan jo waqt</string>
+    <string name="locations_coordinates_explanation">App hin device ji jagha 30 second taaeen parhay tho aain sabh khaan durust nateejo rakhay tho.</string>
+    <string name="locations_precise">Durust</string>
+    <string name="locations_approximate">Andaazan</string>
+    <string name="locations_failed">Jagha maaloom na thee saghi.</string>
+    <string name="locations_off">Hin device te location band aahe.</string>
+    <string name="locations_permission_off">App hin device ji location istemaal nathi kare saghe. Awhaan settings mein ijaazat dei sagho tha.</string>
+    <string name="locations_item_choose">Jaghaun chundyo</string>
+</resources>

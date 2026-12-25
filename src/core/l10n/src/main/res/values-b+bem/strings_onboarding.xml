@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Saleni ululimi lwenu</string>
+    <string name="onboarding_continue">Konkanyeni</string>
+    <string name="onboarding_adult_title">Mwalikwata imyaka 18 nangu ukucilapo?</string>
+    <string name="onboarding_adult_body">Iyi app ni ya bakalamba fye. Napapata shininkisheni ukuti mwalikwata imyaka 18 nangu ukucilapo.</string>
+    <string name="onboarding_adult_yes">Ee, nalikwata imyaka 18</string>
+    <string name="onboarding_adult_no">Awe</string>
+    <string name="onboarding_not_adult_title">Bakalamba fye</string>
+    <string name="onboarding_not_adult_body">Mufwile ukukwata imyaka 18 nangu ukucilapo pa kubomfya iyi app.</string>
+    <string name="onboarding_close_app">Isala app</string>
+    <string name="onboarding_terms_title">Amafunde ne nkama</string>
+    <string name="onboarding_terms_body">Napapata iswileni no kubelenga ifyalembwa fyonse ifili pe samba. Nga mwatinikeni Sumina, mwasumina Amafunde ya Kubomfya kabili mwashininkisha ukuti mwabelenga Ifunde lya Nkama.</string>
+    <string name="onboarding_terms_updated_title">Amafunde ayapya</string>
+    <string name="onboarding_terms_updated_body">Ifyalembwa fyesu ifya mafunde fyalyaluka. Napapata iswileni no kubelenga ifyalembwa fyonse ifili pe samba, lyene mutinikeni Sumina pa kutwalilila ukubomfya app.</string>
+    <string name="onboarding_terms_opened">Caiswilwa</string>
+    <string name="onboarding_terms_not_opened">Tacilaiswilwa</string>
+    <string name="onboarding_terms_open_hint">Iswileni icalembwa conse pa kuti Sumina ibombe.</string>
+    <string name="onboarding_terms_accept">Sumina</string>
+    <string name="onboarding_encryption_title">Data yenu no kufisa</string>
+    <string name="onboarding_encryption_body">Ukufuma pa kutendeka, data yenu isungwa ishafisilwe pa cipangilwa ici. Nga mulefwaya ukufisa, iswileni ilyo mushilaingisha data iya nkama: data iyasungilwe iishafisilwe muku umo tekuti ifumishiwe bwino mu cifulo ca kusunga ica cipangilwa pa numa.</string>
+    <string name="onboarding_encryption_turn_on">Iswila ukufisa</string>
+    <string name="onboarding_encryption_not_now">Te nomba</string>
+    <string name="onboarding_region_title">Icalo ne ndalama</string>
+    <string name="onboarding_region_body">Icalo cenu e cilanga ifyo amanambala, inshiku na manambala ya foni yamoneka. Indalama shibomfiwa ku mpendwa shonse isha ndalama mu app.</string>
+    <string name="onboarding_region_country_label">Icalo nangu icitungu</string>
+    <string name="onboarding_region_currency_choose">Saleni indalama</string>
+</resources>

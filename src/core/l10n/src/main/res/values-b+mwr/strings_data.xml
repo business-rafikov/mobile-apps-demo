@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">बैकअप बणावो</string>
+    <string name="data_backup_content">बैकअप में थांरा सगळा रिकॉर्ड, फोटू अर ऑडियो क्लिप व्है है, पण सेटिंग कोनी।</string>
+    <string name="data_operation_running">दूजो काम हाल चाल रैयो है। उणरै पूरो व्हैण तांई उडीको।</string>
+    <string name="data_restore">बैकअप सूं पाछो लावो</string>
+    <string name="data_restore_choose">बैकअप फाइल चुणो</string>
+    <string name="data_restore_wrong_password">पासवर्ड गलत है</string>
+    <string name="data_restore_not_backup">आ फाइल खराब है या इण ऐप रो बैकअप कोनी।</string>
+    <string name="data_restore_newer">ओ बैकअप ऐप रै नवै संस्करण सूं बण्यो है। पैली ऐप अपडेट करो।</string>
+    <string name="data_restore_merge">मौजूदा डेटा में जोड़ो</string>
+    <string name="data_restore_merge_text">जे रिकॉर्ड दोनां में है, तो छेलो बदळ्योड़ो संस्करण राख्यो जावै है।</string>
+    <string name="data_restore_replace">मौजूदा डेटा बदळो</string>
+    <string name="data_restore_replace_text">ऐप में अबार मौजूद सगळो डेटा पैली मिटायो जावै है।</string>
+    <string name="data_restore_done">बैकअप पाछो आयग्यो।</string>
+    <string name="data_restore_links">फोन रै संपर्क सूं अबै नीं जुड़्योड़ा संपर्क: %1$d</string>
+    <string name="data_retention_keep">रिकॉर्ड राखण रो बगत</string>
+    <string name="data_retention_forever">हमेसा</string>
+    <string name="data_retention_custom">आपरै दिनां री गिणती</string>
+    <string name="data_retention_interval">बगत बीत्योड़ा रिकॉर्ड मिटावो</string>
+    <string name="data_interval_daily">रोज</string>
+    <string name="data_interval_weekly">हर हफ्तै</string>
+    <string name="data_interval_biweekly">हर 2 हफ्तै</string>
+    <string name="data_interval_monthly">हर महीनै (30 दिन)</string>
+    <string name="data_retention_tasks">बगत बीत्योड़ा काम मिटावो</string>
+    <string name="data_retention_count">अबार मिटण वाळा रिकॉर्ड: %1$s</string>
+    <string name="data_retention_count_tasks">अबार मिटण वाळा काम: %1$s</string>
+    <string name="data_retention_notice">घणा देसां में टैक्स अर लेखा रा कानून बिजनस रिकॉर्ड केई बरस राखण रो कैवै है। इणांनै मानण री जिम्मेदारी थांरी है।</string>
+    <string name="data_reminder">बैकअप री याद</string>
+    <string name="data_reminder_off">बंद</string>
+    <string name="data_reminder_text">कीं बगत सूं बैकअप कोनी बण्यो। जे ओ डिवाइस गम जावै कै खराब हुय जावै, तो थांरो डेटा भी गम जासी।</string>
+    <string name="data_delete_all">सगळो डेटा मिटावो</string>
+    <string name="data_delete_all_text">इण ऐप रो सगळो डेटा अर सेटिंग इण डिवाइस सूं मिटा दी जासी। थांरी सेव करियोड़ी कै भेज्योड़ी फाइलां रैसी।</string>
+    <string name="data_storage_alert">स्टोरेज लगभग भरग्यो है: %1$s खाली। इण रफ्तार सूं बेगो खतम हुय सकै। जगां खाली करो, कै बैकअप बणा\'र जूना रिकॉर्ड मिटावो कै “%2$s” घटावो।</string>
+    <string name="data_storage_settings">स्टोरेज सेटिंग</string>
+    <string name="data_settings_open">डेटा सेटिंग</string>
+    <string name="data_storage_close">बंद करो</string>
+    <string name="data_damaged">इण ऐप रो डेटा खराब होयग्यो है। कीं नीं मिटायो गियो है।</string>
+</resources>

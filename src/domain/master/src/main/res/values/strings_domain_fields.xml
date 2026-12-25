@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Form label of the item's short title. Max 30 characters. -->
+    <string name="domain_fields_title_label">Title</string>
+    <!-- Form label of the item's long free-text description. Max 30 characters. -->
+    <string name="domain_fields_description_label">Description</string>
+    <!-- Form label of a percentage value of the item (0–100 %). Max 30 characters. -->
+    <string name="domain_fields_rate_label">Rate</string>
+    <!-- Form label of a yes / no / not set switch telling whether the item is enabled. Max 30 characters. -->
+    <string name="domain_fields_enabled_label">Enabled</string>
+    <!-- Form label of a phone number, stored in international format. Max 30 characters. -->
+    <string name="domain_fields_phone_label">Phone</string>
+    <!-- Form label of the item's photos. Max 30 characters. -->
+    <string name="domain_fields_photos_label">Photos</string>
+    <!-- Form label of the item's recorded voice notes. Max 30 characters. -->
+    <string name="domain_fields_voice_notes_label">Voice notes</string>
+    <!-- Form label of a QR the user scans from a picture, e.g. on a delivery note. Never write "QR code"; use "QR" only. Max 30 characters. -->
+    <string name="domain_fields_reference_qr_label">Reference QR</string>
+    <!-- Form label of a linear barcode the user scans from a picture, e.g. on a product or package. Max 30 characters. -->
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

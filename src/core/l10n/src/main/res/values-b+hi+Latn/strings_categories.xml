@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Abhi koi shreni nahin</string>
+    <string name="categories_empty_body">Aapki jodi hui shreniyaan yahaan dikhengi. Har shreni ki up-shreniyaan ho sakti hain.</string>
+    <string name="categories_no_match">Aapki khoj se koi shreni mel nahin khaati.</string>
+    <string name="categories_new_title">Nayi shreni</string>
+    <string name="categories_name_label">Naam</string>
+    <string name="categories_parent_label">Mool shreni</string>
+    <string name="categories_parent_none">Koi nahin (sabse upar)</string>
+    <string name="categories_parent_locked">Is shreni ki up-shreniyaan hain, isliye yeh sabse upar rehti hai.</string>
+    <string name="categories_unsaved_body">Is shreni mein aapke badlaav abhi save nahin hue hain. Abhi bahar jaane par yeh kho jaayenge.</string>
+    <string name="categories_save_failed">Shreni save nahin ho saki. Phir se koshish karein.</string>
+    <string name="categories_missing">Yeh shreni ab maujood nahin hai.</string>
+    <string name="categories_delete_title">Yeh shreni hatayein?</string>
+    <string name="categories_delete_body">Iski up-shreniyaan bhi hat jaayengi. Records bane rahenge; ve bas in shreniyon se hat jaayenge. Ise wapas nahin kiya ja sakta.</string>
+    <string name="categories_delete_subcategories">Up-shreniyaan: %1$d</string>
+    <string name="categories_delete_items">Jude records: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Koi shreni nahin</string>
+    <string name="categories_item_choose">Shreniyaan chunein</string>
+</resources>

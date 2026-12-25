@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Tilni tanlang</string>
+    <string name="onboarding_continue">Davom etish</string>
+    <string name="onboarding_adult_title">Sizga 18 yosh toʻlganmi?</string>
+    <string name="onboarding_adult_body">Bu ilova faqat kattalar uchun. 18 yosh yoki undan katta ekaningizni tasdiqlang.</string>
+    <string name="onboarding_adult_yes">Ha, menga 18 yosh toʻlgan</string>
+    <string name="onboarding_adult_no">Yoʻq</string>
+    <string name="onboarding_not_adult_title">Faqat kattalar uchun</string>
+    <string name="onboarding_not_adult_body">Bu ilovadan foydalanish uchun 18 yosh yoki undan katta boʻlishingiz kerak.</string>
+    <string name="onboarding_close_app">Ilovani yopish</string>
+    <string name="onboarding_terms_title">Shartlar va maxfiylik</string>
+    <string name="onboarding_terms_body">Quyidagi har bir hujjatni oching va oʻqing. Qabul qilish tugmasini bosib, siz Foydalanish shartlariga rozilik bildirasiz va Maxfiylik siyosatini oʻqiganingizni tasdiqlaysiz.</string>
+    <string name="onboarding_terms_updated_title">Yangilangan shartlar</string>
+    <string name="onboarding_terms_updated_body">Huquqiy hujjatlarimiz oʻzgardi. Quyidagi har bir hujjatni oching va oʻqing, soʻng ilovadan foydalanishni davom ettirish uchun Qabul qilishni bosing.</string>
+    <string name="onboarding_terms_opened">Ochildi</string>
+    <string name="onboarding_terms_not_opened">Hali ochilmagan</string>
+    <string name="onboarding_terms_open_hint">Qabul qilish tugmasini yoqish uchun har bir hujjatni oching.</string>
+    <string name="onboarding_terms_accept">Qabul qilish</string>
+    <string name="onboarding_encryption_title">Maʼlumotlaringiz va shifrlash</string>
+    <string name="onboarding_encryption_body">Odatiy holda maʼlumotlaringiz shu qurilmada shifrlanmagan holda saqlanadi. Shifrlash kerak boʻlsa, maxfiy maʼlumotlarni kiritishdan oldin uni yoqing: bir marta shifrlanmagan holda saqlangan maʼlumotlarni keyinchalik qurilma xotirasidan ishonchli oʻchirib boʻlmaydi.</string>
+    <string name="onboarding_encryption_turn_on">Shifrlashni yoqish</string>
+    <string name="onboarding_encryption_not_now">Hozir emas</string>
+    <string name="onboarding_region_title">Mamlakat va valyuta</string>
+    <string name="onboarding_region_body">Raqamlar, sanalar va telefon raqamlari qanday koʻrsatilishini mamlakatingiz belgilaydi. Valyuta ilovadagi barcha summalar uchun ishlatiladi.</string>
+    <string name="onboarding_region_country_label">Mamlakat yoki hudud</string>
+    <string name="onboarding_region_currency_choose">Valyutani tanlash</string>
+</resources>

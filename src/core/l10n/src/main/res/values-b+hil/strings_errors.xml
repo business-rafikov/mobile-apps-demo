@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Puno na ang storage sang device. Maghaw-as sang lugar kag tilawi liwat.</string>
+    <string name="errors_save_failed">Indi ma-save. Tilawi liwat.</string>
+    <string name="errors_settings_unreadable">Indi mabasa ang settings. Tilawi liwat.</string>
+    <string name="errors_settings_reset">Naguba ang settings kag gin-reset na. Usisaa ini.</string>
+</resources>

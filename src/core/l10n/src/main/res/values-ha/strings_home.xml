@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Abubuwa</string>
+    <string name="home_section_tasks">Ayyuka</string>
+    <string name="home_section_contacts">Lambobin sadarwa</string>
+    <string name="home_section_groups">Ƙungiyoyi</string>
+    <string name="home_section_categories">Rukunai</string>
+    <string name="home_section_locations">Wurare</string>
+    <string name="home_section_settings">Saituna</string>
+    <string name="home_action_new_item">Sabon abu</string>
+</resources>

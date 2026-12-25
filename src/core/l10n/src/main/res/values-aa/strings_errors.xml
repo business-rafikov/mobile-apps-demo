@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Qalat dirbisso buxa kuuqeh. Buxa baxxisak qaagidih gid.</string>
+    <string name="errors_save_failed">Dacrisuh duddumewa. Qaagidih gid.</string>
+    <string name="errors_settings_unreadable">Ciggiile takriyam ma duddinta. Qaagidih gid.</string>
+    <string name="errors_settings_reset">Ciggiile baytehiik qaagissen. Ken wagit.</string>
+</resources>

@@ -1,0 +1,6 @@
+# Debug logging of the app and its libraries is stripped from release builds (claude/main/privacy-legal.md, *Logging*).
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+    public static int i(...);
+}

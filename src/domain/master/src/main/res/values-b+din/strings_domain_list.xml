@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_list_sort_newest">Ke yam tueŋ</string>
+    <string name="domain_list_sort_oldest">Ke dhiɔ̈p tueŋ</string>
+    <string name="domain_list_sort_title">Rin A–Z</string>
+</resources>

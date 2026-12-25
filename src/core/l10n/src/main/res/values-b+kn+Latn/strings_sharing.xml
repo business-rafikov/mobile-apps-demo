@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Innashtu…</string>
+    <string name="sharing_target_save">Saadhanadalli ulisi</string>
+    <string name="sharing_subject">%1$s – data raphtu, %2$s</string>
+    <string name="sharing_body">Lagattisida file: %2$s, daakhalegalu: %1$d</string>
+    <string name="sharing_large_file">Ee file doddadu (%1$s). Halavu email sevegalu 20 MBginta dodda lagattugalannu sveekarisuvudilla.</string>
+    <string name="sharing_app_missing">Ee app tereyalaagalilla. Berondannu aarisi.</string>
+    <string name="sharing_file_expired">File eega labhyavilla. Matte rachisi.</string>
+    <string name="sharing_saved">File ulisalaagide</string>
+    <string name="sharing_save_failed">File ulisalaagalilla. Matte prayatnisi.</string>
+    <string name="sharing_history_title">Raphtu mattu hanchida filegalu</string>
+    <string name="sharing_history_empty">Innoo filegalilla</string>
+    <string name="sharing_history_note">File talupideye endu ee patti torisuvudilla.</string>
+    <string name="sharing_history_other_app">Bere app</string>
+    <string name="sharing_history_encrypted">Encrypt maadalaagide</string>
+</resources>

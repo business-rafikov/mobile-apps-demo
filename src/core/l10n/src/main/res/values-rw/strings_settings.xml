@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Rusange</string>
+    <string name="settings_section_data">Amakuru</string>
+    <string name="settings_language">Ururimi rwa porogaramu</string>
+    <string name="settings_system_default">Uko sisitemu iri</string>
+    <string name="settings_region">Imiterere y\'akarere</string>
+    <string name="settings_theme">Insanganyamatsiko</string>
+    <string name="settings_theme_light">Urumuri</string>
+    <string name="settings_theme_dark">Umwijima</string>
+    <string name="settings_currency_change">Amafaranga yamaze kwandikwa agumana imibare imwe, yerekanwa gusa mu ifaranga rishya.</string>
+    <string name="settings_icon_style">Uburyo bw\'udushushondanga</string>
+    <string name="settings_icon_multicolored">Amabara menshi</string>
+    <string name="settings_icon_black_white">Umukara n\'umweru</string>
+    <string name="settings_export_format">Imiterere isanzwe</string>
+    <string name="settings_export_delimiter">Igitandukanya CSV</string>
+    <string name="settings_delimiter_region">Hakurikijwe akarere</string>
+    <string name="settings_delimiter_comma">Akitso (,)</string>
+    <string name="settings_delimiter_semicolon">Akabago n\'akitso (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Ururimi rwo kohereza</string>
+    <string name="settings_same_as_app">Nk\'uko porogaramu iri</string>
+    <string name="settings_export_region">Imiterere y\'akarere yo kohereza</string>
+    <string name="settings_export_machine">Bya mudasobwa (ISO)</string>
+    <string name="settings_export_value_keys">Shyiramo kode z\'agaciro</string>
+    <string name="settings_export_recipient">Uwakira imeyili usanzwe</string>
+    <string name="settings_export_subject">Insanganyamatsiko ya imeyili</string>
+    <string name="settings_export_notice">Erekana itangazo ry\'ibanga mbere yo kohereza</string>
+    <string name="settings_search_accents">Gushakisha ntikwita ku tumenyetso tw\'ijwi</string>
+</resources>

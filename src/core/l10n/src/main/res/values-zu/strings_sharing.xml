@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">I-imeyili</string>
+    <string name="sharing_target_more">Okunye…</string>
+    <string name="sharing_target_save">Londoloza kudivayisi</string>
+    <string name="sharing_subject">%1$s – ukukhishwa kwedatha, %2$s</string>
+    <string name="sharing_body">Ifayela elinanyathiselwe: %2$s, amarekhodi: %1$d</string>
+    <string name="sharing_large_file">Leli fayela likhulu (%1$s). Amasevisi amaningi e-imeyili ayanqaba okungaphezu kuka-20 MB.</string>
+    <string name="sharing_app_missing">Le app ayikwazanga ukuvuleka. Khetha enye.</string>
+    <string name="sharing_file_expired">Ifayela alisekho. Lakhe futhi.</string>
+    <string name="sharing_saved">Ifayela lilondoloziwe</string>
+    <string name="sharing_save_failed">Ifayela alikwazanga ukulondolozwa. Zama futhi.</string>
+    <string name="sharing_history_title">Amafayela athunyelwe nabiwe</string>
+    <string name="sharing_history_empty">Awekho amafayela okwamanje</string>
+    <string name="sharing_history_note">Lolu hlu alubonisi ukuthi ifayela lifikile yini.</string>
+    <string name="sharing_history_other_app">Olunye uhlelo</string>
+    <string name="sharing_history_encrypted">Kubethelwe</string>
+</resources>

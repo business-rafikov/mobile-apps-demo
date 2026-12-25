@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">ምትኬ ፍጠር</string>
+    <string name="data_backup_content">ምትኬው ሁሉንም መዝገቦችዎን፣ ፎቶዎችዎንና የድምፅ ቅንጥቦችዎን ይዟል፤ ቅንብሮችን ግን አይይዝም።</string>
+    <string name="data_operation_running">ሌላ ተግባር ገና እየሠራ ነው። እስኪጨርስ ይጠብቁ።</string>
+    <string name="data_restore">ከምትኬ መልስ</string>
+    <string name="data_restore_choose">የምትኬ ፋይል ይምረጡ</string>
+    <string name="data_restore_wrong_password">የይለፍ ቃሉ ትክክል አይደለም</string>
+    <string name="data_restore_not_backup">ይህ ፋይል ተበላሽቷል ወይም የዚህ መተግበሪያ ምትኬ አይደለም።</string>
+    <string name="data_restore_newer">ይህ ምትኬ በአዲስ የመተግበሪያው ስሪት የተሠራ ነው። መጀመሪያ መተግበሪያውን ያዘምኑ።</string>
+    <string name="data_restore_merge">ወደ ነባሩ ውሂብ ጨምር</string>
+    <string name="data_restore_merge_text">መዝገቡ በሁለቱም ውስጥ ካለ፣ በመጨረሻ የተለወጠው ስሪት ይቀመጣል።</string>
+    <string name="data_restore_replace">ነባሩን ውሂብ ተካ</string>
+    <string name="data_restore_replace_text">አሁን በመተግበሪያው ውስጥ ያለው ውሂብ ሁሉ መጀመሪያ ይሰረዛል።</string>
+    <string name="data_restore_done">ምትኬው ተመልሷል።</string>
+    <string name="data_restore_links">ከስልክ እውቂያ ጋር ከእንግዲህ ያልተገናኙ እውቂያዎች፦ %1$d</string>
+    <string name="data_retention_keep">መዝገቦችን የማቆያ ጊዜ</string>
+    <string name="data_retention_forever">ለዘላለም</string>
+    <string name="data_retention_custom">ብጁ የቀናት ብዛት</string>
+    <string name="data_retention_interval">ጊዜያቸው ያለፈ መዝገቦችን ሰርዝ</string>
+    <string name="data_interval_daily">በየቀኑ</string>
+    <string name="data_interval_weekly">በየሳምንቱ</string>
+    <string name="data_interval_biweekly">በየ2 ሳምንቱ</string>
+    <string name="data_interval_monthly">በየወሩ (30 ቀናት)</string>
+    <string name="data_retention_tasks">ጊዜያቸው ያለፈ ተግባራትን ሰርዝ</string>
+    <string name="data_retention_count">አሁን የሚሰረዙ መዝገቦች፦ %1$s</string>
+    <string name="data_retention_count_tasks">አሁን የሚሰረዙ ተግባራት፦ %1$s</string>
+    <string name="data_retention_notice">በብዙ አገሮች የግብርና የሂሳብ ሕጎች የንግድ መዝገቦች ለበርካታ ዓመታት እንዲቆዩ ይጠይቃሉ። እነሱን የማክበር ኃላፊነት የእርስዎ ነው።</string>
+    <string name="data_reminder">የምትኬ አስታዋሽ</string>
+    <string name="data_reminder_off">ጠፍቷል</string>
+    <string name="data_reminder_text">ለተወሰነ ጊዜ ምትኬ አልተፈጠረም። ይህ መሣሪያ ቢጠፋ ወይም ቢበላሽ ውሂብዎም ይጠፋል።</string>
+    <string name="data_delete_all">ሁሉንም ውሂብ ሰርዝ</string>
+    <string name="data_delete_all_text">የዚህ መተግበሪያ ሁሉም ውሂብና ቅንብሮች ከዚህ መሣሪያ ይሰረዛሉ። ያስቀመጧቸው ወይም የላኳቸው ፋይሎች ይቆያሉ።</string>
+    <string name="data_storage_alert">ማከማቻው ሊሞላ ነው፦ %1$s ነፃ ነው። በዚህ ፍጥነት በቅርቡ ሊያልቅ ይችላል። ቦታ ያስለቅቁ፣ ወይም ምትኬ ፈጥረው የቆዩ መዝገቦችን ይሰርዙ ወይም “%2$s”ን ያሳጥሩ።</string>
+    <string name="data_storage_settings">የማከማቻ ቅንብሮች</string>
+    <string name="data_settings_open">የውሂብ ቅንብሮች</string>
+    <string name="data_storage_close">ዝጋ</string>
+    <string name="data_damaged">የዚህ መተግበሪያ ውሂብ ተበላሽቷል። ምንም አልተሰረዘም።</string>
+</resources>

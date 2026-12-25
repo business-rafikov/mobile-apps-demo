@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Belum ada tugas</string>
+    <string name="tasks_empty_body">Tugas yang Anda tambahkan akan muncul di sini.</string>
+    <string name="tasks_no_match">Tidak ada tugas yang cocok dengan filter Anda.</string>
+    <string name="tasks_new_title">Tugas baru</string>
+    <string name="tasks_show_done">Tampilkan tugas selesai</string>
+    <string name="tasks_description_label">Deskripsi</string>
+    <string name="tasks_details_label">Rincian</string>
+    <string name="tasks_severity_label">Tingkat kepentingan</string>
+    <string name="tasks_severity_standard">Biasa</string>
+    <string name="tasks_severity_important">Penting</string>
+    <string name="tasks_severity_critical">Kritis</string>
+    <string name="tasks_type_task">Tugas</string>
+    <string name="tasks_type_issue">Masalah</string>
+    <string name="tasks_deadline_label">Tenggat</string>
+    <string name="tasks_cost_label">Biaya</string>
+    <string name="tasks_done_label">Selesai</string>
+    <string name="tasks_assignee_label">Penanggung jawab</string>
+    <string name="tasks_assignee_choose">Pilih penanggung jawab</string>
+    <string name="tasks_item_choose">Pilih tugas</string>
+</resources>

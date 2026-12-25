@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">电子邮件</string>
+    <string name="sharing_target_more">更多…</string>
+    <string name="sharing_target_save">保存到设备</string>
+    <string name="sharing_subject">%1$s – 数据导出，%2$s</string>
+    <string name="sharing_body">附件：%2$s，记录：%1$d</string>
+    <string name="sharing_large_file">此文件较大（%1$s）。许多电子邮件服务会拒收超过 20 MB 的附件。</string>
+    <string name="sharing_app_missing">无法打开此应用。请选择其他应用。</string>
+    <string name="sharing_file_expired">文件已不可用。请重新创建。</string>
+    <string name="sharing_saved">文件已保存</string>
+    <string name="sharing_save_failed">无法保存文件。请重试。</string>
+    <string name="sharing_history_title">导出和分享的文件</string>
+    <string name="sharing_history_empty">暂无文件</string>
+    <string name="sharing_history_note">此列表不显示文件是否送达。</string>
+    <string name="sharing_history_other_app">其他应用</string>
+    <string name="sharing_history_encrypted">已加密</string>
+</resources>

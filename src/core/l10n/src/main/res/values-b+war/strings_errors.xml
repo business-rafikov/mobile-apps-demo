@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Puno na an storage han device. Pagwagtang hin lugar ngan utroha.</string>
+    <string name="errors_save_failed">Diri na-save. Utroha.</string>
+    <string name="errors_settings_unreadable">Diri mabasa an settings. Utroha.</string>
+    <string name="errors_settings_reset">Naguba an settings ngan gin-reset na. Usisaha ini.</string>
+</resources>

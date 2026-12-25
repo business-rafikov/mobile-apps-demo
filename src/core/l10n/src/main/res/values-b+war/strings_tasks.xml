@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Waray pa buruhaton</string>
+    <string name="tasks_empty_body">Makikita dinhi an mga buruhaton nga imo igindudugang.</string>
+    <string name="tasks_no_match">Waray buruhaton nga naangay ha imo filter.</string>
+    <string name="tasks_new_title">Bag-o nga buruhaton</string>
+    <string name="tasks_show_done">Ipakita an mga tapos na nga buruhaton</string>
+    <string name="tasks_description_label">Deskripsyon</string>
+    <string name="tasks_details_label">Mga detalye</string>
+    <string name="tasks_severity_label">Kabug-aton</string>
+    <string name="tasks_severity_standard">Kasagaran</string>
+    <string name="tasks_severity_important">Importante</string>
+    <string name="tasks_severity_critical">Kritikal</string>
+    <string name="tasks_type_task">Buruhaton</string>
+    <string name="tasks_type_issue">Problema</string>
+    <string name="tasks_deadline_label">Kataposan nga adlaw</string>
+    <string name="tasks_cost_label">Gasto</string>
+    <string name="tasks_done_label">Tapos na</string>
+    <string name="tasks_assignee_label">Gintugyanan</string>
+    <string name="tasks_assignee_choose">Pagpili hin tutugyanan</string>
+    <string name="tasks_item_choose">Pagpili hin mga buruhaton</string>
+</resources>

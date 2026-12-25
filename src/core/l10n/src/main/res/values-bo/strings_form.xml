@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">འདི་ཁ་པར་ཨང་གྲངས་ཡང་དག་པ་ཞིག་མིན། དེ་བཅོས་སམ། ཡང་ན་དེའི་རྒྱལ་ཁབ་འདེམས་ནས་ལྷག་པའི་ཨང་གྲངས་སུབ་རོགས།</string>
+    <string name="form_phone_country_choose">རྒྱལ་ཁབ་འདེམས།</string>
+    <string name="form_phone_country_title">ཨང་གྲངས་ཀྱི་རྒྱལ་ཁབ།</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">ཉེ་ཆར་བེད་སྤྱོད་བྱས་པ།</string>
+    <string name="form_phone_country_all">རྒྱལ་ཁབ་དང་ས་ཁུལ་ཡོངས།</string>
+    <string name="form_error_required">ངེས་པར་དུ་དགོས།</string>
+    <string name="form_error_not_a_number">ཨང་གྲངས་ཤིག་འཇུག་རོགས།</string>
+    <string name="form_error_ambiguous_number">ཨང་གྲངས་འདི་གསལ་པོ་མེད། ཚེག་ཕྲན་ལ་ %1$s བེད་སྤྱོད་བྱེད་པ་དང་། སྟོང་ཕྲག་གི་དབྱེ་རྟགས་མ་འཇུག</string>
+    <string name="form_error_format">རྣམ་གཞག་ནོར་འདུག</string>
+    <string name="form_error_below_min">ཉུང་མཐར་ %1$s དགོས།</string>
+    <string name="form_error_above_max">མང་མཐར་ %1$s ལས་མི་འདའ་དགོས།</string>
+    <string name="form_error_phone_characters">ཨང་གྲངས་དང་ +། བར་སྟོང་། ཐིག་ཕྲན་དང་སྒོར་རྟགས་ཁོ་ན་བེད་སྤྱོད་བྱོས།</string>
+    <string name="form_error_email">name@example.com ལྟ་བུའི་གློག་འཕྲིན་ཁ་བྱང་འཇུག་རོགས།</string>
+    <string name="form_error_no_currency">དངུལ་ལོར་གཏན་འཁེལ་བྱས་མེད། སྒྲིག་འགོད་ནང་གཅིག་འདེམས་རོགས།</string>
+    <string name="form_error_scan">code འདི་བེད་སྤྱོད་བྱེད་མི་ཐུབ། ཡང་བསྐྱར་ཀློག་རོགས།</string>
+    <string name="form_error_value">གྲངས་ཐང་འདི་བེད་སྤྱོད་བྱེད་མི་ཐུབ། ཡང་བསྐྱར་འཇུག་རོགས།</string>
+    <string name="form_error_messenger_no_phone">ཞབས་ཞུ་འདིས་ཁ་པར་ཨང་གྲངས་ཀྱིས་མི་འཚོལ་གྱི་མེད། སྤྱོད་མཁན་མིང་འཇུག་རོགས།</string>
+    <string name="form_error_messenger_username">སྤྱོད་མཁན་མིང་འམ་ ID འདི་ཞབས་ཞུ་འདིར་ནོར་འདུག</string>
+    <string name="form_error_messenger_link">སྦྲེལ་མཐུད་འདི་ཞབས་ཞུ་འདིའི་སྒེར་གྱི་ཡིག་ཆའི་སྦྲེལ་མཐུད་མིན།</string>
+    <string name="form_error_messenger_workspace">workspace ཡི་མིང་དེའི་ཁ་བྱང་ནས་འཇུག་རོགས། (name.slack.com)</string>
+    <string name="form_error_messenger_name">messenger ཡི་མིང་འཇུག་རོགས། (ཡི་གེ་ 50 བར།)</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">ཉུང་མཐར་ཡི་གེ་ %d འཇུག་རོགས།</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">མང་མཐར་ཡི་གེ་ %d བེད་སྤྱོད་བྱོས།</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">མང་མཐར་ཚེག་ཕྲན་གྱི་ཨང་གྲངས་ %d བེད་སྤྱོད་བྱོས།</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">ཉུང་མཐར་འདེམས་ཀ་ %d འདེམས་རོགས།</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">མང་མཐར་འདེམས་ཀ་ %d འདེམས་རོགས།</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">གཏན་འཁེལ་མེད།</string>
+    <string name="form_boolean_yes">ཡིན།</string>
+    <string name="form_boolean_no">མིན།</string>
+    <string name="form_action_clear">སུབ་པ།</string>
+    <string name="form_time_title">དུས་ཚོད་འདེམས།</string>
+    <string name="form_currency_title">དངུལ་ལོར།</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">ཁ་པར་ཨང་གྲངས།</string>
+    <string name="form_messenger_kind_username">སྤྱོད་མཁན་མིང་།</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ཚོགས་མི་ ID</string>
+    <string name="form_scan_none">ད་དུང་ཅི་ཡང་ཀློག་མེད།</string>
+    <string name="form_scan_read">པར་ནས་ཀློག</string>
+    <string name="form_scan_read_again">ཡང་བསྐྱར་ཀློག</string>
+    <string name="form_scan_format">རྣམ་གཞག %1$s</string>
+    <string name="form_photos_label">པར</string>
+    <string name="form_clips_label">སྒྲ་ཆ</string>
+</resources>

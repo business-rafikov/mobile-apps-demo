@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Baliak</string>
+    <string name="common_busy">Sadang bakarajo…</string>
+    <string name="common_busy_still_working">Masih bakarajo. Iko bisa agak lamo.</string>
+    <string name="common_action_ok">OK</string>
+    <string name="common_action_cancel">Batal</string>
+    <string name="common_search_label">Cari</string>
+    <string name="common_search_nothing_found">Indak ado nan basobok</string>
+    <string name="common_action_retry">Cubo baliak</string>
+    <string name="common_action_home">Baranda</string>
+    <string name="common_action_filter">Saring</string>
+    <string name="common_action_add_new">Tambah baru</string>
+    <string name="common_action_delete">Hapuih</string>
+    <string name="common_action_done">Salasai</string>
+    <string name="common_action_export">Ekspor</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Sadang dibatalkan…</string>
+    <string name="common_progress_cancel_title">Baranti kini?</string>
+    <string name="common_progress_cancel_body">Nan alah dikarajoan ka dibuang.</string>
+    <string name="common_progress_cancel_confirm">Baranti</string>
+    <string name="common_progress_cancel_keep">Taruihkan</string>
+</resources>

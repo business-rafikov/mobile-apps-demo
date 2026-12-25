@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Бичлэг алга байна</string>
+    <string name="records_empty_body_add">Таны нэмсэн бичлэгүүд энд харагдана.</string>
+    <string name="records_load_failed">Бичлэгүүдийг ачаалж чадсангүй.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Эрэмбэ: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Бүгд</string>
+    <string name="records_no_match">Таны хайлт эсвэл шүүлтүүрт тохирох бичлэг алга.</string>
+    <string name="records_clear_search_and_filters">Хайлт, шүүлтүүрийг арилгах</string>
+    <string name="records_delete_title">Энэ бичлэгийг устгах уу?</string>
+    <string name="records_delete_body">Түүний зураг, аудио клип, холбоос болон хадгалаагүй өөрчлөлт мөн устна. Үүнийг буцаах боломжгүй.</string>
+    <string name="records_delete_photos">Зураг: %1$d</string>
+    <string name="records_delete_clips">Аудио клип: %1$d</string>
+    <string name="records_delete_many_title">Сонгосон бичлэгүүдийг устгах уу?</string>
+    <string name="records_delete_many_body">Тэдгээрийн зураг, аудио клип, холбоос болон хадгалаагүй өөрчлөлт мөн устна. Үүнийг буцаах боломжгүй.</string>
+    <string name="records_selected_count">Сонгосон: %1$d</string>
+    <string name="records_select_all">Бүгдийг сонгох</string>
+    <string name="records_delete_failed">Устгаж чадсангүй. Дахин оролдоно уу.</string>
+    <string name="records_missing">Энэ бичлэг байхгүй болсон.</string>
+    <string name="records_item_none">Бичлэг алга</string>
+    <string name="records_item_choose">Бичлэг сонгох</string>
+    <string name="records_filter_more">Бусад шүүлтүүр</string>
+    <string name="records_filter_form_body">Таны ашигласан бүлэг бүрт дор хаяж нэг сонголтод тохирох бичлэгийг харуулна. Ангилалд түүний дэд ангиллууд багтана.</string>
+    <string name="records_filter_task_types">Даалгаврын төрөл</string>
+    <string name="records_filter_apply">Бичлэг харуулах</string>
+</resources>

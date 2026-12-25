@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Hali joy yoʻq</string>
+    <string name="locations_no_match">Filtringizga mos joy yoʻq.</string>
+    <string name="locations_new_title">Yangi joy</string>
+    <string name="locations_coordinates_label">Koordinatalar</string>
+    <string name="locations_coordinates_get">Koordinatalarni olish</string>
+    <string name="locations_latitude">Kenglik</string>
+    <string name="locations_longitude">Uzunlik</string>
+    <string name="locations_accuracy">Aniqlik</string>
+    <string name="locations_accuracy_meters">Aniqlik (m)</string>
+    <string name="locations_measured">O\'lchangan vaqt</string>
+    <string name="locations_coordinates_explanation">Ilova bu qurilmaning joylashuvini 30 soniyagacha oʻqiydi va eng aniq natijani saqlaydi.</string>
+    <string name="locations_precise">Aniq</string>
+    <string name="locations_approximate">Taxminiy</string>
+    <string name="locations_failed">Joylashuvni aniqlab boʻlmadi.</string>
+    <string name="locations_off">Bu qurilmada joylashuv oʻchirilgan.</string>
+    <string name="locations_permission_off">Ilova bu qurilmaning joylashuvidan foydalana olmaydi. Sozlamalarda ruxsat berishingiz mumkin.</string>
+    <string name="locations_item_choose">Joylarni tanlash</string>
+</resources>

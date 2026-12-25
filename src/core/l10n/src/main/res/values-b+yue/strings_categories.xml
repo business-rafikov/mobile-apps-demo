@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">仲未有類別</string>
+    <string name="categories_empty_body">你加入嘅類別會喺度顯示。每個類別都可以有子類別。</string>
+    <string name="categories_no_match">冇類別符合你嘅搜尋。</string>
+    <string name="categories_new_title">新類別</string>
+    <string name="categories_name_label">名稱</string>
+    <string name="categories_parent_label">上層類別</string>
+    <string name="categories_parent_none">冇（最上層）</string>
+    <string name="categories_parent_locked">呢個類別有子類別，所以會留喺最上層。</string>
+    <string name="categories_unsaved_body">你對呢個類別嘅修改仲未儲存。如果你而家離開，修改會冇咗。</string>
+    <string name="categories_save_failed">儲存唔到類別。請再試一次。</string>
+    <string name="categories_missing">呢個類別已經唔存在。</string>
+    <string name="categories_delete_title">刪除呢個類別？</string>
+    <string name="categories_delete_body">佢嘅子類別都會一齊刪除。記錄會保留，只係唔再屬於呢啲類別。呢個動作冇得還原。</string>
+    <string name="categories_delete_subcategories">子類別：%1$d</string>
+    <string name="categories_delete_items">相關記錄：%1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">冇類別</string>
+    <string name="categories_item_choose">揀類別</string>
+</resources>

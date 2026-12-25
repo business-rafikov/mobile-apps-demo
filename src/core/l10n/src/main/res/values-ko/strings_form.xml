@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">올바른 전화번호가 아닙니다. 수정하거나, 국가를 선택하고 불필요한 숫자를 지우세요.</string>
+    <string name="form_phone_country_choose">국가 선택</string>
+    <string name="form_phone_country_title">번호의 국가</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">최근 사용</string>
+    <string name="form_phone_country_all">모든 국가 및 지역</string>
+    <string name="form_error_required">필수</string>
+    <string name="form_error_not_a_number">숫자를 입력하세요.</string>
+    <string name="form_error_ambiguous_number">이 숫자는 모호합니다. 소수점은 %1$s을(를) 사용하고 천 단위 구분 기호는 넣지 마세요.</string>
+    <string name="form_error_format">형식이 올바르지 않습니다.</string>
+    <string name="form_error_below_min">%1$s 이상이어야 합니다.</string>
+    <string name="form_error_above_max">%1$s 이하여야 합니다.</string>
+    <string name="form_error_phone_characters">숫자, +, 공백, 하이픈, 괄호만 사용하세요.</string>
+    <string name="form_error_email">name@example.com 같은 이메일 주소를 입력하세요.</string>
+    <string name="form_error_no_currency">통화가 설정되지 않았습니다. 설정에서 선택하세요.</string>
+    <string name="form_error_scan">이 코드는 사용할 수 없습니다. 다시 읽으세요.</string>
+    <string name="form_error_value">이 값은 사용할 수 없습니다. 다시 입력하세요.</string>
+    <string name="form_error_messenger_no_phone">이 서비스는 전화번호로 사용자를 찾지 않습니다. 사용자 이름을 입력하세요.</string>
+    <string name="form_error_messenger_username">이 사용자 이름 또는 ID는 이 서비스에서 유효하지 않습니다.</string>
+    <string name="form_error_messenger_link">이 링크는 이 서비스의 프로필 링크가 아닙니다.</string>
+    <string name="form_error_messenger_workspace">주소에 있는 워크스페이스 이름을 입력하세요(name.slack.com).</string>
+    <string name="form_error_messenger_name">메신저 이름을 입력하세요(최대 50자).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="other">%d자 이상 입력하세요.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="other">최대 %d자까지 입력하세요.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="other">소수점 이하 %d자리까지 입력하세요.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="other">%d개 이상 선택하세요.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="other">최대 %d개까지 선택하세요.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">설정 안 함</string>
+    <string name="form_boolean_yes">예</string>
+    <string name="form_boolean_no">아니요</string>
+    <string name="form_action_clear">지우기</string>
+    <string name="form_time_title">시간 선택</string>
+    <string name="form_currency_title">통화</string>
+    <string name="form_currency_value">%1$s(%2$s)</string>
+    <string name="form_messenger_kind_phone">전화번호</string>
+    <string name="form_messenger_kind_username">사용자 이름</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">메신저</string>
+    <string name="form_messenger_workspace_label">워크스페이스</string>
+    <string name="form_messenger_member_id_label">멤버 ID</string>
+    <string name="form_scan_none">아직 읽지 않음</string>
+    <string name="form_scan_read">사진에서 읽기</string>
+    <string name="form_scan_read_again">다시 읽기</string>
+    <string name="form_scan_format">형식: %1$s</string>
+    <string name="form_photos_label">사진</string>
+    <string name="form_clips_label">오디오 클립</string>
+</resources>

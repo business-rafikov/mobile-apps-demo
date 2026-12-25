@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="form_phone_error_invalid">A si nomboro ya founu i shumaho. I lulamisani, kana ni khethe shango ḽayo ni bvise nomboro dzo engedzeaho.</string>
+    <string name="form_phone_country_choose">Khethani shango</string>
+    <string name="form_phone_country_title">Shango ḽa nomboro</string>
+    <string name="form_phone_country_value">%1$s %2$s</string>
+    <string name="form_phone_country_recent">Zwo shumiswaho zwino</string>
+    <string name="form_phone_country_all">Mashango oṱhe na zwipiḓa</string>
+    <string name="form_error_required">Zwi a ṱoḓea</string>
+    <string name="form_error_not_a_number">Dzhenisani nomboro.</string>
+    <string name="form_error_ambiguous_number">Nomboro iyi a i pfali. Shumisani %1$s kha desimala ni songo shumisa zwikhala zwa zwigidi.</string>
+    <string name="form_error_format">Fomete a i shumi.</string>
+    <string name="form_error_below_min">I fanela u vha %1$s nga u ṱhukhusa.</string>
+    <string name="form_error_above_max">I fanela u vha %1$s nga u hulisa.</string>
+    <string name="form_error_phone_characters">Shumisani nomboro, +, zwikhala, madeshe na mabulakete fhedzi.</string>
+    <string name="form_error_email">Dzhenisani ḓiresi ya imeiḽi i ngaho name@example.com.</string>
+    <string name="form_error_no_currency">A hu na tshelede yo vhetshelwaho. Khethani kha Dzisethingi.</string>
+    <string name="form_error_scan">Code iyi a i shumiswi. I vhaleni hafhu.</string>
+    <string name="form_error_value">Ndeme iyi a i shumiswi. I dzhenisani hafhu.</string>
+    <string name="form_error_messenger_no_phone">Tshumelo iyi a i wani vhathu nga nomboro ya founu. Dzhenisani dzina ḽa mushumisi.</string>
+    <string name="form_error_messenger_username">Dzina ḽa mushumisi kana ID iyi a i shumi kha tshumelo iyi.</string>
+    <string name="form_error_messenger_link">Ulu luvhone a si lwa phurofaiḽi ya tshumelo iyi.</string>
+    <string name="form_error_messenger_workspace">Dzhenisani dzina ḽa workspace u bva kha ḓiresi yayo (name.slack.com).</string>
+    <string name="form_error_messenger_name">Dzhenisani dzina ḽa messenger (u swika kha maṅwalwa a 50).</string>
+    <plurals name="form_error_too_short">
+        <item quantity="one">Dzhenisani ḽiṅwalwa ḽi %d nga u ṱhukhusa.</item>
+        <item quantity="other">Dzhenisani maṅwalwa a %d nga u ṱhukhusa.</item>
+    </plurals>
+    <plurals name="form_error_too_long">
+        <item quantity="one">Shumisani ḽiṅwalwa ḽi %d nga u hulisa.</item>
+        <item quantity="other">Shumisani maṅwalwa a %d nga u hulisa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_decimals">
+        <item quantity="one">Shumisani fhethu ha desimala hu %d nga u hulisa.</item>
+        <item quantity="other">Shumisani fhethu ha desimala hu %d nga u hulisa.</item>
+    </plurals>
+    <plurals name="form_error_too_few_selected">
+        <item quantity="one">Khethani khetho i %d nga u ṱhukhusa.</item>
+        <item quantity="other">Khethani khetho dza %d nga u ṱhukhusa.</item>
+    </plurals>
+    <plurals name="form_error_too_many_selected">
+        <item quantity="one">Khethani khetho i %d nga u hulisa.</item>
+        <item quantity="other">Khethani khetho dza %d nga u hulisa.</item>
+    </plurals>
+    <string name="form_label_required">%1$s *</string>
+    <string name="form_value_not_set">A zwo ngo vhetshelwa</string>
+    <string name="form_boolean_yes">Ee</string>
+    <string name="form_boolean_no">Hai</string>
+    <string name="form_action_clear">Bvisani</string>
+    <string name="form_time_title">Khethani tshifhinga</string>
+    <string name="form_currency_title">Tshelede</string>
+    <string name="form_currency_value">%1$s (%2$s)</string>
+    <string name="form_messenger_kind_phone">Nomboro ya founu</string>
+    <string name="form_messenger_kind_username">Dzina ḽa mushumisi</string>
+    <string name="form_messenger_kind_id">ID</string>
+    <string name="form_messenger_name_label">Messenger</string>
+    <string name="form_messenger_workspace_label">Workspace</string>
+    <string name="form_messenger_member_id_label">ID ya murado</string>
+    <string name="form_scan_none">A hu athu vhalwa tshithu</string>
+    <string name="form_scan_read">Vhalani u bva kha tshifanyiso</string>
+    <string name="form_scan_read_again">Vhalani hafhu</string>
+    <string name="form_scan_format">Fomete: %1$s</string>
+    <string name="form_photos_label">Zwifanyiso</string>
+    <string name="form_clips_label">Zwipiḓa zwa mubvumo</string>
+</resources>

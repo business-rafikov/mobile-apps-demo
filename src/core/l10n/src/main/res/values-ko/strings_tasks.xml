@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">아직 작업이 없습니다</string>
+    <string name="tasks_empty_body">추가한 작업이 여기에 표시됩니다.</string>
+    <string name="tasks_no_match">필터와 일치하는 작업이 없습니다.</string>
+    <string name="tasks_new_title">새 작업</string>
+    <string name="tasks_show_done">완료된 작업 표시</string>
+    <string name="tasks_description_label">설명</string>
+    <string name="tasks_details_label">세부 정보</string>
+    <string name="tasks_severity_label">중요도</string>
+    <string name="tasks_severity_standard">보통</string>
+    <string name="tasks_severity_important">중요</string>
+    <string name="tasks_severity_critical">긴급</string>
+    <string name="tasks_type_task">작업</string>
+    <string name="tasks_type_issue">문제</string>
+    <string name="tasks_deadline_label">마감일</string>
+    <string name="tasks_cost_label">비용</string>
+    <string name="tasks_done_label">완료됨</string>
+    <string name="tasks_assignee_label">담당자</string>
+    <string name="tasks_assignee_choose">담당자 선택</string>
+    <string name="tasks_item_choose">작업 선택</string>
+</resources>

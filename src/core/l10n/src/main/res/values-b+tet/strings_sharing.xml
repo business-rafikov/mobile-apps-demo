@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Tan…</string>
+    <string name="sharing_target_save">Rai iha ekipamentu</string>
+    <string name="sharing_subject">%1$s – esportasaun dadus, %2$s</string>
+    <string name="sharing_body">Ficheiru anexu: %2$s, rejistu: %1$d</string>
+    <string name="sharing_large_file">Ficheiru ne\'e boot (%1$s). Servisu email barak la simu anexu liu 20 MB.</string>
+    <string name="sharing_app_missing">La bele loke aplikasaun ne\'e. Hili seluk.</string>
+    <string name="sharing_file_expired">Ficheiru la iha ona. Kria fali.</string>
+    <string name="sharing_saved">Ficheiru rai ona</string>
+    <string name="sharing_save_failed">La bele rai ficheiru. Koko fali.</string>
+    <string name="sharing_history_title">Fixeiru esporta no fahe ona</string>
+    <string name="sharing_history_empty">Seidauk iha fixeiru</string>
+    <string name="sharing_history_note">Lista ne\'e la hatudu se fixeiru to\'o ona ka lae.</string>
+    <string name="sharing_history_other_app">Aplikasaun seluk</string>
+    <string name="sharing_history_encrypted">Enkriptadu</string>
+</resources>

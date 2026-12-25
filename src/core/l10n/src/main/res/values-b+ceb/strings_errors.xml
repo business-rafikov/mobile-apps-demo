@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Puno na ang storage sa device. Paghawan og luna ug sulayi pag-usab.</string>
+    <string name="errors_save_failed">Napakyas ang pag-save. Sulayi pag-usab.</string>
+    <string name="errors_settings_unreadable">Dili mabasa ang settings. Sulayi pag-usab.</string>
+    <string name="errors_settings_reset">Nadaot ang settings ug gi-reset na. Susiha kini.</string>
+</resources>

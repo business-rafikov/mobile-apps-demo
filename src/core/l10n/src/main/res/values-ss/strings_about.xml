@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code luphawu lwekuhweba lolubhalisiwe lwe-DENSO WAVE INCORPORATED.</string>
+    <string name="about_legal_terms">Imigomo Yekusebentisa</string>
+    <string name="about_legal_privacy">Inchubomgomo Yemfihlo</string>
+    <string name="about_legal_addendum">Imigomo lengetiwe</string>
+    <string name="about_title">Mayelana ne-app</string>
+    <string name="about_contacts">Kutsintsana nemakhi</string>
+    <string name="about_contacts_subject">Umbuto nge-%1$s</string>
+    <string name="about_contacts_hint">Imilayeto itfunyelwa nge-app loyikhetsako, futsi inchubomgomo yayo yebumfihlo iyasebenta. Ungatfumeli idatha yalabanye bantfu.</string>
+    <string name="about_open_failed">Kute i-app lengavula loku.</string>
+    <string name="about_copy">Kopisha</string>
+    <string name="about_version">Inguculo ye-app</string>
+    <string name="about_copyright">© %1$s %2$s. Onkhe emalungelo agciniwe.</string>
+    <string name="about_licences">Emalayisense e-open-source</string>
+    <string name="about_diagnostics_send">Tfumela i-diagnostics</string>
+    <string name="about_diagnostics_clear">Susa ilogi ye-diagnostics</string>
+    <string name="about_diagnostics_preview">Ngiko kanye loku lokutawutfunyelwa.</string>
+    <string name="about_diagnostics_empty">Ilogi ayinalutfo.</string>
+</resources>

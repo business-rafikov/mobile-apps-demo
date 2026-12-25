@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Babu rukuni tukuna</string>
+    <string name="categories_empty_body">Rukunan da ka ƙara za su bayyana a nan. Kowane rukuni zai iya samun ƙananan rukunai.</string>
+    <string name="categories_no_match">Babu rukunin da ya dace da bincikenka.</string>
+    <string name="categories_new_title">Sabon rukuni</string>
+    <string name="categories_name_label">Suna</string>
+    <string name="categories_parent_label">Babban rukuni</string>
+    <string name="categories_parent_none">Babu (saman matakin)</string>
+    <string name="categories_parent_locked">Wannan rukuni yana da ƙananan rukunai, don haka yana zama a saman matakin.</string>
+    <string name="categories_unsaved_body">Ba a ajiye canje-canjenka a wannan rukuni ba tukuna. Idan ka fita yanzu, za su ɓace.</string>
+    <string name="categories_save_failed">Ba a iya ajiye rukunin ba. Sake gwadawa.</string>
+    <string name="categories_missing">Wannan rukuni ba ya nan kuma.</string>
+    <string name="categories_delete_title">A share wannan rukuni?</string>
+    <string name="categories_delete_body">Za a share ƙananan rukunansa ma. Rikodin za su ci gaba da kasancewa; za su rasa waɗannan rukunai kawai. Ba za a iya mayar da wannan ba.</string>
+    <string name="categories_delete_subcategories">Ƙananan rukunai: %1$d</string>
+    <string name="categories_delete_items">Rikodin da aka haɗa: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Babu rukunai</string>
+    <string name="categories_item_choose">Zaɓi rukunai</string>
+</resources>

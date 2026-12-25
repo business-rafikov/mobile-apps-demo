@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Shunya se bhaag</string>
+    <string name="calculation_error_overflow">Sankhya bahut badi hai</string>
+    <string name="calculation_error_invalid_input">Galat jaankari</string>
+    <string name="calculation_verify_results">Adhikaarik upyog se pehle nateeje jaanch lein.</string>
+</resources>

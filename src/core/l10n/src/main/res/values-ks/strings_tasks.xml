@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">وُنہِ چھُ نہٕ کانٛہہ کٲم</string>
+    <string name="tasks_empty_body">یِم کٲم تۄہہِ شامِل کٔرِو، تِم یِن یتیٚ نظر۔</string>
+    <string name="tasks_no_match">تُہٕنٛدِس فِلٹرس سٟتؠ میٖج نہٕ کانٛہہ کٲم۔</string>
+    <string name="tasks_new_title">نٔو کٲم</string>
+    <string name="tasks_show_done">مُکمَل گٲمٕژ کٲم ہٲوِو</string>
+    <string name="tasks_description_label">بَیان</string>
+    <string name="tasks_details_label">تَفصیٖل</string>
+    <string name="tasks_severity_label">اَہمِیَت</string>
+    <string name="tasks_severity_standard">عام</string>
+    <string name="tasks_severity_important">ضَروٗری</string>
+    <string name="tasks_severity_critical">سؠٹھاہ ضَروٗری</string>
+    <string name="tasks_type_task">کٲم</string>
+    <string name="tasks_type_issue">مَسلہٕ</string>
+    <string name="tasks_deadline_label">آخری وَقت</string>
+    <string name="tasks_cost_label">خرچہٕ</string>
+    <string name="tasks_done_label">مُکمَل</string>
+    <string name="tasks_assignee_label">ذِمہٕ وار</string>
+    <string name="tasks_assignee_choose">ذِمہٕ وار ژارِو</string>
+    <string name="tasks_item_choose">کٲم ژارِو</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">A hu athu vha na fhethu</string>
+    <string name="locations_no_match">A hu na fhethu hu elanaho na filithara yaṋu.</string>
+    <string name="locations_new_title">Fhethu huswa</string>
+    <string name="locations_coordinates_label">Khodineithi</string>
+    <string name="locations_coordinates_get">Wanani khodineithi</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">U pakha</string>
+    <string name="locations_accuracy_meters">U pakha (m)</string>
+    <string name="locations_measured">Tshifhinga tsha u kala</string>
+    <string name="locations_coordinates_explanation">App i vhala fhethu ha tshishumiswa itshi u swika kha sekondo dza 30 ya vhulunga mvelelo yo pakhaho nga maanḓa.</string>
+    <string name="locations_precise">Yo pakhaho</string>
+    <string name="locations_approximate">Yo anganyelwaho</string>
+    <string name="locations_failed">Fhethu ho kundelwa u wanala.</string>
+    <string name="locations_off">Fhethu ho dzimiwa kha tshishumiswa itshi.</string>
+    <string name="locations_permission_off">App a i koni u shumisa fhethu ha tshishumiswa itshi. Ni nga i tendela kha dzisethingi.</string>
+    <string name="locations_item_choose">Nangani fhethu</string>
+</resources>

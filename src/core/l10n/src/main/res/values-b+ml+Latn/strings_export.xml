@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Formattu</string>
+    <string name="export_file_summary">Samgraham</string>
+    <string name="export_file_created">Srishtichathu</string>
+    <string name="export_count">Recordukal: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Lalithamaaya pattika (CSV)</string>
+    <string name="export_format_txt">Vaayikkaavunna vaachakam (TXT)</string>
+    <string name="export_include_photos">Photokal ulppedutthuka</string>
+    <string name="export_include_audio">Audio clipukal ulppedutthuka</string>
+    <string name="export_state_protected">Filukal password kondu samrakshikkum.</string>
+    <string name="export_state_unprotected">Filukal samrakshikkilla. File labhikkunna aarkkum athu vaayikkaam, sandesha allenkil email sevanatthinum.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password kaanikkuka</string>
+    <string name="export_password_hide">Password maraykkuka</string>
+    <string name="export_password_generate">Password srishtikkuka</string>
+    <string name="export_password_too_short">Kuranjathu %1$d aksharangal upayogikkuka.</string>
+    <string name="export_password_weak">Durbalamaaya password</string>
+    <string name="export_password_medium">Idattharam password</string>
+    <string name="export_password_strong">Shakthamaaya password</string>
+    <string name="export_password_guidance">Password fileil ninnu vyathyasthamaaya maargatthil ayaykkuka. Sweekarikkunnayaalkku AES encrypt cheytha ZIP filukal thurakkunna program venam, udaaharanatthinu 7-Zip, WinRAR allenkil Keka.</string>
+    <string name="export_notice_title">Kayattumathikku munpu</string>
+    <string name="export_notice_body">• File ee appinte samrakshanatthil ninnu puratthu pokunnu.\n• Athu aarkku labhikkunnu, engane ayaykkunnu ennathinu utharavaadi ningalaanu.\n• Messenger allenkil email vazhi ayaykkunna vyakthigatha vivarangalkku data samrakshana niyamam baadhakamaakaam.</string>
+    <string name="export_notice_hide">Veendum kaanikkaruthu</string>
+    <string name="export_create">File srishtikkuka</string>
+    <string name="export_phase_preparing">Thayyaaraakunnu…</string>
+    <string name="export_phase_records">Recordukal ezhuthunnu…</string>
+    <string name="export_phase_attachments">Photokalum audio clipukalum cherkkunnu…</string>
+    <string name="export_phase_finishing">Poorthiyaakkunnu…</string>
+    <string name="export_failed">File srishtikkaanaayilla. Veendum shramikkuka.</string>
+    <string name="export_storage_full">Aavashyatthinu idamilla. Kuranjathu %1$s ozhivaakki veendum shramikkuka.</string>
+    <string name="export_ready">File thayyaaraanu.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

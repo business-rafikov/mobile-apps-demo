@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Geral</string>
+    <string name="settings_section_data">Dados</string>
+    <string name="settings_language">Idioma do app</string>
+    <string name="settings_system_default">Padrão do sistema</string>
+    <string name="settings_region">Formato regional</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Escuro</string>
+    <string name="settings_currency_change">Os valores já inseridos mantêm os mesmos números e são apenas mostrados na nova moeda.</string>
+    <string name="settings_icon_style">Estilo dos ícones</string>
+    <string name="settings_icon_multicolored">Multicolorido</string>
+    <string name="settings_icon_black_white">Preto e branco</string>
+    <string name="settings_export_format">Formato padrão</string>
+    <string name="settings_export_delimiter">Separador de CSV</string>
+    <string name="settings_delimiter_region">Conforme a região</string>
+    <string name="settings_delimiter_comma">Vírgula (,)</string>
+    <string name="settings_delimiter_semicolon">Ponto e vírgula (;)</string>
+    <string name="settings_delimiter_tab">Tabulação</string>
+    <string name="settings_export_language">Idioma de exportação</string>
+    <string name="settings_same_as_app">Igual ao app</string>
+    <string name="settings_export_region">Formato regional de exportação</string>
+    <string name="settings_export_machine">Para computadores (ISO)</string>
+    <string name="settings_export_value_keys">Incluir códigos dos valores</string>
+    <string name="settings_export_recipient">Destinatário de e-mail padrão</string>
+    <string name="settings_export_subject">Assunto do e-mail</string>
+    <string name="settings_export_notice">Mostrar aviso de privacidade antes de exportar</string>
+    <string name="settings_search_accents">A busca ignora os acentos</string>
+</resources>

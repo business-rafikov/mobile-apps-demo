@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">སྒྲིག་ཆས་ཀྱི་ཉར་ཚགས་ས་ཁེངས་ཟིན། ས་སྟོང་ཅུང་ཟད་བཟོས་ནས་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="errors_save_failed">ཉར་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="errors_settings_unreadable">སྒྲིག་འགོད་ཀློག་མི་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།</string>
+    <string name="errors_settings_reset">སྒྲིག་འགོད་སྐྱོན་ཤོར་ནས་བསྐྱར་སྒྲིག་བྱས་ཟིན། ཞིབ་བཤེར་བྱོས།</string>
+</resources>

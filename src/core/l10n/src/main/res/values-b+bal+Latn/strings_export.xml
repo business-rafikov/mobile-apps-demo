@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Format</string>
+    <string name="export_file_summary">Gonden hulaasa</string>
+    <string name="export_file_created">Jod butag</string>
+    <string name="export_count">Record: %1$d</string>
+    <string name="export_format_xlsx">Spreadsheet (XLSX)</string>
+    <string name="export_format_csv">Saadagen jadwal (CSV)</string>
+    <string name="export_format_txt">Waanagi nebeshta (TXT)</string>
+    <string name="export_include_photos">Photo hawaar kan</string>
+    <string name="export_include_audio">Audio clip hawaar kan</string>
+    <string name="export_state_protected">File gon password a rakkenag bant.</string>
+    <string name="export_state_unprotected">File rakkenag na bant. Harkas ke file a begipt aai a waant kant, kolaw ya email service ham.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Password pesh daar</string>
+    <string name="export_password_hide">Password cher day</string>
+    <string name="export_password_generate">Password jor kan</string>
+    <string name="export_password_too_short">Kam cha kam %1$d harf kaarmarz kaneet.</string>
+    <string name="export_password_weak">Nezoren password</string>
+    <string name="export_password_medium">Nyaami password</string>
+    <string name="export_password_strong">Zormanden password</string>
+    <string name="export_password_guidance">Password a cha file a jetaaen raah a dem dayet. Gerok a anchen program e pakaar int ke AES encrypt butagen ZIP file aan pach bekant, chosh ke 7-Zip, WinRAR ya Keka.</string>
+    <string name="export_notice_title">Cha dar kanag a pesh</string>
+    <string name="export_notice_body">• File cha e app e pahaazag a dar kayt.\n• E kai a raseet o shoma chon dem dayet, eshi e zemmawaar shoma et.\n• Cha messenger ya email a dem daatagen shakhsi data e sara data pahaazag e qaanoon laagoo boot kant.</string>
+    <string name="export_notice_hide">Pada pesh madaar</string>
+    <string name="export_create">File jor kan</string>
+    <string name="export_phase_preparing">Tayaar beet…</string>
+    <string name="export_phase_records">Record nebeshta bant…</string>
+    <string name="export_phase_attachments">Photo o audio clip hawaar bant…</string>
+    <string name="export_phase_finishing">Sarjam beet…</string>
+    <string name="export_failed">File jor na boot. Padha jahd bikanit.</string>
+    <string name="export_storage_full">Jaaga bass na int. Kam cha kam %1$s haalig bikanit o padha jahd bikanit.</string>
+    <string name="export_ready">File tayaar int.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

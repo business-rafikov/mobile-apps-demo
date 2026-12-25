@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Puno na an storage kan device. Magpaluwag nin lugar asin probaran giraray.</string>
+    <string name="errors_save_failed">Dai nai-save. Probaran giraray.</string>
+    <string name="errors_settings_unreadable">Dai mabasa an settings. Probaran giraray.</string>
+    <string name="errors_settings_reset">Nagkaraot an settings asin ibinalik sa orihinal. Reparuhon ini.</string>
+</resources>

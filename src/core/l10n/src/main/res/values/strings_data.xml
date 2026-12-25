@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Entry of the Settings page, title of its page and the button that writes the backup file. Max 40 characters. -->
+    <string name="data_backup_create">Create backup</string>
+    <!-- What a backup file contains. Max 120 characters. -->
+    <string name="data_backup_content">A backup contains all your records, photos and audio clips, but not the settings.</string>
+    <!-- Why a file or backup cannot be started now. Max 100 characters. -->
+    <string name="data_operation_running">Another task is still running. Wait until it is finished.</string>
+    <!-- Entry of the Settings page, title of its page and the button that starts the restore. Max 40 characters. -->
+    <string name="data_restore">Restore from backup</string>
+    <!-- Button that opens the device's file list. Max 40 characters. -->
+    <string name="data_restore_choose">Choose backup file</string>
+    <!-- Below the password field of an encrypted backup. Max 40 characters. -->
+    <string name="data_restore_wrong_password">Wrong password</string>
+    <!-- Error for a file that cannot be restored. Max 120 characters. -->
+    <string name="data_restore_not_backup">This file is damaged or is not a backup of this app.</string>
+    <!-- Error for a backup of a later app version. Max 120 characters. -->
+    <string name="data_restore_newer">This backup was made with a newer version of the app. Update the app first.</string>
+    <!-- Choice: the backup is added to the data in the app. Max 40 characters. -->
+    <string name="data_restore_merge">Add to existing data</string>
+    <!-- Explains the choice "Add to existing data". Max 120 characters. -->
+    <string name="data_restore_merge_text">If a record is in both, the last changed version is kept.</string>
+    <!-- Choice: the backup replaces the data in the app. Max 40 characters. -->
+    <string name="data_restore_replace">Replace existing data</string>
+    <!-- Explains the choice "Replace existing data"; also shown before it starts. Max 120 characters. -->
+    <string name="data_restore_replace_text">All data now in the app is deleted first.</string>
+    <!-- Shown after a successful restore. Max 60 characters. -->
+    <string name="data_restore_done">The backup has been restored.</string>
+    <!-- After a restore: %1$d contacts are no longer connected to a contact of the phone's own contact list. Max 80 characters. -->
+    <string name="data_restore_links">Contacts no longer linked to a phone contact: %1$d</string>
+    <!-- Setting: how long records are kept before they are deleted automatically. Max 40 characters. -->
+    <string name="data_retention_keep">Keep records for</string>
+    <!-- Choice of "Keep records for": records are never deleted automatically. Max 30 characters. -->
+    <string name="data_retention_forever">Forever</string>
+    <!-- Choice of "Keep records for", and the label of its number field. Max 40 characters. -->
+    <string name="data_retention_custom">Custom number of days</string>
+    <!-- Setting: how often records older than "Keep records for" are deleted; also the title of the question before it. Max 40 characters. -->
+    <string name="data_retention_interval">Delete expired records</string>
+    <!-- Choice of "Delete expired records". Max 30 characters. -->
+    <string name="data_interval_daily">Daily</string>
+    <!-- Choice of "Delete expired records". Max 30 characters. -->
+    <string name="data_interval_weekly">Weekly</string>
+    <!-- Choice of "Delete expired records". Max 30 characters. -->
+    <string name="data_interval_biweekly">Every 2 weeks</string>
+    <!-- Choice of "Delete expired records". Max 30 characters. -->
+    <string name="data_interval_monthly">Monthly (30 days)</string>
+    <!-- Switch: tasks older than "Keep records for" are deleted too. Max 40 characters. -->
+    <string name="data_retention_tasks">Delete expired tasks</string>
+    <!-- %1$s = number of records. Max 60 characters. -->
+    <string name="data_retention_count">Records to delete now: %1$s</string>
+    <!-- %1$s = number of tasks. Max 60 characters. -->
+    <string name="data_retention_count_tasks">Tasks to delete now: %1$s</string>
+    <!-- Shown before records are deleted. Neutral legal notice, no advice. TODO(legal-review). Max 300 characters. -->
+    <string name="data_retention_notice">In many countries, tax and accounting laws require business records to be kept for several years. You are responsible for following them.</string>
+    <!-- Setting: after how many days without a backup the app reminds the user. Max 40 characters. -->
+    <string name="data_reminder">Backup reminder</string>
+    <!-- Choice of "Backup reminder": no reminder. Max 20 characters. -->
+    <string name="data_reminder_off">Off</string>
+    <!-- Reminder on the main page. Max 200 characters. -->
+    <string name="data_reminder_text">No backup has been made for a while. If this device is lost or breaks, your data is lost too.</string>
+    <!-- Entry of the Settings page and title of its question. Max 40 characters. -->
+    <string name="data_delete_all">Delete all data</string>
+    <!-- First question before all data is deleted. Max 300 characters. -->
+    <string name="data_delete_all_text">All data and settings of this app will be deleted from this device. Files you have saved or sent are kept.</string>
+    <!-- Alert on the main page before the storage of the device runs out. %1$s = free space, such as "1.2 GB"; %2$s = name of the setting "Keep records for". Max 350 characters. -->
+    <string name="data_storage_alert">Storage is almost full: %1$s free. At the current pace it may run out soon. Free up space, or create a backup and delete old records or shorten “%2$s”.</string>
+    <!-- Button in the storage alert: opens the storage settings of the device. Max 40 characters. -->
+    <string name="data_storage_settings">Storage settings</string>
+    <!-- Button in the storage alert: opens the Data section of the app's settings. Max 40 characters. -->
+    <string name="data_settings_open">Data settings</string>
+    <!-- Description of the × button that closes the storage alert, for screen readers. Max 20 characters. -->
+    <string name="data_storage_close">Close</string>
+    <!-- Screen at the start instead of the app: a file with the records is damaged; the user can delete all data and restore a backup. Max 200 characters. -->
+    <string name="data_damaged">The data of this app is damaged. Nothing has been deleted.</string>
+</resources>

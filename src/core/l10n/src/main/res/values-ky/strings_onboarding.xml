@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_language_title">Тилди тандаңыз</string>
+    <string name="onboarding_continue">Улантуу</string>
+    <string name="onboarding_adult_title">Сиз 18 жаштан өттүңүзбү?</string>
+    <string name="onboarding_adult_body">Бул колдонмо чоңдор үчүн гана. 18 жашка толгонуңузду ырастаңыз.</string>
+    <string name="onboarding_adult_yes">Ооба, мен 18 жаштан өттүм</string>
+    <string name="onboarding_adult_no">Жок</string>
+    <string name="onboarding_not_adult_title">Чоңдор үчүн гана</string>
+    <string name="onboarding_not_adult_body">Бул колдонмону колдонуу үчүн 18 жашка толушуңуз керек.</string>
+    <string name="onboarding_close_app">Колдонмону жабуу</string>
+    <string name="onboarding_terms_title">Шарттар жана купуялык</string>
+    <string name="onboarding_terms_body">Төмөндөгү ар бир документти ачып, окуп чыгыңыз. Кабыл алуу баскычын басуу менен сиз Колдонуу шарттарына макул болосуз жана Купуялык саясатын окуганыңызды ырастайсыз.</string>
+    <string name="onboarding_terms_updated_title">Жаңыртылган шарттар</string>
+    <string name="onboarding_terms_updated_body">Биздин юридикалык документтерибиз өзгөрдү. Төмөндөгү ар бир документти ачып, окуп чыгыңыз, андан кийин колдонмону колдонууну улантуу үчүн Кабыл алууну басыңыз.</string>
+    <string name="onboarding_terms_opened">Ачылды</string>
+    <string name="onboarding_terms_not_opened">Азырынча ачылган жок</string>
+    <string name="onboarding_terms_open_hint">Кабыл алуу баскычын иштетүү үчүн ар бир документти ачыңыз.</string>
+    <string name="onboarding_terms_accept">Кабыл алуу</string>
+    <string name="onboarding_encryption_title">Маалыматыңыз жана шифрлөө</string>
+    <string name="onboarding_encryption_body">Демейки боюнча маалыматыңыз ушул түзмөктө шифрленбей сакталат. Шифрлөө керек болсо, купуя маалыматты киргизүүдөн мурун аны күйгүзүңүз: бир жолу шифрленбей сакталган маалыматты кийин түзмөктүн эс тутумунан ишенимдүү өчүрүү мүмкүн эмес.</string>
+    <string name="onboarding_encryption_turn_on">Шифрлөөнү күйгүзүү</string>
+    <string name="onboarding_encryption_not_now">Азыр эмес</string>
+    <string name="onboarding_region_title">Өлкө жана валюта</string>
+    <string name="onboarding_region_body">Сандар, даталар жана телефон номерлери кандай көрсөтүлөрүн өлкөңүз аныктайт. Валюта колдонмодогу бардык суммаларга колдонулат.</string>
+    <string name="onboarding_region_country_label">Өлкө же аймак</string>
+    <string name="onboarding_region_currency_choose">Валютаны тандоо</string>
+</resources>

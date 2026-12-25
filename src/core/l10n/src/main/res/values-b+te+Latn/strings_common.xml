@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Venakki</string>
+    <string name="common_busy">Pani jarugutondi…</string>
+    <string name="common_busy_still_working">Inkaa pani jarugutondi. Deeniki konta samayan pattavachchu.</string>
+    <string name="common_action_ok">Sare</string>
+    <string name="common_action_cancel">Raddu cheyandi</string>
+    <string name="common_search_label">Vetakandi</string>
+    <string name="common_search_nothing_found">Emee kanipinchaledu</string>
+    <string name="common_action_retry">Mallee prayatninchu</string>
+    <string name="common_action_home">Home</string>
+    <string name="common_action_filter">Filter</string>
+    <string name="common_action_add_new">Kottadi jodinchandi</string>
+    <string name="common_action_delete">Tolaginchandi</string>
+    <string name="common_action_done">Ayipoyindi</string>
+    <string name="common_action_export">Egumathi</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Raddavuthondi…</string>
+    <string name="common_progress_cancel_title">Ippudu aapaalaa?</string>
+    <string name="common_progress_cancel_body">Ippativaraku chesinadi tholaginchabaduthundi.</string>
+    <string name="common_progress_cancel_confirm">Aapandi</string>
+    <string name="common_progress_cancel_keep">Konasaaginchandi</string>
+</resources>

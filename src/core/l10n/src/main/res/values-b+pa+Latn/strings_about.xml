@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_trademark_qr">QR Code, DENSO WAVE INCORPORATED da registered trademark hai.</string>
+    <string name="about_legal_terms">Varton dian shartan</string>
+    <string name="about_legal_privacy">Pardedari niti</string>
+    <string name="about_legal_addendum">Vadhu shartan</string>
+    <string name="about_title">App bare</string>
+    <string name="about_contacts">Developer naal sampark</string>
+    <string name="about_contacts_subject">%1$s bare sawaal</string>
+    <string name="about_contacts_hint">Sunehe tuhade chune app rahin bheje jande han ate us app di privacy policy laagu hundi hai. Hor lokan da niji data na bhejo.</string>
+    <string name="about_open_failed">Koi app isnu nahin khol sakdi.</string>
+    <string name="about_copy">Copy karo</string>
+    <string name="about_version">App da version</string>
+    <string name="about_copyright">© %1$s %2$s. Saare hakk raakhven.</string>
+    <string name="about_licences">Open-source license</string>
+    <string name="about_diagnostics_send">Diagnostics bhejo</string>
+    <string name="about_diagnostics_clear">Diagnostics log saaf karo</string>
+    <string name="about_diagnostics_preview">Bilkul ihi bhejia javega.</string>
+    <string name="about_diagnostics_empty">Log khaali hai.</string>
+</resources>

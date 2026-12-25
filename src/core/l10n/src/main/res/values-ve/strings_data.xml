@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Sikani backup</string>
+    <string name="data_backup_content">Backup i na rekhodo dzaṋu dzoṱhe, zwifanyiso na zwipiḓa zwa mubvumo, fhedzi hu si dzisethingi.</string>
+    <string name="data_operation_running">Muṅwe mushumo u kha ḓi shuma. Lindelani u swika u tshi fhela.</string>
+    <string name="data_restore">Vusulusani u bva kha backup</string>
+    <string name="data_restore_choose">Nangani faela ya backup</string>
+    <string name="data_restore_wrong_password">Phasiwede a yo ngo luga</string>
+    <string name="data_restore_not_backup">Faela iyi yo tshinyala kana a si backup ya app iyi.</string>
+    <string name="data_restore_newer">Backup iyi yo itwa nga vhesheni ntswa ya app. Thomani nga u khwinisa app.</string>
+    <string name="data_restore_merge">Engedzani kha data ire hone</string>
+    <string name="data_restore_merge_text">Arali rekhodo i kha zwoṱhe zwivhili, hu vhulungwa vhesheni yo shandulwaho u fhedzisela.</string>
+    <string name="data_restore_replace">Imelani data ire hone</string>
+    <string name="data_restore_replace_text">Data yoṱhe ire kha app zwino i thoma ya bviswa.</string>
+    <string name="data_restore_done">Backup yo vusuludzwa.</string>
+    <string name="data_restore_links">Vhane na kwamana navho vha si tsha ṱumanywa na wa luṱingo: %1$d</string>
+    <string name="data_retention_keep">Vhulungani rekhodo lwa</string>
+    <string name="data_retention_forever">Lu sa fheli</string>
+    <string name="data_retention_custom">Tshivhalo tsha maḓuvha tshaṋu</string>
+    <string name="data_retention_interval">Bvisani rekhodo dzo fhiraho</string>
+    <string name="data_interval_daily">Ḓuvha ḽiṅwe na ḽiṅwe</string>
+    <string name="data_interval_weekly">Vhege iṅwe na iṅwe</string>
+    <string name="data_interval_biweekly">Vhege dziṅwe na dziṅwe 2</string>
+    <string name="data_interval_monthly">Nga ṅwedzi (maḓuvha a 30)</string>
+    <string name="data_retention_tasks">Bvisani mishumo yo fhiraho</string>
+    <string name="data_retention_count">Rekhodo dzi no ḓo bviswa zwino: %1$s</string>
+    <string name="data_retention_count_tasks">Mishumo i no ḓo bviswa zwino: %1$s</string>
+    <string name="data_retention_notice">Mashangoni manzhi, milayo ya muthelo na ya akhaunthu i ṱoḓa uri rekhodo dza bindu dzi vhulungwe miṅwaha i si gathi. Ndi vhuḓifhinduleli haṋu u i tevhedza.</string>
+    <string name="data_reminder">Tsivhudzo ya backup</string>
+    <string name="data_reminder_off">Yo dzima</string>
+    <string name="data_reminder_text">Ho fhira tshifhinga hu sa itwi backup. Arali tshishumiswa itshi tsha xela kana tsha tshinyala, data yaṋu na yone i ḓo xela.</string>
+    <string name="data_delete_all">Bvisani data yoṱhe</string>
+    <string name="data_delete_all_text">Data yoṱhe na dzisethingi dza app iyi zwi ḓo bviswa kha tshishumiswa itshi. Faela dze na dzi vhulunga kana na dzi rumela dzi ḓo sala.</string>
+    <string name="data_storage_alert">Vhudzulo ha u vhulunga vhu tsini na u ḓala: ho sala %1$s. Nga luvhilo ulu, vhu nga fhela hu si kale. Bvisani zwiṅwe, kana ni ite backup ni bvise rekhodo dza kale kana ni fhungudze “%2$s”.</string>
+    <string name="data_storage_settings">Dzisethingi dza vhudzulo</string>
+    <string name="data_settings_open">Dzisethingi dza data</string>
+    <string name="data_storage_close">Valani</string>
+    <string name="data_damaged">Data ya app iyi yo tshinyala. A huna tshithu tsho bviswaho.</string>
+</resources>

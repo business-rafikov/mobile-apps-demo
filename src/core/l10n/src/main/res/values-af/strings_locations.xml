@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Nog geen liggings nie</string>
+    <string name="locations_no_match">Geen liggings pas by jou filter nie.</string>
+    <string name="locations_new_title">Nuwe ligging</string>
+    <string name="locations_coordinates_label">Koördinate</string>
+    <string name="locations_coordinates_get">Kry koördinate</string>
+    <string name="locations_latitude">Breedtegraad</string>
+    <string name="locations_longitude">Lengtegraad</string>
+    <string name="locations_accuracy">Akkuraatheid</string>
+    <string name="locations_accuracy_meters">Akkuraatheid (m)</string>
+    <string name="locations_measured">Tyd gemeet</string>
+    <string name="locations_coordinates_explanation">Die app lees hierdie toestel se posisie vir tot 30 sekondes en hou die akkuraatste resultaat.</string>
+    <string name="locations_precise">Presies</string>
+    <string name="locations_approximate">Benaderd</string>
+    <string name="locations_failed">Die posisie kon nie bepaal word nie.</string>
+    <string name="locations_off">Ligging is op hierdie toestel afgeskakel.</string>
+    <string name="locations_permission_off">Die app mag nie hierdie toestel se ligging gebruik nie. Jy kan dit in die instellings toelaat.</string>
+    <string name="locations_item_choose">Kies liggings</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Belum ada kategori</string>
+    <string name="categories_empty_body">Kategori yang anda tambah akan dipaparkan di sini. Setiap kategori boleh mempunyai subkategori.</string>
+    <string name="categories_no_match">Tiada kategori yang sepadan dengan carian anda.</string>
+    <string name="categories_new_title">Kategori baharu</string>
+    <string name="categories_name_label">Nama</string>
+    <string name="categories_parent_label">Kategori induk</string>
+    <string name="categories_parent_none">Tiada (tahap teratas)</string>
+    <string name="categories_parent_locked">Kategori ini mempunyai subkategori, jadi ia kekal di tahap teratas.</string>
+    <string name="categories_unsaved_body">Perubahan anda pada kategori ini belum disimpan. Jika anda keluar sekarang, perubahan akan hilang.</string>
+    <string name="categories_save_failed">Kategori tidak dapat disimpan. Cuba lagi.</string>
+    <string name="categories_missing">Kategori ini tidak wujud lagi.</string>
+    <string name="categories_delete_title">Padam kategori ini?</string>
+    <string name="categories_delete_body">Subkategorinya juga akan dipadam. Rekod kekal; hanya kehilangan kategori ini. Tindakan ini tidak boleh dibuat asal.</string>
+    <string name="categories_delete_subcategories">Subkategori: %1$d</string>
+    <string name="categories_delete_items">Rekod terpaut: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Tiada kategori</string>
+    <string name="categories_item_choose">Pilih kategori</string>
+</resources>

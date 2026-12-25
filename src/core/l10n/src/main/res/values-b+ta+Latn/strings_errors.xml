@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Saadhanas semippagam nirambiyulladhu. Siridhu idatthaig kaaliseydhu meendum muyalungal.</string>
+    <string name="errors_save_failed">Semikka mudiyavillai. Meendum muyalungal.</string>
+    <string name="errors_settings_unreadable">Amaippugalai padikka mudiyavillai. Meendum muyalungal.</string>
+    <string name="errors_settings_reset">Amaippugal sedhamadaindhadhaal meettamaikkappattana. Avatrai sariparkkavum.</string>
+</resources>

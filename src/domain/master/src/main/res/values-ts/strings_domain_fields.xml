@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Nhloko-mhaka</string>
+    <string name="domain_fields_description_label">Nhlamuselo</string>
+    <string name="domain_fields_rate_label">Mpimo</string>
+    <string name="domain_fields_enabled_label">Swi pfuriwile</string>
+    <string name="domain_fields_phone_label">Riqingho</string>
+    <string name="domain_fields_photos_label">Swifaniso</string>
+    <string name="domain_fields_voice_notes_label">Marungula ya rito</string>
+    <string name="domain_fields_reference_qr_label">QR ya nkombo</string>
+    <string name="domain_fields_barcode_label">Barcode</string>
+</resources>

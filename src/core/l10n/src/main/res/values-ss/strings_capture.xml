@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Kufundza i-QR</string>
+    <string name="capture_qr_tips_body">I-QR ifundvwa kulelidivayisi esitfombeni sakho. Kute utfole imiphumela lemihle:\n• Tsatsa sitfombe se-QR yinye kuphela. Nangabe sitfombe sine-QR letinyenti letehlukene, kute leyo letawufundvwa.\n• Faka i-QR yonkhe esitfombeni, kufaka ekhatsi umngcele lokhanyako loyitungeleke.\n• Cinisekisa kutsi i-QR icacile, ikhanya kahle, ayincane kakhulu futsi itsatfwe ngaphambili.\n• Gwema kukhanya lokubuyako, kugocwa kanye netindzawo letigobile.\nLetinye ti-QR atikhoni kufundvwa: letilimele noma letihlotjiswe kakhulu (lilogo lelikhulu, umehluko lomncane wemibala), tinhlobo letincane njenge-Micro QR ne-QR lendze, ti-QR letehlukaniswe tincenye letinyenti letixhumene, kanye netinye tinhlobo tebhakhodi.</string>
+    <string name="capture_barcode_tips_title">Kufundza ibhakhodi</string>
+    <string name="capture_barcode_tips_body">Ibhakhodi ifundvwa kulelidivayisi esitfombeni sakho. Kute utfole imiphumela lemihle:\n• Tsatsa sitfombe sebhakhodi yinye kuphela. Nangabe sitfombe sinemabhakhodi lamanyenti lehlukene, kute leyo letawufundvwa.\n• Faka ibhakhodi yonkhe esitfombeni, kufaka ekhatsi imiphetfo lekhanyako ngetinhlangotsi tombili.\n• Bamba ikhamera icondze futsi isondzele ngalokwanele kute imigca igcwalise incenye lenkhulu yebubanti besitfombe, futsi uciniseke kutsi icacile.\n• Gwema kukhanya lokubuyako kanye netindzawo letigobile.\nLamanye emabhakhodi awakhoni kufundvwa: lalimele, lanculiwe noma lamancane kakhulu, emabhakhodi labekwe etikwalamanye, kanye nemakhodi e-2D lafana ne-QR.</string>
+    <string name="capture_action_save">Gcina</string>
+    <string name="capture_saved">Lirekhodi ligciniwe</string>
+    <string name="capture_save_failed">Lirekhodi alikhonanga kugcinwa. Zama futsi.</string>
+    <string name="capture_unsaved_title">Lahla lokufakile?</string>
+    <string name="capture_unsaved_body">Leli rekhodi alikagcinwa. Nawuphuma nyalo, lokufakile kutawulahleka.</string>
+    <string name="capture_unsaved_discard">Lahla</string>
+    <string name="capture_unsaved_keep">Chubeka uhlela</string>
+    <string name="capture_draft_resume_text">Unelirekhodi lelingakagcinwa kusukela nga-%1$s.</string>
+    <string name="capture_draft_resume_changes_text">Unetinguco letingakagcinwa kusukela nga-%1$s.</string>
+    <string name="capture_draft_resume">Chubeka</string>
+    <string name="capture_draft_discard">Lilahle</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">Sitfombe lesingu-%1$d kuletingu-%2$d</item>
+        <item quantity="other">Titfombe letingu-%1$d kuletingu-%2$d</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Engeta lokungenani sitfombe lesingu-%d.</item>
+        <item quantity="other">Engeta lokungenani titfombe letingu-%d.</item>
+    </plurals>
+    <string name="capture_photo_take">Tsatsa sitfombe</string>
+    <string name="capture_photo_choose">Khetsa titfombe</string>
+    <string name="capture_photo_description">Sitfombe %1$d</string>
+    <string name="capture_attachment_earlier">Embili</string>
+    <string name="capture_attachment_later">Emuva</string>
+    <string name="capture_attachment_remove">Susa</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">Umsindvo longu-%1$d kulengu-%2$d</item>
+        <item quantity="other">Imisindvo lengu-%1$d kulengu-%2$d</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Engeta lokungenani umsindvo longu-%d.</item>
+        <item quantity="other">Engeta lokungenani imisindvo lengu-%d.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kufika ku-%1$s umsindvo ngamunye</string>
+    <string name="capture_audio_clip">Umsindvo %1$d, %2$s</string>
+    <string name="capture_audio_play">Dlala</string>
+    <string name="capture_audio_stop_playback">Misa</string>
+    <string name="capture_audio_record">Rekhoda</string>
+    <string name="capture_audio_choose">Khetsa emafayela emsindvo</string>
+    <string name="capture_audio_recording">Iyarekhoda %1$s</string>
+    <string name="capture_audio_stop_recording">Misa</string>
+    <string name="capture_media_processing">Iyasebenta…</string>
+    <string name="capture_microphone_title">Imakrofoni</string>
+    <string name="capture_microphone_explanation">Kute irekhode imisindvo, loluhlelo ludzinga kufinyelela imakrofoni. Lurekhoda kuphela nawurekhoda umsindvo, futsi lugcina imisindvo kulelidivayisi.</string>
+    <string name="capture_microphone_continue">Chubeka</string>
+    <string name="capture_microphone_off">Kufinyelela imakrofoni kuvaliwe kuloluhlelo, ngako alukhoni kurekhoda. Ungakuvula kumasethingi eluhlelo, noma wengete emafayela emsindvo esikhundleni saloko.</string>
+    <string name="capture_microphone_settings">Vula emasethingi</string>
+    <string name="capture_scan_take_picture">Tsatsa sitfombe</string>
+    <string name="capture_scan_choose_picture">Khetsa sitfombe</string>
+    <string name="capture_scan_not_found">Kute ikhodi letfolakele esitfombeni. Buka ematiphu bese uzama futsi.</string>
+    <string name="capture_scan_several">Sitfombe sinemakhodi lamanyenti. Tsatsa sitfombe sekhodi yinye kuphela.</string>
+    <string name="capture_scan_unreadable">Lesi sitfombe asikhoni kufundvwa.</string>
+    <string name="capture_photo_limit">Lirekhodi seliyinetitfombe letinyenti letivunyelwe.</string>
+    <string name="capture_photo_unreadable">Lesi sitfombe asikhoni kusetjentiswa.</string>
+    <string name="capture_audio_limit">Lirekhodi seliyinemisindvo leminyenti levunyelwe.</string>
+    <string name="capture_audio_too_long">Lomsindvo mudze kakhulu.</string>
+    <string name="capture_audio_unreadable">Leli fayela lemsindvo alikhoni kusetjentiswa.</string>
+    <string name="capture_audio_recording_failed">Kurekhoda akukhonanga kucala. Zama futsi.</string>
+    <string name="capture_audio_playback_failed">Lomsindvo awukhoni kudlalwa.</string>
+</resources>

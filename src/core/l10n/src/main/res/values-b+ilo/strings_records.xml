@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Awan pay ti rekord</string>
+    <string name="records_empty_body_add">Agparang ditoy dagiti rekord nga innayonmo.</string>
+    <string name="records_load_failed">Saan a naikarga dagiti rekord.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Urnos: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Uray ania</string>
+    <string name="records_no_match">Awan ti rekord a maitunos iti sapulmo wenno filter.</string>
+    <string name="records_clear_search_and_filters">Punasen ti sapul ken filter</string>
+    <string name="records_delete_title">Ikkaten daytoy a rekord?</string>
+    <string name="records_delete_body">Maikkat met dagiti ladawan, audio clip, link ken dagiti panagbaliw a saan pay a naidulin. Saanen a maisubli daytoy.</string>
+    <string name="records_delete_photos">Ladawan: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Ikkaten dagiti napili a rekord?</string>
+    <string name="records_delete_many_body">Maikkat met dagiti ladawanda, audio clip, link ken dagiti panagbaliw a saan pay a naidulin. Saanen a maisubli daytoy.</string>
+    <string name="records_selected_count">Napili: %1$d</string>
+    <string name="records_select_all">Pilien amin</string>
+    <string name="records_delete_failed">Saan a naikkat. Padasem manen.</string>
+    <string name="records_missing">Awanen daytoy a rekord.</string>
+    <string name="records_item_none">Awan ti rekord</string>
+    <string name="records_item_choose">Pumili kadagiti rekord</string>
+    <string name="records_filter_more">Dadduma pay a filter</string>
+    <string name="records_filter_form_body">Iparangna dagiti rekord a maitunos iti uray maysa a pinili iti tunggal grupo nga us-usarem. Mairaman iti kategoria dagiti subkategoriana.</string>
+    <string name="records_filter_task_types">Dagiti kita ti trabaho</string>
+    <string name="records_filter_apply">Ipakita dagiti rekord</string>
+</resources>

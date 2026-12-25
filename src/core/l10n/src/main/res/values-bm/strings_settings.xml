@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Bɛɛ ta</string>
+    <string name="settings_section_data">Kunnafoniw</string>
+    <string name="settings_language">App ka kan</string>
+    <string name="settings_system_default">Sisitɛmu ta</string>
+    <string name="settings_region">Mara cogoya</string>
+    <string name="settings_theme">Cogoya</string>
+    <string name="settings_theme_light">Yeelen</string>
+    <string name="settings_theme_dark">Dibi</string>
+    <string name="settings_currency_change">Wari hakɛ minnu sɛbɛnna kaban, olu jateden tɛ yɛlɛma, u bɛ jira dɔrɔn wari kura la.</string>
+    <string name="settings_icon_style">Ja misɛnninw cogoya</string>
+    <string name="settings_icon_multicolored">Ɲɛ caman</string>
+    <string name="settings_icon_black_white">Finman ni jɛman</string>
+    <string name="settings_export_format">Cogoya jɔnjɔn</string>
+    <string name="settings_export_delimiter">CSV faralan</string>
+    <string name="settings_delimiter_region">Ka kɛɲɛ ni mara ye</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Labɔli kan</string>
+    <string name="settings_same_as_app">I n\'a fɔ app</string>
+    <string name="settings_export_region">Labɔli mara cogoya</string>
+    <string name="settings_export_machine">Ɔridinatɛri ye (ISO)</string>
+    <string name="settings_export_value_keys">Nafa kodew fara a kan</string>
+    <string name="settings_export_recipient">Imɛri sɔrɔbaga jɔnjɔn</string>
+    <string name="settings_export_subject">Imɛri barokun</string>
+    <string name="settings_export_notice">Gundo ladɔnniya jira sani labɔli cɛ</string>
+    <string name="settings_search_accents">Ɲinini tɛ kan taamasiɲɛw jate</string>
+</resources>

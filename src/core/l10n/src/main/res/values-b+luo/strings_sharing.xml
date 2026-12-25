@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Mamoko…</string>
+    <string name="sharing_target_save">Kan e gir tich</string>
+    <string name="sharing_subject">%1$s – golo weche oko, %2$s</string>
+    <string name="sharing_body">Faile moriwe: %2$s, ndiko: %1$d</string>
+    <string name="sharing_large_file">Faile ni duong\' (%1$s). Kompni mag email mang\'eny tamore faile moloyo 20 MB.</string>
+    <string name="sharing_app_missing">App ni ok oyawore. Yier machielo.</string>
+    <string name="sharing_file_expired">Faile onge kendo. Lose kendo.</string>
+    <string name="sharing_saved">Faile osekan</string>
+    <string name="sharing_save_failed">Faile ok onyal kan. Item kendo.</string>
+    <string name="sharing_history_title">Faelni moor oko gi mopog</string>
+    <string name="sharing_history_empty">Pod onge faelni</string>
+    <string name="sharing_history_note">Listni ok nyis ka fael osechopo.</string>
+    <string name="sharing_history_other_app">App machielo</string>
+    <string name="sharing_history_encrypted">Opand</string>
+</resources>

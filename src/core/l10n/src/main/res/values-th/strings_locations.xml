@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">ยังไม่มีสถานที่</string>
+    <string name="locations_no_match">ไม่มีสถานที่ที่ตรงกับตัวกรองของคุณ</string>
+    <string name="locations_new_title">สถานที่ใหม่</string>
+    <string name="locations_coordinates_label">พิกัด</string>
+    <string name="locations_coordinates_get">รับพิกัด</string>
+    <string name="locations_latitude">ละติจูด</string>
+    <string name="locations_longitude">ลองจิจูด</string>
+    <string name="locations_accuracy">ความแม่นยำ</string>
+    <string name="locations_accuracy_meters">ความแม่นยำ (m)</string>
+    <string name="locations_measured">เวลาที่วัด</string>
+    <string name="locations_coordinates_explanation">แอปจะอ่านตำแหน่งของอุปกรณ์นี้นานสูงสุด 30 วินาที และเก็บผลลัพธ์ที่แม่นยำที่สุดไว้</string>
+    <string name="locations_precise">แม่นยำ</string>
+    <string name="locations_approximate">โดยประมาณ</string>
+    <string name="locations_failed">ระบุตำแหน่งไม่ได้</string>
+    <string name="locations_off">ตำแหน่งปิดอยู่ในอุปกรณ์นี้</string>
+    <string name="locations_permission_off">แอปใช้ตำแหน่งของอุปกรณ์นี้ไม่ได้ คุณอนุญาตได้ในการตั้งค่า</string>
+    <string name="locations_item_choose">เลือกสถานที่</string>
+</resources>

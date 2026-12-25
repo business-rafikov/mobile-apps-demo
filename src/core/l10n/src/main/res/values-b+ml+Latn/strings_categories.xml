@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Ithuvare vibhaagangalilla</string>
+    <string name="categories_empty_body">Ningal cherkkunna vibhaagangal ivite kaanaam. Oro vibhaagatthinum upavibhaagangal undaakaam.</string>
+    <string name="categories_no_match">Ningalute thiracchilumaayi porutthappetunna vibhaagangalilla.</string>
+    <string name="categories_new_title">Puthiya vibhaagam</string>
+    <string name="categories_name_label">Peru</string>
+    <string name="categories_parent_label">Maathru vibhaagam</string>
+    <string name="categories_parent_none">Onnumilla (mukalile thattu)</string>
+    <string name="categories_parent_locked">Ee vibhaagatthinu upavibhaagangalundu, athinaal ithu mukalile thattil thanne thudarum.</string>
+    <string name="categories_unsaved_body">Ee vibhaagatthile ningalute maattangal ithuvare save cheythittilla. Ippol puratthupoyaal ava nashtappedum.</string>
+    <string name="categories_save_failed">Vibhaagam save cheyyaanaayilla. Veentum shramikkuka.</string>
+    <string name="categories_missing">Ee vibhaagam ini nilavililla.</string>
+    <string name="categories_delete_title">Ee vibhaagam illaathaakkanno?</string>
+    <string name="categories_delete_body">Ithinte upavibhaagangalum illaathaakum. Recordukal nilanilkkum; avaykku ee vibhaagangal maathram nashtappedum. Ithu pazhayapadiyaakkaanaakilla.</string>
+    <string name="categories_delete_subcategories">Upavibhaagangal: %1$d</string>
+    <string name="categories_delete_items">Bandhippicha recordukal: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Vibhaagangalilla</string>
+    <string name="categories_item_choose">Vibhaagangal thiranjedukkuka</string>
+</resources>

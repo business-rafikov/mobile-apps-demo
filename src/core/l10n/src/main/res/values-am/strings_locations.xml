@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">እስካሁን ምንም ቦታ የለም</string>
+    <string name="locations_no_match">ከማጣሪያዎ ጋር የሚዛመድ ቦታ የለም።</string>
+    <string name="locations_new_title">አዲስ ቦታ</string>
+    <string name="locations_coordinates_label">መጋጠሚያዎች</string>
+    <string name="locations_coordinates_get">መጋጠሚያዎችን አግኝ</string>
+    <string name="locations_latitude">ኬክሮስ</string>
+    <string name="locations_longitude">ኬንትሮስ</string>
+    <string name="locations_accuracy">ትክክለኛነት</string>
+    <string name="locations_accuracy_meters">ትክክለኛነት (m)</string>
+    <string name="locations_measured">የተለካበት ጊዜ</string>
+    <string name="locations_coordinates_explanation">መተግበሪያው የዚህን መሣሪያ ቦታ እስከ 30 ሰከንድ ያነባል፤ በጣም ትክክለኛውን ውጤት ያስቀምጣል።</string>
+    <string name="locations_precise">ትክክለኛ</string>
+    <string name="locations_approximate">ግምታዊ</string>
+    <string name="locations_failed">ቦታውን ማወቅ አልተቻለም።</string>
+    <string name="locations_off">በዚህ መሣሪያ ላይ የአካባቢ መረጃ ጠፍቷል።</string>
+    <string name="locations_permission_off">መተግበሪያው የዚህን መሣሪያ አካባቢ መጠቀም አይችልም። በቅንብሮች ውስጥ መፍቀድ ይችላሉ።</string>
+    <string name="locations_item_choose">ቦታዎችን ምረጥ</string>
+</resources>

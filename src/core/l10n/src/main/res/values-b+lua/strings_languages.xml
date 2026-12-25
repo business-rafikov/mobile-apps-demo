@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="languages_own_name">Tshiluba</string>
+    <string name="languages_group_africa_european">Afrika – miakulu ya ku Mputu</string>
+    <string name="languages_group_europe">Mputu</string>
+    <string name="languages_group_africa_indigenous">Afrika – miakulu ya muaba</string>
+    <string name="languages_group_central_asia">Asie wa munkatshi</string>
+    <string name="languages_group_east_asia">Asie wa ku Est</string>
+    <string name="languages_group_south_asia">Inde, Pakistan ne matunga a ku luseke</string>
+    <string name="languages_group_latin_america">Amerike latine</string>
+    <string name="languages_group_middle_east">Munkatshi wa ku Est</string>
+    <string name="languages_group_southeast_asia">Asie wa ku Sud-Est</string>
+    <string name="languages_country_section">Miakulu ya %1$s</string>
+    <string name="languages_country_section_unknown">Miakulu idibu balomba</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">QR kanemɔ</string>
+    <string name="capture_qr_tips_body">Akaneɔ QR lɛ yɛ nɔ nɛɛ nɔ kɛjɛ o mfoniri lɛ mli. Koni ona sane kpakpa:\n• Fo QR kome pɛ mfoniri. Kɛ́ mfoniri lɛ tsɔɔ QR babaoo ni yɔɔ srɔto lɛ, akaneŋ eko.\n• Kɛ QR lɛ fɛɛ wo mfoniri lɛ mli, kɛ naa ni yɔɔ kpɛɛ ni bɔle he lɛ.\n• Kwɛ akɛ QR lɛ ŋɔɔ, la yɛ he ni sa, ejaaa bibioo tsɔ ni afo mfoniri lɛ kɛjɛ hiɛ.\n• Kwa la ni kpɛɔ, he ni afi kɛ he ni ekpɔ.\nQR komɛi bɛ ni akaneɔ: no ni efite loo afee fɛfɛo babaoo (logo wuji, sui ni yɔɔ srɔto fioo), QR bibii tamɔ Micro QR kɛ QR ni kɛ, QR ni ajara yɛ code babaoo ni ekpɛ mli, kɛ barcode srɔtoi krokomɛi.</string>
+    <string name="capture_barcode_tips_title">Barcode kanemɔ</string>
+    <string name="capture_barcode_tips_body">Akaneɔ barcode lɛ yɛ nɔ nɛɛ nɔ kɛjɛ o mfoniri lɛ mli. Koni ona sane kpakpa:\n• Fo barcode kome pɛ mfoniri. Kɛ́ mfoniri lɛ tsɔɔ barcode babaoo ni yɔɔ srɔto lɛ, akaneŋ eko.\n• Kɛ barcode lɛ fɛɛ wo mfoniri lɛ mli, kɛ naa ni yɔɔ kpɛɛ yɛ naagbee enyɔ lɛ.\n• Hiɛ kamera lɛ jalɛ ni bɛŋkɛ koni gbɛ lɛ ayi mfoniri lɛ lɛŋmɔ lɛ fa babaoo, ni okwɛ akɛ amɛŋɔɔ.\n• Kwa la ni kpɛɔ kɛ he ni ekpɔ.\nBarcode komɛi bɛ ni akaneɔ: no ni efite, afo loo bibioo tsɔ, barcode ni akɛ ko eto ko nɔ, kɛ code 2D tamɔ QR.</string>
+    <string name="capture_action_save">To</string>
+    <string name="capture_saved">Ato saji lɛ</string>
+    <string name="capture_save_failed">Ahi saji lɛ too. Ka ekoŋŋ.</string>
+    <string name="capture_unsaved_title">Ashɛ nii ni akɛwo mli lɛ?</string>
+    <string name="capture_unsaved_body">Ato saji nɛɛ kɛbɛ. Kɛ́ ojɛ amrɔ nɛɛ, nii ni okɛwo mli lɛ baalaaje.</string>
+    <string name="capture_unsaved_discard">Shɛ</string>
+    <string name="capture_unsaved_keep">Ya nɔ saamɔ</string>
+    <string name="capture_draft_resume_text">O yɛ saji ko ni ato kɛbɛ kɛjɛ %1$s.</string>
+    <string name="capture_draft_resume_changes_text">O yɛ tsakemɔi ni ato kɛbɛ kɛjɛ %1$s.</string>
+    <string name="capture_draft_resume">Ya nɔ</string>
+    <string name="capture_draft_discard">Shɛ</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d yɛ mfoniri %2$d mli</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Fata mfoniri %d loo fe nakai he.</item>
+    </plurals>
+    <string name="capture_photo_take">Fo mfoniri</string>
+    <string name="capture_photo_choose">Hala mfonirii</string>
+    <string name="capture_photo_description">Mfoniri %1$d</string>
+    <string name="capture_attachment_earlier">Klɛŋklɛŋ</string>
+    <string name="capture_attachment_later">Sɛɛ</string>
+    <string name="capture_attachment_remove">Jie kɛjɛ</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d yɛ gbee %2$d mli</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Fata gbee %d loo fe nakai he.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Kɛyashi %1$s yɛ gbee fɛɛ gbee mli</string>
+    <string name="capture_audio_clip">Gbee %1$d, %2$s</string>
+    <string name="capture_audio_play">Gbaa</string>
+    <string name="capture_audio_stop_playback">Tsi</string>
+    <string name="capture_audio_record">Wo gbee</string>
+    <string name="capture_audio_choose">Hala gbee fail</string>
+    <string name="capture_audio_recording">Awoɔ gbee %1$s</string>
+    <string name="capture_audio_stop_recording">Tsi</string>
+    <string name="capture_media_processing">Atsuɔ nii…</string>
+    <string name="capture_microphone_title">Maikrofon</string>
+    <string name="capture_microphone_explanation">Koni awo gbee, app nɛɛ hiaa maikrofon lɛ nɔ gbɛ. Ewoɔ gbee kɛ́ owoɔ gbee pɛ, ni etoɔ gbee lɛ yɛ nɔ nɛɛ nɔ.</string>
+    <string name="capture_microphone_continue">Ya nɔ</string>
+    <string name="capture_microphone_off">Agbala maikrofon lɛ nɔ gbɛ nɛɛ yɛ app nɛɛ he, no hewɔ lɛ enyɛŋ awo gbee. Obaanyɛ ogbele yɛ app lɛ settings mli, loo ofata gbee fail he.</string>
+    <string name="capture_microphone_settings">Gbele settings</string>
+    <string name="capture_scan_take_picture">Fo mfoniri</string>
+    <string name="capture_scan_choose_picture">Hala mfoniri</string>
+    <string name="capture_scan_not_found">Ana code ko yɛ mfoniri lɛ mli. Kwɛ ŋaawoi lɛ ni oka ekoŋŋ.</string>
+    <string name="capture_scan_several">Mfoniri lɛ tsɔɔ code babaoo. Fo code kome pɛ mfoniri.</string>
+    <string name="capture_scan_unreadable">Anyɛŋ akane mfoniri nɛɛ.</string>
+    <string name="capture_photo_limit">Saji lɛ yɛ mfonirii ni fa fe fɛɛ ni ŋmɛɔ gbɛ momo.</string>
+    <string name="capture_photo_unreadable">Anyɛŋ akɛ mfoniri nɛɛ atsu nii.</string>
+    <string name="capture_audio_limit">Saji lɛ yɛ gbee ni fa fe fɛɛ ni ŋmɛɔ gbɛ momo.</string>
+    <string name="capture_audio_too_long">Gbee nɛɛ kɛ tsɔ.</string>
+    <string name="capture_audio_unreadable">Anyɛŋ akɛ gbee fail nɛɛ atsu nii.</string>
+    <string name="capture_audio_recording_failed">Gbee wo lɛ bɛ shishi. Ka ekoŋŋ.</string>
+    <string name="capture_audio_playback_failed">Anyɛŋ agbaa gbee nɛɛ.</string>
+</resources>

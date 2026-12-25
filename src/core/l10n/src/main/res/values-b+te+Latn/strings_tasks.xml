@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Inkaa panulu levu</string>
+    <string name="tasks_empty_body">Meeru jodinchina panulu ikkada kanipistaayi.</string>
+    <string name="tasks_no_match">Mee filterku saripoye panulu levu.</string>
+    <string name="tasks_new_title">Kotta pani</string>
+    <string name="tasks_show_done">Poortayina panulu choopinchu</string>
+    <string name="tasks_description_label">Vivarana</string>
+    <string name="tasks_details_label">Vivaraalu</string>
+    <string name="tasks_severity_label">Teevrata</string>
+    <string name="tasks_severity_standard">Saadhaaranam</string>
+    <string name="tasks_severity_important">Mukhyam</string>
+    <string name="tasks_severity_critical">Chaalaa mukhyam</string>
+    <string name="tasks_type_task">Pani</string>
+    <string name="tasks_type_issue">Samasya</string>
+    <string name="tasks_deadline_label">Gaduvu</string>
+    <string name="tasks_cost_label">Kharchu</string>
+    <string name="tasks_done_label">Poortayindi</string>
+    <string name="tasks_assignee_label">Baadhyudu</string>
+    <string name="tasks_assignee_choose">Baadhyudini enchukondi</string>
+    <string name="tasks_item_choose">Panulu enchukondi</string>
+</resources>

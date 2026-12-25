@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">હજી કોઈ સ્થાન નથી</string>
+    <string name="locations_no_match">તમારા ફિલ્ટર સાથે કોઈ સ્થાન મેળ ખાતું નથી.</string>
+    <string name="locations_new_title">નવું સ્થાન</string>
+    <string name="locations_coordinates_label">યામાક્ષરો</string>
+    <string name="locations_coordinates_get">યામાક્ષરો મેળવો</string>
+    <string name="locations_latitude">અક્ષાંશ</string>
+    <string name="locations_longitude">રેખાંશ</string>
+    <string name="locations_accuracy">ચોકસાઈ</string>
+    <string name="locations_accuracy_meters">ચોકસાઈ (m)</string>
+    <string name="locations_measured">માપનનો સમય</string>
+    <string name="locations_coordinates_explanation">ઍપ આ ઉપકરણનું સ્થાન 30 સેકંડ સુધી વાંચે છે અને સૌથી ચોક્કસ પરિણામ રાખે છે.</string>
+    <string name="locations_precise">ચોક્કસ</string>
+    <string name="locations_approximate">અંદાજિત</string>
+    <string name="locations_failed">સ્થાન નક્કી થઈ શક્યું નહીં.</string>
+    <string name="locations_off">આ ઉપકરણ પર લોકેશન બંધ છે.</string>
+    <string name="locations_permission_off">ઍપ આ ઉપકરણનું લોકેશન વાપરી શકતી નથી. તમે સેટિંગ્સમાં પરવાનગી આપી શકો છો.</string>
+    <string name="locations_item_choose">સ્થાનો પસંદ કરો</string>
+</resources>

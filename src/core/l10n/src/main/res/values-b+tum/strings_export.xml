@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_format_label">Kalembero</string>
+    <string name="export_file_summary">Mwakudumura</string>
+    <string name="export_file_created">Vikapangika</string>
+    <string name="export_count">Marekodi: %1$d</string>
+    <string name="export_format_xlsx">Pepala la viŵerengero (XLSX)</string>
+    <string name="export_format_csv">Tebulo lipusu (CSV)</string>
+    <string name="export_format_txt">Mazgu ghakuŵazgika (TXT)</string>
+    <string name="export_include_photos">Sazgiraniko vithuzi</string>
+    <string name="export_include_audio">Sazgiraniko vya mazgu</string>
+    <string name="export_state_protected">Mafayilo ghavikilirikenge na password.</string>
+    <string name="export_state_unprotected">Mafayilo ghavikilirikenge yayi. Waliyose uyo wasanga fayilo wangaŵazga, kusazgapo ŵa uthenga panji imelo.</string>
+    <string name="export_password_label">Password</string>
+    <string name="export_password_show">Longorani password</string>
+    <string name="export_password_hide">Bisani password</string>
+    <string name="export_password_generate">Pangani password</string>
+    <string name="export_password_too_short">Gwiriskirani ntchito vilembo %1$d panji kujumpha.</string>
+    <string name="export_password_weak">Password yakulopwa</string>
+    <string name="export_password_medium">Password yapakati</string>
+    <string name="export_password_strong">Password yankhongono</string>
+    <string name="export_password_guidance">Tumizgani password pa nthowa yinyake yambura kuyana na ya fayilo. Wakupokera wakukhumbikwa pulogiramu iyo yikujura mafayilo gha ZIP ghakubisika na AES, nga ni 7-Zip, WinRAR panji Keka.</string>
+    <string name="export_notice_title">Pambere mundafumye</string>
+    <string name="export_notice_body">• Fayilo yikufuma mu chivikiliro cha app iyi.\n• Imwe ndimwe mukuzgora za uyo wakupokera na umo mukutumizgira.\n• Vyakukhwaskana na munthu ivyo vyatumizgika pa uthenga panji imelo vingaŵa pasi pa dango lakuvikilira vyakukhwaskana na ŵanthu.</string>
+    <string name="export_notice_hide">Kulongoraso yayi</string>
+    <string name="export_create">Pangani fayilo</string>
+    <string name="export_phase_preparing">Kunozgekera…</string>
+    <string name="export_phase_records">Kulemba marekodi…</string>
+    <string name="export_phase_attachments">Kusazgirako vithuzi na vya mazgu…</string>
+    <string name="export_phase_finishing">Kumalizga…</string>
+    <string name="export_failed">Fayilo yatondeka kupangika. Yezganiso.</string>
+    <string name="export_storage_full">Malo ghakukwana yayi. Wuskani %1$s panji kujumpha ndipo yezganiso.</string>
+    <string name="export_ready">Fayilo yanozgeka.</string>
+    <string name="export_ready_details">%1$s, %2$s</string>
+</resources>

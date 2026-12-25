@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Saamaanya</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App kai bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Kshetra kai format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Ujiyaar</string>
+    <string name="settings_theme_dark">Anhiyaar</string>
+    <string name="settings_currency_change">Pahile se bhari rakam kai ginti waisanai rahi, bas nai mudra ma dekhai jaai.</string>
+    <string name="settings_icon_style">Icon kai dhang</string>
+    <string name="settings_icon_multicolored">Kaiyau rang</string>
+    <string name="settings_icon_black_white">Kariya aur safed</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV vibhajak</string>
+    <string name="settings_delimiter_region">Kshetra ke hisaab se</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Niryaat kai bhasha</string>
+    <string name="settings_same_as_app">App jaisan</string>
+    <string name="settings_export_region">Niryaat kai kshetra format</string>
+    <string name="settings_export_machine">Computer bare (ISO)</string>
+    <string name="settings_export_value_keys">Maan kai code joda</string>
+    <string name="settings_export_recipient">Default email paavai vaala</string>
+    <string name="settings_export_subject">Email kai vishay</string>
+    <string name="settings_export_notice">Niryaat se pahile gopniyata suchna dekhava</string>
+    <string name="settings_search_accents">Khoj ma accent naahin dekha jaat</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Kuuje</string>
+    <string name="home_section_tasks">Golle</string>
+    <string name="home_section_contacts">Jokkondire</string>
+    <string name="home_section_groups">Fedde</string>
+    <string name="home_section_categories">Fedde ngonka</string>
+    <string name="home_section_locations">Nokkuuje</string>
+    <string name="home_section_settings">Teelte</string>
+    <string name="home_action_new_item">Kuuje hesere</string>
+</resources>

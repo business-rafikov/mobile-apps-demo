@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Nɔ ples nɔ de yet</string>
+    <string name="locations_no_match">Nɔ ples nɔ mach yu filta.</string>
+    <string name="locations_new_title">Nyu ples</string>
+    <string name="locations_coordinates_label">Kɔɔdinet dɛn</string>
+    <string name="locations_coordinates_get">Gɛt kɔɔdinet dɛn</string>
+    <string name="locations_latitude">Latitud</string>
+    <string name="locations_longitude">Lɔnjitud</string>
+    <string name="locations_accuracy">Aw i kɔrɛkt</string>
+    <string name="locations_accuracy_meters">Aw i kɔrɛkt (m)</string>
+    <string name="locations_measured">Di tɛm we dɛn mɛzhɔ</string>
+    <string name="locations_coordinates_explanation">Di ap de rid usay dis fon de fɔ te to 30 sɛkɔn ɛn kip di rizɔlt we kɔrɛkt pas ɔl.</string>
+    <string name="locations_precise">Kɔrɛkt</string>
+    <string name="locations_approximate">Lɛkɛ</string>
+    <string name="locations_failed">Wi nɔ ebul fɔ no usay di fon de.</string>
+    <string name="locations_off">Lokeshɔn ɔf na dis fon.</string>
+    <string name="locations_permission_off">Di ap nɔ gɛt pamishɔn fɔ yuz dis fon in lokeshɔn. Yu kin gri na sɛtin dɛn.</string>
+    <string name="locations_item_choose">Pik ples dɛn</string>
+</resources>

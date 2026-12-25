@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Нөөц хуулбар үүсгэх</string>
+    <string name="data_backup_content">Нөөц хуулбарт таны бүх бичлэг, зураг, аудио клип багтах боловч тохиргоо багтахгүй.</string>
+    <string name="data_operation_running">Өөр ажил гүйцэтгэгдэж байна. Дуустал нь хүлээнэ үү.</string>
+    <string name="data_restore">Нөөцөөс сэргээх</string>
+    <string name="data_restore_choose">Нөөц хуулбарын файл сонгох</string>
+    <string name="data_restore_wrong_password">Нууц үг буруу</string>
+    <string name="data_restore_not_backup">Энэ файл гэмтсэн эсвэл энэ аппын нөөц хуулбар биш байна.</string>
+    <string name="data_restore_newer">Энэ нөөц хуулбарыг аппын илүү шинэ хувилбараар үүсгэсэн. Эхлээд аппаа шинэчилнэ үү.</string>
+    <string name="data_restore_merge">Одоо байгаа өгөгдөлд нэмэх</string>
+    <string name="data_restore_merge_text">Бичлэг хоёуланд нь байвал хамгийн сүүлд өөрчилсөн хувилбар үлдэнэ.</string>
+    <string name="data_restore_replace">Одоо байгаа өгөгдлийг солих</string>
+    <string name="data_restore_replace_text">Эхлээд аппад одоо байгаа бүх өгөгдлийг устгана.</string>
+    <string name="data_restore_done">Нөөц хуулбарыг сэргээлээ.</string>
+    <string name="data_restore_links">Утасны харилцагчтай холбоогүй болсон харилцагчид: %1$d</string>
+    <string name="data_retention_keep">Бичлэг хадгалах хугацаа</string>
+    <string name="data_retention_forever">Үргэлж</string>
+    <string name="data_retention_custom">Өөрийн сонгосон өдрийн тоо</string>
+    <string name="data_retention_interval">Хугацаа дууссан бичлэгийг устгах</string>
+    <string name="data_interval_daily">Өдөр бүр</string>
+    <string name="data_interval_weekly">Долоо хоног бүр</string>
+    <string name="data_interval_biweekly">2 долоо хоног тутам</string>
+    <string name="data_interval_monthly">Сар бүр (30 өдөр)</string>
+    <string name="data_retention_tasks">Хугацаа дууссан даалгаврыг устгах</string>
+    <string name="data_retention_count">Одоо устгах бичлэг: %1$s</string>
+    <string name="data_retention_count_tasks">Одоо устгах даалгавар: %1$s</string>
+    <string name="data_retention_notice">Олон улсад татвар, нягтлан бодох бүртгэлийн хууль нь бизнесийн бүртгэлийг хэдэн жил хадгалахыг шаарддаг. Тэдгээрийг дагаж мөрдөх нь таны хариуцлага.</string>
+    <string name="data_reminder">Нөөц хуулбарын сануулга</string>
+    <string name="data_reminder_off">Унтраалттай</string>
+    <string name="data_reminder_text">Хэсэг хугацаанд нөөц хуулбар үүсгээгүй байна. Энэ төхөөрөмж алга болох эсвэл эвдэрвэл таны өгөгдөл ч алга болно.</string>
+    <string name="data_delete_all">Бүх өгөгдлийг устгах</string>
+    <string name="data_delete_all_text">Энэ аппын бүх өгөгдөл, тохиргоог энэ төхөөрөмжөөс устгана. Таны хадгалсан эсвэл илгээсэн файлууд үлдэнэ.</string>
+    <string name="data_storage_alert">Санах ой бараг дүүрсэн: %1$s сул. Ийм хурдаар удахгүй дуусаж магадгүй. Зай чөлөөлөх, эсвэл нөөц хуулбар үүсгээд хуучин бичлэгийг устгах юм уу “%2$s”-г богиносгоно уу.</string>
+    <string name="data_storage_settings">Санах ойн тохиргоо</string>
+    <string name="data_settings_open">Өгөгдлийн тохиргоо</string>
+    <string name="data_storage_close">Хаах</string>
+    <string name="data_damaged">Энэ аппын өгөгдөл гэмтсэн байна. Юу ч устгаагүй.</string>
+</resources>

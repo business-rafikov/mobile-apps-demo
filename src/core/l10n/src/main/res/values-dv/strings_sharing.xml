@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">އީމެއިލް</string>
+    <string name="sharing_target_more">އިތުރު…</string>
+    <string name="sharing_target_save">ޑިވައިސްގައި ސޭވްކުރައްވާ</string>
+    <string name="sharing_subject">%1$s – ޑޭޓާ އެކްސްޕޯޓް، %2$s</string>
+    <string name="sharing_body">އެޓޭޗްކުރި ފައިލު: %2$s، ރެކޯޑު: %1$d</string>
+    <string name="sharing_large_file">މި ފައިލު ބޮޑު (%1$s). ގިނަ އީމެއިލް ޚިދުމަތްތަކުން 20 MB އަށްވުރެ ބޮޑު އެޓޭޗްމަންޓެއް ގަބޫލެއް ނުކުރެއެވެ.</string>
+    <string name="sharing_app_missing">މި އެޕް ނުހުޅުވުނު. އެހެން އެޕެއް އިޚްތިޔާރުކުރައްވާ.</string>
+    <string name="sharing_file_expired">ފައިލު މިހާރު ނެތް. އަލުން އުފައްދަވާ.</string>
+    <string name="sharing_saved">ފައިލު ސޭވްކުރެވިއްޖެ</string>
+    <string name="sharing_save_failed">ފައިލު ސޭވެއް ނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.</string>
+    <string name="sharing_history_title">އެކްސްޕޯޓްކޮށް ހިއްސާކުރެވުނު ފައިލްތައް</string>
+    <string name="sharing_history_empty">އަދި އެއްވެސް ފައިލެއް ނެތް</string>
+    <string name="sharing_history_note">މި ލިސްޓުން ފައިލް ލިބުނުކަމެއް ނުދައްކައެވެ.</string>
+    <string name="sharing_history_other_app">އެހެން އެޕެއް</string>
+    <string name="sharing_history_encrypted">އެންކްރިޕްޓްކޮށްފައި</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Aam</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">App di bhasha</string>
+    <string name="settings_system_default">System default</string>
+    <string name="settings_region">Khetar da format</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Halka</string>
+    <string name="settings_theme_dark">Goorha</string>
+    <string name="settings_currency_change">Pehlan bhariyan rakman de number ohi rehnde ne, sirf navi currency vich dikhde ne.</string>
+    <string name="settings_icon_style">Icon da style</string>
+    <string name="settings_icon_multicolored">Bahurangi</string>
+    <string name="settings_icon_black_white">Kaala te chitta</string>
+    <string name="settings_export_format">Default format</string>
+    <string name="settings_export_delimiter">CSV vakh karan wala</string>
+    <string name="settings_delimiter_region">Khetar de mutabak</string>
+    <string name="settings_delimiter_comma">Comma (,)</string>
+    <string name="settings_delimiter_semicolon">Semicolon (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Export di bhasha</string>
+    <string name="settings_same_as_app">App varga</string>
+    <string name="settings_export_region">Export da khetar format</string>
+    <string name="settings_export_machine">Computeran layi (ISO)</string>
+    <string name="settings_export_value_keys">Mull de code shamil karo</string>
+    <string name="settings_export_recipient">Default email praptkarta</string>
+    <string name="settings_export_subject">Email da visha</string>
+    <string name="settings_export_notice">Export ton pehlan nijta suchna dikhao</string>
+    <string name="settings_search_accents">Khoj vich accent nahin dekhe jande</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">სარეზერვო ასლის შექმნა</string>
+    <string name="data_backup_content">სარეზერვო ასლი შეიცავს თქვენს ყველა ჩანაწერს, ფოტოსა და აუდიოს, მაგრამ არა პარამეტრებს.</string>
+    <string name="data_operation_running">სხვა ამოცანა ჯერ კიდევ სრულდება. დაელოდეთ მის დასრულებას.</string>
+    <string name="data_restore">სარეზერვო ასლიდან აღდგენა</string>
+    <string name="data_restore_choose">სარეზერვო ასლის ფაილის არჩევა</string>
+    <string name="data_restore_wrong_password">პაროლი არასწორია</string>
+    <string name="data_restore_not_backup">ეს ფაილი დაზიანებულია ან არ არის ამ აპის სარეზერვო ასლი.</string>
+    <string name="data_restore_newer">ეს სარეზერვო ასლი აპის უფრო ახალი ვერსიით შეიქმნა. ჯერ განაახლეთ აპი.</string>
+    <string name="data_restore_merge">არსებულ მონაცემებზე დამატება</string>
+    <string name="data_restore_merge_text">თუ ჩანაწერი ორივეგანაა, რჩება ბოლოს შეცვლილი ვერსია.</string>
+    <string name="data_restore_replace">არსებული მონაცემების ჩანაცვლება</string>
+    <string name="data_restore_replace_text">ჯერ წაიშლება ყველა მონაცემი, რომელიც ახლა აპშია.</string>
+    <string name="data_restore_done">სარეზერვო ასლი აღდგენილია.</string>
+    <string name="data_restore_links">კონტაქტები, რომლებიც ტელეფონის კონტაქტთან აღარ არის დაკავშირებული: %1$d</string>
+    <string name="data_retention_keep">ჩანაწერების შენახვის ვადა</string>
+    <string name="data_retention_forever">სამუდამოდ</string>
+    <string name="data_retention_custom">დღეების სასურველი რაოდენობა</string>
+    <string name="data_retention_interval">ვადაგასული ჩანაწერების წაშლა</string>
+    <string name="data_interval_daily">ყოველდღე</string>
+    <string name="data_interval_weekly">ყოველკვირა</string>
+    <string name="data_interval_biweekly">2 კვირაში ერთხელ</string>
+    <string name="data_interval_monthly">ყოველთვე (30 დღე)</string>
+    <string name="data_retention_tasks">ვადაგასული დავალებების წაშლა</string>
+    <string name="data_retention_count">ახლა წაიშლება ჩანაწერები: %1$s</string>
+    <string name="data_retention_count_tasks">ახლა წაიშლება დავალებები: %1$s</string>
+    <string name="data_retention_notice">ბევრ ქვეყანაში საგადასახადო და საბუღალტრო კანონები მოითხოვს საქმიანი ჩანაწერების რამდენიმე წლით შენახვას. მათ დაცვაზე პასუხისმგებელი თქვენ ხართ.</string>
+    <string name="data_reminder">სარეზერვო ასლის შეხსენება</string>
+    <string name="data_reminder_off">გამორთულია</string>
+    <string name="data_reminder_text">სარეზერვო ასლი დიდი ხანია არ შექმნილა. თუ ეს მოწყობილობა დაიკარგება ან გაფუჭდება, თქვენი მონაცემებიც დაიკარგება.</string>
+    <string name="data_delete_all">ყველა მონაცემის წაშლა</string>
+    <string name="data_delete_all_text">ამ აპის ყველა მონაცემი და პარამეტრი წაიშლება ამ მოწყობილობიდან. თქვენ მიერ შენახული ან გაგზავნილი ფაილები დარჩება.</string>
+    <string name="data_storage_alert">მეხსიერება თითქმის სავსეა: თავისუფალია %1$s. ამ ტემპით ის შეიძლება მალე ამოიწუროს. გაათავისუფლეთ ადგილი, ან შექმენით სარეზერვო ასლი და წაშალეთ ძველი ჩანაწერები ან შეამცირეთ „%2$s“.</string>
+    <string name="data_storage_settings">მეხსიერების პარამეტრები</string>
+    <string name="data_settings_open">მონაცემების პარამეტრები</string>
+    <string name="data_storage_close">დახურვა</string>
+    <string name="data_damaged">ამ აპის მონაცემები დაზიანებულია. არაფერი წაშლილა.</string>
+</resources>

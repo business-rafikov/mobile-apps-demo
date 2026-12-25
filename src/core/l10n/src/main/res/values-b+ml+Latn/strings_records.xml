@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Ithuvare recordukalilla</string>
+    <string name="records_empty_body_add">Ningal cherkkunna recordukal ivide kaanaam.</string>
+    <string name="records_load_failed">Recordukal lodu cheyyaanaayilla.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kramam: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Ethum</string>
+    <string name="records_no_match">Ningalude thirayalino philttarukalkko cherunna recordilla.</string>
+    <string name="records_clear_search_and_filters">Thirayalum philttarum maaykkuka</string>
+    <string name="records_delete_title">Ee recordu illaathaakkanno?</string>
+    <string name="records_delete_body">Ithinte photokal, audio clippukal, linkukal, save cheyyaattha maattangal ennivayum illaathaakum. Ithu pazhayapadiyaakkaanaakilla.</string>
+    <string name="records_delete_photos">Photokal: %1$d</string>
+    <string name="records_delete_clips">Audio clippukal: %1$d</string>
+    <string name="records_delete_many_title">Thiranjeduttha recordukal illaathaakkanno?</string>
+    <string name="records_delete_many_body">Avayute photokal, audio clippukal, linkukal, save cheyyaattha maattangal ennivayum illaathaakum. Ithu pazhayapadiyaakkaanaakilla.</string>
+    <string name="records_selected_count">Thiranjeduthathu: %1$d</string>
+    <string name="records_select_all">Ellaam thiranjedukkuka</string>
+    <string name="records_delete_failed">Illaathaakkaanaayilla. Veentum shramikkuka.</string>
+    <string name="records_missing">Ee recordu ini nilavililla.</string>
+    <string name="records_item_none">Recordukalilla</string>
+    <string name="records_item_choose">Recordukal thiranjedukkuka</string>
+    <string name="records_filter_more">Kooduthal filterukal</string>
+    <string name="records_filter_form_body">Ningal upayogikkunna oro groupileyum kuranjathu oru thiranjeduppinodu yojikkunna recordukal kaanikkunnu. Vibhaagathil athinte upavibhaagangalum ulppedunnu.</string>
+    <string name="records_filter_task_types">Joli tharangal</string>
+    <string name="records_filter_apply">Recordukal kaanikkuka</string>
+</resources>

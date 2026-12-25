@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Read QR</string>
+    <string name="capture_qr_tips_body">Dis device di read QR from ya foto. For get better result:\n• Snap foto for only one QR. If foto show plenty QR weh dem no be di same, dem no go read any one.\n• Put di whole QR for inside foto, plus di white side weh e round am.\n• Make sure say QR clear, light dey enough, e no too small and you snap am from front.\n• No allow shine, fold and corner weh e bend.\nSome QR no fit read: di one dem weh dem don spoil or weh dem don decorate am too much (big logo, colour weh e no different well), small kind dem like Micro QR and long QR, QR weh dem don share am for plenty code weh dem join, and oda kind barcode.</string>
+    <string name="capture_barcode_tips_title">Read barcode</string>
+    <string name="capture_barcode_tips_body">Dis device di read barcode from ya foto. For get better result:\n• Snap foto for only one barcode. If foto show plenty barcode weh dem no be di same, dem no go read any one.\n• Put di whole barcode for inside foto, plus di white side for both end dem.\n• Hold camera straight and near am well so dat di line dem go full big part for di foto, and make sure say dem clear.\n• No allow shine and corner weh e bend.\nSome barcode no fit read: di one dem weh dem don spoil, cut or weh dem too small, barcode weh dem put one for top di oda, and 2D code like QR.</string>
+    <string name="capture_action_save">Save</string>
+    <string name="capture_saved">Record don save</string>
+    <string name="capture_save_failed">Record no fit save. Try again.</string>
+    <string name="capture_unsaved_title">Throw weti you don put?</string>
+    <string name="capture_unsaved_body">Dis record never save. If you comot now, weti you don put go lost.</string>
+    <string name="capture_unsaved_discard">Throw</string>
+    <string name="capture_unsaved_keep">Continue for change</string>
+    <string name="capture_draft_resume_text">You get record weh e never save from %1$s.</string>
+    <string name="capture_draft_resume_changes_text">You get change dem weh you never save from %1$s.</string>
+    <string name="capture_draft_resume">Continue</string>
+    <string name="capture_draft_discard">Throw am</string>
+    <plurals name="capture_photos_count">
+        <item quantity="other">%1$d for %2$d foto</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="other">Add at least %d foto.</item>
+    </plurals>
+    <string name="capture_photo_take">Snap foto</string>
+    <string name="capture_photo_choose">Choose foto</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">For front</string>
+    <string name="capture_attachment_later">For back</string>
+    <string name="capture_attachment_remove">Comot</string>
+    <plurals name="capture_audio_count">
+        <item quantity="other">%1$d for %2$d audio</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="other">Add at least %d audio.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Reach %1$s for each audio</string>
+    <string name="capture_audio_clip">Audio %1$d, %2$s</string>
+    <string name="capture_audio_play">Play</string>
+    <string name="capture_audio_stop_playback">Stop</string>
+    <string name="capture_audio_record">Record</string>
+    <string name="capture_audio_choose">Choose audio file</string>
+    <string name="capture_audio_recording">Di record %1$s</string>
+    <string name="capture_audio_stop_recording">Stop</string>
+    <string name="capture_media_processing">Di work…</string>
+    <string name="capture_microphone_title">Microphone</string>
+    <string name="capture_microphone_explanation">For record audio, dis app need for use microphone. E di record only when you di record audio, and e di keep di audio for dis device.</string>
+    <string name="capture_microphone_continue">Continue</string>
+    <string name="capture_microphone_off">Microphone don off for dis app, so e no fit record. You fit on am for app settings, or you add audio file instead.</string>
+    <string name="capture_microphone_settings">Open settings</string>
+    <string name="capture_scan_take_picture">Snap foto</string>
+    <string name="capture_scan_choose_picture">Choose foto</string>
+    <string name="capture_scan_not_found">No code for inside foto. Look di advice and try again.</string>
+    <string name="capture_scan_several">Foto show plenty code. Snap foto for only one code.</string>
+    <string name="capture_scan_unreadable">Dis foto no fit read.</string>
+    <string name="capture_photo_limit">Record don already get di highest number of foto weh dem allow.</string>
+    <string name="capture_photo_unreadable">Dis foto no fit use.</string>
+    <string name="capture_audio_limit">Record don already get di highest number of audio weh dem allow.</string>
+    <string name="capture_audio_too_long">Dis audio too long.</string>
+    <string name="capture_audio_unreadable">Dis audio file no fit use.</string>
+    <string name="capture_audio_recording_failed">Record no fit start. Try again.</string>
+    <string name="capture_audio_playback_failed">Dis audio no fit play.</string>
+</resources>

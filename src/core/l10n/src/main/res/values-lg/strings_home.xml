@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_section_items">Ebintu</string>
+    <string name="home_section_tasks">Emirimu</string>
+    <string name="home_section_contacts">Abantu b\'okwatagana nabo</string>
+    <string name="home_section_groups">Ebibinja</string>
+    <string name="home_section_categories">Ebika</string>
+    <string name="home_section_locations">Ebifo</string>
+    <string name="home_section_settings">Enteekateeka</string>
+    <string name="home_action_new_item">Ekintu ekipya</string>
+</resources>

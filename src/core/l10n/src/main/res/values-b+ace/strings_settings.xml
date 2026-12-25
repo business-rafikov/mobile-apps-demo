@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Umom</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_language">Bahsa aplikasi</string>
+    <string name="settings_system_default">Bawaan sistem</string>
+    <string name="settings_region">Format wilayah</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Peungeuh</string>
+    <string name="settings_theme_dark">Seupôt</string>
+    <string name="settings_currency_change">Jumeulah nyang ka geupasoe teutap angka nyang saban, cit geupeuleumah lam mata uang barô.</string>
+    <string name="settings_icon_style">Gaya ikon</string>
+    <string name="settings_icon_multicolored">Le wareuna</string>
+    <string name="settings_icon_black_white">Itam ngon puteh</string>
+    <string name="settings_export_format">Format bawaan</string>
+    <string name="settings_export_delimiter">Peumisah CSV</string>
+    <string name="settings_delimiter_region">Meunurot wilayah</string>
+    <string name="settings_delimiter_comma">Koma (,)</string>
+    <string name="settings_delimiter_semicolon">Titék koma (;)</string>
+    <string name="settings_delimiter_tab">Tab</string>
+    <string name="settings_export_language">Bahsa ekspor</string>
+    <string name="settings_same_as_app">Saban ngon aplikasi</string>
+    <string name="settings_export_region">Format wilayah ekspor</string>
+    <string name="settings_export_machine">Keu komputer (ISO)</string>
+    <string name="settings_export_value_keys">Peutamong kode nilai</string>
+    <string name="settings_export_recipient">Peuneurimong email bawaan</string>
+    <string name="settings_export_subject">Subjek email</string>
+    <string name="settings_export_notice">Peuleumah peumeuritahuan privasi sigohlom ekspor</string>
+    <string name="settings_search_accents">Mita hana paké tanda aksen</string>
+</resources>

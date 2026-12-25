@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କାର୍ଯ୍ୟ ନାହିଁ</string>
+    <string name="tasks_empty_body">ଆପଣ ଯୋଡ଼ିଥିବା କାର୍ଯ୍ୟ ଏଠାରେ ଦେଖାଯିବ।</string>
+    <string name="tasks_no_match">ଆପଣଙ୍କ ଫିଲ୍ଟର ସହିତ କୌଣସି କାର୍ଯ୍ୟ ମେଳ ଖାଉନାହିଁ।</string>
+    <string name="tasks_new_title">ନୂଆ କାର୍ଯ୍ୟ</string>
+    <string name="tasks_show_done">ସମାପ୍ତ କାର୍ଯ୍ୟ ଦେଖାନ୍ତୁ</string>
+    <string name="tasks_description_label">ବିବରଣୀ</string>
+    <string name="tasks_details_label">ବିସ୍ତୃତ ତଥ୍ୟ</string>
+    <string name="tasks_severity_label">ଗୁରୁତ୍ୱ</string>
+    <string name="tasks_severity_standard">ସାଧାରଣ</string>
+    <string name="tasks_severity_important">ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ</string>
+    <string name="tasks_severity_critical">ଅତି ଗୁରୁତର</string>
+    <string name="tasks_type_task">କାର୍ଯ୍ୟ</string>
+    <string name="tasks_type_issue">ସମସ୍ୟା</string>
+    <string name="tasks_deadline_label">ସମୟସୀମା</string>
+    <string name="tasks_cost_label">ଖର୍ଚ୍ଚ</string>
+    <string name="tasks_done_label">ସମାପ୍ତ</string>
+    <string name="tasks_assignee_label">ଦାୟିତ୍ୱବାନ</string>
+    <string name="tasks_assignee_choose">ଦାୟିତ୍ୱବାନ ଚୟନ କରନ୍ତୁ</string>
+    <string name="tasks_item_choose">କାର୍ଯ୍ୟ ଚୟନ କରନ୍ତୁ</string>
+</resources>

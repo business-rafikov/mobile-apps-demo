@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">Bisika ikele ntete ve</string>
+    <string name="locations_no_match">Kisika ve me wakana ti filtre na nge.</string>
+    <string name="locations_new_title">Kisika ya mpa</string>
+    <string name="locations_coordinates_label">Bakoordone</string>
+    <string name="locations_coordinates_get">Baka bakoordone</string>
+    <string name="locations_latitude">Latitude</string>
+    <string name="locations_longitude">Longitude</string>
+    <string name="locations_accuracy">Lunungu</string>
+    <string name="locations_accuracy_meters">Lunungu (m)</string>
+    <string name="locations_measured">Ntangu ya kutesa</string>
+    <string name="locations_coordinates_explanation">Aplikasio ke tanga kisika ya aparei yai tii basegonde 30 mpi ke bumba mvutu yina me lunga kuluta.</string>
+    <string name="locations_precise">Ya kulunga</string>
+    <string name="locations_approximate">Pene-pene</string>
+    <string name="locations_failed">Kisika me zabana ve.</string>
+    <string name="locations_off">Localisation me kangama na aparei yai.</string>
+    <string name="locations_permission_off">Aplikasio lenda sadila ve localisation ya aparei yai. Nge lenda pesa nzila na baparametre.</string>
+    <string name="locations_item_choose">Sobola bisika</string>
+</resources>

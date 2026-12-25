@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">Cooka</string>
+    <string name="common_busy">Nĩ ĩrarũta wĩra…</string>
+    <string name="common_busy_still_working">Ĩrĩ o ĩrarũta wĩra. Ũndũ ũyũ no ũoe ihinda inini.</string>
+    <string name="common_action_ok">Nĩ wega</string>
+    <string name="common_action_cancel">Tiga</string>
+    <string name="common_search_label">Caria</string>
+    <string name="common_search_nothing_found">Gũtirĩ kĩonekire</string>
+    <string name="common_action_retry">Geria rĩngĩ</string>
+    <string name="common_action_home">Mũciĩ</string>
+    <string name="common_action_filter">Thuura</string>
+    <string name="common_action_add_new">Ongerera kĩerũ</string>
+    <string name="common_action_delete">Heria</string>
+    <string name="common_action_done">Nĩ gwathira</string>
+    <string name="common_action_export">Ruta nja</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">Nĩgũtiga…</string>
+    <string name="common_progress_cancel_title">Tũtige rĩu?</string>
+    <string name="common_progress_cancel_body">Maũndũ marĩa mekĩtwo nginya rĩu nĩmegũteo.</string>
+    <string name="common_progress_cancel_confirm">Tiga</string>
+    <string name="common_progress_cancel_keep">Thiĩ na mbere</string>
+</resources>

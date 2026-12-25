@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_back">返回</string>
+    <string name="common_busy">處理緊…</string>
+    <string name="common_busy_still_working">仲處理緊。可能要等一陣。</string>
+    <string name="common_action_ok">確定</string>
+    <string name="common_action_cancel">取消</string>
+    <string name="common_search_label">搜尋</string>
+    <string name="common_search_nothing_found">搵唔到嘢</string>
+    <string name="common_action_retry">再試</string>
+    <string name="common_action_home">主頁</string>
+    <string name="common_action_filter">篩選</string>
+    <string name="common_action_add_new">新增</string>
+    <string name="common_action_delete">刪除</string>
+    <string name="common_action_done">完成</string>
+    <string name="common_action_export">匯出</string>
+    <string name="common_progress_count">%1$s / %2$s</string>
+    <string name="common_progress_cancelling">取消緊…</string>
+    <string name="common_progress_cancel_title">而家停止？</string>
+    <string name="common_progress_cancel_body">到而家為止做咗嘅嘢會被丟棄。</string>
+    <string name="common_progress_cancel_confirm">停止</string>
+    <string name="common_progress_cancel_keep">繼續</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tasks_empty_title">Դեռ առաջադրանքներ չկան</string>
+    <string name="tasks_empty_body">Ձեր ավելացրած առաջադրանքները կհայտնվեն այստեղ։</string>
+    <string name="tasks_no_match">Ձեր զտիչին համապատասխանող առաջադրանք չկա։</string>
+    <string name="tasks_new_title">Նոր առաջադրանք</string>
+    <string name="tasks_show_done">Ցույց տալ ավարտված առաջադրանքները</string>
+    <string name="tasks_description_label">Նկարագրություն</string>
+    <string name="tasks_details_label">Մանրամասներ</string>
+    <string name="tasks_severity_label">Կարևորություն</string>
+    <string name="tasks_severity_standard">Սովորական</string>
+    <string name="tasks_severity_important">Կարևոր</string>
+    <string name="tasks_severity_critical">Կրիտիկական</string>
+    <string name="tasks_type_task">Առաջադրանք</string>
+    <string name="tasks_type_issue">Խնդիր</string>
+    <string name="tasks_deadline_label">Վերջնաժամկետ</string>
+    <string name="tasks_cost_label">Ծախս</string>
+    <string name="tasks_done_label">Ավարտված</string>
+    <string name="tasks_assignee_label">Պատասխանատու</string>
+    <string name="tasks_assignee_choose">Ընտրել պատասխանատու</string>
+    <string name="tasks_item_choose">Ընտրել առաջադրանքներ</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="categories_empty_title">Mitindo ezali naino te</string>
+    <string name="categories_empty_body">Mitindo oyo okobakisa ekomonana awa. Motindo moko na moko ekoki kozala na mitindo mike.</string>
+    <string name="categories_no_match">Motindo moko te ekokani na oyo ozali koluka.</string>
+    <string name="categories_new_title">Motindo ya sika</string>
+    <string name="categories_name_label">Nkombo</string>
+    <string name="categories_parent_label">Motindo monene</string>
+    <string name="categories_parent_none">Ata moko te (likolo)</string>
+    <string name="categories_parent_locked">Motindo oyo ezali na mitindo mike, yango wana etikali likolo.</string>
+    <string name="categories_unsaved_body">Mbongwana na yo na motindo oyo ebombami naino te. Soki obimi sikoyo, ekobunga.</string>
+    <string name="categories_save_failed">Motindo ekokaki kobombama te. Bómeka lisusu.</string>
+    <string name="categories_missing">Motindo oyo ezali lisusu te.</string>
+    <string name="categories_delete_title">Kolongola motindo oyo?</string>
+    <string name="categories_delete_body">Mitindo na yango mike ekolongolama mpe. Mikanda ekotikala; ekobungisa kaka mitindo oyo. Likambo oyo ekoki kozongisama te.</string>
+    <string name="categories_delete_subcategories">Mitindo mike: %1$d</string>
+    <string name="categories_delete_items">Mikanda ekangami: %1$d</string>
+    <string name="categories_path">%1$s / %2$s</string>
+    <string name="categories_item_none">Mitindo ezali te</string>
+    <string name="categories_item_choose">Kopona mitindo</string>
+</resources>

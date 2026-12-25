@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">Haal koi record koni</string>
+    <string name="records_empty_body_add">The jodyoda record athai deekhaila.</string>
+    <string name="records_load_failed">Record load neen ho sakya.</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">Kram: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">Koi bhi</string>
+    <string name="records_no_match">Thaari sodh ya filter soon koi record mel neen khaavai.</string>
+    <string name="records_clear_search_and_filters">Sodh ar filter mitaavo</string>
+    <string name="records_delete_title">O record mitaavno hai?</string>
+    <string name="records_delete_body">Inra photu, audio clip, link ar bina sahejya badlaav ee mit jaasi. Innai paachho neen kareej sakai.</string>
+    <string name="records_delete_photos">Photu: %1$d</string>
+    <string name="records_delete_clips">Audio clip: %1$d</string>
+    <string name="records_delete_many_title">Chunyoda record mitaavna hai?</string>
+    <string name="records_delete_many_body">Vaanra photu, audio clip, link ar bina sahejya badlaav ee mit jaasi. Innai paachho neen kareej sakai.</string>
+    <string name="records_selected_count">Chunyoda: %1$d</string>
+    <string name="records_select_all">Sagla chuno</string>
+    <string name="records_delete_failed">Mita neen sakya. Paachho koshish karo.</string>
+    <string name="records_missing">O record abai koni.</string>
+    <string name="records_item_none">Koi record koni</string>
+    <string name="records_item_choose">Record chuno</string>
+    <string name="records_filter_more">Aur filter</string>
+    <string name="records_filter_form_body">Thaarai kaam liyoda har samooh mein kam soon kam ek chunyodai soon milta record dikhaavai. Shreni mein unri upshreniyaan bhi saamal hai.</string>
+    <string name="records_filter_task_types">Kaam ra prakaar</string>
+    <string name="records_filter_apply">Record dikhaavo</string>
+</resources>

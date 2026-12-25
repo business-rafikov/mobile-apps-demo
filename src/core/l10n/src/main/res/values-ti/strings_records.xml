@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="records_empty_title">ገና መዝገብ የለን</string>
+    <string name="records_empty_body_add">ዝወሰኽካዮም መዛግብ ኣብዚ ክርኣዩ እዮም።</string>
+    <string name="records_load_failed">እቶም መዛግብ ክጽዓኑ ኣይከኣሉን።</string>
+    <string name="records_list_field">%1$s: %2$s</string>
+    <string name="records_sort_label">ስርዓት: %1$s</string>
+    <string name="records_filter_value">%1$s: %2$s</string>
+    <string name="records_filter_any">ዝኾነ</string>
+    <string name="records_no_match">ምስ ምድላይካ ወይ መጻረዪታትካ ዝሰማማዕ መዝገብ የለን።</string>
+    <string name="records_clear_search_and_filters">ምድላይን መጻረዪታትን ኣጽሪ</string>
+    <string name="records_delete_title">እዚ መዝገብ ይደምሰስ?</string>
+    <string name="records_delete_body">ስእልታቱ፣ ድምጽታቱ፣ መላግቦታቱን ዘይተዓቀቡ ለውጥታቱን እውን ክድምሰሱ እዮም። እዚ ክምለስ ኣይክእልን።</string>
+    <string name="records_delete_photos">ስእልታት፦ %1$d</string>
+    <string name="records_delete_clips">ድምጽታት፦ %1$d</string>
+    <string name="records_delete_many_title">እቶም ዝተመርጹ መዝገባት ይደምሰሱ?</string>
+    <string name="records_delete_many_body">ስእልታቶም፣ ድምጽታቶም፣ መላግቦታቶምን ዘይተዓቀቡ ለውጥታቶምን እውን ክድምሰሱ እዮም። እዚ ክምለስ ኣይክእልን።</string>
+    <string name="records_selected_count">ዝተመርጹ፦ %1$d</string>
+    <string name="records_select_all">ኩሉ ምረጽ</string>
+    <string name="records_delete_failed">ምድምሳስ ኣይተኻእለን። እንደገና ፈትን።</string>
+    <string name="records_missing">እዚ መዝገብ ደጊም የለን።</string>
+    <string name="records_item_none">መዝገባት የለን</string>
+    <string name="records_item_choose">መዝገባት ምረጽ</string>
+    <string name="records_filter_more">ተወሳኺ መጻረዪታት</string>
+    <string name="records_filter_form_body">ኣብ ነፍሲ ወከፍ እትጥቀሙሉ ጉጅለ እንተወሓደ ምስ ሓደ ምርጫ ዝሰማማዕ መዝገባት የርኢ። ምድብ ንኡሳን ምድባቱ የጠቓልል።</string>
+    <string name="records_filter_task_types">ዓይነታት ዕማም</string>
+    <string name="records_filter_apply">መዝገባት ኣርኢ</string>
+</resources>

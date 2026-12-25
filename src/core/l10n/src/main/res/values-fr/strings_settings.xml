@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">Général</string>
+    <string name="settings_section_data">Données</string>
+    <string name="settings_language">Langue de l\'application</string>
+    <string name="settings_system_default">Paramètre du système</string>
+    <string name="settings_region">Format régional</string>
+    <string name="settings_theme">Thème</string>
+    <string name="settings_theme_light">Clair</string>
+    <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_currency_change">Les montants déjà saisis gardent les mêmes chiffres et sont seulement affichés dans la nouvelle devise.</string>
+    <string name="settings_icon_style">Style des icônes</string>
+    <string name="settings_icon_multicolored">Multicolore</string>
+    <string name="settings_icon_black_white">Noir et blanc</string>
+    <string name="settings_export_format">Format par défaut</string>
+    <string name="settings_export_delimiter">Séparateur CSV</string>
+    <string name="settings_delimiter_region">Selon la région</string>
+    <string name="settings_delimiter_comma">Virgule (,)</string>
+    <string name="settings_delimiter_semicolon">Point-virgule (;)</string>
+    <string name="settings_delimiter_tab">Tabulation</string>
+    <string name="settings_export_language">Langue d\'exportation</string>
+    <string name="settings_same_as_app">Comme l\'application</string>
+    <string name="settings_export_region">Format régional d\'exportation</string>
+    <string name="settings_export_machine">Pour les ordinateurs (ISO)</string>
+    <string name="settings_export_value_keys">Inclure les codes des valeurs</string>
+    <string name="settings_export_recipient">Destinataire par défaut des e-mails</string>
+    <string name="settings_export_subject">Objet de l\'e-mail</string>
+    <string name="settings_export_notice">Afficher l\'avis de confidentialité avant l\'exportation</string>
+    <string name="settings_search_accents">La recherche ignore les accents</string>
+</resources>

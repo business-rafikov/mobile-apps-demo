@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="data_backup_create">Backup luraña</string>
+    <string name="data_backup_content">Backupanxa taqi qillqatanakamax, fotonakamax, audionakamaw utji, ajustenakax janiw utjkiti.</string>
+    <string name="data_operation_running">Yaqha lurawix wali sarnaqaskiwa. Tukuyañapkam suyt\'am.</string>
+    <string name="data_restore">Backupat kutt\'ayaña</string>
+    <string name="data_restore_choose">Backup archivo ajlliña</string>
+    <string name="data_restore_wrong_password">Jamasat arux janiw chiqäkiti</string>
+    <string name="data_restore_not_backup">Aka archivox ñanqhachatawa jan ukax janiw aka appan backupapäkiti.</string>
+    <string name="data_restore_newer">Aka backupax machaq versión appamp luratawa. Nayraqat app machaqar tukuyam.</string>
+    <string name="data_restore_merge">Utjki uka yatiyäwinakar yapxataña</string>
+    <string name="data_restore_merge_text">Mä qillqatax panpachan utjani ukhaxa, qhipa mayjt\'ayat versionaw imatäni.</string>
+    <string name="data_restore_replace">Utjki uka yatiyäwinak lantiña</string>
+    <string name="data_restore_replace_text">Jichhax appan utjki uka taqi yatiyäwinakax nayraqat chhaqtayatäniwa.</string>
+    <string name="data_restore_done">Backupax kutt\'ayatawa.</string>
+    <string name="data_restore_links">Telefonon aruskipañapamp jan chikt\'at aruskipañanaka: %1$d</string>
+    <string name="data_retention_keep">Qillqatanak imañ pacha</string>
+    <string name="data_retention_forever">Wiñayataki</string>
+    <string name="data_retention_custom">Munat uru jakhu</string>
+    <string name="data_retention_interval">Pacha tukut qillqatanak chhaqtayaña</string>
+    <string name="data_interval_daily">Sapa uru</string>
+    <string name="data_interval_weekly">Sapa simana</string>
+    <string name="data_interval_biweekly">Sapa 2 simana</string>
+    <string name="data_interval_monthly">Sapa phaxsi (30 uru)</string>
+    <string name="data_retention_tasks">Pacha tukut lurawinak chhaqtayaña</string>
+    <string name="data_retention_count">Jichha chhaqtayañ qillqatanaka: %1$s</string>
+    <string name="data_retention_count_tasks">Jichha chhaqtayañ lurawinaka: %1$s</string>
+    <string name="data_retention_notice">Walja markanakanx impuesto ukat contabilidad kamachinakax negocio qillqatanak walja mara imañ mayi. Ukanak phuqhañax juman lurawimawa.</string>
+    <string name="data_reminder">Backup amtayiri</string>
+    <string name="data_reminder_off">Jist\'antata</string>
+    <string name="data_reminder_text">Janiw nayrat backup luratäkiti. Aka dispositivox chhaqhani jan ukax p\'akisini ukhaxa, yatiyäwinakamax chhaqharakiniwa.</string>
+    <string name="data_delete_all">Taqi yatiyäwinak chhaqtayaña</string>
+    <string name="data_delete_all_text">Aka appan taqi yatiyäwinakapampi ajustenakapampix aka dispositivot chhaqtayatäniwa. Imat jan ukax apayat archivonakax qhiparaskaniwa.</string>
+    <string name="data_storage_alert">Imañ chiqax niya phuqt\'atawa: %1$s ch\'usawa. Akham sarkani ukhax jank\'akiw tukusispa. Chiqa ch\'usachama, jan ukax backup lurasin nayra qillqatanak chhaqtayam jan ukax “%2$s” jisk\'achama.</string>
+    <string name="data_storage_settings">Imañ chiqan ajustenakapa</string>
+    <string name="data_settings_open">Yatiyäwi ajustenaka</string>
+    <string name="data_storage_close">Jist\'antaña</string>
+    <string name="data_damaged">Aka appan yatiyäwinakapax jan walt\'atawa. Janiw kunas chhaqtayatäkiti.</string>
+</resources>

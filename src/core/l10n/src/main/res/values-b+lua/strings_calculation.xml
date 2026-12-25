@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculation_error_division_by_zero">Kuabanya ne zero</string>
+    <string name="calculation_error_overflow">Nomba mmunene wapita</string>
+    <string name="calculation_error_invalid_input">Malu mabuela kaena malelela</string>
+    <string name="calculation_verify_results">Konkonona bipeta kumpala kua kubienza nabi mudimu wa mbulamatadi.</string>
+</resources>

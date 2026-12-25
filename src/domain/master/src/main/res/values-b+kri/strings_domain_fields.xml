@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="domain_fields_title_label">Taytul</string>
+    <string name="domain_fields_description_label">Diskripshɔn</string>
+    <string name="domain_fields_rate_label">Rɛt</string>
+    <string name="domain_fields_enabled_label">I de wok</string>
+    <string name="domain_fields_phone_label">Fon</string>
+    <string name="domain_fields_photos_label">Foto dɛn</string>
+    <string name="domain_fields_voice_notes_label">Vɔys nɔt dɛn</string>
+    <string name="domain_fields_reference_qr_label">Rɛfrɛns QR</string>
+    <string name="domain_fields_barcode_label">Bakod</string>
+</resources>

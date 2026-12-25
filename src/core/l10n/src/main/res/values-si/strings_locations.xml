@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locations_empty_title">තවම ස්ථාන නැත</string>
+    <string name="locations_no_match">ඔබේ පෙරහනට ගැළපෙන ස්ථාන නැත.</string>
+    <string name="locations_new_title">නව ස්ථානය</string>
+    <string name="locations_coordinates_label">ඛණ්ඩාංක</string>
+    <string name="locations_coordinates_get">ඛණ්ඩාංක ගන්න</string>
+    <string name="locations_latitude">අක්ෂාංශය</string>
+    <string name="locations_longitude">දේශාංශය</string>
+    <string name="locations_accuracy">නිරවද්‍යතාව</string>
+    <string name="locations_accuracy_meters">නිරවද්‍යතාව (m)</string>
+    <string name="locations_measured">මනින ලද වේලාව</string>
+    <string name="locations_coordinates_explanation">යෙදුම තත්පර 30ක් දක්වා මෙම උපාංගයේ ස්ථානය කියවා වඩාත්ම නිරවද්‍ය ප්‍රතිඵලය තබා ගනී.</string>
+    <string name="locations_precise">නිරවද්‍ය</string>
+    <string name="locations_approximate">ආසන්න</string>
+    <string name="locations_failed">ස්ථානය හඳුනාගත නොහැකි විය.</string>
+    <string name="locations_off">මෙම උපාංගයේ ස්ථානය ක්‍රියාවිරහිතයි.</string>
+    <string name="locations_permission_off">යෙදුමට මෙම උපාංගයේ ස්ථානය භාවිත කළ නොහැක. ඔබට සැකසීම් තුළ අවසර දිය හැක.</string>
+    <string name="locations_item_choose">ස්ථාන තෝරන්න</string>
+</resources>

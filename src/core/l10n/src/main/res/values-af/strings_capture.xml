@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_qr_tips_title">Lees \'n QR</string>
+    <string name="capture_qr_tips_body">Die QR word op hierdie toestel uit jou foto gelees. Vir die beste resultate:\n• Neem \'n foto van net een QR. As die foto verskeie verskillende QR\'s wys, word geeneen gelees nie.\n• Hou die hele QR in die foto, ook die ligte rand rondom dit.\n• Maak seker die QR is skerp, goed verlig, nie te klein nie en van voor af afgeneem.\n• Vermy weerkaatsings, voue en geboë oppervlakke.\nSommige QR\'s kan nie gelees word nie: beskadigde of sterk gestileerde (groot logo\'s, lae kontras), klein variante soos Micro QR en reghoekige QR, QR\'s wat oor verskeie gekoppelde kodes verdeel is, en ander soorte strepieskodes.</string>
+    <string name="capture_barcode_tips_title">Lees \'n strepieskode</string>
+    <string name="capture_barcode_tips_body">Die strepieskode word op hierdie toestel uit jou foto gelees. Vir die beste resultate:\n• Neem \'n foto van net een strepieskode. As die foto verskeie verskillende strepieskodes wys, word geeneen gelees nie.\n• Hou die hele strepieskode in die foto, ook die ligte kantlyne aan albei kante.\n• Hou die kamera reguit en naby genoeg dat die strepe \'n groot deel van die fotobreedte vul, en maak seker hulle is skerp.\n• Vermy weerkaatsings en geboë oppervlakke.\nSommige strepieskodes kan nie gelees word nie: beskadigde, afgesnyde of baie klein strepieskodes, gestapelde strepieskodes, en 2D-kodes soos QR\'s.</string>
+    <string name="capture_action_save">Stoor</string>
+    <string name="capture_saved">Rekord gestoor</string>
+    <string name="capture_save_failed">Die rekord kon nie gestoor word nie. Probeer weer.</string>
+    <string name="capture_unsaved_title">Gooi inskrywings weg?</string>
+    <string name="capture_unsaved_body">Hierdie rekord is nog nie gestoor nie. As jy nou weggaan, gaan jou inskrywings verlore.</string>
+    <string name="capture_unsaved_discard">Gooi weg</string>
+    <string name="capture_unsaved_keep">Hou aan wysig</string>
+    <string name="capture_draft_resume_text">Jy het \'n ongestoorde rekord van %1$s.</string>
+    <string name="capture_draft_resume_changes_text">Jy het ongestoorde veranderinge van %1$s.</string>
+    <string name="capture_draft_resume">Gaan voort</string>
+    <string name="capture_draft_discard">Gooi dit weg</string>
+    <plurals name="capture_photos_count">
+        <item quantity="one">%1$d van %2$d foto</item>
+        <item quantity="other">%1$d van %2$d foto\'s</item>
+    </plurals>
+    <plurals name="capture_photos_minimum">
+        <item quantity="one">Voeg minstens %d foto by.</item>
+        <item quantity="other">Voeg minstens %d foto\'s by.</item>
+    </plurals>
+    <string name="capture_photo_take">Neem foto</string>
+    <string name="capture_photo_choose">Kies foto\'s</string>
+    <string name="capture_photo_description">Foto %1$d</string>
+    <string name="capture_attachment_earlier">Vroeër</string>
+    <string name="capture_attachment_later">Later</string>
+    <string name="capture_attachment_remove">Verwyder</string>
+    <plurals name="capture_audio_count">
+        <item quantity="one">%1$d van %2$d klankgreep</item>
+        <item quantity="other">%1$d van %2$d klankgrepe</item>
+    </plurals>
+    <plurals name="capture_audio_minimum">
+        <item quantity="one">Voeg minstens %d klankgreep by.</item>
+        <item quantity="other">Voeg minstens %d klankgrepe by.</item>
+    </plurals>
+    <string name="capture_audio_max_duration">Tot %1$s per greep</string>
+    <string name="capture_audio_clip">Greep %1$d, %2$s</string>
+    <string name="capture_audio_play">Speel</string>
+    <string name="capture_audio_stop_playback">Stop</string>
+    <string name="capture_audio_record">Neem op</string>
+    <string name="capture_audio_choose">Kies klanklêers</string>
+    <string name="capture_audio_recording">Neem op %1$s</string>
+    <string name="capture_audio_stop_recording">Stop</string>
+    <string name="capture_media_processing">Verwerk tans…</string>
+    <string name="capture_microphone_title">Mikrofoon</string>
+    <string name="capture_microphone_explanation">Om klankgrepe op te neem, het hierdie app toegang tot die mikrofoon nodig. Dit neem net op terwyl jy \'n greep opneem, en hou die grepe op hierdie toestel.</string>
+    <string name="capture_microphone_continue">Gaan voort</string>
+    <string name="capture_microphone_off">Mikrofoontoegang is vir hierdie app afgeskakel, dus kan dit nie opneem nie. Jy kan dit in die app-instellings aanskakel, of eerder klanklêers byvoeg.</string>
+    <string name="capture_microphone_settings">Maak instellings oop</string>
+    <string name="capture_scan_take_picture">Neem foto</string>
+    <string name="capture_scan_choose_picture">Kies foto</string>
+    <string name="capture_scan_not_found">Geen kode in die foto gevind nie. Kyk na die wenke en probeer weer.</string>
+    <string name="capture_scan_several">Die foto wys verskeie kodes. Neem \'n foto van net een kode.</string>
+    <string name="capture_scan_unreadable">Hierdie foto kan nie gelees word nie.</string>
+    <string name="capture_photo_limit">Die rekord het reeds die meeste foto\'s wat toegelaat word.</string>
+    <string name="capture_photo_unreadable">Hierdie foto kan nie gebruik word nie.</string>
+    <string name="capture_audio_limit">Die rekord het reeds die meeste klankgrepe wat toegelaat word.</string>
+    <string name="capture_audio_too_long">Hierdie klankgreep is te lank.</string>
+    <string name="capture_audio_unreadable">Hierdie klanklêer kan nie gebruik word nie.</string>
+    <string name="capture_audio_recording_failed">Opname kon nie begin nie. Probeer weer.</string>
+    <string name="capture_audio_playback_failed">Hierdie klankgreep kan nie gespeel word nie.</string>
+</resources>

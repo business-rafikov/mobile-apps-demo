@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_target_email">Email</string>
+    <string name="sharing_target_more">Marinni…</string>
+    <string name="sharing_target_save">Parikaramlo save cheyandi</string>
+    <string name="sharing_subject">%1$s – data egumathi, %2$s</string>
+    <string name="sharing_body">Jodinchina file: %2$s, recordlu: %1$d</string>
+    <string name="sharing_large_file">Ee file peddadi (%1$s). Chaalaa email sevalu 20 MB kante pedda jodimpulanu thiraskaristhaayi.</string>
+    <string name="sharing_app_missing">Ee app theravalekapoyaamu. Marokati enchukondi.</string>
+    <string name="sharing_file_expired">File ippudu andubaatulo ledu. Mallee srushtinchandi.</string>
+    <string name="sharing_saved">File save ayindi</string>
+    <string name="sharing_save_failed">Filenu save cheyalekapoyaamu. Mallee prayatninchandi.</string>
+    <string name="sharing_history_title">Egumati, share chesina filelu</string>
+    <string name="sharing_history_empty">Inkaa filelu levu</string>
+    <string name="sharing_history_note">File cherindo ledo ee jaabitaa choopadu.</string>
+    <string name="sharing_history_other_app">Maro app</string>
+    <string name="sharing_history_encrypted">Encrypt chesindi</string>
+</resources>

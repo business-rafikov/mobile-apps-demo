@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_general">सामान्य</string>
+    <string name="settings_section_data">डेटा</string>
+    <string name="settings_language">ऐप कै भाषा</string>
+    <string name="settings_system_default">सिस्टम डिफॉल्ट</string>
+    <string name="settings_region">क्षेत्र कै फॉर्मेट</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_light">उजियार</string>
+    <string name="settings_theme_dark">अन्हियार</string>
+    <string name="settings_currency_change">पहिले से भरी रकम कै गिनती वइसनै रही, बस नई मुद्रा मा देखाई जाई।</string>
+    <string name="settings_icon_style">आइकन कै ढंग</string>
+    <string name="settings_icon_multicolored">कइयौ रंग</string>
+    <string name="settings_icon_black_white">करिया अउर सफेद</string>
+    <string name="settings_export_format">डिफॉल्ट फॉर्मेट</string>
+    <string name="settings_export_delimiter">CSV विभाजक</string>
+    <string name="settings_delimiter_region">क्षेत्र के हिसाब से</string>
+    <string name="settings_delimiter_comma">कॉमा (,)</string>
+    <string name="settings_delimiter_semicolon">सेमीकोलन (;)</string>
+    <string name="settings_delimiter_tab">टैब</string>
+    <string name="settings_export_language">निर्यात कै भाषा</string>
+    <string name="settings_same_as_app">ऐप जइसन</string>
+    <string name="settings_export_region">निर्यात कै क्षेत्र फॉर्मेट</string>
+    <string name="settings_export_machine">कंप्यूटर बरे (ISO)</string>
+    <string name="settings_export_value_keys">मान कै कोड जोड़ा</string>
+    <string name="settings_export_recipient">डिफॉल्ट ईमेल पावै वाला</string>
+    <string name="settings_export_subject">ईमेल कै विषय</string>
+    <string name="settings_export_notice">निर्यात से पहिले गोपनीयता सूचना देखावा</string>
+    <string name="settings_search_accents">खोज मा मात्रा चिह्न नाहीं देखा जात</string>
+</resources>

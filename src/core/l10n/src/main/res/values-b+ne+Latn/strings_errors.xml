@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="errors_storage_full">Deviceako bhandaaran bharieko chha. Kehee thaaun khaalee garer pheri prayaas garnuhos.</string>
+    <string name="errors_save_failed">Save garna sakiena. Pheri prayaas garnuhos.</string>
+    <string name="errors_settings_unreadable">Setting padhna sakiena. Pheri prayaas garnuhos.</string>
+    <string name="errors_settings_reset">Setting bigrieko thiyo ra reset garieko chha. Tyo jaanchnuhos.</string>
+</resources>
